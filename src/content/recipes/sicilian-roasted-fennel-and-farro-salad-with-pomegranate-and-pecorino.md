@@ -89,16 +89,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch fine salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 73
     fiber_g: 11.5
     sugar_g: 13.1
-    sodium_mg: 423
+    sodium_mg: 385
     availableCarb_g: 61.5
   glycemic:
     gi: 59
@@ -142,13 +132,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
+    nrf: 35.4
     nr: 43.4
-    lim: 8.3
+    lim: 8.1
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "farro"
@@ -228,10 +218,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and roasting:** Preheat the oven to 200 °C. Rinse the farro, then cook it in lightly salted boiling water until tender but still pleasantly firm (al dente, about 20-25 minutes). Drain and let it cool to room temperature.
-2. Wash the fennel and set the green fronds aside for serving. Cut the bulbs in half, then into wedges lengthways. Toss with 2 tablespoons of extra virgin olive oil, a pinch of salt and freshly ground black pepper, and spread on a baking tray lined with baking paper. Roast in the oven for about 25-30 minutes until golden and caramelised.
+1. **Preparation and roasting:** Preheat the oven to 200 °C. Rinse the farro, then cook it in boiling water until tender but still pleasantly firm (al dente, about 20-25 minutes). Drain and let it cool to room temperature.
+2. Wash the fennel and set the green fronds aside for serving. Cut the bulbs in half, then into wedges lengthways. Toss with 2 tablespoons of extra virgin olive oil and a pinch of freshly ground black pepper, and spread on a baking tray lined with baking paper. Roast in the oven for about 25-30 minutes until golden and caramelised.
 3. Toast the shelled pistachios in a dry frying pan over medium heat for 2-3 minutes until fragrant, then let cool and chop roughly. Cut the pomegranate in half and remove the crunchy seeds.
-4. **Assembly and serving:** Make the dressing: in a small bowl mix the remaining extra virgin olive oil, the freshly squeezed juice and finely grated zest of the organic lemon, and a pinch of salt and ground black pepper.
+4. **Assembly and serving:** Make the dressing: in a small bowl mix the remaining extra virgin olive oil, the freshly squeezed juice and finely grated zest of the organic lemon, and a pinch of ground black pepper.
 5. In a large mixing bowl toss the cooled farro with the washed, drained fresh baby spinach and half of the dressing. Pile the salad base onto a serving platter.
 6. Place the still-warm roasted fennel wedges on top, sprinkle with the fresh pomegranate seeds and toasted pistachios. Drizzle with the remaining lemon dressing, use a vegetable peeler to shave thin pecorino flakes over the top, and finally garnish with the delicate fennel fronds. Serve immediately, warm or at room temperature.
 7. To make it more substantial, you can add some roasted chickpeas.

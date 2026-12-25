@@ -110,16 +110,6 @@ ingredients:
     matchConfidence: high
     cooking: baked
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 605
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 81.9
     fiber_g: 9.2
     sugar_g: 32.1
-    sodium_mg: 160
+    sodium_mg: 141
     availableCarb_g: 71.1
   glycemic:
     gi: 67
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17
+    nrf: 17.1
     nr: 27.8
-    lim: 10.8
+    lim: 10.7
     penalties:
       satFat: 3.3
       freeSugar: 6.4
-      sodium: 1.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -217,7 +207,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -233,7 +222,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the whole-wheat flour with the baking powder, the honey and a pinch of salt, then quickly rub in the olive oil until it looks like fine crumbs.
+1. In a large bowl, mix the whole-wheat flour with the baking powder and the honey, then quickly rub in the olive oil until it looks like fine crumbs.
 2. Add 1 whole egg, 1 egg yolk (keep the white for brushing the top) and the 2 tablespoons of sour cream. Quickly knead to a smooth, even dough without overworking it. Divide the dough into two equal balls, wrap in film and chill for 30 minutes.
 3. Wash the plums thoroughly, pat dry, halve and stone them. Toss the plum halves in a bowl with the honey and the ground cinnamon.
 4. Preheat the oven to 180 °C (top and bottom heat). Line a tin of about 25 × 35 cm with baking paper.

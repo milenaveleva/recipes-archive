@@ -43,16 +43,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: For the pizza dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 180 ml lukewarm water
     group: For the pizza dough
     quantity: 180
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 122.5
     fiber_g: 19.4
     sugar_g: 1.4
-    sodium_mg: 1901
+    sodium_mg: 757
     availableCarb_g: 103.1
   glycemic:
     gi: 62
@@ -150,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
+    score: 5
+    band: moderate
+    nrf: 35.9
     nr: 48.9
-    lim: 17.3
+    lim: 13
     penalties:
       satFat: 10.2
       freeSugar: 0
-      sodium: 7.1
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -252,7 +242,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the flour, yeast and salt. Add about 180 ml of lukewarm water and half of the olive oil (1 tablespoon), then knead for about 8–10 minutes into a smooth, elastic dough.
+1. In a bowl, mix the flour and yeast. Add about 180 ml of lukewarm water and half of the olive oil (1 tablespoon), then knead for about 8–10 minutes into a smooth, elastic dough.
 2. Shape the dough into a ball, place it in a lightly oiled bowl, cover with a tea towel and leave it somewhere warm for 45–60 minutes until doubled in size.
 3. Warm the remaining olive oil in a frying pan. Add the finely crushed garlic and the fresh spinach and wilt for 2–3 minutes until collapsed and the moisture has evaporated. Take off the heat and let it cool completely.
 4. In a mixing bowl, combine the creamy ricotta, the grated or chopped mozzarella and the finely grated parmesan. Fold in the cooled spinach, squeezed of excess moisture, and season with a pinch of ground nutmeg and freshly ground black pepper.

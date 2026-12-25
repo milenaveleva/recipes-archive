@@ -128,13 +128,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -152,7 +145,7 @@ nutrition:
     carbs_g: 61.9
     fiber_g: 8
     sugar_g: 4
-    sodium_mg: 633
+    sodium_mg: 347
     availableCarb_g: 54
   glycemic:
     gi: 45
@@ -176,13 +169,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.3
+    nrf: 26
     nr: 33.9
-    lim: 9.6
+    lim: 7.9
     penalties:
       satFat: 5.7
       freeSugar: 0.1
-      sodium: 3.8
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat garganelli or penne pasta"
@@ -264,9 +257,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Place the salmon fillets in a mixture of 60 g salt and 1 litre water for 2 hours.
+1. Place the salmon fillets in a mixture of 1 litre water for 2 hours.
 2. Then fry them on both sides for 3 minutes each so they stay slightly pink inside, and set aside to rest while you prepare the rest of the dish.
-3. For that, cook the pasta in salted water (follow the packet; whole-wheat pasta usually needs 1-2 minutes longer than white), sauté the garlic in olive oil, pour in the broth and reduce it, then add the cream and the thinly sliced zucchini.
+3. For that, cook the pasta in water (follow the packet; whole-wheat pasta usually needs 1-2 minutes longer than white), sauté the garlic in olive oil, pour in the broth and reduce it, then add the cream and the thinly sliced zucchini.
 4. Flake the salmon into bite-sized pieces by hand.
 5. Toss the pasta with the sauce, sprinkle with chives or any herb you like, and serve with the salmon pieces and Parmesan shavings.
 6. If you like, squeeze a little lemon over the top.

@@ -53,15 +53,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch sea salt
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -90,7 +81,7 @@ nutrition:
     carbs_g: 58.6
     fiber_g: 5.6
     sugar_g: 27.1
-    sodium_mg: 480
+    sodium_mg: 404
     availableCarb_g: 53
   glycemic:
     gi: 62
@@ -114,13 +105,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.1
+    nrf: 11.7
     nr: 30.3
-    lim: 19.3
+    lim: 18.7
     penalties:
       satFat: 8.2
       freeSugar: 7.3
-      sodium: 3.8
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
@@ -193,7 +184,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, whip the quark with a fork or a hand mixer with 1 tablespoon of olive oil, a pinch of sea salt and freshly ground black pepper until silky.
+1. In a bowl, whip the quark with a fork or a hand mixer with 1 tablespoon of olive oil and a pinch of freshly ground black pepper until silky.
 2. Wash, halve and stone the apricots.
 3. Heat a griddle pan over a medium heat. Drizzle the apricot halves with the honey and the remaining olive oil, then grill them cut side down for 2–3 minutes, until caramelised stripes appear.
 4. Toast the sourdough slices in the pan on both sides until golden and crisp.

@@ -71,16 +71,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Seasoning
     quantity: 1
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 99.5
     fiber_g: 7.5
     sugar_g: 11.6
-    sodium_mg: 2050
+    sodium_mg: 1974
     availableCarb_g: 92
   glycemic:
     gi: 57
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.2
+    nrf: 6.6
     nr: 25.3
-    lim: 19
+    lim: 18.6
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 10.5
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -215,7 +205,7 @@ createdAt: "2026-12-22"
 1. Wash and halve the cherry tomatoes. Peel and crush the garlic. Crumble the feta into small pieces.
 2. Heat the olive oil in a large frying pan over a medium heat. Add the gnocchi and fry for 5–6 minutes until golden and crisp outside.
 3. Add the crushed garlic and the halved tomatoes. Fry for another 2–3 minutes, until the tomatoes soften slightly and release their juices.
-4. Season with a pinch of salt and freshly ground black pepper. Scatter over the feta and cover the pan for 1 minute so the feta melts slightly.
+4. Season with a pinch of freshly ground black pepper. Scatter over the feta and cover the pan for 1 minute so the feta melts slightly.
 5. Off the heat, toss through the fresh basil leaves and serve hot straight away.
 6. There is no need to boil the gnocchi first: fried from raw it turns wonderfully crisp outside and soft inside.
 7. Sprinkle with toasted pine nuts or stir in a handful of baby spinach.

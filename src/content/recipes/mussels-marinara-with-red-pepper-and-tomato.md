@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170934
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 327
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 24.5
     fiber_g: 4.1
     sugar_g: 10.6
-    sodium_mg: 2037
+    sodium_mg: 893
     availableCarb_g: 19.7
   glycemic:
     gi: 15
@@ -132,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 8
     band: high
-    nrf: 68.1
-    nr: 99.4
-    lim: 31.3
+    nrf: 83.2
+    nr: 99.3
+    lim: 16.1
     penalties:
       satFat: 4.1
       freeSugar: 0.2
-      sodium: 27
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 2. Finely chop the onion and slice the garlic. Core the pepper and cut it into roughly 1 cm cubes.
 3. Heat the oil in a saucepan over a medium heat, add the pepper and fry for 1 minute, stirring often.
 4. Add the onion and sweat until translucent. Add the garlic and fry for another half minute.
-5. Pour in the vegetable broth and lemon juice, add the saffron and let the liquid reduce almost completely. Then add the tomatoes, stir and bring to the boil. Season with salt and cook for 3 minutes.
+5. Pour in the vegetable broth and lemon juice, add the saffron and let the liquid reduce almost completely. Then add the tomatoes, stir and bring to the boil. Cook for 3 minutes.
 6. Pour in the fish stock and bring back to the boil. Add the mussels, stir, cover and cook for 4 minutes.
 7. Remove from the heat and discard any mussels that are still closed. Ladle into a serving dish or deep plates and serve with fresh whole-wheat bread.
 8. Fresh mussels must be closed. If one is open, tap it: if it does not close, throw it away, as it is not fresh. After cooking, remove any that have not opened.

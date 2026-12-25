@@ -36,16 +36,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 450 ml water
     group: Pantry staples
     quantity: 450
@@ -67,7 +57,7 @@ nutrition:
     carbs_g: 38.1
     fiber_g: 1.8
     sugar_g: 0.3
-    sodium_mg: 41
+    sodium_mg: 3
     availableCarb_g: 36.3
   glycemic:
     gi: 70
@@ -90,13 +80,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15
+    nrf: 15.8
     nr: 18
-    lim: 3
+    lim: 2.2
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -141,7 +131,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -155,5 +144,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the rice in a sieve and rinse it under running water 4-5 times, until the water running out is almost clear. Heat the olive oil in a medium saucepan over medium heat. Add the rinsed rice and stir well so every grain is coated in oil.
-2. Salt the rice, pour in 450 ml of water and bring to the boil over high heat. As soon as it boils, turn the heat to the lowest setting, cover the pan with a lid and let the rice simmer for 35-40 minutes.
+2. Pour in 450 ml of water and bring to the boil over high heat. As soon as it boils, turn the heat to the lowest setting, cover the pan with a lid and let the rice simmer for 35-40 minutes.
 3. When the time is up, take the pan off the heat and let the rice rest under the lid for another 5-10 minutes. Finally fluff it up with a fork and serve.

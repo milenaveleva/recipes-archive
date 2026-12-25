@@ -71,16 +71,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1.25 l water
     quantity: 1.25
     unit: l
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 38.1
     fiber_g: 5.8
     sugar_g: 5.7
-    sodium_mg: 641
+    sodium_mg: 68
     availableCarb_g: 31.6
   glycemic:
     gi: 67
@@ -112,26 +102,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.1
-    nr: 80
-    lim: 14.9
+    nrf: 76.7
+    nr: 79.9
+    lim: 3.3
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 13
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -147,7 +137,7 @@ nutrition:
     vitC: 43
     vitA: 39
     vitB6: 33
-    copper: 24
+    copper: 23
     potassium: 20
     manganese: 15
     niacin: 14
@@ -205,8 +195,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel and clean the vegetables and potatoes and cut them into hazelnut-sized cubes.
-2. Heat the olive oil in a medium pan and soften the chopped root vegetables in it for three minutes, stirring now and then. Then add the onion, season with all the salt and keep cooking, stirring, until everything starts to stick to the bottom of the pan. Pour in 1.25 litres of boiling water, cover and cook for 5 minutes.
+2. Heat the olive oil in a medium pan and soften the chopped root vegetables in it for three minutes, stirring now and then. Then add the onion and keep cooking, stirring, until everything starts to stick to the bottom of the pan. Pour in 1.25 litres of boiling water, cover and cook for 5 minutes.
 3. Add the potatoes to the pan, cover again and cook for another 10 minutes. It does not matter if some of the potatoes and vegetables fall apart.
-4. Take out two ladlefuls of vegetables and potatoes with as little liquid as possible and set them aside. Blend what is left in the pan until smooth with a stick blender or food processor. Return the reserved vegetables, add salt if needed and sprinkle with parsley.
+4. Take out two ladlefuls of vegetables and potatoes with as little liquid as possible and set them aside. Blend what is left in the pan until smooth with a stick blender or food processor. Return the reserved vegetables and sprinkle with parsley.
 5. At the end you can add a handful of tender frozen peas; they thaw quickly in the hot soup and need no further cooking. Do not cook the peas with the other vegetables, as they cannot be blended finely enough.
 6. For a stronger flavour, season the soup with crushed garlic and a teaspoon of dried marjoram a minute before the end of cooking.

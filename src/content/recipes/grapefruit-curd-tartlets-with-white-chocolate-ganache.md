@@ -72,16 +72,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    group: Pastry
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the moulds
     group: Pastry
     quantity: 0.5
@@ -212,7 +202,7 @@ nutrition:
     carbs_g: 56.1
     fiber_g: 4.2
     sugar_g: 34.3
-    sodium_mg: 171
+    sodium_mg: 75
     availableCarb_g: 52
   glycemic:
     gi: 64
@@ -224,7 +214,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -235,13 +225,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.3
+    nrf: 3
     nr: 23.3
-    lim: 21
+    lim: 20.3
     penalties:
       satFat: 8.5
       freeSugar: 11.2
-      sodium: 1.2
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -315,7 +305,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a food processor mix the chilled olive oil for the pastry, the flour, the ground hazelnuts, the cocoa, the salt and the 65 g honey until crumbly. Then quickly mix in the beaten eggs.
+1. In a food processor mix the chilled olive oil for the pastry, the flour, the ground hazelnuts, the cocoa and the 65 g honey until crumbly. Then quickly mix in the beaten eggs.
 2. Turn the dough out onto a floured surface and quickly knead it by hand until it comes together. Do not overwork it, so the dough does not warm up.
 3. Roll the dough out 2–3 mm thick between two sheets of baking paper and chill for a few hours.
 4. Grease the tartlet moulds with olive oil, cut circles from the dough and line the moulds with them. Prick the bases with a fork and put the moulds briefly in the freezer.

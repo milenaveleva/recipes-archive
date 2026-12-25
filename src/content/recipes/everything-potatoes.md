@@ -59,16 +59,6 @@ ingredients:
     fdcId: 171330
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp flaky sea salt (optional)
-    quantity: 1
-    unit: tsp
-    item: flaky sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 450 g small potatoes
     quantity: 450
     unit: g
@@ -87,7 +77,7 @@ nutrition:
     carbs_g: 107.3
     fiber_g: 18.4
     sugar_g: 8.3
-    sodium_mg: 2349
+    sodium_mg: 60
     availableCarb_g: 89
   glycemic:
     gi: 74
@@ -98,26 +88,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.5
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.4
+    score: 7
+    band: high
+    nrf: 49.8
     nr: 53
-    lim: 16.6
+    lim: 3.2
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 13.8
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "small potatoes"
@@ -131,7 +121,7 @@ nutrition:
   micronutrients:
     copper: 149
     vitB6: 112
-    manganese: 95
+    manganese: 94
     vitC: 85
     magnesium: 70
     thiamin: 62
@@ -190,7 +180,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line a baking sheet with baking paper.
-2. Mix the onion flakes, garlic granules, sesame seeds, poppy seeds and salt in a bowl.
+2. Mix the onion flakes, garlic granules, sesame seeds and poppy seeds in a bowl.
 3. Halve the potatoes and press each cut face firmly into the seasoning.
 4. Arrange cut side up on the sheet and bake for 30–40 minutes until tender and crisp. Serve hot.
 5. In an air fryer they take 25–30 minutes.

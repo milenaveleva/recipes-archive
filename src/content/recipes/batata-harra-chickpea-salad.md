@@ -126,16 +126,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 90.9
     fiber_g: 15.6
     sugar_g: 15.4
-    sodium_mg: 1196
+    sodium_mg: 51
     availableCarb_g: 75.2
   glycemic:
     gi: 57
@@ -168,25 +158,25 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 49.6
-    nr: 60.8
-    lim: 11.1
+    nrf: 57.6
+    nr: 60.7
+    lim: 3.2
     penalties:
       satFat: 2.6
       freeSugar: 0.2
-      sodium: 8.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -216,7 +206,7 @@ nutrition:
     riboflavin: 20
     vitA: 16
     choline: 16
-    calcium: 12
+    calcium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -270,10 +260,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Peel the potatoes and cut them into 1.5–2 cm cubes. Heat 1½ tbsp olive oil in a frying pan, add the potatoes and fry over medium heat for 15–18 minutes until golden and crisp on all sides. In the last 2 minutes stir in half of the finely chopped garlic, the cumin, the chilli flakes and a little salt and pepper.
+2. Peel the potatoes and cut them into 1.5–2 cm cubes. Heat 1½ tbsp olive oil in a frying pan, add the potatoes and fry over medium heat for 15–18 minutes until golden and crisp on all sides. In the last 2 minutes stir in half of the finely chopped garlic, the cumin, the chilli flakes and a little pepper.
 3. Drain the chickpeas, rinse well under cold water and pat dry with kitchen paper. Fry them in ½ tbsp olive oil for 4–5 minutes, until lightly toasted with a slightly crisp skin.
 4. Meanwhile prepare the fresh vegetables and herbs: halve or quarter the cherry tomatoes, dice the cucumber and slice the red onion thinly. Wash, dry and finely chop the coriander and parsley.
-5. In a small bowl whisk the freshly squeezed lemon juice with the remaining olive oil, the rest of the crushed garlic, salt and freshly ground black pepper.
+5. In a small bowl whisk the freshly squeezed lemon juice with the remaining olive oil, the rest of the crushed garlic and freshly ground black pepper.
 6. In a large salad bowl combine the tomatoes, cucumber, red onion, chopped herbs and toasted chickpeas. Pour over the dressing and toss well.
 7. Divide the salad between plates or a wide platter and pile the warm spiced potatoes on top. Serve straight away while crisp, as a filling main-course salad.
 8. You can also roast the potatoes in an air fryer or a 200 °C oven with olive oil for 20–25 minutes, adding the spices at the very end.

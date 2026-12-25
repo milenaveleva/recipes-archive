@@ -72,16 +72,6 @@ ingredients:
     fdcId: 9000120
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 223
@@ -92,7 +82,7 @@ nutrition:
     carbs_g: 31.9
     fiber_g: 3.2
     sugar_g: 10.3
-    sodium_mg: 18
+    sodium_mg: 2
     availableCarb_g: 28.7
   glycemic:
     gi: 57
@@ -115,13 +105,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.6
+    nrf: 14.9
     nr: 23.7
-    lim: 9
+    lim: 8.7
     penalties:
       satFat: 3.5
       freeSugar: 5.2
-      sodium: 0.3
+      sodium: 0
     coverage: 1
     energySources:
       - name: "fine rolled oats"
@@ -183,6 +173,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and line a small baking tin (about 25 × 30 cm) with baking paper.
-2. In a large bowl, thoroughly mix the oats, honey, olive oil, vanilla extract, peanut butter, dried cranberries and a pinch of salt. Press the mixture firmly into the tin, first with your palm and then with the bottom of a glass, so no air pockets remain and the bars do not crumble when cut.
+2. In a large bowl, thoroughly mix the oats, honey, olive oil, vanilla extract, peanut butter and dried cranberries. Press the mixture firmly into the tin, first with your palm and then with the bottom of a glass, so no air pockets remain and the bars do not crumble when cut.
 3. Bake at 170–180 °C for about 20–25 minutes until golden brown. Lift out of the tin, let it cool for at least 35 minutes, then cut into rectangular bars with a sharp knife (a bread knife works best).
 4. For crunchier bars, add a few chopped walnuts or pumpkin seeds to the mixture.

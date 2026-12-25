@@ -106,12 +106,6 @@ ingredients:
     fdcId: 82011013
     matchConfidence: medium
     cooking: raw
-  - raw: A pinch of salt
-    item: A pinch of salt
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 318

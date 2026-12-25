@@ -68,16 +68,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 133
@@ -88,7 +78,7 @@ nutrition:
     carbs_g: 8.2
     fiber_g: 0.9
     sugar_g: 1.8
-    sodium_mg: 194
+    sodium_mg: 3
     availableCarb_g: 7.3
   glycemic:
     gi: 22
@@ -99,26 +89,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23
+    nrf: 29.1
     nr: 36.4
-    lim: 13.5
+    lim: 7.2
     penalties:
       satFat: 6.8
       freeSugar: 0.3
-      sodium: 6.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -183,6 +173,6 @@ updatedAt: "2026-12-22"
 
 1. Cover the cashews with hot water and leave for 1 hour, then drain.
 2. Blend the cashews with the 120 ml fresh water, the garlic and the lemon juice until very smooth.
-3. Scrape into a bowl and stir in the cucumber, dill and salt, if using.
+3. Scrape into a bowl and stir in the cucumber and dill, if using.
 4. Chill for at least 1 hour before serving.
 5. Fresh mint works in place of the dill.

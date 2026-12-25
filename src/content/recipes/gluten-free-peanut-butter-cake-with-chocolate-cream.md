@@ -110,16 +110,6 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 347
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 33.2
     fiber_g: 4.9
     sugar_g: 14
-    sodium_mg: 159
+    sodium_mg: 144
     availableCarb_g: 28.4
   glycemic:
     gi: 55
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
+    nrf: 24.2
     nr: 37.6
-    lim: 13.6
+    lim: 13.4
     penalties:
       satFat: 7.2
       freeSugar: 4.4
-      sodium: 2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "peanuts"
@@ -238,7 +228,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 175 °C. Line a round cake tin of about 18 cm with baking parchment.
-2. In a large bowl, mix the apple purée, the eggs, the peanut butter, 80 ml oat milk and 40 g honey until smooth. Add the ground peanuts, the oat flour, the baking powder and the salt. Mix thoroughly and pour the batter into the tin.
+2. In a large bowl, mix the apple purée, the eggs, the peanut butter, 80 ml oat milk and 40 g honey until smooth. Add the ground peanuts, the oat flour and the baking powder. Mix thoroughly and pour the batter into the tin.
 3. Bake in the preheated oven at 175–180 °C for 50–55 minutes. Leave to cool completely after baking (about 1½ hours).
 4. Meanwhile, make the chocolate cream: in a small bowl, mix the quark, the cocoa powder, the remaining 40 g honey and 40 ml oat milk, then beat until smooth and fluffy.
 5. Once the cake is cool, cut it in half horizontally. Spread half the cream on the bottom layer, place the top layer on it, then spread the rest of the cream over the top and sides of the cake.

@@ -87,16 +87,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 239
@@ -107,7 +97,7 @@ nutrition:
     carbs_g: 32.4
     fiber_g: 3.4
     sugar_g: 15.9
-    sodium_mg: 131
+    sodium_mg: 118
     availableCarb_g: 29
   glycemic:
     gi: 64
@@ -130,13 +120,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.2
+    nrf: 8.4
     nr: 33.1
-    lim: 24.9
+    lim: 24.7
     penalties:
       satFat: 9.9
       freeSugar: 12.6
-      sodium: 2.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -187,7 +177,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -202,7 +191,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Grease the bundt tin thinly with sunflower oil and dust it with a little desiccated coconut so the cake does not stick. Preheat the oven to 175 °C.
-2. In a bowl mix the flour with the desiccated coconut, the roughly chopped almonds and the baking powder. Separate the eggs. Add a pinch of salt to the whites and whisk to stiff peaks. Keep whisking while you add the honey, then the yolks one at a time.
+2. In a bowl mix the flour with the desiccated coconut, the roughly chopped almonds and the baking powder. Separate the eggs. Whisk the whites to stiff peaks. Keep whisking while you add the honey, then the yolks one at a time.
 3. Finally fold in the coconut milk and the dry ingredients gently. Take care not to knock the air out, but make sure the batter is smooth.
 4. Pour the batter into the prepared tin and bake for about 45 minutes. Check with a toothpick: if it comes out clean, the cake is done.
 5. Leave the cake to cool in the tin for about 10 minutes, then carefully turn it out onto a rack and let it cool completely.

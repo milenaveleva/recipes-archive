@@ -111,16 +111,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 26.3
     fiber_g: 3.4
     sugar_g: 4
-    sodium_mg: 414
+    sodium_mg: 375
     availableCarb_g: 22.8
   glycemic:
     gi: 54
@@ -158,20 +148,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
+    nrf: 40.4
     nr: 56.2
-    lim: 16.6
+    lim: 15.9
     penalties:
       satFat: 8.6
       freeSugar: 0.3
-      sodium: 7.8
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -238,9 +228,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring about 500 ml of lightly salted water to the boil in a larger pan. When it boils, tip in the bulgur and cook over a medium heat for 15–16 minutes until tender.
+1. Bring about 500 ml of water to the boil in a larger pan. When it boils, tip in the bulgur and cook over a medium heat for 15–16 minutes until tender.
 2. While the bulgur cooks, prepare the vegetables. Wash the pepper and cucumber and cut them into small dice. Peel the shallots and chop finely. Put all the vegetables in a large salad bowl.
 3. Drain the cooked bulgur in a fine sieve, then rinse with cold water to cool it. Drain well and add it to the vegetables in the bowl.
-4. Crumble the feta over the bulgur and vegetables. Add the olive oil, the finely grated lemon zest, the lemon juice and the chopped fresh mint. Season with salt and pepper to taste and toss well.
+4. Crumble the feta over the bulgur and vegetables. Add the olive oil, the finely grated lemon zest, the lemon juice and the chopped fresh mint. Season with pepper to taste and toss well.
 5. Let the flavours meld for a few minutes, then divide between plates and serve.
 6. The salad is even better if it rests in the fridge for 15–20 minutes before serving, so the flavours come together fully.

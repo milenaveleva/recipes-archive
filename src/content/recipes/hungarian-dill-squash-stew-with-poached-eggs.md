@@ -111,16 +111,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Stew and poached eggs
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp honey
     group: Stew and poached eggs
     quantity: 0.5
@@ -162,7 +152,7 @@ nutrition:
     carbs_g: 19.3
     fiber_g: 4.7
     sugar_g: 8.1
-    sodium_mg: 669
+    sodium_mg: 97
     availableCarb_g: 14.6
   glycemic:
     gi: 31
@@ -174,25 +164,25 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 60.3
+    nrf: 70.7
     nr: 78.3
-    lim: 18
+    lim: 7.6
     penalties:
       satFat: 5.3
       freeSugar: 0.5
-      sodium: 12.2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "eggs"
@@ -269,11 +259,11 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Finely dice the onion and finely chop the fresh dill. Heat the sunflower oil in a large pot, add the onion and fry until translucent.
-2. Take the pot off the heat, sprinkle in the sweet paprika and stir, then immediately add the shredded squash and half of the chopped dill. Season with 1 tsp salt, a pinch of ground black pepper and 1 tsp honey.
+2. Take the pot off the heat, sprinkle in the sweet paprika and stir, then immediately add the shredded squash and half of the chopped dill. Season with a pinch of ground black pepper and 1 tsp honey.
 3. Add a little water (about 150 ml), cover and steam over medium heat for 12–15 minutes until the squash is tender but still has a slight bite.
 4. In a small bowl, stir the sour cream with the whole-wheat flour and a little cold water until free of lumps. Stir 1–2 ladles of the hot squash liquid into the sour cream mixture to temper it.
 5. Pour the mixture into the squash while stirring constantly and thicken over low heat for 3–4 minutes, stirring gently. Add the remaining dill and 1 tbsp vinegar for a pleasant tang, then turn off the heat.
-6. Bring water to the boil in a small pan with 1 tbsp vinegar and a pinch of salt. When it simmers gently, stir a whirlpool in the middle with a wooden spoon and slide in an egg cracked into a small bowl. Cook for 3 minutes so the white sets but the yolk stays runny, then lift it out with a slotted spoon. Repeat with the other eggs.
+6. Bring water to the boil in a small pan with 1 tbsp vinegar. When it simmers gently, stir a whirlpool in the middle with a wooden spoon and slide in an egg cracked into a small bowl. Cook for 3 minutes so the white sets but the yolk stays runny, then lift it out with a slotted spoon. Repeat with the other eggs.
 7. Ladle the creamy dill squash stew into deep plates, top with the soft poached eggs, garnish with a pinch of paprika and dill and serve straight away.
 8. Never overcook the squash: it has the best texture when the strands keep a slight bite.
 9. Tempering the sour cream with some hot liquid is essential for a silky, lump-free stew.

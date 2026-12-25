@@ -55,14 +55,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    group: Potatoes
-    item: salt
-    note: to taste
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: baked
   - raw: black pepper, to taste
     group: Potatoes
     item: black pepper
@@ -97,14 +89,6 @@ ingredients:
     grams: 3
     fdcId: 169230
     matchConfidence: high
-    cooking: raw
-  - raw: salt, to taste
-    group: Dip
-    item: salt
-    note: to taste
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
     cooking: raw
 nutrition:
   perServing:
@@ -226,12 +210,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the potatoes in a large pot of salted water and boil until tender. Depending on their size this takes about 20–30 minutes.
+1. Put the potatoes in a large pot of water and boil until tender. Depending on their size this takes about 20–30 minutes.
 2. Drain the potatoes, transfer them to a clean tea towel and leave to dry and cool for 5 minutes.
 3. Meanwhile preheat the oven to 230°C and line a baking tray with baking paper.
 4. Place the potatoes one by one on the tray and press each one flat with the bottom of a glass or mug.
 5. The thinner you smash them, the crispier they get. Leave the smashed potatoes to cool for 5 minutes so the steam escapes.
-6. In a small bowl mix the oil, salt, pepper, garlic powder and smoked paprika, then brush each potato with the mixture.
+6. In a small bowl mix the oil, pepper, garlic powder and smoked paprika, then brush each potato with the mixture.
 7. Roast in the preheated oven for 25 minutes, or until nicely browned and crisp.
-8. Meanwhile make the dip: mix the sour cream with the finely chopped chives and the crushed garlic, season with salt and stir.
+8. Meanwhile make the dip: mix the sour cream with the finely chopped chives and the crushed garlic and stir.
 9. Serve the smashed potatoes straight away with the dip.

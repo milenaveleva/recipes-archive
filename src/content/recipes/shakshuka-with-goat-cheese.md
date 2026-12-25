@@ -136,16 +136,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 71.5
     fiber_g: 12.4
     sugar_g: 20.3
-    sodium_mg: 1102
+    sodium_mg: 1026
     availableCarb_g: 57.8
   glycemic:
     gi: 45
@@ -190,13 +180,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.1
+    nrf: 85.7
     nr: 100.1
-    lim: 15
+    lim: 14.4
     penalties:
       satFat: 5.8
       freeSugar: 0.7
-      sodium: 8.5
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-grain rye bread"
@@ -283,6 +273,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the rapeseed oil in a large frying pan and sweat the finely chopped red onion until translucent. Add the crushed garlic, the diced bell pepper and the ground cumin and fry until fragrant.
-2. Pour in the canned tomatoes and season with the sweet and hot paprika, salt and pepper. Turn down the heat and simmer for about 8–10 minutes, until the sauce thickens slightly.
+2. Pour in the canned tomatoes and season with the sweet and hot paprika and pepper. Turn down the heat and simmer for about 8–10 minutes, until the sauce thickens slightly.
 3. Make small wells in the sauce with the back of a spoon and carefully crack the eggs into them. Cover the pan and cook for a further 5 minutes, until the whites are set but the yolks are still soft.
 4. Before serving, sprinkle with the crumbled goat cheese and freshly chopped parsley. Serve with sliced rye bread or pita.

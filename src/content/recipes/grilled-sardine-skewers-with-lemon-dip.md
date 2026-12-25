@@ -110,16 +110,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Lemon dip
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Lemon dip
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 15.2
     fiber_g: 4.2
     sugar_g: 4.1
-    sodium_mg: 351
+    sodium_mg: 274
     availableCarb_g: 11
   glycemic:
     gi: 33
@@ -162,15 +152,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.6
+    score: 7
+    band: high
+    nrf: 46.6
     nr: 56.9
-    lim: 11.2
+    lim: 10.3
     penalties:
       satFat: 6.4
       freeSugar: 0.4
-      sodium: 4.4
+      sodium: 3.4
     coverage: 0.97
     energySources:
       - name: "whole sardines"
@@ -193,9 +183,9 @@ nutrition:
     vitC: 33
     riboflavin: 25
     potassium: 23
-    iron: 22
     zinc: 22
     pantothenicAcid: 21
+    iron: 21
     magnesium: 19
     vitE: 13
     thiamin: 12
@@ -252,4 +242,4 @@ createdAt: "2026-12-22"
 3. Thread the sardines onto 4 skewers and sprinkle them with the herb mixture. Rest in the fridge for at least 1 hour so the flavours meld.
 4. Just before grilling, drizzle the fish with olive oil.
 5. Heat the grill and cook the sardines on both sides: smaller ones need 1½ minutes per side, larger ones 2 minutes. Put the cherry tomatoes and the bread slices, drizzled with a little of the olive oil, on the grill too and toast them.
-6. For the dip, mix the plant-based sour cream with a teaspoon of lemon juice, then season with salt and pepper. Serve alongside the hot sardine skewers.
+6. For the dip, mix the plant-based sour cream with a teaspoon of lemon juice, then season with pepper. Serve alongside the hot sardine skewers.

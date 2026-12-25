@@ -85,13 +85,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -109,7 +102,7 @@ nutrition:
     carbs_g: 7.2
     fiber_g: 1.9
     sugar_g: 3
-    sodium_mg: 1207
+    sodium_mg: 921
     availableCarb_g: 5.2
   glycemic:
     gi: 12
@@ -121,7 +114,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -131,15 +124,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.8
+    nrf: 11.6
     nr: 33
-    lim: 25.2
+    lim: 21.4
     penalties:
       satFat: 8.7
       freeSugar: 0.3
-      sodium: 16.1
+      sodium: 12.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -214,7 +207,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Sauté the finely chopped onion and garlic in the olive oil until soft, then add the well-washed mushrooms and cook until all the liquid they release has evaporated from the pot. This takes at least half an hour over medium heat. Season with salt, pepper and thyme, pour in the broth and cream, simmer for 10 minutes, then blend thoroughly; adjust the seasoning if needed.
+1. Sauté the finely chopped onion and garlic in the olive oil until soft, then add the well-washed mushrooms and cook until all the liquid they release has evaporated from the pot. This takes at least half an hour over medium heat. Season with pepper and thyme, pour in the broth and cream, simmer for 10 minutes, then blend thoroughly; adjust the seasoning if needed.
 2. Sprinkle the Parmesan into a non-stick pan in rounds about 5 cm across and heat slowly until golden, then lift them out while hot and leave to cool.
 3. Serve the soup with the Parmesan crisps and a few nice salad leaves.
 4. Any mushroom works — try porcini or oyster mushrooms.

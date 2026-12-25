@@ -43,16 +43,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Crêpe batter
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tbsp sunflower oil, for the pan
     group: Crêpe batter
     quantity: 1
@@ -128,16 +118,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Mushroom and zucchini filling
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Mushroom and zucchini filling
     quantity: 1
@@ -158,7 +138,7 @@ nutrition:
     carbs_g: 50.2
     fiber_g: 7
     sugar_g: 6.9
-    sodium_mg: 889
+    sodium_mg: 279
     availableCarb_g: 43.1
   glycemic:
     gi: 62
@@ -169,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.1
-    nr: 39.1
-    lim: 16
+    nrf: 28.5
+    nr: 39
+    lim: 10.6
     penalties:
       satFat: 8.1
       freeSugar: 0
-      sodium: 7.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -273,9 +253,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the flour, eggs, oat milk and salt in a bowl until smooth. Leave the batter to rest for 10 minutes.
+1. Whisk the flour, eggs and oat milk in a bowl until smooth. Leave the batter to rest for 10 minutes.
 2. Heat a little sunflower oil in a frying pan and cook thin, golden crêpes on both sides.
 3. Gently fry the finely chopped onion and crushed garlic in the olive oil. Add the sliced mushrooms and the grated zucchini and fry over a high heat for 5–7 minutes until the vegetables are tender.
-4. Season with salt and black pepper, then stir in the sour cream and the grated trappista. Let the cheese melt into a creamy sauce.
+4. Season with black pepper, then stir in the sour cream and the grated trappista. Let the cheese melt into a creamy sauce.
 5. Fill the crêpes with the warm mushroom and zucchini mixture, fold them up and serve straight away.
 6. For extra juicy crêpes, sprinkle a little more cheese over the filled rolls and bake for 5 minutes.

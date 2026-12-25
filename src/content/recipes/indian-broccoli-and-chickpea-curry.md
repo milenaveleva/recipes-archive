@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 15 g coriander, fresh
     group: To garnish and season
     quantity: 15
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 102.6
     fiber_g: 12.7
     sugar_g: 13
-    sodium_mg: 809
+    sodium_mg: 237
     availableCarb_g: 89.5
   glycemic:
     gi: 55
@@ -180,26 +170,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
+    nrf: 43.4
     nr: 52.4
-    lim: 12.7
+    lim: 8.9
     penalties:
       satFat: 7.3
       freeSugar: 0
-      sodium: 5.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -286,10 +276,10 @@ createdAt: "2026-12-22"
 2. Peel the onion, garlic and fresh ginger and chop them finely (you can also grate the ginger and garlic). Wash the broccoli and break it into smaller florets; slice the tender stalk into thin rounds. Drain the chickpeas and rinse them well under cold water.
 3. Heat the olive oil in a deep frying pan or pot over medium heat. Add the chopped onion and soften for 3–4 minutes until translucent. Then add the grated garlic and ginger and fry together for another minute until intensely fragrant.
 4. Sprinkle in the spices: garam masala, ground turmeric and ground cumin. Fry over low heat for about 30 seconds, stirring constantly, so the spices open up without burning.
-5. Add the chopped tomatoes and the drained chickpeas, then pour in the coconut milk. Add the teaspoon of salt, stir well and bring to the boil.
+5. Add the chopped tomatoes and the drained chickpeas, then pour in the coconut milk. Stir well and bring to the boil.
 6. When the curry starts to bubble, add the broccoli florets. Turn the heat down, half-cover the pan and cook for 10–12 minutes until the broccoli is just crisp-tender and the sauce has thickened to a creamy consistency.
-7. Meanwhile, cook the brown basmati rice covered in twice its volume of lightly salted water for about 25 minutes, then take it off the heat, leave it covered to rest for a few minutes and finally fluff the grains with a fork.
-8. Turn off the heat under the curry. Squeeze in the fresh lime juice and taste: adjust with a little more salt or a few drops of lime juice if needed.
+7. Meanwhile, cook the brown basmati rice covered in twice its volume of water for about 25 minutes, then take it off the heat, leave it covered to rest for a few minutes and finally fluff the grains with a fork.
+8. Turn off the heat under the curry. Squeeze in the fresh lime juice and taste: adjust with a few drops of lime juice if needed.
 9. Spoon the steaming basmati rice into deep plates, ladle the rich broccoli and chickpea curry alongside and scatter generously with freshly chopped coriander leaves. Serve hot.
 10. If you like it spicy, fry a finely chopped fresh chilli with the onion base.
 11. Do not overcook the broccoli: it is best when it keeps its fresh green colour and pleasant crunch.

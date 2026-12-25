@@ -108,16 +108,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Sandwich
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 412
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 59.8
     fiber_g: 9.1
     sugar_g: 6.7
-    sodium_mg: 821
+    sodium_mg: 669
     availableCarb_g: 50.7
   glycemic:
     gi: 55
@@ -140,7 +130,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -152,13 +142,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
+    nrf: 36.1
     nr: 47.2
-    lim: 12.7
+    lim: 11.1
     penalties:
       satFat: 2.7
       freeSugar: 1.3
-      sodium: 8.7
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "rye bread"
@@ -236,5 +226,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Slice the red onion thinly and put it in a bowl. Bring the cider vinegar and water to the boil in a small pan. As soon as it boils, pour it over the onion and leave it in the fridge for at least 30 minutes.
-2. Mash the avocado with a fork and season with salt and pepper. Finely chop the fresh coriander and mix it into the avocado. Slice the jalapeño thinly.
+2. Mash the avocado with a fork and season with pepper. Finely chop the fresh coriander and mix it into the avocado. Slice the jalapeño thinly.
 3. Spread the avocado cream on the rye bread slices. Pile on the drained tuna, the pickled onion lifted out of its brine (as much as you like) and the jalapeño slices. Finally, sprinkle everything with sesame seeds.

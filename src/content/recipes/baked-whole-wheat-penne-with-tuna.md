@@ -106,15 +106,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 445
@@ -125,7 +116,7 @@ nutrition:
     carbs_g: 72.7
     fiber_g: 10.7
     sugar_g: 8.4
-    sodium_mg: 218
+    sodium_mg: 167
     availableCarb_g: 61.7
   glycemic:
     gi: 48
@@ -149,13 +140,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.8
+    nrf: 51.3
     nr: 53.9
-    lim: 3.2
+    lim: 2.7
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 2.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -238,7 +229,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pan of salted water to the boil. Add the pasta and cook for 16–17 minutes over a medium heat, then drain.
+1. Bring a large pan of water to the boil. Add the pasta and cook for 16–17 minutes over a medium heat, then drain.
 2. Meanwhile, preheat the oven to 200–205 °C and get ready a large ovenproof frying pan. Wash the pepper, remove the core and dice it finely.
 3. Heat the rapeseed oil in the pan over a medium heat. Add the onion, pepper and garlic and fry together for 4–5 minutes. Add the tuna, peas and oregano and fry for another 3–4 minutes. Add the spring onions, pour in the oat milk, simmer for 2–3 minutes over a medium heat, then turn off the heat.
 4. Tip the cooked pasta into the tuna mixture and mix well. Put the pan into the preheated oven and bake for 20–25 minutes at 200–205 °C. Divide into portions and serve.

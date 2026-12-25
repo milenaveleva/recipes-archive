@@ -58,15 +58,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1.5 tsp salt
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 184
@@ -77,7 +68,7 @@ nutrition:
     carbs_g: 29.8
     fiber_g: 4.1
     sugar_g: 2
-    sodium_mg: 296
+    sodium_mg: 10
     availableCarb_g: 25.7
   glycemic:
     gi: 69
@@ -88,25 +79,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.4
-    nr: 31.3
-    lim: 9.9
+    nrf: 28.1
+    nr: 31.2
+    lim: 3.2
     penalties:
       satFat: 1.8
       freeSugar: 1.1
-      sodium: 7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -173,7 +164,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pour the lukewarm milk into the bowl of a food processor, crumble in the fresh yeast, then add the rest of the ingredients (flour, olive oil, honey and salt). Knead with the dough hook until smooth and elastic.
+1. Pour the lukewarm milk into the bowl of a food processor, crumble in the fresh yeast, then add the rest of the ingredients. Knead with the dough hook until smooth and elastic.
 2. Flour the work surface and turn the dough out onto it. Shape it into a ball, cover with a clean tea towel and leave to rise in a warm place for about 1 hour until doubled in size.
 3. Shape the risen dough into a log and divide it into 12 equal pieces. Shape each into a small ball and place them well apart on a baking tray lined with baking paper.
 4. With a sharp knife, cut a cross into the top of each roll. Cover again and leave to rise in a warm place for another 20–30 minutes.

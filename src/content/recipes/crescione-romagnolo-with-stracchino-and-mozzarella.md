@@ -45,16 +45,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp baking powder
     group: Dough
     quantity: 1
@@ -114,7 +104,7 @@ nutrition:
     carbs_g: 71.6
     fiber_g: 10.7
     sugar_g: 0.4
-    sodium_mg: 852
+    sodium_mg: 280
     availableCarb_g: 60.9
   glycemic:
     gi: 69
@@ -125,26 +115,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 10
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 2
-    band: poor
-    nrf: 20
+    score: 3
+    band: low
+    nrf: 24.6
     nr: 34.5
-    lim: 14.5
+    lim: 9.9
     penalties:
       satFat: 7.6
       freeSugar: 0
-      sodium: 6.9
+      sodium: 2.3
     coverage: 0.76
     energySources:
       - name: "whole-wheat flour"
@@ -216,7 +206,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, salt and baking powder. Make a well in the centre.
+1. In a large bowl, mix the flour and baking powder. Make a well in the centre.
 2. Pour the olive oil and the lukewarm water into the flour and knead for about 5–7 minutes into a smooth, elastic dough.
 3. Shape the dough into a ball, cover with a clean tea towel and leave to rest at room temperature for 20 minutes.
 4. Divide the rested dough into 4 equal pieces. On a floured surface, roll each into a round about 2–3 mm thick (about 20–22 cm across).

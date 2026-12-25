@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Ingredients and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 50 g rocket
     group: Fresh toppings
     quantity: 50
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 203.3
     fiber_g: 33.2
     sugar_g: 13
-    sodium_mg: 2346
+    sodium_mg: 1202
     availableCarb_g: 170.2
   glycemic:
     gi: 64
@@ -140,25 +130,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.7
+    nrf: 27.3
     nr: 40.8
-    lim: 16.1
+    lim: 13.5
     penalties:
       satFat: 10.7
       freeSugar: 0
-      sodium: 5.4
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -189,7 +179,7 @@ nutrition:
     vitC: 49
     vitB12: 49
     pantothenicAcid: 47
-    potassium: 42
+    potassium: 41
     choline: 19
   processing:
     minimallyProcessedPct: 60.2
@@ -220,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -236,10 +225,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, dried yeast and 1 teaspoon of salt. Gradually add about 320 ml lukewarm water and 2 tablespoons of extra virgin olive oil.
+1. In a large bowl, mix the flour and dried yeast. Gradually add about 320 ml lukewarm water and 2 tablespoons of extra virgin olive oil.
 2. Knead into an elastic, smooth dough (about 8–10 minutes by hand, 5 minutes by machine). Shape it into a ball, oil the surface lightly, then cover and leave it to rise in a warm place until doubled (about 60–90 minutes).
 3. Preheat the oven to its highest setting (240–250 °C), with a pizza stone if you have one. Divide the risen dough into two equal parts and stretch them by hand into two thin pizza bases with a rim.
-4. Spread the bases with the lightly salted canned chopped tomatoes, scatter over the torn or grated mozzarella and add the halved cherry tomatoes.
+4. Spread the bases with the canned chopped tomatoes, scatter over the torn or grated mozzarella and add the halved cherry tomatoes.
 5. Bake the pizzas in the hot oven for 10–12 minutes, until the edge of the dough is golden and crisp and the mozzarella has melted and is bubbling.
 6. Take the hot pizzas out of the oven. Put a whole, or slightly torn, creamy burrata in the middle of each pizza.
 7. Scatter over fresh rocket and basil leaves, drizzle with the remaining 1 tablespoon of extra virgin olive oil and serve straight away.

@@ -62,16 +62,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 398
@@ -82,7 +72,7 @@ nutrition:
     carbs_g: 43.4
     fiber_g: 8.4
     sugar_g: 2.8
-    sodium_mg: 320
+    sodium_mg: 282
     availableCarb_g: 35
   glycemic:
     gi: 60
@@ -105,13 +95,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37
+    nrf: 37.4
     nr: 44.9
-    lim: 8
+    lim: 7.5
     penalties:
       satFat: 3.5
       freeSugar: 1
-      sodium: 3.5
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
@@ -165,7 +155,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -179,6 +168,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Clean the mushrooms thoroughly (halve the larger ones if needed), then bread them in turn: first roll them in the flour, then in the lightly salted beaten egg, and finally in the breadcrumbs.
+1. Clean the mushrooms thoroughly (halve the larger ones if needed), then bread them in turn: first roll them in the flour, then in the beaten egg, and finally in the breadcrumbs.
 2. Heat plenty of oil in a high-sided frying pan over a medium heat. Fry the breaded mushrooms until golden brown on all sides. Lift them onto kitchen paper to drain off the excess fat.
 3. Serve with a homemade yogurt tartare sauce.

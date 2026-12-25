@@ -48,15 +48,6 @@ ingredients:
     fdcId: 169410
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp kosher salt
-    quantity: 0.5
-    unit: tsp
-    item: kosher salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 45 ml lemon juice
     quantity: 45
     unit: ml
@@ -102,7 +93,7 @@ nutrition:
     carbs_g: 18.8
     fiber_g: 4
     sugar_g: 2.9
-    sodium_mg: 156
+    sodium_mg: 13
     availableCarb_g: 14.8
   glycemic:
     gi: 36
@@ -114,25 +105,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -4
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.2
+    nrf: 28.9
     nr: 32.6
-    lim: 7.4
+    lim: 3.6
     penalties:
       satFat: 3.1
       freeSugar: 0.2
-      sodium: 4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -201,5 +192,5 @@ createdAt: "2026-11-29"
 
 1. Soak the chickpeas overnight, then boil them in fresh water until very soft (1–1½ hours). Drain, and for the smoothest hummus rub off the skins.
 2. Blend the warm chickpeas with the garlic to a thick, powdery paste.
-3. Add the ice cubes, tahini, salt and lemon juice and blend for about 4 minutes, until pale and very smooth. Add a splash of hot water if it is too thick.
+3. Add the ice cubes, tahini and lemon juice and blend for about 4 minutes, until pale and very smooth. Add a splash of hot water if it is too thick.
 4. Spread in a shallow bowl, drizzle with the olive oil and dust with sumac.

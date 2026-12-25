@@ -70,16 +70,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning and oil
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 22.2
     fiber_g: 7.1
     sugar_g: 11.9
-    sodium_mg: 737
+    sodium_mg: 165
     availableCarb_g: 14.9
   glycemic:
     gi: 27
@@ -140,26 +130,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 2
-    band: poor
-    nrf: 17.2
+    score: 3
+    band: low
+    nrf: 22.8
     nr: 39
-    lim: 21.9
+    lim: 16.2
     penalties:
       satFat: 13.9
       freeSugar: 0.7
-      sodium: 7.3
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "balls burrata"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C (180 °C fan). Wash the aubergines, cut off the stalks, then cut them lengthwise into slices or rounds about 1.5–2 cm thick. Brush both sides thinly with 2 tablespoons of olive oil and sprinkle with half of the salt and pepper.
+1. Preheat the oven to 200 °C (180 °C fan). Wash the aubergines, cut off the stalks, then cut them lengthwise into slices or rounds about 1.5–2 cm thick. Brush both sides thinly with 2 tablespoons of olive oil and sprinkle with half of the pepper.
 2. Wash and halve the cherry tomatoes. Peel the garlic cloves and slice them thinly. Roughly chop the pistachios on a board.
 3. Line the tray with baking paper and lay the seasoned aubergine slices on it in a single layer. Scatter the halved cherry tomatoes and garlic slices between and over them.
 4. Drizzle the top with the remaining 2 tablespoons of olive oil, then sprinkle with the dried oregano and the remaining pepper. Roast in the preheated oven for 25–30 minutes, until the aubergine is butter-soft and golden and the tomatoes are caramelised and slightly collapsed.

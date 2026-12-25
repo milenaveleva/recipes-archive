@@ -102,16 +102,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 515
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 70.9
     fiber_g: 11.8
     sugar_g: 7.3
-    sodium_mg: 188
+    sodium_mg: 150
     availableCarb_g: 59.1
   glycemic:
     gi: 61
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.9
+    nrf: 60.2
     nr: 63
-    lim: 3.1
+    lim: 2.8
     penalties:
       satFat: 1.5
       freeSugar: 0.1
-      sodium: 1.6
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -227,7 +217,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes and cut them into chips. Put them into hot salted water and simmer for 10 minutes. Drain and leave to dry. Salt them, drizzle with the oil, toss gently and spread on a lined baking tray so the chips do not overlap; this way they turn crisp.
-2. Trim the cod fillets, remove any pin bones with tweezers if needed, and cut into pieces. Salt them, then coat them in the spelt flour, then in the beaten, lightly salted egg, and finally in the corn breadcrumbs. Lay the breaded fish on a second lined tray.
+1. Peel the potatoes and cut them into chips. Put them into hot water and simmer for 10 minutes. Drain and leave to dry. Drizzle with the oil, toss gently and spread on a lined baking tray so the chips do not overlap; this way they turn crisp.
+2. Trim the cod fillets, remove any pin bones with tweezers if needed, and cut into pieces. Coat them in the spelt flour, then in the beaten egg, and finally in the corn breadcrumbs. Lay the breaded fish on a second lined tray.
 3. Put both trays in a fan oven and bake at 200 °C for 20 minutes. Halfway through, turn the fish and toss the chips so they cook evenly. Then take out the fish, raise the oven to 220 °C and finish the chips for another 10 minutes, tossing them once more.
-4. Meanwhile, cook the peas until tender and drain. Purée them with a stick blender, add the chopped basil, season with salt and the juice of half a lemon. Serve the fish with the chips and the fresh pea purée, garnished with lemon wedges.
+4. Meanwhile, cook the peas until tender and drain. Purée them with a stick blender, add the chopped basil, season with the juice of half a lemon. Serve the fish with the chips and the fresh pea purée, garnished with lemon wedges.

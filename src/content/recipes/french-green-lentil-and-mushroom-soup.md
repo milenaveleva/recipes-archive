@@ -99,16 +99,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 75.3
     fiber_g: 10.2
     sugar_g: 6.7
-    sodium_mg: 1531
+    sodium_mg: 959
     availableCarb_g: 65
   glycemic:
     gi: 48
@@ -160,7 +150,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -170,15 +160,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 4
-    band: low
-    nrf: 27.5
-    nr: 43.3
-    lim: 15.7
+    score: 5
+    band: moderate
+    nrf: 32.6
+    nr: 43.2
+    lim: 10.6
     penalties:
       satFat: 1.7
       freeSugar: 0.2
-      sodium: 13.8
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -204,7 +194,7 @@ nutrition:
     vitB6: 31
     phosphorus: 30
     iron: 24
-    potassium: 22
+    potassium: 21
     magnesium: 17
     vitE: 15
     choline: 15
@@ -263,7 +253,7 @@ createdAt: "2026-12-22"
 1. Clean the mushrooms; slice half of them thickly and cut the other half into wedges. Finely chop the shallots and garlic, and slice or dice the peeled carrots. Rinse the lentils in cold water and drain.
 2. In a heavy-based pot, heat half of the olive oil. Add the sliced mushrooms and fry over high heat for 5–6 minutes, until deep golden and caramelised. Take out 2–3 spoonfuls for serving.
 3. Add the rest of the olive oil to the mushrooms left in the pot, then stir in the shallots, garlic and diced carrot. Cook over medium heat for 3–4 minutes, until softened and fragrant.
-4. Add the rinsed lentils and the thyme sprigs, then pour in the warm vegetable broth. Season with salt and freshly ground black pepper.
+4. Add the rinsed lentils and the thyme sprigs, then pour in the warm vegetable broth. Season with freshly ground black pepper.
 5. Bring to the boil, then lower the heat, half-cover and simmer gently for 25–30 minutes, until the lentils and carrots are very tender and the soup is rich and hearty.
 6. Remove the woody thyme stems. Take out a ladleful of soup with the vegetables, blend it smooth with a stick blender and stir it back into the pot: this classic French technique gives the soup natural creaminess and body without any heavy cream.
 7. Slice the baguette diagonally and toast both sides until crisp in a dry or lightly oiled pan.

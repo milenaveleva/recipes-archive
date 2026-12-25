@@ -88,16 +88,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Spices and basics
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Spices and basics
     quantity: 0.5
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 45.9
     fiber_g: 14.7
     sugar_g: 25.3
-    sodium_mg: 1171
+    sodium_mg: 27
     availableCarb_g: 30.9
   glycemic:
     gi: 22
@@ -151,25 +141,25 @@ nutrition:
     measuredGiPct: 10
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.4
-    nr: 58.3
-    lim: 17.9
+    score: 7
+    band: high
+    nrf: 51.8
+    nr: 58.2
+    lim: 6.5
     penalties:
       satFat: 4.6
       freeSugar: 1.6
-      sodium: 11.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -184,7 +174,7 @@ nutrition:
     vitK: 141
     vitC: 63
     manganese: 56
-    copper: 51
+    copper: 50
     vitE: 40
     vitB6: 37
     potassium: 31
@@ -247,10 +237,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the aubergines and trim the stalks, then cut a deep slit lengthwise down the middle of each (without cutting all the way through). Sprinkle the insides with salt and leave for 15 minutes to release excess moisture, then pat dry with kitchen paper.
+1. Wash the aubergines and trim the stalks, then cut a deep slit lengthwise down the middle of each (without cutting all the way through). Leave for 15 minutes to release excess moisture, then pat dry with kitchen paper.
 2. Thinly slice the onions into half-moons and the garlic into thin slices, and finely dice the fresh tomatoes.
 3. Heat 30 ml of the extra virgin olive oil in a frying pan. Add the onions and the honey and caramelise slowly over low heat for 10–12 minutes, until sweet and golden.
-4. Add the garlic, diced tomatoes, dried oregano, salt and ground black pepper. Cook for another 6–8 minutes, until the tomatoes release their juice and turn into a thick, fragrant ragout. Finally, stir in the finely chopped fresh parsley.
+4. Add the garlic, diced tomatoes, dried oregano and ground black pepper. Cook for another 6–8 minutes, until the tomatoes release their juice and turn into a thick, fragrant ragout. Finally, stir in the finely chopped fresh parsley.
 5. Put the aubergines in a baking dish. Gently prise open the slits with a spoon and fill them generously with the fragrant caramelised onion and tomato filling.
 6. Drizzle the tops with the remaining 30 ml of olive oil, pour about 50 ml of water into the bottom of the dish and cover with foil. Bake in an oven preheated to 180 °C for 40 minutes, then remove the foil and bake for another 15 minutes, until the aubergine is meltingly soft and creamy.
 7. Sprinkle with fresh lemon juice before serving. Delicious hot, lukewarm or cold, with crusty bread.

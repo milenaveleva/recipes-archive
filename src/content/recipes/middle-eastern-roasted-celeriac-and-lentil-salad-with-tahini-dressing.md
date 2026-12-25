@@ -74,15 +74,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ¾ tsp ground black pepper
     quantity: 0.75
     unit: tsp
@@ -135,7 +126,7 @@ nutrition:
     carbs_g: 50.8
     fiber_g: 10.7
     sugar_g: 6.9
-    sodium_mg: 1336
+    sodium_mg: 859
     availableCarb_g: 36.8
   glycemic:
     gi: 30
@@ -146,8 +137,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 57
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -157,15 +148,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 4
-    band: low
-    nrf: 28.9
+    score: 5
+    band: moderate
+    nrf: 32.7
     nr: 47.2
-    lim: 18.3
+    lim: 14.5
     penalties:
       satFat: 7.5
       freeSugar: 0.1
-      sodium: 10.7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "lentils"
@@ -191,7 +182,7 @@ nutrition:
     iron: 33
     vitC: 27
     vitB12: 26
-    calcium: 26
+    calcium: 25
     magnesium: 25
     niacin: 23
     potassium: 21
@@ -250,9 +241,9 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Preheat the oven to 200 °C (400 °F; 180 °C fan). Peel the celeriac and cut it into even cubes of about 1.5 cm.
-2. Toss the celeriac cubes with 2 tablespoons of olive oil, the ground cumin, half a teaspoon of salt and freshly ground black pepper. Spread on a baking tray lined with baking paper and roast for 25–30 minutes until golden with a caramelised crust and tender.
+2. Toss the celeriac cubes with 2 tablespoons of olive oil, the ground cumin and freshly ground black pepper. Spread on a baking tray lined with baking paper and roast for 25–30 minutes until golden with a caramelised crust and tender.
 3. While the celeriac roasts, rinse the lentils and simmer them in plenty of water for 20–25 minutes until tender, then drain thoroughly. Meanwhile, toast the sliced almonds in a dry pan over medium heat for 2–3 minutes until fragrant and golden, then set aside to cool.
-4. Make the creamy tahini dressing: in a small bowl, mix the tahini, the squeezed lemon juice, the crushed garlic, the remaining olive oil, a pinch of salt and 2–3 tablespoons of cold water until you have a silky, easily pourable cream.
+4. Make the creamy tahini dressing: in a small bowl, mix the tahini, the squeezed lemon juice, the crushed garlic, the remaining olive oil and 2–3 tablespoons of cold water until you have a silky, easily pourable cream.
 5. In a large salad bowl, combine the cooked lentils, the still-warm roasted celeriac and the finely chopped fresh parsley.
 6. Drizzle the salad with the creamy tahini dressing, crumble the creamy feta on top, and finish with the ruby-red pomegranate seeds and the crunchy toasted sliced almonds. Serve immediately, warm or at room temperature.
 7. Tahini mixed with water may thicken at first, but with continuous stirring it quickly becomes a beautifully smooth, silky dressing. If it seems thick, add another teaspoon of cold water!

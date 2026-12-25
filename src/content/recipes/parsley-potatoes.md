@@ -46,16 +46,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 253
@@ -66,7 +56,7 @@ nutrition:
     carbs_g: 43.8
     fiber_g: 5.3
     sugar_g: 2.1
-    sodium_mg: 53
+    sodium_mg: 15
     availableCarb_g: 38.5
   glycemic:
     gi: 78
@@ -89,13 +79,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.5
+    nrf: 48.2
     nr: 50.4
-    lim: 2.9
+    lim: 2.2
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 0.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -145,7 +135,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -159,8 +148,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes, cut them into even cubes and boil them in salted water for 15–20 minutes until tender. Drain.
+1. Peel the potatoes, cut them into even cubes and boil them in water for 15–20 minutes until tender. Drain.
 2. Gently warm the olive oil in a small pan over low heat, then pour it over the cooked potatoes.
-3. Add the finely chopped fresh parsley, season with salt to taste, then toss carefully so the oil and parsley coat every piece of potato.
+3. Add the finely chopped fresh parsley, then toss carefully so the oil and parsley coat every piece of potato.
 4. Use a waxy, 'B' type potato that holds its shape after cooking but stays pleasantly soft.
 5. Add the parsley only at the very end so it keeps its fresh colour and intense aroma.

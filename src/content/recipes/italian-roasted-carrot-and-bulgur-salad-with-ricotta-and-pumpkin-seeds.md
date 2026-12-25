@@ -98,16 +98,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 102.6
     fiber_g: 14.6
     sugar_g: 20.7
-    sodium_mg: 1444
+    sodium_mg: 300
     availableCarb_g: 88
   glycemic:
     gi: 50
@@ -139,26 +129,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 25
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 6
     band: moderate
-    nrf: 40.8
+    nrf: 45.8
     nr: 56.3
-    lim: 15.5
+    lim: 10.4
     penalties:
       satFat: 7.3
       freeSugar: 1.8
-      sodium: 6.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -238,10 +228,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel the carrots and cut them diagonally into finger-thick batons. Toss them on a baking tray with 2 tbsp olive oil, the picked thyme leaves and a little salt and pepper. Roast for 20–25 minutes, until the carrots are tender and lightly caramelised.
+1. Preheat the oven to 200 °C. Peel the carrots and cut them diagonally into finger-thick batons. Toss them on a baking tray with 2 tbsp olive oil, the picked thyme leaves and a little pepper. Roast for 20–25 minutes, until the carrots are tender and lightly caramelised.
 2. Toast the pumpkin seeds in a dry pan over medium heat for 2–3 minutes until golden, then take them off the heat and let them cool.
-3. Cook the bulgur in twice its volume of boiling, lightly salted water, covered, over low heat for 10–12 minutes, until it has absorbed the water. Turn off the heat, leave it covered for another 5 minutes, then fluff it up with a fork.
-4. In a small bowl, whisk the remaining olive oil with the honey, the lemon juice and grated zest, and the rest of the salt and pepper into a silky dressing.
+3. Cook the bulgur in twice its volume of boiling water, covered, over low heat for 10–12 minutes, until it has absorbed the water. Turn off the heat, leave it covered for another 5 minutes, then fluff it up with a fork.
+4. In a small bowl, whisk the remaining olive oil with the honey, the lemon juice and grated zest, and the pepper into a silky dressing.
 5. In a large bowl, toss the warm bulgur, the roasted carrots and the fresh rocket with the lemon and honey dressing.
 6. Serve the salad in deep plates, spoon plenty of fresh ricotta on top and scatter with the toasted pumpkin seeds.
 7. Season the carrots with a pinch of ground cumin or chilli flakes before roasting for a spicier kick.

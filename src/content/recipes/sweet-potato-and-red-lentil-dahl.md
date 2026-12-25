@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Aromatics and spices
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 200 ml water
     group: Aromatics and spices
     quantity: 200
@@ -181,7 +171,7 @@ nutrition:
     carbs_g: 134.8
     fiber_g: 14.8
     sugar_g: 12.8
-    sodium_mg: 809
+    sodium_mg: 237
     availableCarb_g: 119.9
   glycemic:
     gi: 51
@@ -192,8 +182,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -205,13 +195,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
+    nrf: 36.4
     nr: 43.7
-    lim: 10.4
+    lim: 7.2
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 4.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -295,11 +285,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the brown basmati rice well in cold water, then cook it covered in twice its volume of lightly salted water over low heat until tender, about 30–35 minutes. Turn off the heat and leave it covered to steam.
+1. Rinse the brown basmati rice well in cold water, then cook it covered in twice its volume of water over low heat until tender, about 30–35 minutes. Turn off the heat and leave it covered to steam.
 2. Peel the onion, garlic and ginger. Chop the onion finely and grate the garlic and ginger finely. Peel the sweet potato and cut it into small, even cubes of about 1.5 cm. Rinse the red lentils in a fine sieve under cold water.
 3. Heat the olive oil in a deep pan over medium heat. Add the chopped onion and cook for 3–4 minutes until translucent. Stir in the grated garlic and ginger and cook for 1 more minute to release their aromas.
 4. Add the dry spices: the garam masala, turmeric and cumin. Fry for 30 seconds, stirring constantly, taking care that the spices do not burn.
-5. Add the cubed sweet potato, the rinsed lentils, the chopped tomatoes, half of the coconut milk (200 ml) and about 200 ml water. Season with the salt and stir well.
+5. Add the cubed sweet potato, the rinsed lentils, the chopped tomatoes, half of the coconut milk (200 ml) and about 200 ml water. Stir well.
 6. Bring to the boil, then simmer half-covered over low heat for about 20 minutes, until the sweet potato is soft and the lentils have broken down until silky. Pour in the remaining coconut milk (200 ml) and simmer for 2–3 more minutes to get a thick, creamy sauce.
 7. Take the pan off the heat and squeeze in the juice of half the lime to balance the flavours. Serve the dahl in deep bowls with the warm rice, scatter generously with chopped fresh coriander and serve with lime wedges.
 8. Red lentils need no soaking: they cook quickly and their natural starch makes the sauce wonderfully creamy.

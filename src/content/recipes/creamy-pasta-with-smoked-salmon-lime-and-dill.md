@@ -239,7 +239,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the pasta in plenty of boiling salted water following the packet timing, then drain.
+1. Cook the pasta in plenty of boiling water following the packet timing, then drain.
 2. Warm the garlic-infused oil in a large frying pan over a medium-high heat and fry the mushrooms for 1–2 minutes until softened.
 3. Add the lime zest and juice, salmon, spinach and stock and stir until the spinach collapses and the liquid has reduced a little.
 4. Whisk the cornflour into the oat milk until smooth, then pour it slowly into the pan, stirring all the time.

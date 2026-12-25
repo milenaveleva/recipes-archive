@@ -114,15 +114,6 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -142,7 +133,7 @@ nutrition:
     carbs_g: 100
     fiber_g: 16.5
     sugar_g: 6.6
-    sodium_mg: 341
+    sodium_mg: 303
     availableCarb_g: 83.4
   glycemic:
     gi: 67
@@ -159,19 +150,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.2
+    nrf: 30.4
     nr: 37.5
-    lim: 7.3
+    lim: 7.1
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -252,11 +243,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the homemade filo, mix the flour with a pinch of salt and the 4 tablespoons of olive oil. Add the water and knead for at least 15 minutes (ideally in a stand mixer) until completely smooth and elastic.
+1. For the homemade filo, mix the flour with the 4 tablespoons of olive oil. Add the water and knead for at least 15 minutes (ideally in a stand mixer) until completely smooth and elastic.
 2. Shape the dough into a ball, brush it thinly with oil, cover and leave to rest at room temperature for about 30 minutes.
 3. Divide the rested dough into 4 equal pieces. Roll each out paper-thin on a floured surface.
 4. Preheat the oven to 180 °C. Line a tin with baking paper. Lay 2–3 sheets of pastry crosswise so they cover the tin, brushing each layer well with olive oil. Repeat until all the pastry is used.
-5. Whisk the cream, oat milk, eggs and grated Gruyère in a bowl. Season with salt and pepper. Pour the mixture into the pastry-lined tin.
+5. Whisk the cream, oat milk, eggs and grated Gruyère in a bowl. Season with pepper. Pour the mixture into the pastry-lined tin.
 6. Arrange the peeled white asparagus spears and halved cherry tomatoes on top. Fold back the overhanging pastry edges and brush with olive oil.
 7. Bake for 45–50 minutes until the pastry is golden and crisp and the filling has set. Leave to rest for 10 minutes before serving.
 8. Always snap or cut off the woody bottom of white asparagus and peel the spears thoroughly from the tip downwards.

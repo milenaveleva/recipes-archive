@@ -38,16 +38,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt, 1 pinch
-    group: Millet base
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 2 pears
     group: Roasted pears and toppings
     quantity: 2
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 99.2
     fiber_g: 11.4
     sugar_g: 29
-    sodium_mg: 349
+    sodium_mg: 273
     availableCarb_g: 84.2
   glycemic:
     gi: 66
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.5
+    nrf: 20.9
     nr: 31.1
-    lim: 10.6
+    lim: 10.2
     penalties:
       satFat: 7.5
       freeSugar: 1.4
-      sodium: 1.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "millet"
@@ -177,7 +167,7 @@ nutrition:
     manganese: 87
     vitE: 58
     vitK: 55
-    magnesium: 41
+    magnesium: 40
     riboflavin: 33
     phosphorus: 33
     niacin: 32
@@ -238,10 +228,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Preheat the oven to 200 °C (180 °C with fan). Rinse the millet thoroughly with hot water in a fine sieve to remove any bitter taste. Put the millet in a medium saucepan with 500 ml of lightly salted water. After it comes to the boil, turn the heat to the lowest setting, cover and cook for 15–18 minutes, until the millet has absorbed all the liquid and is tender. Turn off the heat, leave covered to steam for another 5 minutes, then fluff with a fork.
-2. Wash the pears, cut them into wedges and remove the cores. Place on a baking tray lined with baking paper, toss with 1 tablespoon of extra virgin olive oil and a pinch of salt, and bake in the preheated oven for 18–20 minutes until nicely golden and caramelised.
+1. Preheat the oven to 200 °C (180 °C with fan). Rinse the millet thoroughly with hot water in a fine sieve to remove any bitter taste. Put the millet in a medium saucepan with 500 ml of water. After it comes to the boil, turn the heat to the lowest setting, cover and cook for 15–18 minutes, until the millet has absorbed all the liquid and is tender. Turn off the heat, leave covered to steam for another 5 minutes, then fluff with a fork.
+2. Wash the pears, cut them into wedges and remove the cores. Place on a baking tray lined with baking paper, toss with 1 tablespoon of extra virgin olive oil, and bake in the preheated oven for 18–20 minutes until nicely golden and caramelised.
 3. Meanwhile, toast the almonds in a dry pan over medium heat for 2–3 minutes until fragrant and crunchy, then set aside to cool.
-4. Make the dressing: in a small bowl, whisk the remaining extra virgin olive oil with the Modena balsamic vinegar, honey, a pinch of salt and freshly ground black pepper until you get a silky emulsion.
+4. Make the dressing: in a small bowl, whisk the remaining extra virgin olive oil with the Modena balsamic vinegar, honey and a pinch of freshly ground black pepper until you get a silky emulsion.
 5. **Assembly:** In a large salad bowl, mix the still-warm millet with the fresh arugula and two thirds of the dressing. Pile onto plates, top with the warm roasted pear wedges, crumble over the creamy goat cheese, sprinkle with the toasted almonds and finally drizzle with the remaining balsamic dressing. Serve immediately while lukewarm.
 6. You can also throw 1–2 sprigs of fresh thyme or rosemary onto the tray with the pears for more intense Tuscan herbiness.
 7. Excellent as a lukewarm autumn dinner or as a cold office lunch the next day; the millet beautifully absorbs the flavours of the honey-balsamic dressing.

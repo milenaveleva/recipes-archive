@@ -98,16 +98,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning and dressing
     quantity: 1
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 79.5
     fiber_g: 10.1
     sugar_g: 10.7
-    sodium_mg: 709
+    sodium_mg: 137
     availableCarb_g: 69.4
   glycemic:
     gi: 54
@@ -140,25 +130,25 @@ nutrition:
     measuredGiPct: 16
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.5
+    nrf: 41.6
     nr: 49.4
-    lim: 12
+    lim: 7.9
     penalties:
       satFat: 5.3
       freeSugar: 1.5
-      sodium: 5.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -238,10 +228,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper. Peel the carrots and cut them diagonally into thick slices of 1.5–2 cm or into bite-sized batons.
-2. Toss the carrots with 2 tablespoons olive oil, the honey, the crumbled thyme and half of the salt and pepper. Spread them out in one layer on the tray and roast for 20–25 minutes, until nicely browned and caramelised but still pleasantly firm in the middle.
-3. While the carrots roast, put the bulgur in a saucepan and pour over twice its volume of lightly salted hot water (about 500 ml). Bring to the boil, then turn the heat down and simmer covered for 10–12 minutes. Turn off the heat, leave covered for another 10 minutes to swell, then fluff up with a fork.
+2. Toss the carrots with 2 tablespoons olive oil, the honey, the crumbled thyme and half of the pepper. Spread them out in one layer on the tray and roast for 20–25 minutes, until nicely browned and caramelised but still pleasantly firm in the middle.
+3. While the carrots roast, put the bulgur in a saucepan and pour over twice its volume of hot water (about 500 ml). Bring to the boil, then turn the heat down and simmer covered for 10–12 minutes. Turn off the heat, leave covered for another 10 minutes to swell, then fluff up with a fork.
 4. Toast the pumpkin seeds in a dry frying pan over medium heat for 2–3 minutes, tossing, until golden and fragrant, then tip onto a small plate to cool.
-5. In a small bowl, whisk the remaining 2 tablespoons olive oil with the juice and grated zest of the lemon and the remaining salt and pepper.
+5. In a small bowl, whisk the remaining 2 tablespoons olive oil with the juice and grated zest of the lemon and the pepper.
 6. In a large salad bowl, toss the warm bulgur with the honey-roasted carrots, the fresh rocket and the lemon dressing.
 7. To serve, spoon the soft ricotta on top and sprinkle with the toasted pumpkin seeds. It is best served warm.
 8. Try adding parsnip or sweet potato alongside the carrots; they caramelise beautifully in the oven too.

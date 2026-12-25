@@ -79,16 +79,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning and fat
     quantity: 1
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 54.2
     fiber_g: 9.7
     sugar_g: 11.9
-    sodium_mg: 705
+    sodium_mg: 133
     availableCarb_g: 44.5
   glycemic:
     gi: 70
@@ -129,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 7
     band: high
-    nrf: 59.4
-    nr: 70.7
-    lim: 11.2
+    nrf: 66.6
+    nr: 70.6
+    lim: 4
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 8.9
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -232,7 +222,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C (top and bottom heat). Peel and wash the potatoes and cut them into even wedges.
 2. Peel the beetroot and carrots and cut them into batons or rounds about the size of the potatoes. Cut the red onions into thick wedges and flatten or halve the garlic cloves. Finely chop the rosemary leaves.
 3. Put all the vegetables (potatoes, beetroot, carrots, red onion and garlic) in a large roasting tin.
-4. Drizzle with the olive oil, sprinkle with the chopped rosemary, salt and freshly ground black pepper, and toss well by hand so every piece is coated.
+4. Drizzle with the olive oil, sprinkle with the chopped rosemary and freshly ground black pepper, and toss well by hand so every piece is coated.
 5. Spread the vegetables in a single layer and roast at 200 °C for 35–40 minutes, turning once halfway, until golden outside and very tender inside.
 6. Serve hot as a light autumn main or a side dish, with cold, creamy plant-based sour cream for dipping.
 7. Cut the beetroot and potatoes to a similar size so they cook evenly in the same time.

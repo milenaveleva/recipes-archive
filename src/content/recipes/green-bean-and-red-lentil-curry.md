@@ -130,16 +130,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and base
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 10 g coriander leaves, fresh
     group: To garnish and serve
     quantity: 10
@@ -171,7 +161,7 @@ nutrition:
     carbs_g: 109.1
     fiber_g: 12.7
     sugar_g: 10.1
-    sodium_mg: 776
+    sodium_mg: 204
     availableCarb_g: 96.3
   glycemic:
     gi: 53
@@ -182,26 +172,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 27.9
-    nr: 39.9
-    lim: 11.9
+    nrf: 31.6
+    nr: 39.8
+    lim: 8.3
     penalties:
       satFat: 6.9
       freeSugar: 0
-      sodium: 5
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -285,9 +275,9 @@ createdAt: "2026-12-22"
 1. Finely chop the onion and garlic and grate the ginger. Trim both ends of the green beans and cut them into 3–4 cm pieces. Rinse the red lentils well in cold water and drain.
 2. Heat the olive oil in a deep frying pan or saucepan, add the onion and cook over medium heat for 3–4 minutes until translucent. Add the grated ginger and chopped garlic and cook for 1 more minute until fragrant.
 3. Add the garam masala, turmeric and cumin and toast over low heat for 30 seconds, stirring constantly, to release their aroma.
-4. Pour in the chopped tomatoes and coconut milk, then stir in the rinsed lentils and the salt. Bring to the boil, then cover and simmer gently over low heat for 10 minutes.
+4. Pour in the chopped tomatoes and coconut milk, then stir in the rinsed lentils. Bring to the boil, then cover and simmer gently over low heat for 10 minutes.
 5. Add the green beans and simmer, covered, for another 10–12 minutes until the lentils are soft and thickened and the beans are tender but still have a bite. If it gets too thick, loosen with a little water.
-6. Meanwhile, cook the brown basmati rice in twice its volume of lightly salted water until tender, then fluff with a fork.
-7. Season the curry with freshly squeezed lime juice, taste and add more salt if needed. Serve with the warm rice, scattered generously with chopped coriander.
+6. Meanwhile, cook the brown basmati rice in twice its volume of water until tender, then fluff with a fork.
+7. Season the curry with freshly squeezed lime juice. Serve with the warm rice, scattered generously with chopped coriander.
 8. For extra heat, fry a finely chopped fresh chilli with the onion.
 9. Frozen green beans work too: add them straight from frozen to the hot curry for the last 8–10 minutes.

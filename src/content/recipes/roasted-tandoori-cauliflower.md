@@ -128,16 +128,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    group: Cauliflower
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 3 tbsp extra virgin olive oil
     group: Cauliflower
     quantity: 3
@@ -218,14 +208,6 @@ ingredients:
     fdcId: 173475
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Yogurt dip
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 10 g coriander, fresh, chopped
     group: To serve
     quantity: 10
@@ -264,7 +246,7 @@ nutrition:
     carbs_g: 29.1
     fiber_g: 10.4
     sugar_g: 10.3
-    sodium_mg: 852
+    sodium_mg: 89
     availableCarb_g: 14.5
   glycemic:
     gi: 28
@@ -276,25 +258,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 8
-    band: high
-    nrf: 78.3
-    nr: 93.1
-    lim: 14.8
+    score: 9
+    band: excellent
+    nrf: 86.9
+    nr: 93
+    lim: 6.2
     penalties:
       satFat: 4.8
       freeSugar: 0.3
-      sodium: 9.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -308,7 +290,7 @@ nutrition:
   micronutrients:
     vitC: 167
     vitK: 73
-    manganese: 55
+    manganese: 54
     folate: 48
     pantothenicAcid: 42
     copper: 42
@@ -377,8 +359,8 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Mix the garlic, ginger, soy yogurt, lemon juice, all the spices, salt and olive oil for the marinade in a large bowl, crumbling the fenugreek leaves between your fingers.
+1. Mix the garlic, ginger, soy yogurt, lemon juice, all the spices and olive oil for the marinade in a large bowl, crumbling the fenugreek leaves between your fingers.
 2. Add the cauliflower florets and toss until every piece is coated. Leave for 15 minutes, or up to a few hours in the fridge.
 3. Heat the oven to 200°C. Spread the cauliflower on a lined baking tray in one layer and roast for 25–30 minutes, turning once, until golden and tender.
-4. Meanwhile stir all the dip ingredients together and season with salt.
+4. Meanwhile stir all the dip ingredients together.
 5. Pile the cauliflower on a plate, scatter with coriander, chilli flakes and pomegranate, and serve with the dip.

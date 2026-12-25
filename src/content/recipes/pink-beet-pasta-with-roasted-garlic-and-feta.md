@@ -68,15 +68,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -96,7 +87,7 @@ nutrition:
     carbs_g: 76.6
     fiber_g: 12
     sugar_g: 11.1
-    sodium_mg: 1380
+    sodium_mg: 1303
     availableCarb_g: 64.6
   glycemic:
     gi: 53
@@ -108,7 +99,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -120,13 +111,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.7
+    nrf: 19.2
     nr: 36
-    lim: 17.3
+    lim: 16.8
     penalties:
       satFat: 8.2
       freeSugar: 0
-      sodium: 9.1
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -209,7 +200,7 @@ createdAt: "2026-11-22"
 ## Method
 
 1. Preheat the oven to 185 °C. Peel the raw beetroot and cut it into smaller pieces. Place it on aluminium foil, drizzle with one tablespoon of oil, toss together and wrap tightly. Cut the top off the garlic bulb so the cloves are exposed, drizzle with one tablespoon of oil and wrap in foil as well.
-2. Place both packets on a baking tray and bake in the preheated oven for about 50–60 minutes, until the beetroot is completely soft. Let the roasted beetroot and garlic cool slightly, and meanwhile put salted water on to boil for the pasta.
-3. When the water boils, add the pasta and cook according to the packet instructions. Put the soft roasted beetroot into a blender with the feta, the parsley, a ladleful of pasta cooking water and the roasted garlic cloves (squeeze them out of their skins). Season with salt and pepper and blend into a smooth, pink sauce. If it is too thick, add a little more cooking water.
+2. Place both packets on a baking tray and bake in the preheated oven for about 50–60 minutes, until the beetroot is completely soft. Let the roasted beetroot and garlic cool slightly, and meanwhile put water on to boil for the pasta.
+3. When the water boils, add the pasta and cook according to the packet instructions. Put the soft roasted beetroot into a blender with the feta, the parsley, a ladleful of pasta cooking water and the roasted garlic cloves (squeeze them out of their skins). Season with pepper and blend into a smooth, pink sauce. If it is too thick, add a little more cooking water.
 4. Mix the finished sauce with the cooked pasta and serve. Sprinkle the top with crumbled feta and chopped parsley. Enjoy!
 5. Use bow-tie (farfalle) pasta for an even more stylish look!

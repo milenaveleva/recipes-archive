@@ -117,16 +117,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 95
     fiber_g: 11.4
     sugar_g: 14.2
-    sodium_mg: 1332
+    sodium_mg: 760
     availableCarb_g: 83.6
   glycemic:
     gi: 48
@@ -158,8 +148,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -169,15 +159,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 4
-    band: low
-    nrf: 28.6
+    score: 5
+    band: moderate
+    nrf: 32.2
     nr: 43.5
-    lim: 14.8
+    lim: 11.3
     penalties:
       satFat: 5.7
       freeSugar: 0.9
-      sodium: 8.3
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -261,10 +251,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C and line a baking tray with baking paper. Peel the sweet potatoes and cut them into roughly 1.5 cm cubes. Cut the red onion into thin wedges. Put them on the tray and toss with about 2 tbsp of the olive oil, the dried oregano, salt and freshly ground black pepper. Roast for 22–25 minutes, until the sweet potato is tender and its edges are caramelised golden.
+1. Preheat the oven to 200 °C and line a baking tray with baking paper. Peel the sweet potatoes and cut them into roughly 1.5 cm cubes. Cut the red onion into thin wedges. Put them on the tray and toss with about 2 tbsp of the olive oil, the dried oregano and freshly ground black pepper. Roast for 22–25 minutes, until the sweet potato is tender and its edges are caramelised golden.
 2. While the vegetables roast, toast the pine nuts in a dry pan over low to medium heat for 2–3 minutes until light golden, shaking the pan constantly so they don't burn. Take off the heat and tip onto a small plate to cool.
-3. Bring plenty of salted water to the boil in a large pan. Add the orzo and cook al dente according to the packet (about 8–9 minutes). Drain well, rinse with lukewarm water and toss with about 2 tsp olive oil so the grains stay loose and silky.
-4. Make the balsamic dressing: in a small glass bowl, whisk the remaining olive oil (about 1 tbsp) with the balsamic vinegar, the honey and the crushed garlic until smooth, and season with a pinch of salt and black pepper.
+3. Bring water to the boil in a large pan. Add the orzo and cook al dente according to the packet (about 8–9 minutes). Drain well, rinse with lukewarm water and toss with about 2 tsp olive oil so the grains stay loose and silky.
+4. Make the balsamic dressing: in a small glass bowl, whisk the remaining olive oil (about 1 tbsp) with the balsamic vinegar, the honey and the crushed garlic until smooth, and season with a pinch of black pepper.
 5. In a large salad bowl, combine the still-warm orzo with the baby spinach, the roasted spiced sweet potato and the caramelised red onion. Pour over the dressing and toss gently so the spinach wilts slightly in the warm pasta.
 6. Before serving, crumble the salty feta over the top and scatter with the toasted pine nuts. Eat warm or at room temperature as a hearty main-course salad.
 7. Feta pairs beautifully with the sweetness of the sweet potato, but creamy goat's cheese or ricotta work too.

@@ -64,16 +64,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 250 g mozzarella
     group: Filling and seasoning
     quantity: 250
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 98.4
     fiber_g: 14.9
     sugar_g: 3.5
-    sodium_mg: 1150
+    sodium_mg: 577
     availableCarb_g: 83.5
   glycemic:
     gi: 65
@@ -152,26 +142,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 9
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.6
-    nr: 40
-    lim: 15.3
+    nrf: 27.6
+    nr: 39.9
+    lim: 12.4
     penalties:
       satFat: 9.2
       freeSugar: 0.2
-      sodium: 5.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -231,7 +221,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -248,9 +237,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Mix the lukewarm water with the honey and yeast and leave for 5 minutes until gently frothy.
-2. In a large bowl, mix the flour and salt. Add the activated yeast and the olive oil, then knead for 8–10 minutes into a smooth, elastic dough.
+2. In a large bowl, mix the flour. Add the activated yeast and the olive oil, then knead for 8–10 minutes into a smooth, elastic dough.
 3. Shape into a ball, place in an oiled bowl, cover with a tea towel and leave in a warm place for about 50–60 minutes until doubled in size.
-4. In a bowl, mix the ricotta with the grated parmesan, dried oregano and finely chopped basil. Drain the chopped tomatoes slightly and stir smooth with a pinch of salt.
+4. In a bowl, mix the ricotta with the grated parmesan, dried oregano and finely chopped basil. Drain the chopped tomatoes slightly and stir smooth.
 5. Divide the risen dough into 4 equal pieces and roll each into a round about 20–22 cm across on a floured surface.
 6. Spoon some of the seasoned tomato sauce over one half of each round, add some of the ricotta mixture, then scatter generously with torn or grated mozzarella.
 7. Fold the other half of the dough over into a half-moon and carefully crimp the edges or press them together with a fork so the cheese filling does not leak during baking.

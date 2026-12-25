@@ -72,15 +72,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 383
@@ -91,7 +82,7 @@ nutrition:
     carbs_g: 56.9
     fiber_g: 13.1
     sugar_g: 4.2
-    sodium_mg: 668
+    sodium_mg: 515
     availableCarb_g: 43.7
   glycemic:
     gi: 46
@@ -103,7 +94,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -115,13 +106,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.1
+    nrf: 54.8
     nr: 61.8
-    lim: 8.8
+    lim: 7
     penalties:
       satFat: 1.2
       freeSugar: 0
-      sodium: 7.6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "red lentil pasta"
@@ -193,7 +184,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Drizzle the kale pieces with the teaspoon of oil, season with salt and roast at 180 °C for about 7 minutes, until crisp.
-2. Meanwhile, cook the pasta in lightly salted water. Make the dressing: in a small bowl, mix the Greek yogurt and the mustard. Season with salt and pepper to taste.
+1. Drizzle the kale pieces with the teaspoon of oil and roast at 180 °C for about 7 minutes, until crisp.
+2. Meanwhile, cook the pasta in water. Make the dressing: in a small bowl, mix the Greek yogurt and the mustard. Season with pepper to taste.
 3. Cut the radishes into small pieces, then toss everything together in a bowl.
 4. Instead of curly kale you can use spinach or chard, whichever you have to hand.

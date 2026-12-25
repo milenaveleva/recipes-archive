@@ -125,14 +125,6 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Dressing
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 190 g romaine lettuce, chopped
     group: Salad
     quantity: 190
@@ -163,7 +155,7 @@ nutrition:
     carbs_g: 85
     fiber_g: 9.1
     sugar_g: 10.4
-    sodium_mg: 254
+    sodium_mg: 63
     availableCarb_g: 75.9
   glycemic:
     gi: 56
@@ -180,20 +172,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 7
     band: high
-    nrf: 59.2
-    nr: 64
-    lim: 4.8
+    nrf: 61
+    nr: 63.9
+    lim: 2.9
     penalties:
       satFat: 2.1
       freeSugar: 0.2
-      sodium: 2.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "cassava flour"

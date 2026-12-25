@@ -69,16 +69,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -107,7 +97,7 @@ nutrition:
     carbs_g: 44.7
     fiber_g: 7
     sugar_g: 7
-    sodium_mg: 1209
+    sodium_mg: 1132
     availableCarb_g: 37.7
   glycemic:
     gi: 46
@@ -129,15 +119,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
+    score: 5
+    band: moderate
+    nrf: 32.2
     nr: 54.9
-    lim: 23.1
+    lim: 22.7
     penalties:
       satFat: 15.7
       freeSugar: 0.8
-      sodium: 6.6
+      sodium: 6.2
     coverage: 0.83
     energySources:
       - name: "smoked parenica cheese"
@@ -217,7 +207,6 @@ createdAt: "2026-12-22"
 2. Toast the sourdough slices in a dry pan or a toaster until crisp.
 3. In a non-stick pan, heat half of the olive oil over medium heat. Add the pepper rings and the white parts of the spring onions and sauté for 2–3 minutes, until slightly softened and fragrant. Transfer to a small bowl.
 4. Add the remaining olive oil to the pan. Lay in the parenica slices and fry over high heat for 1–2 minutes on each side, until a golden, crisp crust forms underneath while the inside stays creamy. Transfer the cheese to a plate.
-5. Crack the 4 eggs into the hot pan and fry over medium heat until the whites have set but the yolks are still runny (about 3 minutes). Season with a little salt and freshly ground black pepper.
+5. Crack the 4 eggs into the hot pan and fry over medium heat until the whites have set but the yolks are still runny (about 3 minutes). Season with a little freshly ground black pepper.
 6. Arrange the fried parenica on plates with the eggs alongside. Pile the sautéed pepper rings on top, sprinkle with sweet paprika and the reserved spring onion greens. Serve immediately with the hot, crisp sourdough for dipping.
 7. Always fry parenica quickly in a very hot pan so it browns on the outside before it melts into the pan.
-8. Smoked cheese is naturally salty, so season the eggs very lightly.

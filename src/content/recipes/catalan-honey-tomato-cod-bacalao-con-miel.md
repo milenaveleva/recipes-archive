@@ -85,15 +85,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -123,7 +114,7 @@ nutrition:
     carbs_g: 24.7
     fiber_g: 3.6
     sugar_g: 14.5
-    sodium_mg: 941
+    sodium_mg: 359
     availableCarb_g: 21.2
   glycemic:
     gi: 32
@@ -135,25 +126,25 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.6
+    nrf: 43
     nr: 55.9
-    lim: 20.3
+    lim: 12.9
     penalties:
       satFat: 3.1
       freeSugar: 5.2
-      sodium: 12
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -170,7 +161,7 @@ nutrition:
     copper: 28
     manganese: 25
     vitC: 23
-    potassium: 21
+    potassium: 20
     magnesium: 18
     iron: 15
     vitB6: 14
@@ -226,12 +217,12 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation:** Pat the thawed cod fillets thoroughly dry with paper towel, then cut into four equal portions. Season both sides lightly with salt and pepper.
+1. **Preparation:** Pat the thawed cod fillets thoroughly dry with paper towel, then cut into four equal portions. Season both sides lightly with pepper.
 2. Dredge the fish fillets thinly in the flour and gently shake off the excess, so they get an even, crisp crust when fried.
 3. Cut the onion into fine dice and crush the garlic cloves or slice them very thinly.
 4. **Frying and making the sauce:** In a deep, heavy pan heat 3 tablespoons of extra virgin olive oil over medium-high heat. Add the floured cod and fry 2-3 minutes per side until they get a nice golden-brown crust. Lift the fish onto a plate and set aside.
 5. To the fat left in the pan add another 1 tablespoon of olive oil, then add the chopped onion. Cook over low heat for 5-6 minutes until glassy and sweetly soft. Add the garlic and fry for another minute, taking care it does not brown.
-6. Pour the vegetable broth with a squeeze of lemon juice over the onion base and boil for 2 minutes until slightly reduced. Add the canned chopped tomatoes and the honey, season with salt and pepper to taste, then simmer the sauce covered over low heat for 10-12 minutes until nicely thickened and the caramel sweetness of the honey blends harmoniously with the tomato.
+6. Pour the vegetable broth with a squeeze of lemon juice over the onion base and boil for 2 minutes until slightly reduced. Add the canned chopped tomatoes and the honey, season with pepper to taste, then simmer the sauce covered over low heat for 10-12 minutes until nicely thickened and the caramel sweetness of the honey blends harmoniously with the tomato.
 7. **Assembly and serving:** Return the pre-fried cod fillets to the pan, into the hot honey tomato sauce. Cover and simmer over very low heat for another 4-5 minutes until the fish is cooked through, tender and has absorbed the flavourful sauce.
 8. Before serving, sprinkle the dish with freshly chopped parsley. Serve with a crusty whole-wheat baguette or whole-wheat sourdough bread, perfect for mopping up the silky sauce!
 9. Adjust the amount of honey to the natural acidity of the tomatoes: for livelier flavours 1 tablespoon is enough, but for the classic sweetish Catalan character 2 tablespoons is ideal.

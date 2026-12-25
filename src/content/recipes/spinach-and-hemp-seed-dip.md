@@ -64,15 +64,6 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -99,7 +90,7 @@ nutrition:
     carbs_g: 5.9
     fiber_g: 2.2
     sugar_g: 0.8
-    sodium_mg: 413
+    sodium_mg: 127
     availableCarb_g: 3.7
   glycemic:
     gi: 14
@@ -110,26 +101,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 98.8
-    nr: 123.1
-    lim: 24.3
+    nrf: 109.9
+    nr: 123
+    lim: 13.1
     penalties:
       satFat: 7.8
       freeSugar: 0.4
-      sodium: 16.2
+      sodium: 5
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
@@ -197,7 +188,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the yogurt, hemp seeds, spring onion greens, lemon juice, nutritional yeast, soy sauce, salt and pepper in a food processor until smooth, then scrape into a bowl.
+1. Blend the yogurt, hemp seeds, spring onion greens, lemon juice, nutritional yeast, soy sauce and pepper in a food processor until smooth, then scrape into a bowl.
 2. Squeeze as much water as you can out of the thawed spinach and stir it through the dip.
-3. Taste and add more lemon, salt or nutritional yeast as you like, then serve with bread, crackers or raw vegetables. Covered in the fridge, it keeps for 3–4 days.
+3. Taste and add more lemon, nutritional yeast as you like, then serve with bread, crackers or raw vegetables. Covered in the fridge, it keeps for 3–4 days.
 4. Silken tofu can replace the yogurt; add an extra squeeze of lemon and a little olive oil to make up for its milder taste.

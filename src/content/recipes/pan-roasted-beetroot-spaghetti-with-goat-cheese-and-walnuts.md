@@ -92,16 +92,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: Seasoning and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Seasoning and pantry
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 69.5
     fiber_g: 10.6
     sugar_g: 8.9
-    sodium_mg: 772
+    sodium_mg: 200
     availableCarb_g: 58.9
   glycemic:
     gi: 51
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
-    nrf: 17.4
-    nr: 29.6
-    lim: 12.1
+    score: 3
+    band: low
+    nrf: 21.8
+    nr: 29.5
+    lim: 7.8
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 5.9
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -234,8 +224,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil for the pasta and salt it generously. Peel the beetroot and cut it into small 5 mm cubes (or grate it coarsely). Crush the garlic cloves and finely chop the rosemary leaves. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, set aside to cool, then break them up roughly.
-2. In a deep, wide frying pan, heat the olive oil. Add the beetroot and fry over medium heat for 5–6 minutes until it starts to caramelise and soften. Stir in the crushed garlic and chopped rosemary and fry for 1 more minute until fragrant. Season with salt, freshly ground black pepper and a little lemon juice.
+1. Bring a large pot of water to the boil for the pasta. Peel the beetroot and cut it into small 5 mm cubes (or grate it coarsely). Crush the garlic cloves and finely chop the rosemary leaves. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, set aside to cool, then break them up roughly.
+2. In a deep, wide frying pan, heat the olive oil. Add the beetroot and fry over medium heat for 5–6 minutes until it starts to caramelise and soften. Stir in the crushed garlic and chopped rosemary and fry for 1 more minute until fragrant. Season with freshly ground black pepper and a little lemon juice.
 3. Meanwhile, cook the spaghetti in the boiling water until al dente (1 minute less than the packet says). Before draining, scoop out a mug of the starchy cooking water. Transfer the pasta straight into the beetroot pan, add half a mug of cooking water and simmer for 1–2 minutes, tossing and stirring constantly, so the pasta takes on the deep ruby colour and a creamy sauce forms.
 4. Take off the heat, crumble the creamy goat cheese over the top and scatter with the toasted walnuts. Serve at once, piping hot.
 5. For an even quicker version, use vacuum-packed pre-cooked beetroot: it needs only 3–4 minutes in the pan.

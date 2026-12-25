@@ -41,16 +41,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 egg
     group: Pastry
     quantity: 1
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 52.5
     fiber_g: 6.8
     sugar_g: 15.5
-    sodium_mg: 83
+    sodium_mg: 45
     availableCarb_g: 45.7
   glycemic:
     gi: 62
@@ -140,13 +130,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
+    nrf: 21.5
     nr: 30.9
-    lim: 9.7
+    lim: 9.4
     penalties:
       satFat: 6.8
       freeSugar: 2.2
-      sodium: 0.7
+      sodium: 0.4
     coverage: 0.98
     energySources:
       - name: "whole-wheat flour"
@@ -203,7 +193,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -217,7 +206,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rub the olive oil quickly into the flour, the 10 g honey and a pinch of salt.
+1. Rub the olive oil quickly into the flour and the 10 g honey.
 2. Add the egg and knead into a smooth dough. Wrap in cling film and chill for 30 minutes.
 3. Mix the quark with the vanilla and the remaining 20 g honey. Wash, stone and slice the apricots.
 4. Roll the chilled dough out on baking paper into a circle about 30 cm across.

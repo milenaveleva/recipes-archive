@@ -42,16 +42,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 150 ml water
     quantity: 150
     unit: ml
@@ -72,7 +62,7 @@ nutrition:
     carbs_g: 12.5
     fiber_g: 2.3
     sugar_g: 2.8
-    sodium_mg: 284
+    sodium_mg: 132
     availableCarb_g: 7.5
   glycemic:
     gi: 15
@@ -83,8 +73,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -93,15 +83,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.5
+    nrf: 27.2
     nr: 35.1
-    lim: 10.6
+    lim: 7.9
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -161,6 +151,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the celeriac into 1 cm cubes. Heat the olive oil in a saucepan over medium heat, then add the diced celeriac and two pinches of salt straight away. Fry, stirring constantly, until golden.
-2. Pour in 150 ml water, bring to the boil, then turn the heat down to a third and cook for 15 minutes. Cover and cook for another 7 minutes, or until completely soft. Pour in the cream, stir, then purée with a stick blender. Season with salt to taste.
+1. Cut the celeriac into 1 cm cubes. Heat the olive oil in a saucepan over medium heat, then add the diced celeriac straight away. Fry, stirring constantly, until golden.
+2. Pour in 150 ml water, bring to the boil, then turn the heat down to a third and cook for 15 minutes. Cover and cook for another 7 minutes, or until completely soft. Pour in the cream, stir, then purée with a stick blender.
 3. If the purée is too thin, cook it a little longer, stirring often; it thickens as it reduces.

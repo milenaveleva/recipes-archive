@@ -48,15 +48,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 123
@@ -67,7 +58,7 @@ nutrition:
     carbs_g: 7.1
     fiber_g: 1.1
     sugar_g: 3.1
-    sodium_mg: 25
+    sodium_mg: 1
     availableCarb_g: 6
   glycemic:
     gi: 55
@@ -79,7 +70,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -90,13 +81,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
+    nrf: 27.3
     nr: 36.1
-    lim: 9.6
+    lim: 8.8
     penalties:
       satFat: 4.3
       freeSugar: 4.4
-      sodium: 0.9
+      sodium: 0
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -139,7 +130,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -154,7 +144,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Beat the olive oil, honey and salt in a bowl for 1–2 minutes with an electric whisk or a wooden spoon.
+1. Beat the olive oil and honey in a bowl for 1–2 minutes with an electric whisk or a wooden spoon.
 2. Add the rice flour and almond flour and mix slowly until a loose dough forms, then bring it together into a ball with your hands.
 3. Wrap the dough in baking paper and chill it for at least an hour, or overnight.
 4. Heat the oven to 175 °C and line a large baking tray with baking paper.

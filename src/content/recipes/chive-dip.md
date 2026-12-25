@@ -48,15 +48,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -76,7 +67,7 @@ nutrition:
     carbs_g: 3
     fiber_g: 0.6
     sugar_g: 1.4
-    sodium_mg: 173
+    sodium_mg: 134
     availableCarb_g: 2.5
   glycemic:
     gi: 13
@@ -88,25 +79,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.3
-    nr: 57
-    lim: 18.7
+    nrf: 41
+    nr: 56.9
+    lim: 15.9
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 12.4
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "curd cheese"
@@ -171,5 +162,5 @@ createdAt: "2026-12-22"
 
 1. Peel the garlic and crush it in a garlic press. Wash the chives well and chop them finely.
 2. In a bowl, mix the curd cheese and the sour cream until creamy. Add the chopped chives and the crushed garlic.
-3. Finally, season with a little salt and freshly ground pepper to taste. Chill before serving so the flavours come together.
+3. Finally, season with a little freshly ground pepper to taste. Chill before serving so the flavours come together.
 4. Serve with fresh carrot, cucumber or pepper sticks for a healthy snack.

@@ -42,16 +42,6 @@ ingredients:
     fdcId: 175043
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tsp fine salt
-    group: Pinsa dough
-    quantity: 1.5
-    unit: tsp
-    item: fine salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 290 ml ice-cold water
     group: Pinsa dough
     quantity: 290
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 148.7
     fiber_g: 20.3
     sugar_g: 0.9
-    sodium_mg: 2616
+    sodium_mg: 899
     availableCarb_g: 128.4
   glycemic:
     gi: 67
@@ -142,25 +132,25 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 17
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 15.8
-    nr: 34.7
-    lim: 18.9
+    score: 3
+    band: low
+    nrf: 21.2
+    nr: 34.6
+    lim: 13.5
     penalties:
       satFat: 10.7
       freeSugar: 0
-      sodium: 8.2
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a roomy mixing bowl, mix the whole-wheat flour, brown rice flour, yeast and fine salt thoroughly. Gradually pour in about 280–300 ml of ice-cold water and 20 ml of the olive oil, then work everything together with a wooden spoon or a stand mixer into a soft, slightly wet dough.
+1. In a roomy mixing bowl, mix the whole-wheat flour, brown rice flour and yeast thoroughly. Gradually pour in about 280–300 ml of ice-cold water and 20 ml of the olive oil, then work everything together with a wooden spoon or a stand mixer into a soft, slightly wet dough.
 2. Cover the bowl with a damp tea towel and leave to rest for 30 minutes at room temperature. Then, with oiled hands, fold the edges of the dough into the centre a few times. Repeat the folding twice more at 20-minute intervals, then cover and leave to rise for 3–4 hours so it develops a nicely bubbly structure.
 3. Preheat the oven to its highest setting (240–250 °C) with a baking tray inside. Turn the dough out onto a work surface well dusted with rice flour, halve it and, using your fingertips, gently press each half into the typical oval shape, taking care not to push out the air bubbles.
 4. Slide the oval bases onto baking paper, drizzle with the remaining 10 ml of olive oil, then slip onto the hot tray and pre-bake on the lower-middle shelf for about 6–8 minutes, until slightly set and puffed.

@@ -98,16 +98,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: baked
-  - raw: ¾ tsp fine salt
-    group: Seasonings and fat
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¾ tsp ground black pepper
     group: Seasonings and fat
     quantity: 0.75
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 57.3
     fiber_g: 12.7
     sugar_g: 14.3
-    sodium_mg: 1055
+    sodium_mg: 579
     availableCarb_g: 43
   glycemic:
     gi: 56
@@ -170,7 +160,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -180,15 +170,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.2
+    nrf: 41.6
     nr: 55.3
-    lim: 17.1
+    lim: 13.7
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 7.7
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "grated Trappist cheese"
@@ -272,10 +262,10 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation and parboiling the vegetables:** Peel the parsnips and potatoes thoroughly, then cut both into even rounds about half a centimetre thick.
-2. In a large pot, boil lightly salted water and parboil the parsnip and potato rounds in it for 8-10 minutes, until slightly softened but still firm and not falling apart. Drain thoroughly.
+2. In a large pot, boil water and parboil the parsnip and potato rounds in it for 8-10 minutes, until slightly softened but still firm and not falling apart. Drain thoroughly.
 3. Chop the onion finely and crush the garlic. In a frying pan, heat 20 ml sunflower oil, cook the onion until translucent in 3-4 minutes, then pull it off the heat and stir in the crushed garlic, 3 g sweet paprika and 1 g ground caraway.
-4. **Making the custard and layering:** In a bowl, whisk the 350 g plant-based sour cream with the 3 whole eggs, the salt and the ground black pepper until lump-free, giving a silky, homogeneous cream.
-5. Grease a medium baking tray or ovenproof dish thoroughly with half of the olive oil. Lay down the first layer of parboiled potatoes and parsnips, salt lightly, then spread half of the spiced onion over it.
+4. **Making the custard and layering:** In a bowl, whisk the 350 g plant-based sour cream with the 3 whole eggs and the ground black pepper until lump-free, giving a silky, homogeneous cream.
+5. Grease a medium baking tray or ovenproof dish thoroughly with half of the olive oil. Lay down the first layer of parboiled potatoes and parsnips, then spread half of the spiced onion over it.
 6. Drizzle over a third of the plant-based sour cream and egg mixture, then sprinkle with a third of the grated Trappist cheese. Repeat the layering with the remaining vegetables and onion, and finish the top with the remaining custard, a drizzle of the remaining olive oil and plenty of grated cheese.
 7. **Baking and serving:** Place the dish in an oven preheated to 190 °C and bake on top and bottom heat for 35-40 minutes, until the cheese layer is golden and crisp on top and the vegetables are juicy and tender.
 8. Take it out of the oven and let the parsnip bake rest for at least 10 minutes so the custard sets and the slices serve nicely. Sprinkle with finely chopped fresh parsley before serving.

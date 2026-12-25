@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Pantry and spices
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 9.2
     fiber_g: 4.8
     sugar_g: 3.4
-    sodium_mg: 1425
+    sodium_mg: 1348
     availableCarb_g: 4.4
   glycemic:
     gi: 10
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.5
+    nrf: 28.3
     nr: 56.8
-    lim: 29.3
+    lim: 28.5
     penalties:
       satFat: 13.9
       freeSugar: 0
-      sodium: 15.4
+      sodium: 14.6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -227,7 +217,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Taste the sauerkraut; if it is too salty or sour, rinse it in cold water. Squeeze out the excess liquid thoroughly and chop it into slightly shorter strands on a board.
-2. Slice the spring onions finely, keeping the green parts aside, and grate the cheese coarsely. Crack the eggs into a bowl, add a pinch of salt, freshly ground black pepper and the sweet paprika, and beat with a fork until frothy.
+2. Slice the spring onions finely, keeping the green parts aside, and grate the cheese coarsely. Crack the eggs into a bowl, add a pinch of freshly ground black pepper and the sweet paprika, and beat with a fork until frothy.
 3. Heat the olive oil in a medium (24–26 cm) frying pan over medium heat. Add the ground caraway and the white parts of the spring onion and fry for half a minute until fragrant.
 4. Add the squeezed sauerkraut and fry over medium-high heat for 4–5 minutes, until the moisture has evaporated and the edges of the cabbage are golden and toasty.
 5. Spread the sauerkraut evenly over the base of the pan. Pour over the beaten eggs, let them run between the strands, then sprinkle with most of the grated cheese. Lower the heat, cover with a lid and cook for 3–4 minutes until the omelette sets and the cheese melts.

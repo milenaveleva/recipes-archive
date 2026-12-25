@@ -85,15 +85,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 98.1
     fiber_g: 15.1
     sugar_g: 10.2
-    sodium_mg: 678
+    sodium_mg: 202
     availableCarb_g: 83
   glycemic:
     gi: 47
@@ -124,8 +115,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -137,13 +128,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
+    nrf: 30.3
     nr: 35.2
-    lim: 8
+    lim: 4.9
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 4.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -228,7 +219,7 @@ createdAt: "2026-11-22"
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain, keeping the cooking liquid.
 2. **Building the aromatic base:** Cut the garlic cloves into thin slices. Heat 3 tablespoons of extra virgin olive oil in a deep pot, add the garlic, the fresh rosemary sprigs and the pinch of chili flakes. Fry over medium heat for 1-2 minutes until the garlic turns golden and the rosemary releases its aromatic oils.
 3. Stir in the tomato paste and fry for 1 minute so that it caramelises slightly and gains a deep flavour.
-4. **Simmering and mashing the chickpeas:** Add the cooked chickpeas to the pot with about 700 ml of their reserved cooking liquid (top up with hot water if needed). Season with salt and pepper, bring to the boil and let it bubble gently over low heat for 10 minutes.
+4. **Simmering and mashing the chickpeas:** Add the cooked chickpeas to the pot with about 700 ml of their reserved cooking liquid (top up with hot water if needed). Season with pepper, bring to the boil and let it bubble gently over low heat for 10 minutes.
 5. Remove the cooked rosemary sprigs. Take a ladleful of chickpeas into a deep bowl, mash it creamy with a stick blender or a fork, and pour it back into the pot; this is the secret of the characteristic creamy Roman sauce.
 6. **Cooking the pasta and serving:** Add the dry pasta directly to the bubbling chickpea broth. Cook over low-medium heat, stirring often, for 8-10 minutes until the pasta is "al dente" and has absorbed the rich flavours (if it gets too thick, add 1-2 dl of hot water).
 7. Take off the heat and stir in half of the grated Parmesan and the remaining 1 tablespoon of extra virgin olive oil for a silky shine. Serve immediately in deep bowls, topped with fresh Parmesan, freshly ground black pepper and a fine sprig of fresh rosemary leaves.

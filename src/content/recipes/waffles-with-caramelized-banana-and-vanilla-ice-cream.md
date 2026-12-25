@@ -165,16 +165,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 1024
@@ -185,7 +175,7 @@ nutrition:
     carbs_g: 118.5
     fiber_g: 13.1
     sugar_g: 41.6
-    sodium_mg: 190
+    sodium_mg: 139
     availableCarb_g: 105.4
   glycemic:
     gi: 61
@@ -208,13 +198,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.1
+    nrf: 17.4
     nr: 28.9
-    lim: 11.8
+    lim: 11.6
     penalties:
       satFat: 7.1
       freeSugar: 3.9
-      sodium: 0.8
+      sodium: 0.6
     coverage: 0.98
     energySources:
       - name: "whole-wheat flour"
@@ -297,7 +287,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Crumble the yeast into the lukewarm oat milk. Add the eggs and the 35 g honey, then whisk well.
-2. Sift the flour, cinnamon, lemon zest and a pinch of salt through a sieve, add them with the vanilla extract and stir until smooth. Slowly stir in 125 ml water, and finally the olive oil. Leave the batter to rise for at least an hour.
+2. Sift the flour, cinnamon and lemon zest through a sieve, add them with the vanilla extract and stir until smooth. Slowly stir in 125 ml water, and finally the olive oil. Leave the batter to rise for at least an hour.
 3. Preheat the waffle iron and brush it with a little oil.
 4. Using a large spoon, pour the batter into the waffle iron. Bake the waffles for 6-8 minutes, or until golden and cooked through.
 5. Peel the bananas, cut them in half crosswise, then lengthwise too. In a non-stick frying pan, caramelize them on one side with the teaspoon of olive oil and the teaspoon of honey.

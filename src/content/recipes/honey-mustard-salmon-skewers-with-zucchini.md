@@ -75,15 +75,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: grilled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 14.3
     fiber_g: 2
     sugar_g: 12.3
-    sodium_mg: 549
+    sodium_mg: 472
     availableCarb_g: 12.3
   glycemic:
     gi: 33
@@ -115,7 +106,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -127,13 +118,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
+    nrf: 28.6
     nr: 41.5
-    lim: 13.4
+    lim: 12.9
     penalties:
       satFat: 6.7
       freeSugar: 2.9
-      sodium: 3.9
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -209,7 +200,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a small bowl, mix the Dijon mustard, honey, 1 tbsp olive oil, the juice of half the lemon, salt and pepper into a smooth marinade.
+1. In a small bowl, mix the Dijon mustard, honey, 1 tbsp olive oil, the juice of half the lemon and pepper into a smooth marinade.
 2. Cut the salmon into 3–4 cm cubes. Wash the zucchini and slice it into rounds about 1 cm thick. Cut the remaining lemon half into thin wedges.
 3. Toss the salmon cubes in the marinade and leave in the fridge for 10–15 minutes.
 4. Thread the salmon, zucchini and lemon wedges alternately onto skewers.

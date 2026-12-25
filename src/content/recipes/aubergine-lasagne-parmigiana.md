@@ -179,16 +179,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: Pantry staples
     quantity: 0.5
@@ -209,7 +199,7 @@ nutrition:
     carbs_g: 93.7
     fiber_g: 16.6
     sugar_g: 18.2
-    sodium_mg: 1101
+    sodium_mg: 720
     availableCarb_g: 77
   glycemic:
     gi: 46
@@ -231,15 +221,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
+    score: 5
+    band: moderate
+    nrf: 33.7
     nr: 44.3
-    lim: 13
+    lim: 10.6
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 6.9
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
@@ -325,8 +315,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 200 °C. Wash the aubergines and cut them into rounds about 5 mm thick. Brush both sides with 2 tbsp of the olive oil, season with pepper and sprinkle with the dried oregano. Lay the slices on a lined baking tray and roast for 40 minutes, turning them halfway. Salt them once they come out of the oven.
-2. Finely chop the onion and slice the garlic. Soften the onion in the remaining 2 tbsp olive oil until translucent, add the garlic and fry together for 2 more minutes. Pour in the chopped tomatoes and bring to the boil. Season with salt and pepper, then add the vegetable broth and the red wine vinegar. Simmer over low heat for 10–15 minutes until the excess liquid has evaporated. Finally stir in a handful of chopped basil.
-3. Meanwhile make the béchamel. Warm the olive oil in a saucepan, sprinkle in the flour and cook for a minute, stirring constantly. Gradually pour in the oat milk and whisk until smooth. Add the bay leaves, nutmeg, salt and pepper. Simmer for about 10 minutes, stirring now and then, until it has the consistency of a pudding. Remove the bay leaves and stir in two thirds of the parmesan and a handful of chopped basil, keeping a few leaves back for garnish.
+1. Heat the oven to 200 °C. Wash the aubergines and cut them into rounds about 5 mm thick. Brush both sides with 2 tbsp of the olive oil, season with pepper and sprinkle with the dried oregano. Lay the slices on a lined baking tray and roast for 40 minutes, turning them halfway.
+2. Finely chop the onion and slice the garlic. Soften the onion in the remaining 2 tbsp olive oil until translucent, add the garlic and fry together for 2 more minutes. Pour in the chopped tomatoes and bring to the boil. Season with pepper, then add the vegetable broth and the red wine vinegar. Simmer over low heat for 10–15 minutes until the excess liquid has evaporated. Finally stir in a handful of chopped basil.
+3. Meanwhile make the béchamel. Warm the olive oil in a saucepan, sprinkle in the flour and cook for a minute, stirring constantly. Gradually pour in the oat milk and whisk until smooth. Add the bay leaves, nutmeg and pepper. Simmer for about 10 minutes, stirring now and then, until it has the consistency of a pudding. Remove the bay leaves and stir in two thirds of the parmesan and a handful of chopped basil, keeping a few leaves back for garnish.
 4. Layer everything in an ovenproof dish of about 20 × 30 cm: start with a third of the aubergine, then a third of the tomato sauce. Lay a layer of lasagne sheets on top and spread with a third of the béchamel. Repeat the layers twice more. Sprinkle the last béchamel layer with the remaining parmesan and top with the sliced mozzarella. Cover with foil and bake for 50 minutes, removing the foil halfway so the cheese turns crisp. Garnish with fresh basil to serve.
 5. Let the lasagne rest for 10 minutes after baking so it holds its layers when sliced.

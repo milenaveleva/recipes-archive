@@ -60,16 +60,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 67
@@ -80,7 +70,7 @@ nutrition:
     carbs_g: 2
     fiber_g: 0.9
     sugar_g: 0.4
-    sodium_mg: 144
+    sodium_mg: 1
     availableCarb_g: 1.2
   glycemic:
     gi: 22
@@ -91,26 +81,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 6
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.2
-    nr: 47
-    lim: 13.7
+    nrf: 42.5
+    nr: 46.9
+    lim: 4.4
     penalties:
       satFat: 4.1
       freeSugar: 0.3
-      sodium: 9.4
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -178,8 +168,8 @@ updatedAt: "2026-12-22"
 1. Rinse the basil, dry it well and pull off any thick stalks.
 2. Toast the walnuts in a dry frying pan over medium heat, shaking the pan, until golden and fragrant. Leave them to cool.
 3. Put the basil, walnuts, garlic and lemon juice in a food processor.
-4. Add the ice water and salt and process to a smooth paste, scraping down the bowl now and then.
-5. Thin with more ice water a spoonful at a time if needed, then taste and add more lemon or salt.
+4. Add the ice water and process to a smooth paste, scraping down the bowl now and then.
+5. Thin with more ice water a spoonful at a time if needed, then taste and add more lemon.
 6. Spoon into a clean jar. It keeps in the fridge for a few days, or freeze it in an ice cube tray.
 7. Pine nuts can replace the walnuts.
 8. For a nut-free version, leave out the walnuts and blend in half a celery stalk and a teaspoon of raw honey to soften the basil.

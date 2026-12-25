@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tsp salt
-    group: Pizza dough
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1¾ tbsp extra virgin olive oil
     group: Pizza dough
     quantity: 1.75
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 162.9
     fiber_g: 25
     sugar_g: 7.9
-    sodium_mg: 3432
+    sodium_mg: 1716
     availableCarb_g: 137.9
   glycemic:
     gi: 64
@@ -143,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: D
-    points: 12
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.2
-    nr: 43.2
-    lim: 19
+    nrf: 30.1
+    nr: 43.1
+    lim: 13.1
     penalties:
       satFat: 6.6
       freeSugar: 0.5
-      sodium: 11.9
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -245,10 +235,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a large mixing bowl, stir the honey and yeast into 250 ml lukewarm water and leave for 5 minutes until a fine foam forms on the surface.
-2. Add the flour, the salt and 1 tablespoon of the olive oil. Knead into a smooth, elastic dough by hand for 8–10 minutes, or in a stand mixer on medium speed for 5–6 minutes.
+2. Add the flour and 1 tablespoon of the olive oil. Knead into a smooth, elastic dough by hand for 8–10 minutes, or in a stand mixer on medium speed for 5–6 minutes.
 3. Shape the dough into a ball, put it in a lightly oiled bowl, cover with a damp tea towel and leave to rise at room temperature for 60 minutes, until doubled.
 4. Preheat the oven to its highest setting (250 °C top and bottom heat, or the pizza setting if you have one). If you have a pizza stone or steel, heat it in the oven too.
-5. In a small bowl, mix the passata with the finely crushed garlic and a pinch of salt.
+5. In a small bowl, mix the passata with the finely crushed garlic.
 6. Divide the risen dough into 2 equal parts. On floured baking paper, gently press and stretch each into a round of about 28–30 cm with your fingertips, leaving the rim slightly thicker so it puffs up during baking.
 7. Spread the garlicky tomato sauce evenly over the bases, then sprinkle generously with the finely grated pecorino and Parmesan. Drizzle with the remaining olive oil.
 8. Slide the pizza onto the preheated tray or stone on the lower-middle shelf. Bake for 7–9 minutes, until the rim is golden, crisp and blistered and the cheeses have melted and lightly browned.

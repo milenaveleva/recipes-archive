@@ -41,15 +41,6 @@ ingredients:
     fdcId: 168462
     matchConfidence: medium
     cooking: fried
-  - raw: ¼ tsp sea salt flakes
-    quantity: 0.25
-    unit: tsp
-    item: sea salt flakes
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp extra virgin olive oil (optional)
     quantity: 1
     unit: tsp
@@ -70,7 +61,7 @@ nutrition:
     carbs_g: 25.7
     fiber_g: 3.6
     sugar_g: 1.2
-    sodium_mg: 123
+    sodium_mg: 8
     availableCarb_g: 22.1
   glycemic:
     gi: 59
@@ -82,24 +73,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 44.8
-    lim: 5.5
+    nrf: 43.2
+    nr: 44.7
+    lim: 1.6
     penalties:
       satFat: 1.3
       freeSugar: 0
-      sodium: 4.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "raw hulled buckwheat groats"
@@ -155,7 +146,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Rinse the buckwheat, cover it with plenty of water and leave to soak in the fridge for 6 hours. Drain and rinse again.
-2. Blend the buckwheat with the spinach, 240 ml fresh water and the salt until completely smooth.
+2. Blend the buckwheat with the spinach and 240 ml fresh water until completely smooth.
 3. Heat a non-stick pan over medium heat and brush it lightly with oil if you like. Pour in a fifth of the batter and spread it into a thin round with the back of a ladle.
 4. Cook for about 2 minutes, until the top looks dry and the wrap releases from the pan, then flip and cook for another 2 minutes until golden.
 5. Repeat with the rest of the batter and fill the wraps as you like.

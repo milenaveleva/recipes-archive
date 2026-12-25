@@ -156,16 +156,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 751
@@ -176,7 +166,7 @@ nutrition:
     carbs_g: 99.6
     fiber_g: 18.7
     sugar_g: 15.9
-    sodium_mg: 828
+    sodium_mg: 790
     availableCarb_g: 81
   glycemic:
     gi: 43
@@ -200,13 +190,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.8
+    nrf: 39
     nr: 49.9
-    lim: 11.1
+    lim: 10.9
     penalties:
       satFat: 5.8
       freeSugar: 0.6
-      sodium: 4.8
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "white beans"
@@ -293,8 +283,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. First make the sauce. Mix the Greek yogurt with the oregano, 2 cloves of crushed garlic, the lemon juice, salt, pepper and a little olive oil. Chill in the fridge.
-3. Fry the finely chopped red onion and the remaining 4 cloves of crushed garlic in a little olive oil. Add the drained beans and the gyros spice mix. Mash the beans with a potato masher or a fork, stir and fry over a low heat for 10 minutes. Leave to cool, then season with salt and pepper to taste.
+2. First make the sauce. Mix the Greek yogurt with the oregano, 2 cloves of crushed garlic, the lemon juice, pepper and a little olive oil. Chill in the fridge.
+3. Fry the finely chopped red onion and the remaining 4 cloves of crushed garlic in a little olive oil. Add the drained beans and the gyros spice mix. Mash the beans with a potato masher or a fork, stir and fry over a low heat for 10 minutes. Leave to cool, then season with pepper to taste.
 4. Add the eggs and the flour to the bean mixture and work everything together thoroughly. Shape it into 8 balls, roll them in a little flour and press them down gently into patties.
 5. Grill the patties until golden brown, or fry them in a frying pan in a little oil.
 6. Crumble the feta over the still-warm bean patties so that it melts slightly. Toast the halved buns until crisp. Assemble the burgers: fill the buns with rocket, sliced tomato, onion rings, the bean patty and finally the yogurt sauce.

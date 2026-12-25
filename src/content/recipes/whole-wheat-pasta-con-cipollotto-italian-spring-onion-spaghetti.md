@@ -83,16 +83,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 68.6
     fiber_g: 10.5
     sugar_g: 5.2
-    sodium_mg: 435
+    sodium_mg: 359
     availableCarb_g: 58.1
   glycemic:
     gi: 47
@@ -130,20 +120,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 26.2
+    nrf: 26.7
     nr: 35
-    lim: 8.8
+    lim: 8.3
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 2.9
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -224,9 +214,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation:** Put a large pot of water on to boil for the pasta and salt it generously (about 10 g salt per litre).
+1. **Preparation:** Put a large pot of water on to boil for the pasta.
 2. Trim and thinly slice the spring onions, keeping the tender white and light green parts separate from the dark green parts. Cut the garlic into hair-thin slices.
-3. **Making the sauce and cooking the pasta:** In a deep pan, heat the extra virgin olive oil over medium-low heat. Add the white and light green spring onion rings with a pinch of salt. Cook slowly for 4–5 minutes until completely soft and sweet-smelling, taking care that they don't brown.
+3. **Making the sauce and cooking the pasta:** In a deep pan, heat the extra virgin olive oil over medium-low heat. Add the white and light green spring onion rings. Cook slowly for 4–5 minutes until completely soft and sweet-smelling, taking care that they don't brown.
 4. Now drop the spaghetti into the boiling water and cook it 2 minutes less than the package says, so it stays truly al dente.
 5. Add the thinly sliced garlic and the pinch of chilli flakes to the pan. Cook gently for 1 minute until the garlic is fragrant.
 6. **Tossing and serving:** When the pasta is almost done, ladle 1–1.5 ladlefuls of starchy pasta water into the spring onion base. Add the olive oil too and swirl the pan in circular motions until a silky, glossy emulsion forms.

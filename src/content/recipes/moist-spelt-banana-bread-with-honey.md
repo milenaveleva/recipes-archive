@@ -93,15 +93,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 215
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 26.1
     fiber_g: 2.8
     sugar_g: 7
-    sodium_mg: 169
+    sodium_mg: 154
     availableCarb_g: 23.4
   glycemic:
     gi: 58
@@ -135,13 +126,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.6
+    nrf: 14.9
     nr: 25
-    lim: 10.4
+    lim: 10
     penalties:
       satFat: 2.6
       freeSugar: 4.4
-      sodium: 3.4
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -206,7 +197,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C. Line a loaf tin of about 13 × 23 cm with baking paper.
 2. In a deep bowl, whisk the eggs with the rapeseed oil and honey, then pour the mixture into a larger bowl.
-3. Put the peeled ripe bananas in a tall container with the oat milk and vanilla extract. Purée smooth with a stick blender, then add to the egg mixture. Sift in the flour, add the baking soda, ground cinnamon and a pinch of salt, and mix to a smooth batter.
+3. Put the peeled ripe bananas in a tall container with the oat milk and vanilla extract. Purée smooth with a stick blender, then add to the egg mixture. Sift in the flour, add the baking soda and ground cinnamon, and mix to a smooth batter.
 4. Pour the batter into the prepared tin and bake at 180–190 °C for 45–55 minutes.
 5. After baking, leave the loaf in the tin to cool for about 20 minutes. Then take it out and let it cool completely before slicing (about 1 hour).
 6. Cut the banana bread into 10 slices and serve.

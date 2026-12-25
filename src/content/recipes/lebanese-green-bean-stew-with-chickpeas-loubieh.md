@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning and pantry
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 50.7
     fiber_g: 10.3
     sugar_g: 12.9
-    sodium_mg: 885
+    sodium_mg: 313
     availableCarb_g: 40.3
   glycemic:
     gi: 38
@@ -169,7 +159,7 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -179,15 +169,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.3
+    nrf: 44.2
     nr: 51.2
-    lim: 12.9
+    lim: 6.9
     penalties:
       satFat: 3.1
       freeSugar: 0.6
-      sodium: 9.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -274,9 +264,9 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Trim both ends of the green beans and, if the pods are long, cut them into 4–5 cm pieces. Slice the onion into thin half-moons and crush or thinly slice the garlic. Rinse and drain the chickpeas well.
 3. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes until golden and fragrant. Set aside to cool.
-4. Heat two-thirds of the olive oil in a deep, heavy-based frying pan or saucepan. Add the onion with a pinch of salt and cook for 5–7 minutes until translucent and lightly golden.
+4. Heat two-thirds of the olive oil in a deep, heavy-based frying pan or saucepan. Add the onion and cook for 5–7 minutes until translucent and lightly golden.
 5. Stir in the crushed garlic, cumin and cinnamon and fry for another minute until the warm, aromatic smell rises.
-6. Add the green beans, the chopped tomatoes and the drained chickpeas. Season with the salt and black pepper, then add about 50–80 ml water. Bring to the boil, lower the heat, cover and braise slowly for 20 minutes until the beans are tender but not falling apart and the sauce has thickened.
+6. Add the green beans, the chopped tomatoes and the drained chickpeas. Season with the black pepper, then add about 50–80 ml water. Bring to the boil, lower the heat, cover and braise slowly for 20 minutes until the beans are tender but not falling apart and the sauce has thickened.
 7. Uncover and boil for another 2–3 minutes if there is too much liquid. Turn off the heat and drizzle with the fresh lemon juice and the remaining olive oil. Leave to cool to room temperature or pleasantly lukewarm: that is how the flavours shine best in Lebanese cooking.
 8. Before serving, scatter generously with finely chopped parsley and the golden toasted pine nuts. Serve with soft pita warmed briefly in a frying pan.
 9. Loubieh bi zeit is traditionally best cold or at room temperature as part of a mezze spread, so it can be made the day before; the flavours deepen further in the fridge.

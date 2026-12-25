@@ -110,16 +110,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Basics
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Basics
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 20
     fiber_g: 3.2
     sugar_g: 4.9
-    sodium_mg: 569
+    sodium_mg: 530
     availableCarb_g: 16.6
   glycemic:
     gi: 31
@@ -157,20 +147,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 37.2
-    lim: 16.7
+    nrf: 21.3
+    nr: 37.1
+    lim: 15.9
     penalties:
       satFat: 4.4
       freeSugar: 0.4
-      sodium: 11.9
+      sodium: 11.1
     coverage: 0.88
     energySources:
       - name: "extra virgin olive oil"
@@ -246,9 +236,9 @@ createdAt: "2026-12-22"
 2. Have the warm vegetable broth, the 100 ml broth, the lemon juice, the cream and the olive oil ready.
 3. Heat the olive oil in a saucepan over medium heat. Add the shallots and cook for 3–4 minutes until translucent. Add the garlic, thyme and porcini and fry for 4–5 minutes until the mushrooms are golden.
 4. Add the crushed chestnuts, then pour in the 100 ml broth and the lemon juice. Boil for 2 minutes until the flavourful browned bits dissolve.
-5. Pour in the warm vegetable broth and season with salt and pepper. Cover and simmer over low heat for 15 minutes until the chestnuts are completely soft.
+5. Pour in the warm vegetable broth and season with pepper. Cover and simmer over low heat for 15 minutes until the chestnuts are completely soft.
 6. Add the cream, then blend the soup with a stick blender until completely smooth and silky. Bring it just back to the boil.
-7. Taste the velouté and adjust with a little more salt and freshly ground black pepper if needed.
+7. Taste the velouté and adjust with a little more freshly ground black pepper if needed.
 8. Ladle into warm deep plates, add a few drops of cream on top and garnish with a pinch of fresh thyme. Serve with crusty whole-wheat baguette.
 9. Set aside a few nicely browned porcini slices and chestnut pieces to float on top for texture.
 10. The velouté keeps for 2 days in the fridge; thin it with a little broth when reheating if needed.

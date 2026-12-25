@@ -84,16 +84,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 30 g pine nuts
     group: Fresh toppings and side
     quantity: 30
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 61.1
     fiber_g: 10
     sugar_g: 7.3
-    sodium_mg: 821
+    sodium_mg: 248
     availableCarb_g: 51.1
   glycemic:
     gi: 47
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 27.4
-    nr: 38.4
-    lim: 10.9
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 38.3
+    lim: 6.1
     penalties:
       satFat: 3.1
       freeSugar: 0.9
-      sodium: 6.9
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
@@ -253,9 +243,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Put the cooked chickpeas in a small saucepan with 200 ml of water. Add half the ground cumin and a pinch of salt, bring to the boil over medium heat and simmer gently for 8–10 minutes until the chickpeas are piping hot and soft.
+2. Put the cooked chickpeas in a small saucepan with 200 ml of water. Add half the ground cumin, bring to the boil over medium heat and simmer gently for 8–10 minutes until the chickpeas are piping hot and soft.
 3. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until golden, taking care not to burn them, then set aside to cool. Dice the cherry tomatoes small and finely chop the parsley.
-4. In a bowl, mix the tahini with the freshly squeezed lemon juice, the crushed garlic, the remaining ground cumin and the rest of the salt. Gradually add 3–4 tablespoons of the warm cooking liquid from the chickpeas, whisking until you have a pale, soft, creamy sauce.
+4. In a bowl, mix the tahini with the freshly squeezed lemon juice, the crushed garlic and the remaining ground cumin. Gradually add 3–4 tablespoons of the warm cooking liquid from the chickpeas, whisking until you have a pale, soft, creamy sauce.
 5. Gently crush a third of the hot chickpeas with a fork or potato masher right in the pan, leaving two-thirds whole. Pour the warm chickpeas with their liquid into the creamy tahini and fold together carefully so the soft sauce and whole chickpeas make a rustic, creamy warm salad.
 6. Spoon the warm chickpea msabbaha into deep plates or bowls. Make a small well in the centre, drizzle generously with the olive oil, then scatter with the diced cherry tomatoes, the golden toasted pine nuts and plenty of fresh parsley.
 7. Warm the pitas for a few minutes in a frying pan or toaster, cut into wedges and serve straight away with the steaming warm salad.

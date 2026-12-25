@@ -69,15 +69,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 178
@@ -88,7 +79,7 @@ nutrition:
     carbs_g: 25.7
     fiber_g: 8
     sugar_g: 14.4
-    sodium_mg: 394
+    sodium_mg: 241
     availableCarb_g: 17.7
   glycemic:
     gi: 42
@@ -100,24 +91,24 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 71.4
+    nrf: 75.1
     nr: 85.9
-    lim: 14.5
+    lim: 10.8
     penalties:
       satFat: 1.8
       freeSugar: 3.1
-      sodium: 9.6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "almond milk"

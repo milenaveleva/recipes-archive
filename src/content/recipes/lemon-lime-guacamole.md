@@ -82,16 +82,6 @@ ingredients:
     fdcId: 168576
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 264
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 15.1
     fiber_g: 8
     sugar_g: 3.4
-    sodium_mg: 295
+    sodium_mg: 9
     availableCarb_g: 7.1
   glycemic:
     gi: 22
@@ -114,25 +104,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
+    nrf: 44.9
     nr: 53.7
-    lim: 13.5
+    lim: 8.8
     penalties:
       satFat: 8.2
       freeSugar: 0.4
-      sodium: 4.9
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "avocados"
@@ -206,5 +196,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Mash the avocados in a small bowl with the juice of the lemon half and the lime.
-2. Fold in the tomato, red onion, cilantro, garlic, jalapeño and salt.
+2. Fold in the tomato, red onion, cilantro, garlic and jalapeño.
 3. Serve with sweet potato chips or raw vegetables, or spoon it over a salad or cooked vegetables.

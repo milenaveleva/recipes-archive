@@ -65,16 +65,6 @@ ingredients:
     fdcId: 82011009
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp salt
-    group: Tofu scramble
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¼ tsp ground turmeric
     group: Tofu scramble
     quantity: 0.25
@@ -173,7 +163,7 @@ nutrition:
     carbs_g: 60.8
     fiber_g: 15.9
     sugar_g: 4.8
-    sodium_mg: 1247
+    sodium_mg: 960
     availableCarb_g: 44.9
   glycemic:
     gi: 49
@@ -185,7 +175,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.94
@@ -197,13 +187,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
+    nrf: 42.6
     nr: 59.3
-    lim: 18.7
+    lim: 16.7
     penalties:
       satFat: 9.2
       freeSugar: 0.6
-      sodium: 8.9
+      sodium: 6.9
     coverage: 0.94
     energySources:
       - name: "whole-wheat tortillas"
@@ -282,7 +272,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the pinto beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Stir the almond milk, nutritional yeast, salt and turmeric together in a small bowl and set aside.
+2. Stir the almond milk, nutritional yeast and turmeric together in a small bowl and set aside.
 3. Crumble the tofu into a large non-stick frying pan, add the oil and diced pepper, set the pan over a medium heat and cook for 3–5 minutes a side until golden.
 4. Take the pan off the heat, stir in the spinach until it wilts, then pour in the sauce and stir until the tofu is evenly yellow.
 5. In another bowl, mix the beans with the taco seasoning.

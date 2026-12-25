@@ -75,15 +75,6 @@ ingredients:
     fdcId: 82011077
     matchConfidence: medium
     cooking: boiled
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 60 ml white vinegar
     quantity: 60
     unit: ml
@@ -131,7 +122,7 @@ nutrition:
     carbs_g: 8.6
     fiber_g: 1
     sugar_g: 7.1
-    sodium_mg: 173
+    sodium_mg: 30
     availableCarb_g: 7.5
   glycemic:
     gi: 47
@@ -142,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 5
-    band: moderate
-    nrf: 39.2
-    nr: 54.4
-    lim: 15.2
+    score: 7
+    band: high
+    nrf: 48.1
+    nr: 54.3
+    lim: 6.2
     penalties:
       satFat: 3.9
       freeSugar: 0.4
-      sodium: 10.9
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -224,6 +215,6 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Warm the olive oil in a saucepan over medium-low heat and cook the garlic gently for 2–3 minutes, until soft and fragrant but not browned.
-2. Add the mango with the cumin, sumac, cayenne, fenugreek and salt, and stir for about a minute, mashing the mango as it softens.
+2. Add the mango with the cumin, sumac, cayenne and fenugreek, and stir for about a minute, mashing the mango as it softens.
 3. Pour in the vinegar, lemon juice and water, stir in the mustard and simmer for 2–3 minutes, stirring now and then.
 4. Let it cool, then serve chunky or blend smooth. Keep it covered in the fridge for up to a week.

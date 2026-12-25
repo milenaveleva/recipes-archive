@@ -72,15 +72,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 18.4
     fiber_g: 3.7
     sugar_g: 7.2
-    sodium_mg: 2682
+    sodium_mg: 2109
     availableCarb_g: 14.6
   glycemic:
     gi: 38
@@ -131,7 +122,7 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: C
-    points: 8
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +134,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.5
-    nr: 41.2
-    lim: 51.7
+    nrf: -1.2
+    nr: 41.1
+    lim: 42.3
     penalties:
       satFat: 7.3
       freeSugar: 0.6
-      sodium: 43.8
+      sodium: 34.5
     coverage: 1
     energySources:
       - name: "Greek yogurt"
@@ -170,8 +161,8 @@ nutrition:
     phosphorus: 18
     vitE: 14
     pantothenicAcid: 12
-    calcium: 12
     vitC: 11
+    calcium: 11
     iron: 10
     magnesium: 10
     zinc: 10
@@ -226,7 +217,7 @@ createdAt: "2026-12-22"
 
 1. Cut the fermented cucumbers into smaller pieces and set aside 2 tablespoons, finely diced, for serving. Measure out about 150 ml of the brine.
 2. Put the chopped cucumbers, Greek yogurt, sour cream, crushed garlic and half of the finely chopped dill in a blender or deep bowl.
-3. Pour in the brine and the olive oil, season with a little salt and freshly ground black pepper and blend until completely creamy and silky.
+3. Pour in the brine and the olive oil, season with a little freshly ground black pepper and blend until completely creamy and silky.
 4. Cut the sourdough into small cubes. Heat a little olive oil in a pan and fry the bread cubes over a medium heat until golden and crisp.
 5. Chill the soup well before serving (at least 30 minutes).
 6. Ladle the soup into bowls and top with the reserved diced cucumber, the remaining dill, the warm croutons and a few drops of olive oil.

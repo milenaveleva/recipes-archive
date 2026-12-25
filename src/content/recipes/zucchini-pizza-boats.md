@@ -275,6 +275,6 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F) and line a baking tray with baking paper.
 2. Trim the zucchini and halve them lengthwise. Scoop out the soft centre of each half with a spoon to make a hollow, and keep the flesh for another dish. Set the halves cut side up on the tray.
-3. Stir the tomato paste, oregano, thyme, honey and water into a smooth sauce, adding a pinch of salt and pepper if you like.
+3. Stir the tomato paste, oregano, thyme, honey and water into a smooth sauce, adding a pinch of pepper if you like.
 4. Spread the sauce into the zucchini halves and top them with any mix of onion, cherry tomatoes, olives, sun-dried tomatoes, pepper, mushrooms and chilli flakes.
 5. Bake for 20–25 minutes until the zucchini is tender but still holds its shape. Scatter with basil and serve.

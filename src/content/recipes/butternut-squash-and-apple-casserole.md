@@ -96,16 +96,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 125 g apple, diced
     quantity: 125
     unit: g
@@ -161,17 +151,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Topping
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp water
     group: Topping
     quantity: 2
@@ -202,7 +181,7 @@ nutrition:
     carbs_g: 24.8
     fiber_g: 3.8
     sugar_g: 11.7
-    sodium_mg: 450
+    sodium_mg: 69
     availableCarb_g: 20.6
   glycemic:
     gi: 52
@@ -214,25 +193,25 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 9
     band: excellent
-    nrf: 123.9
-    nr: 156.8
-    lim: 33
+    nrf: 140.8
+    nr: 156.7
+    lim: 15.9
     penalties:
       satFat: 0.4
       freeSugar: 12.4
-      sodium: 20.1
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "butternut squash"
@@ -312,8 +291,8 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F).
 2. Soften the leek in a large non-stick frying pan over medium heat for about 5 minutes. Add the squash and fennel and cook for another 10 minutes, stirring now and then, until the squash begins to colour.
-3. Stir in the rosemary, sage, turmeric, cumin, coriander, cinnamon and salt, then the apple, honey and lemon juice.
+3. Stir in the rosemary, sage, turmeric, cumin, coriander and cinnamon, then the apple, honey and lemon juice.
 4. Spread the mixture in a baking dish and pour over the broth. Cover with baking paper and roast for 30 minutes, then uncover and roast for 15–20 minutes more until tender and caramelised at the edges.
-5. Meanwhile steam the cauliflower for 10–12 minutes until very soft and blend it with the lemon juice, salt and water to a smooth cream.
+5. Meanwhile steam the cauliflower for 10–12 minutes until very soft and blend it with the lemon juice and water to a smooth cream.
 6. Spread the cauliflower cream over the roasted vegetables, scatter with the chopped sage and bake for 10 minutes more. Let it stand for a few minutes before serving.
 7. Unsweetened almond milk makes a richer topping than water.

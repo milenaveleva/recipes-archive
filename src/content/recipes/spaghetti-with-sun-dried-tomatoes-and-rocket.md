@@ -95,15 +95,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 674
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 73.7
     fiber_g: 10.9
     sugar_g: 11
-    sodium_mg: 425
+    sodium_mg: 387
     availableCarb_g: 62.8
   glycemic:
     gi: 51
@@ -138,13 +129,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
+    nrf: 33.9
     nr: 41.7
-    lim: 8
+    lim: 7.8
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -226,9 +217,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Cook the pasta in salted water until al dente, following the packet instructions. Meanwhile, peel the shallots and garlic. Cut the shallots into half-rings and the garlic into thin slices.
+1. Cook the pasta in water until al dente, following the packet instructions. Meanwhile, peel the shallots and garlic. Cut the shallots into half-rings and the garlic into thin slices.
 2. Heat the olive oil in a frying pan and fry the shallots until golden. Add the garlic and fry it briefly too, taking care that it does not burn. Pour the oil off the sun-dried tomatoes, add the tomatoes to the pan and fry everything together briefly.
 3. In another, dry frying pan, toast the pine nuts until light brown, then set aside. Briefly scald the rocket with hot water; it loses volume and its flavour becomes milder.
-4. As soon as the pasta is ready, drain it and mix it into the tomato base. Add the prepared rocket, then season with salt and pepper to taste. Toss everything thoroughly.
+4. As soon as the pasta is ready, drain it and mix it into the tomato base. Add the prepared rocket, then season with pepper to taste. Toss everything thoroughly.
 5. To serve, sprinkle with grated Parmesan and the toasted pine nuts.
 6. For an even more intense flavour, use a little of the seasoned oil from the sun-dried tomatoes to fry the shallots.

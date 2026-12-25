@@ -60,13 +60,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -84,7 +77,7 @@ nutrition:
     carbs_g: 15.2
     fiber_g: 3.7
     sugar_g: 1.9
-    sodium_mg: 82
+    sodium_mg: 19
     availableCarb_g: 11.5
   glycemic:
     gi: 31
@@ -95,8 +88,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -108,13 +101,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.6
+    nrf: 17.5
     nr: 23.7
-    lim: 7.1
+    lim: 6.1
     penalties:
       satFat: 5.7
       freeSugar: 0.2
-      sodium: 1.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "tahini"
@@ -178,7 +171,7 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Put the chickpeas, lemon juice, tahini and garlic-infused oil in a food processor or blender and blend to a thick paste.
-3. Season with salt and pepper, then keep the motor running and add the water a little at a time until the hummus is as loose and smooth as you like it.
+3. Season with pepper, then keep the motor running and add the water a little at a time until the hummus is as loose and smooth as you like it.
 4. Spoon into a bowl and serve with crackers or raw vegetable sticks.
 5. A pinch of ground cumin or paprika blended in with the seasoning gives it more depth.
-6. Taste before serving and adjust the lemon, salt and water.
+6. Taste before serving and adjust the lemon and water.

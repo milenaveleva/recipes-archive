@@ -78,16 +78,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp black pepper
     group: Pantry and spices
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 57.9
     fiber_g: 13.1
     sugar_g: 11.2
-    sodium_mg: 3244
+    sodium_mg: 2099
     availableCarb_g: 44.8
   glycemic:
     gi: 48
@@ -131,8 +121,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -142,15 +132,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 2
-    band: poor
-    nrf: 14.8
+    score: 3
+    band: low
+    nrf: 21.5
     nr: 46.1
-    lim: 31.3
+    lim: 24.6
     penalties:
       satFat: 11.8
       freeSugar: 0.4
-      sodium: 19.1
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -176,8 +166,8 @@ nutrition:
     iron: 35
     magnesium: 35
     choline: 30
-    manganese: 28
     zinc: 27
+    manganese: 27
     pantothenicAcid: 24
     vitC: 22
     potassium: 21
@@ -232,10 +222,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the extra virgin olive oil in a frying pan over medium heat. Add the finely crushed garlic and fry for about 1 minute until fragrant, taking care that it does not burn.
-2. Pour in the canned tomatoes, season with salt and pepper, then simmer over low heat for 10–12 minutes until slightly thickened. Finally, stir in the finely chopped fresh basil.
-3. Bring a pan of lightly salted water to the boil. Dip the thin flatbreads one at a time into the hot water for just 2–3 seconds, so they soften without falling apart.
+2. Pour in the canned tomatoes, season with pepper, then simmer over low heat for 10–12 minutes until slightly thickened. Finally, stir in the finely chopped fresh basil.
+3. Bring a pan of water to the boil. Dip the thin flatbreads one at a time into the hot water for just 2–3 seconds, so they soften without falling apart.
 4. Lay one softened flatbread on a plate or baking dish, spread it with the hot basil tomato sauce and sprinkle generously with finely grated aged pecorino. Continue layering for another 3 layers.
 5. Stir the barely simmering water with a spoon to make a whirlpool and carefully slide in the eggs, cracked one at a time. Cook for 3 minutes, until the whites have set but the yolks are still soft and runny.
 6. Place a freshly poached egg on top of each warm, cheesy flatbread stack. Sprinkle with a little more pecorino, freshly ground black pepper and fresh basil leaves. Serve hot straight away.
 7. Dip the flatbreads in the hot water or broth only for a moment, or they become too soft.
-8. Sardinian pecorino adds a pleasantly sharp, salty flavour, so go easy on the salt in the tomato sauce.

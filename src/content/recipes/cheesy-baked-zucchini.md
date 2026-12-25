@@ -95,15 +95,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -123,7 +114,7 @@ nutrition:
     carbs_g: 14.5
     fiber_g: 3.9
     sugar_g: 8.4
-    sodium_mg: 304
+    sodium_mg: 265
     availableCarb_g: 10.3
   glycemic:
     gi: 16
@@ -140,20 +131,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 7
     band: high
-    nrf: 58.6
+    nrf: 59.1
     nr: 80
-    lim: 21.4
+    lim: 20.8
     penalties:
       satFat: 16.8
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -225,7 +216,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200–205 °C and have ready a baking dish of about 25 × 30 cm. Peel the onion and cut it, the zucchini and the pepper into large chunks. Halve the cherry tomatoes. Put the vegetables in the dish, sprinkle with the oregano, garlic powder, salt and pepper, drizzle with the olive oil and toss well.
+1. Preheat the oven to 200–205 °C and have ready a baking dish of about 25 × 30 cm. Peel the onion and cut it, the zucchini and the pepper into large chunks. Halve the cherry tomatoes. Put the vegetables in the dish, sprinkle with the oregano, garlic powder and pepper, drizzle with the olive oil and toss well.
 2. Roast at 200–205 °C for 20–25 minutes.
 3. Take the dish out, grate the mozzarella over the top on the coarse side of a grater (or tear it over), then return it to the oven for another 10–15 minutes, until the cheese has melted and turned golden.
 4. Divide into portions, sprinkle with roughly chopped fresh basil and serve.

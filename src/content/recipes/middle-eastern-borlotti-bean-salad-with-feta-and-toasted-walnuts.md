@@ -107,16 +107,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Spiced dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Spiced dressing
     quantity: 1
@@ -172,7 +162,7 @@ nutrition:
     carbs_g: 75.7
     fiber_g: 18.5
     sugar_g: 11.8
-    sodium_mg: 1503
+    sodium_mg: 931
     availableCarb_g: 57.2
   glycemic:
     gi: 47
@@ -184,25 +174,25 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 4
-    band: low
-    nrf: 29.5
-    nr: 46.1
-    lim: 16.6
+    score: 5
+    band: moderate
+    nrf: 33.1
+    nr: 46
+    lim: 12.9
     penalties:
       satFat: 6.3
       freeSugar: 0.7
-      sodium: 9.7
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
@@ -229,7 +219,7 @@ nutrition:
     magnesium: 35
     pantothenicAcid: 33
     vitB12: 26
-    calcium: 25
+    calcium: 24
     potassium: 23
     niacin: 21
     vitE: 18
@@ -291,7 +281,7 @@ createdAt: "2026-12-22"
 1. Soak the borlotti beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the beans in a sieve under cold water and drain well. Halve the cherry tomatoes. Halve the cucumber lengthways, scoop out the seeds and slice into half-moons. Slice the red onion thinly and finely chop the parsley and mint leaves.
 3. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, taking care not to burn them. Let them cool, then chop roughly.
-4. In a small bowl, mix the freshly squeezed lemon juice, the crushed garlic, the cumin, salt and freshly ground black pepper. Drizzle in the olive oil in a thin stream, whisking until the dressing is smooth and emulsified.
+4. In a small bowl, mix the freshly squeezed lemon juice, the crushed garlic, the cumin and freshly ground black pepper. Drizzle in the olive oil in a thin stream, whisking until the dressing is smooth and emulsified.
 5. In a large bowl, toss the drained beans, tomatoes, cucumber and red onion with the dressing. Leave for 5–10 minutes for the flavours to come together, then gently fold in the chopped parsley and mint.
 6. Spread the bean salad in deep plates or on a large platter. Crumble the creamy feta over the top and scatter with the toasted walnuts and the pomegranate seeds.
 7. Warm the pitas for a few minutes in a frying pan or toaster until soft, cut them into wedges and serve alongside the salad.

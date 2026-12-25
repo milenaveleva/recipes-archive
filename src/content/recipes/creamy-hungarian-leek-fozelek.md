@@ -97,16 +97,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: For cooking and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For cooking and seasoning
     quantity: 1
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 45.4
     fiber_g: 6.2
     sugar_g: 8.8
-    sodium_mg: 1041
+    sodium_mg: 468
     availableCarb_g: 39.1
   glycemic:
     gi: 66
@@ -178,25 +168,25 @@ nutrition:
     measuredGiPct: 39
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
+    score: 7
+    band: high
+    nrf: 55.2
     nr: 64.7
-    lim: 18.3
+    lim: 9.5
     penalties:
       satFat: 2.1
       freeSugar: 0.2
-      sodium: 15.9
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "leeks"
@@ -274,10 +264,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the leeks thoroughly, including between the layers, trim off the roots and the toughest dark green tops, and slice into rounds about 1–1.5 cm thick. Peel the potatoes and cut them into small, even dice so they cook quickly and creamily. Crush the garlic finely.
-2. Heat the olive oil in a heavy-based pan over medium heat. Add the leeks and a pinch of salt and sweat them, covered, over gentle heat for 8–10 minutes. Don't let them brown; they should just collapse and release their natural sweetness.
-3. Stir the crushed garlic and diced potatoes into the softened leeks, then pour in the warm vegetable broth. Add the bay leaves and season with the crumbled marjoram, salt and freshly ground black pepper. Bring to the boil, then cover and simmer gently for 12–15 minutes until the potatoes are completely tender.
+2. Heat the olive oil in a heavy-based pan over medium heat. Add the leeks and sweat them, covered, over gentle heat for 8–10 minutes. Don't let them brown; they should just collapse and release their natural sweetness.
+3. Stir the crushed garlic and diced potatoes into the softened leeks, then pour in the warm vegetable broth. Add the bay leaves and season with the crumbled marjoram and freshly ground black pepper. Bring to the boil, then cover and simmer gently for 12–15 minutes until the potatoes are completely tender.
 4. Make the thickener: in a small bowl whisk most of the flour (keep about a tablespoon for the onions) smooth with the sour cream and a few spoonfuls of the hot cooking liquid, so the sour cream won't curdle. Pour it slowly into the stew, stirring constantly, bring back to the boil and simmer for 3–4 minutes to thicken. Finally stir in the cider vinegar for a gentle, balanced acidity, taste, and remove the bay leaves.
-5. While the stew rests, make the topping: peel the onion, slice it into thin rings and separate them. Toss them in the remaining flour, then fry in the hot sunflower oil in a frying pan for 2–3 minutes until crisp and golden. Drain on kitchen paper and salt lightly.
+5. While the stew rests, make the topping: peel the onion, slice it into thin rings and separate them. Toss them in the remaining flour, then fry in the hot sunflower oil in a frying pan for 2–3 minutes until crisp and golden. Drain on kitchen paper.
 6. Ladle the creamy leek főzelék into deep plates, pile the hot, golden fried onion rings on top and sprinkle with freshly chopped parsley. It is a filling vegetable main on its own, or serve it with a fried egg or crusty homemade bread.
 7. For an extra creamy texture, take out a ladleful or two of the cooked leek and potato before thickening, blend until silky with a stick blender and stir back in.
 8. Don't throw away the greener parts of the leeks: the tender green leaves can go into the stew, and the tougher outer layers are worth saving for vegetable stock.

@@ -81,16 +81,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Seasoning and serving
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¾ tsp ground black pepper
     group: Seasoning and serving
     quantity: 0.75
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 28.2
     fiber_g: 3
     sugar_g: 7.2
-    sodium_mg: 927
+    sodium_mg: 355
     availableCarb_g: 25.2
   glycemic:
     gi: 50
@@ -151,25 +141,25 @@ nutrition:
     measuredGiPct: 9
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 20.7
+    nrf: 27.3
     nr: 40
-    lim: 19.3
+    lim: 12.7
     penalties:
       satFat: 6.7
       freeSugar: 2
-      sodium: 10.7
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
@@ -242,8 +232,8 @@ createdAt: "2026-12-22"
 
 1. Put the eggs in a saucepan, cover with cold water, and boil for exactly 9–10 minutes from the moment it boils, until hard. Cool them immediately in cold water, then peel carefully.
 2. Halve the hard-boiled eggs lengthways. Gently lift the yolks out into a bowl and set the whites aside for serving.
-3. Add the olive oil, 1 tablespoon of the mustard, 1 tablespoon of the plant-based sour cream, a little salt and freshly ground black pepper to the yolks. Mash and whisk with a fork or small whisk into a silky, smooth cream.
-4. In another bowl, make the classic tartar sauce: mix the Greek yogurt with the remaining plant-based sour cream and mustard. Season with a little fresh lemon juice, the honey and a pinch of salt and pepper until you have a balanced, mild sauce.
+3. Add the olive oil, 1 tablespoon of the mustard, 1 tablespoon of the plant-based sour cream and a little freshly ground black pepper to the yolks. Mash and whisk with a fork or small whisk into a silky, smooth cream.
+4. In another bowl, make the classic tartar sauce: mix the Greek yogurt with the remaining plant-based sour cream and mustard. Season with a little fresh lemon juice, the honey and a pinch of pepper until you have a balanced, mild sauce.
 5. Spread the cool tartar sauce evenly over the bottom of a serving platter.
 6. Put the yolk cream into a piping bag (or use two teaspoons) and fill the hollows of the egg whites generously. Arrange the filled eggs on the bed of tartar sauce.
 7. Sprinkle the tops with a pinch of sweet paprika, garnish with finely chopped fresh parsley and serve straight away with fresh whole-wheat rolls for the perfect Hungarian brunch.

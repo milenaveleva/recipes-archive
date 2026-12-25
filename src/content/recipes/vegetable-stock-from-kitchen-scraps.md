@@ -56,16 +56,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt (to taste)
-    quantity: 1
-    unit: pinch
-    item: salt
-    note: to taste
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 14
@@ -76,7 +66,7 @@ nutrition:
     carbs_g: 3.1
     fiber_g: 0.6
     sugar_g: 1.2
-    sodium_mg: 39
+    sodium_mg: 1
     availableCarb_g: 2.5
   glycemic:
     gi: 25
@@ -88,25 +78,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.3
-    nr: 53.4
-    lim: 13.2
+    score: 7
+    band: high
+    nrf: 52.4
+    nr: 53.3
+    lim: 0.9
     penalties:
       satFat: 0.5
       freeSugar: 0
-      sodium: 12.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "onion"

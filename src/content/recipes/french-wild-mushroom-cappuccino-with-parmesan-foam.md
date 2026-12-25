@@ -83,16 +83,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Mushroom soup
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Mushroom soup
     quantity: 1
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 14.3
     fiber_g: 2.9
     sugar_g: 5.7
-    sodium_mg: 1102
+    sodium_mg: 530
     availableCarb_g: 11.5
   glycemic:
     gi: 40
@@ -144,26 +134,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 26
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 2
-    band: poor
-    nrf: 13.8
-    nr: 45.2
-    lim: 31.4
+    score: 4
+    band: low
+    nrf: 26.4
+    nr: 45.1
+    lim: 18.7
     penalties:
       satFat: 6.7
       freeSugar: 0.3
-      sodium: 24.4
+      sodium: 11.7
     coverage: 0.88
     energySources:
       - name: "extra virgin olive oil"
@@ -240,8 +230,8 @@ createdAt: "2026-12-22"
 1. Clean the cremini and wild mushrooms and slice them thinly. Peel and finely chop the shallots.
 2. Heat half of the olive oil in a deep saucepan, add the shallots and cook over medium heat until translucent, 3–4 minutes.
 3. Add all the sliced mushrooms and the thyme. Fry over medium heat for 8–10 minutes, until the mushrooms release their liquid, it evaporates and they turn a deep golden brown.
-4. Pour in the vegetable broth, add the salt and pepper and bring to the boil. Lower the heat and simmer gently for 15 minutes so the flavours come together.
-5. Take the soup off the heat, pour in the cream, then blend with a stick blender or in a blender on high until completely smooth and velvety. Taste and adjust the salt and pepper.
+4. Pour in the vegetable broth, add the pepper and bring to the boil. Lower the heat and simmer gently for 15 minutes so the flavours come together.
+5. Take the soup off the heat, pour in the cream, then blend with a stick blender or in a blender on high until completely smooth and velvety. Taste and adjust the pepper.
 6. For the Parmesan foam, gently warm the milk in a small saucepan with the remaining olive oil and the finely grated Parmesan. Heat only until the cheese melts; do not boil.
 7. Froth the warm Parmesan milk with a milk frother or stick blender until a soft, airy, thick foam forms on top.
 8. Pour the hot soup into cups or small bowls and gently spoon the Parmesan foam on top. Finish with a little ground pepper and a few fresh thyme leaves.

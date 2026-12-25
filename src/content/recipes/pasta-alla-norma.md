@@ -74,15 +74,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 85.7
     fiber_g: 15.9
     sugar_g: 16.4
-    sodium_mg: 1001
+    sodium_mg: 419
     availableCarb_g: 69.7
   glycemic:
     gi: 41
@@ -122,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -133,15 +124,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.7
+    nrf: 40.1
     nr: 47.6
-    lim: 11.9
+    lim: 7.5
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 7.7
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -221,11 +212,11 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation and frying the vegetables:** Wash the aubergines, cut them into cubes of about 2 cm, sprinkle with a pinch of salt and leave to stand for 10 minutes on a clean kitchen towel so they release their excess moisture.
+1. **Preparation and frying the vegetables:** Wash the aubergines, cut them into cubes of about 2 cm and leave to stand for 10 minutes on a clean kitchen towel so they release their excess moisture.
 2. In a larger, deep frying pan, heat 3-4 tablespoons of extra virgin olive oil. Add the aubergine cubes and fry them over medium-high heat for about 8-10 minutes until golden brown and soft, then take them out onto a plate.
 3. **Making the sauce and the pasta:** To the oil left in the pan add the thinly sliced fresh garlic and a pinch of chilli flakes. Fry for 1 minute until fragrant, but take care that it does not burn.
-4. Pour in the canned chopped tomatoes and season with fine salt and freshly ground black pepper. Simmer the sauce over low heat for 12-15 minutes, until pleasantly thickened. At the end stir in the torn fresh basil leaves.
-5. Meanwhile, bring plenty of lightly salted water to the boil in a large pot and cook the dry penne for 1 minute less than the time on the packet, so that it stays perfectly 'al dente'. Drain, but set aside 1 ladleful of the cooking water.
+4. Pour in the canned chopped tomatoes and season with freshly ground black pepper. Simmer the sauce over low heat for 12-15 minutes, until pleasantly thickened. At the end stir in the torn fresh basil leaves.
+5. Meanwhile, bring plenty of water to the boil in a large pot and cook the dry penne for 1 minute less than the time on the packet, so that it stays perfectly 'al dente'. Drain, but set aside 1 ladleful of the cooking water.
 6. **Assembly and serving:** Toss the cooked penne into the thick tomato sauce together with three quarters of the fried aubergine cubes. If necessary, add a few tablespoons of cooking water for a silky texture.
 7. Serve the hot pasta in deep plates, topped with the reserved crisp aubergine cubes, fresh basil leaves and plenty of crumbled creamy ricotta.
 8. For the real Sicilian experience, fry the aubergine crisp in good-quality olive oil; the starch in the pasta cooking water helps the sauce coat the penne beautifully.

@@ -58,15 +58,6 @@ ingredients:
     fdcId: 169977
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ lemon, juiced
     quantity: 0.5
     item: lemon
@@ -136,7 +127,7 @@ nutrition:
     carbs_g: 97.6
     fiber_g: 13.9
     sugar_g: 36.9
-    sodium_mg: 760
+    sodium_mg: 188
     availableCarb_g: 83.6
   glycemic:
     gi: 39
@@ -148,7 +139,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -160,13 +151,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 87.7
-    nr: 99.5
-    lim: 11.8
+    nrf: 92.4
+    nr: 99.4
+    lim: 7
     penalties:
       satFat: 2
       freeSugar: 3.5
-      sodium: 6.3
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -251,7 +242,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F). Bake the sweet potatoes on a baking sheet for 45–60 minutes until a fork slides in easily.
 2. Meanwhile, cook the garlic and onion in the oil in a large pan over medium-high heat for 5–10 minutes, stirring now and then, until soft and translucent.
-3. Add the cabbage, salt and 120 ml water, cover and cook over medium heat for 30–40 minutes until the cabbage is tender, stirring occasionally and adding a splash more water if it dries out. Squeeze in the lemon half at the end.
+3. Add the cabbage and 120 ml water, cover and cook over medium heat for 30–40 minutes until the cabbage is tender, stirring occasionally and adding a splash more water if it dries out. Squeeze in the lemon half at the end.
 4. Split the sweet potatoes, mash each side lightly with a fork and pack in as much cabbage as they will hold.
 5. Just before serving, warm the olive oil, honey, lemon juice and ginger in a small pan over medium-high heat, stirring for 1–2 minutes until it bubbles and thickens slightly. Spoon it over the potatoes and finish with parsley.
 6. Double the sauce if you are serving four.

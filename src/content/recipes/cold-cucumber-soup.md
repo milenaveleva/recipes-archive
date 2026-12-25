@@ -68,13 +68,6 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: cucumber slices, fresh herbs and cracked black pepper, to garnish (optional)
     item: cucumber slices, fresh herbs and cracked black pepper, to garnish
     note: optional
@@ -91,7 +84,7 @@ nutrition:
     carbs_g: 19.1
     fiber_g: 2.3
     sugar_g: 5.8
-    sodium_mg: 106
+    sodium_mg: 11
     availableCarb_g: 16.7
   glycemic:
     gi: 20
@@ -115,13 +108,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.1
+    nrf: 20
     nr: 27.1
-    lim: 8
+    lim: 7.1
     penalties:
       satFat: 7
       freeSugar: 0
-      sodium: 1
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -195,7 +188,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Put the cucumbers, cashews, garlic, olive oil, vinegar and water in a high-speed blender.
-2. Blend for 1–2 minutes, until completely smooth, adding a little more cold water if it is too thick. Season with salt.
+2. Blend for 1–2 minutes, until completely smooth, adding a little more cold water if it is too thick.
 3. Chill for at least 1 hour.
 4. Serve cold, topped with cucumber slices, herbs, cracked pepper and a few drops of olive oil.
 5. Soaking the cashews in hot water for 15 minutes first gives a smoother soup in an ordinary blender.

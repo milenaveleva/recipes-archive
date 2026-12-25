@@ -84,15 +84,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: fried
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tbsp extra virgin olive oil
     quantity: 1
     unit: tbsp
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 38.6
     fiber_g: 4.2
     sugar_g: 4.7
-    sodium_mg: 184
+    sodium_mg: 158
     availableCarb_g: 34.4
   glycemic:
     gi: 61
@@ -133,15 +124,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.5
+    score: 5
+    band: moderate
+    nrf: 32
     nr: 38
-    lim: 6.5
+    lim: 6
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -212,7 +203,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the oats, oat bran, rice flour, baking powder, cinnamon and salt in a food processor or blender and blitz until fine.
+1. Put the oats, oat bran, rice flour, baking powder and cinnamon in a food processor or blender and blitz until fine.
 2. Add the bananas and eggs, then pour in the oat milk gradually, blending until you have a batter that runs slowly off a spoon.
 3. Let the batter rest for 15 minutes; it will thicken, so stir in a little more milk if it is too stiff to pour.
 4. Brush a non-stick frying pan with a little oil and set it over a medium heat.

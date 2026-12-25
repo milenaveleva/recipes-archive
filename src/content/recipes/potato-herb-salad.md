@@ -114,13 +114,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: freshly cracked black pepper, to taste
     item: freshly cracked black pepper
     note: to taste
@@ -158,7 +151,7 @@ nutrition:
     carbs_g: 49.2
     fiber_g: 5.3
     sugar_g: 7.3
-    sodium_mg: 146
+    sodium_mg: 51
     availableCarb_g: 43.9
   glycemic:
     gi: 71
@@ -175,20 +168,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 7
     band: high
-    nrf: 50.5
+    nrf: 52.3
     nr: 56.7
-    lim: 6.3
+    lim: 4.4
     penalties:
       satFat: 0.6
       freeSugar: 2.8
-      sodium: 2.8
+      sodium: 1
     coverage: 1
     energySources:
       - name: "red potatoes"

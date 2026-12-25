@@ -35,16 +35,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Broccoli
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ¼ tsp ground black pepper
     group: Broccoli
     quantity: 0.25
@@ -142,16 +132,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Tahini sauce
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 120 ml hot water
     group: Tahini sauce
     quantity: 120
@@ -223,7 +203,7 @@ nutrition:
     carbs_g: 121.4
     fiber_g: 23.8
     sugar_g: 19.3
-    sodium_mg: 769
+    sodium_mg: 197
     availableCarb_g: 96.8
   glycemic:
     gi: 44
@@ -235,25 +215,25 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 46.7
-    nr: 54.8
-    lim: 8.1
+    nrf: 49
+    nr: 54.7
+    lim: 5.8
     penalties:
       satFat: 3.8
       freeSugar: 1.2
-      sodium: 3.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -340,7 +320,7 @@ createdAt: "2026-11-29"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the quinoa and simmer it in twice its volume of water for 15 minutes, then leave covered for 5 minutes, fluff and spread out to cool and dry a little.
-3. Heat the oven to 220 °C. Toss the broccoli with the olive oil, salt and pepper on one tray, and the chickpeas, patted dry, with the oil and harissa seasoning on another. Roast for 25–30 minutes, shaking the trays halfway, until the broccoli is charred at the edges and the chickpeas are crisp.
-4. Whisk the tahini, lemon zest and juice, honey, coconut aminos, garlic and salt, then whisk in the hot water a little at a time until smooth and pourable.
+3. Heat the oven to 220 °C. Toss the broccoli with the olive oil and pepper on one tray, and the chickpeas, patted dry, with the oil and harissa seasoning on another. Roast for 25–30 minutes, shaking the trays halfway, until the broccoli is charred at the edges and the chickpeas are crisp.
+4. Whisk the tahini, lemon zest and juice, honey, coconut aminos and garlic, then whisk in the hot water a little at a time until smooth and pourable.
 5. Heat the olive oil in a large non-stick or cast-iron pan over medium-high heat. Add the quinoa in an even layer and cook without stirring for 4–5 minutes until golden underneath, then turn and repeat until crisp in places.
 6. Divide the quinoa between bowls and top with the broccoli, chickpeas and avocado. Drizzle with the tahini sauce and finish with parsley, chives and lemon wedges.

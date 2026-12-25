@@ -102,16 +102,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Shaking prawns
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 160 g brown jasmine rice, dry
     group: Salad bed and sides
     quantity: 160
@@ -162,7 +152,7 @@ nutrition:
     carbs_g: 92.6
     fiber_g: 7.4
     sugar_g: 20.7
-    sodium_mg: 1182
+    sodium_mg: 1106
     availableCarb_g: 85.2
   glycemic:
     gi: 59
@@ -186,13 +176,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
+    nrf: 40.2
     nr: 53.4
-    lim: 13.6
+    lim: 13.1
     penalties:
       satFat: 2.4
       freeSugar: 4.1
-      sodium: 7.1
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -272,9 +262,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the brown jasmine rice well in cold water, then cook it in twice its volume of lightly salted water until tender, about 25–30 minutes. Turn off the heat and leave covered until serving.
+1. Rinse the brown jasmine rice well in cold water, then cook it in twice its volume of water until tender, about 25–30 minutes. Turn off the heat and leave covered until serving.
 2. Rinse the prawns and pat them completely dry with kitchen paper (this is essential for good browning). Crush and finely chop the garlic and cut the shallots into thin wedges.
-3. In a small bowl, mix the soy sauce, oyster sauce, honey and half the black pepper for the sauce. In another small bowl, squeeze the juice of 1 lime and mix it with a pinch of salt and the remaining black pepper for the traditional Vietnamese dip (muối tiêu chanh).
+3. In a small bowl, mix the soy sauce, oyster sauce, honey and half the black pepper for the sauce. In another small bowl, squeeze the juice of 1 lime and mix it with the remaining black pepper for the traditional Vietnamese dip (muối tiêu chanh).
 4. Heat the sunflower oil in a wok or heavy frying pan over high heat until smoking. Add the prawns in a single layer and cook for 1–2 minutes, shaking and tossing, until they are pink and seared.
 5. Add the garlic and shallot and keep shaking for another 30–40 seconds until intensely fragrant.
 6. Pour the sauce over the prawns and add the olive oil. Shake and toss the pan vigorously (the lúc lắc technique) for 1 minute until the prawns are coated in a glossy, thick glaze. Turn off the heat.

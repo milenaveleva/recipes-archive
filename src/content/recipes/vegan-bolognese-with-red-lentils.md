@@ -129,15 +129,6 @@ ingredients:
     fdcId: 169738
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -157,7 +148,7 @@ nutrition:
     carbs_g: 98.3
     fiber_g: 16.1
     sugar_g: 14.6
-    sodium_mg: 750
+    sodium_mg: 712
     availableCarb_g: 82
   glycemic:
     gi: 40
@@ -181,13 +172,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.8
+    nrf: 52.1
     nr: 59.7
-    lim: 7.9
+    lim: 7.6
     penalties:
       satFat: 1.6
       freeSugar: 0.7
-      sodium: 5.7
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -271,7 +262,7 @@ createdAt: "2026-11-22"
 ## Method
 
 1. Finely chop the onion, carrots and celery. Heat the olive oil in a large pot, then sweat the vegetables over low heat, stirring occasionally, for about 8 minutes, until soft and lightly browned. Add the crushed garlic and fry briefly until fragrant.
-2. Stir in the vegan mince, turn up the heat and fry, stirring constantly, until browned, breaking it into smaller pieces with a wooden spoon. Add the tomato paste, let it caramelise briefly, then pour in the passata and the vegetable broth. Add the rinsed red lentils, the finely chopped rosemary and basil, and season with salt and pepper.
+2. Stir in the vegan mince, turn up the heat and fry, stirring constantly, until browned, breaking it into smaller pieces with a wooden spoon. Add the tomato paste, let it caramelise briefly, then pour in the passata and the vegetable broth. Add the rinsed red lentils, the finely chopped rosemary and basil, and season with pepper.
 3. Turn the heat down to the minimum and let the sauce bubble gently, uncovered, for at least an hour. Stir occasionally and, if needed, add a little more broth or water. The vegetables must be completely soft and the sauce thick and uniform.
 4. Serve the finished sauce with freshly cooked pasta. If you like, sprinkle with vegan cheese.
 5. The sauce tastes even better if it rests in the fridge overnight, so the flavours can meld.

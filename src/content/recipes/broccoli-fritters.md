@@ -106,16 +106,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 308
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 27.9
     fiber_g: 6.3
     sugar_g: 2.9
-    sodium_mg: 690
+    sodium_mg: 117
     availableCarb_g: 21.1
   glycemic:
     gi: 54
@@ -137,26 +127,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 72
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 8
     band: high
-    nrf: 69.8
+    nrf: 77.8
     nr: 84.2
-    lim: 14.5
+    lim: 6.4
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 9.7
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -236,8 +226,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Break the broccoli into florets and cut the stalk into cubes. Cook in lightly salted water until tender, then drain, let it cool and chop finely.
-2. Crush the garlic. In a bowl, mix the chopped broccoli with the garlic, the oregano, the eggs, the plant cream, the flour, the salt and the pepper. Rest the mixture in the fridge for 30 minutes.
+1. Break the broccoli into florets and cut the stalk into cubes. Cook in water until tender, then drain, let it cool and chop finely.
+2. Crush the garlic. In a bowl, mix the chopped broccoli with the garlic, the oregano, the eggs, the plant cream, the flour and the pepper. Rest the mixture in the fridge for 30 minutes.
 3. Heat oil in a non-stick frying pan over medium heat. Using a spoon, form small fritters from the mixture in the pan.
 4. Fry the fritters golden brown on both sides.
 5. Serve with boiled potatoes and tartare sauce.

@@ -170,16 +170,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 508
@@ -190,7 +180,7 @@ nutrition:
     carbs_g: 51.8
     fiber_g: 16.6
     sugar_g: 18.2
-    sodium_mg: 278
+    sodium_mg: 202
     availableCarb_g: 35.1
   glycemic:
     gi: 25
@@ -214,13 +204,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 87.9
+    nrf: 88.6
     nr: 95.8
-    lim: 7.9
+    lim: 7.2
     penalties:
       satFat: 5.3
       freeSugar: 0.2
-      sodium: 2.4
+      sodium: 1.7
     coverage: 0.99
     energySources:
       - name: "marinated tempeh"
@@ -307,6 +297,6 @@ createdAt: "2026-12-22"
 
 1. Soak the kidney beans overnight, then simmer them in fresh water until tender, about 1 hour, and drain.
 2. Peel and finely chop the onion, garlic and chilli. Wash the bell pepper, remove the seeds and dice finely. Crumble the tempeh into small pieces. Finely grate the cheese. Halve the zucchini lengthways and scoop out the seedy centres with a spoon.
-3. Heat the olive oil in a frying pan and soften the onion and garlic until translucent. Add the diced pepper and fry for a few minutes. Then stir in the chilli, the kidney beans, the sweetcorn, the crumbled tempeh and the tomato purée. Season with cumin, oregano, salt and pepper. Cook over low heat for about a minute, then stir in half the grated cheese and take off the heat.
-4. Preheat the oven to 200 °C. Put the zucchini boats in an ovenproof dish and salt them lightly. Fill them with the mixture, sprinkle with the remaining cheese and bake for about 30 minutes. Check with a fork that the zucchini is tender and bake longer if needed. If the top browns too quickly, cover with foil.
+3. Heat the olive oil in a frying pan and soften the onion and garlic until translucent. Add the diced pepper and fry for a few minutes. Then stir in the chilli, the kidney beans, the sweetcorn, the crumbled tempeh and the tomato purée. Season with cumin, oregano and pepper. Cook over low heat for about a minute, then stir in half the grated cheese and take off the heat.
+4. Preheat the oven to 200 °C. Put the zucchini boats in an ovenproof dish. Fill them with the mixture, sprinkle with the remaining cheese and bake for about 30 minutes. Check with a fork that the zucchini is tender and bake longer if needed. If the top browns too quickly, cover with foil.
 5. Serve the baked zucchini with fresh microgreens, lime wedges and a spoonful of plant-based sour cream each.

@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Velvety mushroom base
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Velvety mushroom base
     quantity: 1
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 15.6
     fiber_g: 1.6
     sugar_g: 6.9
-    sodium_mg: 1167
+    sodium_mg: 595
     availableCarb_g: 14
   glycemic:
     gi: 40
@@ -153,8 +143,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 29
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -164,15 +154,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 11.2
-    nr: 38.2
-    lim: 27
+    score: 3
+    band: low
+    nrf: 21.6
+    nr: 38.1
+    lim: 16.5
     penalties:
       satFat: 5.1
       freeSugar: 0.4
-      sodium: 21.4
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -194,8 +184,8 @@ nutrition:
     manganese: 20
     thiamin: 16
     phosphorus: 16
-    potassium: 16
     zinc: 16
+    potassium: 15
     vitB6: 14
     iron: 11
   processing:
@@ -252,7 +242,7 @@ createdAt: "2026-12-22"
 
 1. Clean the cremini mushrooms well and slice them. Finely chop the shallots and the garlic.
 2. Heat the olive oil in a heavy-based pot. Add the shallots and cook over medium heat until translucent, 3–4 minutes.
-3. Add the sliced mushrooms, the garlic, the thyme, the salt and the pepper. Fry over high heat for 6–8 minutes, until the mushrooms are nicely golden and fragrant.
+3. Add the sliced mushrooms, the garlic, the thyme and the pepper. Fry over high heat for 6–8 minutes, until the mushrooms are nicely golden and fragrant.
 4. Pour the broth and lemon juice over the browned mushrooms and boil briskly for 2 minutes.
 5. Pour in the hot vegetable stock, then cover and simmer gently for 15 minutes.
 6. Off the heat, pour in the plant-based cream, then blend the soup with a stick blender until completely smooth and silky.

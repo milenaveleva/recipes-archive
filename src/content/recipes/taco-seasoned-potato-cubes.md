@@ -69,16 +69,6 @@ ingredients:
     fdcId: 9000109
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp sea salt (optional)
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 177
@@ -89,7 +79,7 @@ nutrition:
     carbs_g: 40.1
     fiber_g: 5
     sugar_g: 2
-    sodium_mg: 587
+    sodium_mg: 15
     availableCarb_g: 35.1
   glycemic:
     gi: 78
@@ -100,26 +90,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 51.4
-    nr: 66
-    lim: 14.6
+    nrf: 65.4
+    nr: 65.9
+    lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 14.4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "red potatoes"
@@ -187,5 +177,5 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F) and line a large baking tray with parchment.
 2. Steam the potato cubes over boiling water for 10–15 minutes, until nearly tender, and tip them into a bowl.
-3. Sprinkle over the cumin, garlic powder, oregano, smoked paprika, chipotle and salt and toss until every cube is coated.
+3. Sprinkle over the cumin, garlic powder, oregano, smoked paprika and chipotle and toss until every cube is coated.
 4. Spread the potatoes on the tray in one layer and roast for 20–25 minutes, stirring once halfway, until crisp and browned.

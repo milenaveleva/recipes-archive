@@ -68,16 +68,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 45 g tomato, diced, to serve
     quantity: 45
     unit: g
@@ -97,7 +87,7 @@ nutrition:
     carbs_g: 13.7
     fiber_g: 7.6
     sugar_g: 2.9
-    sodium_mg: 294
+    sodium_mg: 8
     availableCarb_g: 6.1
   glycemic:
     gi: 25
@@ -109,25 +99,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
+    nrf: 38.3
     nr: 47.1
-    lim: 13.5
+    lim: 8.7
     penalties:
       satFat: 8.4
       freeSugar: 0.2
-      sodium: 5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "ripe avocados"
@@ -203,7 +193,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Put the avocados, rosemary, lime juice, onion, garlic, cilantro and salt in a wide bowl.
-2. Mash with a fork until mostly smooth with a few small chunks left. Taste and add more lime or salt if needed.
+1. Put the avocados, rosemary, lime juice, onion, garlic and cilantro in a wide bowl.
+2. Mash with a fork until mostly smooth with a few small chunks left. Taste and add more lime if needed.
 3. Spoon into a serving bowl, scatter the diced tomato on top and serve, or chill until needed.
 4. Lemon juice can replace the lime.

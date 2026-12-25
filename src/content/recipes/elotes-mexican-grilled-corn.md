@@ -80,15 +80,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 6 tortilla chips (nachos)
     group: Optional toppings
     quantity: 6
@@ -118,7 +109,7 @@ nutrition:
     carbs_g: 34.7
     fiber_g: 3.7
     sugar_g: 11
-    sodium_mg: 165
+    sodium_mg: 127
     availableCarb_g: 31
   glycemic:
     gi: 49
@@ -142,13 +133,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
+    nrf: 31.8
     nr: 41
-    lim: 9.8
+    lim: 9.1
     penalties:
       satFat: 6.9
       freeSugar: 0.1
-      sodium: 2.7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "sweetcorn"
@@ -227,7 +218,7 @@ createdAt: "2026-11-14"
 
 1. If using fresh corn, remove the husks and silks, then wash the cobs thoroughly and pat them dry.
 2. Preheat a grill or a pan to medium heat. Grill the corn for about 10-15 minutes, turning regularly, until evenly browned and golden. The lightly charred kernels add extra smoky flavour.
-3. While the corn cooks, mix the Greek yogurt, plant-based sour cream, lime juice, finely crushed garlic and a pinch of salt in a bowl until you get a smooth cream.
+3. While the corn cooks, mix the Greek yogurt, plant-based sour cream, lime juice and finely crushed garlic in a bowl until you get a smooth cream.
 4. Brush the grilled corn with olive oil (optional), then coat generously with the prepared creamy sauce. Sprinkle with grated cheddar, chilli flakes, chopped coriander and crumbled nachos for extra crunch.
 5. Serve the elotes immediately while hot, so the flavours are at their best.
 6. If you like sweet and salty combinations, drizzle a little honey over the finished corn for an extra flavour twist.

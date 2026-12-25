@@ -79,16 +79,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: fried
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 55 g onion, finely chopped
     quantity: 55
     unit: g
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 47.3
     fiber_g: 9.2
     sugar_g: 12.7
-    sodium_mg: 709
+    sodium_mg: 137
     availableCarb_g: 37.6
   glycemic:
     gi: 37
@@ -164,26 +154,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 8
-    band: high
-    nrf: 81.8
+    score: 9
+    band: excellent
+    nrf: 90.7
     nr: 94.1
-    lim: 12.3
+    lim: 3.4
     penalties:
       satFat: 1
       freeSugar: 0.3
-      sodium: 11
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -197,7 +187,7 @@ nutrition:
   micronutrients:
     vitC: 92
     vitK: 75
-    copper: 67
+    copper: 66
     folate: 62
     manganese: 56
     vitB6: 35
@@ -259,7 +249,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the chickpea flour, almond milk, spices and salt into a smooth batter.
+1. Whisk the chickpea flour, almond milk and spices into a smooth batter.
 2. Cook the onion in a non-stick frying pan over medium-high heat for 3–5 minutes until soft. Add the pepper and tomato and cook for 2–3 minutes more.
 3. Pour in the batter and leave it untouched for 2 minutes. When the edges begin to set, break it up with a spatula and keep turning it for 3–4 minutes until cooked through and no longer wet.
 4. Off the heat, stir in most of the herbs and the lemon juice. Serve topped with the remaining herbs.

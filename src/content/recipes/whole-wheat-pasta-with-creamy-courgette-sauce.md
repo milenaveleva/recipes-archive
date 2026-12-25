@@ -105,16 +105,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 200 ml water
     group: Pantry staples
     quantity: 200
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 65.7
     fiber_g: 8.9
     sugar_g: 6
-    sodium_mg: 173
+    sodium_mg: 134
     availableCarb_g: 56.8
   glycemic:
     gi: 47
@@ -160,13 +150,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
+    nrf: 31.6
     nr: 36.7
-    lim: 5.5
+    lim: 5.1
     penalties:
       satFat: 3.9
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -244,8 +234,8 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. First take a larger pot, pour in enough water to cook the pasta, salt it and bring it to the boil over high heat. As soon as the water starts to boil, add the pasta and cook it for 17-18 minutes over medium heat.
-2. Meanwhile, make the courgette sauce: peel and finely chop the onion and garlic. Cut the courgette into smaller cubes. Then take a larger frying pan and heat the olive oil in it over medium heat. As soon as the oil is hot, add the chopped onion, garlic and courgette cubes to the pan and fry for 4-5 minutes over medium heat. Then pour in the water, season with salt and pepper and cook for 7-8 minutes over medium heat.
-3. Drain the cooked pasta. Grate the Parmesan finely. As soon as the courgette is soft in the pan, transfer the mixture to a tall blender jug, pour in the plant-based cooking cream, add the grated Parmesan and the fresh basil, and blend smooth with a stick blender. Pour the blended sauce back into the pan, add the drained pasta and season with salt and pepper.
+1. First take a larger pot, pour in enough water to cook the pasta and bring it to the boil over high heat. As soon as the water starts to boil, add the pasta and cook it for 17-18 minutes over medium heat.
+2. Meanwhile, make the courgette sauce: peel and finely chop the onion and garlic. Cut the courgette into smaller cubes. Then take a larger frying pan and heat the olive oil in it over medium heat. As soon as the oil is hot, add the chopped onion, garlic and courgette cubes to the pan and fry for 4-5 minutes over medium heat. Then pour in the water, season with pepper and cook for 7-8 minutes over medium heat.
+3. Drain the cooked pasta. Grate the Parmesan finely. As soon as the courgette is soft in the pan, transfer the mixture to a tall blender jug, pour in the plant-based cooking cream, add the grated Parmesan and the fresh basil, and blend smooth with a stick blender. Pour the blended sauce back into the pan, add the drained pasta and season with pepper.
 4. Reheat the finished dish over low heat if needed, then serve.
 5. Before serving, sprinkle the portions with finely grated Parmesan and garnish with a few fresh basil leaves.

@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt, for cooking and the dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    note: for cooking and the dressing
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 652
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 51.1
     fiber_g: 14.9
     sugar_g: 18.6
-    sodium_mg: 2406
+    sodium_mg: 1261
     availableCarb_g: 36.1
   glycemic:
     gi: 43
@@ -132,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 41
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 16.1
+    score: 3
+    band: low
+    nrf: 23.7
     nr: 45.8
-    lim: 29.7
+    lim: 22.1
     penalties:
       satFat: 9.2
       freeSugar: 4.5
-      sodium: 16
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "avocado"
@@ -179,7 +169,7 @@ nutrition:
     selenium: 28
     calcium: 27
     vitE: 26
-    iron: 26
+    iron: 25
     vitK: 23
     niacin: 20
     vitA: 19
@@ -234,8 +224,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Soak the lentils for 2 hours, then cook them from dry in lightly salted water until tender (about 10 minutes). Leave the cooked lentils to cool completely.
-2. For the dressing, mix the olive oil, honey, Dijon mustard, a pinch of salt and the ground black pepper in a small bowl.
+1. Soak the lentils for 2 hours, then cook them from dry in water until tender (about 10 minutes). Leave the cooked lentils to cool completely.
+2. For the dressing, mix the olive oil, honey, Dijon mustard and a pinch of the ground black pepper in a small bowl.
 3. Put the salad leaves into a large salad bowl and add the diced avocado, the thinly sliced radishes and the cooled lentils. Dice or crumble the feta over the salad.
 4. Drizzle with the dressing and toss gently. Sprinkle with the roughly chopped walnuts to serve.
 5. For a more filling meal, serve with fresh whole-wheat baguette.

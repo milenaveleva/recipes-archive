@@ -101,16 +101,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Fats and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Fats and seasoning
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 41.3
     fiber_g: 6.8
     sugar_g: 5.6
-    sodium_mg: 1449
+    sodium_mg: 876
     availableCarb_g: 34.4
   glycemic:
     gi: 64
@@ -153,25 +143,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 2
     band: poor
-    nrf: 12.7
+    nrf: 19.6
     nr: 33.9
-    lim: 21.2
+    lim: 14.3
     penalties:
       satFat: 3.3
       freeSugar: 0.3
-      sodium: 17.6
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -251,8 +241,8 @@ createdAt: "2026-12-22"
 1. Gently wipe the shiitake with a damp paper towel, trim off the hard stem ends and slice the caps medium-thick. Set aside a small handful of the nicest slices for serving. Peel and finely chop the shallots and garlic.
 2. In a heavy-based pan, heat most of the olive oil. Add the sliced shiitake. Fry over medium-high heat for 6–8 minutes, until the slices are golden brown and smell deep and nutty.
 3. Add the shallots, the crushed garlic and the picked thyme leaves and fry together for another 2 minutes until the shallots are soft and translucent. Pour in the 100 ml broth and the lemon juice and boil briskly for 2–3 minutes until the liquid has almost completely evaporated.
-4. Pour in the vegetable broth and season with salt and freshly ground black pepper. Bring to the boil, then turn the heat down and simmer, covered, for 12–15 minutes so the rich umami flavours blend.
-5. Take the pan off the heat and blend the soup with a stick blender until completely silky. Stir in the whipping cream and the remaining olive oil, which gives the velouté its gloss. Reheat gently to a simmer (do not boil), then taste and adjust the salt.
+4. Pour in the vegetable broth and season with freshly ground black pepper. Bring to the boil, then turn the heat down and simmer, covered, for 12–15 minutes so the rich umami flavours blend.
+5. Take the pan off the heat and blend the soup with a stick blender until completely silky. Stir in the whipping cream and the remaining olive oil, which gives the velouté its gloss. Reheat gently to a simmer (do not boil), then taste.
 6. In a frying pan, brown the reserved shiitake slices in a few drops of the fat until golden. Slice the baguette diagonally into finger-thick rounds and toast until crisp. Ladle the hot soup into deep bowls, top with the browned shiitake and a few fresh thyme leaves, and serve at once with the toasted baguette.
 7. Never soak shiitake in water to clean them: they soak it up like a sponge and steam instead of browning. A damp cloth or paper towel is enough.
 8. The olive oil stirred in at the end forms a glossy, velvety emulsion with the cream.

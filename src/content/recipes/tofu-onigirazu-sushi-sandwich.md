@@ -103,16 +103,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 473
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 79.6
     fiber_g: 6.7
     sugar_g: 9.3
-    sodium_mg: 416
+    sodium_mg: 264
     availableCarb_g: 72.9
   glycemic:
     gi: 64
@@ -135,7 +125,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -146,13 +136,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
+    nrf: 46.3
     nr: 52.5
-    lim: 7.6
+    lim: 6.2
     penalties:
       satFat: 2.2
       freeSugar: 1.5
-      sodium: 3.8
+      sodium: 2.4
     coverage: 0.59
     energySources:
       - name: "short-grain brown rice"
@@ -226,7 +216,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the brown rice several times in cold water until the water runs clear. Cover with fresh water, bring to the boil and simmer over low heat until tender, about 35 minutes.
-2. Take off the heat and leave to stand, covered. Meanwhile make the seasoning: mix the rice vinegar, the honey and a pinch of salt. Gently fold this into the rice, then leave to cool completely.
+2. Take off the heat and leave to stand, covered. Meanwhile make the seasoning: mix the rice vinegar and the honey. Gently fold this into the rice, then leave to cool completely.
 3. Lay a nori sheet shiny side down on a piece of cling film. Put a portion of rice in the middle of the sheet, then layer the other ingredients on top: the sliced cucumber, the marinated tofu and the braised red cabbage.
 4. Make a quick sauce from the Greek yogurt, sriracha and sesame oil, and drizzle it over the filling. Finally cover with another portion of rice.
 5. Fold the corners of the nori towards the middle like an envelope, then wrap the sandwich tightly in the cling film and shape it. Chill briefly before serving, then cut in half with a sharp knife.

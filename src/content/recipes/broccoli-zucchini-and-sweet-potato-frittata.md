@@ -123,13 +123,6 @@ ingredients:
     fdcId: 87000108
     matchConfidence: medium
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -147,7 +140,7 @@ nutrition:
     carbs_g: 17
     fiber_g: 5.7
     sugar_g: 5.7
-    sodium_mg: 466
+    sodium_mg: 371
     availableCarb_g: 11.3
   glycemic:
     gi: 27
@@ -159,7 +152,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -171,13 +164,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 93.9
+    nrf: 95.5
     nr: 111
-    lim: 17.1
+    lim: 15.5
     penalties:
       satFat: 9.5
       freeSugar: 0
-      sodium: 7.6
+      sodium: 6
     coverage: 1
     energySources:
       - name: "eggs"

@@ -68,13 +68,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 2 tbsp water
     quantity: 2
     unit: tbsp
@@ -108,7 +101,7 @@ nutrition:
     carbs_g: 56
     fiber_g: 10.6
     sugar_g: 13.4
-    sodium_mg: 209
+    sodium_mg: 18
     availableCarb_g: 44.2
   glycemic:
     gi: 35
@@ -125,20 +118,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 9
     band: excellent
-    nrf: 102.3
+    nrf: 104.9
     nr: 106.4
-    lim: 4.1
+    lim: 1.5
     penalties:
       satFat: 0.8
       freeSugar: 0.4
-      sodium: 2.9
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -220,5 +213,5 @@ createdAt: "2026-11-29"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat the grill to high with a rack about 12 cm below it. Core the peppers, cut them into large flat pieces and lay them skin side up on a lined tray.
 3. Grill for 10–15 minutes, until the skins are blackened. Cover the peppers in a bowl for 10–15 minutes, then peel off the skins and chop roughly.
-4. Blend the peppers, chickpeas, garlic, cumin, paprika, lemon juice, water and salt, if using, until smooth, adding a little more water if needed.
+4. Blend the peppers, chickpeas, garlic, cumin, paprika, lemon juice and water, if using, until smooth, adding a little more water if needed.
 5. Serve topped with chopped coriander and a pinch of paprika, with vegetable sticks for dipping.

@@ -109,16 +109,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Seasoning and dressing
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 88.5
     fiber_g: 15.3
     sugar_g: 17.3
-    sodium_mg: 767
+    sodium_mg: 195
     availableCarb_g: 73.1
   glycemic:
     gi: 57
@@ -162,7 +152,7 @@ nutrition:
     measuredGiPct: 2
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -174,13 +164,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.1
+    nrf: 53.9
     nr: 59.3
-    lim: 9.2
+    lim: 5.4
     penalties:
       satFat: 3.7
       freeSugar: 0.4
-      sodium: 5
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -194,7 +184,7 @@ nutrition:
   micronutrients:
     vitK: 183
     vitC: 128
-    manganese: 111
+    manganese: 110
     copper: 101
     niacin: 47
     magnesium: 41
@@ -266,10 +256,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the bulgur in a saucepan, pour over twice its volume of hot, lightly salted water, bring to the boil, then turn the heat to low and cook covered for about 12–14 minutes, until the grains are tender and have absorbed the water. Take off the heat, fluff with a fork and leave to cool to room temperature.
+1. Put the bulgur in a saucepan, pour over twice its volume of hot water, bring to the boil, then turn the heat to low and cook covered for about 12–14 minutes, until the grains are tender and have absorbed the water. Take off the heat, fluff with a fork and leave to cool to room temperature.
 2. In a dry pan over medium heat, toast the walnuts for 2–3 minutes until fragrant and lightly golden. Tip onto a board and, once slightly cooled, chop roughly.
-3. Trim the Brussels sprouts, remove the outer leaves and halve them. Heat 2 tablespoons of the olive oil in a large pan, place the sprouts cut side down and fry over medium-high heat for 6–8 minutes, until a deep golden crust forms. Add the crushed garlic, season with a little salt and black pepper, toss for another 1–2 minutes until the sprouts are tender-crisp, then take off the heat.
-4. In a small bowl, whisk the remaining 2 tablespoons of olive oil with the balsamic vinegar, the honey and a pinch of salt and pepper into a silky dressing.
+3. Trim the Brussels sprouts, remove the outer leaves and halve them. Heat 2 tablespoons of the olive oil in a large pan, place the sprouts cut side down and fry over medium-high heat for 6–8 minutes, until a deep golden crust forms. Add the crushed garlic, season with a little black pepper, toss for another 1–2 minutes until the sprouts are tender-crisp, then take off the heat.
+4. In a small bowl, whisk the remaining 2 tablespoons of olive oil with the balsamic vinegar, the honey and a pinch of pepper into a silky dressing.
 5. In a large bowl, toss the warm bulgur with the caramelised sprouts, the sun-dried tomatoes cut into strips and half of the arugula. Pour over the honey-balsamic dressing and mix well.
 6. Divide the salad between plates, top with the remaining arugula, sprinkle with the toasted walnuts and finish generously with shaved Parmesan. Serve warm or at room temperature.
 7. Brussels sprouts taste best when the cut side is left to brown in the pan rather than steamed: the caramelised layer gives the salad a deep, nutty flavour.

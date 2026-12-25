@@ -42,15 +42,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¼ tsp ground ginger
     quantity: 0.25
     unit: tsp
@@ -146,7 +137,7 @@ nutrition:
     carbs_g: 42.6
     fiber_g: 1.6
     sugar_g: 21.1
-    sodium_mg: 279
+    sodium_mg: 164
     availableCarb_g: 41
   glycemic:
     gi: 64
@@ -158,7 +149,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -170,13 +161,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.3
+    nrf: 6.1
     nr: 23.9
-    lim: 19.6
+    lim: 17.8
     penalties:
       satFat: 3.2
       freeSugar: 11.9
-      sodium: 4.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -228,7 +219,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -247,7 +237,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C and line and lightly oil a loaf tin.
-2. Whisk together the flour, baking soda, baking powder, salt, cinnamon, ginger and nutmeg.
+2. Whisk together the flour, baking soda, baking powder, cinnamon, ginger and nutmeg.
 3. In another bowl, beat the oil, honey, pumpkin, sour cream, eggs and vanilla with an electric mixer until smooth.
 4. Fold the dry ingredients into the wet ones until just combined, pour into the tin and scatter the pumpkin seeds over the top.
 5. Bake for 50–60 minutes, until a skewer pushed into the centre comes out clean.

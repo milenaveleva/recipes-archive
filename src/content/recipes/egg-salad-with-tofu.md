@@ -135,16 +135,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 140
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 3.9
     fiber_g: 1.9
     sugar_g: 1.7
-    sodium_mg: 405
+    sodium_mg: 367
     availableCarb_g: 2
   glycemic:
     gi: 14
@@ -179,13 +169,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.9
+    nrf: 49.1
     nr: 68.3
-    lim: 20.3
+    lim: 19.1
     penalties:
       satFat: 7.5
       freeSugar: 0.2
-      sodium: 12.6
+      sodium: 11.4
     coverage: 0.87
     energySources:
       - name: "firm tofu"
@@ -258,4 +248,4 @@ createdAt: "2026-12-22"
 1. Hard-boil the egg. Roughly chop the capers and finely chop the gherkins, the spring onions and the peeled egg.
 2. Halve the garlic lengthways, remove the green germ and chop the garlic very finely.
 3. In a bowl, mix all the ingredients except the tofu. Add the finely chopped basil, parsley and coriander too.
-4. Crumble or mash the tofu with a fork and gently fold it into the salad. Season with salt and pepper to taste.
+4. Crumble or mash the tofu with a fork and gently fold it into the salad. Season with pepper to taste.

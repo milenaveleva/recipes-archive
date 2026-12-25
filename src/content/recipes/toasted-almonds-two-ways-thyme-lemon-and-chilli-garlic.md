@@ -1,6 +1,6 @@
 ---
 title: "Toasted Almonds Two Ways: Thyme-Lemon and Chilli-Garlic"
-description: "Blanched almonds toasted two ways: with thyme, lemon zest and salt, and in chilli oil with fresh chilli and garlic."
+description: "Blanched almonds toasted two ways: with thyme and lemon zest, and in chilli oil with fresh chilli and garlic."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12993_1777238754244_roasted-almonds-two-ways-thyme-and-chili_d452b77e.jpg
 source:
   name: kifli.hu
@@ -51,15 +51,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: fried
-  - raw: 4 tsp coarse Himalayan salt
-    quantity: 4
-    unit: tsp
-    item: coarse Himalayan salt
-    grams: 24
-    milliliters: 19.71568
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 fresh cayenne chillies
     quantity: 2
     item: fresh cayenne chillies
@@ -94,7 +85,7 @@ nutrition:
     carbs_g: 16.6
     fiber_g: 8.8
     sugar_g: 3.4
-    sodium_mg: 1528
+    sodium_mg: 2
     availableCarb_g: 7.8
   glycemic:
     gi: 16
@@ -105,26 +96,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 25
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.3
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.6
-    nr: 62.6
-    lim: 19
+    score: 7
+    band: high
+    nrf: 58.7
+    nr: 62.5
+    lim: 3.7
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 15.3
+      sodium: 0
     coverage: 1
     energySources:
       - name: "whole blanched almonds"
@@ -199,6 +190,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the thyme version, start toasting 200 g of the almonds in a dry frying pan. Add the picked thyme leaves, the grated lemon zest and the salt. Drizzle with the lemon juice and toast until golden.
+1. For the thyme version, start toasting 200 g of the almonds in a dry frying pan. Add the picked thyme leaves and the grated lemon zest. Drizzle with the lemon juice and toast until golden.
 2. For the chilli version, heat the chilli oil in another frying pan. Add the sliced cayenne chillies and the sliced garlic and fry them. Finally add the remaining 200 g almonds and toast everything together until the almonds take on a good colour.
 3. Toast the almonds over low to medium heat so they don't burn and turn evenly crisp.

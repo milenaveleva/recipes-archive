@@ -83,13 +83,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -107,7 +100,7 @@ nutrition:
     carbs_g: 83.9
     fiber_g: 16.5
     sugar_g: 17.2
-    sodium_mg: 594
+    sodium_mg: 22
     availableCarb_g: 67.4
   glycemic:
     gi: 47
@@ -119,25 +112,25 @@ nutrition:
     measuredGiPct: 27
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 60.3
-    nr: 67.7
-    lim: 7.4
+    nrf: 65.7
+    nr: 67.6
+    lim: 2
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 5.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "buckwheat groats"
@@ -221,9 +214,9 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Soak the dried white beans in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
-2. Put the buckwheat on to cook: rinse it thoroughly several times in warm water, then simmer in one and a half to two times its volume of lightly salted water for about 15 minutes until tender.
+2. Put the buckwheat on to cook: rinse it thoroughly several times in warm water, then simmer in one and a half to two times its volume of water for about 15 minutes until tender.
 3. Prepare the zucchini: cut off the stems and scoop out the seeds with a melon baller or a small spoon. (If using regular zucchini, cut lengthwise and hollow out the seedy part to make little boats.)
 4. Chop the onion and garlic and soften them in a frying pan in a little olive oil. Add the cooked beans, the finely chopped sun-dried tomatoes and the fresh basil leaves.
-5. Mix the cooked buckwheat into the bean base and season with salt and pepper to taste.
+5. Mix the cooked buckwheat into the bean base and season with pepper to taste.
 6. Fill the zucchini with this buckwheat and bean filling and bake in an oven preheated to 190 °C for about 40 minutes until done.
 7. Serve drizzled with balsamic vinegar.

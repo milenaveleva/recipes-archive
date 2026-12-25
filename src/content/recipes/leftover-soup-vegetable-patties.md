@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: For the patties
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: For the patties
     quantity: 1
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 39.2
     fiber_g: 7.6
     sugar_g: 9.5
-    sodium_mg: 1010
+    sodium_mg: 438
     availableCarb_g: 31.2
   glycemic:
     gi: 55
@@ -170,26 +160,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 58.1
-    nr: 78.8
-    lim: 20.7
+    nrf: 64.3
+    nr: 78.7
+    lim: 14.4
     penalties:
       satFat: 9.2
       freeSugar: 0.5
-      sodium: 11.1
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -276,7 +266,7 @@ createdAt: "2026-12-22"
 1. Mash the leftover boiled carrots and parsley root coarsely in a large bowl with a fork or potato masher. A few small pieces are fine; they give the patties a good texture.
 2. Chop the onion and garlic very finely and chop the parsley. Grate the trappista cheese.
 3. Add the chopped onion, crushed garlic, parsley and grated cheese to the mashed vegetables.
-4. Crack in the eggs and sprinkle over the flour and half the breadcrumbs (50 g). Season with the paprika, salt and black pepper. Mix thoroughly, then leave for 10 minutes so the crumbs swell.
+4. Crack in the eggs and sprinkle over the flour and half the breadcrumbs (50 g). Season with the paprika and black pepper. Mix thoroughly, then leave for 10 minutes so the crumbs swell.
 5. With wet hands, shape the mixture into flat, palm-sized patties, then gently coat them in the remaining 50 g of breadcrumbs.
 6. Heat the sunflower oil in a frying pan over medium heat. Fry the patties for 3–4 minutes on each side until evenly golden and crisp.
 7. Drain the patties on kitchen paper and serve hot straight away with cool sour cream.

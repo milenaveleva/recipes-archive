@@ -85,14 +85,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Chickpea salad
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 g nori, shredded (optional)
     group: Chickpea salad
     quantity: 1
@@ -121,7 +113,7 @@ nutrition:
     carbs_g: 73.5
     fiber_g: 13.1
     sugar_g: 8.7
-    sodium_mg: 463
+    sodium_mg: 273
     availableCarb_g: 60.1
   glycemic:
     gi: 48
@@ -133,25 +125,25 @@ nutrition:
     measuredGiPct: 42
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.7
+    nrf: 26.4
     nr: 32.4
-    lim: 7.7
+    lim: 6
     penalties:
       satFat: 3.1
       freeSugar: 0.5
-      sodium: 4.1
+      sodium: 2.4
     coverage: 0.76
     energySources:
       - name: "chickpeas"
@@ -229,6 +221,6 @@ updatedAt: "2026-12-22"
 
 1. Soak the chickpeas overnight, drain, then simmer in fresh water for about 1 hour until tender. Drain and cool.
 2. Mash the chickpeas in a bowl until almost smooth.
-3. Mix in the red onion, celery, mustard, tahini, lemon juice, dill, salt and nori.
+3. Mix in the red onion, celery, mustard, tahini, lemon juice, dill and nori.
 4. Spread the salad over each tortilla, roll up tightly and cut into pinwheels. Serve straight away.
 5. For a grain-free version, spread the salad on long zucchini ribbons cut with a peeler and roll them up.

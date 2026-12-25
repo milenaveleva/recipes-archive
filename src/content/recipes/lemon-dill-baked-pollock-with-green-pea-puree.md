@@ -99,13 +99,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -123,7 +116,7 @@ nutrition:
     carbs_g: 17.2
     fiber_g: 6.1
     sugar_g: 6.7
-    sodium_mg: 801
+    sodium_mg: 515
     availableCarb_g: 11.2
   glycemic:
     gi: 24
@@ -135,25 +128,25 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 49.7
+    nrf: 53.4
     nr: 64.2
-    lim: 14.6
+    lim: 10.8
     penalties:
       satFat: 3.9
       freeSugar: 0.2
-      sodium: 10.5
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -235,7 +228,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Preheat the oven to 190 °C (180 °C for a fan oven).
-2. In a small bowl, mix the olive oil with the garlic, lemon juice, grated lemon zest, salt, pepper and half of the chopped fresh dill.
+2. In a small bowl, mix the olive oil with the garlic, lemon juice, grated lemon zest, pepper and half of the chopped fresh dill.
 3. Rinse the pollock fillets, pat dry with a paper towel and place them on a baking tray lined with baking paper. Brush generously on both sides with the lemon-dill mixture.
 4. Put in the oven and bake for about 18–20 minutes, until the flesh is white and flakes easily (depending on the thickness of the fillets). For the last 2 minutes turn on the grill function so the top browns lightly.
 5. Before serving, sprinkle with the remaining dill and parsley and garnish with lemon slices. For a faster version, fry the fish in a pan in a little olive oil over medium heat for 2–3 minutes on each side until golden.

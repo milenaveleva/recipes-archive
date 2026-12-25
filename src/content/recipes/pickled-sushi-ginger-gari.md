@@ -1,6 +1,6 @@
 ---
 title: Pickled Sushi Ginger (Gari)
-description: Paper-thin slices of young ginger, salted and blanched, then steeped in a sweet rice-vinegar brine until they turn pale pink. A palate cleanser for sushi.
+description: Paper-thin slices of young ginger, blanched then steeped in a sweet rice-vinegar brine until they turn pale pink. A palate cleanser for sushi.
 image: ./images/pickled-sushi-ginger-gari.jpg
 imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1645758971/recipe/b67476f7b1e3d0c36ce7fbb90a724058.jpg
 imageAlt: Pickled Sushi Ginger (Gari)
@@ -22,15 +22,6 @@ ingredients:
     fdcId: 169231
     matchConfidence: medium
     cooking: blanched
-  - raw: 2 tsp salt
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12.2
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 240 ml rice vinegar, unseasoned
     quantity: 240
     unit: ml
@@ -49,15 +40,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 50
@@ -68,7 +50,7 @@ nutrition:
     carbs_g: 11.7
     fiber_g: 0.4
     sugar_g: 7.3
-    sodium_mg: 587
+    sodium_mg: 5
     availableCarb_g: 11.3
   glycemic:
     gi: 58
@@ -79,26 +61,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 61
   nutriScore:
-    grade: E
-    points: 20
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 1
     band: poor
-    nrf: -62.2
-    nr: 17.1
-    lim: 79.3
+    nrf: -11.5
+    nr: 16.8
+    lim: 28.4
     penalties:
       satFat: 0.4
       freeSugar: 27.6
-      sodium: 51.4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "honey"
@@ -153,8 +135,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Scrape the thin skin and any brown spots off the ginger with the edge of a spoon, then slice it as thinly as you can with a vegetable peeler or mandoline, finishing the last piece with a knife.
-2. Toss the slices with 2 tsp salt and leave for 5 minutes to draw out some moisture.
-3. Blanch the ginger in a pot of boiling water for 1–2 minutes (a little longer for mature ginger, to tame the heat), then drain and spread out to cool and dry slightly.
-4. Squeeze the cooled slices to remove excess liquid and pack them into a sterilised jar.
-5. Bring the rice vinegar, honey and 1 tsp salt to the boil in a small pan, stirring until dissolved, and let it bubble until the sharp vinegar smell softens.
-6. Let the brine cool for a minute, pour it over the ginger, stir, then seal and refrigerate once cool. It turns pink after a few hours and is best after a day; keep in the fridge and always use clean utensils.
+2. Blanch the ginger in a pot of boiling water for 1–2 minutes (a little longer for mature ginger, to tame the heat), then drain and spread out to cool and dry slightly.
+3. Squeeze the cooled slices to remove excess liquid and pack them into a sterilised jar.
+4. Bring the rice vinegar and honey to the boil in a small pan, stirring until dissolved, and let it bubble until the sharp vinegar smell softens.
+5. Let the brine cool for a minute, pour it over the ginger, stir, then seal and refrigerate once cool. It turns pink after a few hours and is best after a day; keep in the fridge and always use clean utensils.

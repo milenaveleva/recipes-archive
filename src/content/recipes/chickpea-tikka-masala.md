@@ -140,13 +140,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: boiled
   - raw: 8 g cilantro, fresh, roughly chopped
     group: To serve
     quantity: 8
@@ -291,7 +284,7 @@ updatedAt: "2026-12-22"
 2. Heat a large non-stick pot over medium-high heat and dry-fry the onion for 5–8 minutes until soft and golden, adding a splash of water if it starts to catch.
 3. Stir in the garlic, ginger and chili and cook for 1–2 minutes, then add the turmeric, coriander, cumin and garam masala and stir for 30 seconds.
 4. Add the tomatoes, broth, chickpeas, tomato paste, 180 ml of the coconut milk and the curry leaves, if using. Simmer for 15–25 minutes until the sauce has thickened.
-5. Take the pot off the heat, stir in the rest of the coconut milk and season with salt, if using.
+5. Take the pot off the heat, stir in the rest of the coconut milk.
 6. Steam the cauliflower rice for 3–4 minutes and serve the curry over it, scattered with cilantro.
 7. Swap the chickpeas for about 1½ cups of mixed vegetables such as cauliflower, broccoli, carrot or bell pepper.
 8. Brown rice, quinoa or millet also work as the base.

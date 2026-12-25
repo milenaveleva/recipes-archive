@@ -273,4 +273,4 @@ createdAt: "2026-12-22"
 
 1. Heat the olive oil in a frying pan and fry the finely chopped shallots and sliced garlic until golden. Add the spices (chili, cumin, nigella seeds, ginger, turmeric, curry powder) and let them release their aroma.
 2. Stir in the rinsed red lentils, pour in the vegetable broth and cook over a very low heat. As soon as the lentils have absorbed the broth, pour in the coconut cream and keep cooking. The lentils need about 15-20 minutes in total.
-3. Finally, season the dhal with salt to taste and stir in the chopped fresh coriander. Serve with warm naan.
+3. Finally, stir in the chopped fresh coriander. Serve with warm naan.

@@ -100,16 +100,6 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 10.7
     fiber_g: 5.7
     sugar_g: 3.2
-    sodium_mg: 147
+    sodium_mg: 96
     availableCarb_g: 5
   glycemic:
     gi: 10
@@ -162,13 +152,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
+    nrf: 45.1
     nr: 52.6
-    lim: 7.9
+    lim: 7.4
     penalties:
       satFat: 6.5
       freeSugar: 0.1
-      sodium: 1.3
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole trout"
@@ -248,7 +238,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. First preheat the grill thoroughly.
-2. Wash the trout, pat them dry, then make 3 cuts on each side with a sharp knife. Cut one lemon into 6 slices and put them in the cavities of the fish together with the thyme and rosemary. Season the trout with salt and pepper and brush with the olive oil. Put the fish on the hot grill and cook for 4–5 minutes on each side. After turning them, close the grill lid so the fish cook through. Grill the zucchini slices alongside.
-3. Meanwhile, make the salad: peel and stone the avocados, cut them into small cubes and put them in a bowl. Add the grated zest and squeezed juice of the other lemon, the finely chopped basil and the sliced spring onions, then season with salt and pepper. Toss well.
+2. Wash the trout, pat them dry, then make 3 cuts on each side with a sharp knife. Cut one lemon into 6 slices and put them in the cavities of the fish together with the thyme and rosemary. Season the trout with pepper and brush with the olive oil. Put the fish on the hot grill and cook for 4–5 minutes on each side. After turning them, close the grill lid so the fish cook through. Grill the zucchini slices alongside.
+3. Meanwhile, make the salad: peel and stone the avocados, cut them into small cubes and put them in a bowl. Add the grated zest and squeezed juice of the other lemon, the finely chopped basil and the sliced spring onions, then season with pepper. Toss well.
 4. Serve the grilled trout with the fresh avocado salad and the grilled zucchini, or with a green salad dressed with a little olive oil and lemon juice.
 5. If you are unsure about grilling fish directly on the grate, use a fish-grilling basket, which makes turning easier and stops the fish falling apart.

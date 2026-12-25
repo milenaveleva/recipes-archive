@@ -101,15 +101,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -129,7 +120,7 @@ nutrition:
     carbs_g: 48
     fiber_g: 9.5
     sugar_g: 7.8
-    sodium_mg: 52
+    sodium_mg: 14
     availableCarb_g: 38.5
   glycemic:
     gi: 46
@@ -153,13 +144,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
+    nrf: 42.7
     nr: 47.7
-    lim: 5.3
+    lim: 5
     penalties:
       satFat: 4.8
       freeSugar: 0.1
-      sodium: 0.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -241,6 +232,6 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Rinse the quinoa thoroughly with warm water. Salt 600 ml of water with a teaspoon of salt, bring to a boil, then pour in the quinoa. Bring to a boil again, reduce the heat to the minimum and cook for 15 minutes. Pour the cooked quinoa into a bowl and let it cool.
+1. Rinse the quinoa thoroughly with warm water. Bring to a boil, then pour in the quinoa. Bring to a boil again, reduce the heat to the minimum and cook for 15 minutes. Pour the cooked quinoa into a bowl and let it cool.
 2. Chop the onion and garlic finely. Cut the tomatoes and cucumber into roughly 2 cm cubes. Halve the avocados, remove the stones, scoop out the flesh with a spoon and also cut it into 2 cm cubes.
-3. In a bowl, mix the tomatoes, cucumber and onion. Add the olive oil, lemon juice and red wine vinegar and toss well. Finally add the avocado, garlic, fresh herbs and the cooled quinoa. Mix gently, then season with salt and pepper to taste.
+3. In a bowl, mix the tomatoes, cucumber and onion. Add the olive oil, lemon juice and red wine vinegar and toss well. Finally add the avocado, garlic, fresh herbs and the cooled quinoa. Mix gently, then season with pepper to taste.

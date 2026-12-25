@@ -83,16 +83,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 272
@@ -103,7 +93,7 @@ nutrition:
     carbs_g: 42.7
     fiber_g: 6.4
     sugar_g: 5.5
-    sodium_mg: 44
+    sodium_mg: 14
     availableCarb_g: 36.3
   glycemic:
     gi: 60
@@ -127,13 +117,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
+    nrf: 34.6
     nr: 38.2
-    lim: 4
+    lim: 3.5
     penalties:
       satFat: 2.4
       freeSugar: 0.9
-      sodium: 0.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -182,7 +172,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

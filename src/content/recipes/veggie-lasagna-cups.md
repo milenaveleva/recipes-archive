@@ -55,16 +55,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: baked
-  - raw: 1/4 tsp sea salt
-    group: Cashew cheese
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1/2 Medjool date
     group: Cashew cheese
     quantity: 0.5
@@ -92,16 +82,6 @@ ingredients:
     milliliters: 9.85784
     fdcId: 169640
     matchConfidence: high
-    cooking: baked
-  - raw: 1/4 tsp sea salt
-    group: Tomato sauce
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: baked
   - raw: 2 tsp extra virgin olive oil
     group: Tomato sauce
@@ -152,7 +132,7 @@ nutrition:
     carbs_g: 40.3
     fiber_g: 5.3
     sugar_g: 11.8
-    sodium_mg: 307
+    sodium_mg: 21
     availableCarb_g: 34.9
   glycemic:
     gi: 52
@@ -164,25 +144,25 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
+    nrf: 45.5
     nr: 52.2
-    lim: 10.2
+    lim: 6.6
     penalties:
       satFat: 4.6
       freeSugar: 1.8
-      sodium: 3.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "cashews"
@@ -261,9 +241,9 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Blend the cashews, water, lemon juice, garlic powder, salt and date in a high-speed blender or food processor until smooth and thick.
+1. Blend the cashews, water, lemon juice, garlic powder and date in a high-speed blender or food processor until smooth and thick.
 2. Heat the oven to 200°C (400°F). Roast the grape tomatoes and the whole unpeeled garlic cloves on a tray for 15 minutes.
-3. Squeeze the garlic from its skins and blend with the roasted tomatoes, honey, salt and olive oil into a smooth sauce.
+3. Squeeze the garlic from its skins and blend with the roasted tomatoes, honey and olive oil into a smooth sauce.
 4. Slice the zucchini and potatoes into thin rounds.
 5. Line a muffin tin with paper cases. In each, build a stack: a potato round, a spoonful of tomato sauce, a zucchini round and a little cashew cheese, then repeat the layers once more, finishing with cashew cheese.
 6. Bake for 30 minutes, until the tops are golden and the potato is tender.

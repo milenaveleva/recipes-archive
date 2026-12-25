@@ -104,16 +104,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 2 pinches salt
-    group: Pineapple-mango salsa
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 100 g plant-based sour cream
     group: Dressing
     quantity: 100
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 64.9
     fiber_g: 11.4
     sugar_g: 23.6
-    sodium_mg: 1212
+    sodium_mg: 1136
     availableCarb_g: 53.5
   glycemic:
     gi: 54
@@ -167,13 +157,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
+    nrf: 41.4
     nr: 60.3
-    lim: 19.7
+    lim: 18.9
     penalties:
       satFat: 5.1
       freeSugar: 2.6
-      sodium: 12
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -248,6 +238,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the salsa, peel the pineapple, remove the hard core and cut it into small dice. Halve the mango, remove the stone, peel it and dice it small too. Peel the red onion and slice it into thin strips. Chop the coriander leaves. Deseed the jalapeño and chop it finely. Peel and grate the ginger. Wash the lime, grate the zest (set it aside for the dressing) and squeeze the juice. Mix the prepared ingredients and season with 2 tablespoons of lime juice and a pinch of salt.
-2. For the dressing, mix the plant-based sour cream, the honey, the grated lime zest and 2 teaspoons of lime juice in a small bowl. Season with the remaining pinch of salt.
+1. For the salsa, peel the pineapple, remove the hard core and cut it into small dice. Halve the mango, remove the stone, peel it and dice it small too. Peel the red onion and slice it into thin strips. Chop the coriander leaves. Deseed the jalapeño and chop it finely. Peel and grate the ginger. Wash the lime, grate the zest (set it aside for the dressing) and squeeze the juice. Mix the prepared ingredients and season with 2 tablespoons of lime juice.
+2. For the dressing, mix the plant-based sour cream, the honey, the grated lime zest and 2 teaspoons of lime juice in a small bowl.
 3. Cut the iceberg lettuce into thin strips. Warm the tortillas on both sides in a dry frying pan, then immediately fold them into a U shape. Line them up side by side and fill with the lettuce, the fruit salsa and the strips of smoked trout. Finally, drizzle with the sweet sour-cream dressing.

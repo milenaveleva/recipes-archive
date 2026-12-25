@@ -116,16 +116,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 328
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 51.7
     fiber_g: 3
     sugar_g: 31.8
-    sodium_mg: 57
+    sodium_mg: 38
     availableCarb_g: 48.8
   glycemic:
     gi: 62
@@ -159,13 +149,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.3
+    nrf: 0.6
     nr: 23.5
-    lim: 23.2
+    lim: 22.9
     penalties:
       satFat: 3.2
       freeSugar: 19.3
-      sodium: 0.8
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
@@ -232,7 +222,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 160 °C and line a small baking tin (about 20 x 20 cm) with baking paper.
-2. Make the shortbread base: in a bowl, mix 120 g of flour, the olive oil, 80 g of honey and a pinch of salt. Work the mixture together, then press it evenly into the bottom of the tin.
+2. Make the shortbread base: in a bowl, mix 120 g of flour, the olive oil and 80 g of honey. Work the mixture together, then press it evenly into the bottom of the tin.
 3. Put the tin in the preheated oven and bake the base at 155-160 °C for 22-25 minutes until the edges are lightly golden.
 4. Meanwhile, make the lemon filling: crack the 4 eggs into a bowl and add the remaining 90 g of flour and 200 g of honey. Beat with a hand mixer until frothy and light and runny. Then stir in the grated lemon zest and the 200 ml of lemon juice.
 5. When the base is baked, take it out of the oven and pour the lemon filling over it. Carefully return the tin to the oven and bake for another 30 minutes at 155-160 °C.

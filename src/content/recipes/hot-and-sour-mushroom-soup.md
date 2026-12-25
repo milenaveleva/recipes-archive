@@ -147,13 +147,6 @@ ingredients:
     fdcId: 172475
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -171,7 +164,7 @@ nutrition:
     carbs_g: 25
     fiber_g: 7.8
     sugar_g: 8.8
-    sodium_mg: 1542
+    sodium_mg: 1446
     availableCarb_g: 17.1
   glycemic:
     gi: 34
@@ -193,15 +186,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
+    score: 5
+    band: moderate
+    nrf: 33.6
     nr: 65
-    lim: 33.1
+    lim: 31.4
     penalties:
       satFat: 3.4
       freeSugar: 2.7
-      sodium: 27
+      sodium: 25.3
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -276,7 +269,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Seed and finely chop the chilli, keeping a few slices back for the top. Pound it with a pinch of salt in a mortar to a rough paste, then stir in the garlic-infused oil and ginger.
+1. Seed and finely chop the chilli, keeping a few slices back for the top. Pound it in a mortar to a rough paste, then stir in the garlic-infused oil and ginger.
 2. Drain the mushrooms, rinse them well, drain again and slice thinly. Drain and rinse the bamboo shoots and cut them into strips if they are large.
 3. Heat the sesame oil in a wok or large heavy pan over a medium-high heat and stir-fry the mushrooms for 4–5 minutes until lightly browned.
 4. Add the chilli paste and bamboo shoots and stir-fry for 1–2 minutes more.

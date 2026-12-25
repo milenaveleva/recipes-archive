@@ -95,16 +95,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 333
@@ -115,7 +105,7 @@ nutrition:
     carbs_g: 24.3
     fiber_g: 3.1
     sugar_g: 4.4
-    sodium_mg: 1337
+    sodium_mg: 765
     availableCarb_g: 21.1
   glycemic:
     gi: 61
@@ -126,26 +116,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 2
-    band: poor
-    nrf: 13.1
+    score: 3
+    band: low
+    nrf: 20.5
     nr: 35.8
-    lim: 22.7
+    lim: 15.3
     penalties:
       satFat: 5
       freeSugar: 0.3
-      sodium: 17.5
+      sodium: 10
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -158,7 +148,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 34
-    copper: 29
+    copper: 28
     vitB6: 24
     vitC: 21
     pantothenicAcid: 21
@@ -169,7 +159,6 @@ nutrition:
     riboflavin: 13
     potassium: 13
     phosphorus: 11
-    magnesium: 10
   processing:
     minimallyProcessedPct: 73.4
     ultraProcessedPct: 22.8
@@ -221,9 +210,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the potatoes and cut them into roughly 1 cm cubes. Finely chop the onion.
-2. Heat the 3.5 tablespoons of olive oil in a saucepan over a medium heat, add the onion and sweat until translucent, stirring often. Add the potatoes, stir, season with salt and pepper, then cover and cook for 3 minutes. Pour in the broth, bring to the boil, then lower the heat and simmer gently for 20 minutes.
-3. Pour in the cream and cook for another minute. Then blend the soup thoroughly with a stick blender and press it through a sieve into a clean saucepan. Season with more salt and pepper if needed.
-4. Cut the porcini into roughly 2 cm cubes. Heat the remaining olive oil in a large non-stick frying pan and fry the mushrooms over a high heat, stirring often, until golden brown. Season with salt and pepper.
+2. Heat the 3.5 tablespoons of olive oil in a saucepan over a medium heat, add the onion and sweat until translucent, stirring often. Add the potatoes, stir, season with pepper, then cover and cook for 3 minutes. Pour in the broth, bring to the boil, then lower the heat and simmer gently for 20 minutes.
+3. Pour in the cream and cook for another minute. Then blend the soup thoroughly with a stick blender and press it through a sieve into a clean saucepan. Season with more pepper if needed.
+4. Cut the porcini into roughly 2 cm cubes. Heat the remaining olive oil in a large non-stick frying pan and fry the mushrooms over a high heat, stirring often, until golden brown. Season with pepper.
 5. Ladle the soup into bowls and divide the fried porcini between them. Garnish with finely chopped chives.
 6. Always fry porcini in a large pan; if the pan is too small, the mushrooms release their juices and stew instead of browning.
 7. If the soup is too thick, thin it with a little water or broth.

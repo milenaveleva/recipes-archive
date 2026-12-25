@@ -69,13 +69,6 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ground black pepper, to taste
     item: ground black pepper
     note: to taste
@@ -93,7 +86,7 @@ nutrition:
     carbs_g: 18.6
     fiber_g: 7.2
     sugar_g: 9.3
-    sodium_mg: 171
+    sodium_mg: 43
     availableCarb_g: 8.6
   glycemic:
     gi: 15
@@ -110,20 +103,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 10
     band: excellent
-    nrf: 192.7
+    nrf: 198.4
     nr: 201.1
-    lim: 8.4
+    lim: 2.7
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 7.6
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "cauliflower"
@@ -203,8 +196,8 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 190°C (375°F) and line a tray with baking paper. Set the mushrooms on it gill side up and season with the oregano, salt and pepper.
+1. Heat the oven to 190°C (375°F) and line a tray with baking paper. Set the mushrooms on it gill side up and season with the oregano and pepper.
 2. Roast for 20–25 minutes until soft.
 3. Meanwhile steam the cauliflower, covered, for 15–20 minutes until very soft.
-4. Process the cauliflower with the garlic, chives, almond milk, salt and pepper until smooth.
+4. Process the cauliflower with the garlic, chives, almond milk and pepper until smooth.
 5. Spoon the purée into the mushroom caps, scatter with more chives and serve hot.

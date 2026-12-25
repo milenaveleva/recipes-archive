@@ -109,18 +109,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp salt, for the pasta water
-    group: Pantry staples
-    quantity: 2
-    unit: tbsp
-    item: salt
-    note: for the pasta water
-    grams: 40
-    milliliters: 29.5736
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 686
@@ -243,7 +231,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the spaghetti in plenty of salted water until al dente. Before draining, set aside 100 ml of the cooking water, then drain the pasta.
+1. Cook the spaghetti in water until al dente. Before draining, set aside 100 ml of the cooking water, then drain the pasta.
 2. Prepare the other ingredients: peel the garlic and slice it thinly. Halve the cherry tomatoes. Finely chop the shallot and the anchovy fillets.
 3. Pour the olive oil into a cold frying pan and add the garlic, shallot and chopped anchovies. Heat to medium and cook until the shallot is translucent. Pour in the reserved cooking water and take the pan off the heat.
 4. Add the thyme, capers and drained tuna to the sauce and mix well. Toss in the cooked pasta and the grated Parmesan. Finally add the halved tomatoes and the lemon juice and mix gently once more. Serve hot.

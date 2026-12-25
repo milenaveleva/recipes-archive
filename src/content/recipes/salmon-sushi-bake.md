@@ -45,16 +45,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Rice base
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 400 g salmon fillet
     group: Baked salmon cream
     quantity: 400
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 71.4
     fiber_g: 5.3
     sugar_g: 6.2
-    sodium_mg: 947
+    sodium_mg: 375
     availableCarb_g: 66.1
   glycemic:
     gi: 63
@@ -178,8 +168,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -188,15 +178,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
+    score: 3
+    band: low
+    nrf: 23.1
     nr: 33.1
-    lim: 13.5
+    lim: 10
     penalties:
       satFat: 6.8
       freeSugar: 0.8
-      sodium: 5.8
+      sodium: 2.3
     coverage: 0.55
     energySources:
       - name: "short-grain brown rice"
@@ -278,8 +268,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 220 °C. Rinse the rice thoroughly in cold water, then cook it according to the packet instructions. While it is still warm, stir in the rice vinegar, honey and a little salt, then leave to cool slightly.
-2. Brush the salmon fillet with the olive oil and season with salt and freshly ground pepper. Roast in the 220 °C oven for about 15 minutes until cooked through and it flakes easily with a fork.
+1. Preheat the oven to 220 °C. Rinse the rice thoroughly in cold water, then cook it according to the packet instructions. While it is still warm, stir in the rice vinegar and honey, then leave to cool slightly.
+2. Brush the salmon fillet with the olive oil and season with freshly ground pepper. Roast in the 220 °C oven for about 15 minutes until cooked through and it flakes easily with a fork.
 3. Put the roast salmon, without its skin, in a bowl and flake it finely with a fork. Mix in 60 g of the Greek yogurt, the cream cheese and 1 tablespoon of the sriracha until evenly creamy.
 4. Spoon the seasoned rice into a baking dish of about 20 × 25 cm, smooth it out and press down lightly. Spread the spicy salmon mixture over the top, then return to the oven for another 10 minutes.
 5. After baking, drizzle the top with the remaining Greek yogurt and sriracha. Arrange the sliced ripe avocado and cucumber on top, then scatter with thinly sliced spring onion and toasted sesame seeds. Serve warm with crisp nori sheets cut into small squares for scooping up each bite.

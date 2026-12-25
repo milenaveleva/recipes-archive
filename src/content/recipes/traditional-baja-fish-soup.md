@@ -81,14 +81,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 6
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 852
@@ -99,7 +91,7 @@ nutrition:
     carbs_g: 70
     fiber_g: 10.7
     sugar_g: 6.4
-    sodium_mg: 781
+    sodium_mg: 209
     availableCarb_g: 59.3
   glycemic:
     gi: 33
@@ -111,25 +103,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.2
+    score: 7
+    band: high
+    nrf: 49.1
     nr: 53
-    lim: 6.7
+    lim: 3.8
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 4
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "carp"
@@ -205,7 +197,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the cleaned carp into pieces and salt them the day before cooking.
+1. Cut the cleaned carp into pieces and the day before cooking.
 2. Put the fish and the chopped onion in your largest pot and add 1.2 litres of water for every kilo of fish.
 3. Bring to the boil over high heat, then turn the heat down.
 4. Once the foam has boiled off, stir in the paprika.

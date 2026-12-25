@@ -127,16 +127,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 437
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 55.2
     fiber_g: 5.1
     sugar_g: 9.3
-    sodium_mg: 636
+    sodium_mg: 64
     availableCarb_g: 50.1
   glycemic:
     gi: 60
@@ -158,26 +148,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 25
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 2
     band: poor
-    nrf: 14
-    nr: 24.1
-    lim: 10
+    nrf: 19.7
+    nr: 24
+    lim: 4.4
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 6.3
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -255,10 +245,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a saucepan, combine 500 ml water, the oat milk, the chopped rosemary, a teaspoon of salt and some freshly ground pepper, and bring to the boil.
+1. In a saucepan, combine 500 ml water, the oat milk, the chopped rosemary and some freshly ground pepper, and bring to the boil.
 2. As soon as it boils, gradually sprinkle in the cornmeal, lower the heat and cook, stirring constantly, until the polenta comes away from the side of the pan (follow the packet time for whole-grain cornmeal).
 3. Finally stir in the 3.5 tablespoons of olive oil. Remove from the heat.
 4. Clean the mushrooms and cut them into smaller pieces. Finely chop the shallots.
 5. Heat the remaining 2 tablespoons of olive oil in a frying pan over a medium heat, add the shallots and sweat until translucent.
-6. Add the thyme leaves and the mushrooms and fry until golden, stirring often. Season with salt and pepper to taste and sprinkle with the chopped parsley. Serve piled onto the creamy polenta.
+6. Add the thyme leaves and the mushrooms and fry until golden, stirring often. Season with pepper to taste and sprinkle with the chopped parsley. Serve piled onto the creamy polenta.
 7. Season the water and milk mixture well, as polenta is hard to season afterwards. You can also spread the polenta 2 cm thick in a tray, let it cool, then cut it into slices and fry them in olive oil until crisp.

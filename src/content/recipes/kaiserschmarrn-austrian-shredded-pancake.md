@@ -76,16 +76,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 1094
@@ -96,7 +86,7 @@ nutrition:
     carbs_g: 155.1
     fiber_g: 14.4
     sugar_g: 53.9
-    sodium_mg: 337
+    sodium_mg: 261
     availableCarb_g: 140.6
   glycemic:
     gi: 66
@@ -119,13 +109,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.1
+    nrf: 18.4
     nr: 28.2
-    lim: 10.2
+    lim: 9.9
     penalties:
       satFat: 3.5
       freeSugar: 5.3
-      sodium: 1.3
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -204,7 +194,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Separate the eggs. Mix the yolks with the oat milk, raisins, honey, flour and a pinch of salt until smooth.
+1. Separate the eggs. Mix the yolks with the oat milk, raisins, honey and flour until smooth.
 2. Whisk the egg whites to stiff peaks, then gently fold them into the batter.
 3. Heat the olive oil in a large ovenproof frying pan, pour in the batter and cook the pancake on both sides.
 4. Preheat the oven to 180 °C. Bake the pancake in its pan for about 10 minutes until golden.

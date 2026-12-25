@@ -50,15 +50,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 418
@@ -69,7 +60,7 @@ nutrition:
     carbs_g: 3.2
     fiber_g: 1.1
     sugar_g: 1.5
-    sodium_mg: 438
+    sodium_mg: 285
     availableCarb_g: 2.1
   glycemic:
     gi: 10
@@ -81,25 +72,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 37.7
+    nrf: 39.3
     nr: 51.4
-    lim: 13.7
+    lim: 12.1
     penalties:
       satFat: 9.2
       freeSugar: 0
-      sodium: 4.6
+      sodium: 3
     coverage: 1
     energySources:
       - name: "eggs"
@@ -177,6 +168,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the chives and chop them finely.
-2. Crack the eggs into a bowl and add the chopped chives, salt and pepper. Whisk thoroughly by hand.
+2. Crack the eggs into a bowl and add the chopped chives and pepper. Whisk thoroughly by hand.
 3. Heat the oil in a frying pan over high heat. Pour in the egg mixture and spread it evenly with a circular motion. As soon as the edges start to set, carefully turn the omelette over and cook until the centre is set too.
 4. Serve with fresh sourdough bread or a light green salad for a more complete breakfast.

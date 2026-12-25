@@ -126,14 +126,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: sea salt, to taste (optional)
-    group: Bean balls
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 160 g onion, diced
     group: Marinara
     quantity: 160
@@ -215,14 +207,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    group: Marinara
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g whole-wheat spaghetti, dry
     group: To serve
     quantity: 320
@@ -253,7 +237,7 @@ nutrition:
     carbs_g: 137.7
     fiber_g: 23.9
     sugar_g: 35.3
-    sodium_mg: 907
+    sodium_mg: 716
     availableCarb_g: 113.7
   glycemic:
     gi: 44
@@ -277,13 +261,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.2
+    nrf: 59.4
     nr: 67.9
-    lim: 9.8
+    lim: 8.5
     penalties:
       satFat: 0.7
       freeSugar: 3
-      sodium: 6.1
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -369,11 +353,11 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Soak the black beans overnight, then drain, cover with fresh water and simmer for about 1 hour until tender. Drain.
-2. Put the beans, oats, onion, garlic, tomato paste, onion powder, paprika, chili powder, smoked paprika, cumin, oregano and a pinch of salt in a food processor and process until smooth, scraping down the sides.
+2. Put the beans, oats, onion, garlic, tomato paste, onion powder, paprika, chili powder, smoked paprika, cumin and oregano in a food processor and process until smooth, scraping down the sides.
 3. Heat the oven to 200°C (400°F).
 4. Roll the mixture into 14–16 balls. Brown them on all sides in a non-stick ovenproof pan over medium-high heat, then put the pan in the oven (or move the balls to a lined tray) and bake for 20 minutes until crisp.
 5. Meanwhile, cook the onion in a dry non-stick saucepan over medium-high heat for 3–5 minutes until soft. Add the garlic and cook for 2 minutes more.
-6. Stir in the crushed tomatoes, tomato paste, basil, oregano, honey, chili flakes and salt and simmer uncovered for 5–7 minutes until slightly thickened.
+6. Stir in the crushed tomatoes, tomato paste, basil, oregano, honey and chili flakes and simmer uncovered for 5–7 minutes until slightly thickened.
 7. Boil the spaghetti in plenty of water until al dente and drain.
 8. Turn the bean balls through the sauce, then pile the spaghetti into bowls and top with the bean balls, sauce and torn basil.
 9. Chopped parsley works in place of basil.

@@ -93,16 +93,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Seasoning and oil
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Seasoning and oil
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 60.9
     fiber_g: 10.9
     sugar_g: 18.6
-    sodium_mg: 1357
+    sodium_mg: 1280
     availableCarb_g: 50
   glycemic:
     gi: 42
@@ -147,13 +137,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19
+    nrf: 19.4
     nr: 39.5
-    lim: 20.4
+    lim: 20.1
     penalties:
       satFat: 13.8
       freeSugar: 0.1
-      sodium: 6.5
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -234,7 +224,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the mango and the avocado and cut them into small cubes. Finely chop the red onion and the deseeded chilli, and chop the fresh coriander.
-2. Toss the prepared vegetables and mango together in a bowl, squeeze over the fresh lime juice, drizzle with 1 tablespoon of extra virgin olive oil and season with salt and freshly ground black pepper. Set aside so the flavours can come together.
+2. Toss the prepared vegetables and mango together in a bowl, squeeze over the fresh lime juice, drizzle with 1 tablespoon of extra virgin olive oil and season with freshly ground black pepper. Set aside so the flavours can come together.
 3. Cut the halloumi into strips or slices about 1 cm thick. Heat 1 tablespoon of olive oil in a frying pan over medium heat and fry the cheese for 2–3 minutes on each side until beautifully golden and crisp.
 4. Warm the tortillas in a dry frying pan for 30 seconds on each side so they become soft and fragrant.
 5. Fill each warm tortilla with the crisp, hot halloumi, spoon over plenty of the fresh, fruity mango salsa and garnish with extra coriander leaves and lime wedges.

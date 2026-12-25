@@ -97,16 +97,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground cinnamon
     group: Seasoning and serving
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 72.8
     fiber_g: 6.8
     sugar_g: 28.5
-    sodium_mg: 92
+    sodium_mg: 66
     availableCarb_g: 64.9
   glycemic:
     gi: 60
@@ -161,13 +151,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.7
+    nrf: 17.9
     nr: 29.7
-    lim: 12
+    lim: 11.8
     penalties:
       satFat: 3.6
       freeSugar: 7.5
-      sodium: 0.9
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -226,7 +216,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -246,7 +235,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Line a medium baking tin of about 22 × 32 cm with baking paper.
 2. Wash the plums thoroughly, pat them dry, halve them and remove the stones. Set the plum halves aside.
-3. In a bowl, mix the dry ingredients: the cornmeal, the whole-wheat flour and a pinch of salt.
+3. In a bowl, mix the dry ingredients: the cornmeal and the whole-wheat flour.
 4. In another bowl, whisk the eggs with the honey and vanilla extract until frothy. Add the plain yogurt, 100 g of the plant-based sour cream and the olive oil.
 5. Pour the yogurt mixture into the dry ingredients and stir smooth with a wooden spoon. Leave the batter to rest on the counter for 10–15 minutes so the cornmeal absorbs the moisture and swells slightly.
 6. Pour the rested batter into the prepared tin and smooth the surface with a spatula.

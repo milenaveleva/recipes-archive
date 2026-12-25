@@ -35,16 +35,6 @@ ingredients:
     fdcId: 91006087
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp sea salt
-    group: Arepas
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 cup almond milk, unsweetened, plus more if needed
     group: Arepas
     quantity: 1
@@ -86,17 +76,6 @@ ingredients:
     milliliters: 15
     fdcId: 168156
     matchConfidence: high
-    cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    group: To serve
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: raw
   - raw: 25 g black beans, dry, soaked and cooked
     group: To serve
@@ -148,7 +127,7 @@ nutrition:
     carbs_g: 40.7
     fiber_g: 8.3
     sugar_g: 2.2
-    sodium_mg: 909
+    sodium_mg: 50
     availableCarb_g: 32.3
   glycemic:
     gi: 62
@@ -159,25 +138,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.1
-    nr: 37.5
-    lim: 15.3
+    nrf: 31.9
+    nr: 37.4
+    lim: 5.5
     penalties:
       satFat: 4.9
       freeSugar: 0
-      sodium: 10.4
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "avocados"
@@ -189,7 +168,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 41
+    copper: 40
     vitE: 34
     vitK: 34
     pantothenicAcid: 29
@@ -255,8 +234,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Soak the black beans overnight, then drain, cover with fresh water and simmer for about 1 hour until tender. Drain.
-2. Whisk the cassava flour, almond flour and salt in a bowl. Pour in the almond milk, stir, then knead by hand into a smooth, soft dough that rolls easily; add a little more milk if it cracks.
+2. Whisk the cassava flour and almond flour in a bowl. Pour in the almond milk, stir, then knead by hand into a smooth, soft dough that rolls easily; add a little more milk if it cracks.
 3. Divide into balls of about ⅓ cup each and flatten into discs roughly 10 cm across.
 4. Heat a non-stick pan over medium heat with the oil, if using, and cook the arepas for 5–6 minutes a side until lightly golden. Let them cool slightly.
-5. Mash the avocado with the lime juice and salt.
+5. Mash the avocado with the lime juice.
 6. Slice each arepa open with a serrated knife, spread the avocado inside and fill with the beans, tomato, green onion and cilantro. Serve straight away.

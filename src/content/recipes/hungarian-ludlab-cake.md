@@ -51,16 +51,6 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch fine salt
-    group: Cocoa sponge
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 350 g pitted sour cherries
     group: Sour cherry and chocolate cream
     quantity: 350
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 27
     fiber_g: 3.4
     sugar_g: 17.5
-    sodium_mg: 47
+    sodium_mg: 34
     availableCarb_g: 23.5
   glycemic:
     gi: 57
@@ -162,13 +152,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8
+    nrf: 8.1
     nr: 26.3
-    lim: 18.3
+    lim: 18.2
     penalties:
       satFat: 10.1
       freeSugar: 7.7
-      sodium: 0.5
+      sodium: 0.4
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -218,7 +208,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -235,7 +224,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C (top and bottom heat) and line a 22–24 cm springform tin with baking paper.
-2. Separate the eggs. Start whisking the whites with a pinch of salt, then gradually add half the honey and whisk to stiff peaks.
+2. Separate the eggs. Start whisking the whites, then gradually add half the honey and whisk to stiff peaks.
 3. In another bowl, beat the yolks with the rest of the honey until pale. Gently fold the yolk mixture into a third of the whisked whites.
 4. Sift the flour and cocoa powder together and fold them into the foamy mixture in several additions, together with the remaining whites, with gentle movements so the foam doesn't collapse.
 5. Spread the batter in the prepared tin and bake for 20–22 minutes until the sponge springs back when touched (check with a skewer). Take it out of the oven and let it cool completely on a rack.

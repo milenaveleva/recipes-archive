@@ -96,16 +96,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 712
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 84.2
     fiber_g: 11
     sugar_g: 24
-    sodium_mg: 1341
+    sodium_mg: 1265
     availableCarb_g: 73.1
   glycemic:
     gi: 55
@@ -139,13 +129,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33
+    nrf: 33.5
     nr: 49.4
-    lim: 16.3
+    lim: 15.9
     penalties:
       satFat: 6.6
       freeSugar: 1.5
-      sodium: 8.2
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "white quinoa"
@@ -223,8 +213,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Soak the quinoa in cold water for 10 minutes, then drain. Add it to 200 ml lightly salted boiling water and simmer over low heat for 15 minutes. Turn off the heat and leave covered for another 15 minutes until the grains are completely tender.
-2. Dice the cooked beetroot, put it in a bowl and drizzle with the balsamic vinegar. Salt lightly and leave in the fridge for 30 minutes so the flavours meld.
+1. Soak the quinoa in cold water for 10 minutes, then drain. Add it to 200 ml boiling water and simmer over low heat for 15 minutes. Turn off the heat and leave covered for another 15 minutes until the grains are completely tender.
+2. Dice the cooked beetroot, put it in a bowl and drizzle with the balsamic vinegar. Leave in the fridge for 30 minutes so the flavours meld.
 3. Wash the baby spinach and drain well. In a large bowl gently toss the spinach with the marinated beetroot and the cooked quinoa.
 4. To serve, divide the salad between plates, sprinkle with the pine nuts and crumble the feta over the top. Finish with a drizzle of olive oil and balsamic glaze.
 5. Toast the pine nuts in a dry pan for a few minutes until golden before serving for a more intense flavour.

@@ -102,16 +102,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 26.4
     fiber_g: 3.6
     sugar_g: 3.8
-    sodium_mg: 418
+    sodium_mg: 342
     availableCarb_g: 22.9
   glycemic:
     gi: 51
@@ -167,13 +157,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
+    nrf: 44.5
     nr: 57.6
-    lim: 14.3
+    lim: 13
     penalties:
       satFat: 6.1
       freeSugar: 1
-      sodium: 7.2
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-grain toast bread"
@@ -247,7 +237,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mash the smoked tofu thoroughly with a fork, then mix in the spices: turmeric, garlic powder, ground cumin, salt and pepper.
+1. Mash the smoked tofu thoroughly with a fork, then mix in the spices: turmeric, garlic powder, ground cumin and pepper.
 2. Heat the rapeseed oil in a frying pan, add the spiced tofu and fry for a few minutes.
 3. Add the cream cheese and a little water (depending on how creamy you want the "egg") and stir well until creamy.
 4. Serve with freshly toasted whole-grain bread, sprinkled with fresh herbs and with carrot sticks on the side.

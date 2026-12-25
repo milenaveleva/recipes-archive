@@ -107,13 +107,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: freshly ground black pepper, to taste (optional)
     item: freshly ground black pepper, to taste
     note: optional
@@ -140,7 +133,7 @@ nutrition:
     carbs_g: 90.6
     fiber_g: 7.9
     sugar_g: 10.3
-    sodium_mg: 354
+    sodium_mg: 258
     availableCarb_g: 82.6
   glycemic:
     gi: 48
@@ -157,20 +150,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
+    nrf: 42.6
     nr: 45.4
-    lim: 3.8
+    lim: 2.9
     penalties:
       satFat: 0.2
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 2.6
     coverage: 0.61
     energySources:
       - name: "brown rice pasta"
@@ -251,7 +244,7 @@ updatedAt: "2026-12-22"
 1. Heat the oven to 200°C (400°F). Spread the pumpkin on a baking sheet and roast for 20–25 minutes until browned and tender, then blend it with the almond milk until smooth.
 2. Meanwhile, boil the pasta until about 2 minutes short of al dente and drain.
 3. While the pumpkin roasts, cook the onion in a large nonstick skillet over medium heat for 3–4 minutes until translucent. Add the garlic, sage and rosemary and cook for 1–2 minutes until fragrant.
-4. Stir in the tomato paste and cook for 1–2 minutes until it darkens slightly. Add the crushed tomatoes and water and simmer for at least 15 minutes, then stir in the pumpkin mixture and season with salt and pepper.
+4. Stir in the tomato paste and cook for 1–2 minutes until it darkens slightly. Add the crushed tomatoes and water and simmer for at least 15 minutes, then stir in the pumpkin mixture and season with pepper.
 5. Toss the pasta through the sauce, loosening with a little water if it is very thick, and spread it in a baking dish.
 6. Scatter the breadcrumbs evenly over the top and bake for 10–15 minutes until golden and crisp. Let it settle for a few minutes before serving.
 7. 1½ cups ready-made pumpkin purée can replace the fresh pumpkin; blend it with the almond milk.

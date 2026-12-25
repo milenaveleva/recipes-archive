@@ -93,16 +93,6 @@ ingredients:
     fdcId: 9000120
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 203
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 24.7
     fiber_g: 2.3
     sugar_g: 9.3
-    sodium_mg: 143
+    sodium_mg: 29
     availableCarb_g: 22.4
   glycemic:
     gi: 62
@@ -125,7 +115,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 15
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -134,15 +124,15 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.7
+    nrf: 10.2
     nr: 21.9
-    lim: 14.2
+    lim: 11.7
     penalties:
       satFat: 3.8
       freeSugar: 7.3
-      sodium: 3.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -184,7 +174,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

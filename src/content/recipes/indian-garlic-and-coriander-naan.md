@@ -126,16 +126,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 1½ tsp salt
-    group: Pantry
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 10
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 338
@@ -146,7 +136,7 @@ nutrition:
     carbs_g: 57
     fiber_g: 8.1
     sugar_g: 3.1
-    sodium_mg: 343
+    sodium_mg: 25
     availableCarb_g: 48.9
   glycemic:
     gi: 69
@@ -157,26 +147,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 4
-    band: low
-    nrf: 29.3
+    score: 5
+    band: moderate
+    nrf: 33.3
     nr: 36.1
-    lim: 6.9
+    lim: 2.8
     penalties:
       satFat: 2
       freeSugar: 0.4
-      sodium: 4.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -188,7 +178,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 117
+    manganese: 116
     copper: 39
     selenium: 33
     thiamin: 31
@@ -254,6 +244,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Mix the yeast with the lukewarm water and the honey. Leave it for 10 minutes to become frothy. Then pour in the lukewarm oat milk and stir.
-2. Mix the flour with the salt and the black sesame seeds (or nigella seeds). Pour in the yeast mixture, add the yogurt and knead into a smooth dough that is not sticky. Knead for 3-4 minutes. Put the dough in a bowl, cover with a tea towel and leave to rise for 1 hour.
+2. Mix the flour with the black sesame seeds (or nigella seeds). Pour in the yeast mixture, add the yogurt and knead into a smooth dough that is not sticky. Knead for 3-4 minutes. Put the dough in a bowl, cover with a tea towel and leave to rise for 1 hour.
 3. Divide the risen dough into 12 equal pieces on a floured surface and shape them into balls. Roll them out into flatbreads. Heat a non-stick frying pan and cook the naans dry for 2-3 minutes on each side. If they stick, brush the pan very lightly with sunflower oil.
-4. Mix the olive oil with the crushed garlic and the chopped coriander. Add finely chopped chili and a little salt to taste. Brush the freshly cooked naans with the garlic mixture and serve warm.
+4. Mix the olive oil with the crushed garlic and the chopped coriander. Add finely chopped chili. Brush the freshly cooked naans with the garlic mixture and serve warm.

@@ -118,15 +118,6 @@ ingredients:
     fdcId: 170162
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -146,7 +137,7 @@ nutrition:
     carbs_g: 75.7
     fiber_g: 4.8
     sugar_g: 8.3
-    sodium_mg: 912
+    sodium_mg: 882
     availableCarb_g: 69.7
   glycemic:
     gi: 61
@@ -170,13 +161,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.8
+    nrf: 49
     nr: 62.5
-    lim: 13.6
+    lim: 13.4
     penalties:
       satFat: 6.7
       freeSugar: 0.2
-      sodium: 6.8
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -264,5 +255,5 @@ createdAt: "2026-12-22"
 4. Peel and finely chop the onion and garlic. Heat half the olive oil in a pan, then cook the onion and garlic until translucent.
 5. Add the rice and toast it briefly. Pour in 100 ml of the stock and the lemon juice and let it bubble away.
 6. Gradually add the hot stock to the rice, only as much at a time as just covers it. Add the next ladleful only once the rice has absorbed the previous one.
-7. Season with salt and pepper and cook the rice until al dente. When it is done, stir in the remaining olive oil and the prepared roasted peppers (or purée).
+7. Season with pepper and cook the rice until al dente. When it is done, stir in the remaining olive oil and the prepared roasted peppers (or purée).
 8. Finally add the grated Parmesan. Toast the cashews in a dry frying pan and chop them roughly. Tear the mozzarella into pieces. Serve the risotto with fresh herbs, mozzarella and the toasted cashews.

@@ -88,16 +88,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Ingredients
     quantity: 1
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 71.2
     fiber_g: 9.7
     sugar_g: 8.6
-    sodium_mg: 1018
+    sodium_mg: 446
     availableCarb_g: 60.8
   glycemic:
     gi: 45
@@ -148,8 +138,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -161,13 +151,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.7
+    nrf: 72.7
     nr: 80.8
-    lim: 13.2
+    lim: 8.1
     penalties:
       satFat: 4.1
       freeSugar: 0
-      sodium: 9.1
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -182,13 +172,13 @@ nutrition:
     vitC: 200
     selenium: 119
     manganese: 117
-    copper: 59
+    copper: 58
     niacin: 37
     vitB6: 37
     vitE: 32
     phosphorus: 29
-    zinc: 29
     riboflavin: 28
+    zinc: 28
     magnesium: 27
     vitK: 25
     thiamin: 25
@@ -249,8 +239,8 @@ createdAt: "2026-12-22"
 
 1. Wash the red and yellow peppers, halve them, remove the seeds and white membranes and cut into thin lengthways strips. Peel the garlic and slice thinly. Drain and halve the olives; drain the capers too.
 2. Heat the olive oil in a large frying pan over medium heat. Add the garlic and the chilli flakes and fry for half a minute until fragrant, without letting the garlic brown.
-3. Add the pepper strips and season with the salt and black pepper. Cook over medium heat, stirring now and then, for about 12–15 minutes until the peppers are soft, collapsed and lightly caramelised at the edges.
-4. Meanwhile bring a large pot of salted water to the boil. Cook the penne 1 minute less than the packet time so it stays al dente. Before draining, set aside about 100 ml of the cooking water.
+3. Add the pepper strips and season with the black pepper. Cook over medium heat, stirring now and then, for about 12–15 minutes until the peppers are soft, collapsed and lightly caramelised at the edges.
+4. Meanwhile bring a large pot of water to the boil. Cook the penne 1 minute less than the packet time so it stays al dente. Before draining, set aside about 100 ml of the cooking water.
 5. When the peppers are soft, stir in the olives and capers and cook together for 2 more minutes. Add about 50 ml of the pasta water to make a silky sauce.
 6. Tip the drained hot penne straight into the pepper ragout. Add the basil leaves, torn by hand, and a little more pasta water if needed. Toss over the heat for 1–2 minutes so the sauce coats every piece.
 7. Serve straight away in deep plates, topped with plenty of freshly grated parmesan and a few extra basil leaves.

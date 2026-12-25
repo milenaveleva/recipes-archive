@@ -72,16 +72,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 906
@@ -92,7 +82,7 @@ nutrition:
     carbs_g: 117.6
     fiber_g: 10.5
     sugar_g: 18.3
-    sodium_mg: 1534
+    sodium_mg: 962
     availableCarb_g: 107.1
   glycemic:
     gi: 62
@@ -104,7 +94,7 @@ nutrition:
     measuredGiPct: 9
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -116,13 +106,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.9
+    nrf: 24.7
     nr: 34.5
-    lim: 12.5
+    lim: 9.8
     penalties:
       satFat: 3.7
       freeSugar: 1.5
-      sodium: 7.4
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread rolls"
@@ -197,7 +187,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the rolls into cubes of about 1 cm. Separate the eggs: whisk the whites to stiff peaks and mix the yolks with the oat milk.
-2. In a bowl, combine the bread cubes, the oat milk and yolk mixture, the olive oil and the chopped parsley. Season with salt, nutmeg and freshly ground black pepper. Toss thoroughly, then gently fold in the beaten egg whites in several additions, taking care not to knock the air out.
+2. In a bowl, combine the bread cubes, the oat milk and yolk mixture, the olive oil and the chopped parsley. Season with nutmeg and freshly ground black pepper. Toss thoroughly, then gently fold in the beaten egg whites in several additions, taking care not to knock the air out.
 3. Place the mixture on a sheet of cling film and shape it into a tight roll, twisting the ends like a sweet wrapper. To be safe, wrap it in a second layer of film.
 4. Lower it into boiling water and cook for 25 minutes. Take the dumpling out of the water, unwrap it and let it rest for 3 minutes. Then cut it into slices about 1.5 cm thick.
 5. Fold in the egg whites gently with a spatula.

@@ -103,16 +103,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 179
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 23.6
     fiber_g: 3.8
     sugar_g: 6.8
-    sodium_mg: 176
+    sodium_mg: 80
     availableCarb_g: 19
   glycemic:
     gi: 46
@@ -140,20 +130,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 9
     band: excellent
-    nrf: 92.8
+    nrf: 95.1
     nr: 100.3
-    lim: 7.5
+    lim: 5.2
     penalties:
       satFat: 2.8
       freeSugar: 0.5
-      sodium: 4.3
+      sodium: 2
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -227,4 +217,3 @@ createdAt: "2026-12-22"
 2. Pour in the water or vegetable stock and season with the tarragon seasoning blend.
 3. Simmer until the vegetables are tender.
 4. Whisk the plant-based cooking cream with the lime juice, pour it into the soup and let it simmer together briefly.
-5. Season with salt at the end.

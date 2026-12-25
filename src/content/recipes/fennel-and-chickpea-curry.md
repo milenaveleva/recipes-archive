@@ -119,16 +119,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 107.7
     fiber_g: 13.8
     sugar_g: 14.2
-    sodium_mg: 819
+    sodium_mg: 237
     availableCarb_g: 93.8
   glycemic:
     gi: 56
@@ -178,8 +168,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -191,13 +181,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
+    nrf: 30.2
     nr: 38.7
-    lim: 12.2
+    lim: 8.5
     penalties:
       satFat: 6.9
       freeSugar: 0.1
-      sodium: 5.3
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -283,10 +273,10 @@ createdAt: "2026-11-14"
 
 1. **Preparation:** Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. Finely chop the onion and grate the garlic and fresh ginger. Wash the fennel bulbs, set aside the green fronds for serving, and cut the bulbs into thin slices.
-3. Cook the brown basmati rice in about 2-2.25 times its volume of lightly salted water for 30-40 minutes, then leave it to rest covered for 10 minutes.
+3. Cook the brown basmati rice in about 2-2.25 times its volume of water for 30-40 minutes, then leave it to rest covered for 10 minutes.
 4. **Cooking:** Heat the olive oil in a deep pan or pot. Add the sliced fennel and sauté over medium heat for 6-8 minutes until the edges caramelise lightly and it softens.
 5. Add the chopped onion, grated garlic and ginger to the fennel. Sauté for another 2-3 minutes until fragrant. Sprinkle in the garam masala, ground cumin and turmeric, then toast for half a minute to release the aroma of the spices.
-6. Pour in the chopped tomatoes and coconut milk, add the cooked chickpeas and the salt. Stir well, bring to a boil, then simmer gently covered over low heat for 15 minutes so the flavours meld and the sauce thickens slightly.
-7. **Serving:** Taste the curry and, if needed, season with a little more salt. Serve in deep plates with the steamed brown basmati rice, sprinkled with fresh coriander and the reserved fennel fronds, with fresh lime wedges on the side.
+6. Pour in the chopped tomatoes and coconut milk, add the cooked chickpeas. Stir well, bring to a boil, then simmer gently covered over low heat for 15 minutes so the flavours meld and the sauce thickens slightly.
+7. **Serving:** Serve in deep plates with the steamed brown basmati rice, sprinkled with fresh coriander and the reserved fennel fronds, with fresh lime wedges on the side.
 8. The mild aniseed sweetness of the fennel beautifully balances the warm spices and the richness of the coconut milk. Don't throw away the fronds either, as they add a nice fresh aroma when serving.
 9. The curry tastes even better the next day, so it is excellent for meal prep. In a tightly closed container in the fridge it keeps for 3-4 days.

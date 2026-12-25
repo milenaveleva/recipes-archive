@@ -238,7 +238,7 @@ createdAt: "2026-11-29"
 
 1. Soak the butter beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Cover the cashews with just-boiled water and leave to soak for at least 15 minutes. Heat the oven to 200°C.
-3. Put the mushrooms, shallots, garlic, rosemary and sage in a large baking dish, drizzle with the olive oil, season with salt and pepper and toss to coat, rubbing oil over the cut garlic. Wrap the garlic loosely in foil.
+3. Put the mushrooms, shallots, garlic, rosemary and sage in a large baking dish, drizzle with the olive oil, season with pepper and toss to coat, rubbing oil over the cut garlic. Wrap the garlic loosely in foil.
 4. Roast for about 30 minutes, stirring every 10 minutes, until the mushrooms are golden and the garlic is soft. Set aside a quarter of the mushrooms, sliced, for the top.
 5. Squeeze the garlic out of its skins into a blender and add the remaining mushrooms, shallots, herbs and pan juices, the beans, broth, drained cashews and dissolved miso.
 6. Blend on high until smooth, adding a little more broth if it is too thick.

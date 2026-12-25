@@ -91,16 +91,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tsp salt
-    group: From the pantry
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3.8 g honey
     group: From the pantry
     quantity: 3.8
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 77.4
     fiber_g: 11.4
     sugar_g: 1.5
-    sodium_mg: 1378
+    sodium_mg: 519
     availableCarb_g: 65.9
   glycemic:
     gi: 65
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: D
-    points: 14
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 2
-    band: poor
-    nrf: 18
+    score: 3
+    band: low
+    nrf: 22.9
     nr: 36.5
-    lim: 18.6
+    lim: 13.6
     penalties:
       satFat: 10.4
       freeSugar: 0.2
-      sodium: 7.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -190,7 +180,7 @@ nutrition:
     thiamin: 48
     riboflavin: 48
     calcium: 41
-    magnesium: 40
+    magnesium: 39
     vitB12: 38
     niacin: 35
     vitA: 29
@@ -246,7 +236,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Dissolve the yeast and the honey in the lukewarm water in a bowl and leave for 5 minutes until it starts to foam.
-2. Sift the flour into a larger bowl and add the salt and 1½ tbsp of the olive oil. Gradually pour in the yeast mixture, then knead into a smooth, elastic dough in about 8–10 minutes.
+2. Sift the flour into a larger bowl and add the 1½ tbsp of the olive oil. Gradually pour in the yeast mixture, then knead into a smooth, elastic dough in about 8–10 minutes.
 3. Shape the dough into a ball, brush thinly with olive oil, cover with a tea towel and leave in a warm place for about 60 minutes until doubled.
 4. Preheat the oven to 220 °C and line a baking tray with baking paper.
 5. Divide the risen dough in two and stretch each half by hand or with a rolling pin into a round about 24–26 cm across and a finger thick.

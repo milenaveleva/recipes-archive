@@ -112,16 +112,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tsp salt
-    group: Spices and pantry
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -152,7 +142,7 @@ nutrition:
     carbs_g: 79.1
     fiber_g: 13.3
     sugar_g: 13.3
-    sodium_mg: 1168
+    sodium_mg: 24
     availableCarb_g: 65.7
   glycemic:
     gi: 43
@@ -164,25 +154,25 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -1.5
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 56.1
-    nr: 68.5
-    lim: 12.3
+    nrf: 66
+    nr: 68.4
+    lim: 2.4
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 10.2
+      sodium: 0.2
     coverage: 0.9
     energySources:
       - name: "whole-wheat tarhonya (egg barley pasta)"
@@ -264,10 +254,10 @@ createdAt: "2026-12-22"
 
 1. Finely chop the onions and crush the garlic cloves. Wash the wax peppers, remove the seeds and cut them into rings. Cut the tomatoes and the young courgettes into bite-sized cubes.
 2. Heat 2 tablespoons (about 30 ml) of the sunflower oil in a saucepan, add the dry tarhonya and toast it over medium heat, stirring constantly, until nicely golden.
-3. Pour in twice its volume of hot water (about 640 ml), season with 1 teaspoon of salt, then cover and cook over low heat for 12–15 minutes, until tender and all the liquid has been absorbed.
+3. Pour in twice its volume of hot water (about 640 ml), then cover and cook over low heat for 12–15 minutes, until tender and all the liquid has been absorbed.
 4. Heat the remaining 2 tablespoons (30 ml) of oil in a deep frying pan or saucepan. Add the onions and cook for 4–5 minutes until translucent. Stir in the crushed garlic and the pepper rings and fry for another 3–4 minutes.
 5. Take the pan off the heat, sprinkle with the sweet paprika, ground caraway and freshly ground pepper. Stir well, then add the diced tomatoes and courgettes.
-6. Return to the heat, season with the rest of the salt, cover and cook over medium heat for 10–12 minutes, until the vegetables release their juices and the courgette is pleasantly tender but still has bite.
+6. Return to the heat, cover and cook over medium heat for 10–12 minutes, until the vegetables release their juices and the courgette is pleasantly tender but still has bite.
 7. Spoon the hot, fragrant courgette lecsó onto plates with the toasted tarhonya and sprinkle generously with chopped fresh parsley.
 8. For extra creaminess, top each plate with a spoonful of cold plant-based sour cream.
 9. Courgette softens very quickly: take care not to overcook it, so the vegetables keep a slight bite.

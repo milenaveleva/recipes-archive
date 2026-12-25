@@ -96,14 +96,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -122,7 +114,7 @@ nutrition:
     carbs_g: 81
     fiber_g: 7.6
     sugar_g: 3.3
-    sodium_mg: 198
+    sodium_mg: 7
     availableCarb_g: 73.1
   glycemic:
     gi: 63
@@ -139,20 +131,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 6
     band: moderate
-    nrf: 42.6
+    nrf: 44.5
     nr: 45.8
-    lim: 3.2
+    lim: 1.3
     penalties:
       satFat: 1.2
       freeSugar: 0
-      sodium: 2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -232,4 +224,4 @@ createdAt: "2026-12-22"
 2. Fry the aromatics: heat the oil in a large frying pan over medium heat. Add the onion and cook until soft (about 3 minutes). Add the garlic and cook for a further 20 seconds.
 3. Simmer the beans: add the black beans and the water. Raise the heat to medium-high and let it bubble gently.
 4. Combine: gently stir in the cooked rice. Cook for about 2 minutes, until everything is heated through and comes together.
-5. Finish: just before serving, stir in the coriander, the diced bell pepper and the jalapeño. Season with salt and pepper to taste.
+5. Finish: just before serving, stir in the coriander, the diced bell pepper and the jalapeño. Season with pepper to taste.

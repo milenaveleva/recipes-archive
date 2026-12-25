@@ -74,16 +74,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: medium
     cooking: fried
-  - raw: ¾ tsp fine salt
-    group: Spices
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp ground black pepper
     group: Spices
     quantity: 0.5
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 75
     fiber_g: 13
     sugar_g: 6.6
-    sodium_mg: 1625
+    sodium_mg: 671
     availableCarb_g: 61.4
   glycemic:
     gi: 44
@@ -144,7 +134,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -154,15 +144,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
+    score: 5
+    band: moderate
+    nrf: 36.3
     nr: 48.3
-    lim: 16.5
+    lim: 12
     penalties:
       satFat: 8.9
       freeSugar: 0
-      sodium: 7.6
+      sodium: 3.1
     coverage: 0.89
     energySources:
       - name: "whole-wheat penne"
@@ -193,7 +183,7 @@ nutrition:
     vitA: 33
     iron: 25
     vitB12: 18
-    potassium: 18
+    potassium: 17
   processing:
     minimallyProcessedPct: 60.9
     ultraProcessedPct: 12.3
@@ -247,11 +237,11 @@ createdAt: "2026-11-22"
 ## Method
 
 1. **Prep and toast the walnuts:** In a dry frying pan over medium heat, toast the roughly chopped walnuts for 2–3 minutes, until they smell nicely roasted. Set aside to cool.
-2. Bring plenty of water to the boil in a large pot and add half of the fine salt. Wash the broccoli and cut it into bite-sized florets.
-3. **Cook the pasta and broccoli:** Add the dry penne to the rolling, hot salted water. After 5 minutes of cooking add the broccoli florets to the water as well and cook together for another 4–5 minutes, until the pasta is al dente and the broccoli is tender and bright green.
+2. Bring plenty of water to the boil in a large pot. Wash the broccoli and cut it into bite-sized florets.
+3. **Cook the pasta and broccoli:** Add the dry penne to the rolling, hot water. After 5 minutes of cooking add the broccoli florets to the water as well and cook together for another 4–5 minutes, until the pasta is al dente and the broccoli is tender and bright green.
 4. Before draining, scoop out 1 cup (about 150–200 ml) of starchy pasta water for the sauce, then drain the pasta together with the broccoli.
 5. **Assemble the gorgonzola sauce and serve:** Meanwhile, warm the extra virgin olive oil in the frying pan, add the finely crushed garlic and sweat it over low heat for 1 minute, taking care that it does not brown.
-6. Pour in the plant-based cooking cream, crumble in the gorgonzola and season with the ground nutmeg, the remaining salt and freshly ground black pepper. Stir over low heat for 2–3 minutes, until the cheese has melted completely and forms a silky sauce.
+6. Pour in the plant-based cooking cream, crumble in the gorgonzola and season with the ground nutmeg and the freshly ground black pepper. Stir over low heat for 2–3 minutes, until the cheese has melted completely and forms a silky sauce.
 7. Add the drained broccoli and penne to the sauce. Pour in 3–4 tablespoons of the reserved pasta water and toss over high heat for 1 minute, so that the creamy sauce coats the pasta perfectly.
 8. Divide among warm plates and sprinkle with the crunchy toasted walnuts and freshly grated Parmesan. Serve immediately, piping hot.
 9. Pasta water is an indispensable part of the sauce: its starch helps emulsify the plant-based cooking cream and the melting cheese, so the sauce does not split but stays velvety smooth.

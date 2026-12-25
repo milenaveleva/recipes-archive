@@ -220,7 +220,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the rice in twice its volume of lightly salted water, covered, over low heat until tender.
+1. Cook the rice in twice its volume of water, covered, over low heat until tender.
 2. Press the tofu thoroughly with a clean tea towel or kitchen paper, then cut it into small cubes of about 1–1.5 cm. Peel and finely chop the garlic. Slice the chilli thinly (remove the seeds for a milder dish). Trim the green beans and cut them into 3–4 cm pieces. Wash the basil and pick the leaves from the stalks.
 3. In a small bowl, whisk the stir-fry sauce until smooth: combine the 3 tablespoons of soy sauce, the teaspoon of honey and the teaspoon of sesame oil, and set aside.
 4. Heat a wok or deep frying pan over high heat, then add the 2 tablespoons of sunflower oil. Add the tofu cubes and fry, tossing constantly, for 4–5 minutes until golden and crisp on all sides. Lift the tofu onto a plate.

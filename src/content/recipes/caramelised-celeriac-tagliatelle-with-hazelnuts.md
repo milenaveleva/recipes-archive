@@ -63,16 +63,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 84.1
     fiber_g: 14
     sugar_g: 6.6
-    sodium_mg: 1773
+    sodium_mg: 628
     availableCarb_g: 65.7
   glycemic:
     gi: 44
@@ -123,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.3
+    nrf: 29.1
     nr: 38
-    lim: 14.7
+    lim: 8.8
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 9.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -226,9 +216,9 @@ createdAt: "2026-12-22"
 
 1. Peel the celeriac thoroughly, then cut it into thin slices or small cubes. Peel and finely crush the garlic. Strip the thyme leaves from their stalks.
 2. Toast the hazelnuts in a dry frying pan over medium heat for a few minutes until golden and fragrant. Tip onto a board, leave to cool, then chop roughly.
-3. Bring a large pot of salted water to the boil and cook the tagliatelle al dente according to the packet. Before draining, scoop out a mugful of the pasta water for the sauce.
-4. In a wide frying pan, heat most of the olive oil. Add the celeriac and a pinch of salt and fry over medium heat for ten minutes until soft, browned and caramelised. Add the crushed garlic, the fresh thyme and the remaining olive oil and stir for another two minutes.
+3. Bring a large pot of water to the boil and cook the tagliatelle al dente according to the packet. Before draining, scoop out a mugful of the pasta water for the sauce.
+4. In a wide frying pan, heat most of the olive oil. Add the celeriac and fry over medium heat for ten minutes until soft, browned and caramelised. Add the crushed garlic, the fresh thyme and the remaining olive oil and stir for another two minutes.
 5. Toss the drained hot tagliatelle straight into the celeriac pan. Add about 100 ml of the pasta water and toss vigorously so the olive oil and starchy water form a silky, glossy emulsion on the pasta.
-6. Take the pan off the heat and stir in two thirds of the grated Parmesan. Season to taste with salt and freshly ground black pepper.
+6. Take the pan off the heat and stir in two thirds of the grated Parmesan. Season to taste with freshly ground black pepper.
 7. Serve the warm pasta in deep plates, topped with the chopped toasted hazelnuts, the remaining Parmesan and a few fresh thyme leaves.
 8. The pasta water is key in Italian pasta dishes: its starch turns the olive oil into a smooth, creamy sauce without any cream.

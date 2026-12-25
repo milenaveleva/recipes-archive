@@ -57,16 +57,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Salmon
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 salmon fillets (about 250 g)
     group: Salmon
     quantity: 2
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 83.2
     fiber_g: 8.8
     sugar_g: 13
-    sodium_mg: 918
+    sodium_mg: 842
     availableCarb_g: 74.4
   glycemic:
     gi: 62
@@ -167,7 +157,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -179,13 +169,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.4
+    nrf: 27.8
     nr: 38.8
-    lim: 11.5
+    lim: 11.1
     penalties:
       satFat: 4.6
       freeSugar: 2.1
-      sodium: 4.8
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -274,7 +264,7 @@ createdAt: "2026-12-22"
 1. First cook the rice: rinse it under cold water, put it in a pan with the water and bring to the boil over a high heat. As soon as it boils, turn the heat to low, cover and cook until tender (brown rice needs about 30–35 minutes).
 2. Once the rice is cooked, take it off the heat and stir in the vinegar and honey. Cover again and let it rest for another 5–10 minutes.
 3. While the rice rests, prepare the vegetables: slice the cucumber and the peeled carrot thinly. Peel and stone the avocado and slice it too. Finely slice the spring onion.
-4. Pat the salmon fillets dry and salt them. Heat the oil in a frying pan over a high heat. Lay the salmon in skin-side down, turn the heat to medium and fry for 2–3 minutes. Turn, lower the heat and fry for another 5–6 minutes. Finally sear the sides for 1–2 minutes. Lift out the salmon, remove the skin and cut it into smaller pieces.
+4. Pat the salmon fillets dry. Heat the oil in a frying pan over a high heat. Lay the salmon in skin-side down, turn the heat to medium and fry for 2–3 minutes. Turn, lower the heat and fry for another 5–6 minutes. Finally sear the sides for 1–2 minutes. Lift out the salmon, remove the skin and cut it into smaller pieces.
 5. Crush the garlic and mix it with the soy sauce in a small bowl.
 6. Divide the rice between two bowls. Pile the carrot, cucumber, spring onion, avocado and salmon on top. Drizzle with the garlic soy sauce and serve straight away.
 7. Garnish with sprouts or sesame seeds before serving.

@@ -121,14 +121,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -147,7 +139,7 @@ nutrition:
     carbs_g: 67.8
     fiber_g: 14.6
     sugar_g: 7.3
-    sodium_mg: 996
+    sodium_mg: 710
     availableCarb_g: 53.3
   glycemic:
     gi: 59
@@ -159,7 +151,7 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.72
@@ -171,13 +163,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
+    nrf: 39.4
     nr: 52.1
-    lim: 15.2
+    lim: 12.8
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 8.7
+      sodium: 6.2
     coverage: 0.72
     energySources:
       - name: "extra virgin olive oil"
@@ -194,8 +186,8 @@ nutrition:
     vitB6: 61
     vitC: 52
     magnesium: 50
-    potassium: 49
     vitK: 48
+    potassium: 48
     iron: 43
     phosphorus: 40
     pantothenicAcid: 34
@@ -254,7 +246,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Toss the vegan pieces with half of the olive oil, then season with the listed spices to taste.
-2. Parboil the potatoes in salted water, drain, pat dry and fry them in the remaining oil.
+2. Parboil the potatoes in water, drain, pat dry and fry them in the remaining oil.
 3. Add the marinated vegan pieces and fry everything together briefly.
 4. Transfer to an ovenproof dish, scatter with pickled cucumbers cut into strips and, if you like, jalapeño rings, and grate the vegan cheese over the top.
 5. Bake in an oven preheated to 200°C until nicely browned.

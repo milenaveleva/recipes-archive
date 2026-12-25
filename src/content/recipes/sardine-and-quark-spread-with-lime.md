@@ -83,16 +83,6 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: raw
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper
     group: Pantry staples
     quantity: 0.5
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 5.4
     fiber_g: 0.8
     sugar_g: 3.2
-    sodium_mg: 396
+    sodium_mg: 205
     availableCarb_g: 4.6
   glycemic:
     gi: 21
@@ -125,25 +115,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 7
     band: high
-    nrf: 47.2
+    nrf: 52.9
     nr: 64.5
-    lim: 17.3
+    lim: 11.6
     penalties:
       satFat: 5.3
       freeSugar: 0.1
-      sodium: 11.9
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "canned sardines in oil"
@@ -206,5 +196,5 @@ createdAt: "2026-12-22"
 1. Drain the sardines (you can keep the oil for another use) and put them in a bowl.
 2. Add the quark, the finely chopped shallot and the crushed garlic.
 3. Stir in the Dijon mustard, the lime juice and the dried thyme.
-4. Season with salt, pepper and a pinch of chilli. Mix well until creamy.
+4. Season with pepper and a pinch of chilli. Mix well until creamy.
 5. Serve with fresh wholegrain bread or toast, garnished with fresh herbs to taste.

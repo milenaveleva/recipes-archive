@@ -48,16 +48,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: grilled
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch freshly ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -98,7 +88,7 @@ nutrition:
     carbs_g: 31.1
     fiber_g: 2.9
     sugar_g: 23.8
-    sodium_mg: 1463
+    sodium_mg: 1387
     availableCarb_g: 27.5
   glycemic:
     gi: 47
@@ -122,13 +112,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.2
+    nrf: 6.9
     nr: 32.2
-    lim: 26
+    lim: 25.3
     penalties:
       satFat: 13.1
       freeSugar: 0.8
-      sodium: 12.1
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "feta"
@@ -209,6 +199,6 @@ createdAt: "2026-12-22"
 2. Crumble the feta and roughly chop the pistachios with a sharp knife. Wash and chop the mint leaves.
 3. Heat a griddle pan or outdoor grill to high. Brush both sides of the watermelon slices thinly with olive oil.
 4. Put the watermelon steaks on the hot grill and cook for 2–3 minutes per side, until grill marks appear and they caramelise slightly.
-5. To serve, lay the warm watermelon steaks on plates. Scatter over the crumbled feta, the crunchy pistachios and the fresh mint, then season with a pinch of salt and freshly ground black pepper.
+5. To serve, lay the warm watermelon steaks on plates. Scatter over the crumbled feta, the crunchy pistachios and the fresh mint, then season with a pinch of freshly ground black pepper.
 6. Finally drizzle with thick balsamic glaze and serve at once, as a refreshing summer starter or a light dinner.
 7. Chill the watermelon well before grilling, so it caramelises on the outside while staying juicy and cool inside.

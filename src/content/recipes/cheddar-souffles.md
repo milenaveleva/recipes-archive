@@ -74,16 +74,6 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: baked
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 287
@@ -94,7 +84,7 @@ nutrition:
     carbs_g: 9.7
     fiber_g: 0.7
     sugar_g: 2.3
-    sodium_mg: 406
+    sodium_mg: 279
     availableCarb_g: 9
   glycemic:
     gi: 42
@@ -106,7 +96,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -117,13 +107,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.7
+    nrf: 15.6
     nr: 33.6
-    lim: 19.9
+    lim: 18
     penalties:
       satFat: 13.8
       freeSugar: 0
-      sodium: 6.2
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "Cheddar"
@@ -197,8 +187,8 @@ createdAt: "2026-12-22"
 1. Brush six 250–300 ml soufflé dishes with olive oil and set them in a baking tray.
 2. Separate the eggs.
 3. Preheat the oven to 190°C.
-4. Warm the rest of the olive oil in a small pan, add the flour and stir until smooth and lump-free. Gradually pour in the oat milk, stirring constantly. Add the chilli and salt and cook for 3–4 minutes until thick. Take off the heat.
-5. Stir in the grated cheese until completely melted. Taste and add a little more salt if needed. Finally stir in the egg yolks.
+4. Warm the rest of the olive oil in a small pan, add the flour and stir until smooth and lump-free. Gradually pour in the oat milk, stirring constantly. Add the chilli and cook for 3–4 minutes until thick. Take off the heat.
+5. Stir in the grated cheese until completely melted. Finally stir in the egg yolks.
 6. Whisk the egg whites to stiff peaks, then gently fold them into the cheese mixture with a spatula in several batches.
 7. Divide the mixture between the dishes, filling them about three-quarters full. Bake for 15–20 minutes until golden on top.
 8. Serve at once, piping hot.

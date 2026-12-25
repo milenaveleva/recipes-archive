@@ -42,16 +42,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pastry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp cold water
     group: Pastry
     quantity: 2
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 89.2
     fiber_g: 13
     sugar_g: 5.6
-    sodium_mg: 917
+    sodium_mg: 345
     availableCarb_g: 76.2
   glycemic:
     gi: 68
@@ -180,26 +170,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.8
+    nrf: 27.7
     nr: 36.9
-    lim: 12.1
+    lim: 9.3
     penalties:
       satFat: 7.5
       freeSugar: 0
-      sodium: 4.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -213,7 +203,7 @@ nutrition:
   micronutrients:
     manganese: 120
     vitK: 92
-    copper: 68
+    copper: 67
     vitB6: 52
     vitC: 50
     phosphorus: 49
@@ -282,10 +272,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rub 7 tbsp olive oil into the flour and salt until crumbly. Add the egg (and 1–2 tbsp cold water if needed) and quickly bring it together into a short dough. Wrap and chill for 30 minutes.
-2. Peel the potatoes, cut them into small cubes and boil in lightly salted water for 15–20 minutes until tender. Drain well and mash roughly while still warm.
+1. Rub 7 tbsp olive oil into the flour until crumbly. Add the egg (and 1–2 tbsp cold water if needed) and quickly bring it together into a short dough. Wrap and chill for 30 minutes.
+2. Peel the potatoes, cut them into small cubes and boil in water for 15–20 minutes until tender. Drain well and mash roughly while still warm.
 3. Heat 2 tbsp olive oil in a frying pan, add the finely chopped onions and fry until deep golden and caramelised. Stir in the crushed garlic at the end and take the pan off the heat.
-4. Mix the mashed potato with the fried onions and their oil, the plant-based sour cream, sweet paprika, crumbled marjoram, salt and black pepper. Fold in half of the grated cheese.
+4. Mix the mashed potato with the fried onions and their oil, the plant-based sour cream, sweet paprika, crumbled marjoram and black pepper. Fold in half of the grated cheese.
 5. Preheat the oven to 180 °C (top and bottom heat). Lightly oil a pie dish or medium baking tin. Roll the chilled pastry out to 3–4 mm, lay it in the dish with a raised rim and prick the base with a fork.
 6. Spread the potato filling over the pastry and scatter the remaining cheese on top. Bake for 35–40 minutes until golden and crisp. Sprinkle with fresh parsley before serving.
 7. It slices most easily while just warm; serve it with a spoonful of cold plant-based sour cream for a hearty lunch.

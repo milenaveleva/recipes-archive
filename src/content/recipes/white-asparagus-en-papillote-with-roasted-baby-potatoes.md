@@ -66,13 +66,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: steamed
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -90,7 +83,7 @@ nutrition:
     carbs_g: 31.6
     fiber_g: 6.7
     sugar_g: 5.7
-    sodium_mg: 416
+    sodium_mg: 34
     availableCarb_g: 24.8
   glycemic:
     gi: 65
@@ -101,26 +94,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.3
+    score: 7
+    band: high
+    nrf: 51.4
     nr: 56.4
-    lim: 10.1
+    lim: 5
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 5.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -192,9 +185,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C and have a medium baking tray ready. Halve or quarter the baby potatoes (skin on) depending on their size and put them on the tray. Season with salt and pepper, drizzle with the 1 tablespoon of olive oil and toss. Spread them out and roast for 5 minutes.
+1. Preheat the oven to 200 °C and have a medium baking tray ready. Halve or quarter the baby potatoes (skin on) depending on their size and put them on the tray. Season with pepper, drizzle with the 1 tablespoon of olive oil and toss. Spread them out and roast for 5 minutes.
 2. Meanwhile, prepare the asparagus. Peel it with a vegetable peeler, leaving the tips intact, and cut or snap off the woody ends (about 2–3 cm).
-3. Slice the lemon thinly and chop the dill finely. Lay the asparagus in the middle of a sheet of baking paper, sprinkle with the dill and a big pinch of salt, drizzle with the remaining olive oil, add the lemon slices, then fold the paper into a small parcel.
+3. Slice the lemon thinly and chop the dill finely. Lay the asparagus in the middle of a sheet of baking paper, sprinkle with the dill, drizzle with the remaining olive oil, add the lemon slices, then fold the paper into a small parcel.
 4. Bring the top and bottom edges of the paper together above the asparagus. Fold over a strip about 2.5 cm wide and keep folding downwards, pressing each fold firmly, until you reach the asparagus. Tuck both ends of the paper under the parcel and press tight.
 5. Take the potatoes out of the oven, push them to one side of the tray and put the asparagus parcel in the empty space.
 6. Return to the oven for another 20 minutes; the asparagus will be perfectly al dente.

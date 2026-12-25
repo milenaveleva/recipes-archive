@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 109.2
     fiber_g: 12.8
     sugar_g: 13.8
-    sodium_mg: 897
+    sodium_mg: 325
     availableCarb_g: 93.7
   glycemic:
     gi: 54
@@ -178,26 +168,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 27.9
+    nrf: 31.7
     nr: 40.9
-    lim: 13
+    lim: 9.2
     penalties:
       satFat: 7
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -282,10 +272,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel the celeriac and cut it into cubes of roughly 1.5–2 cm. Peel the onion, garlic and fresh ginger; finely dice the onion and finely grate the garlic and ginger. Rinse and drain the chickpeas well.
-3. Rinse the brown basmati rice under cold running water, then cook it in twice its volume of lightly salted water until tender. Turn off the heat and let it rest, covered.
+3. Rinse the brown basmati rice under cold running water, then cook it in twice its volume of water until tender. Turn off the heat and let it rest, covered.
 4. Heat the olive oil in a deep frying pan or saucepan. Add the chopped onion and cook over medium heat for 4–5 minutes until translucent and soft. Stir in the grated garlic and ginger and fry for another minute until intensely fragrant.
 5. Sprinkle in the garam masala, turmeric and cumin and fry for 30–40 seconds, stirring constantly so they do not burn.
-6. Add the celeriac cubes and drained chickpeas, then pour in the chopped tomatoes and the coconut milk. Season with salt and stir everything well into the spiced base.
+6. Add the celeriac cubes and drained chickpeas, then pour in the chopped tomatoes and the coconut milk. Stir everything well into the spiced base.
 7. Bring to the boil, then lower the heat, cover and simmer gently for 18–20 minutes, until the celeriac is tender and the sauce has thickened and turned creamy.
 8. Take the curry off the heat and squeeze in the lime juice for freshness. Spoon the hot rice into bowls, ladle the spiced celeriac curry over it and scatter generously with roughly chopped coriander.
 9. Cut the celeriac into even cubes so it softens quickly and evenly in the coconut sauce.

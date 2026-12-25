@@ -246,7 +246,7 @@ createdAt: "2026-11-14"
 3. Add the diced squash and fry together for a few minutes, then pour in half of the coconut milk and broth.
 4. Cook the squash until completely tender and blend thoroughly in a blender, then strain.
 5. Check the consistency and adjust to your liking with broth and coconut milk.
-6. Only then season with salt, lime juice and honey.
+6. Only then season with lime juice and honey.
 7. Serve with toasted pumpkin seeds, pumpkin seed oil and fresh herbs.
 8. Roasting the squash in the oven beforehand gives a deeper, sweeter soup.
 9. The chili is optional, but if you remove the seeds and membranes it will barely be hot.

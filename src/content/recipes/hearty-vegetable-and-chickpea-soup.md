@@ -152,13 +152,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 219
@@ -169,7 +162,7 @@ nutrition:
     carbs_g: 37.3
     fiber_g: 8.4
     sugar_g: 13.5
-    sodium_mg: 233
+    sodium_mg: 195
     availableCarb_g: 28.5
   glycemic:
     gi: 42
@@ -186,20 +179,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 9
     band: excellent
-    nrf: 114.3
+    nrf: 115.1
     nr: 121.3
-    lim: 6.9
+    lim: 6.2
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 4.6
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -278,7 +271,7 @@ createdAt: "2026-12-22"
 3. Pour in the water, add the tomatoes and pepper and bring to the boil.
 4. Add the swede and simmer for 5 minutes, then add the potatoes, carrot and pumpkin and cook for 10 minutes more.
 5. Stir in the eggplant, cabbage, red pepper and chickpeas and simmer for about 5 minutes.
-6. Finally add the silverbeet and parsley, simmer for 2 minutes and season with salt.
+6. Finally add the silverbeet and parsley, simmer for 2 minutes.
 7. Parsnip, turnip, spinach, kale or zucchini can stand in for some of the vegetables.
-8. Chilli, paprika, cumin, turmeric or garam masala give it a different character; a dash of soy sauce can do the job of the salt.
+8. Chilli, paprika, cumin, turmeric or garam masala give it a different character.
 9. It freezes well in portions.

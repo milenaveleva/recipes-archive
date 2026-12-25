@@ -118,15 +118,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 135
@@ -137,7 +128,7 @@ nutrition:
     carbs_g: 13.5
     fiber_g: 2.1
     sugar_g: 2.6
-    sodium_mg: 231
+    sodium_mg: 216
     availableCarb_g: 11.3
   glycemic:
     gi: 59
@@ -160,13 +151,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.6
+    nrf: 37.1
     nr: 50.1
-    lim: 13.5
+    lim: 13
     penalties:
       satFat: 6.1
       freeSugar: 0
-      sodium: 7.5
+      sodium: 7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -232,9 +223,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Purée half of the sweetcorn with a stick blender and leave the other half whole. Mix with the eggs, the flour and the baking powder. Season with salt and pepper.
+1. Purée half of the sweetcorn with a stick blender and leave the other half whole. Mix with the eggs, the flour and the baking powder. Season with pepper.
 2. Brush a frying pan thinly with the sunflower oil and fry small fritters until golden on both sides (about 2–3 minutes per side).
-3. Meanwhile make the dip: mix the sour cream with 1 tbsp of olive oil and the chopped chives. Season with salt and pepper, then chill in the fridge.
+3. Meanwhile make the dip: mix the sour cream with 1 tbsp of olive oil and the chopped chives. Season with pepper, then chill in the fridge.
 4. Slice the sun-dried tomatoes and use a vegetable peeler to shave the Parmesan.
 5. To serve, top each fritter with a little rocket, a spoonful of the sour cream dip and a piece of sun-dried tomato, then sprinkle with Parmesan shavings.
 6. The fritters can be served warm or cold; both make an excellent party bite.

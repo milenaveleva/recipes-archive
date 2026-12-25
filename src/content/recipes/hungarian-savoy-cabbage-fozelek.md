@@ -85,15 +85,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 35.2
     fiber_g: 9.9
     sugar_g: 5.8
-    sodium_mg: 641
+    sodium_mg: 69
     availableCarb_g: 25.1
   glycemic:
     gi: 61
@@ -132,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 72.8
+    nrf: 82.4
     nr: 85.9
-    lim: 13.1
+    lim: 3.5
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 10.8
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -231,10 +222,10 @@ createdAt: "2026-12-22"
 1. Remove the damaged outer leaves of the savoy cabbage, wash it, quarter it and cut out the thick core. Cut the leaves into finger-wide strips.
 2. Peel, wash and cut the potatoes into medium cubes. Peel the garlic and crush or finely chop it.
 3. Put the cabbage strips and the potato cubes into a large pot and add just enough water to cover (about 700–800 ml).
-4. Season with the salt, caraway and a pinch of black pepper. Cover and cook over medium heat for 15–20 minutes until the cabbage and potatoes are tender.
+4. Season with the caraway and a pinch of black pepper. Cover and cook over medium heat for 15–20 minutes until the cabbage and potatoes are tender.
 5. Make the garlicky roux: heat the sunflower oil in a small frying pan, add the flour and cook until light golden.
 6. Take it off the heat, add the crushed garlic, stir for half a minute, then stir in the paprika. Mix until smooth, then whisk in about 100–150 ml cold water until free of lumps.
-7. Pour the smooth roux into the cooked cabbage, stirring constantly. Bring back to the boil and simmer gently for 4–5 minutes until the főzelék thickens nicely. Add more salt if needed.
+7. Pour the smooth roux into the cooked cabbage, stirring constantly. Bring back to the boil and simmer gently for 4–5 minutes until the főzelék thickens nicely.
 8. Serve hot in deep plates, each topped with a generous spoonful of cold plant-based sour cream, with fresh bread on the side.
 9. For an even richer stew, add a bay leaf to the vegetables at the start of cooking.
 10. Always loosen the roux with cold liquid and whisk it quickly until smooth before adding it to the cabbage; this guarantees a silky sauce.

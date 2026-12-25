@@ -96,17 +96,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
-  - raw: ¼ tsp sea salt (optional)
-    group: Soup
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 15 g parsley, fresh, chopped, to serve
     group: Soup
     quantity: 15
@@ -178,7 +167,7 @@ nutrition:
     carbs_g: 55.2
     fiber_g: 10.3
     sugar_g: 17.7
-    sodium_mg: 3268
+    sodium_mg: 2982
     availableCarb_g: 44.4
   glycemic:
     gi: 34
@@ -202,13 +191,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
-    nr: 87.9
-    lim: 48
+    nrf: 43.8
+    nr: 87.8
+    lim: 44
     penalties:
       satFat: 1.1
       freeSugar: 1.3
-      sodium: 45.5
+      sodium: 41.5
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -283,7 +272,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Cook the onion, carrot and celery in a large non-stick pot over medium-high heat for 5–7 minutes until the onion is soft, adding a splash of water if they stick.
-2. Add the broth, onion powder, garlic powder, turmeric, oregano and salt and simmer for 13–18 minutes.
+2. Add the broth, onion powder, garlic powder, turmeric and oregano and simmer for 13–18 minutes.
 3. Meanwhile whisk the chickpea flour, baking powder, paprika and parsley, then add the water a little at a time to make a thick dough. Roll into small balls; they will swell as they cook.
 4. Drop the dumplings gently into the simmering soup and cook for 8–12 minutes, until a toothpick pushed into the centre of one comes out clean.
 5. Ladle into bowls, scatter with parsley and serve. The soup is best eaten the day it is made.

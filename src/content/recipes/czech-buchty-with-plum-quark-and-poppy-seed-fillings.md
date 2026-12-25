@@ -71,16 +71,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 15 tbsp extra virgin olive oil, for the tin and brushing
     group: Dough
     quantity: 15
@@ -199,7 +189,7 @@ nutrition:
     carbs_g: 72.3
     fiber_g: 8.7
     sugar_g: 33.2
-    sodium_mg: 63
+    sodium_mg: 51
     availableCarb_g: 63.6
   glycemic:
     gi: 65
@@ -222,13 +212,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.3
+    nrf: 26.4
     nr: 40
-    lim: 13.7
+    lim: 13.6
     penalties:
       satFat: 4.8
       freeSugar: 8.4
-      sodium: 0.4
+      sodium: 0.3
     coverage: 0.89
     energySources:
       - name: "extra virgin olive oil"
@@ -307,7 +297,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Divide the dough's oat milk between two small pans and warm both (warm, not hot). Stir the 2.5 tbsp olive oil into one; into the other put 1 teaspoon of the honey, crumble in the yeast and leave it to froth.
-2. Sift the flour into a bowl, add the salt and the remaining dough honey and mix. Add the eggs, the oil-and-milk mixture and the frothed yeast. Knead into a smooth dough, dust the top with flour and leave in a warm place for about 1 hour until doubled in size.
+2. Sift the flour into a bowl, add the remaining dough honey and mix. Add the eggs, the oil-and-milk mixture and the frothed yeast. Knead into a smooth dough, dust the top with flour and leave in a warm place for about 1 hour until doubled in size.
 3. **Poppy seed filling:** In a pan, combine the poppy seeds, 450 ml oat milk, 100 g honey and 3.5 tbsp olive oil. Bring to the boil, then cook over low heat, stirring often, until thick. Let it cool.
 4. **Quark filling:** Mix the quark smooth with the egg yolks, the 80 g honey and the rinsed raisins.
 5. **Plum filling:** Stir the plum fruit spread until smooth.

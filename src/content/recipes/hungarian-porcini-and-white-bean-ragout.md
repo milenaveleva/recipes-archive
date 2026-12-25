@@ -117,16 +117,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 45
     fiber_g: 13.4
     sugar_g: 7.9
-    sodium_mg: 620
+    sodium_mg: 48
     availableCarb_g: 30.7
   glycemic:
     gi: 31
@@ -181,25 +171,25 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -6
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 8
-    band: high
-    nrf: 82.9
+    score: 9
+    band: excellent
+    nrf: 91.8
     nr: 94.3
-    lim: 11.4
+    lim: 2.5
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 9.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "white beans"
@@ -226,7 +216,7 @@ nutrition:
     iron: 25
     zinc: 24
     thiamin: 21
-    magnesium: 21
+    magnesium: 20
     phosphorus: 20
     vitC: 11
     choline: 10
@@ -289,8 +279,8 @@ createdAt: "2026-12-22"
 3. Finely chop the onion and garlic; peel the carrots and slice them into rounds. Rinse and drain the canned white beans.
 4. Heat the sunflower oil in a large pan, add the chopped onion and sweat over medium heat until translucent. Add the crushed garlic and sliced carrots and fry together for another 2 minutes.
 5. Add the sliced cremini and the squeezed-out, roughly chopped porcini. Fry over higher heat for a few minutes until they shrink a little and take on some colour.
-6. Take the pan off the heat, sprinkle in the sweet paprika, smoked paprika and ground caraway. Stir well, then pour in the strained porcini soaking liquid and another 300–400 ml of water. Add the bay leaves and season with salt and pepper.
+6. Take the pan off the heat, sprinkle in the sweet paprika, smoked paprika and ground caraway. Stir well, then pour in the strained porcini soaking liquid and another 300–400 ml of water. Add the bay leaves and season with pepper.
 7. Return to the heat, bring to the boil, then cover and simmer gently for 15 minutes until the carrots are tender. Add the rinsed white beans and cook together for another 8–10 minutes, until the sauce thickens slightly and the flavours come together.
-8. Taste and adjust the seasoning with salt and freshly ground black pepper if needed. Remove the bay leaves and sprinkle with plenty of finely chopped fresh parsley. Serve hot with crusty whole-wheat bread.
+8. Taste and adjust the seasoning with freshly ground black pepper if needed. Remove the bay leaves and sprinkle with plenty of finely chopped fresh parsley. Serve hot with crusty whole-wheat bread.
 9. The porcini soaking liquid is the secret weapon of this recipe: it gives the whole ragout a full, deep umami flavour, so never pour it away.
 10. For a thicker sauce, take out 2 ladlefuls of beans with a little liquid at the end, blend them smooth and stir them back into the ragout.

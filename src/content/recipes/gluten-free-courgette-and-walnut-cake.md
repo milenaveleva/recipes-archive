@@ -132,17 +132,6 @@ ingredients:
     fdcId: 170187
     matchConfidence: medium
     cooking: baked
-  - raw: ¾ tsp salt, for the cake
-    group: Cake
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    note: for the cake
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the tin
     group: Cake
     quantity: 0.5
@@ -194,17 +183,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt, for the frosting
-    group: Frosting
-    quantity: 1
-    unit: pinch
-    item: salt
-    note: for the frosting
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 454
@@ -215,7 +193,7 @@ nutrition:
     carbs_g: 31.3
     fiber_g: 1.9
     sugar_g: 27.8
-    sodium_mg: 424
+    sodium_mg: 190
     availableCarb_g: 29.3
   glycemic:
     gi: 56
@@ -226,8 +204,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: E
-    points: 21
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -238,13 +216,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.7
-    nr: 22.4
-    lim: 25.1
+    nrf: -0.5
+    nr: 22.3
+    lim: 22.8
     penalties:
       satFat: 9.7
       freeSugar: 11.3
-      sodium: 4.1
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -319,11 +297,11 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C, grease a cake tin thinly with olive oil and line the base with baking paper.
 2. Beat the eggs with the honey in a stand mixer until pale and thick (about 5 minutes).
 3. Add the cake olive oil and 1½ teaspoons of vanilla extract and mix together.
-4. In a separate bowl, mix the almond flour, baking soda, baking powder, ¾ teaspoon of salt and the spices (cinnamon, cardamom, nutmeg).
+4. In a separate bowl, mix the almond flour, baking soda, baking powder and the spices (cinnamon, cardamom, nutmeg).
 5. Carefully fold the dry mixture into the egg mixture.
 6. Finally stir in the grated courgette and chopped walnuts.
 7. Pour the batter into the prepared tin and bake for about 45 minutes until golden. Leave to cool completely.
-8. For the frosting, beat the frosting olive oil with the cream cheese until smooth, then add a pinch of salt, the remaining teaspoon of vanilla extract and the honey.
+8. For the frosting, beat the frosting olive oil with the cream cheese until smooth, then add the remaining teaspoon of vanilla extract and the honey.
 9. Chill the frosting for 15 minutes so it thickens.
 10. Split the cake in half, fill with the frosting and cover the top with it too. Decorate with whole walnuts before serving.
 11. Squeeze the grated courgette lightly if it releases a lot of liquid.

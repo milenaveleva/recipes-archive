@@ -227,4 +227,4 @@ createdAt: "2026-11-29"
 2. Return the lentils to the pot with the onions, garlic, bay leaves, grated tomatoes, oregano and thyme, and cover with fresh water by about 5 cm.
 3. Bring to the boil, then simmer for 30–40 minutes, stirring now and then and adding water if it gets too thick, until the lentils are soft.
 4. Stir in the olives and the olive oil and simmer for 10 minutes more. Remove the bay leaves.
-5. Take off the heat, stir in the orange juice and season with salt and pepper. Serve topped with the roasted tomatoes.
+5. Take off the heat, stir in the orange juice and season with pepper. Serve topped with the roasted tomatoes.

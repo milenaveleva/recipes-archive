@@ -86,13 +86,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 29
@@ -103,7 +96,7 @@ nutrition:
     carbs_g: 7.1
     fiber_g: 0.9
     sugar_g: 5.2
-    sodium_mg: 61
+    sodium_mg: 13
     availableCarb_g: 6.1
   glycemic:
     gi: 59
@@ -115,25 +108,25 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 79
+    nrf: 86.1
     nr: 110.5
-    lim: 31.5
+    lim: 24.4
     penalties:
       satFat: 0.5
       freeSugar: 21.9
-      sodium: 9.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "tomato paste"

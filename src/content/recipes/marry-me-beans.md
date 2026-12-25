@@ -227,5 +227,5 @@ createdAt: "2026-12-22"
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. The base: finely chop the onion and slice the garlic thinly. Heat a frying pan with a little oil and cook the onion until translucent. When it turns golden, add the garlic, fry briefly, then stir in the chopped sun-dried tomatoes.
 3. Purée and liquids: add the passata to the pan and fry for a minute, stirring constantly. Then pour in the broth and add the rinsed beans. Stir everything together well.
-4. Thicken and season: simmer for about 10 minutes, until the sauce thickens. Season with salt (carefully, as the broth and cheese are salty) and pepper, then stir in the chopped basil and the spinach.
+4. Thicken and season: simmer for about 10 minutes, until the sauce thickens. Season with pepper, then stir in the chopped basil and the spinach.
 5. The creamy finish: finally stir in the cooking cream and the Parmesan for a really silky result.

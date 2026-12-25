@@ -127,16 +127,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Spices and oil
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Spices and oil
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 65.6
     fiber_g: 15.6
     sugar_g: 13.4
-    sodium_mg: 921
+    sodium_mg: 844
     availableCarb_g: 50
   glycemic:
     gi: 50
@@ -181,13 +171,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
+    nrf: 37.8
     nr: 51.2
-    lim: 13.9
+    lim: 13.4
     penalties:
       satFat: 6.4
       freeSugar: 1.6
-      sodium: 6
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -271,7 +261,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the olive oil, crushed garlic, cumin, smoked paprika, salt and pepper. Toss the peeled prawns in it and leave to marinate for 5–10 minutes.
+1. In a bowl, mix the olive oil, crushed garlic, cumin, smoked paprika and pepper. Toss the peeled prawns in it and leave to marinate for 5–10 minutes.
 2. For the salsa, dice the avocado, cherry tomatoes and red onion. Mix them in a bowl with the drained sweetcorn, the finely chopped fresh coriander and the juice of half the lime.
 3. Heat a frying pan over medium-high heat. Fry the marinated prawns for 2–3 minutes on each side until pink and juicy.
 4. Warm the tortillas in a dry frying pan for 15–20 seconds on each side.

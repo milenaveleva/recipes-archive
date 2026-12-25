@@ -110,16 +110,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 833
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 72.2
     fiber_g: 11.3
     sugar_g: 10.3
-    sodium_mg: 687
+    sodium_mg: 611
     availableCarb_g: 60.3
   glycemic:
     gi: 65
@@ -152,15 +142,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
+    score: 5
+    band: moderate
+    nrf: 32.1
     nr: 47.4
-    lim: 15.7
+    lim: 15.3
     penalties:
       satFat: 12
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "Camembert"
@@ -248,5 +238,5 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C, ideally with the grill function.
 2. Wash the potatoes, leaving the skins on. Leave small ones whole and halve larger ones. Clean the oyster mushrooms, trim the ends of the stalks and cut into smaller pieces. Grate the lemon zest and squeeze the juice. Peel the shallots, halve them and slice lengthways.
 3. Put the potatoes, mushrooms, shallots and 2 sliced garlic cloves in a roasting tin or ovenproof dish.
-4. In a small bowl mix the olive oil, lemon juice and grated zest, 1 crushed garlic clove and the rosemary. Season with salt and pepper to taste. Pour this over the potatoes and toss thoroughly. Finally add the chopped parsley (keep a little back for serving). Leave the vegetables to marinate for at least an hour.
+4. In a small bowl mix the olive oil, lemon juice and grated zest, 1 crushed garlic clove and the rosemary. Season with pepper to taste. Pour this over the potatoes and toss thoroughly. Finally add the chopped parsley (keep a little back for serving). Leave the vegetables to marinate for at least an hour.
 5. Roast uncovered for 50 minutes. Then stir the potatoes and lay the sliced Camembert on top. Roast for another 10 minutes, until the cheese melts. Leave to cool a little before serving so the cheese sets slightly. Sprinkle with the remaining fresh parsley.

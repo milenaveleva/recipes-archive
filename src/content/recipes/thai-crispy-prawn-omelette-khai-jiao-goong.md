@@ -121,16 +121,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: To serve
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 642
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 70.6
     fiber_g: 4.1
     sugar_g: 4.2
-    sodium_mg: 1135
+    sodium_mg: 1058
     availableCarb_g: 66.5
   glycemic:
     gi: 59
@@ -165,13 +155,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.9
+    nrf: 30.4
     nr: 41.2
-    lim: 11.4
+    lim: 10.9
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -247,7 +237,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the jasmine rice thoroughly, then cook it in twice its volume of lightly salted water for about 12–15 minutes until tender, and keep it warm under a lid. Wash and drain the prawns; chop half of them roughly and leave the rest whole. Slice the spring onions finely. Slice the cucumber into thin rounds and cut the lime into wedges.
+1. Rinse the jasmine rice thoroughly, then cook it in twice its volume of water for about 12–15 minutes until tender, and keep it warm under a lid. Wash and drain the prawns; chop half of them roughly and leave the rest whole. Slice the spring onions finely. Slice the cucumber into thin rounds and cut the lime into wedges.
 2. In a bowl, beat the eggs with a fork together with the fish sauce, soy sauce, cornstarch and a pinch of black pepper until slightly frothy. Stir in the chopped and whole prawns and most of the spring onion (keep a little for serving).
 3. Heat the sunflower oil in a wok or small deep frying pan over high heat. The oil must be very hot: a drop of egg should puff up instantly. Pour the egg and prawn mixture into the centre of the hot oil all at once.
 4. The egg puffs up dramatically straight away. Fry over high heat for 1–2 minutes, until the underside and edges are golden and crisp. Carefully flip the omelette with a wide spatula and fry the other side for 1 minute, so the prawns cook through and stay juicy. Lift out with a slotted spoon and drain on paper towels.

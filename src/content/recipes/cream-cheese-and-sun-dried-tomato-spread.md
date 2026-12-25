@@ -31,16 +31,6 @@ ingredients:
     fdcId: 169384
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 427
@@ -51,7 +41,7 @@ nutrition:
     carbs_g: 14
     fiber_g: 2.2
     sugar_g: 11.2
-    sodium_mg: 446
+    sodium_mg: 407
     availableCarb_g: 11.8
   glycemic:
     gi: 37
@@ -62,8 +52,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -74,13 +64,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.1
+    nrf: 8.5
     nr: 36.6
-    lim: 28.5
+    lim: 28.1
     penalties:
       satFat: 24
       freeSugar: 0
-      sodium: 4.5
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -128,7 +118,6 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -142,5 +131,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Roughly chop the sun-dried tomatoes and mix them with the cream cheese in a bowl.
-2. Blend the mixture with a stick blender and season with salt to taste.
+2. Blend the mixture with a stick blender.
 3. Serve the spread with fresh bread or toast.

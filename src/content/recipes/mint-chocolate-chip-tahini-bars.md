@@ -71,15 +71,6 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: raw
-  - raw: ⅛ tsp salt
-    quantity: 0.125
-    unit: tsp
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 678
@@ -90,7 +81,7 @@ nutrition:
     carbs_g: 57.1
     fiber_g: 10.6
     sugar_g: 27.7
-    sodium_mg: 282
+    sodium_mg: 205
     availableCarb_g: 42.5
   glycemic:
     gi: 43
@@ -102,7 +93,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -113,13 +104,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.9
+    nrf: 15.4
     nr: 31
-    lim: 16.1
+    lim: 15.6
     penalties:
       satFat: 6.3
       freeSugar: 8
-      sodium: 1.8
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "tahini"
@@ -191,7 +182,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Line a 10 × 20 cm loaf tin with a strip of baking paper that overhangs the long sides.
-2. Stir together the dry ingredients (protein powder, oats, cocoa, salt) in a bowl. Work in the tahini, honey, peppermint extract and chocolate chips with a fork, then finish by hand until the dough holds together evenly.
+2. Stir together the dry ingredients in a bowl. Work in the tahini, honey, peppermint extract and chocolate chips with a fork, then finish by hand until the dough holds together evenly.
 3. Press the dough firmly and flat into the tin and freeze for at least an hour.
 4. Lift the slab out by the paper and cut it into 4 large bars.
 5. Stored frozen in a sealed bag they keep for about 3 months; give a bar 5–30 minutes at room temperature so the tahini softens before eating.

@@ -62,16 +62,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: For frying and seasoning
     quantity: 1
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 116.2
     fiber_g: 10
     sugar_g: 17.1
-    sodium_mg: 1120
+    sodium_mg: 1044
     availableCarb_g: 106.2
   glycemic:
     gi: 56
@@ -135,13 +125,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.2
+    nrf: 17.6
     nr: 27.4
-    lim: 10.2
+    lim: 9.8
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 5.9
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -225,7 +215,7 @@ createdAt: "2026-12-22"
 1. Heat 2 tablespoons of the olive oil in a large frying pan over medium-high heat.
 2. Add the gnocchi straight to the hot pan (no need to boil them first) and fry, stirring, for 6–8 minutes, until golden and crisp outside and soft inside. Tip into a bowl and keep warm.
 3. Add the remaining olive oil to the same pan, then the drained sweetcorn and the halved cherry tomatoes.
-4. Fry over high heat for 3–4 minutes, until the tomatoes start to soften and caramelise slightly. Add the finely chopped garlic and fry for another half minute until fragrant. Season with salt and freshly ground black pepper.
+4. Fry over high heat for 3–4 minutes, until the tomatoes start to soften and caramelise slightly. Add the finely chopped garlic and fry for another half minute until fragrant. Season with freshly ground black pepper.
 5. Return the crisp gnocchi to the pan with the vegetables and toss well so every piece is coated in the garlicky juices.
 6. Serve hot in deep plates, generously topped with freshly grated Parmesan and fresh basil leaves.
 7. There is no need to boil the gnocchi first: frying them straight in the pan makes them irresistibly crisp outside and tender inside.

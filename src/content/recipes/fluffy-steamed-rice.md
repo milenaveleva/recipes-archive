@@ -42,16 +42,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 2 cups water
     quantity: 2
     unit: cups
@@ -72,7 +62,7 @@ nutrition:
     carbs_g: 36.9
     fiber_g: 2
     sugar_g: 1
-    sodium_mg: 575
+    sodium_mg: 3
     availableCarb_g: 34.9
   glycemic:
     gi: 68
@@ -83,26 +73,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 5
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.7
-    nr: 19.2
-    lim: 13.5
+    nrf: 16.9
+    nr: 19.1
+    lim: 2.3
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 11.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -161,6 +151,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 160 °C.
-2. Rinse the rice in cold water and let it drain. Chop the onion finely. Heat the olive oil in a saucepan over high heat, add the onion and cook, stirring often, until translucent. Add the rice, turn the heat down to a third and toast it for 1 minute, stirring constantly. Pour in 2 cups of water, raise the heat to medium and bring to the boil. Add a level teaspoon of salt. Turn the heat down to a third again, cover and cook for 20 minutes.
+2. Rinse the rice in cold water and let it drain. Chop the onion finely. Heat the olive oil in a saucepan over high heat, add the onion and cook, stirring often, until translucent. Add the rice, turn the heat down to a third and toast it for 1 minute, stirring constantly. Pour in 2 cups of water, raise the heat to medium and bring to the boil. Turn the heat down to a third again, cover and cook for 20 minutes.
 3. Switch off the oven and put the covered pan with the rice inside. Leave the rice in the switched-off oven for 20 minutes.
 4. Take it out of the oven and let the steam escape. Remove the lid and gently fluff the rice with a fork, taking care not to break the grains.

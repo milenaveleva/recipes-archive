@@ -44,16 +44,6 @@ ingredients:
     fdcId: 173475
     matchConfidence: medium
     cooking: raw
-  - raw: pinch of sea salt (optional)
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    note: optional
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: pinch of black pepper (optional)
     quantity: 1
     unit: pinch
@@ -74,7 +64,7 @@ nutrition:
     carbs_g: 29.3
     fiber_g: 7.1
     sugar_g: 16.3
-    sodium_mg: 78
+    sodium_mg: 2
     availableCarb_g: 22.1
   glycemic:
     gi: 51
@@ -91,20 +81,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 76.2
+    nrf: 77.7
     nr: 82.8
-    lim: 6.6
+    lim: 5.1
     penalties:
       satFat: 5.1
       freeSugar: 0
-      sodium: 1.6
+      sodium: 0
     coverage: 1
     energySources:
       - name: "avocado"
@@ -177,6 +167,6 @@ updatedAt: "2026-12-22"
 
 1. Halve, stone and peel the avocado, slice it thinly and fan the slices around a serving plate.
 2. Cut the peel and pith off the grapefruits, then cut between the membranes to free each segment. Arrange the segments in a circle over the avocado.
-3. Chop the mint and scatter it on top with a pinch of salt and pepper.
+3. Chop the mint and scatter it on top with a pinch of pepper.
 4. Serve straight away.
 5. Grapefruit interacts with some prescription medicines; check with a pharmacist if you take any.

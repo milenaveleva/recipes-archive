@@ -77,16 +77,6 @@ ingredients:
     fdcId: 168165
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: For the soufflé
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 20 g whole-wheat breadcrumbs
     group: For the soufflé
     quantity: 20
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 44.5
     fiber_g: 2.4
     sugar_g: 28.7
-    sodium_mg: 218
+    sodium_mg: 180
     availableCarb_g: 42.1
   glycemic:
     gi: 49
@@ -157,13 +147,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
+    nrf: 9.2
     nr: 26.9
-    lim: 17.9
+    lim: 17.6
     penalties:
       satFat: 10.5
       freeSugar: 5.7
-      sodium: 1.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "quark"
@@ -218,7 +208,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -236,7 +225,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 170 °C (top and bottom heat). Grease a medium ceramic or glass baking dish thinly with a little of the olive oil, then sprinkle evenly with the breadcrumbs so the soufflé does not stick and gets a golden crust.
 2. Separate the eggs. In a large bowl, mash the quark with a fork or potato ricer until creamy but still a little rustic. Rinse the raisins in lukewarm water and drain well.
 3. Beat the egg yolks until foamy with the rest of the olive oil and half of the 60 g honey. Add the grated lemon zest, the semolina, the raisins and the quark. Mix well, then rest for 10 minutes so the semolina absorbs the moisture.
-4. Start whisking the egg whites with the pinch of salt; halfway through add the rest of the 60 g honey and whisk to a glossy, stiff meringue.
+4. Start whisking the egg whites; halfway through add the rest of the 60 g honey and whisk to a glossy, stiff meringue.
 5. Loosen the quark base with a third of the meringue using a spatula, then fold in the rest very gently with circular movements so the foam keeps its air.
 6. Spread the creamy quark mixture in the prepared dish and put it on the middle shelf of the oven. Bake for about 35–40 minutes until the top is golden and the soufflé has risen nicely. Do not open the oven door during the first 25 minutes.
 7. While it bakes, stir the cold sour cream smooth with the vanilla extract in a small bowl.

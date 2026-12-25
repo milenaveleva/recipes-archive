@@ -82,16 +82,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Pantry
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 67.6
     fiber_g: 10.8
     sugar_g: 5.5
-    sodium_mg: 949
+    sodium_mg: 367
     availableCarb_g: 56.8
   glycemic:
     gi: 48
@@ -141,26 +131,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 20.7
+    nrf: 25
     nr: 33
-    lim: 12.3
+    lim: 8
     penalties:
       satFat: 5.2
       freeSugar: 0.1
-      sodium: 7
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -245,8 +235,8 @@ createdAt: "2026-11-22"
 
 1. **Preparation:** Wash the fennel bulbs thoroughly, cut off the green stalks and the fine dill-like fronds and set them aside for serving. Halve the bulbs, cut out the hard core in a wedge, then slice the bulbs into hair-thin strips. Thinly slice the garlic cloves, finely grate the zest of the organic lemon and squeeze 1 tablespoon of juice from it.
 2. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes until fragrant and golden brown, taking care that they do not burn. Take them out of the pan and set aside in a small bowl.
-3. **Cooking and caramelising:** Bring plenty of water to the boil in a large pot and salt it once it boils. Add the spaghetti and cook until al dente (firm to the bite), 1 minute less than the packet says. Before draining, scoop out 150 ml of the pasta cooking water.
-4. While the pasta cooks, heat the extra virgin olive oil in a large deep frying pan. Add the thinly sliced fennel with a pinch of salt and fry over medium-high heat, stirring often, for 7–8 minutes, until the fennel is soft and gets a beautiful golden-brown, caramelised layer. Add the sliced garlic and the pinch of chilli flakes and fry for another minute until the garlic becomes fragrant.
+3. **Cooking and caramelising:** Bring plenty of water to the boil in a large pot. Add the spaghetti and cook until al dente (firm to the bite), 1 minute less than the packet says. Before draining, scoop out 150 ml of the pasta cooking water.
+4. While the pasta cooks, heat the extra virgin olive oil in a large deep frying pan. Add the thinly sliced fennel and fry over medium-high heat, stirring often, for 7–8 minutes, until the fennel is soft and gets a beautiful golden-brown, caramelised layer. Add the sliced garlic and the pinch of chilli flakes and fry for another minute until the garlic becomes fragrant.
 5. Pour half of the reserved pasta water into the pan, add the extra olive oil and the freshly squeezed lemon juice. Stir with quick movements so that the starchy water and the fat form a silky emulsion.
 6. **Assembly and serving:** Pour the drained hot spaghetti straight into the fennel sauce in the pan. Sprinkle over the grated lemon zest, the freshly ground black pepper and half of the finely grated pecorino. Over medium heat, tossing and shaking continuously for 1 minute, toss until the sauce coats the strands beautifully (add a few more tablespoons of cooking water if needed).
 7. Divide the pasta among deep plates. Sprinkle with the toasted pine nuts, the reserved fresh fennel fronds and the remaining grated pecorino. Serve immediately, piping hot.

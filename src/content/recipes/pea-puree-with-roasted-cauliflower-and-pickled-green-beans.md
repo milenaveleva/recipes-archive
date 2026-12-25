@@ -161,16 +161,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: 3 pinches salt
-    group: To serve
-    quantity: 3
-    unit: pinches
-    item: salt
-    grams: 1.1
-    milliliters: 0.9241725
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 626
@@ -181,7 +171,7 @@ nutrition:
     carbs_g: 53.4
     fiber_g: 11.4
     sugar_g: 33
-    sodium_mg: 410
+    sodium_mg: 201
     availableCarb_g: 39.9
   glycemic:
     gi: 51
@@ -205,13 +195,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
+    nrf: 38.6
     nr: 50.3
-    lim: 13.2
+    lim: 11.7
     penalties:
       satFat: 4.7
       freeSugar: 5.6
-      sodium: 2.9
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -296,15 +286,15 @@ createdAt: "2026-12-22"
 
 1. Peel the shallots and chop them finely.
 2. Heat 1 tbsp of the olive oil in a frying pan, add the shallots and cook until golden.
-3. Add the peas and season with salt and pepper. Pour in the stock and boil until the liquid has reduced by half. Finally pour in the oat milk and the plant-based cream, bring to the boil and cook for 7-8 minutes.
+3. Add the peas and season with pepper. Pour in the stock and boil until the liquid has reduced by half. Finally pour in the oat milk and the plant-based cream, bring to the boil and cook for 7-8 minutes.
 4. Blend the cooked mixture into a silky purée, then press it through a fine sieve for a perfect texture.
-5. Finally, season to taste with a few drops of lemon juice or extra salt.
-6. From the cauliflower, cut two thicker steaks of about 1.5-2 cm so that the florets stay attached. Season both sides well with salt and pepper.
+5. Finally, season to taste with a few drops of lemon juice.
+6. From the cauliflower, cut two thicker steaks of about 1.5-2 cm so that the florets stay attached. Season both sides well with pepper.
 7. Heat the remaining olive oil in a frying pan, add the cauliflower steaks and fry on both sides until golden and the cauliflower is tender.
-8. Bring a pot of well-salted water to the boil.
+8. Bring a pot of water to the boil.
 9. Trim the ends of the green beans, then cut them into pieces of about 3 cm. Cook them in the boiling water for 3 minutes, then cool them at once in iced water.
 10. In a small saucepan, combine the red wine vinegar and the honey, add 80 ml water and the bay leaves. Bring to the boil and reduce until only about 3-4 tbsp of liquid remain. Strain into a bowl.
-11. Toss the cooked green beans in the reduction and season with salt and freshly ground pepper.
+11. Toss the cooked green beans in the reduction and season with freshly ground pepper.
 12. Spoon the pea purée onto the plates (you can use a squeeze bottle or a spoon to shape it nicely).
 13. Break the roasted cauliflower into florets and arrange them on the purée. Add the pickled green beans and garnish with fresh dill or pea shoots.
 14. Fry the cauliflower over steady medium heat: as soon as it is amber and fragrant, take it off the heat.

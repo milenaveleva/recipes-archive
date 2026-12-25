@@ -120,13 +120,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 621
@@ -137,7 +130,7 @@ nutrition:
     carbs_g: 29.7
     fiber_g: 9.7
     sugar_g: 20.2
-    sodium_mg: 1266
+    sodium_mg: 503
     availableCarb_g: 19.7
   glycemic:
     gi: 28
@@ -148,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 2
     band: poor
-    nrf: 14.4
-    nr: 32.7
-    lim: 18.2
+    nrf: 19.7
+    nr: 32.6
+    lim: 12.9
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 8.9
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -249,8 +242,8 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Preheat the oven to 200 °C.
-2. Drizzle the eggplant with the vegetable oil, season with salt and pepper, place it on a baking tray and bake in the preheated oven for 20 minutes. Then let it cool, peel it, cut it in half lengthwise and cut each half into 6-8 strips depending on its size.
+2. Drizzle the eggplant with the vegetable oil, season with pepper, place it on a baking tray and bake in the preheated oven for 20 minutes. Then let it cool, peel it, cut it in half lengthwise and cut each half into 6-8 strips depending on its size.
 3. Put the cut eggplant in a bowl, add 2 tablespoons of olive oil and the thyme, mix and set aside.
-4. Crumble the goat cheese into smaller pieces and roughly chop the salmon. In a bowl, mix the yogurt, cream, vinegar, the remaining olive oil, salt and most of the dill.
+4. Crumble the goat cheese into smaller pieces and roughly chop the salmon. In a bowl, mix the yogurt, cream, vinegar, the remaining olive oil and most of the dill.
 5. Put the eggplant in a sieve and let the oil drain off into a bowl.
 6. Arrange the drained eggplant on a plate and top with the goat cheese and smoked salmon. Pour over the yogurt dressing and the oil left from marinating the eggplant. Garnish with the raisins and the remaining dill.

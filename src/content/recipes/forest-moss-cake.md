@@ -178,16 +178,6 @@ ingredients:
     fdcId: 9000167
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the tin
     quantity: 0.5
     unit: tbsp
@@ -209,7 +199,7 @@ nutrition:
     carbs_g: 58.7
     fiber_g: 5.2
     sugar_g: 34.3
-    sodium_mg: 195
+    sodium_mg: 183
     availableCarb_g: 53.6
   glycemic:
     gi: 62
@@ -232,13 +222,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.5
+    nrf: 18.6
     nr: 39.6
-    lim: 21
+    lim: 20.9
     penalties:
       satFat: 8.2
       freeSugar: 11.2
-      sodium: 1.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
@@ -318,7 +308,7 @@ createdAt: "2026-12-22"
 
 1. If using frozen spinach, let it thaw, squeeze out the water thoroughly in a sieve, then blend it. If using fresh spinach, blend it to a smooth purée as well. All the ingredients should be at room temperature.
 2. Line the base of a 24 cm cake tin with baking paper, grease the sides with olive oil and dust with flour. Preheat the oven to 175 °C (fan).
-3. Sift the flour with the baking powder. Put the eggs in a bowl with the honey and salt and whisk on the highest speed for about 10 minutes until pale and thick. Then pour in the oil in a thin stream, whisking constantly. With a spatula, gently fold in the spinach purée, 2 tbsp lemon juice and finally the flour mixture.
+3. Sift the flour with the baking powder. Put the eggs in a bowl with the honey and whisk on the highest speed for about 10 minutes until pale and thick. Then pour in the oil in a thin stream, whisking constantly. With a spatula, gently fold in the spinach purée, 2 tbsp lemon juice and finally the flour mixture.
 4. Pour the batter into the prepared tin, smooth the top and bake for 50–60 minutes. Leave the sponge to cool completely (best made the day before).
 5. For the lemon curd, put 90 ml lemon juice, the 150 g honey, the 2 eggs, the 2 egg yolks, the olive oil and the grated zest of 3 lemons in a saucepan. Thicken over a low heat, stirring constantly, then leave to cool.
 6. Chill the mascarpone and cream well. Put them in a bowl with the honey and whisk to stiff peaks. Start on low speed, then switch to the highest after a minute. After about 1.5 minutes, when almost ready, turn the speed down and finish whisking until the cream is firm enough, taking care not to overwhip it.

@@ -101,16 +101,6 @@ ingredients:
     fdcId: 171304
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 774
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 87.4
     fiber_g: 10.7
     sugar_g: 6.5
-    sodium_mg: 407
+    sodium_mg: 331
     availableCarb_g: 76.7
   glycemic:
     gi: 72
@@ -138,19 +128,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41
+    nrf: 41.4
     nr: 46.3
-    lim: 5.3
+    lim: 4.9
     penalties:
       satFat: 2.7
       freeSugar: 0.4
-      sodium: 2.3
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -227,11 +217,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First put the potatoes on to boil: peel them, cut into roughly 2 x 2 cm cubes, put them in a pot, cover with cold water, salt and bring to the boil. Then lower the heat and cook for 15-20 minutes until tender.
-2. Meanwhile, prepare the fish fingers. Cut the cod fillet into thicker strips of about 2 x 7 cm, then salt them.
+1. First put the potatoes on to boil: peel them, cut into roughly 2 x 2 cm cubes, put them in a pot, cover with cold water and bring to the boil. Then lower the heat and cook for 15-20 minutes until tender.
+2. Meanwhile, prepare the fish fingers. Cut the cod fillet into thicker strips of about 2 x 7 cm.
 3. Set out three deep plates for breading: put the flour in the first; crack the egg into the second, add 2 tbsp oat milk (about 20 ml of the total) and beat. Put the breadcrumbs in the third.
 4. Coat the fish pieces first in the flour, then in the egg mixture, and finally in the breadcrumbs.
 5. In a frying pan, heat the 400 ml oil over medium heat. Fry the fish fingers in the hot oil for 60-90 seconds per side until nicely golden.
-6. When the potatoes are cooked, drain them, add the remaining 100 ml oat milk and the olive oil, then make a silky mash with a stick blender or potato masher. Salt to taste.
+6. When the potatoes are cooked, drain them, add the remaining 100 ml oat milk and the olive oil, then make a silky mash with a stick blender or potato masher.
 7. Serve the crisp fish fingers with the warm mashed potatoes and the tartare sauce.
 8. The fish fingers will be even crispier if you use panko-style whole-wheat crumbs for the coating.

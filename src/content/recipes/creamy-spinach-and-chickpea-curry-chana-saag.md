@@ -119,16 +119,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 87.5
     fiber_g: 9.4
     sugar_g: 9.3
-    sodium_mg: 809
+    sodium_mg: 237
     availableCarb_g: 78
   glycemic:
     gi: 59
@@ -170,26 +160,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.2
+    nrf: 43
     nr: 50.1
-    lim: 11.9
+    lim: 7.1
     penalties:
       satFat: 5.1
       freeSugar: 0
-      sodium: 6.8
+      sodium: 2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -273,10 +263,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Finely chop the onion and grate the garlic and fresh ginger. Drain and rinse the chickpeas. Wash and drain the spinach.
-3. Put the brown basmati rice on to cook in twice its volume of lightly salted water, then cook covered until tender.
+3. Put the brown basmati rice on to cook in twice its volume of water, then cook covered until tender.
 4. Heat the olive oil (or oil) in a large frying pan or saucepan. Add the chopped onion and cook over medium heat for 4–5 minutes until translucent.
 5. Stir in the grated garlic, ginger, ground cumin, turmeric and garam masala. Fry for 1 minute until fragrant.
-6. Pour in the chopped tomatoes and the coconut milk, add salt, then stir in the rinsed chickpeas. Simmer gently over low heat for 12–15 minutes from boiling, so the flavours come together and the sauce thickens slightly.
+6. Pour in the chopped tomatoes and the coconut milk, then stir in the rinsed chickpeas. Simmer gently over low heat for 12–15 minutes from boiling, so the flavours come together and the sauce thickens slightly.
 7. Finally add the fresh spinach leaves a handful at a time and let them just wilt in the hot curry for 2–3 minutes.
 8. Serve the creamy spinach and chickpea curry hot with the fresh basmati rice, generously sprinkled with fresh coriander. Add a little fresh lemon or lime juice to taste.
 9. For an even creamier texture, lightly crush some of the chickpeas in the sauce with a fork or potato masher at the end of cooking.

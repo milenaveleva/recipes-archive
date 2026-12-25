@@ -100,16 +100,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 120 ml boiling water
     group: Pantry staples
     quantity: 120
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 86.6
     fiber_g: 9.1
     sugar_g: 8.7
-    sodium_mg: 1276
+    sodium_mg: 1123
     availableCarb_g: 77.5
   glycemic:
     gi: 57
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.2
+    nrf: 20.1
     nr: 36.4
-    lim: 17.2
+    lim: 16.2
     penalties:
       satFat: 9
       freeSugar: 0
-      sodium: 8.3
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
@@ -242,6 +232,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Mix the couscous with a pinch of salt, the herbes de Provence and the olive oil, then pour over boiling water (about twice its volume).
+2. Mix the couscous with the herbes de Provence and the olive oil, then pour over boiling water (about twice its volume).
 3. Cover and leave to stand for about 3 minutes, until the couscous has absorbed the water and softened.
 4. Pile the sweetcorn, the kidney beans, the diced feta, the Edam cut into strips and the chopped fresh vegetables (cucumber and tomato) on top. Mix before eating.

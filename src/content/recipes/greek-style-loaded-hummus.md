@@ -66,16 +66,6 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp paprika
     group: Toppings
     quantity: 0.5
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 47.1
     fiber_g: 10.2
     sugar_g: 11.5
-    sodium_mg: 640
+    sodium_mg: 68
     availableCarb_g: 37
   glycemic:
     gi: 37
@@ -189,25 +179,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -4
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33
+    nrf: 39.8
     nr: 43.6
-    lim: 10.6
+    lim: 3.8
     penalties:
       satFat: 2.7
       freeSugar: 0.3
-      sodium: 7.7
+      sodium: 0.8
     coverage: 0.98
     energySources:
       - name: "chickpeas"
@@ -291,7 +281,7 @@ updatedAt: "2026-12-22"
 
 1. Soak the chickpeas overnight, drain, then simmer in fresh water for about 1 hour until very soft. Drain and cool.
 2. Put the tahini, lemon juice, water, garlic and date in a high-speed blender and blend until pale and smooth.
-3. Add the chickpeas and salt, if using, and blend for 2–3 minutes until the hummus is completely smooth, loosening with a splash more water if needed.
+3. Add the chickpeas, and blend for 2–3 minutes until the hummus is completely smooth, loosening with a splash more water if needed.
 4. Spread the hummus over a wide, shallow plate and dust with the paprika and oregano.
 5. Scatter over the cucumber, tomatoes, onion, parsley, olives and lemon zest, squeeze over the last of the lemon juice and serve.
 6. Choose olives packed without citric acid.

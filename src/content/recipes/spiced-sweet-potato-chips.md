@@ -33,15 +33,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp sea salt
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¼ tsp garlic powder
     quantity: 0.25
     unit: tsp
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 76.4
     fiber_g: 7.5
     sugar_g: 16.5
-    sodium_mg: 716
+    sodium_mg: 144
     availableCarb_g: 68.9
   glycemic:
     gi: 46
@@ -109,26 +100,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 8
     band: high
-    nrf: 72.9
+    nrf: 79.4
     nr: 82.5
-    lim: 9.6
+    lim: 3
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 8.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -209,7 +200,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 120°C (250°F). Slice the sweet potatoes into very thin, even rounds on a mandoline or with a sharp knife, about 2 mm thick at most.
 2. Drop the slices into a pot of boiling water, let it return to a simmer and cook for 5 minutes, then drain well.
-3. Mix the salt, garlic powder, cumin, paprika, chili powder and cayenne in a small bowl. Grease two baking trays lightly with olive oil, lay the slices out without overlapping, brush the tops with a little more oil and sprinkle the spice mix over.
+3. Mix the garlic powder, cumin, paprika, chili powder and cayenne in a small bowl. Grease two baking trays lightly with olive oil, lay the slices out without overlapping, brush the tops with a little more oil and sprinkle the spice mix over.
 4. Bake for 25 minutes, then lift off any chips that are already crisp. Return the trays for 5 minutes, pick out the crisp ones again, and give the rest another 3–5 minutes if needed. They firm up further as they cool.
 5. Eat within a few hours, while they are at their crunchiest, plain or with guacamole.
 6. Orange-fleshed sweet potatoes give the crispest chips; other varieties need slightly different timings.

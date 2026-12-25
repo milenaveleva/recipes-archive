@@ -68,16 +68,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 265
@@ -88,7 +78,7 @@ nutrition:
     carbs_g: 24.5
     fiber_g: 4.8
     sugar_g: 13.4
-    sodium_mg: 302
+    sodium_mg: 226
     availableCarb_g: 19.7
   glycemic:
     gi: 23
@@ -112,13 +102,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 117.4
+    nrf: 118.6
     nr: 141.2
-    lim: 23.8
+    lim: 22.6
     penalties:
       satFat: 18.9
       freeSugar: 0
-      sodium: 5
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -196,6 +186,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash and trim the vegetables well. Cut the cucumber, carrots and pepper into long sticks.
-2. For the dip, mix the cream cheese with the finely chopped chives in a bowl. Season with a little salt and freshly ground pepper.
+2. For the dip, mix the cream cheese with the finely chopped chives in a bowl. Season with a little freshly ground pepper.
 3. Serve the vegetable sticks with the creamy dip. Enjoy!
 4. For an even fresher dip, add a little garlic or a few drops of lemon juice.

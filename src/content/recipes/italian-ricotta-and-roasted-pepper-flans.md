@@ -102,15 +102,6 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.75
     cooking: baked
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -139,7 +130,7 @@ nutrition:
     carbs_g: 17.3
     fiber_g: 2.1
     sugar_g: 6.4
-    sodium_mg: 939
+    sodium_mg: 367
     availableCarb_g: 14
   glycemic:
     gi: 19
@@ -150,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 15
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 8
     band: high
-    nrf: 71.7
-    nr: 95.8
-    lim: 24.1
+    nrf: 78.6
+    nr: 95.7
+    lim: 17.1
     penalties:
       satFat: 12.6
       freeSugar: 0.1
-      sodium: 11.4
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "ricotta"
@@ -254,7 +245,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C. Wash the kapia peppers, pat them dry and put them on a baking tray lined with baking paper. Drizzle with half the olive oil (about ¾ tbsp) and roast for 25–30 minutes, until the skins are blackened and blistered.
 2. Put the roasted peppers in a bowl and cover with foil or a plate for 10 minutes so the steam loosens the skins. Peel them, remove the stems and seeds, and cut the flesh into smaller pieces.
 3. Lower the oven to 170 °C. Brush four ramekins thinly with olive oil, then coat the bottoms and sides with the breadcrumbs, tapping out the excess.
-4. Put the roasted pepper in a food processor or blender with the peeled garlic, ricotta, plant-based cream, finely grated Parmesan, eggs and the remaining olive oil. Season with salt and pepper, add the freshly grated nutmeg and the fresh basil leaves, and blend to a completely smooth, velvety cream.
+4. Put the roasted pepper in a food processor or blender with the peeled garlic, ricotta, plant-based cream, finely grated Parmesan, eggs and the remaining olive oil. Season with pepper, add the freshly grated nutmeg and the fresh basil leaves, and blend to a completely smooth, velvety cream.
 5. Divide the silky pepper mixture between the prepared ramekins. Stand them in a deep baking tin and pour hot water around them to come halfway up their sides (bain-marie).
 6. Bake in the oven at 170 °C for 35–40 minutes, until the flans are set but the centres still have a gentle wobble. Lift them out of the water, cool for 5–10 minutes, then serve lukewarm in the ramekins or carefully turned out, garnished with fresh basil leaves and a few drops of extra virgin olive oil.
 7. The water bath (bagnomaria) is the key to a silky, creamy flan whose edges don't burn or dry out.

@@ -1,6 +1,6 @@
 ---
 title: Pulpo a la Gallega
-description: "The Galician classic: tender sliced octopus on boiled potatoes, dressed with extra virgin olive oil, coarse sea salt and paprika. Authentic Spanish flavours in 30 minutes."
+description: "The Galician classic: tender sliced octopus on boiled potatoes, dressed with extra virgin olive oil and paprika. Authentic Spanish flavours in 30 minutes."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10594_1775307054034_galician-style-octopus-with-potatoes_6bf05220.png
 source:
   name: kifli.hu
@@ -52,14 +52,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: raw
-  - raw: coarse sea salt, to taste
-    group: Pantry staples
-    item: coarse sea salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 515
@@ -70,7 +62,7 @@ nutrition:
     carbs_g: 36.3
     fiber_g: 3.7
     sugar_g: 1.4
-    sodium_mg: 1079
+    sodium_mg: 824
     availableCarb_g: 32.6
   glycemic:
     gi: 41
@@ -93,13 +85,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.9
+    nrf: 80
     nr: 88.8
-    lim: 10.9
+    lim: 8.8
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 9.1
+      sodium: 7
     coverage: 1
     energySources:
       - name: "raw octopus"
@@ -159,7 +151,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -174,8 +165,8 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes and cut them into thick slices. Put them in a saucepan, cover with water and add a pinch of salt. Cook until tender but still holding their shape, about 20 minutes.
+1. Peel the potatoes and cut them into thick slices. Put them in a saucepan, cover with water. Cook until tender but still holding their shape, about 20 minutes.
 2. Simmer the octopus in a large pot of unsalted water for 45–60 minutes, until a knife slides in easily. Let it rest in the water for 10 minutes, then drain and slice into pieces about 1 cm thick.
 3. Drain the potatoes and arrange them on a serving plate.
 4. Lay the octopus slices on top of the potatoes.
-5. Drizzle everything with extra virgin olive oil and sprinkle with coarse sea salt and paprika to taste.
+5. Drizzle everything with extra virgin olive oil and sprinkle with paprika to taste.

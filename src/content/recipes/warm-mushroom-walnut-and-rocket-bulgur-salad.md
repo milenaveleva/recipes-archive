@@ -110,16 +110,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Seasoning and dressing
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 73
     fiber_g: 9.8
     sugar_g: 6.3
-    sodium_mg: 1411
+    sodium_mg: 267
     availableCarb_g: 63.3
   glycemic:
     gi: 54
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 2
-    band: poor
-    nrf: 17.8
-    nr: 30.5
-    lim: 12.6
+    score: 3
+    band: low
+    nrf: 23.8
+    nr: 30.4
+    lim: 6.6
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 7.4
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -257,9 +247,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the bulgur in twice its volume of lightly salted water for about 12–15 minutes until tender, then drain and leave to cool to lukewarm in a bowl.
+1. Cook the bulgur in twice its volume of water for about 12–15 minutes until tender, then drain and leave to cool to lukewarm in a bowl.
 2. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, then chop roughly.
-3. In a frying pan heat half of the 3 tablespoons of olive oil together with the 1 tablespoon. Add the cleaned cremini mushrooms cut into wedges, the finely chopped garlic and the fresh thyme. Fry over high heat for 6–8 minutes until golden brown and season with salt and freshly ground black pepper.
+3. In a frying pan heat half of the 3 tablespoons of olive oil together with the 1 tablespoon. Add the cleaned cremini mushrooms cut into wedges, the finely chopped garlic and the fresh thyme. Fry over high heat for 6–8 minutes until golden brown and season with freshly ground black pepper.
 4. Drizzle the balsamic vinegar over the hot mushrooms, toss quickly and take off the heat.
 5. Mix the balsamic mushrooms and their juices into the lukewarm bulgur with the rest of the olive oil, the rocket and the toasted walnuts. Toss gently, top generously with thin Parmesan shavings and serve at once.
 6. Serve it warm as an autumn supper, or cold the next day as a packed lunch.

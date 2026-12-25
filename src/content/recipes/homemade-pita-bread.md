@@ -39,15 +39,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 250 ml lukewarm water
     quantity: 250
     unit: ml
@@ -68,7 +59,7 @@ nutrition:
     carbs_g: 38.9
     fiber_g: 5.9
     sugar_g: 0.8
-    sodium_mg: 193
+    sodium_mg: 3
     availableCarb_g: 33
   glycemic:
     gi: 70
@@ -80,24 +71,24 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -3
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
+    nrf: 36.5
     nr: 37.7
-    lim: 5.3
+    lim: 1.2
     penalties:
       satFat: 0.6
       freeSugar: 0.5
-      sodium: 4.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -142,7 +133,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -156,7 +146,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the dry ingredients (flour, yeast and salt), then add the honey and pour in the lukewarm water. Knead until you have a slightly sticky but elastic dough. Cover the bowl with a tea towel and leave to rise in a warm place until doubled (about 45 minutes).
+1. In a bowl, mix the dry ingredients, then add the honey and pour in the lukewarm water. Knead until you have a slightly sticky but elastic dough. Cover the bowl with a tea towel and leave to rise in a warm place until doubled (about 45 minutes).
 2. Divide the risen dough into six equal pieces. On a floured surface, roll each one out into a flatbread about 3 mm thick. Place them on a baking tray lined with baking paper and lightly floured. Leave to rest on the tray for another 15 minutes.
 3. Preheat the oven to 250 °C. Put the tray on the bottom shelf and lower the temperature to 220 °C (fan). Bake for about 4 minutes, until the breads puff up and begin to brown lightly. Turn them over and bake the other side for another 2–3 minutes.
 4. Take the baked pitas off the tray, gently press the air out of them through a tea towel, stack them and close them in an airtight container.

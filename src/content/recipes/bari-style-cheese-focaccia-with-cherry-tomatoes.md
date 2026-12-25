@@ -71,16 +71,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tsp salt
-    group: Potato focaccia dough
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 200 g cherry tomatoes
     group: Cheese topping
     quantity: 200
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 83.4
     fiber_g: 11
     sugar_g: 3.5
-    sodium_mg: 1291
+    sodium_mg: 433
     availableCarb_g: 72.4
   glycemic:
     gi: 65
@@ -150,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 61
   nutriScore:
-    grade: C
-    points: 10
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
+    score: 3
+    band: low
+    nrf: 25.5
     nr: 35.8
-    lim: 16.1
+    lim: 10.3
     penalties:
       satFat: 7.2
       freeSugar: 0.2
-      sodium: 8.7
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -245,9 +235,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potato in its skin in lightly salted water, then peel it while still warm and mash it completely smooth with a fork or potato ricer. Leave to cool until lukewarm.
+1. Boil the potato in its skin in water, then peel it while still warm and mash it completely smooth with a fork or potato ricer. Leave to cool until lukewarm.
 2. In a large bowl, mix the lukewarm water with the honey and the dried yeast, then leave for 5 minutes until gently frothy.
-3. Add the flour, the semolina, the mashed lukewarm potato and the salt. Bring it together, then knead by hand or machine for 8–10 minutes into a soft, elastic dough. Cover with a tea towel and leave to rise in a warm place for 60 minutes until doubled.
+3. Add the flour, the semolina and the mashed lukewarm potato. Bring it together, then knead by hand or machine for 8–10 minutes into a soft, elastic dough. Cover with a tea towel and leave to rise in a warm place for 60 minutes until doubled.
 4. Preheat the oven to 220 °C (top and bottom heat). Grease a round pizza tin or baking tin about 30 cm across generously with 1½ tbsp olive oil.
 5. Turn the risen, soft dough into the oiled tin. With oiled fingertips, gently press it out to the edges, making the characteristic little dimples all over the surface.
 6. Squeeze the cherry tomatoes lightly by hand over the dough and press them in, so their juice runs into the dimples. Sprinkle with the dried oregano, drizzle with the remaining 1½ tbsp olive oil and bake in the hot oven for 18 minutes.

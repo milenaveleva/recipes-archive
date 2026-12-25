@@ -119,16 +119,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Escabeche marinade and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 30 g parsley, fresh
     group: To serve
     quantity: 30
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 21.5
     fiber_g: 5.6
     sugar_g: 8.7
-    sodium_mg: 1467
+    sodium_mg: 322
     availableCarb_g: 15.9
   glycemic:
     gi: 21
@@ -160,26 +150,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 43
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.1
-    nr: 59.4
-    lim: 14.3
+    score: 7
+    band: high
+    nrf: 52.7
+    nr: 59.3
+    lim: 6.6
     penalties:
       satFat: 4.3
       freeSugar: 0.1
-      sodium: 9.9
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -262,7 +252,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the tuna steaks dry with clean kitchen paper and salt both sides lightly. Peel the carrots and slice them thinly, cut the onion into fine half-moons and crush the garlic cloves with the flat of a knife.
+1. Pat the tuna steaks dry with clean kitchen paper. Peel the carrots and slice them thinly, cut the onion into fine half-moons and crush the garlic cloves with the flat of a knife.
 2. Heat 1½ tablespoons of the olive oil in a heavy-based pan over medium-high heat. Add the tuna steaks and sear for just 1 minute on each side, so they get a golden crust but stay juicy inside. Lift the fish out of the pan and set aside on a plate.
 3. Pour the remaining olive oil into the pan over low heat. Add the crushed garlic, sliced carrot and onion. Cook slowly and gently for about 6–8 minutes, until the vegetables soften slightly but keep a pleasant crunch.
 4. Add the bay leaves and whole peppercorns, sprinkle in the smoked paprika and stir so the spices release their aroma.

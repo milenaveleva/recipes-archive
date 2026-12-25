@@ -80,15 +80,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1¾ tsp salt
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 478
@@ -99,7 +90,7 @@ nutrition:
     carbs_g: 83
     fiber_g: 10.1
     sugar_g: 9.9
-    sodium_mg: 1005
+    sodium_mg: 52
     availableCarb_g: 72.9
   glycemic:
     gi: 70
@@ -110,25 +101,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 26.2
+    score: 5
+    band: moderate
+    nrf: 34.8
     nr: 37.3
-    lim: 11.1
+    lim: 2.4
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 9.1
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "millet"
@@ -208,9 +199,9 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
-2. Put the millet on to cook in 250-300 ml of water: rinse it thoroughly several times in warm or hot water, then cook it in about twice its volume of lightly salted water for about 15 minutes until tender.
+2. Put the millet on to cook in 250-300 ml of water: rinse it thoroughly several times in warm or hot water, then cook it in about twice its volume of water for about 15 minutes until tender.
 3. Prepare the vegetables: peel the beetroot, cut it into small cubes and place it on a baking tray lined with baking paper together with the cooked chickpeas.
 4. Cut the fennel into small pieces as well and place it next to the beetroot and chickpeas.
-5. Drizzle the vegetables with a little olive oil, season with salt and roast in an oven preheated to 180 °C for 15-18 minutes.
+5. Drizzle the vegetables with a little olive oil and roast in an oven preheated to 180 °C for 15-18 minutes.
 6. While the vegetables roast, peel the orange and cut it into segments, slice the radishes thinly and dice the avocado.
 7. When everything is ready, mix the roasted and fresh vegetables with the millet.

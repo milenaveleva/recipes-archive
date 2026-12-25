@@ -52,16 +52,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -109,7 +99,7 @@ nutrition:
     carbs_g: 37.5
     fiber_g: 5.8
     sugar_g: 4.5
-    sodium_mg: 903
+    sodium_mg: 827
     availableCarb_g: 31.7
   glycemic:
     gi: 57
@@ -133,13 +123,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.4
+    nrf: 24
     nr: 42.7
-    lim: 19.3
+    lim: 18.8
     penalties:
       satFat: 11.6
       freeSugar: 1
-      sodium: 6.8
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
@@ -151,7 +141,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 105
+    selenium: 104
     manganese: 81
     riboflavin: 56
     phosphorus: 49
@@ -216,7 +206,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper.
 2. Carefully separate the 4 eggs. Put the whites in a clean, grease-free mixing bowl and the yolks into separate small bowls or cups, keeping them whole.
-3. Add the pinch of salt to the egg whites and whisk them to stiff, glossy peaks with a mixer or hand whisk.
+3. Whisk the egg whites them to stiff, glossy peaks with a mixer or hand whisk.
 4. Gently fold the grated cheese, the finely chopped spring onions and the sweet paprika into the stiff whites, taking care not to knock the air out.
 5. Shape the paprika-cheese meringue into 4 equal, neat clouds on the tray, then use the back of an oiled spoon to make a small nest in the middle of each for the yolks.
 6. Bake in the preheated oven for 4–5 minutes, until the whites set and turn lightly golden.

@@ -87,16 +87,6 @@ ingredients:
     fdcId: 85000372
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 28.2
     fiber_g: 7.6
     sugar_g: 6.2
-    sodium_mg: 460
+    sodium_mg: 308
     availableCarb_g: 20.6
   glycemic:
     gi: 52
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
+    nrf: 37.1
     nr: 50.5
-    lim: 15.1
+    lim: 13.4
     penalties:
       satFat: 9.4
       freeSugar: 0.7
-      sodium: 5
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "avocado"
@@ -229,9 +219,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Scoop the avocado flesh into a bowl and mix it with the cream cheese, garlic granules, salt and pepper until creamy.
+1. Scoop the avocado flesh into a bowl and mix it with the cream cheese, garlic granules and pepper until creamy.
 2. Cut a thick slice of bread and slice the tomato.
-3. Heat the olive oil in a frying pan, crack in the egg and fry it sunny side up. Season with salt and pepper to taste.
-4. Spread the bread with the avocado cream, top with the lamb's lettuce and tomato slices and salt lightly.
+3. Heat the olive oil in a frying pan, crack in the egg and fry it sunny side up. Season with pepper to taste.
+4. Spread the bread with the avocado cream, top with the lamb's lettuce and tomato slices.
 5. Finally place the freshly fried egg on top of the sandwich and serve immediately.
 6. Toast the bread before serving for an even crunchier sandwich.

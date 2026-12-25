@@ -72,16 +72,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 65.6
     fiber_g: 9.9
     sugar_g: 5.6
-    sodium_mg: 896
+    sodium_mg: 324
     availableCarb_g: 55
   glycemic:
     gi: 48
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
-    nrf: 28.9
+    score: 5
+    band: moderate
+    nrf: 34.1
     nr: 41.9
-    lim: 13
+    lim: 7.8
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 8.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -165,7 +155,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 121
-    manganese: 113
+    manganese: 112
     vitK: 94
     copper: 49
     niacin: 32
@@ -232,10 +222,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of lightly salted water to the boil for the pasta. Wash the celery well, peel the stringy outer parts with a vegetable peeler, then slice it thinly on the diagonal, about 5 mm thick. Wash and halve the cherry tomatoes and thinly slice the garlic.
+1. Bring a large pot of water to the boil for the pasta. Wash the celery well, peel the stringy outer parts with a vegetable peeler, then slice it thinly on the diagonal, about 5 mm thick. Wash and halve the cherry tomatoes and thinly slice the garlic.
 2. When the water boils, add the penne and cook according to the packet until al dente. Before draining, scoop out a mugful (about 150 ml) of the starchy cooking water for the sauce.
 3. While the pasta cooks, heat the olive oil in a large, deep frying pan over medium heat. Add the garlic and the chilli flakes and fry for 1 minute until fragrant, taking care not to burn them.
-4. Add the celery and the halved cherry tomatoes. Season with salt and pepper and fry over higher heat for 4–5 minutes until the celery is tender-crisp and the tomatoes start to collapse and release their sweet juices.
+4. Add the celery and the halved cherry tomatoes. Season with pepper and fry over higher heat for 4–5 minutes until the celery is tender-crisp and the tomatoes start to collapse and release their sweet juices.
 5. Tip the drained hot penne into the vegetables. Add about 80–100 ml of the reserved cooking water and half of the grated Parmesan, then toss over low heat for 1–2 minutes until the pasta has a silky, glossy coating.
 6. Turn off the heat and stir in the finely chopped parsley. Serve hot, topped with the remaining Parmesan and a few drops of olive oil.
 7. Don't discard the tender celery leaves: chop them with the parsley and stir them into the pasta for extra aroma.

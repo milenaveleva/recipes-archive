@@ -234,6 +234,6 @@ createdAt: "2026-11-29"
 
 1. Heat the olive oil in a wide frying pan and gently cook the onion and garlic over medium-low heat for about 5 minutes, until soft.
 2. Add the pepper strips and artichoke pieces and cook for a few minutes more.
-3. Pour in the tomatoes and season with the paprika, cumin, nutmeg, salt and pepper. Simmer over low heat for about 10 minutes, until the sauce has visibly thickened.
+3. Pour in the tomatoes and season with the paprika, cumin, nutmeg and pepper. Simmer over low heat for about 10 minutes, until the sauce has visibly thickened.
 4. Make 4 hollows in the sauce and crack an egg into each. Cook until the whites begin to set underneath.
 5. Cover the pan, or move it to a 150°C oven, until the whites are set and the yolks are still soft. Scatter over the parsley and serve.

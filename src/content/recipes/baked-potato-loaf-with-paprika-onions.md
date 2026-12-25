@@ -100,17 +100,6 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tbsp salt
-    group: Potato loaf
-    quantity: 1
-    unit: tbsp
-    item: salt
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.7
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Potato loaf
     quantity: 1
@@ -150,7 +139,7 @@ nutrition:
     carbs_g: 69.6
     fiber_g: 10.2
     sugar_g: 6.8
-    sodium_mg: 1454
+    sodium_mg: 252
     availableCarb_g: 59.5
   glycemic:
     gi: 70
@@ -161,26 +150,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.1
-    nr: 51.5
-    lim: 16.4
+    nrf: 45.6
+    nr: 51.4
+    lim: 5.9
     penalties:
       satFat: 3.1
       freeSugar: 0.6
-      sodium: 12.7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -261,9 +250,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes, cut them into even cubes and put them in a pot. Cover generously with cold water, add 1 tsp of the measured salt and bring to the boil. Cook for 15–20 minutes until tender, drain thoroughly, mash finely with a potato masher while still warm and leave to cool until lukewarm.
+1. Peel the potatoes, cut them into even cubes and put them in a pot. Cover generously with cold water and bring to the boil. Cook for 15–20 minutes until tender, drain thoroughly, mash finely with a potato masher while still warm and leave to cool until lukewarm.
 2. Finely dice the onions and crush the garlic. Heat 2 tbsp of the olive oil in a frying pan, add the onion and cook over medium heat until golden. Stir in the crushed garlic for the last half minute until fragrant, then take the pan off the heat and stir in the sweet paprika.
-3. Add the paprika onions to the lukewarm mashed potato with the eggs, 70 g of the breadcrumbs (keep the remaining 30 g for the tin and the top), the finely chopped parsley, the crumbled marjoram, the rest of the salt and the black pepper. Work everything together thoroughly by hand or with a wooden spoon into a soft but shapeable mixture.
+3. Add the paprika onions to the lukewarm mashed potato with the eggs, 70 g of the breadcrumbs (keep the remaining 30 g for the tin and the top), the finely chopped parsley, the crumbled marjoram and the black pepper. Work everything together thoroughly by hand or with a wooden spoon into a soft but shapeable mixture.
 4. Preheat the oven to 200 °C (top and bottom heat, or 180 °C fan). Grease a medium baking tin or ovenproof dish with the greasing oil and sprinkle it with a little of the breadcrumbs so the loaf doesn't stick and gets an extra crisp base.
 5. Spread the potato mixture evenly in the tin about 3–4 cm thick (or shape it into a rustic long loaf). Sprinkle the top with the remaining breadcrumbs and drizzle with the last 1 tbsp of olive oil.
 6. Bake on the middle shelf of the hot oven for 35–40 minutes, until the top is golden and crisp and the middle is cooked through and soft. For an even crisper crust, switch to fan or grill for the last 5 minutes.

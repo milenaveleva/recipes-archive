@@ -61,16 +61,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 614
@@ -81,7 +71,7 @@ nutrition:
     carbs_g: 13.4
     fiber_g: 1.1
     sugar_g: 8.8
-    sodium_mg: 539
+    sodium_mg: 463
     availableCarb_g: 11.4
   glycemic:
     gi: 12
@@ -105,13 +95,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.3
+    nrf: 17.9
     nr: 44.5
-    lim: 27.1
+    lim: 26.6
     penalties:
       satFat: 23.3
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.3
     coverage: 0.99
     energySources:
       - name: "cream cheese"
@@ -178,5 +168,5 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C.
 2. Brush the pepper with a little of the oil, place it on a baking tray and roast in the preheated oven for 15 minutes. As soon as it is done, put it in a bowl, cover tightly with cling film and leave to steam for 30 minutes. Then carefully peel off the skin, halve it, and remove the stalk and seeds.
-3. Finely chop the pepper flesh and mix it with the cream cheese, the remaining olive oil, the Tabasco, salt and pepper. Chill in the fridge before serving.
+3. Finely chop the pepper flesh and mix it with the cream cheese, the remaining olive oil, the Tabasco and pepper. Chill in the fridge before serving.
 4. Serve with freshly baked whole-wheat baguette or toast for the best flavour.

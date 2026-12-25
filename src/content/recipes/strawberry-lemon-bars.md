@@ -84,16 +84,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Base
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tbsp water
     group: Base
     quantity: 1
@@ -144,16 +134,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Crumb
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 363
@@ -164,7 +144,7 @@ nutrition:
     carbs_g: 23.4
     fiber_g: 6
     sugar_g: 15.5
-    sodium_mg: 132
+    sodium_mg: 5
     availableCarb_g: 17.3
   glycemic:
     gi: 48
@@ -176,7 +156,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -187,13 +167,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29
+    nrf: 30.5
     nr: 43.7
-    lim: 14.7
+    lim: 13.2
     penalties:
       satFat: 6.7
       freeSugar: 6.4
-      sodium: 1.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -266,7 +246,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Simmer the strawberries, lemon juice, zest and honey in a saucepan over medium-high heat for 10–15 minutes until the fruit collapses. Crush it lightly with a wooden spoon, take it off the heat, stir in the chia seeds and let it cool and thicken.
-2. Heat the oven to 180°C (350°F). Pulse the almond flour, olive oil and salt in a food processor to fine crumbs, then add the water with the motor running until a dough forms.
+2. Heat the oven to 180°C (350°F). Pulse the almond flour and olive oil in a food processor to fine crumbs, then add the water with the motor running until a dough forms.
 3. Press the dough firmly and evenly into a 23 cm square tin lined with parchment and bake for 10–12 minutes until golden. Let it cool.
-4. Pulse the walnuts, coconut, honey, olive oil and salt into a fine crumble.
+4. Pulse the walnuts, coconut, honey and olive oil into a fine crumble.
 5. Spread the jam over the cooled base, scatter the crumble on top and bake for 12–15 minutes more until golden. Cool completely before cutting into bars.

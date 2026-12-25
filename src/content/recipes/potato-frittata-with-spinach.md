@@ -88,16 +88,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 26.2
     fiber_g: 4.2
     sugar_g: 4.1
-    sodium_mg: 429
+    sodium_mg: 378
     availableCarb_g: 22
   glycemic:
     gi: 49
@@ -142,13 +132,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
+    nrf: 46.4
     nr: 58.5
-    lim: 12.6
+    lim: 12.1
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 4
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -230,7 +220,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the potatoes and cut them into thin slices about 2-3 mm thick. Peel the onion and slice it thinly too. Peel the garlic and chop it coarsely. Finely grate the Edam.
-2. In a small bowl, beat the eggs, add the grated Edam, salt and pepper, and mix well.
+2. In a small bowl, beat the eggs, add the grated Edam and pepper, and mix well.
 3. Preheat the oven to 200 °C and have ready an ovenproof frying pan about 22 cm across.
 4. Heat 1 tbsp rapeseed oil in the pan over medium heat, add the onion and fry for 3-5 minutes over medium-high heat. Then add the garlic and the frozen spinach and cook over medium heat for 2-3 minutes, until the spinach wilts. Finally pour in the plant-based cream, let it bubble for 30-60 seconds, then tip the mixture into the egg bowl. If any cream is left in the pan, wipe it out with kitchen paper.
 5. Heat another 1 tbsp rapeseed oil in the pan over high heat, add the potato slices and fry for 5-7 minutes. Take the pan off the heat, pour the cheese, spinach and egg mixture over the potatoes, and put the pan in the preheated oven. Bake for 20-22 minutes at 190-200 °C.

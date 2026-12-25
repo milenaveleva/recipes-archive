@@ -115,16 +115,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and tahini dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning and tahini dressing
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 35.2
     fiber_g: 10.5
     sugar_g: 15.3
-    sodium_mg: 2566
+    sodium_mg: 1422
     availableCarb_g: 24.7
   glycemic:
     gi: 29
@@ -168,8 +158,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 0.97
@@ -179,15 +169,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 20.5
+    nrf: 27.3
     nr: 47.2
-    lim: 26.8
+    lim: 19.9
     penalties:
       satFat: 11.1
       freeSugar: 0.2
-      sodium: 15.5
+      sodium: 8.6
     coverage: 0.97
     energySources:
       - name: "feta"
@@ -200,7 +190,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 191
-    copper: 86
+    copper: 85
     riboflavin: 82
     manganese: 54
     vitE: 53
@@ -272,8 +262,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper. Rinse the green beans, drain them well and spread them out on the tray.
-2. Toss the beans with 20 ml olive oil, half of the salt, the pinch of black pepper and half of the cumin. Roast in the preheated oven for 18–20 minutes, until lightly browned and tender-crisp.
-3. In a small bowl, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, the remaining 25 ml olive oil, the rest of the cumin and salt and 2–3 tablespoons lukewarm water until creamy and silky.
+2. Toss the beans with 20 ml olive oil, the pinch of black pepper and half of the cumin. Roast in the preheated oven for 18–20 minutes, until lightly browned and tender-crisp.
+3. In a small bowl, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, the remaining 25 ml olive oil, the rest of the cumin and 2–3 tablespoons lukewarm water until creamy and silky.
 4. Slice the red onion into paper-thin half-moons. Toast the flaked almonds in a dry frying pan over medium heat for 2–3 minutes until golden, then set aside to cool. Finely chop the parsley.
 5. Arrange the warm or lukewarm roasted beans on a wide serving platter. Scatter over the thinly sliced red onion and chopped parsley.
 6. Spoon the silky garlic-lemon tahini dressing evenly over the top. Crumble over the creamy feta and finish with the toasted almonds and the ruby-red pomegranate seeds.

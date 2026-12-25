@@ -72,16 +72,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Batter
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Batter
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 60.3
     fiber_g: 7.3
     sugar_g: 4.8
-    sodium_mg: 1356
+    sodium_mg: 784
     availableCarb_g: 53.1
   glycemic:
     gi: 58
@@ -141,25 +131,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 36
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.1
-    nr: 34
-    lim: 19.9
+    nrf: 18.7
+    nr: 33.9
+    lim: 15.2
     penalties:
       satFat: 8.8
       freeSugar: 0
-      sodium: 11.1
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "cornmeal"
@@ -184,8 +174,8 @@ nutrition:
     vitB6: 22
     calcium: 22
     niacin: 21
-    iron: 20
     vitK: 19
+    iron: 19
     choline: 17
     vitA: 13
     folate: 13
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C (top and bottom heat). Grease a roughly 20 × 30 cm baking tin with half of the olive oil, or line it with baking paper.
-2. In a bowl, mix the dry ingredients: the cornmeal, whole-wheat flour, salt and a pinch of ground black pepper.
+2. In a bowl, mix the dry ingredients: the cornmeal, whole-wheat flour and a pinch of ground black pepper.
 3. In another bowl, lightly beat the eggs, then stir in the plain yogurt and the rest of the olive oil.
 4. Pour the wet mixture into the dry ingredients and stir with a wooden spoon until even. Leave the batter to rest for 10 minutes so the cornmeal absorbs the moisture and swells a little.
 5. Spread the rested batter evenly in the prepared tin.

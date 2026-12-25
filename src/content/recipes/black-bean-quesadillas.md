@@ -83,15 +83,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 150 g plant-based sour cream
     quantity: 150
     unit: g
@@ -127,7 +118,7 @@ nutrition:
     carbs_g: 112.9
     fiber_g: 23.8
     sugar_g: 11
-    sodium_mg: 1498
+    sodium_mg: 1422
     availableCarb_g: 89.1
   glycemic:
     gi: 49
@@ -151,13 +142,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
+    nrf: 25.3
     nr: 41.5
-    lim: 16.6
+    lim: 16.2
     penalties:
       satFat: 10.2
       freeSugar: 0.4
-      sodium: 5.9
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -244,7 +235,7 @@ createdAt: "2026-12-22"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Finely chop the onion and garlic. Heat 1 tablespoon of olive oil in a frying pan and cook the onion over medium heat until translucent. Add the garlic and cumin and fry for 1 minute until fragrant.
-3. Add the rinsed and drained black beans and the sweetcorn. Season with salt, then mash roughly half of the beans with a fork or potato masher to get a creamy but still textured filling. Cook together for 2–3 minutes, then take off the heat.
+3. Add the rinsed and drained black beans and the sweetcorn. Mash roughly half of the beans with a fork or potato masher to get a creamy but still textured filling. Cook together for 2–3 minutes, then take off the heat.
 4. Lay a tortilla on a clean board. Sprinkle grated cheddar over one half, spoon on a quarter of the spiced bean and corn filling, cover with another layer of cheddar and fold the tortilla in half. Repeat with the remaining tortillas.
 5. Heat a dry frying pan (or one brushed with the remaining olive oil) over medium heat. Add the folded quesadillas and cook for about 2–3 minutes on each side until golden and crisp and the cheese has fully melted.
 6. Transfer the crisp quesadillas to a board and cut each into wedges. Serve hot straight away with plant-based sour cream, chopped fresh coriander and lime wedges.

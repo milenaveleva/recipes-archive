@@ -97,16 +97,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Basics
     quantity: 1
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 33.4
     fiber_g: 6.4
     sugar_g: 10.4
-    sodium_mg: 1179
+    sodium_mg: 607
     availableCarb_g: 25.2
   glycemic:
     gi: 48
@@ -138,26 +128,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 56
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 9
     band: excellent
-    nrf: 102.4
+    nrf: 108.6
     nr: 122.2
-    lim: 19.9
+    lim: 13.6
     penalties:
       satFat: 6.2
       freeSugar: 0.7
-      sodium: 12.9
+      sodium: 6.6
     coverage: 0.95
     energySources:
       - name: "extra virgin olive oil"
@@ -242,7 +232,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 190 °C (180 °C fan). Wash the peppers, halve them lengthways, and carefully remove the seeds and membranes, keeping the stalks intact.
 2. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until fragrant, then set aside to cool.
 3. In a mixing bowl, combine the breadcrumbs, the finely grated parmesan, the chopped olives, the rinsed and drained capers, the crushed garlic and the finely chopped parsley.
-4. Add the toasted pine nuts, the salt and freshly ground black pepper, and drizzle with 40 ml of the olive oil. Mix the filling well until it is moist and crumbly.
+4. Add the toasted pine nuts and the freshly ground black pepper, and drizzle with 40 ml of the olive oil. Mix the filling well until it is moist and crumbly.
 5. Place the pepper halves cut side up in a lightly oiled baking tin or ovenproof dish. Spoon in the spiced Sicilian crumb filling, press it down lightly, and drizzle the tops with the remaining 10 ml of olive oil.
 6. Bake in the preheated oven for 30–35 minutes, until the peppers are soft and the parmesan crumbs on top form a crisp, golden crust. Let them rest for 5–10 minutes before serving.
 7. In Sicily a spoonful of soaked raisins is often added to the filling, giving a pleasant sweet contrast to the salty capers and olives.

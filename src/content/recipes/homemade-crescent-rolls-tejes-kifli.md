@@ -1,6 +1,6 @@
 ---
 title: Homemade Crescent Rolls (Tejes Kifli)
-description: Soft homemade Hungarian crescent rolls topped with coarse salt or poppy seeds; ready in 90 minutes.
+description: Soft homemade Hungarian crescent rolls topped with poppy seeds; ready in 90 minutes.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11043_1775648637054_hazi-kifli_076f3c63.png
 source:
   name: kifli.hu
@@ -60,16 +60,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp coarse salt, to sprinkle
-    quantity: 1
-    unit: tsp
-    item: coarse salt
-    note: to sprinkle
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tbsp poppy seeds, to sprinkle
     quantity: 1
     unit: tbsp
@@ -78,15 +68,6 @@ ingredients:
     grams: 9
     milliliters: 14.7868
     fdcId: 171330
-    matchConfidence: medium
-    cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
 nutrition:
@@ -99,7 +80,7 @@ nutrition:
     carbs_g: 24.3
     fiber_g: 3.5
     sugar_g: 1
-    sodium_mg: 294
+    sodium_mg: 8
     availableCarb_g: 20.8
   glycemic:
     gi: 70
@@ -110,25 +91,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 25.8
+    score: 5
+    band: moderate
+    nrf: 33.5
     nr: 35.7
-    lim: 9.9
+    lim: 2.1
     penalties:
       satFat: 1.7
       freeSugar: 0.2
-      sodium: 8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -197,9 +178,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Crumble the yeast into a small bowl, add the honey and mash with a fork until runny. Add a tablespoon of the measured flour and a third of the lukewarm oat milk. Stir and leave to activate for about 10 minutes. If nothing happens after 15 minutes, start again with fresh yeast.
-2. Mix the remaining flour with the salt, the oil, the rest of the oat milk and the activated yeast. Knead with the dough hook of a stand mixer for about 10 minutes into a smooth, elastic dough. You are aiming for a silky, almost non-sticky, play-dough-like texture. If it is too dry, add 1–2 tablespoons of oat milk; if it is too sticky, sprinkle in a little more flour.
+2. Mix the remaining flour with the oil, the rest of the oat milk and the activated yeast. Knead with the dough hook of a stand mixer for about 10 minutes into a smooth, elastic dough. You are aiming for a silky, almost non-sticky, play-dough-like texture. If it is too dry, add 1–2 tablespoons of oat milk; if it is too sticky, sprinkle in a little more flour.
 3. Put the kneaded dough into a lightly oiled bowl, cover with cling film and leave to rise at room temperature for about 45 minutes, until doubled in size.
-4. Line two baking trays with baking paper. Turn the risen dough out onto a floured surface, shape it into a ball and cut it into 4 equal pieces. Roll each piece into a circle about 25–30 cm across, then cut each circle into 4 wedges (16 triangles in total). Starting from the wide end, roll the triangles up tightly into crescents. Put them on the trays at least 5 cm apart. Brush the tops with water and sprinkle with coarse salt or poppy seeds.
+4. Line two baking trays with baking paper. Turn the risen dough out onto a floured surface, shape it into a ball and cut it into 4 equal pieces. Roll each piece into a circle about 25–30 cm across, then cut each circle into 4 wedges (16 triangles in total). Starting from the wide end, roll the triangles up tightly into crescents. Put them on the trays at least 5 cm apart. Brush the tops with water and sprinkle with poppy seeds.
 5. Leave the crescents to rise on the trays for another 20 minutes. Meanwhile, preheat the oven to 190 °C (170 °C fan).
-6. Bake for 10 minutes. Stir a tablespoon of salt into 100 ml of water and brush the crescents with it after the 10 minutes. Swap the trays round in the oven and bake for another 7–10 minutes until golden brown.
+6. Bake for 10 minutes. Brush the crescents with a little water after the 10 minutes. Swap the trays round in the oven and bake for another 7–10 minutes until golden brown.
 7. Leave the crescents to cool on a rack. Yeast dough is best fresh, on the day it is baked!

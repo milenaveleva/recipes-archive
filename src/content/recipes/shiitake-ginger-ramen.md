@@ -109,17 +109,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1/2 tsp sea salt, plus more to taste
-    group: Broth
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: plus more to taste
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 160 g brown rice ramen noodles, dry
     group: Toppings
     quantity: 160
@@ -188,7 +177,7 @@ nutrition:
     carbs_g: 101.5
     fiber_g: 8.1
     sugar_g: 22.1
-    sodium_mg: 2216
+    sodium_mg: 1644
     availableCarb_g: 92.3
   glycemic:
     gi: 55
@@ -199,8 +188,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 3
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -209,15 +198,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.9
+    nrf: 11.2
     nr: 31.4
-    lim: 25.5
+    lim: 20.1
     penalties:
       satFat: 0.1
       freeSugar: 4.7
-      sodium: 20.6
+      sodium: 15.3
     coverage: 0.47
     energySources:
       - name: "brown rice ramen noodles"
@@ -295,7 +284,7 @@ updatedAt: "2026-12-22"
 1. In a large pot over medium heat, cook the ginger, garlic, green onions and leek for 2–3 minutes until they soften, adding a splash of water if they start to stick.
 2. Add the water, kombu, dried shiitake and coconut aminos. Bring towards the boil and lift out the kombu just before it bubbles.
 3. Once boiling, turn the heat down, cover and simmer gently for at least 3 hours.
-4. Strain the broth into a clean pot, keeping the shiitake and discarding the other solids. Season with the honey and salt, adding more salt if you left out the coconut aminos.
+4. Strain the broth into a clean pot, keeping the shiitake and discarding the other solids. Season with the honey.
 5. Slice the shiitake for the topping.
 6. Cook the noodles in a separate pan of boiling water according to the packet, then drain.
 7. Steam the broccolini for 3–4 minutes so it is tender but still has bite.

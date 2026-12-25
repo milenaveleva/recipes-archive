@@ -101,16 +101,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt
-    group: Lemon dressing
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Lemon dressing
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 68.4
     fiber_g: 10.1
     sugar_g: 11
-    sodium_mg: 1100
+    sodium_mg: 528
     availableCarb_g: 58.3
   glycemic:
     gi: 61
@@ -142,8 +132,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
-    nr: 40.9
-    lim: 13.9
+    nrf: 31.4
+    nr: 40.8
+    lim: 9.4
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 8.6
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "farro"
@@ -187,8 +177,8 @@ nutrition:
     selenium: 19
     potassium: 18
     pantothenicAcid: 17
-    calcium: 17
     vitB6: 16
+    calcium: 16
     riboflavin: 15
     folate: 12
   processing:
@@ -241,10 +231,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the farro in plenty of lightly salted boiling water for 20–25 minutes until al dente. Drain and leave to cool completely.
+1. Cook the farro in plenty of boiling water for 20–25 minutes until al dente. Drain and leave to cool completely.
 2. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until golden, then set aside on a plate to cool.
 3. Drain the marinated artichokes and sun-dried tomatoes and cut them into bite-sized pieces or strips. Shave the pecorino into thin flakes with a vegetable peeler.
-4. In a small bowl, mix the olive oil with the juice and finely grated zest of the lemon, the crushed garlic, the sea salt and freshly ground black pepper.
+4. In a small bowl, mix the olive oil with the juice and finely grated zest of the lemon, the crushed garlic and the freshly ground black pepper.
 5. In a large bowl, toss the cooled farro with the artichokes and sun-dried tomatoes, pour over the lemon dressing and mix well.
 6. Just before serving, fold in the fresh rocket. Pile onto plates and scatter with the toasted pine nuts and the pecorino shavings. Serve lukewarm or at room temperature.
 7. If making the salad ahead, add the rocket and pecorino just before serving, so the leaves stay fresh and crisp.

@@ -35,16 +35,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp sea salt
-    group: Sweet potato chips
-    quantity: 2
-    unit: tsp
-    item: sea salt
-    grams: 12.2
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: freshly ground black pepper, to taste
     group: Sweet potato chips
     item: freshly ground black pepper
@@ -90,16 +80,6 @@ ingredients:
     milliliters: 44.3604
     fdcId: 171413
     matchConfidence: high
-    cooking: raw
-  - raw: ½ tsp sea salt
-    group: Hummus
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: raw
   - raw: pinch of ground black pepper
     group: Hummus
@@ -172,14 +152,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: medium
     cooking: fried
-  - raw: sea salt flakes, to taste
-    group: Crispy garlic beans
-    item: sea salt flakes
-    note: to taste
-    grams: 0.5
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 374
@@ -190,7 +162,7 @@ nutrition:
     carbs_g: 32.4
     fiber_g: 6.8
     sugar_g: 4.9
-    sodium_mg: 1547
+    sodium_mg: 49
     availableCarb_g: 25.6
   glycemic:
     gi: 42
@@ -201,26 +173,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
-    grade: D
-    points: 14
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 4
-    band: low
-    nrf: 26.2
-    nr: 49.3
-    lim: 23.1
+    score: 6
+    band: moderate
+    nrf: 43.6
+    nr: 49.2
+    lim: 5.6
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 18
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -303,8 +275,8 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Soak the adzuki beans overnight, then simmer them in fresh water for 45–60 minutes, until soft. Drain and let them cool.
-2. Heat the oven to 200°C and line two baking trays. Toss the sweet potato slices with the olive oil, salt, pepper and paprika and spread them out in a single layer.
+2. Heat the oven to 200°C and line two baking trays. Toss the sweet potato slices with the olive oil, pepper and paprika and spread them out in a single layer.
 3. Bake for 25–35 minutes, turning once halfway, until the edges are crisp and golden. Let them firm up on the trays for a few minutes.
-4. Set aside 2 tablespoons of the beans. Blend the rest with the garlic, olive oil, salt, pepper, tahini, kale, lemon juice and water until smooth.
+4. Set aside 2 tablespoons of the beans. Blend the rest with the garlic, olive oil, pepper, tahini, kale, lemon juice and water until smooth.
 5. Warm the olive oil in a small pan and fry the sliced garlic with the reserved beans for 3–4 minutes, until the garlic is golden and the beans crisp a little at the edges.
-6. Spoon the hummus into a bowl, top with the crispy garlic beans and a pinch of salt flakes, and serve with the sweet potato chips.
+6. Spoon the hummus into a bowl, top with the crispy garlic beans, and serve with the sweet potato chips.

@@ -84,16 +84,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: ½ tsp salt
-    group: Choux and base
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 450 g frozen forest berries (blueberries, blackberries, raspberries)
     group: Berry cream
     quantity: 450
@@ -191,7 +181,7 @@ nutrition:
     carbs_g: 35.5
     fiber_g: 3.1
     sugar_g: 10.6
-    sodium_mg: 154
+    sodium_mg: 90
     availableCarb_g: 32.4
   glycemic:
     gi: 60
@@ -203,7 +193,7 @@ nutrition:
     measuredGiPct: 45
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -214,13 +204,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.7
+    nrf: 10.5
     nr: 21.9
-    lim: 12.2
+    lim: 11.4
     penalties:
       satFat: 6
       freeSugar: 4.3
-      sodium: 1.9
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -289,7 +279,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First make the choux pastry. In a pan combine 90 ml water, the oat milk, the 3¾ tbsp olive oil, 10 g honey and the salt, and bring to the boil. Take off the heat and stir in the flour. Put back on the heat and stir over low to medium heat for about 2–3 minutes, until the dough is smooth and comes together and a thin white film forms on the bottom of the pan.
+1. First make the choux pastry. In a pan combine 90 ml water, the oat milk, the 3¾ tbsp olive oil and 10 g honey, and bring to the boil. Take off the heat and stir in the flour. Put back on the heat and stir over low to medium heat for about 2–3 minutes, until the dough is smooth and comes together and a thin white film forms on the bottom of the pan.
 2. Transfer the dough to the bowl of a stand mixer and mix on low speed with the flat beater for a few minutes. Then add the eggs one at a time (or in portions). The finished dough should be creamy. It must hold its shape on the tray, so be careful with the last egg: watch the consistency and add only part of it if needed. If it is too thick, thin it with a little water.
 3. Cover the dough with cling film touching its surface (so no skin forms) and leave to cool completely.
 4. Prepare the puff pastry (take it out of the fridge and leave at room temperature for 10 minutes). Unroll it and cut out a heart shape (about 22–24 cm at its widest). Prick the surface lightly with a fork.

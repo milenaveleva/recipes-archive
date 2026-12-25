@@ -107,16 +107,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp sea salt
-    group: Lemon-Dijon dressing and seasoning
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper
     group: Lemon-Dijon dressing and seasoning
     quantity: 0.5
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 66.7
     fiber_g: 9.4
     sugar_g: 9.1
-    sodium_mg: 775
+    sodium_mg: 489
     availableCarb_g: 57.2
   glycemic:
     gi: 61
@@ -148,8 +138,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -159,15 +149,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.3
+    nrf: 27.2
     nr: 36.7
-    lim: 11.4
+    lim: 9.5
     penalties:
       satFat: 5.6
       freeSugar: 0.5
-      sodium: 5.3
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "farro"
@@ -250,12 +240,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the farro, then cook in lightly salted boiling water for about 20–25 minutes until al dente. Once tender but still pleasantly chewy, drain and spread out on a tray to cool to room temperature.
+1. Rinse the farro, then cook in boiling water for about 20–25 minutes until al dente. Once tender but still pleasantly chewy, drain and spread out on a tray to cool to room temperature.
 2. Roughly chop the walnuts, then toast them in a dry frying pan without fat over medium heat for 2–3 minutes until fragrant and golden. Watch them, as walnuts burn easily. Set aside to cool.
 3. Wash the kale leaves well and dry them. Cut out the thick, woody stems and tear or cut the tender leaves into bite-sized pieces.
-4. Put the kale in a large mixing bowl. Add 1 tablespoon of the measured olive oil, a pinch of sea salt and a third of the lemon juice. Massage the leaves with your hands for 1–2 minutes until they collapse and turn dark green, silky and tender.
+4. Put the kale in a large mixing bowl. Add 1 tablespoon of the measured olive oil and a third of the lemon juice. Massage the leaves with your hands for 1–2 minutes until they collapse and turn dark green, silky and tender.
 5. Peel the red onion, halve it, then slice into very thin half-moons.
-6. Make the vinaigrette in a small bowl: whisk the remaining 4 tablespoons olive oil with the rest of the lemon juice, the finely crushed garlic, the Dijon mustard, the honey, the sea salt and freshly ground black pepper until smooth.
+6. Make the vinaigrette in a small bowl: whisk the remaining 4 tablespoons olive oil with the rest of the lemon juice, the finely crushed garlic, the Dijon mustard, the honey and the freshly ground black pepper until smooth.
 7. Add the cooled farro, the onion slices and three quarters of the toasted walnuts to the massaged kale. Pour over the lemon vinaigrette and toss thoroughly.
 8. Pile the salad onto plates or a platter. Scatter with the reserved toasted walnuts and thin shavings of aged pecorino made with a vegetable peeler. Serve fresh or at room temperature.
 9. Massaging the kale with olive oil and lemon juice is the key step: the rubbing and the acid loosen the tough fibres so the kale wilts and turns pleasantly tender.

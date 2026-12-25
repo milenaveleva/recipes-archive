@@ -115,16 +115,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Soup
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Soup
     quantity: 1
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 37
     fiber_g: 4.4
     sugar_g: 5.7
-    sodium_mg: 1312
+    sodium_mg: 739
     availableCarb_g: 32.5
   glycemic:
     gi: 58
@@ -166,8 +156,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -177,15 +167,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.1
+    nrf: 44.7
     nr: 61.2
-    lim: 27.1
+    lim: 16.5
     penalties:
       satFat: 2.3
       freeSugar: 0.4
-      sodium: 24.3
+      sodium: 13.7
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -210,9 +200,9 @@ nutrition:
     phosphorus: 12
     selenium: 12
     pantothenicAcid: 11
-    zinc: 11
     iron: 10
     potassium: 10
+    zinc: 10
   processing:
     minimallyProcessedPct: 87.9
     ultraProcessedPct: 7.1
@@ -264,12 +254,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in plenty of lightly salted boiling water for about 25 minutes until tender, then drain.
+1. Cook the brown rice in plenty of boiling water for about 25 minutes until tender, then drain.
 2. Finely chop the onion and garlic. Peel the carrots and parsley root and slice them into thin rounds. Finely chop the parsley and set it aside for serving.
 3. Heat the olive oil in a large pot over medium heat. Add the onion and cook for 3–4 minutes until translucent. Stir in the crushed garlic, carrots and parsley root and fry for another 4–5 minutes to bring out their flavour.
-4. Take the pot off the heat, sprinkle in the paprika, stir it quickly into the oil (so it does not burn), then immediately pour in the warm vegetable stock. Return to the heat, add the bay leaves, season with salt and pepper, cover and simmer gently for 10–12 minutes until the vegetables are just tender.
+4. Take the pot off the heat, sprinkle in the paprika, stir it quickly into the oil (so it does not burn), then immediately pour in the warm vegetable stock. Return to the heat, add the bay leaves, season with pepper, cover and simmer gently for 10–12 minutes until the vegetables are just tender.
 5. In a small bowl, whisk the plant-based sour cream with the flour until smooth. Temper it by slowly whisking in 1–2 ladles of the hot soup, then pour it back into the pot in a thin stream, stirring constantly.
 6. Add the cooked rice to the simmering soup. Simmer gently for 2–3 minutes until the soup thickens slightly and the rice is heated through.
-7. Remove the bay leaves, taste and adjust the seasoning with salt and pepper. Serve hot in deep bowls, sprinkled generously with fresh parsley.
+7. Remove the bay leaves, taste and adjust the seasoning with pepper. Serve hot in deep bowls, sprinkled generously with fresh parsley.
 8. Leftover cooked brown rice works too: loosen it gently with a fork if it has clumped in the fridge and add about 300 g in the last step.
 9. Any leftover vegetables, such as a handful of peas, kohlrabi or zucchini, can be sliced in with the root vegetables.

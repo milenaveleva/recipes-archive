@@ -50,15 +50,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: medium
     cooking: baked
-  - raw: 2 tsp salt
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 10 g instant dried yeast
     quantity: 10
     unit: g
@@ -97,7 +88,7 @@ nutrition:
     carbs_g: 51.6
     fiber_g: 6.9
     sugar_g: 6.2
-    sodium_mg: 478
+    sodium_mg: 21
     availableCarb_g: 44.8
   glycemic:
     gi: 69
@@ -108,25 +99,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.6
+    score: 3
+    band: low
+    nrf: 24.5
     nr: 30
-    lim: 11.4
+    lim: 5.5
     penalties:
       satFat: 2.3
       freeSugar: 2.9
-      sodium: 6.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread flour"

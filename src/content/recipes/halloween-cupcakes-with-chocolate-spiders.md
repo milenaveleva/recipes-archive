@@ -121,16 +121,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 446
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 42.8
     fiber_g: 4
     sugar_g: 25.4
-    sodium_mg: 116
+    sodium_mg: 90
     availableCarb_g: 38.8
   glycemic:
     gi: 60
@@ -153,7 +143,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -164,13 +154,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.9
+    nrf: 5.2
     nr: 25.1
-    lim: 20.2
+    lim: 20
     penalties:
       satFat: 8.1
       freeSugar: 11
-      sodium: 1.1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -219,7 +209,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -237,7 +226,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C (160 °C fan).
 2. Line a muffin tin with 12 paper cases.
 3. Beat the olive oil and honey with a hand mixer, then beat in the eggs.
-4. Add the flour mixed with the baking powder, the vanilla extract, the cocoa if using, and the pinch of salt. Mix briefly; take care not to overwork the batter.
+4. Add the flour mixed with the baking powder, the vanilla extract, the cocoa if using. Mix briefly; take care not to overwork the batter.
 5. Divide the batter between the paper cases and bake until the tops are golden (about 15-20 minutes). Test with a toothpick: pushed into the middle, it should come out clean. If it is still sticky, bake for a few more minutes.
 6. Before decorating, let the cupcakes cool completely so the topping does not run off and the spiders do not melt.
 7. Whip the plant-based cream with the honey and vanilla until it holds firm peaks.

@@ -95,16 +95,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: ½ tsp salt
-    group: Pantry and spices
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 69.4
     fiber_g: 9.3
     sugar_g: 6.1
-    sodium_mg: 1209
+    sodium_mg: 636
     availableCarb_g: 60
   glycemic:
     gi: 57
@@ -146,26 +136,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 32
-    nr: 45.7
-    lim: 13.6
+    nrf: 35.8
+    nr: 45.6
+    lim: 9.8
     penalties:
       satFat: 4.5
       freeSugar: 1.1
-      sodium: 8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
@@ -248,12 +238,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a medium pan of water to the boil with a pinch of salt. When it is boiling hard, use a spoon to lower in 4 fridge-cold eggs.
+1. Bring a medium pan of water to the boil. When it is boiling hard, use a spoon to lower in 4 fridge-cold eggs.
 2. Cook the eggs for exactly 6 minutes, so the whites set but the yolks stay creamy and runny. Meanwhile, prepare a bowl of iced water.
 3. When the time is up, move the eggs straight into the ice bath and leave them to cool completely for 5 minutes. Then gently tap the shells and carefully peel them.
 4. Wash and drain the dill and chop it finely. Crush or grate the garlic.
-5. In a small bowl, stir the sour cream with the garlic, half of the dill, a little salt and freshly ground black pepper. Chill until serving so the flavours meld.
-6. Set up a breading station in three deep plates: flour in the first; in the second, beat the remaining egg with a pinch of salt and the sweet paprika; breadcrumbs in the third.
+5. In a small bowl, stir the sour cream with the garlic, half of the dill and a little freshly ground black pepper. Chill until serving so the flavours meld.
+6. Set up a breading station in three deep plates: flour in the first; in the second, beat the remaining egg with the sweet paprika; breadcrumbs in the third.
 7. Very gently, one at a time, roll the peeled soft-boiled eggs first in the flour, then in the paprika egg, and finally thoroughly in the breadcrumbs.
 8. Heat the sunflower oil in a small, deep pan to 175–180 °C. Fry the breaded eggs two at a time for about 1½–2 minutes, until evenly golden and crisp. Drain on kitchen paper.
 9. Spread the dill and garlic sour cream over the bottom of two deep plates. Place 2 crisp eggs on each and, just before serving, cut into the tops with a sharp knife so the silky yolk shows.

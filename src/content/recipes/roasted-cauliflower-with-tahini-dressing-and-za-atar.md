@@ -126,16 +126,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 294
@@ -146,7 +136,7 @@ nutrition:
     carbs_g: 16.4
     fiber_g: 6.7
     sugar_g: 5.7
-    sodium_mg: 188
+    sodium_mg: 112
     availableCarb_g: 6.2
   glycemic:
     gi: 14
@@ -170,13 +160,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.5
-    nr: 85.7
-    lim: 9.1
+    nrf: 77.6
+    nr: 85.6
+    lim: 8
     penalties:
       satFat: 6.1
       freeSugar: 0.3
-      sodium: 2.8
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -259,7 +249,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C (top and bottom heat). Remove the outer leaves from the cauliflower and trim the stalk so it stands steady. Put it on a tray lined with baking paper.
-2. Brush the cauliflower with olive oil, sprinkle with the za'atar and salt. Pour about 100 ml of water underneath, cover with foil and bake for 30–35 minutes. Then remove the foil, brush with a little more olive oil and bake uncovered for another 5 minutes until golden.
-3. For the dressing, mix the tahini, lemon juice, 4 tbsp water, 2 tbsp olive oil, the crushed garlic and a pinch of salt until silky.
+2. Brush the cauliflower with olive oil, sprinkle with the za'atar. Pour about 100 ml of water underneath, cover with foil and bake for 30–35 minutes. Then remove the foil, brush with a little more olive oil and bake uncovered for another 5 minutes until golden.
+3. For the dressing, mix the tahini, lemon juice, 4 tbsp water, 2 tbsp olive oil and the crushed garlic until silky.
 4. To serve, sprinkle the roasted cauliflower with fresh parsley and chives and drizzle with the creamy tahini dressing.
 5. If the tahini dressing is too thick, add a little more water until it reaches the consistency you like.

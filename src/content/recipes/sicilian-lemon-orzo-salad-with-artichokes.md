@@ -72,16 +72,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 64.8
     fiber_g: 9.8
     sugar_g: 3.6
-    sodium_mg: 1050
+    sodium_mg: 478
     availableCarb_g: 55
   glycemic:
     gi: 48
@@ -142,26 +132,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 4
     band: low
-    nrf: 26.2
+    nrf: 30.9
     nr: 39.5
-    lim: 13.3
+    lim: 8.6
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 8.6
+      sodium: 3.9
     coverage: 0.98
     energySources:
       - name: "whole-wheat orzo"
@@ -241,10 +231,10 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pan of generously salted water to the boil. Add the orzo and cook from dry until al dente, according to the packet (about 8–9 minutes). Drain, rinse briefly under cold water so it does not stick, and drain well.
+1. Bring a large pan of water to the boil. Add the orzo and cook from dry until al dente, according to the packet (about 8–9 minutes). Drain, rinse briefly under cold water so it does not stick, and drain well.
 2. Toast the flaked almonds in a dry frying pan over medium heat for 2–3 minutes until golden, taking care not to burn them. Set aside to cool.
 3. Drain the artichoke hearts and cut them into quarters. Heat 1 tablespoon of the olive oil in a frying pan and sear the artichokes over high heat for 4–5 minutes, until nicely browned.
-4. Make the dressing in a small bowl: mix the remaining 3 tablespoons of olive oil, the grated lemon zest and freshly squeezed juice, the crushed garlic, the salt and freshly ground black pepper.
+4. Make the dressing in a small bowl: mix the remaining 3 tablespoons of olive oil, the grated lemon zest and freshly squeezed juice, the crushed garlic and the freshly ground black pepper.
 5. In a large salad bowl, toss the cooked orzo with the seared artichokes, the drained capers and the finely chopped parsley. Pour over the lemon dressing and mix well.
 6. Scatter the toasted almonds and freshly shaved parmesan on top. Serve lukewarm or chilled as a main course.
 7. If you make it ahead for the next day's lunch, add the parmesan and toasted almonds just before eating so the almonds stay crunchy.

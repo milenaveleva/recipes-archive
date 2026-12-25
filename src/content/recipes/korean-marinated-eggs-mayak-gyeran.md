@@ -23,18 +23,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tsp salt, for the cooking water
-    group: Eggs
-    quantity: 2
-    unit: tsp
-    item: salt
-    note: for the cooking water
-    grams: 12.2
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: boiled
   - raw: 2 tbsp vinegar, for the cooking water
     group: Eggs
     quantity: 2
@@ -245,7 +233,7 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Bring a large pan of water to the boil with the salt and vinegar. Lower in the eggs and boil for 6½–7 minutes for jammy yolks.
+1. Bring a large pan of water to the boil with the vinegar. Lower in the eggs and boil for 6½–7 minutes for jammy yolks.
 2. Move the eggs straight into iced water to cool, then peel them.
 3. Stir the soy sauce, honey and water together until the honey dissolves, then add the garlic, chillies, green onion, sesame seeds and sesame oil.
 4. Put the eggs in a container just large enough to hold them, pour over the marinade, cover and refrigerate for at least 4 hours, ideally overnight.

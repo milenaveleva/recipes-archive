@@ -120,13 +120,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 4
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -144,7 +137,7 @@ nutrition:
     carbs_g: 57
     fiber_g: 8.9
     sugar_g: 8.3
-    sodium_mg: 733
+    sodium_mg: 351
     availableCarb_g: 47.5
   glycemic:
     gi: 58
@@ -156,7 +149,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -166,15 +159,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.1
+    nrf: 26.3
     nr: 33.1
-    lim: 9.1
+    lim: 6.8
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 4.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -259,8 +252,8 @@ createdAt: "2026-11-14"
 1. Toast the bread.
 2. Finely dice the onions and crush the garlic.
 3. For the porcini ragout, clean the mushrooms; if using frozen ones, wash them thoroughly while still frozen.
-4. Sauté half of the onion and garlic in a little olive oil, then add the mushrooms and fry until their own liquid has cooked off. Season with salt, pepper and thyme, add the cream and simmer until it reaches a ragout consistency.
-5. Mix the other half of the onion and garlic with the diced tomatoes, season with fresh herbs, salt, pepper and extra virgin olive oil, and a few drops of wine vinegar if you like.
+4. Sauté half of the onion and garlic in a little olive oil, then add the mushrooms and fry until their own liquid has cooked off. Season with pepper and thyme, add the cream and simmer until it reaches a ragout consistency.
+5. Mix the other half of the onion and garlic with the diced tomatoes, season with fresh herbs, pepper and extra virgin olive oil, and a few drops of wine vinegar if you like.
 6. Serve the toasts with the two toppings and fresh arugula, and spoon over some of the juices that collect from the tomatoes when serving.
 7. Instead of porcini you can use other mushrooms: button, oyster, king oyster or shiitake.
 8. If you have it and like it, add a little truffle oil or pâté to the mushroom ragout.

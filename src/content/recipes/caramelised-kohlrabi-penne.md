@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 68.1
     fiber_g: 10.2
     sugar_g: 6.2
-    sodium_mg: 777
+    sodium_mg: 204
     availableCarb_g: 57.7
   glycemic:
     gi: 47
@@ -130,26 +120,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
-    nr: 45.7
-    lim: 11.1
+    nrf: 39.3
+    nr: 45.6
+    lim: 6.3
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 6.5
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -231,9 +221,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil for the pasta and salt it well. Peel the kohlrabi and cut it into thin, even strips or small cubes. Peel the garlic and slice it thinly. Finely grate the zest of the lemon and squeeze the juice of half of it.
+1. Bring a large pot of water to the boil for the pasta. Peel the kohlrabi and cut it into thin, even strips or small cubes. Peel the garlic and slice it thinly. Finely grate the zest of the lemon and squeeze the juice of half of it.
 2. Heat the 3 tablespoons olive oil and half of the remaining olive oil in a wide, deep frying pan. Add the kohlrabi and fry over medium-high heat for 7–8 minutes, until the edges are golden and caramelised but the inside is still pleasantly crunchy.
-3. Lower the heat, add the sliced garlic and the picked thyme leaves and fry together for another 1–2 minutes until the garlic is fragrant, taking care not to burn it. Season with salt and freshly ground black pepper.
+3. Lower the heat, add the sliced garlic and the picked thyme leaves and fry together for another 1–2 minutes until the garlic is fragrant, taking care not to burn it. Season with freshly ground black pepper.
 4. Meanwhile cook the penne in the boiling water until al dente, as the packet says (about 9–10 minutes). Before draining, scoop out a mugful of the pasta water for the sauce.
 5. Toss the drained hot pasta straight into the kohlrabi pan. Add the rest of the olive oil, the grated lemon zest, a little fresh lemon juice, two thirds of the freshly grated Parmesan and half a ladleful of the starchy pasta water. Shake and toss over medium heat for 1 minute until the oil and Parmesan form a silky, glossy coating on the pasta. Add a little more pasta water if needed.
 6. Divide between warm deep plates and top with the remaining Parmesan, a few fresh thyme leaves and freshly ground pepper. Serve at once, piping hot.

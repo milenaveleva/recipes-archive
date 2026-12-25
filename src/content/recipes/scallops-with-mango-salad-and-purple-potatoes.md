@@ -135,15 +135,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 368
@@ -154,7 +145,7 @@ nutrition:
     carbs_g: 26
     fiber_g: 3.6
     sugar_g: 8
-    sodium_mg: 165
+    sodium_mg: 127
     availableCarb_g: 22.4
   glycemic:
     gi: 56
@@ -166,7 +157,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -178,13 +169,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
+    nrf: 44.5
     nr: 50.5
-    lim: 6.5
+    lim: 6
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 2
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -259,8 +250,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the mango and cut it into small cubes. Add the chopped basil, crushed garlic and the seed mix. Drizzle with a little of the olive oil, season with salt and pepper and toss well. Chill until serving.
-2. Peel the potatoes and boil them whole in salted water until tender. Halve them. In a frying pan, heat the rest of the plain olive oil with a teaspoon of the olive oil for frying, and fry the potatoes until golden and crisp. Season with salt and pepper.
-3. Pat the scallops dry with kitchen paper. Heat the remaining olive oil in the pan, add the finely chopped chilli and fry briefly. Add the scallops and sear for about 1.5 minutes per side, until they form a golden crust. Season with salt and pepper and drizzle with the lime juice.
+1. Peel the mango and cut it into small cubes. Add the chopped basil, crushed garlic and the seed mix. Drizzle with a little of the olive oil, season with pepper and toss well. Chill until serving.
+2. Peel the potatoes and boil them whole in water until tender. Halve them. In a frying pan, heat the rest of the plain olive oil with a teaspoon of the olive oil for frying, and fry the potatoes until golden and crisp. Season with pepper.
+3. Pat the scallops dry with kitchen paper. Heat the remaining olive oil in the pan, add the finely chopped chilli and fry briefly. Add the scallops and sear for about 1.5 minutes per side, until they form a golden crust. Season with pepper and drizzle with the lime juice.
 4. Arrange the fried purple potatoes on plates, top with the scallops and pile the mango salad alongside. Sprinkle with a little lime zest and serve straight away.
 5. Do not overcook the scallops or they turn rubbery. Take them off the heat as soon as they have a golden crust.

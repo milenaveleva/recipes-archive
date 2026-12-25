@@ -60,16 +60,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 400 g whole-wheat braided loaf (kalács)
     group: To serve
     quantity: 400
@@ -91,7 +81,7 @@ nutrition:
     carbs_g: 54.3
     fiber_g: 3.8
     sugar_g: 18.1
-    sodium_mg: 451
+    sodium_mg: 426
     availableCarb_g: 50.4
   glycemic:
     gi: 61
@@ -114,13 +104,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.1
+    nrf: 24.4
     nr: 36.7
-    lim: 12.6
+    lim: 12.3
     penalties:
       satFat: 4.2
       freeSugar: 3.5
-      sodium: 4.9
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat braided loaf"
@@ -191,7 +181,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Crack the 10 eggs into a large bowl and add the honey, the vanilla extract and a pinch of salt. Whisk loosely with a hand whisk, without beating them frothy, so the cheese turns out smooth and silky.
+1. Crack the 10 eggs into a large bowl and add the honey and the vanilla extract. Whisk loosely with a hand whisk, without beating them frothy, so the cheese turns out smooth and silky.
 2. Pour the milk into a heavy-based saucepan, add the raisins and heat over medium heat until it just starts to simmer.
 3. Turn the heat to low, then slowly pour the beaten egg mixture into the hot milk in a thin stream while stirring constantly and gently with a wooden spoon.
 4. Cook over low heat for 10–15 minutes, stirring carefully. As the egg and milk proteins set, the mixture turns lumpy and the yellow curds separate from the translucent whey. When the whey is clear, take the pan off the heat.

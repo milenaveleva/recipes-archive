@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Curry base
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 150 ml water
     group: Curry base
     quantity: 150
@@ -178,7 +168,7 @@ nutrition:
     carbs_g: 111.6
     fiber_g: 13.7
     sugar_g: 9.7
-    sodium_mg: 796
+    sodium_mg: 224
     availableCarb_g: 97.7
   glycemic:
     gi: 53
@@ -189,26 +179,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 4
     band: low
-    nrf: 28.3
+    nrf: 31.9
     nr: 40.1
-    lim: 11.8
+    lim: 8.2
     penalties:
       satFat: 6.8
       freeSugar: 0
-      sodium: 5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -290,9 +280,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the savoy cabbage into thin strips, removing the thicker ribs. Finely chop the onion and grate the garlic and fresh ginger. Rinse the red lentils thoroughly in a sieve under cold water.
-2. Cook the brown basmati rice in twice its volume of lightly salted water, covered, for about 25–30 minutes until tender, then take off the heat and leave to steam.
+2. Cook the brown basmati rice in twice its volume of water, covered, for about 25–30 minutes until tender, then take off the heat and leave to steam.
 3. Heat the olive oil in a deep pan or saucepan. Add the chopped onion and cook for 3–4 minutes until translucent. Stir in the grated garlic and ginger, then add the garam masala, turmeric and ground cumin. Fry the spices for half a minute, stirring constantly, until fragrant.
-4. Add the shredded savoy cabbage and cook for 2–3 minutes until it wilts a little. Add the rinsed lentils, the chopped tomatoes, the coconut milk and 150 ml water. Season with 1 tsp salt.
+4. Add the shredded savoy cabbage and cook for 2–3 minutes until it wilts a little. Add the rinsed lentils, the chopped tomatoes, the coconut milk and 150 ml water.
 5. Bring the curry to the boil, then lower the heat to medium-low. Cover and simmer for 15–18 minutes, stirring now and then, until the lentils are soft and the sauce has thickened to a creamy consistency.
 6. Serve the hot, creamy curry with the basmati rice, scattered generously with roughly chopped fresh coriander and a squeeze of fresh lime juice.
 7. For extra substance, top with cashews or flaked almonds toasted in a dry pan.

@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Main ingredients and sauce
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 40 ml water
     group: Main ingredients and sauce
     quantity: 40
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 29.4
     fiber_g: 7.7
     sugar_g: 10.3
-    sodium_mg: 840
+    sodium_mg: 764
     availableCarb_g: 21
   glycemic:
     gi: 32
@@ -183,13 +173,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.8
+    nrf: 75.4
     nr: 87.1
-    lim: 12.3
+    lim: 11.7
     penalties:
       satFat: 4.1
       freeSugar: 1.4
-      sodium: 6.7
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -271,7 +261,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Press the tofu thoroughly with paper towels, then cut it into 2 cm cubes. Toss them in a bowl with 1½ tablespoons of the cornstarch and a pinch of salt for an even, thin coating.
+1. Press the tofu thoroughly with paper towels, then cut it into 2 cm cubes. Toss them in a bowl with 1½ tablespoons of the cornstarch for an even, thin coating.
 2. Prepare the vegetables and aromatics: cut the bell pepper into bite-sized pieces and slice the spring onions, keeping the white and green parts separate. Finely chop or grate the garlic and ginger. Crush the black pepper coarsely in a mortar.
 3. Mix the black pepper glaze in a small bowl: stir together the soy sauce, honey, sesame oil, 40 ml of water and the remaining ½ tablespoon of cornstarch until the honey and starch dissolve.
 4. Heat the sunflower oil in a wok or large frying pan over high heat. Add the coated tofu and fry for 5–6 minutes, until crisp and golden on all sides. Transfer the tofu to a plate.

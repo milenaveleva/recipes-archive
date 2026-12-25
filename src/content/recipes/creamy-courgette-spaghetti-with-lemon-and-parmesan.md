@@ -122,16 +122,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 476
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 67.5
     fiber_g: 9.5
     sugar_g: 7.5
-    sodium_mg: 125
+    sodium_mg: 86
     availableCarb_g: 58
   glycemic:
     gi: 47
@@ -159,20 +149,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 5
     band: moderate
-    nrf: 39
+    nrf: 39.4
     nr: 42.8
-    lim: 3.8
+    lim: 3.4
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 1.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -253,9 +243,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation and cooking:** Put a large pot with plenty of water on to cook the spaghetti. Salt it and bring it to the boil. When the water is boiling vigorously, add the spaghetti and cook it for the time given on the packet (about 14-15 minutes) over medium heat.
+1. **Preparation and cooking:** Put a large pot with plenty of water on to cook the spaghetti. Bring it to the boil. When the water is boiling vigorously, add the spaghetti and cook it for the time given on the packet (about 14-15 minutes) over medium heat.
 2. Meanwhile, prepare the other ingredients: peel and finely chop the onion and garlic. Roughly chop the parsley and finely grate the Parmesan. Wash the courgette, then use a vegetable peeler to cut long ribbons from its skin and seedless flesh. Cut the seeded inner part into cubes of about 1 × 1 cm.
 3. Before draining the pasta, ladle out 200 ml of the cooking water, then drain the spaghetti.
-4. Heat 2 tablespoons of oil in a frying pan over medium heat. Add the chopped onion, garlic and courgette cubes and fry for 2 minutes. Then pour in 100-200 ml of the reserved cooking water, add the courgette ribbons, the plant-based cooking cream, the grated lemon zest, salt and pepper. Cook everything together for 1 minute. Finally fold in the drained spaghetti and the chopped parsley.
+4. Heat 2 tablespoons of oil in a frying pan over medium heat. Add the chopped onion, garlic and courgette cubes and fry for 2 minutes. Then pour in 100-200 ml of the reserved cooking water, add the courgette ribbons, the plant-based cooking cream, the grated lemon zest and pepper. Cook everything together for 1 minute. Finally fold in the drained spaghetti and the chopped parsley.
 5. Divide the finished courgette spaghetti into 4 portions, sprinkle with the grated Parmesan and garnish with fresh basil. Serve warm.
 6. For a vegan version, use soy cooking cream and a vegan Parmesan substitute.

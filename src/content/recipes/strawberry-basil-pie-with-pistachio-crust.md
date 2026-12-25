@@ -43,16 +43,6 @@ ingredients:
     fdcId: 170170
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp sea salt
-    group: Crust
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp lemon zest
     group: Crust
     quantity: 0.5
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 51.2
     fiber_g: 7.7
     sugar_g: 41.2
-    sodium_mg: 75
+    sodium_mg: 4
     availableCarb_g: 43.5
   glycemic:
     gi: 50
@@ -136,13 +126,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37
+    nrf: 37.9
     nr: 49.2
-    lim: 12.2
+    lim: 11.3
     penalties:
       satFat: 6.2
       freeSugar: 5.1
-      sodium: 1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "shelled pistachios"
@@ -213,7 +203,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Process the pistachios, dates, coconut, salt, lemon zest and basil until the mixture clumps together.
+1. Process the pistachios, dates, coconut, lemon zest and basil until the mixture clumps together.
 2. Press it firmly over the base of a 23 cm pie dish and freeze for 30 minutes to set.
 3. Halve the strawberries, toss them with the lemon juice and chill for 20 minutes.
 4. Drain off the juices, toss the berries with the honey and pile them into the crust. Drizzle with a little extra honey if you like and serve.

@@ -242,7 +242,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in salted water until tender, then drain and keep warm.
+1. Boil the potatoes in water until tender, then drain and keep warm.
 2. Rub the inside of a pot with the garlic clove for a delicate aroma.
 3. Pour in the vegetable broth and lemon juice and warm gently, without letting it boil.
 4. Gradually add the grated cheeses, stirring constantly, until melted.

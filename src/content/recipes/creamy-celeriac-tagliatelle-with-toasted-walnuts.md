@@ -98,16 +98,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Seasoning and basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning and basics
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 76.8
     fiber_g: 11.6
     sugar_g: 6
-    sodium_mg: 951
+    sodium_mg: 378
     availableCarb_g: 62.5
   glycemic:
     gi: 46
@@ -150,8 +140,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
+    nrf: 25.8
     nr: 33.1
-    lim: 10.9
+    lim: 7.2
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 6.2
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -253,9 +243,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the celeriac carefully and cut it into small cubes, about 1 cm. Finely chop the shallots and garlic. Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then set aside and chop roughly.
-2. Heat most of the olive oil in a deep pan. Add the shallots and celeriac cubes and fry over medium heat for 6–8 minutes until lightly browned. Stir in the crushed garlic and the picked fresh thyme leaves, and season with salt and pepper to taste.
+2. Heat most of the olive oil in a deep pan. Add the shallots and celeriac cubes and fry over medium heat for 6–8 minutes until lightly browned. Stir in the crushed garlic and the picked fresh thyme leaves, and season with pepper to taste.
 3. Pour 200 ml water under the browned celeriac, cover, and braise over low heat for 10–12 minutes until olive oil-soft. Transfer half of the softened celeriac to a jug, blend it with a little cooking liquid into a silky purée with a stick blender, then stir it back into the pan with the remaining whole cubes.
-4. Meanwhile, bring plenty of salted water to the boil in a large pot and cook the tagliatelle al dente. Before draining, scoop out 150 ml of the starchy pasta water.
+4. Meanwhile, bring water to the boil in a large pot and cook the tagliatelle al dente. Before draining, scoop out 150 ml of the starchy pasta water.
 5. Toss the drained hot tagliatelle straight into the celeriac cream in the pan. Add the remaining olive oil, the grated Parmesan, a few drops of fresh lemon juice and the finely grated lemon zest. Add pasta water as needed until a glossy, silky sauce coats the pasta. Serve at once, hot, topped with the toasted walnuts, extra Parmesan and thyme.
 6. Blending half of the softened celeriac makes a naturally creamy, velvety sauce without any cream, while the soft cubes give the dish a pleasant rustic texture.
 7. The finely grated lemon zest and a few drops of juice lift the sweet, earthy flavour of the celeriac and freshen the rich sauce.

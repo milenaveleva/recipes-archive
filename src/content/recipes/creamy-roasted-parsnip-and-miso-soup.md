@@ -33,15 +33,6 @@ ingredients:
     fdcId: 173573
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 750 ml water
     quantity: 750
     unit: ml
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 25.5
     fiber_g: 6.6
     sugar_g: 7.9
-    sodium_mg: 728
+    sodium_mg: 442
     availableCarb_g: 18
   glycemic:
     gi: 49
@@ -125,26 +116,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 59
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39
-    nr: 53.2
-    lim: 14.1
+    nrf: 43.2
+    nr: 53.1
+    lim: 10
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 10.6
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
@@ -219,9 +210,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 220 °C and line a large rimmed baking tray with baking paper.
-2. Cut the parsnips into even pieces, toss them on the tray with the avocado oil and salt and roast for 15–18 minutes, until tender and browned at the edges. Let them cool for a minute.
+2. Cut the parsnips into even pieces, toss them on the tray with the avocado oil and roast for 15–18 minutes, until tender and browned at the edges. Let them cool for a minute.
 3. Put the parsnips in a high-speed blender with the water, hemp seeds, ginger and sesame oil and run it on the hot-soup setting, or on high for 4–5 minutes, until smooth and steaming.
-4. Add the miso and rice vinegar and blend for one more minute. Season with salt and loosen with a little water if you like it thinner.
+4. Add the miso and rice vinegar and blend for one more minute. Loosen with a little water if you like it thinner.
 5. Ladle into bowls and top with the sliced spring onion greens and a few drops of sesame oil.
 6. Leftovers keep in a sealed container in the fridge for 3 days; reheat gently with a splash of water, stirring so it does not catch.
 7. Homemade hemp milk can stand in for the water and hemp seeds, at the same 750 ml.

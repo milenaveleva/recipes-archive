@@ -101,16 +101,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 47
     fiber_g: 8.4
     sugar_g: 4
-    sodium_mg: 810
+    sodium_mg: 238
     availableCarb_g: 38.5
   glycemic:
     gi: 58
@@ -152,8 +142,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -163,15 +153,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
-    nrf: 18.1
+    score: 3
+    band: low
+    nrf: 22.3
     nr: 32.4
-    lim: 14.3
+    lim: 10.1
     penalties:
       satFat: 8.4
       freeSugar: 0
-      sodium: 5.9
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -252,9 +242,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Quickly work the 5½ tablespoons of olive oil into the whole-wheat flour with a pinch of fine salt until crumbly. Add 3–4 tablespoons of ice-cold water, knead into a smooth ball of dough, wrap it in film and rest it in the fridge for 30 minutes.
-2. Cut the eggplant into 0.5 cm rounds. Toss them on a baking tray with two thirds of the 2 tablespoons of olive oil and a little salt and pepper, then pre-roast them in an oven preheated to 200 °C for 12–15 minutes, until slightly softened.
-3. In a bowl mix the ricotta with most of the grated Parmesan (about 35 g), the crushed garlic, and salt and freshly ground black pepper to taste.
+1. Quickly work the 5½ tablespoons of olive oil into the whole-wheat flour until crumbly. Add 3–4 tablespoons of ice-cold water, knead into a smooth ball of dough, wrap it in film and rest it in the fridge for 30 minutes.
+2. Cut the eggplant into 0.5 cm rounds. Toss them on a baking tray with two thirds of the 2 tablespoons of olive oil and a little pepper, then pre-roast them in an oven preheated to 200 °C for 12–15 minutes, until slightly softened.
+3. In a bowl mix the ricotta with most of the grated Parmesan (about 35 g), the crushed garlic, and freshly ground black pepper to taste.
 4. Roll out the cold dough on baking paper into a circle about 30 cm across. Spread the seasoned ricotta cream evenly over it, leaving a 3–4 cm border free all round.
 5. Arrange the roasted eggplant rounds over the cream in a neat circular pattern. Fold the free edges of the pastry over the filling, making rustic pleats.
 6. Brush the pastry rim with the beaten egg and sprinkle with the remaining grated Parmesan. Bake in an oven preheated to 190 °C for 30–35 minutes, until the pastry is crisp and golden brown.

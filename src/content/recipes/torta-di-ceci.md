@@ -34,16 +34,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp extra virgin olive oil (optional)
     quantity: 1
     unit: tsp
@@ -85,7 +75,7 @@ nutrition:
     carbs_g: 25.7
     fiber_g: 5
     sugar_g: 6.5
-    sodium_mg: 228
+    sodium_mg: 37
     availableCarb_g: 20.7
   glycemic:
     gi: 45
@@ -97,24 +87,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.2
-    nr: 50.9
-    lim: 8.7
+    score: 7
+    band: high
+    nrf: 46.9
+    nr: 50.8
+    lim: 4
     penalties:
       satFat: 1.3
       freeSugar: 1.8
-      sodium: 5.6
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -166,7 +156,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
@@ -184,6 +173,6 @@ updatedAt: "2026-12-22"
 
 1. Whisk the chickpea flour and water in a bowl until there are no lumps. Cover with a clean tea towel and leave at room temperature for 8 hours or overnight.
 2. Heat the oven to 220°C (425°F) and line a large baking tray with baking paper.
-3. Stir the salt and olive oil into the batter, if using, and pour it onto the tray. Scatter over the rosemary.
+3. Stir the olive oil into the batter, if using, and pour it onto the tray. Scatter over the rosemary.
 4. Slide the tray carefully into the oven and bake for 25–35 minutes until the top is browned.
 5. Leave to cool for 5–10 minutes, peel off the paper and cut into pieces. Serve with warm marinara.

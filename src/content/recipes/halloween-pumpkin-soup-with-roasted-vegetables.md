@@ -140,16 +140,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Pantry staples
     quantity: 1
@@ -170,7 +160,7 @@ nutrition:
     carbs_g: 50.4
     fiber_g: 8.8
     sugar_g: 10
-    sodium_mg: 1415
+    sodium_mg: 1034
     availableCarb_g: 40.9
   glycemic:
     gi: 55
@@ -181,8 +171,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -194,13 +184,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.8
-    nr: 95.4
-    lim: 23.6
+    nrf: 77.5
+    nr: 95.3
+    lim: 17.8
     penalties:
       satFat: 1.8
       freeSugar: 0.5
-      sodium: 21.3
+      sodium: 15.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -228,7 +218,7 @@ nutrition:
     selenium: 20
     vitC: 18
     vitE: 17
-    iron: 17
+    iron: 16
     folate: 14
   processing:
     minimallyProcessedPct: 92
@@ -281,11 +271,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. First make the yeast dough for the bones. Sift the flour into a bowl, make a well in the middle, pour in the lukewarm water and crumble in the yeast. With a wooden spoon, draw in enough flour from the sides to make a thicker paste in the middle.
-2. Sprinkle the salt over the flour left around the edges and leave for 15 minutes until the starter bubbles up. Then add the olive oil and work everything together with the wooden spoon.
+2. Leave for 15 minutes until the starter bubbles up. Then add the olive oil and work everything together with the wooden spoon.
 3. Turn the dough out onto a work surface and knead into a smooth, elastic dough. Return it to the bowl, cover with cling film and leave to rise for 1 hour.
 4. Divide the risen dough into 16 equal pieces. Roll each into a long, thin rope and cut it in half. Round off the ends, lay the two ropes side by side and twist their middles together to make a bone shape. Repeat with the rest of the dough.
 5. Place the bones on a tray lined with baking paper, leave to rise for another 30 minutes, then bake in an oven preheated to 180 °C for 10–15 minutes.
 6. Peel the carrots, celeriac and squash, cut into smaller pieces and spread them in a roasting tin. Add the garlic cloves and roast at 180 °C for about 30 minutes until soft.
 7. Meanwhile finely chop the peeled onion and soften it in the olive oil. Add the roasted vegetables, stir, pour in the vegetable broth and cook until tender.
-8. Blend the soup with a stick blender, then season with salt and pepper.
+8. Blend the soup with a stick blender, then season with pepper.
 9. Serve the hot soup in bowls, garnished with plant sour cream and chilli flakes (leave the chilli out for children), with the freshly baked bones on the side.

@@ -167,16 +167,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch freshly ground black pepper
     group: Pantry staples
     quantity: 1
@@ -197,7 +187,7 @@ nutrition:
     carbs_g: 89
     fiber_g: 10.3
     sugar_g: 15.7
-    sodium_mg: 917
+    sodium_mg: 879
     availableCarb_g: 78
   glycemic:
     gi: 58
@@ -221,13 +211,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.2
+    nrf: 61.5
     nr: 71
-    lim: 9.8
+    lim: 9.5
     penalties:
       satFat: 2.2
       freeSugar: 0.3
-      sodium: 7.3
+      sodium: 7
     coverage: 0.96
     energySources:
       - name: "long-grain brown rice"
@@ -309,7 +299,7 @@ createdAt: "2026-12-22"
 
 1. First rinse the rice thoroughly under running water until the water runs clear. This removes the excess starch and keeps the rice from turning sticky.
 2. Cut the tomatoes and the bell peppers into small cubes. Heat the oil in a deep frying pan or pan over a medium heat. Add the finely chopped onion and soften until translucent. Add the bell peppers and the crushed garlic, then fry for another 2-3 minutes, until the peppers soften.
-3. Add the tomato paste and mix it well into the onion base. Then add the fresh diced tomatoes, the canned tomatoes and the spices (smoked paprika, cayenne, salt, pepper). Add the fresh thyme sprigs and the bay leaves too. Simmer the sauce for 10-15 minutes, until it thickens.
+3. Add the tomato paste and mix it well into the onion base. Then add the fresh diced tomatoes, the canned tomatoes and the spices (smoked paprika, cayenne, pepper). Add the fresh thyme sprigs and the bay leaves too. Simmer the sauce for 10-15 minutes, until it thickens.
 4. Pour the rinsed rice into the sauce and stir thoroughly. Pour in the vegetable stock and bring to the boil. Then turn the heat to low, cover and simmer gently for about 35-40 minutes, until the rice is tender and has absorbed all the liquid. Stir now and then so it does not stick, adding a little hot water if it dries out.
 5. About 3 minutes before the end of cooking, add the frozen peas and carrots. Stir and let them warm through.
 6. Finally, remove the thyme sprigs and the bay leaves, then stir in the chopped coriander and the sliced chilli. Serve hot.

@@ -70,16 +70,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 261
@@ -90,7 +80,7 @@ nutrition:
     carbs_g: 9
     fiber_g: 2.4
     sugar_g: 3.6
-    sodium_mg: 215
+    sodium_mg: 164
     availableCarb_g: 5.8
   glycemic:
     gi: 13
@@ -102,7 +92,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -114,13 +104,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.3
+    nrf: 85.2
     nr: 96.5
-    lim: 12.1
+    lim: 11.3
     penalties:
       satFat: 8.6
       freeSugar: 0
-      sodium: 3.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "eggs"
@@ -199,7 +189,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180–185°C and get a 12-hole silicone muffin tin ready.
 2. Wash the broccoli and cut it into small florets. Wash the pepper too and dice it finely. Peel the garlic and grate it finely.
-3. In a large bowl, combine the chopped broccoli, the pepper, the grated garlic, 2 tablespoons of olive oil and the 6 eggs. Season with salt and pepper, then whisk everything together thoroughly with a hand whisk.
+3. In a large bowl, combine the chopped broccoli, the pepper, the grated garlic, 2 tablespoons of olive oil and the 6 eggs. Season with pepper, then whisk everything together thoroughly with a hand whisk.
 4. Fill the holes of the muffin tin about ¾ full with the mixture. Slide the tin into the hot oven and bake the muffins for 30–35 minutes at 180–185°C.
 5. After baking, take them out of the oven, leave them to cool in the tin for a few minutes, then serve. They are excellent both warm and cold!
 6. You can enrich the muffins with grated cheese for an even more filling result.

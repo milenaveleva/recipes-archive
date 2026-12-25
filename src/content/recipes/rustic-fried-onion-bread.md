@@ -77,16 +77,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tbsp salt
-    group: Pantry staples
-    quantity: 1.5
-    unit: tbsp
-    item: salt
-    grams: 25
-    milliliters: 22.1802
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 700 ml lukewarm water
     quantity: 700
     unit: ml
@@ -107,7 +97,7 @@ nutrition:
     carbs_g: 32.7
     fiber_g: 5.9
     sugar_g: 1.6
-    sodium_mg: 400
+    sodium_mg: 2
     availableCarb_g: 26.8
   glycemic:
     gi: 62
@@ -118,26 +108,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 57
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 27.8
+    score: 5
+    band: moderate
+    nrf: 38.1
     nr: 39.1
-    lim: 11.3
+    lim: 0.9
     penalties:
       satFat: 0.9
       freeSugar: 0
-      sodium: 10.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -198,7 +188,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Chop the onions coarsely. Fry them in the olive oil in a frying pan over a medium heat, stirring often, until golden brown. Lift the onions onto kitchen paper to drain off the excess oil. You need 250 g of fried onions for the bread.
-2. Pour 700 ml lukewarm (about 30 °C) water into a bowl and add all the other ingredients (the flours, yeast, vinegar, caraway and salt). Mix, then knead in a stand mixer for about 10 minutes. Add the fried onions one minute before the end of kneading.
+2. Pour 700 ml lukewarm (about 30 °C) water into a bowl and add all the other ingredients. Mix, then knead in a stand mixer for about 10 minutes. Add the fried onions one minute before the end of kneading.
 3. Turn the smooth dough out onto a lightly floured surface, dust with a little flour, cover with a clean tea towel or cling film and leave to rest for 30 minutes.
 4. Preheat the oven to 250 °C. Dust a baking tray thinly with flour.
 5. Divide the rested dough in two and shape into loaves. Place them seam side up in floured proving baskets (or bowls) and leave to rise for another 50 minutes.

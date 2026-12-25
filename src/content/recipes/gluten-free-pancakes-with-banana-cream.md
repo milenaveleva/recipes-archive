@@ -92,16 +92,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1.5
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 427
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 53.4
     fiber_g: 2.2
     sugar_g: 11.1
-    sodium_mg: 194
+    sodium_mg: 79
     availableCarb_g: 51.2
   glycemic:
     gi: 58
@@ -129,19 +119,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.2
+    nrf: 15.4
     nr: 20.7
-    lim: 6.4
+    lim: 5.3
     penalties:
       satFat: 3.9
       freeSugar: 0.5
-      sodium: 2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "gluten-free flour blend"

@@ -110,16 +110,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 9
     fiber_g: 1.8
     sugar_g: 1.9
-    sodium_mg: 949
+    sodium_mg: 377
     availableCarb_g: 7.2
   glycemic:
     gi: 31
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 43
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.7
-    nr: 56.6
-    lim: 20.9
+    nrf: 46
+    nr: 56.5
+    lim: 10.5
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 17.2
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "hake fillets"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the hake fillets dry with kitchen paper, cut them into 4 equal portions and season both sides with salt and pepper. Finely dice the onion, crush the garlic and finely chop the parsley.
+1. Pat the hake fillets dry with kitchen paper, cut them into 4 equal portions and season both sides with pepper. Finely dice the onion, crush the garlic and finely chop the parsley.
 2. Dust the fillets thinly with the whole-wheat flour, gently shaking off the excess.
 3. Heat the olive oil in a deep, wide pan over medium heat. Lay in the floured fillets and fry for 2 minutes on each side until lightly crusted, then carefully lift them out onto a plate.
 4. In the same pan, cook the chopped onion until translucent, 3–4 minutes. Add the crushed garlic and the smoked paprika and stir quickly for about 30 seconds, taking care that the paprika does not burn.

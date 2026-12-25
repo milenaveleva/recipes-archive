@@ -177,16 +177,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 259
@@ -197,7 +187,7 @@ nutrition:
     carbs_g: 32.7
     fiber_g: 6.6
     sugar_g: 4.7
-    sodium_mg: 235
+    sodium_mg: 220
     availableCarb_g: 26.1
   glycemic:
     gi: 47
@@ -221,13 +211,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
+    nrf: 32.7
     nr: 41.7
-    lim: 9.2
+    lim: 8.9
     penalties:
       satFat: 4.7
       freeSugar: 0.5
-      sodium: 3.9
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -307,7 +297,7 @@ createdAt: "2026-12-22"
 
 1. Soak the dried chickpeas in water for at least 12 hours before cooking.
 2. After soaking, rinse the chickpeas well and drain them.
-3. Blend them with the finely chopped onions and crushed garlic. Mix in the spices (cayenne, coriander, cumin) and the chopped fresh coriander. Season with salt and pepper to taste.
+3. Blend them with the finely chopped onions and crushed garlic. Mix in the spices (cayenne, coriander, cumin) and the chopped fresh coriander. Season with pepper to taste.
 4. Shape the mixture into balls roughly the size of a golf ball.
 5. Heat plenty of oil in a frying pan or saucepan. First sear the outside of the balls quickly, then lower the heat and fry for a few minutes until golden brown. Lift them out onto kitchen paper to soak up the excess oil.
 6. For the chilli-lime sauce, mix all its ingredients and chill until serving.

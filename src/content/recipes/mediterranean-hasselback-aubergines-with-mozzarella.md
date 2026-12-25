@@ -88,16 +88,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 26.3
     fiber_g: 11.4
     sugar_g: 14.8
-    sodium_mg: 2057
+    sodium_mg: 912
     availableCarb_g: 14.5
   glycemic:
     gi: 12
@@ -129,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.5
+    nrf: 31.2
     nr: 52.6
-    lim: 29.2
+    lim: 21.4
     penalties:
       satFat: 15.2
       freeSugar: 0
-      sodium: 13.9
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -231,8 +221,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper.
-2. Cut the washed aubergines lengthwise into slices about 1 cm thick, leaving them joined at the stem so they open like a fan. Salt lightly between the slices, leave for 10 minutes, then blot off the excess moisture with kitchen paper.
-3. In a small bowl, mix the olive oil with the crushed garlic, dried oregano, salt and black pepper. Brush both sides of the aubergine slices thoroughly with it.
+2. Cut the washed aubergines lengthwise into slices about 1 cm thick, leaving them joined at the stem so they open like a fan.
+3. In a small bowl, mix the olive oil with the crushed garlic, dried oregano and black pepper. Brush both sides of the aubergine slices thoroughly with it.
 4. Thinly slice the tomatoes and the mozzarella. Tuck alternating slices of tomato and mozzarella into the gaps of the aubergine fans.
 5. Place the filled aubergine fans on the prepared tray and bake in the preheated oven for 25–30 minutes, until the aubergine is buttery soft and the mozzarella has melted and browned.
 6. Take out of the oven, drizzle with the basil pesto, sprinkle with grated Parmesan and serve warm.

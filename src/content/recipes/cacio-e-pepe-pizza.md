@@ -54,16 +54,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 150 g mozzarella cheese
     group: Topping and seasoning
     quantity: 150
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 108.6
     fiber_g: 16.9
     sugar_g: 0.6
-    sodium_mg: 2327
+    sodium_mg: 1183
     availableCarb_g: 91.7
   glycemic:
     gi: 70
@@ -114,25 +104,25 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 18
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 2
     band: poor
-    nrf: 15.4
+    nrf: 20.2
     nr: 35
-    lim: 19.6
+    lim: 14.8
     penalties:
       satFat: 9.9
       freeSugar: 0
-      sodium: 9.8
+      sodium: 5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -161,7 +151,7 @@ nutrition:
     vitB6: 27
     pantothenicAcid: 23
     vitE: 22
-    potassium: 15
+    potassium: 14
     vitK: 11
   processing:
     minimallyProcessedPct: 66.2
@@ -205,7 +195,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, yeast and salt. Add the lukewarm water and 1 tablespoon of the olive oil, then knead into a soft, elastic dough for about 8–10 minutes.
+1. In a large bowl, mix the flour and yeast. Add the lukewarm water and 1 tablespoon of the olive oil, then knead into a soft, elastic dough for about 8–10 minutes.
 2. Shape the dough into a smooth ball, brush it thinly with olive oil, then cover and leave to rise at room temperature for 60 minutes, until doubled in size.
 3. Preheat the oven to 250 °C together with a pizza tray or pizza stone. Gently stretch the risen dough by hand on a lightly floured surface, leaving a thicker rim around the edge.
 4. Place the base on baking paper, drizzle with a little olive oil, then scatter evenly with the drained, torn mozzarella and half of the finely grated aged pecorino.

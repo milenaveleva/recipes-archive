@@ -102,16 +102,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch fine salt
-    group: Seasonings and serving
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasonings and serving
     quantity: 1
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 32.3
     fiber_g: 5.2
     sugar_g: 21.8
-    sodium_mg: 1944
+    sodium_mg: 1867
     availableCarb_g: 24.7
   glycemic:
     gi: 27
@@ -166,13 +156,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.5
+    nrf: 57
     nr: 84.1
-    lim: 27.6
+    lim: 27.1
     penalties:
       satFat: 13.4
       freeSugar: 2.4
-      sodium: 11.7
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -258,7 +248,7 @@ createdAt: "2026-11-14"
 
 1. **Preparation:** Preheat the oven to 200 °C (top and bottom heat). Wash the kápia peppers, halve them lengthwise and carefully remove the seed core and ribs, keeping the stems intact so they form boats. Place the pepper halves cut side up on a baking tray lined with parchment paper.
 2. In a dry pan over medium heat, toast the walnuts for 2-3 minutes until fragrant, then take off the heat and let cool slightly. Once cooled, chop roughly.
-3. **Filling and baking:** In a bowl, mash the feta with a fork. Add the Greek yogurt, crushed garlic, dried oregano, chilli flakes and freshly ground black pepper. Mix thoroughly until you have a creamy filling. Salt only carefully, as feta is already salty.
+3. **Filling and baking:** In a bowl, mash the feta with a fork. Add the Greek yogurt, crushed garlic, dried oregano, chilli flakes and freshly ground black pepper. Mix thoroughly until you have a creamy filling.
 4. Spoon the creamy feta mixture evenly into the pepper boats. Sprinkle the tops with the roughly chopped toasted walnuts.
 5. Drizzle the stuffed peppers with the extra virgin olive oil, then drizzle over the honey. Put in the preheated oven and bake for 25-30 minutes until the peppers are tender, the cheese layer is lightly browned and the walnuts are golden and caramelised.
 6. **Serving:** Take the tray out of the oven and let it rest for 5 minutes. Sprinkle with freshly chopped parsley. Serve warm or lukewarm with crusty whole-wheat bread or whole-wheat pita.

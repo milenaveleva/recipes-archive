@@ -94,15 +94,6 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -122,7 +113,7 @@ nutrition:
     carbs_g: 9.5
     fiber_g: 1.2
     sugar_g: 2.7
-    sodium_mg: 556
+    sodium_mg: 518
     availableCarb_g: 8.3
   glycemic:
     gi: 44
@@ -134,7 +125,7 @@ nutrition:
     measuredGiPct: 17
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -144,15 +135,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
-    nr: 48
-    lim: 21.9
+    nrf: 26.8
+    nr: 47.9
+    lim: 21.1
     penalties:
       satFat: 11.5
       freeSugar: 0
-      sodium: 10.4
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "eggs"
@@ -237,7 +228,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 185–190 °C. Have a large ovenproof frying pan ready.
 2. Wash the leek well and slice it into thin rings. Peel the garlic and slice it thinly.
 3. Heat all the olive oil in the pan over medium heat. Add the leek, the garlic and the dried thyme and cook over medium heat for 5–6 minutes, until the leek softens.
-4. Meanwhile, beat the eggs in a bowl with the oat milk, the finely grated cheddar, the baking soda, salt and pepper. The baking soda makes the frittata really airy.
+4. Meanwhile, beat the eggs in a bowl with the oat milk, the finely grated cheddar, the baking soda and pepper. The baking soda makes the frittata really airy.
 5. When the leek base is ready, pour the egg mixture over it. Turn off the heat and put the pan in the preheated oven. Bake for 17–18 minutes at 185–190 °C.
 6. After baking, slice the frittata and serve warm or even cold.
 7. The frittata is excellent cold too, so it is perfect for a mid-morning snack or afternoon bite the next day.

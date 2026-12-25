@@ -142,15 +142,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 689
@@ -161,7 +152,7 @@ nutrition:
     carbs_g: 55.8
     fiber_g: 5.4
     sugar_g: 14.2
-    sodium_mg: 973
+    sodium_mg: 935
     availableCarb_g: 50.4
   glycemic:
     gi: 42
@@ -185,13 +176,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
+    nrf: 35.5
     nr: 51.7
-    lim: 16.4
+    lim: 16.2
     penalties:
       satFat: 9.8
       freeSugar: 0.5
-      sodium: 6.1
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -278,8 +269,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Prick the sweet potatoes with a fork, drizzle with 2 tbsp of the olive oil, season with salt and pepper and bake for 25–40 minutes until completely soft. Let them cool a little, then mix with the grated cheddar, the cumin and the crushed garlic. Mash into a rough purée.
-2. Meanwhile, mix the thinly sliced red onion with the lime juice and a pinch of salt. Leave for at least 5 minutes so the onion softens and takes on the tangy flavour.
+1. Preheat the oven to 200 °C. Prick the sweet potatoes with a fork, drizzle with 2 tbsp of the olive oil, season with pepper and bake for 25–40 minutes until completely soft. Let them cool a little, then mix with the grated cheddar, the cumin and the crushed garlic. Mash into a rough purée.
+2. Meanwhile, mix the thinly sliced red onion with the lime juice. Leave for at least 5 minutes so the onion softens and takes on the tangy flavour.
 3. Heat the remaining 1 tbsp of olive oil in a large frying pan and spread the sweet potato mixture evenly in it. Fry over medium heat for about 7 minutes, until the bottom forms a crisp crust. Then make hollows in the mixture and crack the eggs into them. Cover and cook for another 7 minutes, until the whites have set but the yolks are still soft.
 4. While the eggs cook, warm the 2.75 tbsp of olive oil in a small pan and stir in the sriracha sauce. Keep stirring until you have a smooth sauce.
 5. Once the eggs are ready, sprinkle the shakshuka with crumbled feta, add the pickled onion, drizzle with the sriracha oil and finally garnish with fresh coriander and chilli flakes.

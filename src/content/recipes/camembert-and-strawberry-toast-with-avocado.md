@@ -89,15 +89,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 344
@@ -108,7 +99,7 @@ nutrition:
     carbs_g: 22.1
     fiber_g: 5.2
     sugar_g: 3
-    sodium_mg: 437
+    sodium_mg: 412
     availableCarb_g: 17
   glycemic:
     gi: 60
@@ -130,15 +121,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
+    nrf: 26.2
     nr: 46
-    lim: 20.1
+    lim: 19.8
     penalties:
       satFat: 13.6
       freeSugar: 0.9
-      sodium: 5.5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "Camembert cheeses"
@@ -218,5 +209,5 @@ createdAt: "2026-12-22"
 1. Lightly brush or drizzle the sourdough slices with a little olive oil. Toast both sides in a frying pan until crisp.
 2. Lay the sliced Camembert on the toasts, then put them in the oven briefly until the cheese melts nicely.
 3. Once out of the oven, gently spread the melted cheese over the bread with a fork. Slice the avocados and drizzle straight away with the lemon juice so they do not brown. Pile the avocado slices and the sliced strawberries on the cheese toasts.
-4. Finally, season lightly with salt, sprinkle with black sesame seeds and roughly crushed pink peppercorns, and garnish with fresh chopped basil.
+4. Finally, sprinkle with black sesame seeds and roughly crushed pink peppercorns, and garnish with fresh chopped basil.
 5. Crack the pink peppercorns in a mortar or with the flat of a knife just before serving to release their aroma.

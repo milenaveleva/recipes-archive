@@ -54,16 +54,6 @@ ingredients:
     fdcId: 174183
     matchConfidence: medium
     cooking: fried
-  - raw: ¼ tsp salt
-    group: Zucchini pasta
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 20 g parmesan, grated
     group: Zucchini pasta
     quantity: 20
@@ -125,14 +115,6 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Cabbage salad
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Cabbage salad
     item: black pepper
@@ -151,7 +133,7 @@ nutrition:
     carbs_g: 5.7
     fiber_g: 1.9
     sugar_g: 3.2
-    sodium_mg: 786
+    sodium_mg: 309
     availableCarb_g: 3.7
   glycemic:
     gi: 13
@@ -163,25 +145,25 @@ nutrition:
     measuredGiPct: 17
   nutriScore:
     grade: C
-    points: 10
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 4
-    band: low
-    nrf: 29.6
-    nr: 61.6
-    lim: 32
+    score: 6
+    band: moderate
+    nrf: 41.8
+    nr: 61.5
+    lim: 19.7
     penalties:
       satFat: 11.7
       freeSugar: 0
-      sodium: 20.3
+      sodium: 8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -245,4 +227,4 @@ createdAt: "2026-12-22"
 2. Add the anchovies and stir for 2 minutes, until they melt into the oil.
 3. Add the zucchini and toss for about 2 minutes, until just softened.
 4. Tip onto a plate and stir the parmesan through.
-5. For the salad, toss the cabbage, carrot and parmesan in a bowl with the oil, vinegar, salt and pepper, and serve alongside.
+5. For the salad, toss the cabbage, carrot and parmesan in a bowl with the oil, vinegar and pepper, and serve alongside.

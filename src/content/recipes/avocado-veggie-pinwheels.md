@@ -32,13 +32,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 30 g carrot, shredded
     quantity: 30
     unit: g
@@ -94,7 +87,7 @@ nutrition:
     carbs_g: 16.8
     fiber_g: 8.7
     sugar_g: 5.9
-    sodium_mg: 215
+    sodium_mg: 25
     availableCarb_g: 7.9
   glycemic:
     gi: 18
@@ -111,19 +104,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64.6
+    nrf: 67.6
     nr: 76.1
-    lim: 11.5
+    lim: 8.5
     penalties:
       satFat: 8
       freeSugar: 0.1
-      sodium: 3.4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "avocados"
@@ -196,6 +189,6 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Shave the zucchini lengthwise into wide ribbons with a vegetable peeler.
-2. Mash the avocado with the lemon juice and salt until smooth, then stir in the carrot, bell pepper, cucumber and cilantro.
+2. Mash the avocado with the lemon juice until smooth, then stir in the carrot, bell pepper, cucumber and cilantro.
 3. Spread the filling over the ribbons, roll each one up, and serve straight away.
 4. Spread the filling on homemade red lentil tortillas instead, roll them up and slice into pinwheels.

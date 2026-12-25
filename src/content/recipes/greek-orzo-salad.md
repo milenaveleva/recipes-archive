@@ -119,16 +119,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: pinch of black pepper
     group: Pantry staples
     quantity: 1
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 104.7
     fiber_g: 14.5
     sugar_g: 19.8
-    sodium_mg: 558
+    sodium_mg: 482
     availableCarb_g: 90.2
   glycemic:
     gi: 45
@@ -173,13 +163,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
+    nrf: 23.6
     nr: 33.5
-    lim: 10.3
+    lim: 9.9
     penalties:
       satFat: 4.4
       freeSugar: 2.5
-      sodium: 3.4
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -265,4 +255,4 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Put the orzo into a small pot, cover with about 500 ml water and cook for 10 minutes, or until tender (or follow the packet instructions).
 3. Drain the cooked orzo and transfer it to a salad bowl. Add the chickpeas, the diced cucumber, the chopped herbs, the thinly sliced red onion and the crumbled feta.
-4. Make the dressing by whisking the olive oil with the lemon juice, the crushed garlic, the honey, salt and pepper. Pour it over the salad and toss thoroughly so the flavours come together.
+4. Make the dressing by whisking the olive oil with the lemon juice, the crushed garlic, the honey and pepper. Pour it over the salad and toss thoroughly so the flavours come together.

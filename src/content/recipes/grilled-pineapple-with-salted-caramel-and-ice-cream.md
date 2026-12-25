@@ -55,16 +55,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp flaky sea salt
-    group: Salted caramel
-    quantity: 1
-    unit: tsp
-    item: flaky sea salt
-    grams: 3
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 250 g vanilla ice cream
     group: To serve
     quantity: 250
@@ -85,7 +75,7 @@ nutrition:
     carbs_g: 64.2
     fiber_g: 2.2
     sugar_g: 58.8
-    sodium_mg: 322
+    sodium_mg: 36
     availableCarb_g: 62
   glycemic:
     gi: 58
@@ -97,7 +87,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -108,13 +98,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.5
+    nrf: 3.9
     nr: 28.1
-    lim: 26.6
+    lim: 24.2
     penalties:
       satFat: 8
       freeSugar: 15.9
-      sodium: 2.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "honey"
@@ -180,7 +170,7 @@ createdAt: "2026-12-22"
 
 1. For the sauce, cook the honey to a deep amber colour, stirring with a silicone spatula.
 2. When it is evenly caramelised and nicely brown, add the olive oil and stir until smooth, then cook with the oil for 2-3 minutes until glossy and uniform.
-3. Then add the cream a little at a time, stirring, and boil for another minute without stirring. Stir in the flaky salt.
+3. Then add the cream a little at a time, stirring, and boil for another minute without stirring.
 4. Peel the pineapple, cut it into quarters and cut out some of the core, which is often woody.
 5. Brush with a little of the caramel and grill it, or cook it in a hot frying pan for a few minutes on each side until nicely browned.
 6. Serve the pineapple with the salted caramel and a scoop of ice cream.

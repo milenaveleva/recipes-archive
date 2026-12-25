@@ -103,16 +103,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Spiced soup base
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Spiced soup base
     quantity: 1
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 54.4
     fiber_g: 7.2
     sugar_g: 13.3
-    sodium_mg: 1580
+    sodium_mg: 1007
     availableCarb_g: 47.1
   glycemic:
     gi: 55
@@ -164,26 +154,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 2
-    band: poor
-    nrf: 17.2
-    nr: 39.9
-    lim: 22.7
+    score: 3
+    band: low
+    nrf: 22
+    nr: 39.8
+    lim: 17.8
     penalties:
       satFat: 8.1
       freeSugar: 1.2
-      sodium: 13.3
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
@@ -271,9 +261,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the onions and cut them into thin strips. Crush the garlic cloves finely.
-2. Heat the 2 tablespoons of olive oil in a heavy frying pan over medium-low heat. Add the onions, crushed garlic, thyme and half of the salt. Caramelise slowly, stirring often, for 20–25 minutes, until the onions are deep golden brown, soft and sweet.
+2. Heat the 2 tablespoons of olive oil in a heavy frying pan over medium-low heat. Add the onions, crushed garlic and thyme. Caramelise slowly, stirring often, for 20–25 minutes, until the onions are deep golden brown, soft and sweet.
 3. Cut the sourdough bread into slices about 1–1.5 cm thick. Toast them lightly on both sides in a dry frying pan or in an oven preheated to 180 °C for 5–7 minutes, so they are crisp and do not fall apart in the soup.
-4. In a small saucepan, heat the vegetable stock with the oat milk, the remaining salt, freshly ground black pepper and a pinch of ground nutmeg until it just reaches the boil, then take it off the heat.
+4. In a small saucepan, heat the vegetable stock with the oat milk, the freshly ground black pepper and a pinch of ground nutmeg until it just reaches the boil, then take it off the heat.
 5. Put the two egg yolks in a small bowl. Whisk in a ladleful of the warm stock until smooth to temper them, then pour the mixture back into the saucepan and stir well.
 6. Grease a heatproof ceramic baking dish (or 4 smaller individual dishes) with the remaining olive oil. Lay a layer of toasted sourdough on the bottom, spread half of the caramelised onions over it and sprinkle with a third of the grated Gruyère. Repeat the layers and cover the top generously with the remaining cheese.
 7. Carefully ladle the warm yolk and stock mixture into the layered dish so the toasted bread soaks it up well. Leave it to stand on the counter for 5–10 minutes so the bread absorbs the rich liquid.

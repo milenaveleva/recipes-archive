@@ -65,16 +65,6 @@ ingredients:
     fdcId: 171333
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -95,7 +85,7 @@ nutrition:
     carbs_g: 26.1
     fiber_g: 6.4
     sugar_g: 1.8
-    sodium_mg: 246
+    sodium_mg: 208
     availableCarb_g: 19.6
   glycemic:
     gi: 32
@@ -117,15 +107,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.4
+    score: 7
+    band: high
+    nrf: 47.4
     nr: 54.5
-    lim: 8.1
+    lim: 7.1
     penalties:
       satFat: 1.7
       freeSugar: 0.2
-      sodium: 6.2
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "white beans"
@@ -201,6 +191,6 @@ createdAt: "2026-12-22"
 2. Get a blender ready. Put half of the cooked beans in it with a little of their cooking liquid, pour in the vegetable broth and blend until smooth.
 3. Peel and finely chop the garlic.
 4. Heat the sunflower oil in a saucepan over medium heat. Add the chopped garlic and fry for 2-3 minutes until fragrant.
-5. Pour the blended bean base into the pan, add the dried rosemary, the remaining whole beans and salt and pepper to taste. Bring to the boil over high heat, then lower the heat, cover and cook for 10-11 minutes.
+5. Pour the blended bean base into the pan, add the dried rosemary, the remaining whole beans and pepper to taste. Bring to the boil over high heat, then lower the heat, cover and cook for 10-11 minutes.
 6. Turn off the heat and serve the hot soup immediately. You can serve toasted bread alongside.
 7. For an even creamier texture, add a little plant-based cooking cream at the end of cooking.

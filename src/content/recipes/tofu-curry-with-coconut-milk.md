@@ -114,16 +114,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 828
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 76.7
     fiber_g: 7.5
     sugar_g: 8.3
-    sodium_mg: 610
+    sodium_mg: 37
     availableCarb_g: 69.2
   glycemic:
     gi: 64
@@ -145,26 +135,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.4
+    score: 3
+    band: low
+    nrf: 22.4
     nr: 34.9
-    lim: 15.5
+    lim: 12.4
     penalties:
       satFat: 12.1
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -244,6 +234,6 @@ createdAt: "2026-12-22"
 2. Prepare the tofu: press the tofu thoroughly with paper towels so it is not wet. Then cut it into 2–3 cm cubes or tear it into larger pieces by hand, which gives a nicer, crispier result.
 3. Fry: heat 2 tablespoons of olive oil in a large frying pan over medium-high heat. When the oil is hot, add the tofu and fry until golden on all sides (about 6–8 minutes). Take the tofu out and set it aside.
 4. Build the base: add another tablespoon of olive oil to the same pan. Add the chopped onion and fry until translucent. Then stir in the tomato paste and fry together for about 1 minute.
-5. Spice: add the curry powder, garam masala, ground cumin, turmeric, garlic powder and salt to the onion and tomato base. Stir well until the spices release their aroma.
+5. Spice: add the curry powder, garam masala, ground cumin, turmeric and garlic powder to the onion and tomato base. Stir well until the spices release their aroma.
 6. Add the coconut milk: pour the full-fat coconut milk into the pan and stir until smooth. Return the fried tofu and simmer over medium heat for 10–12 minutes, so the sauce thickens slightly and the flavours come together.
 7. Serving: serve the coconut tofu curry with the hot brown basmati rice, on its own or with a light salad.

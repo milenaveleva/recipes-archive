@@ -179,14 +179,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Dressing
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste (optional)
     group: Dressing
     item: black pepper, to taste
@@ -216,7 +208,7 @@ nutrition:
     carbs_g: 36.7
     fiber_g: 7.3
     sugar_g: 24.8
-    sodium_mg: 240
+    sodium_mg: 49
     availableCarb_g: 29.3
   glycemic:
     gi: 45
@@ -233,20 +225,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 8
-    band: high
-    nrf: 84.8
+    score: 9
+    band: excellent
+    nrf: 88.6
     nr: 109
-    lim: 24.2
+    lim: 20.4
     penalties:
       satFat: 3.3
       freeSugar: 16.2
-      sodium: 4.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -328,7 +320,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Blend the zucchini, honey, turmeric, lemon juice, garlic, tahini, mustard powder, cayenne, salt, pepper and water on high until completely smooth.
+1. Blend the zucchini, honey, turmeric, lemon juice, garlic, tahini, mustard powder, cayenne, pepper and water on high until completely smooth.
 2. Put the spinach, romaine, avocado, radishes, pea shoots, peas, cucumber, tomatoes and red cabbage into one big bowl or two smaller ones.
 3. Spoon over the dressing a little at a time, tossing until every leaf is coated, and eat straight away.
 4. Sunflower greens, microgreens, grated carrot, onion or sweet bell pepper all suit the salad too.

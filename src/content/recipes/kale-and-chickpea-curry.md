@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice
     group: To serve
     quantity: 320
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 86.9
     fiber_g: 10.3
     sugar_g: 8.3
-    sodium_mg: 706
+    sodium_mg: 133
     availableCarb_g: 76.6
   glycemic:
     gi: 60
@@ -178,25 +168,25 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
+    score: 5
+    band: moderate
+    nrf: 36
     nr: 45.4
-    lim: 13.7
+    lim: 9.3
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 5.4
+      sodium: 1
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -283,10 +273,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Wash the kale, cut out the thicker stalks and tear or chop the tender curly leaves into bite-sized pieces. Finely dice the onion. Peel the garlic and fresh ginger and grate them finely. Rinse the chickpeas in a sieve under cold water and drain well.
-3. Bring the basmati rice to the boil in twice its volume of lightly salted water, then cover and simmer over low heat for 12 minutes until it has absorbed all the water. Turn off the heat and leave it covered until serving.
+3. Bring the basmati rice to the boil in twice its volume of water, then cover and simmer over low heat for 12 minutes until it has absorbed all the water. Turn off the heat and leave it covered until serving.
 4. Heat the olive oil in a deep frying pan or saucepan. Add the diced onion and cook over medium heat for 3–4 minutes until translucent. Add the grated garlic and ginger and fry for another minute until fragrant.
 5. Stir in the ground spices: the garam masala, turmeric and cumin. Fry for half a minute, stirring constantly, to release their aromas.
-6. Pour in the chopped tomatoes and the coconut milk and stir in the drained chickpeas. Season with the salt, stir well and bring to the boil.
+6. Pour in the chopped tomatoes and the coconut milk and stir in the drained chickpeas. Stir well and bring to the boil.
 7. Add the chopped kale gradually, folding it into the hot curry (the leaves wilt quickly in the sauce). Lower the heat, cover and simmer for 10–12 minutes, until the kale is tender but still bright green and the sauce has thickened.
 8. Turn off the heat and squeeze the fresh lime juice into the hot curry. Spoon steaming basmati rice onto plates, top with the kale and chickpea curry and scatter generously with fresh coriander.
 9. Cut out the tougher kale stalks and use only the curly leaves, as they are the most tender in the curry.

@@ -82,16 +82,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Spinach pesto
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 400 g halloumi (grilling cheese)
     group: Filling
     quantity: 400
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 28.9
     fiber_g: 8.2
     sugar_g: 5.2
-    sodium_mg: 1600
+    sodium_mg: 1561
     availableCarb_g: 20.7
   glycemic:
     gi: 34
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.2
+    nrf: 27.4
     nr: 53.4
-    lim: 26.3
+    lim: 26
     penalties:
       satFat: 16.4
       freeSugar: 0.2
-      sodium: 9.7
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -241,7 +231,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First make the pesto: put the spinach leaves in a food processor with the garlic, almonds and olive oil and blend until creamy. Then stir in the finely grated Parmesan and the lime juice, and season with salt.
+1. First make the pesto: put the spinach leaves in a food processor with the garlic, almonds and olive oil and blend until creamy. Then stir in the finely grated Parmesan and the lime juice.
 2. Slice the halloumi and fry it in a pan or on a grill until golden on both sides.
 3. Wash the salad leaves and cherry tomatoes. Cut the tomatoes in halves or quarters.
 4. Spread the tortillas with the spinach pesto, pile on the salad and tomatoes, and finally lay the warm grilled halloumi on top.

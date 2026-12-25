@@ -105,13 +105,6 @@ ingredients:
     fdcId: 169412
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tbsp potato starch
     group: Sauce
     quantity: 0.5
@@ -184,7 +177,7 @@ nutrition:
     carbs_g: 88.5
     fiber_g: 6.5
     sugar_g: 15
-    sodium_mg: 430
+    sodium_mg: 335
     availableCarb_g: 81.8
   glycemic:
     gi: 50
@@ -208,13 +201,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
+    nrf: 39.3
     nr: 46
-    lim: 7.7
+    lim: 6.7
     penalties:
       satFat: 0.6
       freeSugar: 2.8
-      sodium: 4.3
+      sodium: 3.4
     coverage: 0.53
     energySources:
       - name: "brown rice spaghetti"
@@ -293,6 +286,6 @@ updatedAt: "2026-12-22"
 2. Whisk all the sauce ingredients together.
 3. Cook the shallots, garlic, ginger and carrot in a large non-stick frying pan over medium-high heat for 3–5 minutes until the shallots soften, adding a splash of water if they stick.
 4. Add the pepper, cabbage and snap peas and stir-fry for 4–6 minutes until soft. Pour in the sauce and stir until it thickens.
-5. Add the spaghetti and spring onions and toss until coated. Season with salt.
+5. Add the spaghetti and spring onions and toss until coated.
 6. Serve scattered with sesame seeds.
 7. Angel hair pasta works in place of spaghetti.

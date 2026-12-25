@@ -81,16 +81,6 @@ ingredients:
     matchConfidence: high
     cooking: baked
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 144
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 18.3
     fiber_g: 1.9
     sugar_g: 4.6
-    sodium_mg: 12
+    sodium_mg: 2
     availableCarb_g: 16.4
   glycemic:
     gi: 64
@@ -124,13 +114,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.4
+    nrf: 13.7
     nr: 23.8
-    lim: 10.4
+    lim: 10.1
     penalties:
       satFat: 3.8
       freeSugar: 6.2
-      sodium: 0.4
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -187,7 +177,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Beat the olive oil with the honey, then gradually add all the other ingredients: the flour, polenta, egg yolks, grated lemon zest and juice, chopped lemon balm and a pinch of salt. Knead into a firm dough.
+1. Beat the olive oil with the honey, then gradually add all the other ingredients: the flour, polenta, egg yolks, grated lemon zest and juice and chopped lemon balm. Knead into a firm dough.
 2. Divide the dough in two and shape each half into a log about 5 cm across. Wrap in cling film and chill for at least an hour (or overnight) until firm.
 3. Heat the oven to 180 °C. Cut the chilled logs into slices about 5 mm thick and place on a lined baking tray, leaving room for them to spread. Bake for about 15 minutes, until the edges are golden.
 4. The biscuits taste even better if the dough rests in the fridge overnight so the flavours come together.

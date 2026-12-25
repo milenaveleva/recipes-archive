@@ -88,16 +88,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Lecsó pasta
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp black pepper
     group: Lecsó pasta
     quantity: 1
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 69
     fiber_g: 9.5
     sugar_g: 7.6
-    sodium_mg: 592
+    sodium_mg: 20
     availableCarb_g: 59.6
   glycemic:
     gi: 46
@@ -129,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
+    nrf: 44.7
     nr: 47.2
-    lim: 8
+    lim: 2.6
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 5.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -226,9 +216,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pan of salted water to the boil and cook the penne until al dente (1 minute less than the packet says). Drain, keeping back a ladleful of the cooking water.
+1. Bring a large pan of water to the boil and cook the penne until al dente (1 minute less than the packet says). Drain, keeping back a ladleful of the cooking water.
 2. Meanwhile, finely chop the onion and garlic. Deseed the wax peppers and cut them into thin strips, and dice the tomatoes.
 3. Heat the olive oil in a deep frying pan, add the onion and garlic and soften until translucent.
-4. Add the sliced peppers and diced tomatoes. Take the pan off the heat, sprinkle with the sweet paprika, season with salt and pepper, stir and cook over medium heat for about 5–7 minutes until the vegetables soften slightly but stay crisp.
+4. Add the sliced peppers and diced tomatoes. Take the pan off the heat, sprinkle with the sweet paprika, season with pepper, stir and cook over medium heat for about 5–7 minutes until the vegetables soften slightly but stay crisp.
 5. Pour in the cream and half of the reserved pasta water. Simmer gently for 2 minutes until the sauce thickens and turns creamy. Finally toss in the cooked penne so the spicy lecsó sauce coats every piece. Serve hot straight away.
 6. If you like it extra spicy, slice a little fresh hot pepper or chilli into the pan with the onion.

@@ -47,15 +47,6 @@ ingredients:
     fdcId: 9000124
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground nutmeg
     quantity: 0.5
     unit: tsp
@@ -102,7 +93,7 @@ nutrition:
     carbs_g: 54.8
     fiber_g: 5.7
     sugar_g: 2.3
-    sodium_mg: 397
+    sodium_mg: 111
     availableCarb_g: 49.2
   glycemic:
     gi: 73
@@ -113,8 +104,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -123,15 +114,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.7
-    nr: 38.8
-    lim: 8.1
+    score: 5
+    band: moderate
+    nrf: 34
+    nr: 38.7
+    lim: 4.7
     penalties:
       satFat: 3.1
       freeSugar: 0.3
-      sodium: 4.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -188,7 +179,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -202,8 +192,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cover the potatoes with salted water in a large pot, bring to the boil and simmer uncovered for about 20 minutes, until tender. Drain and peel them.
-2. Mash the potatoes until smooth, then mix in the rice flour, eggs, 60 g breadcrumbs, salt and nutmeg. Shape into 8 balls.
+1. Cover the potatoes with water in a large pot, bring to the boil and simmer uncovered for about 20 minutes, until tender. Drain and peel them.
+2. Mash the potatoes until smooth, then mix in the rice flour, eggs, 60 g breadcrumbs and nutmeg. Shape into 8 balls.
 3. Bring the 3 litres of water to the boil, lower in the dumplings, then reduce to a gentle simmer and cook uncovered for 15–20 minutes, until cooked through.
 4. Meanwhile warm the olive oil in a small pan over a medium heat, add the remaining breadcrumbs and stir until golden and crisp.
 5. Lift the dumplings into a serving dish and spoon the crumbs and oil over the top.

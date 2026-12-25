@@ -72,16 +72,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Dressing
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Dressing
     item: black pepper
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 7.6
     fiber_g: 2.6
     sugar_g: 3.1
-    sodium_mg: 164
+    sodium_mg: 21
     availableCarb_g: 5
   glycemic:
     gi: 22
@@ -141,26 +131,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 15
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 8
-    band: high
-    nrf: 82.3
-    nr: 98.6
-    lim: 16.3
+    score: 9
+    band: excellent
+    nrf: 90.3
+    nr: 98.5
+    lim: 8.2
     penalties:
       satFat: 4.9
       freeSugar: 2.2
-      sodium: 9.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "tahini"
@@ -226,6 +216,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the tahini, yogurt, dill, chives, lemon juice, honey, salt and pepper for about a minute until smooth and pale green. Thin with a spoonful or two of water if it is too stiff to pour.
+1. Blend the tahini, yogurt, dill, chives, lemon juice, honey and pepper for about a minute until smooth and pale green. Thin with a spoonful or two of water if it is too stiff to pour.
 2. Combine the cabbage, snap peas and spring onion greens in a large bowl, add the dressing and toss until every shred is coated.
 3. Served as a main with a protein such as tofu or chickpeas on the side, the bowl feeds about 4.

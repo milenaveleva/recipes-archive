@@ -97,16 +97,6 @@ ingredients:
     fdcId: 88143836
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 409
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 5.9
     fiber_g: 0.2
     sugar_g: 4.3
-    sodium_mg: 197
+    sodium_mg: 158
     availableCarb_g: 5.7
   glycemic:
     gi: 20
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.5
+    nrf: 20.9
     nr: 31.3
-    lim: 10.8
+    lim: 10.4
     penalties:
       satFat: 6.6
       freeSugar: 2.1
-      sodium: 2.1
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -214,7 +204,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. **Preparing and marinating:** Remove the heads of the prawns and squeeze the flavourful juices inside them into a small bowl. Peel the prawns, leaving the last tail segment on. In another bowl, mix the cleaned prawns with the lemon and orange juice, add two pinches of salt, stir, and leave to marinate for 10 minutes.
+1. **Preparing and marinating:** Remove the heads of the prawns and squeeze the flavourful juices inside them into a small bowl. Peel the prawns, leaving the last tail segment on. In another bowl, mix the cleaned prawns with the lemon and orange juice, stir, and leave to marinate for 10 minutes.
 2. **Frying and serving:** Heat the olive oil in a frying pan over medium heat, then add the prawns. Fry for half a minute, turn them, then add the finely chopped ginger, the chilli and the crushed garlic. Fry for another half a minute.
 3. Add the juices from the prawn heads to the citrus marinade the prawns rested in.
 4. Pour the marinade into the pan and cook for 1 minute, stirring now and then. Take off the heat and stir in the fresh coriander. Serve with lime wedges and crusty whole-grain bread.

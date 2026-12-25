@@ -148,13 +148,6 @@ ingredients:
     fdcId: 82012123
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: ground black pepper, to taste
     item: ground black pepper
     note: to taste
@@ -172,7 +165,7 @@ nutrition:
     carbs_g: 65.8
     fiber_g: 13.5
     sugar_g: 13.1
-    sodium_mg: 1469
+    sodium_mg: 1183
     availableCarb_g: 52.1
   glycemic:
     gi: 44
@@ -184,7 +177,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -194,15 +187,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
+    score: 7
+    band: high
+    nrf: 49.3
     nr: 64.6
-    lim: 18.1
+    lim: 15.3
     penalties:
       satFat: 3.5
       freeSugar: 0.3
-      sodium: 14.3
+      sodium: 11.5
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -291,6 +284,6 @@ createdAt: "2026-11-14"
 1. Soak the dried cannellini beans and chickpeas separately in plenty of cold water overnight (8–12 hours). Drain, cover each with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. Start by preparing the vegetables. Peel the carrot and cut it with the celery into medium pieces. Peel and finely chop the onion, and cut the potatoes and fennel into small cubes. Heat a large pot and, when hot, pour in the olive oil.
 3. Add the celery, carrot and onion to the hot oil and fry over high heat for about five minutes until the vegetables start to take on colour. Add the crushed garlic and fry for another minute. Then add the canned chopped tomatoes, the finely chopped basil and parsley, the potatoes and the fennel. Stir in the cooked beans and chickpeas as well.
-4. Season with salt and pepper, then pour in the vegetable broth. Cover and simmer over low heat for about an hour. If the soup becomes too thick, add a little more water. For the last 10-12 minutes, add the dry whole-wheat small pasta and the chopped kale. Top up the liquid if needed.
+4. Season with pepper, then pour in the vegetable broth. Cover and simmer over low heat for about an hour. If the soup becomes too thick, add a little more water. For the last 10-12 minutes, add the dry whole-wheat small pasta and the chopped kale. Top up the liquid if needed.
 5. Serve with freshly grated Grana Padano and a drizzle of olive oil.
 6. The soup is even better if you top it with a little fresh pesto when serving.

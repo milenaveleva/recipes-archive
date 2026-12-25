@@ -81,16 +81,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 47.6
     fiber_g: 3.7
     sugar_g: 10.2
-    sodium_mg: 359
+    sodium_mg: 321
     availableCarb_g: 42.9
   glycemic:
     gi: 45
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.9
+    nrf: 34.2
     nr: 46.9
-    lim: 13
+    lim: 12.7
     penalties:
       satFat: 9.8
       freeSugar: 0.5
-      sodium: 2.7
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -231,10 +221,10 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C (top and bottom heat) and line a large baking tray with baking paper.
 2. Wash and deseed the peppers and cut them into thin, long strips. Peel and halve the red onions, then slice them into fine half-moons. Crush or finely chop the garlic.
-3. Heat 1 tbsp olive oil in a frying pan. Add the onion and a pinch of salt and cook over medium heat for 5–6 minutes, until soft and lightly caramelised. Stir in the garlic for the last minute, taking care it does not burn, then take the pan off the heat.
+3. Heat 1 tbsp olive oil in a frying pan. Add the onion and cook over medium heat for 5–6 minutes, until soft and lightly caramelised. Stir in the garlic for the last minute, taking care it does not burn, then take the pan off the heat.
 4. Unroll the chilled puff pastry onto the tray on its own paper. With a sharp knife, score a shallow border about 1.5 cm from the edge all round without cutting through, then prick the inside densely with a fork, so the border rises and the middle stays crisp.
 5. Spread the onion and garlic evenly over the inner area and arrange the pepper strips on top in neat rows or rustically.
-6. Crumble the goat cheese over the vegetables, then scatter with the picked thyme leaves, salt and freshly ground black pepper. Drizzle with the remaining 1 tbsp olive oil.
+6. Crumble the goat cheese over the vegetables, then scatter with the picked thyme leaves and freshly ground black pepper. Drizzle with the remaining 1 tbsp olive oil.
 7. Bake in the preheated oven for 20–25 minutes, until the pastry edges have risen high and are golden and crisp and the goat cheese has softened and browned.
 8. Take the tart out of the oven and, while it is still warm, drizzle the honey over it. Scatter with a few more thyme sprigs, leave to rest for 3–5 minutes, then slice and serve warm.
 9. For a richer flavour, add a few toasted pine nuts or black olives to the peppers before serving.

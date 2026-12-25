@@ -122,16 +122,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 324
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 42.6
     fiber_g: 5.7
     sugar_g: 5.3
-    sodium_mg: 439
+    sodium_mg: 413
     availableCarb_g: 36.8
   glycemic:
     gi: 47
@@ -153,8 +143,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -165,13 +155,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
+    nrf: 23.7
     nr: 36.7
-    lim: 13.4
+    lim: 13
     penalties:
       satFat: 6.5
       freeSugar: 0.9
-      sodium: 5.9
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
@@ -245,6 +235,6 @@ createdAt: "2026-12-22"
 
 1. Cook the pasta: bring plenty of water to the boil in a large pan, then add the fusilli. Cook over a medium heat for 12–15 minutes until al dente. Drain and rinse with cold water to stop the cooking.
 2. Prepare the vegetables: while the pasta cooks, dice the cucumber small and halve the cherry tomatoes. Put them in a large salad bowl. Crumble in the feta, then add the finely chopped parsley and basil.
-3. Make the dressing: in a small jar or bowl, mix the olive oil, lemon juice, honey and Dijon mustard. Season with salt and pepper, then shake or whisk until smooth.
+3. Make the dressing: in a small jar or bowl, mix the olive oil, lemon juice, honey and Dijon mustard. Season with pepper, then shake or whisk until smooth.
 4. Assemble the salad: add the cooled pasta to the vegetables in the bowl, then drizzle with the dressing (as much as you like). Toss well.
 5. Rest and serve: leave the salad in the fridge for at least 30 minutes (ideally 1–2 hours) so the flavours meld, then serve cold.

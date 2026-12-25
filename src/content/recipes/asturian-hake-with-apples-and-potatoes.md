@@ -108,16 +108,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For the sauce
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For the sauce
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 52.8
     fiber_g: 6.6
     sugar_g: 19.5
-    sodium_mg: 837
+    sodium_mg: 265
     availableCarb_g: 45.5
   glycemic:
     gi: 54
@@ -159,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
+    nrf: 37.9
     nr: 46.3
-    lim: 13.8
+    lim: 8.3
     penalties:
       satFat: 2.4
       freeSugar: 3.4
-      sodium: 8
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -255,10 +245,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the potatoes and cut them into 5 mm slices. Thinly slice the onion, chop the garlic, and peel, core and cut the apples into thin wedges.
-2. Par-boil the potato slices in lightly salted water for 8–10 minutes until half tender, then drain carefully and set aside.
+2. Par-boil the potato slices in water for 8–10 minutes until half tender, then drain carefully and set aside.
 3. In a large, deep frying pan, heat 2 tbsp olive oil. Add the onion and cook over medium heat for about 5 minutes until translucent. Stir in the garlic and the apple wedges and fry together for another 2 minutes.
-4. Sprinkle the vegetables with 1 tbsp flour, stir well, then pour in the apple juice, the cider vinegar and the warm vegetable broth. Bring to the boil, lower the heat and simmer for 5–6 minutes until the sauce thickens slightly. Season with salt and pepper.
-5. Season the rinsed and dried hake fillets with salt and pepper, then dust them in the remaining flour. Heat the remaining 2 tbsp olive oil in another pan and sear the fish quickly for 1 minute on each side to form a nice crust.
+4. Sprinkle the vegetables with 1 tbsp flour, stir well, then pour in the apple juice, the cider vinegar and the warm vegetable broth. Bring to the boil, lower the heat and simmer for 5–6 minutes until the sauce thickens slightly. Season with pepper.
+5. Season the rinsed and dried hake fillets with pepper, then dust them in the remaining flour. Heat the remaining 2 tbsp olive oil in another pan and sear the fish quickly for 1 minute on each side to form a nice crust.
 6. Place the seared hake and the par-boiled potato slices in the simmering apple sauce. Cover and cook over low heat for 6–8 minutes, until the fish is cooked through, flaky and has taken on the flavour of the sauce.
 7. To serve, arrange the hake on plates with the apple wedges and potatoes, spoon over plenty of the sauce and sprinkle with finely chopped fresh parsley.
 8. A tart apple variety balances the natural sweetness of the fish and the sauce best.

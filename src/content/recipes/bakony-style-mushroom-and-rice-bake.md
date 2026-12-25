@@ -71,16 +71,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Rice and mushroom ragout
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Rice and mushroom ragout
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 71.2
     fiber_g: 4.9
     sugar_g: 4.2
-    sodium_mg: 936
+    sodium_mg: 364
     availableCarb_g: 66.3
   glycemic:
     gi: 64
@@ -161,26 +151,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 19.2
+    score: 3
+    band: low
+    nrf: 23.3
     nr: 34.4
-    lim: 15.2
+    lim: 11.1
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 6.7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -263,11 +253,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in plenty of lightly salted water for about 30–35 minutes until tender, then drain. Preheat the oven to 180 °C.
+1. Cook the brown rice in plenty of water for about 30–35 minutes until tender, then drain. Preheat the oven to 180 °C.
 2. Finely dice the onion, crush the garlic, and clean and slice the cremini mushrooms.
 3. Heat the sunflower oil in a frying pan and cook the onion until translucent, then add the garlic and the sliced mushrooms. Fry over high heat until the mushrooms release their juices and then cook them off.
-4. Take the pan off the heat, sprinkle with the sweet paprika, salt and black pepper, toss well, then add about 50 ml water and simmer for 2–3 minutes into a juicy ragout.
-5. In a bowl whisk the plant-based sour cream with the eggs, a pinch of salt and the finely chopped parsley until smooth.
+4. Take the pan off the heat, sprinkle with the sweet paprika and black pepper, toss well, then add about 50 ml water and simmer for 2–3 minutes into a juicy ragout.
+5. In a bowl whisk the plant-based sour cream with the eggs and the finely chopped parsley until smooth.
 6. Spread half of the rice over the bottom of an ovenproof dish, cover evenly with the mushroom ragout, then top with the rest of the rice.
 7. Pour the parsley and sour cream mixture over the top so it reaches everywhere, then scatter generously with the grated trappista cheese.
 8. Bake in the preheated oven at 180 °C for 25–30 minutes until the cheese has melted and turned golden. Leave to rest for 5–10 minutes before serving so it slices neatly.

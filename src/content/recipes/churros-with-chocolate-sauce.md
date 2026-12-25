@@ -93,16 +93,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 260 ml water
     group: Pantry
     quantity: 260
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 46.2
     fiber_g: 7.4
     sugar_g: 12.9
-    sodium_mg: 89
+    sodium_mg: 51
     availableCarb_g: 38.8
   glycemic:
     gi: 61
@@ -147,13 +137,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.1
+    nrf: 17.3
     nr: 30
-    lim: 12.9
+    lim: 12.6
     penalties:
       satFat: 8.5
       freeSugar: 3.8
-      sodium: 0.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -209,7 +199,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -225,7 +214,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring the water to the boil in a small pan with a pinch of salt, 10 g honey and the olive oil. When it is boiling, add all the flour at once and stir constantly until you have a smooth, thick dough that forms a ball and comes away from the sides of the pan (about 3 minutes). Take it off the heat, transfer to a mixing bowl and let it cool for about 5 minutes.
+1. Bring the water to the boil in a small pan with 10 g honey and the olive oil. When it is boiling, add all the flour at once and stir constantly until you have a smooth, thick dough that forms a ball and comes away from the sides of the pan (about 3 minutes). Take it off the heat, transfer to a mixing bowl and let it cool for about 5 minutes.
 2. Beat the dough on its own with a hand mixer for about a minute, then add the first egg and mix until smooth. Add the second egg and work it in until smooth. The dough is right when it holds its shape but is not too stiff to pipe.
 3. Spoon the dough into a piping bag with a star nozzle. Heat plenty of sunflower oil (at least 600 ml) to 180 °C in a small pan, then pipe the churros straight into the oil, cutting the dough off with scissors. Fry several at a time until golden, about 3-4 minutes depending on size.
 4. Drain the fried churros on kitchen paper to absorb the excess oil, then brush them with the remaining 20 g honey and roll them in the cinnamon.

@@ -111,16 +111,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp black pepper
     group: Seasoning
     quantity: 0.5
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 44.3
     fiber_g: 6.5
     sugar_g: 3
-    sodium_mg: 796
+    sodium_mg: 224
     availableCarb_g: 37.8
   glycemic:
     gi: 60
@@ -153,25 +143,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
+    score: 3
+    band: low
+    nrf: 24.5
     nr: 34.5
-    lim: 14.4
+    lim: 10
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 6.1
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -198,8 +188,8 @@ nutrition:
     niacin: 19
     vitC: 18
     vitB12: 18
-    iron: 17
     pantothenicAcid: 16
+    iron: 16
     vitA: 15
     potassium: 13
     choline: 12
@@ -253,11 +243,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour with a pinch of salt and the grated parmesan. Add the olive oil and rub it quickly into the flour until crumbly.
+1. Mix the flour with the grated parmesan. Add the olive oil and rub it quickly into the flour until crumbly.
 2. Add 3–4 tablespoons of ice-cold water and knead into a smooth dough. Wrap in cling film and chill for 30 minutes.
-3. Slice the zucchini into thin rounds. Mix the ricotta with the crushed garlic, the finely chopped basil, a little olive oil, salt and pepper.
+3. Slice the zucchini into thin rounds. Mix the ricotta with the crushed garlic, the finely chopped basil, a little olive oil and pepper.
 4. Roll the chilled dough out on baking paper into a circle about 30 cm across. Spread the ricotta cream over it, leaving a 3–4 cm border free.
 5. Arrange the zucchini slices on the ricotta, then fold the edges of the pastry up over the filling. Brush the pastry edge with the beaten egg.
 6. Bake in an oven preheated to 190 °C for 35–40 minutes, until the pastry is golden and crisp.
 7. Before serving, drizzle with the remaining olive oil and garnish with fresh basil leaves.
-8. After slicing, lightly salt the zucchini and leave it for 10 minutes, then blot off the excess moisture with kitchen paper so the pastry stays crisp while baking.
+8. After slicing, blot the zucchini dry with kitchen paper so the pastry stays crisp while baking.

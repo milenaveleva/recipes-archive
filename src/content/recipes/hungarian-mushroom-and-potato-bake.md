@@ -111,16 +111,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Spices and fat
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 60
     fiber_g: 9
     sugar_g: 7.8
-    sodium_mg: 920
+    sodium_mg: 347
     availableCarb_g: 51
   glycemic:
     gi: 64
@@ -162,26 +152,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.6
-    nr: 53.6
-    lim: 17
+    nrf: 41.3
+    nr: 53.5
+    lim: 12.2
     penalties:
       satFat: 9.3
       freeSugar: 0
-      sodium: 7.6
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "waxy-floury potatoes"
@@ -264,12 +254,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Scrub the potatoes well, then boil them in their skins in lightly salted water until half-tender, about 15–20 minutes. Let them cool a little, then peel and slice into 0.5 cm rounds.
+1. Scrub the potatoes well, then boil them in their skins in water until half-tender, about 15–20 minutes. Let them cool a little, then peel and slice into 0.5 cm rounds.
 2. Clean and slice the cremini mushrooms. Finely dice the onions and crush the garlic.
 3. Heat half of the olive oil in a frying pan. Add the onions and cook until translucent, then add the crushed garlic and sliced mushrooms. Fry over high heat for 5–6 minutes, until the mushrooms have released their liquid and turned golden.
-4. Take the pan off the heat and sprinkle with the sweet paprika, ground caraway, salt and freshly ground black pepper. Stir in the plant-based sour cream to make a creamy, saucy paprika mushroom mixture.
+4. Take the pan off the heat and sprinkle with the sweet paprika, ground caraway and freshly ground black pepper. Stir in the plant-based sour cream to make a creamy, saucy paprika mushroom mixture.
 5. Preheat the oven to 190 °C (top and bottom heat). Grease a medium baking tin or ovenproof dish with the remaining olive oil.
-6. Layer half of the potato slices in the tin, salt them lightly, then spread the creamy paprika mushroom mixture evenly over them. Cover with the remaining potato slices.
+6. Layer half of the potato slices in the tin, then spread the creamy paprika mushroom mixture evenly over them. Cover with the remaining potato slices.
 7. Sprinkle the top with the grated Trappista cheese. Bake in the preheated oven for 25–30 minutes, until the cheese is golden, crisp and bubbling and the potatoes are completely tender.
 8. Let it rest in the tin for 5–10 minutes before serving, then sprinkle with finely chopped fresh parsley and serve warm.
 9. Best served with fermented cucumbers, pickled peppers or a fresh green salad.

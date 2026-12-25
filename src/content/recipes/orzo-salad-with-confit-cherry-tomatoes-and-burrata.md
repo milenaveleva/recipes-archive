@@ -101,16 +101,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Confit and dressing
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Confit and dressing
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 75.9
     fiber_g: 11.2
     sugar_g: 10.2
-    sodium_mg: 348
+    sodium_mg: 271
     availableCarb_g: 64.6
   glycemic:
     gi: 45
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.2
+    nrf: 24.5
     nr: 36.5
-    lim: 12.3
+    lim: 12
     penalties:
       satFat: 10.7
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "burrata"
@@ -244,10 +234,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 140 °C. Put the cherry tomatoes and the thinly sliced garlic in a small roasting tin or baking dish.
-2. Drizzle generously with the olive oil and season with a pinch of salt and freshly ground black pepper. Roast slowly for 35–40 minutes until the tomato skins wrinkle and release their sweet, fragrant oil.
-3. Meanwhile cook the orzo in plenty of salted boiling water until al dente, as the packet directs (about 9–10 minutes). Drain, rinse with cold water straight away and drain well.
+2. Drizzle generously with the olive oil and season with a pinch of freshly ground black pepper. Roast slowly for 35–40 minutes until the tomato skins wrinkle and release their sweet, fragrant oil.
+3. Meanwhile cook the orzo in boiling water until al dente, as the packet directs (about 9–10 minutes). Drain, rinse with cold water straight away and drain well.
 4. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes, shaking the pan, until golden; do not let them burn.
-5. In a large bowl, mix the cooled orzo with the warm confit tomatoes and their garlicky oil. Add the balsamic vinegar, taste and season with more salt and pepper.
+5. In a large bowl, mix the cooled orzo with the warm confit tomatoes and their garlicky oil. Add the balsamic vinegar, taste and season with more pepper.
 6. Gently fold in the rocket and the torn basil leaves.
 7. Divide the salad between deep plates. Set the burrata on top, tear it open in the middle, scatter with the toasted pine nuts and finish with a few more drops of balsamic vinegar.
 8. Do not pour away the garlicky oil left from the confit: it is the best dressing for the salad.

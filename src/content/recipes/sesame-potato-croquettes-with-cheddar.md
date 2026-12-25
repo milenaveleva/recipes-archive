@@ -71,16 +71,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 180
@@ -91,7 +81,7 @@ nutrition:
     carbs_g: 20.3
     fiber_g: 3.1
     sugar_g: 1.6
-    sodium_mg: 239
+    sodium_mg: 178
     availableCarb_g: 17.3
   glycemic:
     gi: 70
@@ -102,25 +92,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
+    nrf: 34.9
     nr: 47.8
-    lim: 14.4
+    lim: 13
     penalties:
       satFat: 7.9
       freeSugar: 0.8
-      sodium: 5.8
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "cheddar cheese"
@@ -185,9 +175,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 170 °C. Peel the potatoes, cut them into cubes and cook in salted boiling water until tender (about 15 minutes). Drain and mash or blend until smooth. Use half the salt for the cooking water.
+1. Preheat the oven to 170 °C. Peel the potatoes, cut them into cubes and cook in boiling water until tender (about 15 minutes). Drain and mash or blend until smooth.
 2. Put the mashed potato in a bowl and add the grated cheddar and the breadcrumbs. (The amount of crumbs can vary with the type of potato: you want a dough that shapes well and does not crumble.) Knead by hand until even.
 3. Shape the mixture into balls about 2–2.5 cm across. Roll each ball in sesame seeds, then place them on a tray lined with baking paper.
 4. Bake the croquettes at 160–170 °C for 12–15 minutes until golden and crisp.
-5. Meanwhile make the dip: mix the plant-based sour cream with the lime juice and the remaining salt. Serve the warm croquettes with the cold dip.
+5. Meanwhile make the dip: mix the plant-based sour cream with the lime juice. Serve the warm croquettes with the cold dip.
 6. Serve the croquettes as a classic side with roasts, or as a snack on their own with the lime dip.

@@ -54,16 +54,6 @@ ingredients:
     fdcId: 84003983
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    group: Cookies
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¼ tsp baking powder
     group: Cookies
     quantity: 0.25
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 10
     fiber_g: 2.3
     sugar_g: 5.7
-    sodium_mg: 75
+    sodium_mg: 12
     availableCarb_g: 6
   glycemic:
     gi: 53
@@ -141,24 +131,24 @@ nutrition:
     measuredGiPct: 49
   nutriScore:
     grade: D
-    points: 16
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 20.8
+    nrf: 22.8
     nr: 40.5
-    lim: 19.8
+    lim: 17.7
     penalties:
       satFat: 9.4
       freeSugar: 8
-      sodium: 2.4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -222,7 +212,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 180 °C and line a rimmed baking tray with baking paper.
 2. Warm the olive oil and almond milk together in a small pan over a medium-low heat.
-3. In a small bowl, whisk the almond flour, arrowroot, salt and baking powder.
+3. In a small bowl, whisk the almond flour, arrowroot and baking powder.
 4. In a larger bowl, stir the cocoa, honey, ½ tsp peppermint extract and the warm oil mixture into a smooth paste. Fork in the dry ingredients, then bring everything together into a dough with your hands.
 5. Scoop level tablespoons of dough, roll them into balls and flatten each into a round about 1 cm thick and 3–4 cm wide on the tray.
 6. Bake for 9–10 minutes, until the tops feel dry and set; they firm up further as they cool. Slide the paper onto a wire rack and let them cool completely.

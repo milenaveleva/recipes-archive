@@ -122,16 +122,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 349
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 42.5
     fiber_g: 6.2
     sugar_g: 8
-    sodium_mg: 425
+    sodium_mg: 387
     availableCarb_g: 36.3
   glycemic:
     gi: 33
@@ -166,13 +156,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
+    nrf: 25.5
     nr: 34.1
-    lim: 9.1
+    lim: 8.7
     penalties:
       satFat: 3.7
       freeSugar: 0.1
-      sodium: 5.3
+      sodium: 4.8
     coverage: 0.7
     energySources:
       - name: "cooked chestnuts"
@@ -248,7 +238,7 @@ createdAt: "2026-12-22"
 
 1. Clean the leek and slice it into rings. Heat about 1½ tablespoons of the olive oil in a saucepan and soften the leek until translucent. Add the fresh thyme sprigs and the crushed garlic and fry together briefly.
 2. Add the cooked chestnuts and pour in the vegetable broth. Cover and cook over very low heat for about 30 minutes, so the flavours come together without too much liquid evaporating.
-3. Meanwhile fry the shiitake in the remaining olive oil in a frying pan. Leave small caps whole and halve larger ones. Season with salt and pepper and sprinkle with the caraway seeds. Set aside for serving.
-4. After 30 minutes remove the thyme sprigs. Blend the soup with a stick blender until completely smooth. Pour in the plant cream, but do not boil it any more. If it is too thick, thin it with a little unsweetened oat milk. Taste and season with salt and pepper as needed.
+3. Meanwhile fry the shiitake in the remaining olive oil in a frying pan. Leave small caps whole and halve larger ones. Season with pepper and sprinkle with the caraway seeds. Set aside for serving.
+4. After 30 minutes remove the thyme sprigs. Blend the soup with a stick blender until completely smooth. Pour in the plant cream, but do not boil it any more. If it is too thick, thin it with a little unsweetened oat milk. Taste and season with pepper as needed.
 5. Serve the soup garnished with the fried shiitake and fresh radish sprouts.
 6. For an even silkier texture, pass the soup through a fine sieve after blending.

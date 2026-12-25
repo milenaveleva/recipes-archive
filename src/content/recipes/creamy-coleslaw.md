@@ -85,24 +85,24 @@ ingredients:
     fdcId: 170920
     matchConfidence: medium
     cooking: raw
-  - raw: salt and black pepper, to taste
-    item: salt and black pepper
+  - raw: black pepper, to taste
+    item: black pepper
     note: to taste
-    grams: 1
-    fdcId: 94402918
+    grams: 0.5
+    fdcId: 170931
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 51
-    energyKj: 212
+    energyKj: 213
     protein_g: 2.8
     fat_g: 1.2
     satFat_g: 0.5
-    carbs_g: 8.1
-    fiber_g: 1.9
+    carbs_g: 8.2
+    fiber_g: 2
     sugar_g: 5.5
-    sodium_mg: 95
+    sodium_mg: 32
     availableCarb_g: 6.2
   glycemic:
     gi: 34
@@ -114,7 +114,7 @@ nutrition:
     measuredGiPct: 52
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -122,16 +122,17 @@ nutrition:
     score: -1.3
     band: anti-inflammatory
     method: fii v5
+    aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 124.1
-    nr: 144.9
-    lim: 20.8
+    nrf: 129.4
+    nr: 144.7
+    lim: 15.3
     penalties:
       satFat: 5
       freeSugar: 7.6
-      sodium: 8.2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "Greek yogurt"
@@ -180,6 +181,7 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
@@ -189,6 +191,6 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Put the green and purple cabbage and the carrot in a large bowl.
-2. Whisk the yogurt, both vinegars, honey and celery seed together, and season with salt and pepper.
+2. Whisk the yogurt, both vinegars, honey and celery seed together, and season with pepper.
 3. Pour the dressing over the vegetables and toss until evenly coated.
 4. Chill for at least 30 minutes so the flavours come together, and toss again before serving.

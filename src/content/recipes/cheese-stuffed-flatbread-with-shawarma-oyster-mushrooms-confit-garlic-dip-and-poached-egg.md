@@ -203,25 +203,25 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt and black pepper, to taste
-    item: salt and black pepper
+  - raw: black pepper, to taste
+    item: black pepper
     note: to taste
-    grams: 2
-    fdcId: 94402918
+    grams: 0.5
+    fdcId: 170931
     matchConfidence: medium
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 1067
-    energyKj: 4464
-    protein_g: 51.1
+    energyKcal: 1068
+    energyKj: 4467
+    protein_g: 51.2
     fat_g: 52
     satFat_g: 18.3
-    carbs_g: 103.7
+    carbs_g: 103.8
     fiber_g: 15.7
     sugar_g: 17.7
-    sodium_mg: 1010
-    availableCarb_g: 87.4
+    sodium_mg: 628
+    availableCarb_g: 87.5
   glycemic:
     gi: 60
     gl: 52
@@ -231,26 +231,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.21
+    aromaticAdjustment: -0.24
   balance:
     score: 3
     band: low
-    nrf: 22.5
-    nr: 36.9
-    lim: 14.4
+    nrf: 24.1
+    nr: 37
+    lim: 12.9
     penalties:
       satFat: 8.6
       freeSugar: 1.7
-      sodium: 4.1
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -262,7 +262,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 179
+    manganese: 181
     selenium: 105
     copper: 105
     phosphorus: 99
@@ -281,7 +281,7 @@ nutrition:
     potassium: 30
     folate: 25
     vitA: 20
-    vitK: 19
+    vitK: 20
     vitD: 11
   processing:
     minimallyProcessedPct: 88.4
@@ -339,7 +339,7 @@ createdAt: "2026-12-22"
 
 1. Confit garlic: preheat the oven to 90 °C. Peel the garlic cloves and put them in a small ovenproof dish. Pour over enough olive oil to cover them completely and bake for 90 minutes, until butter-soft.
 2. Shawarma mushrooms: clean the oyster mushrooms and cut or tear them into thin strips. Fry them in a hot pan with 1 tablespoon of olive oil until golden, about 5 minutes per side, pressing them hard against the pan with a spatula to drive out the excess moisture.
-3. Take them out of the pan. Mix another tablespoon of olive oil with the spices (smoked and sweet paprika, cumin, curry powder, garlic powder), salt, pepper and the balsamic glaze, and brush the mushrooms with it. Return them to the pan and fry until dark brown and crisp.
+3. Take them out of the pan. Mix another tablespoon of olive oil with the spices (smoked and sweet paprika, cumin, curry powder, garlic powder), pepper and the balsamic glaze, and brush the mushrooms with it. Return them to the pan and fry until dark brown and crisp.
 4. Dip: mash half of the confit garlic in a bowl. Add the quark (or yogurt), the finely chopped chives, 1 tablespoon of the garlic oil and the honey. Stir until creamy. Keep the remaining garlic for other dishes.
 5. Cheese-stuffed flatbreads: mix the flour with the baking powder and Greek yogurt and knead into a smooth, elastic, only slightly sticky dough. If it is too sticky, add a little more flour. Rest for 5 minutes, then divide in two. Roll each half into a circle about 15 cm across. Put the grated cheese in the middle, fold the edges over it and roll out again. Brush with the remaining olive oil and fry in a pan until golden on both sides.
 6. Poached eggs: heat water in a wide pan to just below boiling and add the vinegar. Crack each egg into a small bowl. Swirl the water gently and slide an egg into the centre. Cook for 3 minutes, then drain on kitchen paper.

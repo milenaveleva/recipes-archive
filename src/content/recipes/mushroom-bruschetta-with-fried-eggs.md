@@ -97,15 +97,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 556
@@ -116,7 +107,7 @@ nutrition:
     carbs_g: 60.3
     fiber_g: 6.5
     sugar_g: 4
-    sodium_mg: 687
+    sodium_mg: 611
     availableCarb_g: 53.7
   glycemic:
     gi: 65
@@ -140,13 +131,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.6
+    nrf: 27.2
     nr: 36.2
-    lim: 9.6
+    lim: 9
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 5.4
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -233,6 +224,6 @@ createdAt: "2026-12-22"
 
 1. Finely chop the shallot. Clean the mushrooms and slice them into smaller pieces. Roughly chop the walnuts and toast them in a dry frying pan.
 2. Cut the baguette into slanted slices, drizzle with a little olive oil and toast both sides in a frying pan until golden.
-3. Fry the eggs in a little olive oil and season lightly with salt.
-4. Heat a little olive oil in a frying pan, add the shallot and, after a short while, the mushrooms and the garlic. Cook for a few minutes until tender. Season with salt, pepper and soy sauce. Finally stir in the toasted walnuts and the chopped fresh parsley.
+3. Fry the eggs in a little olive oil.
+4. Heat a little olive oil in a frying pan, add the shallot and, after a short while, the mushrooms and the garlic. Cook for a few minutes until tender. Season with pepper and soy sauce. Finally stir in the toasted walnuts and the chopped fresh parsley.
 5. Pile the mushroom mixture onto the toasted baguette slices and top each with a fried egg. Serve warm.

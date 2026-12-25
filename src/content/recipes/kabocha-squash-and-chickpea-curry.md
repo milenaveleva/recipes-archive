@@ -141,15 +141,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 15 ml lime juice
     quantity: 15
     unit: ml
@@ -169,7 +160,7 @@ nutrition:
     carbs_g: 80.9
     fiber_g: 15.2
     sugar_g: 26.2
-    sodium_mg: 779
+    sodium_mg: 207
     availableCarb_g: 65.6
   glycemic:
     gi: 43
@@ -180,26 +171,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.1
+    nrf: 69.9
     nr: 81.9
-    lim: 16.8
+    lim: 12
     penalties:
       satFat: 10.2
       freeSugar: 0
-      sodium: 6.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "kabocha squash"
@@ -214,7 +205,7 @@ nutrition:
     manganese: 102
     vitC: 101
     vitE: 77
-    copper: 54
+    copper: 53
     vitA: 50
     iron: 36
     potassium: 33
@@ -284,5 +275,5 @@ createdAt: "2026-12-22"
 3. Stir in the tomatoes with the cumin, garam masala, turmeric, coriander, cinnamon and chilli flakes and let them cook for about 3 minutes, stirring often.
 4. Pour in the coconut milk and water, add the squash and chickpeas and bring to the boil over a high heat.
 5. Turn the heat back to medium and simmer for 15–18 minutes, until the squash is soft and the sauce has thickened slightly.
-6. Squeeze in the lime juice, add the salt, then taste and add a little more salt if it needs it.
+6. Squeeze in the lime juice, then taste and if it needs it.
 7. Serve with brown basmati rice or warm whole-wheat flatbreads.

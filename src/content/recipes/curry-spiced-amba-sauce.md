@@ -75,15 +75,6 @@ ingredients:
     fdcId: 82011077
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tbsp salt
-    quantity: 0.5
-    unit: tbsp
-    item: salt
-    grams: 9.1
-    milliliters: 7.3934
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 240 ml water
     quantity: 240
     unit: ml
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 7.2
     fiber_g: 1.2
     sugar_g: 5.4
-    sodium_mg: 437
+    sodium_mg: 3
     availableCarb_g: 6.1
   glycemic:
     gi: 48
@@ -124,26 +115,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: C
-    points: 8
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 3
-    band: low
-    nrf: 23.7
-    nr: 63.6
-    lim: 39.9
+    score: 7
+    band: high
+    nrf: 60.2
+    nr: 63.4
+    lim: 3.2
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 37
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "mango"

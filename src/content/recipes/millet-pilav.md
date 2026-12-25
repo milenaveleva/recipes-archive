@@ -134,13 +134,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 2 tbsp parsley, fresh, chopped, to serve
     quantity: 2
     unit: tbsp
@@ -161,7 +154,7 @@ nutrition:
     carbs_g: 46.6
     fiber_g: 4.4
     sugar_g: 4.9
-    sodium_mg: 564
+    sodium_mg: 469
     availableCarb_g: 42.1
   glycemic:
     gi: 70
@@ -185,13 +178,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
+    nrf: 36
     nr: 46.1
-    lim: 11.9
+    lim: 10.1
     penalties:
       satFat: 0.9
       freeSugar: 0.4
-      sodium: 10.7
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "millet"
@@ -276,6 +269,6 @@ updatedAt: "2026-12-22"
 2. Cook the onion in a dry medium pot over medium-high heat for 5 to 8 minutes, until soft and starting to colour, adding a splash of water if it sticks.
 3. Add the carrot, celery, garlic, turmeric, cumin, coriander, pepper flakes and cinnamon and cook for 1 to 2 minutes more, until the spices smell toasty.
 4. Stir in the millet and broth and bring to a boil, then cover, turn the heat to low and simmer for 10 to 15 minutes, until the millet is tender and the liquid has been absorbed.
-5. Take the pot off the heat and stir through the peas, lemon juice and salt, if using.
+5. Take the pot off the heat and stir through the peas and lemon juice, if using.
 6. Serve sprinkled with parsley.
 7. Lime juice and cilantro make a good swap for the lemon and parsley.

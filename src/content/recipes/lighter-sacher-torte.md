@@ -91,16 +91,6 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 312
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 32.6
     fiber_g: 3.9
     sugar_g: 16
-    sodium_mg: 78
+    sodium_mg: 52
     availableCarb_g: 28.8
   glycemic:
     gi: 56
@@ -123,7 +113,7 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -134,13 +124,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8
+    nrf: 8.3
     nr: 28.8
-    lim: 20.8
+    lim: 20.5
     penalties:
       satFat: 10
       freeSugar: 9.7
-      sodium: 1.1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -192,7 +182,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -209,7 +198,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Line a round cake tin (22 cm) with baking paper. Have a large bowl and a tall mixing container ready. Separate the eggs: the yolks go into the bowl, the whites into the tall container. Put the whites in the fridge and preheat the oven to 175°C.
-2. Add the olive oil, the 30 g of honey, the apple purée, the cocoa powder and the runny honey to the yolks in the bowl. Beat with a hand mixer for 3-4 minutes until smooth. Take the whites out of the fridge, add a pinch of salt and whisk them to stiff peaks (about 2-3 minutes). First mix the spelt flour into the yolk mixture, then gently fold in the whisked whites in two batches.
+2. Add the olive oil, the 30 g of honey, the apple purée, the cocoa powder and the runny honey to the yolks in the bowl. Beat with a hand mixer for 3-4 minutes until smooth. Take the whites out of the fridge and whisk them to stiff peaks (about 2-3 minutes). First mix the spelt flour into the yolk mixture, then gently fold in the whisked whites in two batches.
 3. Pour the batter into the prepared tin, put it in the preheated oven and bake at 170-175°C for 50-55 minutes.
 4. Take the sponge out of the oven and leave it to cool in the tin for at least 20 minutes.
 5. Set up a water bath to melt the chocolate: pour a little water into a saucepan and bring it to the boil. Break the dark chocolate into a heatproof bowl and set it over the pan (the bottom of the bowl must not touch the water). Melt the chocolate, stirring constantly. Take care that the escaping steam does not burn your hand.

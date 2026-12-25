@@ -52,16 +52,6 @@ ingredients:
     fdcId: 171333
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -82,7 +72,7 @@ nutrition:
     carbs_g: 69.8
     fiber_g: 8.9
     sugar_g: 1.6
-    sodium_mg: 229
+    sodium_mg: 178
     availableCarb_g: 60.9
   glycemic:
     gi: 54
@@ -94,7 +84,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -106,13 +96,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
+    nrf: 20.2
     nr: 29.4
-    lim: 9.8
+    lim: 9.3
     penalties:
       satFat: 7.5
       freeSugar: 0
-      sodium: 2.3
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-grain corn spaghetti"
@@ -183,7 +173,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the pasta in a pot of boiling salted water according to the packet (usually about 10 minutes, allowing 1 litre of water per 100 g pasta).
-2. While the pasta cooks, make the sauce: warm the ricotta in a large, deep frying pan. Add a ladleful of the pasta cooking water, then stir in the lemon zest, rosemary, a pinch of salt and pepper. Cook over low heat for 6–8 minutes, stirring constantly.
+1. Cook the pasta in a pot of boiling water according to the packet (usually about 10 minutes, allowing 1 litre of water per 100 g pasta).
+2. While the pasta cooks, make the sauce: warm the ricotta in a large, deep frying pan. Add a ladleful of the pasta cooking water, then stir in the lemon zest, rosemary and a pinch of pepper. Cook over low heat for 6–8 minutes, stirring constantly.
 3. Drain the pasta and toss it in the pan with the creamy sauce. Divide into 3 portions, sprinkle generously with grated Parmesan and serve.
 4. For an even brighter flavour, squeeze a few drops of fresh lemon juice over the pasta when serving.

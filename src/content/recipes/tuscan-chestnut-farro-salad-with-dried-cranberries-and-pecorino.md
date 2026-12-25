@@ -100,16 +100,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 128.2
     fiber_g: 16.4
     sugar_g: 33.7
-    sodium_mg: 778
+    sodium_mg: 702
     availableCarb_g: 111.8
   glycemic:
     gi: 50
@@ -147,20 +137,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 25.3
+    nrf: 25.6
     nr: 34.3
-    lim: 9
+    lim: 8.7
     penalties:
       satFat: 5.1
       freeSugar: 0.6
-      sodium: 3.3
+      sodium: 3
     coverage: 1
     energySources:
       - name: "farro (whole spelt grains)"
@@ -241,8 +231,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the farro, then cook it in plenty of lightly salted boiling water until tender but still pleasantly firm (al dente, about 20–25 minutes). Drain and leave to cool slightly in a bowl.
+1. Rinse the farro, then cook it in plenty of boiling water until tender but still pleasantly firm (al dente, about 20–25 minutes). Drain and leave to cool slightly in a bowl.
 2. Toast the walnuts in a dry frying pan over low heat for 2–3 minutes until fragrant, then chop roughly. Break the cooked or roasted chestnuts into smaller bite-sized pieces.
-3. In a small bowl, whisk the olive oil with the good-quality balsamic vinegar of Modena, the honey, a pinch of salt and freshly ground black pepper until smooth.
+3. In a small bowl, whisk the olive oil with the good-quality balsamic vinegar of Modena, the honey and a pinch of freshly ground black pepper until smooth.
 4. In a large salad bowl, toss the warm farro with the baby spinach, the tart dried cranberries, the chestnut pieces and the toasted walnuts. Pour over the balsamic dressing and mix well so the flavours come together.
 5. To serve, shave plenty of mature Tuscan pecorino over the salad. Eat warm or at room temperature as a hearty autumn main course.

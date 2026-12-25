@@ -104,16 +104,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 58.9
     fiber_g: 6.1
     sugar_g: 16.6
-    sodium_mg: 974
+    sodium_mg: 936
     availableCarb_g: 52.8
   glycemic:
     gi: 50
@@ -175,13 +165,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.5
+    nrf: 11.8
     nr: 28.1
-    lim: 16.6
+    lim: 16.3
     penalties:
       satFat: 6.9
       freeSugar: 1.8
-      sodium: 7.9
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -260,11 +250,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the red onions, halve them and slice thinly. Finely chop the garlic cloves.
-2. In a heavy-based pan, heat all the olive oil over medium heat. Add the sliced red onions, the honey and a pinch of salt.
+2. In a heavy-based pan, heat all the olive oil over medium heat. Add the sliced red onions and the honey.
 3. Cook the onions over low heat, stirring often, for about 20-25 minutes, until deep purple, soft and caramelised. Stir in the finely chopped garlic and the balsamic vinegar for the last 2 minutes.
 4. Pour the warm vegetable broth over the caramelised onions and add the fresh thyme sprigs. Bring to the boil, then simmer gently over low heat for 15 minutes.
 5. Remove the thyme sprigs from the pan. Blend the soup with a stick blender until completely smooth and silky.
-6. Stir in the plant-based cream, season with freshly ground black pepper and a pinch more salt if needed, and bring back to the boil for one minute.
+6. Stir in the plant-based cream, season with freshly ground black pepper, and bring back to the boil for one minute.
 7. Preheat the oven to 200 °C (grill setting). Cut the baguette into diagonal slices, lay them on a tray lined with baking paper, top each with a slice of goat cheese and sprinkle with a little thyme.
 8. Bake the toasts for about 5-7 minutes, until the cheese melts and browns lightly on top.
 9. Ladle the hot red onion soup into bowls and serve with the freshly baked, crisp goat cheese toasts.

@@ -143,16 +143,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp pink Himalayan salt
-    group: Spices
-    quantity: 1
-    unit: tsp
-    item: pink Himalayan salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tbsp honey
     group: Spices
     quantity: 1
@@ -257,7 +247,7 @@ nutrition:
     carbs_g: 71.1
     fiber_g: 16.2
     sugar_g: 23.7
-    sodium_mg: 814
+    sodium_mg: 232
     availableCarb_g: 54.8
   glycemic:
     gi: 41
@@ -269,25 +259,25 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 63.1
+    nrf: 67.1
     nr: 74.7
-    lim: 11.7
+    lim: 7.6
     penalties:
       satFat: 4.6
       freeSugar: 1.4
-      sodium: 5.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -314,7 +304,7 @@ nutrition:
     iron: 37
     phosphorus: 35
     potassium: 34
-    zinc: 32
+    zinc: 31
     riboflavin: 27
     choline: 16
     calcium: 15

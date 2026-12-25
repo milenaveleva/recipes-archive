@@ -89,16 +89,6 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 231
@@ -109,7 +99,7 @@ nutrition:
     carbs_g: 43.9
     fiber_g: 0.9
     sugar_g: 18.1
-    sodium_mg: 89
+    sodium_mg: 76
     availableCarb_g: 43
   glycemic:
     gi: 66
@@ -132,13 +122,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
+    nrf: 9.1
     nr: 22.2
-    lim: 13.4
+    lim: 13.1
     penalties:
       satFat: 2.2
       freeSugar: 9.5
-      sodium: 1.7
+      sodium: 1.4
     coverage: 0.73
     energySources:
       - name: "brown short-grain rice"
@@ -204,6 +194,6 @@ createdAt: "2026-12-22"
 2. Wash the lemon and the oranges well, then scald them three times with boiling water to remove any wax. Finely grate the lemon zest and the orange zest (separately), then squeeze 100 ml juice from one orange.
 3. Soak the raisins in the freshly squeezed orange juice.
 4. In a heavy-based saucepan, stir the honey, vanilla and lemon zest into the oat milk. Add the rice and cook over low heat until it has absorbed most of the liquid; it should stay just firm and creamy. Leave the cooked rice to cool.
-5. Separate the eggs. Whisk the whites with a pinch of salt to stiff peaks. Mix the yolks into the cooled rice together with the orange zest, the raisins and the orange juice. Finally fold in the egg whites gently.
+5. Separate the eggs. Whisk the whites to stiff peaks. Mix the yolks into the cooled rice together with the orange zest, the raisins and the orange juice. Finally fold in the egg whites gently.
 6. Pour into the prepared tin and bake in an oven preheated to 170 °C for about 50 minutes. Serve warm or cold.
 7. Decorate with fresh orange slices before serving.

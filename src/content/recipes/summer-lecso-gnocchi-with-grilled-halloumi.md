@@ -86,16 +86,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Oil and seasonings
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Oil and seasonings
     quantity: 1
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 60.7
     fiber_g: 6.1
     sugar_g: 11.7
-    sodium_mg: 959
+    sodium_mg: 921
     availableCarb_g: 54.6
   glycemic:
     gi: 51
@@ -143,20 +133,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 4
     band: low
-    nrf: 31
+    nrf: 31.3
     nr: 49.2
-    lim: 18.3
+    lim: 18
     penalties:
       satFat: 10.6
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 1. Finely chop the onion and garlic, and cut the wax peppers and tomatoes into bite-sized cubes. Slice the halloumi into strips about 1 cm thick.
 2. Heat 2 tablespoons of olive oil in a large frying pan. Add the gnocchi and fry over medium heat for 5–6 minutes until golden and crisp, then tip into a bowl.
 3. In the same pan, soften the onion in the remaining olive oil until translucent, then add the garlic and peppers. Fry for 4–5 minutes until the peppers soften slightly.
-4. Move the pan off the heat, sprinkle in the sweet paprika, stir, then add the diced tomatoes. Season with salt and pepper and simmer, covered, for 8–10 minutes until you have a juicy summer lecsó.
+4. Move the pan off the heat, sprinkle in the sweet paprika, stir, then add the diced tomatoes. Season with pepper and simmer, covered, for 8–10 minutes until you have a juicy summer lecsó.
 5. Grill the halloumi slices on a grill pan or in a dry frying pan for 2 minutes on each side until nicely golden.
 6. Toss the crisp gnocchi through the lecsó, spoon into deep plates, lay the warm halloumi on top and scatter with fresh basil leaves.
 7. The gnocchi go straight into the pan without boiling, so they turn crisp outside and soft inside and soak up the lecsó juices beautifully.

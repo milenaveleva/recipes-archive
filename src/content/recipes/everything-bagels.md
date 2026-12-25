@@ -166,17 +166,6 @@ ingredients:
     fdcId: 171330
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp flaky sea salt (optional)
-    group: Everything seasoning
-    quantity: 1
-    unit: tsp
-    item: flaky sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 698
@@ -187,7 +176,7 @@ nutrition:
     carbs_g: 97.9
     fiber_g: 15.3
     sugar_g: 15.8
-    sodium_mg: 658
+    sodium_mg: 200
     availableCarb_g: 82.6
   glycemic:
     gi: 65
@@ -198,26 +187,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 27
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 2
     band: poor
-    nrf: 15.5
+    nrf: 18.3
     nr: 27.6
-    lim: 12.1
+    lim: 9.3
     penalties:
       satFat: 5.1
       freeSugar: 3
-      sodium: 4.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"

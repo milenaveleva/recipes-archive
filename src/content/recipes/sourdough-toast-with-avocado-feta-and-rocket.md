@@ -151,16 +151,6 @@ ingredients:
     fdcId: 169134
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -181,7 +171,7 @@ nutrition:
     carbs_g: 37.3
     fiber_g: 9.3
     sugar_g: 9
-    sodium_mg: 1458
+    sodium_mg: 1306
     availableCarb_g: 28
   glycemic:
     gi: 46
@@ -192,8 +182,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -205,13 +195,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19
+    nrf: 19.9
     nr: 40.2
-    lim: 21.2
+    lim: 20.3
     penalties:
       satFat: 12.7
       freeSugar: 0.5
-      sodium: 8
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "slice whole-grain sourdough bread"
@@ -297,7 +287,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Toast the slice of bread in a little of the olive oil in a frying pan until golden and crisp. Fry the egg in the same pan.
-2. In a small bowl, mix the cream cheese, the Greek yogurt, the finely chopped chives and half of the parmesan. Season with salt and pepper, then spread it evenly over the toasted bread.
+2. In a small bowl, mix the cream cheese, the Greek yogurt, the finely chopped chives and half of the parmesan. Season with pepper, then spread it evenly over the toasted bread.
 3. Top the cream with the sliced avocado, the baby spinach leaves, the rocket and the crumbled feta. Halve the cherry tomatoes and arrange them on top, then lay the fried egg alongside.
 4. Finally, scatter over the roughly chopped walnuts, the pomegranate seeds and the black sesame seeds. Before serving, drizzle with a little olive oil and sprinkle with the remaining parmesan. Garnish with fresh herbs if you like.
 5. Use a ripe avocado for a creamier texture. If the avocado is still hard, put it in a paper bag next to an apple for a day.

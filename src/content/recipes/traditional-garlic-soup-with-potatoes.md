@@ -84,15 +84,6 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 132
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 22.1
     fiber_g: 2.5
     sugar_g: 2.5
-    sodium_mg: 899
+    sodium_mg: 861
     availableCarb_g: 19.6
   glycemic:
     gi: 65
@@ -114,8 +105,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -127,13 +118,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.3
+    nrf: 14.6
     nr: 46.5
-    lim: 33.2
+    lim: 31.9
     penalties:
       satFat: 2.3
       freeSugar: 1.3
-      sodium: 29.6
+      sodium: 28.3
     coverage: 1
     energySources:
       - name: "waxy potatoes"
@@ -203,4 +194,4 @@ createdAt: "2026-12-22"
 1. Peel the potatoes and cut them into roughly 1 cm cubes. Peel the garlic and slice it thinly.
 2. Heat the olive oil in a pot over a medium heat. Add the diced potatoes and fry them until golden, stirring often.
 3. Add the sliced garlic and the bay leaves. Fry for another minute (take care the garlic doesn't brown, or it turns bitter), then pour in the vegetable stock. Bring the soup to the boil, then lower the heat.
-4. Season with salt, pepper and the crumbled marjoram. Simmer over a low heat for about 20 minutes until the potatoes are completely tender. Sprinkle crunchy croutons on top to serve.
+4. Season with pepper and the crumbled marjoram. Simmer over a low heat for about 20 minutes until the potatoes are completely tender. Sprinkle crunchy croutons on top to serve.

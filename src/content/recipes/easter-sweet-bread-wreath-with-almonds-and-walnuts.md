@@ -125,15 +125,6 @@ ingredients:
     fdcId: 170187
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 197
@@ -144,7 +135,7 @@ nutrition:
     carbs_g: 25.3
     fiber_g: 3.2
     sugar_g: 6
-    sodium_mg: 17
+    sodium_mg: 9
     availableCarb_g: 22.1
   glycemic:
     gi: 66
@@ -167,13 +158,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.9
+    nrf: 20
     nr: 27.6
-    lim: 7.7
+    lim: 7.5
     penalties:
       satFat: 3.1
       freeSugar: 4.2
-      sodium: 0.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -243,7 +234,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the flour, the honey, the olive oil, 100 ml of the oat milk, the egg yolks, the raisins and all the spices (salt, thyme, star anise, nutmeg).
+1. In a bowl, mix the flour, the honey, the olive oil, 100 ml of the oat milk, the egg yolks, the raisins and all the spices (thyme, star anise, nutmeg).
 2. Warm the remaining 100 ml oat milk in a small pan. Take it off the heat, crumble in the yeast, cover with a tea towel and leave in a warm place until frothy.
 3. Add the frothy yeast to the other ingredients and knead into a smooth dough. Leave to rise in a warm place until doubled in size.
 4. Divide the risen dough into 5 equal parts and roll each into a long rope.

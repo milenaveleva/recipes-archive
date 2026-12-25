@@ -60,16 +60,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 10 ml freshly squeezed lemon juice
     quantity: 10
     unit: ml
@@ -89,7 +79,7 @@ nutrition:
     carbs_g: 13
     fiber_g: 4
     sugar_g: 5.5
-    sodium_mg: 296
+    sodium_mg: 10
     availableCarb_g: 9
   glycemic:
     gi: 38
@@ -101,25 +91,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 9
     band: excellent
-    nrf: 90.3
-    nr: 111.6
-    lim: 21.3
+    nrf: 108.7
+    nr: 111.5
+    lim: 2.7
     penalties:
       satFat: 1.7
       freeSugar: 0.4
-      sodium: 19.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "green beans"
@@ -189,5 +179,5 @@ updatedAt: "2026-12-22"
 1. Steam the green beans over boiling water for 4 minutes, then rinse under cold water and set aside.
 2. Warm the oil in a large pan and cook the shallot for 2–3 minutes until translucent.
 3. Add the garlic, pepper flakes and beans and toss for 2–3 minutes until the garlic crisps and the beans are tender.
-4. Season with salt, stir in the lemon juice and serve.
+4. Stir in the lemon juice and serve.
 5. Use a splash of water in place of the oil for an oil-free version; the garlic will be softer.

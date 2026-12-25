@@ -57,16 +57,6 @@ ingredients:
     fdcId: 170187
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -87,7 +77,7 @@ nutrition:
     carbs_g: 4.1
     fiber_g: 0.6
     sugar_g: 2.3
-    sodium_mg: 183
+    sodium_mg: 157
     availableCarb_g: 3.5
   glycemic:
     gi: 12
@@ -99,7 +89,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -110,13 +100,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.9
+    nrf: -4.4
     nr: 21.6
-    lim: 26.5
+    lim: 26
     penalties:
       satFat: 23.1
       freeSugar: 0
-      sodium: 3.4
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "cream cheese"
@@ -181,7 +171,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the cream cheese and quark in a small bowl and mix well. Finely chop the green parts of the spring onions and add them to the cheese mixture. Season with salt and pepper and set aside.
+1. Put the cream cheese and quark in a small bowl and mix well. Finely chop the green parts of the spring onions and add them to the cheese mixture. Season with pepper and set aside.
 2. Finely chop the chives and chop the walnuts with a knife or in a food processor. Put both on a deep plate and mix.
 3. Shape the cheese mixture into one large ball with your hands and roll it in the chive and walnut mixture. Chill for about 30–60 minutes before serving.
 4. The cheese ball keeps up to 5 days in the fridge in an airtight container or wrapped in cling film.

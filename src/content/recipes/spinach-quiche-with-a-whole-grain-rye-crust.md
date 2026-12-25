@@ -42,16 +42,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 800 g frozen leaf spinach
     group: Filling
     quantity: 800
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 13.4
     fiber_g: 3.9
     sugar_g: 1.2
-    sodium_mg: 136
+    sodium_mg: 123
     availableCarb_g: 9.6
   glycemic:
     gi: 45
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.2
+    nrf: 82.5
     nr: 95.1
-    lim: 12.9
+    lim: 12.6
     penalties:
       satFat: 9
       freeSugar: 0
-      sodium: 3.9
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -220,7 +210,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Knead the flour, olive oil, water and salt into a smooth dough, then press it into a pie dish. Prick it with a fork and pre-bake in an oven preheated to 180 °C for about 7 minutes.
+1. Knead the flour, olive oil and water into a smooth dough, then press it into a pie dish. Prick it with a fork and pre-bake in an oven preheated to 180 °C for about 7 minutes.
 2. Soften the finely chopped onion in the olive oil until translucent, then add the spinach and the crushed garlic. Cook until tender and until the excess water has evaporated.
 3. Finally stir in the plant-based sour cream and the grated or finely chopped Gouda. Spread the filling over the pre-baked crust and bake at 180 °C for another 50 minutes.
 4. Let the quiche cool for at least 10–15 minutes before serving so the filling sets and slices more easily.

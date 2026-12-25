@@ -102,16 +102,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 426
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 41.8
     fiber_g: 6.2
     sugar_g: 4.5
-    sodium_mg: 800
+    sodium_mg: 228
     availableCarb_g: 35.6
   glycemic:
     gi: 69
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 7
     band: high
-    nrf: 46.8
-    nr: 61.7
-    lim: 14.8
+    nrf: 52.6
+    nr: 61.6
+    lim: 9
     penalties:
       satFat: 6.6
       freeSugar: 0.1
-      sodium: 8.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -235,8 +225,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the potatoes well and boil them in their skins in lightly salted water until tender. Peel, cut into thick slices and salt lightly.
-2. Finely chop the red onion and cut the wild garlic into larger pieces. Pick the parsley leaves and chop them finely. Crack the eggs into a bowl, season with salt and pepper and beat well.
+1. Wash the potatoes well and boil them in their skins in water until tender. Peel, cut into thick slices.
+2. Finely chop the red onion and cut the wild garlic into larger pieces. Pick the parsley leaves and chop them finely. Crack the eggs into a bowl, season with pepper and beat well.
 3. Heat the oil in a medium frying pan and soften the onion until translucent. Add the potato slices and fry briefly, stirring now and then. Stir in the wild garlic and parsley. As soon as the herbs have wilted, pour over the beaten eggs and cover the pan. Cook over low heat for a few minutes until the egg has set on top too. If you like, flip it with the help of a plate and brown the other side. When done, sprinkle with grated Grana Padano.
 4. Serve with fresh mixed salad leaves drizzled with a little lemon juice.
 5. For a creamier omelette, beat a tablespoon of Greek yogurt into the eggs.

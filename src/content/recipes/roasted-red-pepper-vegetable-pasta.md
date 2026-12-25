@@ -73,17 +73,6 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Sauce
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 15 ml fresh lemon juice
     group: Sauce
     quantity: 15
@@ -199,7 +188,7 @@ nutrition:
     carbs_g: 79.7
     fiber_g: 5.9
     sugar_g: 8.6
-    sodium_mg: 307
+    sodium_mg: 21
     availableCarb_g: 73.1
   glycemic:
     gi: 46
@@ -216,20 +205,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 61.8
-    nr: 65.7
-    lim: 3.9
+    nrf: 65.1
+    nr: 65.6
+    lim: 0.5
     penalties:
       satFat: 0.2
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 0.2
     coverage: 0.63
     energySources:
       - name: "brown rice penne"
@@ -306,9 +295,9 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line two large baking sheets with parchment.
-2. On the first sheet, spread out the cherry tomatoes, red peppers, onion and whole garlic cloves and sprinkle with the oregano, dried basil and a little salt.
-3. On the second sheet, spread the zucchini, yellow squash, broccoli, asparagus and mushrooms and season with the garlic powder and a pinch of salt.
+2. On the first sheet, spread out the cherry tomatoes, red peppers, onion and whole garlic cloves and sprinkle with the oregano and dried basil.
+3. On the second sheet, spread the zucchini, yellow squash, broccoli, asparagus and mushrooms and season with the garlic powder.
 4. Roast both sheets for 25–35 minutes, swapping their shelves halfway, until everything is soft and starting to brown.
-5. Squeeze the garlic out of its skins into a blender, add the tomatoes, peppers and onion from the first sheet with the lemon juice, and blend until smooth, loosening with a little water if you like. Taste for salt and lemon.
+5. Squeeze the garlic out of its skins into a blender, add the tomatoes, peppers and onion from the first sheet with the lemon juice, and blend until smooth, loosening with a little water if you like. Taste for lemon.
 6. Meanwhile, cook the penne in a large pot of boiling water until al dente, following the packet timing, and drain.
 7. Toss the pasta with the roasted vegetables and the sauce until coated, and serve warm topped with fresh basil.

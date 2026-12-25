@@ -69,15 +69,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 2 tsp lemon zest (optional)
     quantity: 2
     unit: tsp
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 1.6
     fiber_g: 1
     sugar_g: 0.2
-    sodium_mg: 41
+    sodium_mg: 11
     availableCarb_g: 0.6
   glycemic:
     gi: 13
@@ -110,25 +101,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 52.3
+    nrf: 53.5
     nr: 61.2
-    lim: 8.9
+    lim: 7.7
     penalties:
       satFat: 7.2
       freeSugar: 0
-      sodium: 1.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -182,7 +173,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Pulse the parsley, coriander and oregano in a food processor until finely minced, or chop them very finely by hand, and put them in a small bowl.
-2. Stir in the oil, vinegar, pepperberry, salt and lemon zest if using.
+2. Stir in the oil, vinegar, pepperberry and lemon zest if using.
 3. Serve straight away or keep in the fridge.
 4. Cracked black pepper works if you cannot find pepperberry.
 5. It keeps for a week or two in the fridge; frozen in an ice-cube tray it gives ready-made portions.

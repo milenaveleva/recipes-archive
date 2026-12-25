@@ -130,15 +130,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¼ tsp chilli flakes, optional
     quantity: 0.25
     unit: tsp
@@ -194,7 +185,7 @@ nutrition:
     carbs_g: 37.5
     fiber_g: 8.7
     sugar_g: 11
-    sodium_mg: 1010
+    sodium_mg: 724
     availableCarb_g: 28.8
   glycemic:
     gi: 39
@@ -206,25 +197,25 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 59.2
+    nrf: 62.4
     nr: 75.9
-    lim: 16.7
+    lim: 13.4
     penalties:
       satFat: 3.6
       freeSugar: 1.7
-      sodium: 11.4
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "extra firm tofu"
@@ -304,7 +295,7 @@ createdAt: "2026-12-22"
 
 1. Pat the tofu dry with kitchen paper and crumble it into a bowl. Add the tomato paste and half the soy sauce and work them through the tofu with your hands.
 2. Warm the olive oil in a large saucepan over a medium heat. Spread the tofu across the base in an even layer, scatter the spring onion greens on top and leave it untouched for about 7 minutes until it crisps and browns in places.
-3. Pour in the water and tomatoes with the rest of the soy sauce, the dried herbs, paprika, cumin, honey, salt and chilli flakes. Scrape up anything stuck to the pan, turn the heat to high and bring to the boil.
+3. Pour in the water and tomatoes with the rest of the soy sauce, the dried herbs, paprika, cumin, honey and chilli flakes. Scrape up anything stuck to the pan, turn the heat to high and bring to the boil.
 4. Break the lasagna sheets into bite-sized pieces, add them to the pan and simmer over a medium heat for about 15 minutes until tender, adding a splash of water if the soup gets too thick.
 5. Stir in the nutritional yeast and spinach until the leaves wilt, then serve topped with basil.
 6. The soup thickens as it stands, so add water when reheating leftovers.

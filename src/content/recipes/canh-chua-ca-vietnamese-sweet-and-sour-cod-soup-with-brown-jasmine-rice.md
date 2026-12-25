@@ -249,7 +249,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and cooking the rice:** Rinse the brown jasmine rice thoroughly in cold water until the draining water runs clear, then cook it in about 2-2.25 times its volume of lightly salted water, covered, over low heat for 30-40 minutes until tender, and leave to rest covered for 10 minutes.
+1. **Preparation and cooking the rice:** Rinse the brown jasmine rice thoroughly in cold water until the draining water runs clear, then cook it in about 2-2.25 times its volume of water, covered, over low heat for 30-40 minutes until tender, and leave to rest covered for 10 minutes.
 2. Cut the cod fillet into larger bite-sized pieces (about 4-5 cm). Peel the pineapple and cut it into smaller wedges, cut the tomatoes into wedges, and rinse and drain the bean sprouts.
 3. Finely chop the garlic, slice the spring onions and the red chilli into rounds, and roughly chop the coriander.
 4. **Making the aromatic broth and vegetables:** In a medium pot, heat 15 ml of sunflower oil, add the finely chopped garlic and fry over medium heat until golden brown and fragrant (about 1 minute). Remove half and set aside for serving.

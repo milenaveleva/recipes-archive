@@ -166,16 +166,6 @@ ingredients:
     fdcId: 88143836
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch fine salt
-    group: Marinade and seasoning
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 609
@@ -186,7 +176,7 @@ nutrition:
     carbs_g: 75
     fiber_g: 5.3
     sugar_g: 6.3
-    sodium_mg: 1197
+    sodium_mg: 1159
     availableCarb_g: 69.7
   glycemic:
     gi: 49
@@ -210,13 +200,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
+    nrf: 27.6
     nr: 38.9
-    lim: 11.6
+    lim: 11.3
     penalties:
       satFat: 2
       freeSugar: 1.1
-      sodium: 8.6
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -292,7 +282,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the cod fillet into bite-sized pieces of about 3-4 cm. Peel the shallots, garlic and ginger and grate or chop them very finely.
-2. In a bowl, mix the fish with the turmeric, 1 tbsp (15 ml) of the fish sauce, 1 tbsp of the sunflower oil, a pinch of salt and the grated garlic, ginger and shallot. Leave to marinate at room temperature for 20-30 minutes.
+2. In a bowl, mix the fish with the turmeric, 1 tbsp (15 ml) of the fish sauce, 1 tbsp of the sunflower oil and the grated garlic, ginger and shallot. Leave to marinate at room temperature for 20-30 minutes.
 3. Soak or cook the rice noodles according to the packet, then drain and rinse under cold water so they do not stick together.
 4. Make the classic Vietnamese nước chấm dipping sauce: mix the remaining 30 ml fish sauce, the honey, the freshly squeezed juice of the lime, 3-4 tbsp warm water and the finely chopped red chilli.
 5. Wash the fresh herbs. Cut the spring onions into 4-5 cm lengths, and roughly chop the dill and coriander. Crush the roasted peanuts roughly in a mortar or on a chopping board.

@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Flautas
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 100 ml sunflower oil, for frying
     group: Flautas
     quantity: 100
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 45
     fiber_g: 8.6
     sugar_g: 2.7
-    sodium_mg: 983
+    sodium_mg: 410
     availableCarb_g: 36.4
   glycemic:
     gi: 43
@@ -162,26 +152,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 53
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
+    score: 5
+    band: moderate
+    nrf: 34.6
     nr: 45.5
-    lim: 18
+    lim: 10.9
     penalties:
       satFat: 5.7
       freeSugar: 0.2
-      sodium: 12.1
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "corn tortillas"
@@ -195,7 +185,7 @@ nutrition:
   micronutrients:
     copper: 36
     phosphorus: 29
-    manganese: 28
+    manganese: 27
     vitE: 23
     thiamin: 21
     riboflavin: 20
@@ -264,7 +254,7 @@ createdAt: "2026-12-22"
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Finely chop the onion and crush the garlic. Rinse the black beans and drain them well.
 3. Heat a little of the sunflower oil in a frying pan, add the onion and cook for 3–4 minutes until translucent. Add the garlic, cumin and smoked paprika and fry for half a minute until fragrant.
-4. Add the drained black beans, 1 teaspoon of salt and 2–3 tablespoons of water. Mash the beans with a potato masher or fork until creamy, leaving some rustic pieces. Cook for 2–3 minutes until you have a thick, spreadable mash, then take off the heat.
+4. Add the drained black beans and 2–3 tablespoons of water. Mash the beans with a potato masher or fork until creamy, leaving some rustic pieces. Cook for 2–3 minutes until you have a thick, spreadable mash, then take off the heat.
 5. Warm the corn tortillas for a few seconds in a dry frying pan or the microwave so they are soft and pliable and do not crack when rolled.
 6. Spoon 2–3 tablespoons of the spiced bean mash onto the lower third of each tortilla and roll up into a tight cylinder (flauta).
 7. Heat the remaining sunflower oil in a frying pan over medium-high heat. Lay the flautas in the oil seam-side down so they do not open. Fry, turning, for 4–5 minutes until golden and crisp on all sides, then drain on kitchen paper.

@@ -87,16 +87,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: grilled
-  - raw: 1 pinch salt
-    group: Glaze and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
   - raw: 1 pinch black pepper
     group: Glaze and seasoning
     quantity: 1
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 32.6
     fiber_g: 4.6
     sugar_g: 27.5
-    sodium_mg: 1477
+    sodium_mg: 1401
     availableCarb_g: 28
   glycemic:
     gi: 36
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
+    nrf: 16.3
     nr: 47.7
-    lim: 31.9
+    lim: 31.5
     penalties:
       satFat: 17.6
       freeSugar: 5.1
-      sodium: 9.2
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -223,7 +213,7 @@ createdAt: "2026-12-22"
 
 1. If you are using wooden skewers, soak them in cold water for 10–15 minutes so they don't burn on the grill.
 2. Cut the halloumi into 2.5–3 cm cubes. Slice the zucchini into thin, long ribbons with a vegetable peeler. Wash the cherry tomatoes.
-3. Make the glaze: in a small bowl, mix the honey, olive oil, chilli flakes, the lime juice and grated zest, a pinch of salt and freshly ground black pepper.
+3. Make the glaze: in a small bowl, mix the honey, olive oil, chilli flakes, the lime juice and grated zest and a pinch of freshly ground black pepper.
 4. Thread the halloumi cubes, folded zucchini ribbons and cherry tomatoes alternately onto the skewers.
 5. Heat a grill pan or outdoor grill to medium-high. Brush the skewers generously with the honey-chilli glaze.
 6. Grill the skewers for 2–3 minutes on each side until the cheese is golden and crisp and the vegetables are lightly charred. Brush with the rest of the glaze once more while grilling.

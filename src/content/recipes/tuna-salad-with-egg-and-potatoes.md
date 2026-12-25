@@ -93,15 +93,6 @@ ingredients:
     fdcId: 82011013
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 33.6
     fiber_g: 4.7
     sugar_g: 12.6
-    sodium_mg: 526
+    sodium_mg: 450
     availableCarb_g: 28.9
   glycemic:
     gi: 54
@@ -145,13 +136,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
+    nrf: 42.3
     nr: 57.2
-    lim: 15.8
+    lim: 14.9
     penalties:
       satFat: 4.1
       freeSugar: 5
-      sodium: 6.7
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "waxy potatoes"
@@ -228,9 +219,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins in lightly salted water until tender (about 30 minutes, depending on size). Once cool, peel them and halve or quarter them depending on size.
+1. Boil the potatoes in their skins in water until tender (about 30 minutes, depending on size). Once cool, peel them and halve or quarter them depending on size.
 2. Hard-boil the eggs (about 8 minutes from boiling), then cool them in cold water and peel.
-3. Blanch the green beans briefly in salted water, then put them straight into iced or cold water to keep their bright colour. Cut the cucumber into pieces as you like and drain the tuna.
-4. For the dressing, mix the mustard, olive oil and honey thoroughly in a small bowl, then season with salt and pepper.
+3. Blanch the green beans briefly in water, then put them straight into iced or cold water to keep their bright colour. Cut the cucumber into pieces as you like and drain the tuna.
+4. For the dressing, mix the mustard, olive oil and honey thoroughly in a small bowl, then season with pepper.
 5. Arrange the salad leaves in a large bowl or on plates, then add the potatoes, green beans, cucumber, tuna and the halved eggs. Drizzle with the dressing and serve fresh.
 6. Swap the green beans for fine French beans for an even more elegant look.

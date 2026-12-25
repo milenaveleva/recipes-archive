@@ -165,26 +165,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch flaky sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: flaky sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 507
@@ -195,7 +175,7 @@ nutrition:
     carbs_g: 46.8
     fiber_g: 6.2
     sugar_g: 5.1
-    sodium_mg: 253
+    sodium_mg: 177
     availableCarb_g: 40.7
   glycemic:
     gi: 68
@@ -219,13 +199,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
+    nrf: 31.9
     nr: 42.7
-    lim: 11.4
+    lim: 10.8
     penalties:
       satFat: 9.3
       freeSugar: 0
-      sodium: 2.2
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -313,9 +293,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Start with the egg yolks. Separate the yolks from the whites and place them in a small dish into which you have poured some soy sauce and 1 tablespoon of water. Lay the yolks in gently, then pour over enough soy sauce to almost cover them. Leave to cure in the fridge for at least 2 hours.
-2. Wash the potatoes, leaving the skins on. Holding each potato between two wooden spoons, cut deep slits a few millimetres apart (Hasselback style); this helps them cook evenly and faster. Heat the olive oil in an ovenproof frying pan, turn the potatoes in it so they are coated all over, then season with salt. Roast in an oven preheated to 200 °C for about 50 minutes.
+2. Wash the potatoes, leaving the skins on. Holding each potato between two wooden spoons, cut deep slits a few millimetres apart (Hasselback style); this helps them cook evenly and faster. Heat the olive oil in an ovenproof frying pan, turn the potatoes in it so they are coated all over. Roast in an oven preheated to 200 °C for about 50 minutes.
 3. Cut the tops off the garlic heads so the cloves are exposed. Wrap them individually in foil and roast them next to the potatoes.
 4. When the potatoes and garlic are done, take them out. Put the potatoes in a heatproof dish or on a grill tray. Add the hay and go outside (or onto a balcony). Light the hay with a kitchen torch or long matches. Let it burn completely to a fine ash. Roll the potatoes in the ash, then put them back in the switched-off oven to keep warm.
-5. Squeeze the roasted garlic out of its skins into a bowl. Add the cream and a little salt and blend smooth with a stick blender. Transfer to a saucepan, stir in the quark and warm gently over a low heat. Do not boil; it should just be pleasantly warm. Season with salt, white pepper and a few drops of truffle oil.
-6. Clean and slice the mushrooms and fry them in a little olive oil until golden. At the end, season with salt and sprinkle with caraway.
-7. To serve, spoon the sauce onto the plates first, set the ash-coated potatoes on top and sprinkle with flaky salt. Scatter over the fried mushrooms, cut the cured egg yolks into quarters and place them in the sauce. Sprinkle with finely chopped chives. Finish with a few more drops of truffle oil and some white pepper.
+5. Squeeze the roasted garlic out of its skins into a bowl. Add the cream and blend smooth with a stick blender. Transfer to a saucepan, stir in the quark and warm gently over a low heat. Do not boil; it should just be pleasantly warm. Season with white pepper and a few drops of truffle oil.
+6. Clean and slice the mushrooms and fry them in a little olive oil until golden. At the end, sprinkle with caraway.
+7. To serve, spoon the sauce onto the plates first, set the ash-coated potatoes on top. Scatter over the fried mushrooms, cut the cured egg yolks into quarters and place them in the sauce. Sprinkle with finely chopped chives. Finish with a few more drops of truffle oil and some white pepper.

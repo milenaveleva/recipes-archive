@@ -100,13 +100,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -124,7 +117,7 @@ nutrition:
     carbs_g: 37.9
     fiber_g: 2.7
     sugar_g: 1.5
-    sodium_mg: 1304
+    sodium_mg: 1113
     availableCarb_g: 35.2
   glycemic:
     gi: 43
@@ -148,13 +141,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.6
+    nrf: 25.7
     nr: 37
-    lim: 12.4
+    lim: 11.3
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 7.3
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -242,10 +235,10 @@ createdAt: "2026-11-14"
 
 1. Wash the mussels thoroughly and discard any that are open.
 2. Measure out the olive oil and finely chop the herbs and garlic.
-3. Mix the herbs and about three quarters of the olive oil together, and season lightly with salt and pepper.
+3. Mix the herbs and about three quarters of the olive oil together, and season lightly with pepper.
 4. Sauté the finely chopped onion and garlic in a little olive oil, then pour in the vegetable broth with a squeeze of lemon and boil for two to three minutes.
 5. Add the mussels and cook covered over high heat for 3 minutes until they all open. Discard any that remain closed after cooking.
 6. Toast the baguettes and brush or drizzle with the herb olive oil.
-7. Season the steamed mussels with salt, pepper and lemon juice if needed, and add a generous drizzle of herb olive oil.
+7. Season the steamed mussels with pepper and lemon juice if needed, and add a generous drizzle of herb olive oil.
 8. Serve hot and fresh, with the baguette.
 9. As a starter, 250 g of mussels per person is enough; as a main course, count on at least 500-600 g per person.

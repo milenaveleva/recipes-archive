@@ -58,13 +58,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -82,7 +75,7 @@ nutrition:
     carbs_g: 78.1
     fiber_g: 16
     sugar_g: 21.5
-    sodium_mg: 768
+    sodium_mg: 673
     availableCarb_g: 61.5
   glycemic:
     gi: 29
@@ -106,13 +99,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.4
+    nrf: 49.9
     nr: 57.5
-    lim: 8.1
+    lim: 7.5
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -189,7 +182,7 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat the oven to 200 °C and line a large rimmed baking tray with baking paper.
-3. Halve the squash lengthways and scrape out the seeds; if you have one big squash, cut each half again to make four pieces. Rub the cut faces with 2 tablespoons of the oil, season with salt and pepper and lay them cut side down on the tray.
+3. Halve the squash lengthways and scrape out the seeds; if you have one big squash, cut each half again to make four pieces. Rub the cut faces with 2 tablespoons of the oil, season with pepper and lay them cut side down on the tray.
 4. Put the pepper strips and chickpeas on the tray around the squash, drizzle with the remaining oil, season and toss.
 5. Roast for 40–60 minutes, depending on size, until the squash skin gives a little when pressed.
 6. Spoon the peppers and chickpeas into the squash halves and serve with the pesto.

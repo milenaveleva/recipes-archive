@@ -66,17 +66,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp salt, for the pasta water
-    quantity: 2
-    unit: tsp
-    item: salt
-    note: for the pasta water
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.2
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -96,7 +85,7 @@ nutrition:
     carbs_g: 60.5
     fiber_g: 7.9
     sugar_g: 2.3
-    sodium_mg: 566
+    sodium_mg: 337
     availableCarb_g: 52.6
   glycemic:
     gi: 50
@@ -107,26 +96,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 2
-    band: poor
-    nrf: 19.4
-    nr: 30
-    lim: 10.5
+    score: 3
+    band: low
+    nrf: 21.4
+    nr: 29.9
+    lim: 8.6
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 4.9
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -205,10 +194,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil and add the salt. When it is boiling hard, add the spaghetti and cook it al dente, 1 minute less than the packet says.
+1. Bring a large pot of water to the boil. When it is boiling hard, add the spaghetti and cook it al dente, 1 minute less than the packet says.
 2. Meanwhile, peel the garlic and chop it very finely or crush it. Finely chop the chilli and the parsley as well.
 3. In a large deep pan or bowl, mix the olive oil with the garlic, chilli and three quarters of the parsley. Leave it for a few minutes so the oil takes on the fresh flavours.
 4. Before draining the pasta, scoop out a small cup (about 100 ml) of the cooking water. Drain the spaghetti and toss it, while still hot, with the fragrant garlic oil and a little pasta water to form a creamy emulsion.
 5. Sprinkle with the freshly grated aged pecorino and freshly ground black pepper. Toss well, garnish with the reserved parsley and serve straight away, piping hot.
 6. In the traditional Sicilian recipe the garlic is not fried: the heat of the pasta mellows it in the oil, so its aroma stays fresh and clean.
-7. The salty pasta water is essential for a silky sauce, so don't pour it all away when draining.
+7. The starchy pasta water is essential for a silky sauce, so don't pour it all away when draining.

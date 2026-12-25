@@ -126,16 +126,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch freshly ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 76.7
     fiber_g: 11.7
     sugar_g: 10.6
-    sodium_mg: 894
+    sodium_mg: 322
     availableCarb_g: 65.2
   glycemic:
     gi: 57
@@ -167,26 +157,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 42.3
-    lim: 10.5
+    score: 5
+    band: moderate
+    nrf: 35.9
+    nr: 42.2
+    lim: 6.3
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 6.5
+      sodium: 2.3
     coverage: 0.96
     energySources:
       - name: "bulgur"
@@ -203,9 +193,9 @@ nutrition:
     niacin: 40
     vitK: 37
     iron: 36
-    magnesium: 35
     phosphorus: 35
     zinc: 35
+    magnesium: 34
     vitC: 32
     potassium: 25
     thiamin: 23
@@ -269,11 +259,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Wash and halve the cherry tomatoes. Place them on a tray lined with baking paper and toss with 1 tbsp olive oil, the crushed garlic and a pinch of salt and pepper. Roast for 15–20 minutes until caramelised and slightly collapsed.
-2. Rinse the bulgur well, then pour over twice its volume of lightly salted boiling water. Cover and leave for 15 minutes until it has absorbed the water and is tender. Fluff with a fork and let it cool to room temperature.
+1. Preheat the oven to 200 °C. Wash and halve the cherry tomatoes. Place them on a tray lined with baking paper and toss with 1 tbsp olive oil, the crushed garlic and a pinch of pepper. Roast for 15–20 minutes until caramelised and slightly collapsed.
+2. Rinse the bulgur well, then pour over twice its volume of boiling water. Cover and leave for 15 minutes until it has absorbed the water and is tender. Fluff with a fork and let it cool to room temperature.
 3. Toast the pine nuts in a dry pan over low heat for 2–3 minutes, shaking constantly, until golden, then set aside to cool.
 4. Slice the red onion into thin half-moons, cut the sun-dried tomatoes into strips and slice the olives.
-5. In a small bowl, whisk the remaining 3 tbsp olive oil with the white wine vinegar and season with salt and freshly ground black pepper.
+5. In a small bowl, whisk the remaining 3 tbsp olive oil with the white wine vinegar and season with freshly ground black pepper.
 6. In a large salad bowl, combine the cooled bulgur, the roasted tomatoes with their juices, the red onion, sun-dried tomatoes, olives and rocket. Pour over the dressing and toss well.
 7. Before serving, sprinkle with the toasted pine nuts, parmesan shavings and fresh basil leaves. Excellent warm or chilled as a complete summer main.
 8. The salad tastes even better the next day once the flavours have mingled in the fridge, so it is ideal for picnics or a packed lunch.

@@ -79,16 +79,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 16.2
     fiber_g: 6.4
     sugar_g: 8.7
-    sodium_mg: 914
+    sodium_mg: 342
     availableCarb_g: 9.7
   glycemic:
     gi: 12
@@ -139,26 +129,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.5
-    nr: 57
-    lim: 24.5
+    nrf: 41.4
+    nr: 56.9
+    lim: 15.6
     penalties:
       satFat: 10.3
       freeSugar: 0
-      sodium: 14.2
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -174,7 +164,7 @@ nutrition:
     vitK: 65
     vitB12: 65
     niacin: 42
-    copper: 30
+    copper: 29
     manganese: 26
     vitB6: 25
     riboflavin: 20
@@ -239,11 +229,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C (180 °C fan) and line a baking tray with baking paper. Wash the aubergines, trim the stalks and halve them lengthways. Carefully score the cut faces in a criss-cross pattern without piercing the skin. Season lightly with salt, brush with half of the olive oil, then lay them cut side up on the tray and roast for 20–25 minutes until the flesh is completely soft.
+1. Preheat the oven to 200 °C (180 °C fan) and line a baking tray with baking paper. Wash the aubergines, trim the stalks and halve them lengthways. Carefully score the cut faces in a criss-cross pattern without piercing the skin. Brush with half of the olive oil, then lay them cut side up on the tray and roast for 20–25 minutes until the flesh is completely soft.
 2. While the aubergines roast, prepare the rest of the filling: chop the onion finely and crush the garlic. Drain the tuna.
 3. Heat the remaining olive oil in a deep frying pan over medium heat. Add the chopped onion and cook for 3–4 minutes until translucent, then add the crushed garlic and fry for half a minute until fragrant.
 4. Take the roasted aubergines out of the oven. With a spoon, carefully scoop the hot flesh into a bowl, leaving a rim of about half a centimetre so the skins stand as sturdy boats. Chop the scooped flesh roughly and add it to the onion base in the pan.
-5. Add the drained tuna and the chopped tomatoes. Season with the dried oregano, salt and freshly ground black pepper. Cook over medium heat for 5 minutes into a thick, juicy ragù, then spoon the hot filling evenly back into the aubergine boats.
+5. Add the drained tuna and the chopped tomatoes. Season with the dried oregano and freshly ground black pepper. Cook over medium heat for 5 minutes into a thick, juicy ragù, then spoon the hot filling evenly back into the aubergine boats.
 6. Tear or slice the mozzarella into small pieces and spread it over the stuffed aubergines.
 7. Return the tray to the 200 °C oven and bake for 12–15 more minutes, until the mozzarella has melted and browned on top. Sprinkle with freshly chopped parsley and serve warm with whole-grain bread or a fresh salad.
 8. In Spain this classic is often made with white tuna (bonito del norte), which makes the aubergine especially juicy and full-flavoured.

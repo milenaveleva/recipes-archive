@@ -186,16 +186,6 @@ ingredients:
     fdcId: 168563
     matchConfidence: high
     cooking: raw
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 2 pinches black pepper
     group: Pantry staples
     quantity: 2
@@ -216,7 +206,7 @@ nutrition:
     carbs_g: 63.8
     fiber_g: 7.7
     sugar_g: 28.2
-    sodium_mg: 2868
+    sodium_mg: 2715
     availableCarb_g: 56.1
   glycemic:
     gi: 44
@@ -240,13 +230,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.4
+    nrf: 8
     nr: 40.6
-    lim: 33.1
+    lim: 32.6
     penalties:
       satFat: 20.9
       freeSugar: 2.1
-      sodium: 10.2
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -331,8 +321,8 @@ createdAt: "2026-12-22"
 
 1. Peel the onions, halve them and slice into thin strips.
 2. Heat the olive oil in a deep frying pan and cook the onions until translucent. Add 15 g of the honey and let it caramelise slightly. Pour in the vegetable broth and let it bubble for a minute.
-3. Add the remaining seasonings (salt, pepper, thyme, chilli) and simmer over a low heat until the liquid has reduced by half. Finally stir in the rest of the honey and season with salt to taste.
-4. For the dip, mix the yogurt, cream cheese, chopped parsley and crushed garlic. Season with salt and pepper and chill until serving.
+3. Add the remaining seasonings (pepper, thyme, chilli) and simmer over a low heat until the liquid has reduced by half. Finally stir in the rest of the honey.
+4. For the dip, mix the yogurt, cream cheese, chopped parsley and crushed garlic. Season with pepper and chill until serving.
 5. Brush the halloumi with olive oil, sprinkle with the herbs and grill on both sides until golden brown.
 6. Halve the buns, brush with a little olive oil and toast them on the grill.
 7. Spread the bottom of each bun with dip, add a lettuce leaf, the grilled halloumi, then the tomato slices and pickles. Pile the onion chutney on top, spread the top half of the bun with dip as well and close the burger.

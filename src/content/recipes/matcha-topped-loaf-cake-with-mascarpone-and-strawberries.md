@@ -132,15 +132,6 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 417
@@ -151,7 +142,7 @@ nutrition:
     carbs_g: 33.7
     fiber_g: 3.2
     sugar_g: 13.4
-    sodium_mg: 98
+    sodium_mg: 83
     availableCarb_g: 30.5
   glycemic:
     gi: 64
@@ -163,7 +154,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -174,13 +165,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.1
+    nrf: 6.3
     nr: 23.9
-    lim: 17.7
+    lim: 17.6
     penalties:
       satFat: 11.2
       freeSugar: 5.6
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -252,6 +243,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 170 °C. Line the base of a loaf tin with baking paper and lightly oil the sides. Beat the olive oil with the honey and the rapeseed oil until smooth, then add the eggs one at a time.
-2. In another bowl, mix the flour, baking powder, most of the ground vanilla (about 0.5 tsp) and the salt. Add the dry ingredients to the wet mixture alternately with the oat milk, and whisk by hand into a smooth, fairly thick batter.
+2. In another bowl, mix the flour, baking powder, most of the ground vanilla (about 0.5 tsp). Add the dry ingredients to the wet mixture alternately with the oat milk, and whisk by hand into a smooth, fairly thick batter.
 3. Pour the batter into the prepared tin, put it in the preheated oven and bake for about 50 minutes. Let the cake cool a little in the tin, then turn it out and leave it on a rack to cool completely.
 4. Once the cake has cooled completely, make the cream. Mix the mascarpone with the honey, the matcha powder and the remaining ground vanilla (about 0.3 tsp) until smooth and thick. Spread the cream over the top of the cooled cake and decorate with sliced strawberries. Enjoy!

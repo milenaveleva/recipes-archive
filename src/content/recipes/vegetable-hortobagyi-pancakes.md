@@ -115,15 +115,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -161,7 +152,7 @@ nutrition:
     carbs_g: 60.7
     fiber_g: 10.9
     sugar_g: 11.5
-    sodium_mg: 729
+    sodium_mg: 157
     availableCarb_g: 49.8
   glycemic:
     gi: 59
@@ -172,26 +163,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64.1
+    nrf: 69.6
     nr: 74
-    lim: 9.9
+    lim: 4.3
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 7.1
+      sodium: 1.5
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
@@ -276,11 +267,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a deep bowl, whisk most of the flour (180 g), the eggs, the oat milk, a pinch of salt, 1 tablespoon of sunflower oil and about 100 ml water into a smooth, lump-free batter. Let it rest for 10 minutes.
+1. In a deep bowl, whisk most of the flour (180 g), the eggs, the oat milk, 1 tablespoon of sunflower oil and about 100 ml water into a smooth, lump-free batter. Let it rest for 10 minutes.
 2. Lightly oil a frying pan, heat it and fry 8 thin, golden pancakes. Keep them covered.
 3. Fry the finely chopped onion and the diced wax pepper in 2 tablespoons of hot oil until translucent. Add the crushed garlic and the chopped tomato and cook together for 2 minutes.
 4. Take the pan off the heat, sprinkle in the paprika and caraway, stir, then pour in about 150 ml water.
-5. Add the finely chopped mixed vegetables, season with salt and pepper and simmer for 5 minutes so the flavours come together.
+5. Add the finely chopped mixed vegetables, season with pepper and simmer for 5 minutes so the flavours come together.
 6. Lift the vegetables out of the ragout with a slotted spoon into a bowl and mix in 50 g of the sour cream and the finely chopped parsley.
 7. Return the pan with the spiced sauce to the heat. Whisk the remaining 200 g sour cream smooth with the remaining 20 g flour and a little hot sauce, then pour it into the pan and simmer gently until silky and thick.
 8. Divide the vegetable filling between the pancakes, fold in the sides and roll them up.

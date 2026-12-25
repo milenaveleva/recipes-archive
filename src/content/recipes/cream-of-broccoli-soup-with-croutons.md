@@ -81,16 +81,6 @@ ingredients:
     fdcId: 172688
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 177
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 19
     fiber_g: 4.7
     sugar_g: 4.9
-    sodium_mg: 644
+    sodium_mg: 606
     availableCarb_g: 13.8
   glycemic:
     gi: 37
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 88.9
+    nrf: 89.8
     nr: 110.3
-    lim: 21.4
+    lim: 20.5
     penalties:
       satFat: 4.6
       freeSugar: 1
-      sodium: 15.8
+      sodium: 14.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -145,7 +135,7 @@ nutrition:
   micronutrients:
     vitC: 102
     vitK: 101
-    manganese: 28
+    manganese: 27
     riboflavin: 20
     vitB6: 19
     selenium: 19
@@ -209,5 +199,5 @@ createdAt: "2026-12-22"
 
 1. Peel the onion and chop it finely. Heat 2 tablespoons of olive oil in a pan, add the onion and cook over medium heat for about 5 minutes. Meanwhile, crush the garlic, add it to the onion and fry for another minute.
 2. Pour in the vegetable broth, add the broccoli florets and cook over medium heat for 10–15 minutes, until the broccoli is tender.
-3. Season the cooked soup with salt and pepper, then take it off the heat. Crack in the egg and blend immediately with a stick blender until creamy.
+3. Season the cooked soup with pepper, then take it off the heat. Crack in the egg and blend immediately with a stick blender until creamy.
 4. For the croutons, cut 2 slices of bread into cubes and toast them in a dry frying pan over medium heat until golden brown (about 8–10 minutes). Serve the soup with the crunchy croutons.

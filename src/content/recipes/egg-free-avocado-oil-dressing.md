@@ -50,15 +50,6 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 123
@@ -69,7 +60,7 @@ nutrition:
     carbs_g: 0.2
     fiber_g: 0.1
     sugar_g: 0.1
-    sodium_mg: 169
+    sodium_mg: 26
     availableCarb_g: 0.1
   glycemic:
     gi: 12
@@ -80,26 +71,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 24
+    grade: D
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.3
+    nrf: 28.3
     nr: 35.8
-    lim: 12.5
+    lim: 7.5
     penalties:
       satFat: 6.5
       freeSugar: 0.1
-      sodium: 6
-    coverage: 0.82
+      sodium: 0.9
+    coverage: 0.81
     energySources:
       - name: "avocado oil"
         pct: 98
@@ -148,7 +139,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Add the avocado oil, aquafaba, lemon juice, mustard and salt to a wide-mouthed jar.
+1. Add the avocado oil, aquafaba, lemon juice and mustard to a wide-mouthed jar.
 2. Blend with a stick blender on high, lifting it up and down through the mixture to work in air, for 1–2 minutes until it thickens into a spoonable cream.
 3. Transfer to a small jar with a lid and keep it in the fridge for up to 2 weeks.
 4. Use a neutral oil such as avocado or high-oleic sunflower oil; extra virgin olive oil turns bitter when whipped this hard.

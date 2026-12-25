@@ -84,16 +84,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 325
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 46.5
     fiber_g: 6
     sugar_g: 2.5
-    sodium_mg: 97
+    sodium_mg: 21
     availableCarb_g: 40.5
   glycemic:
     gi: 77
@@ -128,13 +118,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.1
+    nrf: 57.1
     nr: 59.8
-    lim: 3.7
+    lim: 2.7
     penalties:
       satFat: 2.3
       freeSugar: 0.2
-      sodium: 1.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -208,7 +198,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 220°C and line a baking tray with baking paper. Peel the potatoes, cut them into small cubes (about 2 cm), spread them out on the tray, salt them, drizzle with 1 tablespoon of oil and toss well. Roast the potatoes at 210–220°C for 30–35 minutes, until golden and crisp. Turn the cubes halfway through so they brown evenly.
+1. Preheat the oven to 220°C and line a baking tray with baking paper. Peel the potatoes, cut them into small cubes (about 2 cm), spread them out on the tray, drizzle with 1 tablespoon of oil and toss well. Roast the potatoes at 210–220°C for 30–35 minutes, until golden and crisp. Turn the cubes halfway through so they brown evenly.
 2. While the potatoes roast, finely chop the parsley and the coriander, then put them in a large bowl. Peel and crush the garlic. Heat 1 tablespoon of oil in a small frying pan over a medium heat. Add the chilli flakes, the crushed garlic and half of the chopped herbs. Fry for 60–90 seconds until fragrant, then pour the mixture into the bowl with the rest of the fresh herbs.
 3. As soon as the potatoes are roasted, take them out of the oven and add them, still hot, to the spiced mixture in the bowl. Finally, squeeze over the lemon juice and toss everything thoroughly.
 4. Divide into two portions and serve warm. Enjoy!

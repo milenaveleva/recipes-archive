@@ -43,14 +43,6 @@ ingredients:
     fdcId: 9000149
     matchConfidence: medium
     cooking: fried
-  - raw: sea salt, to taste
-    group: Potato dough
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     group: Potato dough
     item: black pepper
@@ -141,14 +133,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: fried
-  - raw: sea salt, to taste
-    group: Curry filling
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     group: Curry filling
     item: black pepper
@@ -178,7 +162,7 @@ nutrition:
     carbs_g: 48.6
     fiber_g: 6.4
     sugar_g: 3
-    sodium_mg: 207
+    sodium_mg: 16
     availableCarb_g: 41.8
   glycemic:
     gi: 73
@@ -190,25 +174,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 7
     band: high
-    nrf: 61.9
+    nrf: 65.8
     nr: 66.4
-    lim: 4.5
+    lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 4.2
+      sodium: 0.3
     coverage: 0.98
     energySources:
       - name: "potatoes"
@@ -286,8 +270,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the whole potatoes in a covered steamer basket for 45–60 minutes until very soft. Let them cool for 10–15 minutes.
-2. Mash the potatoes in a wide bowl, then work in the salt, pepper, potato starch and tapioca flour. Add a few drops of warm water if the dough is dry, or a little more tapioca if it is wet; it should be pliable and not sticky.
-3. Steam the cauliflower until tender, then mix it with the peas, cumin, coriander, turmeric, curry powder, fresh cilantro, salt, pepper and lemon juice.
+2. Mash the potatoes in a wide bowl, then work in the pepper, potato starch and tapioca flour. Add a few drops of warm water if the dough is dry, or a little more tapioca if it is wet; it should be pliable and not sticky.
+3. Steam the cauliflower until tender, then mix it with the peas, cumin, coriander, turmeric, curry powder, fresh cilantro, pepper and lemon juice.
 4. Roll a portion of dough into a ball, press a hollow into the middle, spoon in about a tablespoon of filling and close the dough around it, smoothing any cracks. Repeat with the rest.
 5. Cook the pockets in a non-stick pan over medium-low heat for 5–10 minutes per side until browned and crisp.
 6. For extra crunch, finish them in a 180°C (350°F) oven for 20 minutes.

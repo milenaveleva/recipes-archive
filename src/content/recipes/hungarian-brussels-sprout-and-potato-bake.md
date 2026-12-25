@@ -99,16 +99,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 41.2
     fiber_g: 10.7
     sugar_g: 7.6
-    sodium_mg: 911
+    sodium_mg: 339
     availableCarb_g: 30.4
   glycemic:
     gi: 54
@@ -150,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 64
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 68.6
-    nr: 87.7
-    lim: 19.1
+    nrf: 74
+    nr: 87.6
+    lim: 13.7
     penalties:
       satFat: 10.4
       freeSugar: 0
-      sodium: 8.7
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -184,7 +174,7 @@ nutrition:
     vitK: 243
     vitC: 172
     vitB6: 42
-    manganese: 41
+    manganese: 40
     vitE: 39
     copper: 39
     phosphorus: 33
@@ -255,9 +245,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C. Peel the potatoes and slice them thinly, about 5 mm. Remove the outer leaves of the sprouts, trim the stems and halve them.
-2. Boil the potato slices in salted water for 8–10 minutes until slightly softened but still holding their shape, then drain. Blanch the sprouts in the same water for 4–5 minutes so they keep their bright green colour, then drain well.
+2. Boil the potato slices in water for 8–10 minutes until slightly softened but still holding their shape, then drain. Blanch the sprouts in the same water for 4–5 minutes so they keep their bright green colour, then drain well.
 3. Finely chop the onion and soften it in 2 tbsp sunflower oil in a pan until translucent. Take off the heat and stir in the sweet paprika.
-4. In a bowl mix the plant-based sour cream with the crushed garlic, the paprika onion, salt, black pepper and ground caraway.
+4. In a bowl mix the plant-based sour cream with the crushed garlic, the paprika onion, black pepper and ground caraway.
 5. Oil a medium baking dish with the remaining 1 tbsp sunflower oil. Lay half of the potato slices on the bottom and spread the sprouts over them. Pour over half of the sauce, cover with the remaining potatoes and pour over the rest of the sauce. Sprinkle the top generously with the grated cheese.
 6. Bake at 190 °C for 25–30 minutes, until the cheese is golden and crisp and the sauce bubbles between the layers.
 7. Let it rest for 5–10 minutes so it slices neatly. Sprinkle with finely chopped parsley and serve warm as a main course.

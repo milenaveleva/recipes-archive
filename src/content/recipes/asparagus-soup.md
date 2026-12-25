@@ -50,13 +50,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 4
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 196
@@ -67,7 +60,7 @@ nutrition:
     carbs_g: 8.4
     fiber_g: 4.5
     sugar_g: 3.9
-    sodium_mg: 392
+    sodium_mg: 11
     availableCarb_g: 3.8
   glycemic:
     gi: 10
@@ -79,24 +72,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 50.6
-    nr: 65
-    lim: 14.4
+    nrf: 59
+    nr: 64.9
+    lim: 6
     penalties:
       satFat: 5.7
       freeSugar: 0
-      sodium: 8.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -161,11 +154,11 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. In a tall pot, bring 1.5 litres of water to a boil with salt to taste.
+1. In a tall pot, bring 1.5 litres of water to a boil.
 2. Add both the white and green asparagus to the boiling water and cook for 5–10 minutes. Remove the green asparagus earlier, as it cooks faster. To keep the green asparagus from turning brown, immediately plunge it into a bowl of ice water after cooking. Once cooled, slice it into 4 cm pieces. Keep the cooking water.
 3. Cut off the white asparagus "tips" and set them aside, then slice the rest into smaller pieces.
 4. Measure out 1 litre of the cooking water and blend it thoroughly with the asparagus pieces. Strain through a fine sieve.
-5. Bring to a boil with the cream, then remove from the heat, add 45 g olive oil and season with salt to taste.
+5. Bring to a boil with the cream, then remove from the heat, add 45 g olive oil.
 6. Warm the remaining olive oil and the white asparagus tips thoroughly in a preheated pan together with the green asparagus. Return the warm asparagus to the soup and pour in the oil left in the pan. Serve.
 7. Put cooked green asparagus into ice water right away to prevent browning and keep it crisp.
 8. You can add toasted bread cubes to the finished soup; if you have stale rolls, you can cut those into small cubes instead.

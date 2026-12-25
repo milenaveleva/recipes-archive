@@ -93,16 +93,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Soup base
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Soup base
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 54.7
     fiber_g: 6.5
     sugar_g: 10.2
-    sodium_mg: 1789
+    sodium_mg: 1217
     availableCarb_g: 48.3
   glycemic:
     gi: 49
@@ -152,7 +142,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -164,13 +154,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.7
+    nrf: 15
     nr: 35.6
-    lim: 25.9
+    lim: 20.6
     penalties:
       satFat: 9
       freeSugar: 0.4
-      sodium: 16.6
+      sodium: 11.3
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -250,7 +240,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the onions, halve them and slice into thin half-moons. Finely chop the garlic.
-2. Heat the olive oil in a heavy-based pan over medium heat. Add the sliced onions, sprinkle with the salt and cook over low to medium heat, stirring often, for 25–30 minutes until deep golden brown and sweet.
+2. Heat the olive oil in a heavy-based pan over medium heat. Add the sliced onions and cook over low to medium heat, stirring often, for 25–30 minutes until deep golden brown and sweet.
 3. Add the crushed garlic and the thyme and fry for another minute. Sprinkle over the flour and cook, stirring, for 1–2 minutes so it will thicken the base a little.
 4. Pour 300 ml of the stock and the lemon juice over the caramelised onions, scraping up the tasty browned bits from the bottom of the pan, and simmer for 3–4 minutes.
 5. Add the rest of the hot vegetable stock and season with pepper, then cover and simmer slowly over low heat for another 15 minutes so the flavours come together.

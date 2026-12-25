@@ -145,16 +145,6 @@ ingredients:
     fdcId: 171304
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 417
@@ -165,7 +155,7 @@ nutrition:
     carbs_g: 55.6
     fiber_g: 6.1
     sugar_g: 16.9
-    sodium_mg: 331
+    sodium_mg: 292
     availableCarb_g: 49.5
   glycemic:
     gi: 63
@@ -188,13 +178,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.7
+    nrf: 20.1
     nr: 33.3
-    lim: 13.6
+    lim: 13.2
     penalties:
       satFat: 6.2
       freeSugar: 3.9
-      sodium: 3.4
+      sodium: 3
     coverage: 0.9
     energySources:
       - name: "whole-wheat flour"
@@ -271,7 +261,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Sift the flour into a bowl. Add the salt, vanilla, baking powder and baking soda and mix well.
+1. Sift the flour into a bowl. Add the vanilla, baking powder and baking soda and mix well.
 2. In another bowl combine the yogurt, kefir, oat milk, olive oil, honey and eggs. Whisk together by hand, then pour into the dry ingredients.
 3. Whisk the batter until smooth. Finally fold in the grated lemon zest and the fresh blueberries.
 4. Cook the pancakes in a non-stick frying pan without any fat until golden brown on both sides.

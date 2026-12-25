@@ -72,16 +72,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
-  - raw: 1¾ tsp salt
-    group: Fritters
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10.5
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Fritters
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 37.7
     fiber_g: 5.2
     sugar_g: 5.5
-    sodium_mg: 1072
+    sodium_mg: 70
     availableCarb_g: 32.5
   glycemic:
     gi: 67
@@ -142,26 +132,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 8
     band: high
-    nrf: 67.3
-    nr: 86.5
-    lim: 19.1
+    nrf: 82.2
+    nr: 86.4
+    lim: 4.2
     penalties:
       satFat: 3.1
       freeSugar: 0
-      sodium: 16
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -175,15 +165,15 @@ nutrition:
   micronutrients:
     vitA: 67
     vitK: 62
-    manganese: 52
     copper: 51
+    manganese: 51
     vitC: 39
     vitE: 33
     vitB6: 25
     riboflavin: 24
     selenium: 24
     iron: 23
-    potassium: 23
+    potassium: 22
     pantothenicAcid: 21
     phosphorus: 21
     magnesium: 18
@@ -241,11 +231,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the pumpkin and potatoes. Grate both on the coarse side of a grater into a bowl, sprinkle with 1 teaspoon of the salt, mix and leave for 10 minutes to release their liquid.
+1. Peel the pumpkin and potatoes. Grate both on the coarse side of a grater into a bowl, mix and leave for 10 minutes to release their liquid.
 2. Squeeze the grated vegetables thoroughly in a clean tea towel or by hand so as little moisture as possible remains. This is what makes the tócsni really crisp.
 3. Peel the garlic. Crush 3 cloves for the fritter mixture and set 1 clove aside for the garlic sour cream. Finely chop the parsley.
-4. In a large bowl, mix the squeezed pumpkin and potato with the 3 crushed garlic cloves, the eggs, flour, crumbled marjoram, freshly ground black pepper and another pinch of salt. Work it into a mixture that holds its shape.
-5. For the garlic sour cream, mix the plant-based sour cream with the reserved crushed garlic clove, a pinch of salt, a little pepper and half of the chopped parsley. Chill until serving.
+4. In a large bowl, mix the squeezed pumpkin and potato with the 3 crushed garlic cloves, the eggs, flour, crumbled marjoram and freshly ground black pepper. Work it into a mixture that holds its shape.
+5. For the garlic sour cream, mix the plant-based sour cream with the reserved crushed garlic clove, a pinch of a little pepper and half of the chopped parsley. Chill until serving.
 6. Heat a finger-deep layer of sunflower oil in a heavy frying pan until medium-hot.
 7. Drop spoonfuls of the pumpkin mixture into the hot oil, flatten them into 1–1.5 cm thick fritters and fry for 3–4 minutes on each side until golden brown and crisp.
 8. Lift the fritters onto kitchen paper to drain off excess fat. Serve hot straight away, drizzled with the cold garlic sour cream and garnished with the remaining parsley.

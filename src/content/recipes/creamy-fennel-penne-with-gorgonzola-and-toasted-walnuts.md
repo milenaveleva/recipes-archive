@@ -71,16 +71,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 68.1
     fiber_g: 11.4
     sugar_g: 5.6
-    sodium_mg: 1045
+    sodium_mg: 472
     availableCarb_g: 56.7
   glycemic:
     gi: 47
@@ -123,25 +113,25 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
-    nrf: 19.1
+    score: 3
+    band: low
+    nrf: 22.8
     nr: 33.9
-    lim: 14.7
+    lim: 11
     penalties:
       satFat: 7.9
       freeSugar: 0
-      sodium: 6.8
+      sodium: 3.1
     coverage: 0.9
     energySources:
       - name: "whole-wheat penne"
@@ -226,10 +216,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put a large pot of generously salted water on to boil for the pasta. Wash the fennel bulbs, set the green fronds aside for garnish, halve the bulbs, remove the hard core, then slice into thin strips. Finely chop the garlic cloves and roughly chop the walnuts.
+1. Put a large pot of water on to boil for the pasta. Wash the fennel bulbs, set the green fronds aside for garnish, halve the bulbs, remove the hard core, then slice into thin strips. Finely chop the garlic cloves and roughly chop the walnuts.
 2. Toast the chopped walnuts in a dry frying pan over medium heat for 2–3 minutes until golden and fragrant, then tip into a small bowl to cool.
 3. Add the penne to the boiling water and cook until al dente, 1 minute less than the packet time. Before draining, scoop out a mug (about 150 ml) of the starchy cooking water.
-4. Heat the olive oil in a large frying pan. Add the thinly sliced fennel and the crushed garlic. Season with salt and pepper and cook over medium heat for about 6–8 minutes, until the fennel softens and its edges caramelise lightly.
+4. Heat the olive oil in a large frying pan. Add the thinly sliced fennel and the crushed garlic. Season with pepper and cook over medium heat for about 6–8 minutes, until the fennel softens and its edges caramelise lightly.
 5. Turn the heat down low, crumble the gorgonzola into the pan and pour in about 100 ml hot pasta water. Stir constantly until the cheese melts into a silky, velvety emulsion.
 6. Toss the drained hot penne into the pan. Shake and toss vigorously for 1–2 minutes so the creamy gorgonzola sauce coats every piece of pasta. Add a little more cooking water if needed for a perfectly saucy texture.
 7. Serve in warm deep plates. Sprinkle generously with the toasted walnuts, grated Parmesan and the reserved finely chopped fennel fronds. Finish with freshly ground black pepper.

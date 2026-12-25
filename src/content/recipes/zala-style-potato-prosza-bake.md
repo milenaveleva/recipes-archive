@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp salt
-    group: Prósza base
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Prósza base
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 74.5
     fiber_g: 10.3
     sugar_g: 3
-    sodium_mg: 1228
+    sodium_mg: 84
     availableCarb_g: 64.2
   glycemic:
     gi: 73
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.6
+    score: 7
+    band: high
+    nrf: 46.9
     nr: 50.1
-    lim: 13.5
+    lim: 3.1
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 11.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -166,7 +156,7 @@ nutrition:
   micronutrients:
     manganese: 89
     vitK: 64
-    copper: 63
+    copper: 62
     vitC: 57
     vitB6: 52
     selenium: 34
@@ -232,11 +222,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the potatoes, then grate them on the fine or medium holes of a grater into a bowl. Squeeze out a little of the excess moisture, but do not dry them out completely.
-2. Add the flour, eggs, 150 g of the sour cream, 2 crushed garlic cloves, the salt and the freshly ground black pepper to the grated potato. Mix thoroughly to get a thick, creamy mixture.
+2. Add the flour, eggs, 150 g of the sour cream, 2 crushed garlic cloves and the freshly ground black pepper to the grated potato. Mix thoroughly to get a thick, creamy mixture.
 3. Preheat the oven to 200 °C (top and bottom heat). Grease a large baking tin generously with olive oil so the bottom of the prósza bakes crisp.
 4. Spread the potato mixture evenly in the tin, about 1.5–2 cm thick. Dot the remaining olive oil over the top.
 5. Put it in the preheated oven and bake for 35–40 minutes, until the top is golden and crisp.
-6. While the prósza bakes, mix the remaining 200 g of sour cream with the other 2 crushed garlic cloves and a pinch of salt.
+6. While the prósza bakes, mix the remaining 200 g of sour cream with the other 2 crushed garlic cloves.
 7. Let the prósza cool for 5 minutes after taking it out of the oven, then cut it into squares. To serve, spread with the garlic sour cream and sprinkle with freshly chopped parsley.
 8. The prósza is best when the bottom of the tin is generously greased: this gives it a real crisp crust.
 9. You can enrich it with grated cheese in the last few minutes of baking.

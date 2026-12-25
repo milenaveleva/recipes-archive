@@ -117,16 +117,6 @@ ingredients:
     fdcId: 81013025
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Sponge
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 200 g white chocolate
     group: Passion fruit and lemon cream
     quantity: 200
@@ -233,7 +223,7 @@ nutrition:
     carbs_g: 45.1
     fiber_g: 3.9
     sugar_g: 30.9
-    sodium_mg: 190
+    sodium_mg: 178
     availableCarb_g: 41.3
   glycemic:
     gi: 61
@@ -256,13 +246,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.1
+    nrf: 4.3
     nr: 27.3
-    lim: 23.2
+    lim: 23.1
     penalties:
       satFat: 8.8
       freeSugar: 12.5
-      sodium: 1.8
+      sodium: 1.7
     coverage: 0.98
     energySources:
       - name: "white chocolate"
@@ -333,7 +323,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 160 °C (fan). Line a 20 cm round cake tin with baking paper: clamp the base in and stick strips of paper to the sides with a little olive oil.
 2. Melt the chocolate with the sunflower oil in a small saucepan over low heat, stirring now and then. Leave to cool a little.
-3. In a bowl, mix the flour, ground almonds, cocoa, baking powder, baking soda and salt.
+3. In a bowl, mix the flour, ground almonds, cocoa, baking powder and baking soda.
 4. Separate the eggs. Beat the yolks with half the honey in a large bowl until foamy, and whisk the whites with the other half to a firm, glossy meringue.
 5. Stir the olive oil and the cooled chocolate oil into the yolk mixture, then gradually add the flour mixture and the yogurt. Finally, gently fold in the egg whites.
 6. Bake in the preheated oven for 45–50 minutes (check with a skewer). Leave in the tin for 10 minutes, then turn out onto a rack and cool completely. Ideally wrap the cooled sponge in cling film and chill it overnight.

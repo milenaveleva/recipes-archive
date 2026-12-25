@@ -100,15 +100,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 620
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 92.7
     fiber_g: 21.6
     sugar_g: 20.5
-    sodium_mg: 1245
+    sodium_mg: 1207
     availableCarb_g: 71.2
   glycemic:
     gi: 41
@@ -143,13 +134,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52
+    nrf: 52.2
     nr: 67.6
-    lim: 15.7
+    lim: 15.4
     penalties:
       satFat: 6.3
       freeSugar: 0.6
-      sodium: 8.7
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -229,7 +220,7 @@ createdAt: "2026-12-22"
 
 1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat the olive oil in a large frying pan. Add the finely chopped onions and grated carrots and sweat for 5–8 minutes until soft. Sprinkle over the chili powder and fry for another minute.
-3. Add the chopped tomatoes and the cooked kidney beans and bring to the boil. Lower the heat and simmer, stirring now and then, for 5–10 minutes until the sauce thickens. Season with salt to taste.
+3. Add the chopped tomatoes and the cooked kidney beans and bring to the boil. Lower the heat and simmer, stirring now and then, for 5–10 minutes until the sauce thickens.
 4. Spread a little of the bean sauce over the base of a large ovenproof dish. Fill each tortilla with a few spoonfuls of the ragù, fold in the ends and roll up tightly. Lay the rolls in the dish and spoon the remaining sauce over the top.
 5. Mix the yogurt with the grated cheddar and a little chilli and spread it evenly over the enchiladas. Put them into an oven preheated to 250 °C for a few minutes until the cheese melts and bubbles golden. Serve with extra enchilada sauce.
 6. Sprinkle with fresh coriander or serve with a little avocado for an even more authentic touch.

@@ -100,16 +100,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt
-    group: Canarian mojo verde and seasoning
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Canarian mojo verde and seasoning
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 41.5
     fiber_g: 4.7
     sugar_g: 1.8
-    sodium_mg: 1280
+    sodium_mg: 135
     availableCarb_g: 36.8
   glycemic:
     gi: 51
@@ -141,26 +131,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 0.87
   inflammation:
-    score: -1.3
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 47.3
+    nrf: 54.2
     nr: 59.4
-    lim: 12.1
+    lim: 5.2
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 7.7
+      sodium: 0.8
     coverage: 0.87
     energySources:
       - name: "gilthead sea bream fillets"
@@ -191,7 +181,7 @@ nutrition:
     selenium: 15
     copper: 14
     vitA: 13
-    manganese: 13
+    manganese: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -244,9 +234,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Scrub the new potatoes well and boil them in their skins in plenty of salted water until tender, about 15-20 minutes. Drain and let them steam dry a little.
-2. Core and roughly chop the green pepper. Peel the garlic. Put the coriander, parsley, pepper, garlic, cumin, white wine vinegar, a pinch of salt and 3 tbsp of the olive oil in a food processor and blend into a silky sauce that still has a little texture.
-3. Pat the sea bream fillets thoroughly dry with kitchen paper, lightly score the skin and season both sides with salt and pepper. Heat the remaining 1 tbsp olive oil in a frying pan over medium-high heat.
+1. Scrub the new potatoes well and boil them in their skins in water until tender, about 15-20 minutes. Drain and let them steam dry a little.
+2. Core and roughly chop the green pepper. Peel the garlic. Put the coriander, parsley, pepper, garlic, cumin, white wine vinegar and 3 tbsp of the olive oil in a food processor and blend into a silky sauce that still has a little texture.
+3. Pat the sea bream fillets thoroughly dry with kitchen paper, lightly score the skin and season both sides with pepper. Heat the remaining 1 tbsp olive oil in a frying pan over medium-high heat.
 4. Place the fillets skin side down in the pan and press gently with a spatula for the first 30 seconds so the skin browns evenly. Fry for 3-4 minutes until the skin is golden and crisp, then turn and cook for another 1-2 minutes on the other side.
 5. Serve the hot, crisp sea bream with the boiled new potatoes and spoon plenty of the fresh, herby mojo verde over it.
 6. The secret of crisp fish skin is a dry surface: always blot the fillets thoroughly before frying.

@@ -72,16 +72,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Pantry
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 62.7
     fiber_g: 8.2
     sugar_g: 2.6
-    sodium_mg: 1246
+    sodium_mg: 674
     availableCarb_g: 54.5
   glycemic:
     gi: 49
@@ -134,7 +124,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -144,15 +134,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 2
-    band: poor
-    nrf: 17.6
+    score: 3
+    band: low
+    nrf: 22
     nr: 35.7
-    lim: 18.1
+    lim: 13.7
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 9.6
+      sodium: 5.2
     coverage: 0.89
     energySources:
       - name: "whole-wheat penne"
@@ -232,10 +222,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil and salt it. Cook the penne for 1 minute less than the packet says, so it stays perfectly al dente. Before draining, scoop out and set aside 150 ml of the starchy pasta water.
+1. Bring a large pot of water to the boil. Cook the penne for 1 minute less than the packet says, so it stays perfectly al dente. Before draining, scoop out and set aside 150 ml of the starchy pasta water.
 2. Put the black olives in a food processor with 1 tablespoon olive oil and the crushed garlic and blend into a fine, silky tapenade; this gives the sauce its typical ash-grey colour.
 3. Warm the plant-based cream in a deep frying pan over low heat. Cube the gorgonzola into it and stir constantly until completely melted and creamy.
-4. Stir the olive purée into the cheese sauce until it turns an even ash-grey. Season with freshly ground black pepper and, if needed, a very little salt (the cheese and olives are both salty).
+4. Stir the olive purée into the cheese sauce until it turns an even ash-grey. Season with freshly ground black pepper.
 5. Toss the cooked penne into the sauce and add a few spoonfuls of the reserved pasta water. Shake vigorously over medium heat for 1 minute to emulsify the sauce into a glossy, creamy coating on every piece of pasta.
 6. Divide the pasta between warmed deep plates. Sprinkle generously with freshly grated Parmesan and finely chopped parsley and serve at once, piping hot.
 7. The starchy pasta water is the key to a silky sauce: add it a little at a time while tossing so the cheese and cream form a perfect emulsion.

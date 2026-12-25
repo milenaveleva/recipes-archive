@@ -114,16 +114,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Spices and pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 589
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 77.9
     fiber_g: 9.4
     sugar_g: 3.3
-    sodium_mg: 805
+    sodium_mg: 767
     availableCarb_g: 68.5
   glycemic:
     gi: 64
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.2
+    nrf: 22.5
     nr: 35.9
-    lim: 13.8
+    lim: 13.5
     penalties:
       satFat: 7.8
       freeSugar: 0
-      sodium: 5.9
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguettes"
@@ -248,9 +238,9 @@ createdAt: "2026-12-22"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Finely dice the tomatoes and the red onion. Deseed the jalapeño and chop it finely.
-3. In a bowl, mix the tomatoes, red onion, jalapeño and chopped fresh coriander. Squeeze over the fresh lime juice, season with a little salt and set aside so the flavours come together.
+3. In a bowl, mix the tomatoes, red onion, jalapeño and chopped fresh coriander. Squeeze over the fresh lime juice and set aside so the flavours come together.
 4. Heat the olive oil in a pan over medium heat, add the crushed garlic and the ground cumin and fry for about 1 minute until fragrant.
-5. Add the drained black beans to the pan. Mash them to a coarse purée with a fork or potato masher while frying and heating them through for 3–4 minutes. Season with salt.
+5. Add the drained black beans to the pan. Mash them to a coarse purée with a fork or potato masher while frying and heating them through for 3–4 minutes.
 6. Preheat the oven to 200 °C on the grill or top-heat setting. Halve the baguettes lengthways and place them on a baking tray lined with baking paper.
 7. Spread the baguette halves generously with the warm black bean purée, then sprinkle evenly with the grated cheese.
 8. Bake for 5–7 minutes until the cheese has melted and is bubbling and the edges of the baguette are crisp.

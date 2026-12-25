@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Pantry and spices
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 52.3
     fiber_g: 8.6
     sugar_g: 9.3
-    sodium_mg: 1902
+    sodium_mg: 1330
     availableCarb_g: 43.4
   glycemic:
     gi: 47
@@ -150,7 +140,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -162,13 +152,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.6
+    nrf: 12.9
     nr: 32.5
-    lim: 23.9
+    lim: 19.6
     penalties:
       satFat: 9.4
       freeSugar: 0.1
-      sodium: 14.4
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "filo pastry"
@@ -251,9 +241,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C (180 °C fan). Wash the aubergines, cut into 1.5 cm cubes and toss with 2 tablespoons of the olive oil, half of the salt and freshly ground black pepper. Spread on a tray lined with baking paper and roast for 25 minutes, until soft and lightly caramelised. Leave to cool to lukewarm.
+1. Preheat the oven to 200 °C (180 °C fan). Wash the aubergines, cut into 1.5 cm cubes and toss with 2 tablespoons of the olive oil and half of the freshly ground black pepper. Spread on a tray lined with baking paper and roast for 25 minutes, until soft and lightly caramelised. Leave to cool to lukewarm.
 2. Heat 1 tablespoon of the olive oil in a frying pan, add the finely chopped onion and sweat for about 5 minutes until translucent. Stir in the crushed garlic and the dried oregano, fry for 1 more minute until fragrant, then take off the heat.
-3. In a large bowl, combine the roasted aubergine with the oregano onion. Crumble in the feta, add the finely chopped parsley, the beaten eggs and the remaining salt. Fold together gently but thoroughly, taking care not to mash the aubergine.
+3. In a large bowl, combine the roasted aubergine with the oregano onion. Crumble in the feta, add the finely chopped parsley and the beaten eggs. Fold together gently but thoroughly, taking care not to mash the aubergine.
 4. Brush a roughly 20 × 30 cm baking dish or pie tin thinly with olive oil. Lay half of the filo sheets in the dish with the edges overhanging slightly, brushing a little olive oil between each layer.
 5. Spread the aubergine and feta filling evenly over the pastry. Fold the overhanging edges back over the filling, then cover with the remaining filo sheets, brushing each with olive oil. With a sharp knife, carefully score the top layers into portions (without cutting through to the bottom), brush the top with the last of the oil and sprinkle generously with sesame seeds.
 6. Bake at 190 °C for 35–40 minutes until the pastry is beautifully golden and crisp. Leave to rest for 10–15 minutes before slicing. Best served with a fresh Greek salad or tzatziki.

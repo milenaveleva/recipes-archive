@@ -92,15 +92,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: pinch of sea salt
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -118,7 +109,7 @@ nutrition:
     carbs_g: 39.6
     fiber_g: 5
     sugar_g: 27
-    sodium_mg: 110
+    sodium_mg: 33
     availableCarb_g: 33.6
   glycemic:
     gi: 38
@@ -135,20 +126,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 9
     band: excellent
-    nrf: 120.7
+    nrf: 122.7
     nr: 124.8
-    lim: 4.1
+    lim: 2.1
     penalties:
       satFat: 0.5
       freeSugar: 0.6
-      sodium: 2.9
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "seedless watermelon"
@@ -226,5 +217,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Set aside half of the diced tomato, watermelon and cucumber, and a few basil and mint leaves, for the topping.
-2. Blend the rest of the watermelon, tomato and cucumber with the celery, garlic, chili, herbs, lime juice, salt and pepper until smooth.
+2. Blend the rest of the watermelon, tomato and cucumber with the celery, garlic, chili, herbs, lime juice and pepper until smooth.
 3. Pour into bowls and top with the reserved chopped watermelon, tomato and cucumber, the herb leaves and a twist of pepper. Serve chilled.

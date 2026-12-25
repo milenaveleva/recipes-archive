@@ -109,13 +109,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -143,7 +136,7 @@ nutrition:
     carbs_g: 34.6
     fiber_g: 4.2
     sugar_g: 9.1
-    sodium_mg: 1029
+    sodium_mg: 743
     availableCarb_g: 30.4
   glycemic:
     gi: 58
@@ -155,25 +148,25 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.1
+    nrf: 28.4
     nr: 48
-    lim: 22.9
+    lim: 19.6
     penalties:
       satFat: 10
       freeSugar: 0.8
-      sodium: 12.1
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -250,8 +243,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the new potatoes in salted water until tender (about 15–18 minutes), then drain. Halve or quarter them and brown them in a pan or on a grill with a little olive oil until golden.
+1. Boil the new potatoes in water until tender (about 15–18 minutes), then drain. Halve or quarter them and brown them in a pan or on a grill with a little olive oil until golden.
 2. Cook the corn, let it cool, then cut the kernels off the cob in large pieces. Char them in a dry pan or on a grill until they have visible grill marks.
-3. Cut the zucchini into thin ribbons with a vegetable peeler and sear them quickly in a dry pan or on a grill until striped. Season with salt.
-4. For the vinaigrette, whisk together the olive oil, white wine vinegar, mustard and honey. Season with salt and pepper.
+3. Cut the zucchini into thin ribbons with a vegetable peeler and sear them quickly in a dry pan or on a grill until striped.
+4. For the vinaigrette, whisk together the olive oil, white wine vinegar, mustard and honey. Season with pepper.
 5. Slice the red onion into thin rings and break the feta into large pieces. Put everything in a bowl and pour over the vinaigrette so that every ingredient is coated and glossy. Scatter with the fresh parsley and basil and serve straight away.

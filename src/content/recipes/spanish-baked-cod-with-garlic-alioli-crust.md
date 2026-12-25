@@ -80,16 +80,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 22.9
     fiber_g: 3
     sugar_g: 3.4
-    sodium_mg: 690
+    sodium_mg: 118
     availableCarb_g: 19.9
   glycemic:
     gi: 46
@@ -132,25 +122,25 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38
-    nr: 50.3
-    lim: 12.3
+    nrf: 44.9
+    nr: 50.2
+    lim: 5.4
     penalties:
       satFat: 3.9
       freeSugar: 0.1
-      sodium: 8.4
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -223,10 +213,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Peel the potatoes and cut them into thin slices, about 2–3 mm. Thinly slice the onion into half-moons and finely chop 2 cloves of the garlic.
-2. Heat 3 tablespoons of the olive oil in a frying pan, add the potatoes and onion, season with half the salt and black pepper, then sauté over medium heat for about 10–12 minutes until the potatoes are half-tender. Stir in the chopped garlic for the last minute.
+2. Heat 3 tablespoons of the olive oil in a frying pan, add the potatoes and onion, season with half the black pepper, then sauté over medium heat for about 10–12 minutes until the potatoes are half-tender. Stir in the chopped garlic for the last minute.
 3. Spread the sautéed potatoes and onion evenly over an ovenproof dish or baking tin as a base.
 4. Crush the remaining 2 garlic cloves to a smooth paste, then stir it into the Greek yogurt with 1 teaspoon of freshly squeezed lemon juice and the remaining tablespoon of olive oil to make a creamy, aromatic alioli.
-5. Pat the cod fillets thoroughly dry with kitchen paper, then season lightly with the remaining salt and pepper. Place the cod on the hot potato bed in the dish.
+5. Pat the cod fillets thoroughly dry with kitchen paper, then season lightly with the pepper. Place the cod on the hot potato bed in the dish.
 6. Spread a generous, even, thick layer of the garlic alioli over the top of each fillet.
 7. Put the dish on the top shelf of the oven and bake at 200 °C for 12–15 minutes, switching on the grill for the last 3–4 minutes until the alioli puffs up and turns golden and bubbly.
 8. Take out of the oven, rest for 2–3 minutes, then scatter with freshly chopped parsley. Serve warm with lemon wedges.

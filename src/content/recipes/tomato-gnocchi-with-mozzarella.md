@@ -100,16 +100,6 @@ ingredients:
     fdcId: 83120360
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 56.9
     fiber_g: 4.9
     sugar_g: 9
-    sodium_mg: 793
+    sodium_mg: 755
     availableCarb_g: 52
   glycemic:
     gi: 53
@@ -142,7 +132,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.3
+    nrf: 15.6
     nr: 31.6
-    lim: 16.2
+    lim: 15.9
     penalties:
       satFat: 9.8
       freeSugar: 0
-      sodium: 6.4
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 1. Peel the onions and garlic, then chop them finely. Tear the fresh basil leaves roughly.
 2. In a frying pan over medium heat, heat the sunflower oil and the olive oil. Add the gnocchi and fry, stirring constantly, for 7-8 minutes until golden brown.
 3. Add the chopped onion and garlic to the pan and fry together for another 3-4 minutes over medium heat.
-4. Pour in the canned tomatoes and the vegetable stock. Season with salt and pepper to taste, then cook over medium heat for 7-8 minutes until the sauce thickens.
+4. Pour in the canned tomatoes and the vegetable stock. Season with pepper to taste, then cook over medium heat for 7-8 minutes until the sauce thickens.
 5. Turn off the heat and stir the fresh basil into the sauce.
 6. Divide the gnocchi into 4 portions, tear fresh mozzarella over each and serve immediately.
 7. For an even more intense flavour, sprinkle a little grated parmesan over the top when serving.

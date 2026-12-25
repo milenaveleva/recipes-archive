@@ -96,16 +96,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 133
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 6
     fiber_g: 0.8
     sugar_g: 3.4
-    sodium_mg: 279
+    sodium_mg: 203
     availableCarb_g: 5.2
   glycemic:
     gi: 28
@@ -140,13 +130,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.8
+    nrf: 56.3
     nr: 65.9
-    lim: 12.1
+    lim: 9.7
     penalties:
       satFat: 2.8
       freeSugar: 0.2
-      sodium: 9.1
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "boneless sardines in their own juice"
@@ -217,5 +207,5 @@ createdAt: "2026-12-22"
 
 1. Drain the sardines, put them in a bowl and mash them with a fork.
 2. Add the finely chopped shallot, the low-fat quark, the lime juice, the Dijon mustard, the dried thyme and the crushed garlic.
-3. Season with a pinch of salt and pepper, then mix everything together thoroughly. If you like it hot, add a few chilli flakes too.
+3. Season with a pinch of pepper, then mix everything together thoroughly. If you like it hot, add a few chilli flakes too.
 4. Keep the spread in the fridge and eat it within 3 days. Serve with fresh whole-wheat bread or toast.

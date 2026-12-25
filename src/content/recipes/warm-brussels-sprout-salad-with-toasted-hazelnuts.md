@@ -67,16 +67,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 251
@@ -87,7 +77,7 @@ nutrition:
     carbs_g: 16.6
     fiber_g: 5.8
     sugar_g: 8.7
-    sodium_mg: 84
+    sodium_mg: 8
     availableCarb_g: 10.7
   glycemic:
     gi: 34
@@ -111,13 +101,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.2
-    nr: 82
-    lim: 9.7
+    nrf: 73.5
+    nr: 81.9
+    lim: 8.4
     penalties:
       satFat: 4.2
       freeSugar: 4
-      sodium: 1.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "blanched hazelnuts"
@@ -190,5 +180,5 @@ createdAt: "2026-12-22"
 
 1. Toast the hazelnuts in a dry frying pan until fragrant and golden. Tip onto a plate, leave to cool, then chop roughly with a knife. If your hazelnuts still have their skins, rub them off in a tea towel after toasting.
 2. Trim the Brussels sprouts, halve them lengthwise and slice into very thin strips. In the same pan heat 1 tbsp olive oil and add the sprouts. Fry over high heat for 1–2 minutes, until tender but still crunchy.
-3. Pour in the apple juice and vinegar and keep stirring until the liquid evaporates and leaves a thick glaze on the sprouts. Take off the heat and season with salt and pepper. Divide between plates, then put the hazelnuts back in the pan with the remaining olive oil, warm them briefly and scatter over the sprouts. Serve warm.
+3. Pour in the apple juice and vinegar and keep stirring until the liquid evaporates and leaves a thick glaze on the sprouts. Take off the heat and season with pepper. Divide between plates, then put the hazelnuts back in the pan with the remaining olive oil, warm them briefly and scatter over the sprouts. Serve warm.
 4. Do not overcook the sprouts: they are best when they keep their bright green colour and a slight crunch.

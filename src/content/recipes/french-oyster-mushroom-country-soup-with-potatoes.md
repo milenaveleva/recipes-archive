@@ -112,16 +112,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch fine salt
-    group: Pantry basics
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry basics
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 63.3
     fiber_g: 8.7
     sugar_g: 5.5
-    sodium_mg: 1067
+    sodium_mg: 1028
     availableCarb_g: 54
   glycemic:
     gi: 65
@@ -174,13 +164,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
+    nrf: 29.8
     nr: 43.2
-    lim: 13.8
+    lim: 13.4
     penalties:
       satFat: 2.3
       freeSugar: 0.3
-      sodium: 11.3
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -263,7 +253,7 @@ createdAt: "2026-11-14"
 1. **Preparation and vegetable base:** Peel the potatoes and cut them into 1.5 cm cubes. Chop the shallots and garlic finely. Clean the oyster mushrooms with a dry paper towel, remove the tough stems and cut or tear the caps into rustic strips.
 2. In a heavy-bottomed pot, heat the olive oil and half of the additional olive oil (11 g). Add the shallots and sweat over medium heat for 3-4 minutes until translucent. Then stir in the garlic and fry for 1 more minute until fragrant.
 3. **Frying the mushrooms and cooking:** Add the oyster mushrooms to the pot and fry over higher heat for 5-6 minutes until lightly browned and their own liquid has cooked off. Pour in the vegetable broth with a squeeze of lemon juice and let it bubble for 1-2 minutes, dissolving the flavourful browned bits stuck to the bottom of the pot.
-4. Stir in the diced potatoes, then pour in the vegetable broth. Add the fresh thyme sprigs, and season with salt and pepper to taste.
+4. Stir in the diced potatoes, then pour in the vegetable broth. Add the fresh thyme sprigs, and season with pepper to taste.
 5. Bring the soup to a boil, then reduce the heat and simmer half covered for about 15-18 minutes until the potato cubes are perfectly tender but still hold together nicely.
 6. **Finishing and serving:** At the end of cooking, remove the thyme sprigs from the soup. Add the remaining 11 g of extra virgin olive oil and stir gently so the clear soup base gets a velvety shine. Sprinkle generously with finely chopped fresh parsley.
 7. Cut the baguette into diagonal slices and toast in a pan or the oven until crispy golden brown. Ladle the hot, rustic oyster mushroom soup into deep bowls and serve with the freshly toasted baguette.

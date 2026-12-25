@@ -43,13 +43,6 @@ ingredients:
     fdcId: 82011069
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -120,7 +113,7 @@ nutrition:
     carbs_g: 60
     fiber_g: 6.5
     sugar_g: 8.8
-    sodium_mg: 514
+    sodium_mg: 323
     availableCarb_g: 53.5
   glycemic:
     gi: 57
@@ -132,7 +125,7 @@ nutrition:
     measuredGiPct: 14
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -142,15 +135,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.9
+    nrf: 40.3
     nr: 46.7
-    lim: 7.8
+    lim: 6.4
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 3.7
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -224,7 +217,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 200 °C. Toss the pumpkin cubes with half the garlic-infused oil, a few sage leaves, salt and pepper, and roast for about 25 minutes until soft and browned.
+1. Heat the oven to 200 °C. Toss the pumpkin cubes with half the garlic-infused oil, a few sage leaves and pepper, and roast for about 25 minutes until soft and browned.
 2. Meanwhile, heat the rest of the garlic-infused oil in a non-stick pan and fry the crumbled tofu over a medium heat for 6–8 minutes until golden and a little crisp. Season and set aside.
 3. Blend the roasted pumpkin with the soy milk, nutritional yeast and lemon juice until smooth, loosening with a splash more soy milk if needed.
 4. Cook the gnocchi in boiling water according to the packet, then drain.

@@ -75,15 +75,6 @@ ingredients:
     fdcId: 84009190
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 89
     fiber_g: 8.6
     sugar_g: 9.9
-    sodium_mg: 229
+    sodium_mg: 178
     availableCarb_g: 80.4
   glycemic:
     gi: 60
@@ -127,13 +118,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
+    nrf: 35.8
     nr: 38.9
-    lim: 3.6
+    lim: 3.2
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 2.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -211,6 +202,6 @@ createdAt: "2026-11-14"
 
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. Put the brown rice in a small saucepan, add water (to cover by about 1 cm) and cook over medium heat for 30-35 minutes until tender.
-3. Meanwhile preheat the oven to 180 °C and line a baking tray with baking paper. Spread the cooked, well-drained chickpeas on the tray. Season with salt and pepper and bake for 20-25 minutes until crisp.
-4. Make the salad and dressing: put one third of the cucumber in a bowl with the cottage cheese and the finely chopped dill and blend smooth with a hand blender. Season with salt and pepper. Dice the remaining cucumber, slice the onion thinly and quarter the cherry tomatoes. Mix the vegetables with the dressing.
+3. Meanwhile preheat the oven to 180 °C and line a baking tray with baking paper. Spread the cooked, well-drained chickpeas on the tray. Season with pepper and bake for 20-25 minutes until crisp.
+4. Make the salad and dressing: put one third of the cucumber in a bowl with the cottage cheese and the finely chopped dill and blend smooth with a hand blender. Season with pepper. Dice the remaining cucumber, slice the onion thinly and quarter the cherry tomatoes. Mix the vegetables with the dressing.
 5. Let the cooked rice cool, then fold it into the salad. When serving, sprinkle with the crunchy roasted chickpeas and garnish with extra dill.

@@ -42,16 +42,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tbsp salt
-    quantity: 1
-    unit: tbsp
-    item: salt
-    grams: 18.3
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: high
-    excludeFromNutrition: true
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 665
@@ -163,7 +153,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Carefully peel the asparagus and remove the woody ends. Tie the asparagus into a bundle.
-2. In a tall pot, bring water to the boil with salt, then place the asparagus in the boiling water. After 10 minutes of cooking, take the bundle apart and arrange the asparagus on a plate.
+2. In a tall pot, bring water to the boil, then place the asparagus in the boiling water. After 10 minutes of cooking, take the bundle apart and arrange the asparagus on a plate.
 3. Warm the olive oil in a frying pan. Toast the breadcrumbs until golden brown, then pour them over the asparagus. Or, if it is more convenient, toss the asparagus in the breadcrumbs and then drizzle the warm olive oil over it.
 4. Peel the asparagus with a potato or asparagus peeler, starting just below the tip. You do not need a knife to remove the woody part: if you bend the spear, it snaps at the woody end. It is worth saving the broken-off ends, as they make a very tasty addition to soup.
 5. When cooking, it is best to keep the asparagus tips out of the water: the water should not fully cover the spears, and the tips should only go under for the very last minute so they soften too.

@@ -130,16 +130,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -181,7 +171,7 @@ nutrition:
     carbs_g: 124.5
     fiber_g: 16
     sugar_g: 12.5
-    sodium_mg: 788
+    sodium_mg: 216
     availableCarb_g: 107.9
   glycemic:
     gi: 52
@@ -192,26 +182,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 29.6
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 40.4
-    lim: 10.8
+    lim: 7.5
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 4.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -297,9 +287,9 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a large saucepan over medium heat. Add the chopped onion and cook for 4–5 minutes, until translucent and lightly golden. Add the grated garlic and ginger and fry for another minute until fragrant.
 3. Sprinkle the ground cumin, turmeric and garam masala over the onion base. Fry over low heat for about 30 seconds, stirring constantly so the spices do not burn.
 4. Add the diced parsnip and the rinsed lentils to the pan and stir well so every piece is coated in the spice base.
-5. Pour in the chopped tomatoes, the coconut milk and about 300 ml of water, and season with salt. Bring to the boil, then lower the heat and simmer, covered, for 20–25 minutes, until the parsnip is tender and the lentils have cooked down to a cream. Add a little more water if needed.
-6. Meanwhile, cook the basmati rice in twice its volume of lightly salted water for about 12–14 minutes until tender and fluffy, then leave to steam under a lid.
-7. Taste the curry and adjust with a pinch of salt if needed. Squeeze in the fresh lime juice, which lifts the rich coconut flavours.
+5. Pour in the chopped tomatoes, the coconut milk and about 300 ml of water. Bring to the boil, then lower the heat and simmer, covered, for 20–25 minutes, until the parsnip is tender and the lentils have cooked down to a cream. Add a little more water if needed.
+6. Meanwhile, cook the basmati rice in twice its volume of water for about 12–14 minutes until tender and fluffy, then leave to steam under a lid.
+7. Taste the curry and adjust. Squeeze in the fresh lime juice, which lifts the rich coconut flavours.
 8. Serve the hot parsnip dal in deep plates alongside the basmati rice, sprinkled generously with chopped coriander.
 9. For an even silkier texture, blend a third of the curry with a stick blender at the end of cooking.
 10. Covered in the fridge it keeps for 3 days and tastes even better the next day. Add a few tablespoons of water when reheating, as the lentils thicken on standing.

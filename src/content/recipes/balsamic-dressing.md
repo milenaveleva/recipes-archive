@@ -66,16 +66,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 273
@@ -86,7 +76,7 @@ nutrition:
     carbs_g: 16.3
     fiber_g: 0.1
     sugar_g: 16.3
-    sodium_mg: 591
+    sodium_mg: 19
     availableCarb_g: 16.3
   glycemic:
     gi: 62
@@ -98,24 +88,24 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: E
-    points: 30
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -15.3
+    nrf: -6.3
     nr: 9.6
-    lim: 24.9
+    lim: 15.8
     penalties:
       satFat: 6
       freeSugar: 9.6
-      sodium: 9.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -171,7 +161,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the balsamic vinegar, honey, Dijon mustard, salt and a tablespoon of water into a tall, narrow container. Blend thoroughly with a stick blender.
+1. Put the balsamic vinegar, honey, Dijon mustard and a tablespoon of water into a tall, narrow container. Blend thoroughly with a stick blender.
 2. Slowly pour in the olive oil while blending continuously until you have a smooth, silky emulsion. The dressing is ready when its texture is uniform.
 3. For a thicker dressing, use balsamic glaze in place of plain vinegar, or add a little more mustard.
 4. The dressing keeps in a tightly closed jar in the fridge for up to a week. Shake well before use!

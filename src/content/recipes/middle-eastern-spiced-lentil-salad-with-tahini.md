@@ -139,16 +139,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Spices and pantry
     quantity: 0.5
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 58.9
     fiber_g: 11.8
     sugar_g: 9.5
-    sodium_mg: 593
+    sodium_mg: 21
     availableCarb_g: 47
   glycemic:
     gi: 34
@@ -181,25 +171,25 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 35.6
-    lim: 8
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 35.5
+    lim: 3.5
     penalties:
       satFat: 3.2
       freeSugar: 0.1
-      sodium: 4.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -282,10 +272,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the lentils thoroughly in cold water, then put them in a saucepan with twice their volume of lightly salted water. Add half of the ground cumin and the cinnamon, bring to the boil and simmer until tender but still with a pleasant bite (al dente, about 18–20 minutes). Drain and leave to cool to room temperature.
+1. Rinse the lentils thoroughly in cold water, then put them in a saucepan with twice their volume of water. Add half of the ground cumin and the cinnamon, bring to the boil and simmer until tender but still with a pleasant bite (al dente, about 18–20 minutes). Drain and leave to cool to room temperature.
 2. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, then chop them roughly. Halve the pomegranate and remove the juicy seeds. Finely chop the fresh parsley and mint.
-3. Slice the onions into thin rings. Heat 2 tablespoons of the olive oil in a frying pan, add the onions with a pinch of salt and the remaining cumin, and fry over medium heat, stirring often, until golden and crisp (about 10–12 minutes).
-4. For the dressing, mix the tahini, freshly squeezed lemon juice, crushed garlic, 2 tablespoons of olive oil, a pinch of salt and ground black pepper in a small bowl. Add 2–3 tablespoons of cold water and whisk into a silky, creamy dressing.
+3. Slice the onions into thin rings. Heat 2 tablespoons of the olive oil in a frying pan, add the onions with the remaining cumin, and fry over medium heat, stirring often, until golden and crisp (about 10–12 minutes).
+4. For the dressing, mix the tahini, freshly squeezed lemon juice, crushed garlic, 2 tablespoons of olive oil and a pinch of ground black pepper in a small bowl. Add 2–3 tablespoons of cold water and whisk into a silky, creamy dressing.
 5. In a large salad bowl, toss the cooled spiced lentils with the chopped parsley and mint, two-thirds of the pomegranate seeds and the toasted walnuts.
 6. Divide the salad between plates, drizzle generously with the creamy lemon-garlic tahini dressing and top with the crisp fried onions and the reserved pomegranate seeds. Serve straight away.
 7. Do not overcook the lentils, so they keep their shape and a pleasant bite in the salad.

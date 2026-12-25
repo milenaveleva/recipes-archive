@@ -82,15 +82,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 154
@@ -101,7 +92,7 @@ nutrition:
     carbs_g: 16
     fiber_g: 1.9
     sugar_g: 7.3
-    sodium_mg: 22
+    sodium_mg: 17
     availableCarb_g: 14.1
   glycemic:
     gi: 62
@@ -124,13 +115,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.1
+    nrf: 6.2
     nr: 24.2
-    lim: 18.1
+    lim: 18
     penalties:
       satFat: 8.3
       freeSugar: 9.2
-      sodium: 0.6
+      sodium: 0.5
     coverage: 0.99
     energySources:
       - name: "extra virgin olive oil"
@@ -172,7 +163,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -189,7 +179,7 @@ createdAt: "2026-12-22"
 2. In a large bowl, beat the olive oil with the honey until smooth and light (about 3–5 minutes).
 3. Add the eggs one at a time, mixing each in thoroughly.
 4. Stir in the vanilla extract.
-5. In another bowl, combine the flour, baking powder and salt.
+5. In another bowl, combine the flour and baking powder.
 6. Gradually add the dry ingredients to the honey mixture until the dough comes together.
 7. Finally fold in the dark chocolate chips.
 8. Shape the dough into walnut-sized balls and place them on the lined tray.

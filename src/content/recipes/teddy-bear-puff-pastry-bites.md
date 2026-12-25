@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 515
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 39.4
     fiber_g: 1.4
     sugar_g: 4.9
-    sodium_mg: 228
+    sodium_mg: 213
     availableCarb_g: 38
   glycemic:
     gi: 55
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1
+    nrf: -0.9
     nr: 11.1
-    lim: 12.1
+    lim: 12
     penalties:
       satFat: 8.9
       freeSugar: 1.3
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -215,7 +205,7 @@ createdAt: "2026-12-22"
 1. Roll the puff pastry out to about 3 mm thick. With a large cutter (a teddy bear shape, for example) cut out 20 identical shapes. If they are not for children, simply cut squares so no pastry goes to waste.
 2. Lay half of the shapes on a baking tray lined with baking paper and set the other half aside.
 3. For the sweet filling, whisk half the olive oil with the honey. Add one egg yolk and the lemon zest, then work in 60 g quark. Whisk that egg white to stiff peaks and fold it gently into the mixture. Finally stir in the blueberries or chopped strawberries.
-4. For the savoury filling, mix the remaining olive oil with the paprika, salt and pepper. Add the second egg yolk and the remaining 60 g quark. Fold in the second egg white, whisked to stiff peaks, then finally add the sweetcorn.
+4. For the savoury filling, mix the remaining olive oil with the paprika and pepper. Add the second egg yolk and the remaining 60 g quark. Fold in the second egg white, whisked to stiff peaks, then finally add the sweetcorn.
 5. Beat the third egg. Brush the edges of the shapes on the tray (about 1 cm wide) with beaten egg. Put a teaspoon of filling in the middle of each, then cover with the reserved shapes. Press the edges down firmly with a fork.
 6. Heat the oven to 180 °C.
 7. Brush the bears with the rest of the beaten egg and bake for about 15 minutes, until golden brown (the time depends on the size of the shapes).

@@ -51,15 +51,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: grilled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -79,7 +70,7 @@ nutrition:
     carbs_g: 1.5
     fiber_g: 0.1
     sugar_g: 0.4
-    sodium_mg: 186
+    sodium_mg: 110
     availableCarb_g: 1.3
   glycemic:
     gi: 20
@@ -91,7 +82,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -103,13 +94,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
+    nrf: 36.7
     nr: 43.3
-    lim: 7.5
+    lim: 6.6
     penalties:
       satFat: 5
       freeSugar: 0.2
-      sodium: 2.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
@@ -180,6 +171,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Take the fish out of the fridge an hour before cooking so it comes to room temperature.
-2. Clean the sea bream, then make a few shallow cuts in the skin. Peel and crush the garlic and mix it with the olive oil. Season the fish inside and out with salt and pepper, then brush with the garlic oil so it gets into the cuts too.
+2. Clean the sea bream, then make a few shallow cuts in the skin. Peel and crush the garlic and mix it with the olive oil. Season the fish inside and out with pepper, then brush with the garlic oil so it gets into the cuts too.
 3. Heat the grill and place the fish on the rack. Grill for about 8 minutes on each side, until the flesh flakes and the skin is crisp. Serve with fresh lemon juice squeezed over.
 4. Don't move the fish too often on the grill: wait until the skin releases from the rack on its own, and it won't stick.

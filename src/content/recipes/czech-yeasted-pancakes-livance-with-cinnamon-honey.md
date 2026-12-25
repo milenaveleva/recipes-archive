@@ -84,16 +84,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 492
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 88.2
     fiber_g: 8.4
     sugar_g: 35
-    sodium_mg: 108
+    sodium_mg: 82
     availableCarb_g: 79.8
   glycemic:
     gi: 66
@@ -127,13 +117,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
+    nrf: 12.3
     nr: 27.8
-    lim: 15.8
+    lim: 15.6
     penalties:
       satFat: 2
       freeSugar: 12.8
-      sodium: 1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -210,7 +200,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Crumble the yeast into the lukewarm oat milk, stir in the flour, then add the 80 g honey, the eggs and a pinch of salt. Mix into a smooth, runny batter and leave in a warm place to rise for about 40 minutes, or until doubled in volume. After rising, do not stir the batter again so it doesn't collapse.
+1. Crumble the yeast into the lukewarm oat milk, stir in the flour, then add the 80 g honey and the eggs. Mix into a smooth, runny batter and leave in a warm place to rise for about 40 minutes, or until doubled in volume. After rising, do not stir the batter again so it doesn't collapse.
 2. Brush a frying pan with a little of the olive oil over medium heat. Drop spoonfuls of batter into the hot pan to make small pancakes. Cook both sides until golden.
 3. Warm the 150 g honey with the cinnamon in a small bowl. Brush the pancakes with the rest of the olive oil while still in the pan, then drizzle them with the cinnamon honey.
 4. You can also cook the pancakes in a special lívance pan (lívanečník), which gives them a neat round shape.

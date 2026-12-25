@@ -95,16 +95,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: ½ tsp salt
-    group: Pantry
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 217
@@ -115,7 +105,7 @@ nutrition:
     carbs_g: 40.6
     fiber_g: 7.9
     sugar_g: 4.7
-    sodium_mg: 963
+    sodium_mg: 391
     availableCarb_g: 32.7
   glycemic:
     gi: 30
@@ -127,7 +117,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -3
+    points: -6
     category: general
     version: "2023"
     coverage: 0.81
@@ -139,13 +129,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.8
-    nr: 75.8
-    lim: 20
+    nrf: 67.2
+    nr: 75.7
+    lim: 8.5
     penalties:
       satFat: 0.3
       freeSugar: 0.4
-      sodium: 19.3
+      sodium: 7.8
     coverage: 0.81
     energySources:
       - name: "brown lentils"
@@ -215,8 +205,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the lentils in a pot, add 300 ml water and bring to the boil over high heat. As soon as the water boils, salt it, turn the heat down to medium, cover the pot and cook the lentils for 13-15 minutes, until tender but not falling apart.
+1. Put the lentils in a pot, add 300 ml water and bring to the boil over high heat. As soon as the water boils, turn the heat down to medium, cover the pot and cook the lentils for 13-15 minutes, until tender but not falling apart.
 2. Meanwhile prepare the other ingredients: peel the carrot and cut it into small dice (about the size of a lentil). Peel the onion and chop it finely together with the gherkins. Chop the parsley too.
 3. Put the chopped carrot, onion and gherkins in a medium bowl. Once the lentils are cooked, rinse them with cold water and add them to the vegetables.
-4. Finally add the chopped parsley, season the salad with salt, pepper and freshly squeezed lemon juice. Toss well and serve.
+4. Finally add the chopped parsley, season the salad with pepper and freshly squeezed lemon juice. Toss well and serve.
 5. The salad is even better if you chill it for an hour before serving so the flavours can come together.

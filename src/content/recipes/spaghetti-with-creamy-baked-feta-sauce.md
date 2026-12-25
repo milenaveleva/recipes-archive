@@ -94,15 +94,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -122,7 +113,7 @@ nutrition:
     carbs_g: 68.7
     fiber_g: 10.5
     sugar_g: 7.8
-    sodium_mg: 1056
+    sodium_mg: 1018
     availableCarb_g: 57.7
   glycemic:
     gi: 46
@@ -134,7 +125,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -146,13 +137,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.7
+    nrf: 24
     nr: 40.3
-    lim: 16.6
+    lim: 16.3
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 8.4
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -230,7 +221,7 @@ createdAt: "2026-11-22"
 ## Method
 
 1. Preheat the oven to 190-195 °C and prepare a baking tray or ovenproof dish of about 25 × 30 cm.
-2. Bring salted water to the boil in a medium pot and cook the spaghetti according to the packet instructions (about 10-12 minutes). When done, drain.
-3. Dice the celery and onion, and halve the cherry tomatoes. Put all the vegetables in the baking dish, add the olive oil, salt, pepper and the canned chopped tomatoes, and mix well. Place the feta in one piece on top of the vegetable mixture. Bake in the preheated oven for 30-35 minutes.
+2. Bring water to the boil in a medium pot and cook the spaghetti according to the packet instructions (about 10-12 minutes). When done, drain.
+3. Dice the celery and onion, and halve the cherry tomatoes. Put all the vegetables in the baking dish, add the olive oil, pepper and the canned chopped tomatoes, and mix well. Place the feta in one piece on top of the vegetable mixture. Bake in the preheated oven for 30-35 minutes.
 4. Take the dish out of the oven and sprinkle with the finely chopped basil and parsley. Use a fork to mash the baked feta and mix it into the vegetables until you have a creamy sauce.
 5. Finally, add the cooked spaghetti, toss with the sauce and serve immediately.

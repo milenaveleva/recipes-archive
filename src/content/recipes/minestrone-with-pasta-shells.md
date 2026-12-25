@@ -134,15 +134,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 146
@@ -153,7 +144,7 @@ nutrition:
     carbs_g: 26.4
     fiber_g: 5
     sugar_g: 7.2
-    sodium_mg: 676
+    sodium_mg: 646
     availableCarb_g: 21.2
   glycemic:
     gi: 50
@@ -177,13 +168,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.9
+    nrf: 75.8
     nr: 97.9
-    lim: 23
+    lim: 22.1
     penalties:
       satFat: 2
       freeSugar: 0.8
-      sodium: 20.2
+      sodium: 19.2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta shells"
@@ -261,6 +252,6 @@ createdAt: "2026-12-22"
 
 1. First prepare the vegetables. Peel the carrots and potatoes, then cut them, with the celery and the tomatoes, into roughly 1 cm cubes. Peel and finely chop the onion and garlic. Wash the zucchini and dice it small too.
 2. Heat 1 tbsp olive oil in a large pot over medium heat. When the oil is hot, add the chopped celery, carrots, onion, garlic, potatoes and zucchini. Fry the vegetables over medium heat for 6–7 minutes, stirring now and then.
-3. Then add the diced tomatoes, the tomato paste, the pasta, 1 litre vegetable stock, the dried basil, the oregano, salt and pepper. Simmer over medium heat for 13–14 minutes from when it boils. As soon as the vegetables are tender, take off the heat.
+3. Then add the diced tomatoes, the tomato paste, the pasta, 1 litre vegetable stock, the dried basil, the oregano and pepper. Simmer over medium heat for 13–14 minutes from when it boils. As soon as the vegetables are tender, take off the heat.
 4. Ladle the soup into bowls and serve hot.
 5. Before serving, sprinkle with finely grated Parmesan and garnish with fresh basil leaves.

@@ -54,16 +54,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 2 tsp salt
-    group: Ingredients
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -84,7 +74,7 @@ nutrition:
     carbs_g: 75.5
     fiber_g: 13.8
     sugar_g: 12.1
-    sodium_mg: 1192
+    sodium_mg: 48
     availableCarb_g: 61.7
   glycemic:
     gi: 46
@@ -95,26 +85,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
-    nr: 60.9
-    lim: 14.4
+    score: 7
+    band: high
+    nrf: 57.8
+    nr: 60.8
+    lim: 2.9
     penalties:
       satFat: 1.6
       freeSugar: 0.9
-      sodium: 11.9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat pasta squares"
@@ -142,7 +132,7 @@ nutrition:
     pantothenicAcid: 22
     iron: 19
     riboflavin: 18
-    potassium: 12
+    potassium: 11
     calcium: 10
   processing:
     minimallyProcessedPct: 100
@@ -188,10 +178,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Remove the damaged outer leaves of the cabbage, cut out the core, then grate the cabbage on the coarse side of a grater or shred it finely.
-2. Sprinkle the grated cabbage with the salt, toss well and leave for 15–20 minutes to release its juices. Then squeeze out the excess liquid thoroughly by hand.
+2. Toss well and leave for 15–20 minutes to release its juices. Then squeeze out the excess liquid thoroughly by hand.
 3. Heat the sunflower oil in a large, wide frying pan or saucepan, add the tablespoon of honey and caramelise it lightly over medium heat, stirring.
 4. Add the squeezed cabbage and fry over medium heat, stirring often, for 25–30 minutes until evenly golden brown and soft.
-5. Meanwhile, bring a large pot of salted water to the boil and cook the pasta squares for the time on the packet, then drain.
+5. Meanwhile, bring a large pot of water to the boil and cook the pasta squares for the time on the packet, then drain.
 6. Take the golden cabbage off the heat, season generously with freshly ground black pepper and toss thoroughly with the warm pasta.
 7. Serve immediately, piping hot, with extra black pepper to taste.
 8. The secret of good cvekedli is patience: don't rush the cabbage over high heat or it will burn. Slow, even frying gives the characteristic sweet, caramelised flavour.

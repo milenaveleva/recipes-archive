@@ -112,16 +112,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Seasonings
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 2 spring onions
     group: For serving and garnish
     quantity: 2
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 89.5
     fiber_g: 12.5
     sugar_g: 9.3
-    sodium_mg: 1797
+    sodium_mg: 1721
     availableCarb_g: 77
   glycemic:
     gi: 47
@@ -182,13 +172,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.4
+    nrf: 23.8
     nr: 44.4
-    lim: 21
+    lim: 20.6
     penalties:
       satFat: 11.3
       freeSugar: 0.2
-      sodium: 9.5
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "whole-wheat thin noodles"
@@ -272,7 +262,7 @@ createdAt: "2026-11-14"
 1. **Preparation and frying the tofu:** Drain the tofu and pat it dry with a kitchen towel, then cut it into 2 cm cubes. Heat 1 tablespoon of sunflower oil in a pan and fry the tofu cubes over medium heat until golden brown and crispy on all sides (about 6-8 minutes). Remove to a plate and set aside.
 2. Cook the whole-wheat thin noodles in boiling water according to the package instructions (usually 4-6 minutes), then drain, rinse with cold water and set aside.
 3. **Making the laksa base:** Heat the remaining 1 tablespoon of oil in a larger pot. Add the finely grated ginger, crushed garlic and red curry paste. Fry over medium heat for 1-2 minutes until the intense aromas rise.
-4. Pour in the vegetable broth and coconut milk and stir until smooth. Add the soy sauce and a pinch of salt. Bring to a boil, then reduce the heat and simmer gently for 10 minutes so the flavours meld. At the end, squeeze in the lime juice.
+4. Pour in the vegetable broth and coconut milk and stir until smooth. Add the soy sauce. Bring to a boil, then reduce the heat and simmer gently for 10 minutes so the flavours meld. At the end, squeeze in the lime juice.
 5. **Serving:** Divide the drained whole-wheat thin noodles and the crispy fried tofu cubes between two deep bowls. Ladle the hot, aromatic coconut laksa soup over them.
 6. Garnish the soup with sliced spring onions, thinly sliced red chilli and fresh coriander leaves. Serve immediately while hot!
 7. For a more substantial soup, you can add fresh pak choi, bean sprouts or sliced mushrooms while cooking the soup.

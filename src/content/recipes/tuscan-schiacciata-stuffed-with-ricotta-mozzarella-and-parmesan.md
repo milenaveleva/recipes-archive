@@ -1,6 +1,6 @@
 ---
 title: Tuscan Schiacciata Stuffed with Ricotta, Mozzarella and Parmesan
-description: A crisp, dimpled Tuscan flatbread with a molten filling of ricotta, mozzarella and Parmesan, finished with flaky salt, olive oil and fresh basil.
+description: A crisp, dimpled Tuscan flatbread with a molten filling of ricotta, mozzarella and Parmesan, finished with olive oil and fresh basil.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13935_1789851895581_tuscan-cheese-stuffed-schiacciata_6551962b.jpg
 source:
   name: kifli.hu
@@ -54,16 +54,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp salt
-    group: Dough
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3½ tbsp extra virgin olive oil
     group: Dough
     quantity: 3.5
@@ -102,16 +92,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp flaky sea salt
-    group: Cheese filling and topping
-    quantity: 1
-    unit: tsp
-    item: flaky sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 15 g basil, fresh
     group: Cheese filling and topping
     quantity: 15
@@ -132,7 +112,7 @@ nutrition:
     carbs_g: 94.4
     fiber_g: 13.9
     sugar_g: 2.1
-    sodium_mg: 2158
+    sodium_mg: 441
     availableCarb_g: 80.6
   glycemic:
     gi: 68
@@ -143,25 +123,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: D
-    points: 16
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 15.7
-    nr: 36.2
-    lim: 20.4
+    score: 3
+    band: low
+    nrf: 24.6
+    nr: 36.1
+    lim: 11.5
     penalties:
       satFat: 8.9
       freeSugar: 0.3
-      sodium: 11.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -221,7 +201,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -236,13 +215,13 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, mix the lukewarm water with the honey and dry yeast, then leave for 5 minutes until it starts to foam lightly.
-2. Weigh the flour and salt into a large mixing bowl. Pour in the yeasted water and 2 tablespoons of the olive oil.
+2. Weigh the flour into a large mixing bowl. Pour in the yeasted water and 2 tablespoons of the olive oil.
 3. Knead the dough for 8–10 minutes until soft, elastic and slightly glossy. Shape it into a ball, place in a bowl lightly greased with olive oil, cover and leave to rise at room temperature for 1 hour, until doubled in size.
 4. Preheat the oven to 220 °C (200 °C fan). Grease a baking tray well with olive oil.
 5. Divide the risen dough into two equal pieces. Roll or press the first piece out with oiled hands over the bottom of the tray into a thin rectangle or oval.
 6. Spread the ricotta evenly over it, then sprinkle with the grated or torn mozzarella and the finely grated Parmesan.
 7. Roll out the second piece of dough and lay it carefully over the cheese layer. Pinch the edges together firmly so the filling does not leak during baking.
-8. Press the characteristic small dimples into the surface with your fingertips. Drizzle with the remaining olive oil and sprinkle with the flaky sea salt.
+8. Press the characteristic small dimples into the surface with your fingertips. Drizzle with the remaining olive oil.
 9. Bake in the preheated oven for 18–22 minutes until the top is golden and crisp. Leave to cool for 5 minutes, scatter with fresh basil leaves, then slice and serve while warm, with the cheese still molten.
 10. For an even crisper result, bake it on a hot pizza stone or baking steel.
 11. Season the filling with a pinch of freshly ground black pepper for an even richer flavour.

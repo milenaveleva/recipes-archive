@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 23.9
     fiber_g: 3.8
     sugar_g: 11.9
-    sodium_mg: 772
+    sodium_mg: 200
     availableCarb_g: 18.6
   glycemic:
     gi: 29
@@ -130,26 +120,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 9
     band: excellent
-    nrf: 103.5
-    nr: 124.8
-    lim: 21.3
+    nrf: 111.2
+    nr: 124.7
+    lim: 13.5
     penalties:
       satFat: 10.8
       freeSugar: 0
-      sodium: 10.5
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "ricotta"
@@ -233,8 +223,8 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C. Wash the peppers, halve them lengthways and carefully remove the seeds and white membranes, keeping the stalks intact.
 2. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until golden, taking care not to burn them. Set aside to cool.
-3. In a mixing bowl, combine the ricotta with the grated parmesan, finely chopped sun-dried tomatoes, crushed garlic, chopped basil and half the toasted pine nuts. Season with salt and freshly ground pepper.
-4. Place the pepper halves cut side up in a lined baking tin. Drizzle with a little olive oil and lightly salt the insides.
+3. In a mixing bowl, combine the ricotta with the grated parmesan, finely chopped sun-dried tomatoes, crushed garlic, chopped basil and half the toasted pine nuts. Season with freshly ground pepper.
+4. Place the pepper halves cut side up in a lined baking tin. Drizzle with a little olive oil.
 5. Divide the ricotta filling evenly between the pepper halves and drizzle the tops with the remaining olive oil.
 6. Roast in the preheated oven for 25–30 minutes until the peppers are soft and the filling is lightly golden on top. Before serving, scatter with the reserved pine nuts and fresh basil leaves.
 7. For richer flavour, stir a few chopped kalamata olives or a little grated lemon zest into the filling.

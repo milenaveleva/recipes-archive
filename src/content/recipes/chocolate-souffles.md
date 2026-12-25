@@ -90,16 +90,6 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 365
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 30.6
     fiber_g: 3.9
     sugar_g: 22.1
-    sodium_mg: 107
+    sodium_mg: 81
     availableCarb_g: 26.8
   glycemic:
     gi: 51
@@ -121,25 +111,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 2.3
+    nrf: 2.6
     nr: 29.8
-    lim: 27.4
+    lim: 27.1
     penalties:
       satFat: 14.3
       freeSugar: 11.9
-      sodium: 1.3
+      sodium: 1
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -190,7 +180,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -208,7 +197,7 @@ createdAt: "2026-12-22"
 
 1. Brush 6 soufflé dishes with olive oil and dust with cocoa powder. Run your finger around the rim of each dish so the soufflés rise more evenly.
 2. Melt the chocolate over a water bath and let it cool a little.
-3. Beat the egg yolks with the honey and a pinch of salt until pale, then add the melted chocolate, the instant coffee and the plant-based cream and stir until smooth.
+3. Beat the egg yolks with the honey until pale, then add the melted chocolate, the instant coffee and the plant-based cream and stir until smooth.
 4. Whisk the egg whites to stiff peaks, then gently fold them into the chocolate mixture in 2–3 batches.
 5. Spoon the mixture into the dishes and bake in a 180°C oven for 15–17 minutes.
 6. Serve at once: they sink quickly, and that is part of their charm.

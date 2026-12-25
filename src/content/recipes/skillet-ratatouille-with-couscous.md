@@ -122,16 +122,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -152,7 +142,7 @@ nutrition:
     carbs_g: 74.6
     fiber_g: 8.1
     sugar_g: 9.6
-    sodium_mg: 54
+    sodium_mg: 15
     availableCarb_g: 66.2
   glycemic:
     gi: 59
@@ -176,13 +166,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.9
+    nrf: 49.3
     nr: 50.9
-    lim: 2
+    lim: 1.6
     penalties:
       satFat: 1.5
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
@@ -258,7 +248,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. First prepare the ingredients: peel the onion and the garlic, then slice them thinly. Slice the courgette and the aubergine as well, and halve the cherry tomatoes. Deseed the bell pepper and cut it into larger cubes.
-2. Pour 600 ml water into a small pan and bring it to the boil. As soon as it boils, take it off the heat, stir in the couscous, season with salt, stir and cover. Leave the couscous to swell under the lid for 4-7 minutes.
-3. Meanwhile, heat 3 tablespoons of oil in a frying pan. Add the sliced onion, garlic, aubergine, courgette and pepper and fry for 3-4 minutes, stirring now and then. Then turn the heat down to medium, add the halved cherry tomatoes, the dried thyme, salt and pepper, and fry everything for another 3-4 minutes.
+2. Pour 600 ml water into a small pan and bring it to the boil. As soon as it boils, take it off the heat, stir in the couscous, stir and cover. Leave the couscous to swell under the lid for 4-7 minutes.
+3. Meanwhile, heat 3 tablespoons of oil in a frying pan. Add the sliced onion, garlic, aubergine, courgette and pepper and fry for 3-4 minutes, stirring now and then. Then turn the heat down to medium, add the halved cherry tomatoes, the dried thyme and pepper, and fry everything for another 3-4 minutes.
 4. Meanwhile, roughly tear the basil. Take the lid off the couscous and fluff it up with a fork.
 5. Once the vegetables are done, turn off the heat, stir in the basil and serve with the couscous.

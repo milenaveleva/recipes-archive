@@ -100,16 +100,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and baking
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp black pepper
     group: Seasoning and baking
     quantity: 1
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 49.3
     fiber_g: 8.3
     sugar_g: 6.5
-    sodium_mg: 997
+    sodium_mg: 425
     availableCarb_g: 40.9
   glycemic:
     gi: 63
@@ -160,26 +150,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.4
+    score: 7
+    band: high
+    nrf: 50.5
     nr: 64.8
-    lim: 19.3
+    lim: 14.2
     penalties:
       satFat: 10.4
       freeSugar: 0
-      sodium: 8.9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -262,7 +252,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash and peel the potatoes and carrots, then grate them coarsely into a bowl. Sprinkle with the salt, leave for 10 minutes, then squeeze out the excess liquid thoroughly.
+1. Wash and peel the potatoes and carrots, then grate them coarsely into a bowl. Leave for 10 minutes, then squeeze out the excess liquid thoroughly.
 2. Finely chop the onion, crush the garlic and chop the fresh parsley. Grate the trappista cheese.
 3. Add the onion, garlic and parsley to the squeezed vegetables. Crack in the eggs, sprinkle with the black pepper, sweet paprika and whole-wheat flour, and finally fold in half of the grated cheese. Mix well.
 4. Preheat the oven to 200 °C (top and bottom heat). Grease a large baking tray with the sunflower oil (or line it with baking paper and oil it thinly). Spread the vegetable mixture in it about 1.5–2 cm thick and scatter the rest of the cheese on top.

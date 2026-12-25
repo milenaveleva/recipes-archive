@@ -118,17 +118,6 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    group: Ranch dressing
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 g dill, fresh, finely chopped
     group: Ranch dressing
     quantity: 1
@@ -199,7 +188,7 @@ nutrition:
     carbs_g: 57.1
     fiber_g: 11.5
     sugar_g: 26.9
-    sodium_mg: 610
+    sodium_mg: 38
     availableCarb_g: 45.6
   glycemic:
     gi: 38
@@ -211,25 +200,25 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 8
     band: high
-    nrf: 73.8
+    nrf: 81.2
     nr: 92
-    lim: 18.2
+    lim: 10.8
     penalties:
       satFat: 2.1
       freeSugar: 8.1
-      sodium: 7.9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "chickpeas, dry, soaked and cooked"
@@ -309,7 +298,7 @@ updatedAt: "2026-12-22"
 1. Soak the chickpeas overnight, drain and simmer in fresh water for about 1 hour until tender; drain and cool.
 2. Bake the eggplant slices on a lined tray at 200°C (400°F) for about 20 minutes, turning once, until dry and crisp, then cut into bite-sized pieces.
 3. Toss the romaine, cucumber, chickpeas, tomatoes, eggplant and sprouts together in a large bowl.
-4. For the ranch, blend the zucchini, cashews, lemon juice, garlic powder, onion powder and salt until smooth, then stir in the dill and parsley.
+4. For the ranch, blend the zucchini, cashews, lemon juice, garlic powder and onion powder until smooth, then stir in the dill and parsley.
 5. For the honey mustard, whisk the lemon juice, honey, thyme and mustard until smooth.
 6. Divide the salad between two bowls, spoon over both dressings and serve.
 7. Microgreens work in place of the sprouts.

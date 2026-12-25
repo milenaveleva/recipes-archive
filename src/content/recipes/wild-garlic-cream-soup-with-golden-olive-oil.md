@@ -102,15 +102,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 359
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 11.9
     fiber_g: 1.3
     sugar_g: 4.2
-    sodium_mg: 1027
+    sodium_mg: 455
     availableCarb_g: 10.6
   glycemic:
     gi: 41
@@ -133,25 +124,25 @@ nutrition:
     measuredGiPct: 47
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
+    score: 4
+    band: low
+    nrf: 27.1
     nr: 38.4
-    lim: 18.2
+    lim: 11.2
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 12.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -225,8 +216,8 @@ createdAt: "2026-12-22"
 
 1. Boil the potatoes until tender and cut them into large cubes. Finely chop the onion.
 2. Heat 1½ tablespoons of olive oil in a saucepan over a medium heat, add the onion and sauté until translucent, stirring often. Pour in the 100 ml broth with the lemon juice and let it cook down completely.
-3. Add the rest of the broth and bring to the boil. Add the wild garlic, the cream, the potatoes, the nutmeg and a teaspoon of salt. Bring back to the boil, then cook for just 1 minute.
-4. Blend the hot soup with a stick blender until silky, then pass it through a fine sieve. Season with more salt if needed.
+3. Add the rest of the broth and bring to the boil. Add the wild garlic, the cream, the potatoes and the nutmeg. Bring back to the boil, then cook for just 1 minute.
+4. Blend the hot soup with a stick blender until silky, then pass it through a fine sieve.
 5. Warm the remaining olive oil in a small pan until fragrant. Drizzle it over the soup in the bowls to serve.
 6. You can also use frozen wild garlic; in that case you need 110 g once thawed.
 7. The potato thickens the soup naturally, so no flour is needed.

@@ -84,15 +84,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 26.6
     fiber_g: 3.3
     sugar_g: 7
-    sodium_mg: 836
+    sodium_mg: 255
     availableCarb_g: 22.5
   glycemic:
     gi: 52
@@ -124,25 +115,25 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 49.9
-    nr: 71.5
-    lim: 21.6
+    nrf: 56.8
+    nr: 71.4
+    lim: 14.7
     penalties:
       satFat: 11.7
       freeSugar: 0
-      sodium: 9.9
+      sodium: 3
     coverage: 1
     energySources:
       - name: "goat cheese"
@@ -228,8 +219,8 @@ createdAt: "2026-11-14"
 
 1. **Preparation and sautéing:** Preheat the oven to 190 °C and grease a ceramic or ovenproof dish of about 24-26 cm diameter with olive oil.
 2. Wash the kápia peppers, deseed them and cut them lengthwise into thin strips. Crush the garlic cloves finely.
-3. In a frying pan, heat 2 tablespoons of extra virgin olive oil, then add the pepper strips and garlic. Cook over medium heat for 6-8 minutes until the peppers are tender and lightly browned. Season with salt and pepper and stir in half of the thyme.
-4. **Assembly and baking:** In a bowl, whisk the eggs smooth with the flour using a hand whisk, then gradually pour in the oat milk. Whisk until lump-free and silky, like crêpe batter, then add a pinch of salt and pepper.
+3. In a frying pan, heat 2 tablespoons of extra virgin olive oil, then add the pepper strips and garlic. Cook over medium heat for 6-8 minutes until the peppers are tender and lightly browned. Season with pepper and stir in half of the thyme.
+4. **Assembly and baking:** In a bowl, whisk the eggs smooth with the flour using a hand whisk, then gradually pour in the oat milk. Whisk until lump-free and silky, like crêpe batter, then add a pinch of pepper.
 5. Spread the browned pepper strips evenly in the dish, crumble the soft goat cheese over them and sprinkle with the remaining thyme.
 6. Pour the oat milk and egg batter over the vegetables and cheese in the dish.
 7. Bake in the preheated oven for 30-35 minutes until the clafoutis is nicely golden brown and set in the middle. Let it rest for 10 minutes before serving.

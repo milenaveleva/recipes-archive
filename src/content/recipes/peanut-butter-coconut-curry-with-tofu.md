@@ -122,13 +122,6 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 490
@@ -139,7 +132,7 @@ nutrition:
     carbs_g: 69.1
     fiber_g: 5
     sugar_g: 3.4
-    sodium_mg: 553
+    sodium_mg: 362
     availableCarb_g: 64.1
   glycemic:
     gi: 68
@@ -163,13 +156,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
+    nrf: 23.8
     nr: 34.3
-    lim: 12.2
+    lim: 10.5
     penalties:
       satFat: 7.2
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown basmati or jasmine rice"
@@ -255,5 +248,4 @@ createdAt: "2026-11-14"
 5. Pour in the coconut milk and vegetable broth and bring to a gentle simmer.
 6. Add the tofu and cook for about 10 minutes until the sauce thickens.
 7. Add the spinach (or green beans) and the lime juice and cook for 2 more minutes.
-8. Taste and add salt as needed.
-9. Serve with the steamed rice.
+8. Serve with the steamed rice.

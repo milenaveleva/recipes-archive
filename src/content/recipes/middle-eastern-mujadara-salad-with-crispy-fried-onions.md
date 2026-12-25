@@ -91,16 +91,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Dressing and spices
     quantity: 1
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 83.4
     fiber_g: 13.2
     sugar_g: 14.2
-    sodium_mg: 1053
+    sodium_mg: 481
     availableCarb_g: 70.2
   glycemic:
     gi: 41
@@ -171,25 +161,25 @@ nutrition:
     measuredGiPct: 38
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
-    band: low
-    nrf: 28.6
+    score: 5
+    band: moderate
+    nrf: 32.8
     nr: 41.3
-    lim: 12.8
+    lim: 8.5
     penalties:
       satFat: 4.8
       freeSugar: 0.1
-      sodium: 7.9
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -269,11 +259,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the lentils, then cook them in lightly salted water until tender but still with a little bite (al dente, about 20-25 minutes). Drain and leave to cool to room temperature.
-2. Cook the bulgur in twice its volume of lightly salted boiling water for 10 minutes, then leave it covered to swell and cool.
+1. Rinse the lentils, then cook them in water until tender but still with a little bite (al dente, about 20-25 minutes). Drain and leave to cool to room temperature.
+2. Cook the bulgur in twice its volume of boiling water for 10 minutes, then leave it covered to swell and cool.
 3. Slice the onions into thin rings. Heat 2 tbsp of the olive oil in a frying pan, add the onions and fry over medium heat for 15-20 minutes until golden and crisp. Lift onto kitchen paper.
 4. Dice the cucumber and the cherry tomatoes. Finely chop the fresh parsley and mint leaves. Halve the pomegranate and tap out the seeds.
-5. In a small bowl, mix the remaining olive oil with the freshly squeezed lemon juice, ground cumin, salt and freshly ground black pepper.
+5. In a small bowl, mix the remaining olive oil with the freshly squeezed lemon juice, ground cumin and freshly ground black pepper.
 6. In a large salad bowl, toss the cooled lentils and bulgur with the cucumber, tomatoes and fresh herbs in the lemon-cumin dressing.
 7. Just before serving, pile the golden crispy onions on top, scatter with the juicy pomegranate seeds and crumble over the creamy feta.
 8. The salad is excellent warm or cold, and its flavours come together even more by the next day, so it makes a perfect make-ahead lunch.

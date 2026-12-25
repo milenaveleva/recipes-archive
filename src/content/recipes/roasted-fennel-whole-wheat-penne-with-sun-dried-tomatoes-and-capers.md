@@ -82,15 +82,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch fine salt
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 76.7
     fiber_g: 12.6
     sugar_g: 12.2
-    sodium_mg: 448
+    sodium_mg: 410
     availableCarb_g: 64.1
   glycemic:
     gi: 51
@@ -134,13 +125,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 45.5
-    lim: 7.9
+    nrf: 37.9
+    nr: 45.4
+    lim: 7.6
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 3.9
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -222,9 +213,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Put a large pot of water on to boil for the pasta. When it is boiling, salt it generously with fine salt, then add the 300 g dry penne and cook for 1 minute less than the package time so it stays perfectly al dente. Before draining, scoop out 1 cup (about 150 ml) of starchy cooking water.
+1. Put a large pot of water on to boil for the pasta. When it is boiling, then add the 300 g dry penne and cook for 1 minute less than the package time so it stays perfectly al dente. Before draining, scoop out 1 cup (about 150 ml) of starchy cooking water.
 2. Meanwhile, prepare the vegetables: wash the 2 fennel bulbs and set aside the nice green dill-like fronds for garnish. Halve the bulbs, remove the hard core and slice into thin strips. Slice the 3 cloves of fresh garlic finely, cut the 80 g sun-dried tomatoes into thin strips and drain the 25 g capers.
-3. In a wide frying pan, heat 40 ml extra virgin olive oil over medium heat. Add the sliced fennel, season with salt and pepper to taste and fry for 7-8 minutes until nicely tender and caramelised golden brown at the edges.
+3. In a wide frying pan, heat 40 ml extra virgin olive oil over medium heat. Add the sliced fennel, season with pepper to taste and fry for 7-8 minutes until nicely tender and caramelised golden brown at the edges.
 4. Add the thinly sliced garlic, sun-dried tomato strips, rinsed capers and a pinch of chilli flakes to the pan. Fry for another 1-2 minutes, stirring constantly, until the garlic smells fantastic, taking care not to burn it.
 5. Tip the drained hot penne into the pan with the fennel base. Add about 80-100 ml of the reserved pasta water and toss over high heat for 1 minute so the olive oil and the starchy cooking water form a silky, glossy emulsion in the ridges of the penne.
 6. Take off the heat, sprinkle with half of the grated Parmesan and toss once more. Divide among deep plates, sprinkle with the remaining Parmesan and the reserved fresh fennel fronds. Serve immediately, hot!

@@ -65,16 +65,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Kitchen basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Kitchen basics
     quantity: 1
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 57.7
     fiber_g: 6.8
     sugar_g: 2.2
-    sodium_mg: 2619
+    sodium_mg: 1474
     availableCarb_g: 50.9
   glycemic:
     gi: 54
@@ -135,8 +125,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -146,15 +136,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.3
+    nrf: 10.6
     nr: 31.2
-    lim: 27.9
+    lim: 20.6
     penalties:
       satFat: 11.1
       freeSugar: 0
-      sodium: 16.8
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -229,7 +219,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Bring the water to the boil in a medium pan with a teaspoon of salt. When it simmers, slowly sprinkle in the cornmeal while whisking constantly so it doesn't form lumps.
+1. Bring the water to the boil in a medium pan. When it simmers, slowly sprinkle in the cornmeal while whisking constantly so it doesn't form lumps.
 2. Turn the heat down low and cook the polenta for 10–12 minutes, stirring often, until thick and creamy and it comes away from the sides of the pan.
 3. Take it off the heat, stir in the olive oil, then fold in three quarters of the crumbled sheep's cheese. Taste and season with freshly ground black pepper.
 4. In a smaller pan, bring water to the boil with the vinegar. When it is simmering, stir a gentle whirlpool in the middle with a wooden spoon, then slide in the fresh eggs one at a time from a small bowl. Poach at a gentle simmer for exactly 3–3½ minutes, until the whites are set but the yolks are still runny. Lift them out with a slotted spoon and drain on kitchen paper.

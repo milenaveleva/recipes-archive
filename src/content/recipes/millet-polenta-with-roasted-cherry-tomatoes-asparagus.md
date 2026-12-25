@@ -112,17 +112,6 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
-  - raw: ½ tsp sea salt (optional)
-    group: Millet polenta
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 398
@@ -133,7 +122,7 @@ nutrition:
     carbs_g: 81.9
     fiber_g: 8.8
     sugar_g: 15.4
-    sodium_mg: 1694
+    sodium_mg: 1122
     availableCarb_g: 72.9
   glycemic:
     gi: 66
@@ -145,7 +134,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -155,15 +144,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
+    nrf: 45.4
     nr: 60.6
-    lim: 21.4
+    lim: 15.1
     penalties:
       satFat: 0.9
       freeSugar: 2
-      sodium: 18.5
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "millet"
@@ -249,7 +238,7 @@ updatedAt: "2026-12-22"
 2. Spread the cherry tomatoes on the sheet, drizzle with the honey and scatter the thyme over. Roast for 30–35 minutes until they collapse and split.
 3. Meanwhile pulse the millet in a food processor a few times so it is broken up but still has some larger bits.
 4. Soften the onion in a nonstick pot over medium-high heat for 3–5 minutes, adding a splash of water if it sticks, then stir in the garlic for a minute or two.
-5. Pour in the broth, bring it to a boil and stir in the ground millet. Cook for 12–15 minutes, stirring every few minutes, until the grains are soft and the liquid is absorbed. Season with salt if you like.
+5. Pour in the broth, bring it to a boil and stir in the ground millet. Cook for 12–15 minutes, stirring every few minutes, until the grains are soft and the liquid is absorbed.
 6. Steam the asparagus over boiling water for 4–5 minutes until just tender.
 7. Spoon the polenta into two bowls, top with the tomatoes and asparagus, squeeze over the lemon and sprinkle with red pepper flakes if you like.
 8. Rosemary can replace the thyme; use 1 tsp if dried.

@@ -72,16 +72,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Basic spices and oil
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 472
@@ -92,7 +82,7 @@ nutrition:
     carbs_g: 73.5
     fiber_g: 9.9
     sugar_g: 7.9
-    sodium_mg: 764
+    sodium_mg: 182
     availableCarb_g: 63.6
   glycemic:
     gi: 46
@@ -103,26 +93,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
+    nrf: 38.1
     nr: 42.8
-    lim: 10.1
+    lim: 4.7
     penalties:
       satFat: 2.4
       freeSugar: 0.6
-      sodium: 7
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -200,7 +190,7 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Making the tomato broth:** In a smaller pot, bring 800 ml of water to the boil with the tomato paste and the fine salt. Keep this tomato broth gently simmering while you make the pasta.
+1. **Making the tomato broth:** In a smaller pot, bring 800 ml of water to the boil with the tomato paste. Keep this tomato broth gently simmering while you make the pasta.
 2. **Frying and caramelising:** In a large, heavy-bottomed (preferably cast-iron) frying pan, heat the extra virgin olive oil. Add the finely chopped fresh garlic and the sliced red chilli peppers and fry over medium heat for 1-2 minutes until fragrant.
 3. Pour the passata into the pan, mix it with the garlic oil and simmer for 2 minutes. Lay the dry spaghetti lengthways directly on the sauce in the pan in a single layer.
 4. Leave the spaghetti to fry over high heat for 3-4 minutes without moving it, until the bottom caramelises and scorches. Carefully turn it over with tongs and fry the other side too, until a crisp surface forms on it.

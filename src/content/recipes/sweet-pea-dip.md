@@ -59,13 +59,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -83,7 +76,7 @@ nutrition:
     carbs_g: 17.3
     fiber_g: 7.8
     sugar_g: 5.2
-    sodium_mg: 198
+    sodium_mg: 7
     availableCarb_g: 9.6
   glycemic:
     gi: 31
@@ -95,25 +88,25 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.5
-    nr: 74.7
-    lim: 11.1
+    nrf: 67.9
+    nr: 74.6
+    lim: 6.7
     penalties:
       satFat: 5.9
       freeSugar: 0.6
-      sodium: 4.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "avocado"
@@ -189,5 +182,5 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Put the peas, avocado, lemon juice, garlic, cilantro, salt and pepper in a food processor or blender and blend until smooth.
+1. Put the peas, avocado, lemon juice, garlic, cilantro and pepper in a food processor or blender and blend until smooth.
 2. Taste, adjust the seasoning and serve with a few cilantro leaves on top.

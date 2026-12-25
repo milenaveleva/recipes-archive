@@ -135,16 +135,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 2 pinches salt, divided
-    quantity: 2
-    unit: pinches
-    item: salt
-    note: divided
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 pinches ground black pepper, divided
     quantity: 2
     unit: pinches
@@ -165,7 +155,7 @@ nutrition:
     carbs_g: 37.6
     fiber_g: 7.6
     sugar_g: 17.6
-    sodium_mg: 905
+    sodium_mg: 829
     availableCarb_g: 29.2
   glycemic:
     gi: 38
@@ -176,8 +166,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 38
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -189,13 +179,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 94.4
+    nrf: 95.3
     nr: 112.9
-    lim: 18.5
+    lim: 17.6
     penalties:
       satFat: 2.7
       freeSugar: 4.9
-      sodium: 10.9
+      sodium: 10
     coverage: 1
     energySources:
       - name: "plain firm tofu"
@@ -278,8 +268,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Prepare the vegetables: break the broccoli into small florets and slice the pepper and onion thinly. Finely chop the garlic and ginger, slice the carrots into rounds and finely chop the spring onions.
-2. Drain the tofu, pat it dry and cut it into rectangles of about 1 × 3 cm. Toss it in a little salt and pepper, then in 1 tablespoon of the cornstarch. Heat the rapeseed oil in a large frying pan and fry the tofu over a medium heat for 6–8 minutes, until golden and crisp.
-3. Meanwhile make the sauce: in a small bowl, mix the soy sauce, vegetable stock, honey and the remaining cornstarch (about 2 tablespoons). Season with a little salt and pepper and set aside.
+2. Drain the tofu, pat it dry and cut it into rectangles of about 1 × 3 cm. Toss it in a little pepper, then in 1 tablespoon of the cornstarch. Heat the rapeseed oil in a large frying pan and fry the tofu over a medium heat for 6–8 minutes, until golden and crisp.
+3. Meanwhile make the sauce: in a small bowl, mix the soy sauce, vegetable stock, honey and the remaining cornstarch (about 2 tablespoons). Season with a little pepper and set aside.
 4. Lift the fried tofu into a bowl. In the same pan, fry the garlic, ginger and carrot for 2–3 minutes. Then add the broccoli, pepper, spring onions and frozen green beans. Stir-fry for another 2–3 minutes, then return the tofu to the pan.
-5. Stir the sauce again and pour it into the pan. Cook for 2–3 minutes, stirring constantly, until the sauce thickens. Take off the heat and season with salt and pepper to taste. Serve with brown rice or rice noodles.
+5. Stir the sauce again and pour it into the pan. Cook for 2–3 minutes, stirring constantly, until the sauce thickens. Take off the heat and season with pepper to taste. Serve with brown rice or rice noodles.
 6. Garnish with white sesame seeds and fresh coriander for a more authentic Asian flavour.

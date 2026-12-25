@@ -57,15 +57,6 @@ ingredients:
     fdcId: 170919
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp orange zest
     quantity: 1
     unit: tsp
@@ -85,7 +76,7 @@ nutrition:
     carbs_g: 7.9
     fiber_g: 1.1
     sugar_g: 3.8
-    sodium_mg: 25
+    sodium_mg: 1
     availableCarb_g: 6.7
   glycemic:
     gi: 56
@@ -97,7 +88,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -108,13 +99,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.1
+    nrf: 25.9
     nr: 35.6
-    lim: 10.5
+    lim: 9.7
     penalties:
       satFat: 4.2
       freeSugar: 5.4
-      sodium: 0.9
+      sodium: 0
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -157,7 +148,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -174,7 +164,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Beat the olive oil and honey together in a large bowl with an electric whisk or a wooden spoon until well blended.
-2. In another bowl, mix the almond flour, rice flour, salt, cardamom and orange zest. Add it to the wet mixture a third at a time, mixing well after each addition.
+2. In another bowl, mix the almond flour, rice flour, cardamom and orange zest. Add it to the wet mixture a third at a time, mixing well after each addition.
 3. Halve the dough. Put each half on a sheet of baking paper and shape it into a log about 4 cm thick and 20 cm long, using the paper to help roll it smooth.
 4. Chill the logs for 2 hours in the fridge or 1 hour in the freezer, until firm.
 5. Heat the oven to 175 °C and line a baking tray with baking paper.

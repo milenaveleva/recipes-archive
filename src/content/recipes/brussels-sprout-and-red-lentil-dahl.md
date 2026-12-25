@@ -129,16 +129,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -180,7 +170,7 @@ nutrition:
     carbs_g: 125.1
     fiber_g: 18
     sugar_g: 12.3
-    sodium_mg: 1152
+    sodium_mg: 580
     availableCarb_g: 107
   glycemic:
     gi: 51
@@ -191,8 +181,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -202,15 +192,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45
+    score: 7
+    band: high
+    nrf: 48.2
     nr: 57.8
-    lim: 12.8
+    lim: 9.6
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 6.5
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -224,7 +214,7 @@ nutrition:
   micronutrients:
     manganese: 167
     vitK: 158
-    copper: 141
+    copper: 140
     vitC: 125
     iron: 68
     thiamin: 58
@@ -239,7 +229,7 @@ nutrition:
     selenium: 30
     vitE: 27
     riboflavin: 18
-    calcium: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
@@ -297,9 +287,9 @@ createdAt: "2026-12-22"
 1. Trim the Brussels sprouts, remove the dry outer leaves and halve them. Peel and finely chop the onion, garlic and ginger. Rinse the red lentils thoroughly in a sieve under cold water.
 2. Heat the olive oil in a large pan over medium heat. Add the onion and cook for 3–4 minutes until translucent, then stir in the crushed garlic and grated ginger and fry for another minute until fragrant.
 3. Add the garam masala, turmeric and cumin and stir over low heat for half a minute so the aromas bloom, taking care not to burn them.
-4. Add the halved Brussels sprouts and fry for 2–3 minutes until lightly charred. Stir in the rinsed lentils, the chopped tomatoes, the vegetable broth and the coconut milk, and season with the salt.
+4. Add the halved Brussels sprouts and fry for 2–3 minutes until lightly charred. Stir in the rinsed lentils, the chopped tomatoes, the vegetable broth and the coconut milk.
 5. Bring to the boil, then turn the heat down low. Cover and simmer for 20–25 minutes, stirring now and then, until the lentils are silky and creamy and the sprouts are tender but still hold their shape. If it gets too thick, add a little more broth or water.
-6. Meanwhile, cook the brown basmati rice in twice its volume of lightly salted water until tender, then let it rest covered for a few minutes.
+6. Meanwhile, cook the brown basmati rice in twice its volume of water until tender, then let it rest covered for a few minutes.
 7. Take the thick, fragrant dahl off the heat and squeeze in the lime juice. Serve in deep bowls with the warm rice, scattered with roughly chopped coriander.
 8. Searing the sprouts first gives them a sweet, nutty caramelised edge that contrasts beautifully with the creamy, spiced lentils.
 9. For more heat, fry half a finely chopped fresh chilli with the garlic, or add a pinch of chilli flakes.

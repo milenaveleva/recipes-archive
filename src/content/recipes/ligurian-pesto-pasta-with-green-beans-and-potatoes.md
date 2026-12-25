@@ -91,16 +91,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp black pepper
     group: Ingredients
     quantity: 0.5
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 72.1
     fiber_g: 10
     sugar_g: 4.2
-    sodium_mg: 728
+    sodium_mg: 155
     availableCarb_g: 62.1
   glycemic:
     gi: 52
@@ -132,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 4
     band: low
-    nrf: 26.3
+    nrf: 30.7
     nr: 36
-    lim: 9.7
+    lim: 5.2
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 5.7
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -231,9 +221,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes and cut them into small cubes of about 1.5 cm. Trim the green beans and cut them into 3–4 cm pieces. Bring a large pot of plenty of water to the boil, then add the salt.
+1. Peel the potatoes and cut them into small cubes of about 1.5 cm. Trim the green beans and cut them into 3–4 cm pieces. Bring a large pot of plenty of water to the boil.
 2. When the water is at a rolling boil, add the diced potatoes. Cook for 3 minutes, then add the penne and the green beans. Cook everything together for the time on the pasta packet (about 10–11 minutes), until the pasta is al dente and the potatoes and beans are tender.
-3. While the pasta cooks, make the fresh pesto: toast the pine nuts in a dry frying pan over low heat until golden, then leave to cool. Put the fresh basil leaves, the peeled garlic, the toasted pine nuts, the grated Parmesan, a pinch of salt and freshly ground black pepper into a food processor. Pour in the olive oil and blitz until creamy but still slightly rustic.
+3. While the pasta cooks, make the fresh pesto: toast the pine nuts in a dry frying pan over low heat until golden, then leave to cool. Put the fresh basil leaves, the peeled garlic, the toasted pine nuts, the grated Parmesan and a pinch of freshly ground black pepper into a food processor. Pour in the olive oil and blitz until creamy but still slightly rustic.
 4. Before draining the pasta, scoop out a small cupful (about 100 ml) of the cooking water. Drain the pasta and vegetables together, then return them to the pot or a large mixing bowl.
 5. Add the fresh pesto to the pasta and mix well, loosening with 2–3 tablespoons of the hot cooking water as needed so the sauce coats the penne silkily. Serve warm straight away, sprinkled with a little more grated Parmesan and garnished with basil leaves.
 6. When making the pesto, make sure the processor blade does not overheat, so the basil keeps its bright green colour and fresh aroma.

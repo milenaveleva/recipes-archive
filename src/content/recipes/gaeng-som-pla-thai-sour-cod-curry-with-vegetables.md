@@ -259,9 +259,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the jasmine rice well in cold water, then cook it covered in twice its volume of lightly salted water for about 12–15 minutes until tender.
+1. Rinse the jasmine rice well in cold water, then cook it covered in twice its volume of water for about 12–15 minutes until tender.
 2. Check the cod fillet for bones and remove any, then cut it into bite-sized pieces of about 4–5 cm. Prepare the vegetables: cut the cabbage into larger pieces, slice the carrots into rounds and trim the ends of the green beans.
-3. In a mortar or small food processor, pound the shallots, garlic, chopped red chilli and ground turmeric with a pinch of salt to a fragrant curry paste.
+3. In a mortar or small food processor, pound the shallots, garlic, chopped red chilli and ground turmeric to a fragrant curry paste.
 4. In a deep saucepan, bring about 800 ml water to the boil, then add the curry paste, the tamarind paste, the fish sauce and the honey. Stir well and boil for 3–4 minutes so the flavours come together. Taste it: it should be pleasantly sour with a salty-sweet balance.
 5. Add the carrots and green beans to the boiling curry broth and cook over medium heat for 4–5 minutes. Then add the cabbage and cook for 2 more minutes, so the vegetables stay pleasantly crunchy.
 6. Lower the heat to a gentle simmer and carefully add the cod pieces. Poach gently without stirring (just shake the pan lightly so the fish does not break) for about 4–5 minutes, until the cod is opaque, tender and flaky.

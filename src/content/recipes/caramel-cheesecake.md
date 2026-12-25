@@ -113,16 +113,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: ¼ tsp salt
-    group: Pantry
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 646
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 33.1
     fiber_g: 2.7
     sugar_g: 23.5
-    sodium_mg: 393
+    sodium_mg: 336
     availableCarb_g: 30.4
   glycemic:
     gi: 51
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.5
+    nrf: -5.1
     nr: 20.3
-    lim: 25.8
+    lim: 25.4
     penalties:
       satFat: 17
       freeSugar: 6.2
-      sodium: 2.6
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "cream cheese"
@@ -213,7 +203,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -231,6 +220,6 @@ createdAt: "2026-12-22"
 2. Crush the biscuits finely in a food processor, or put them in a bag and crush them with a rolling pin. Mix them with the olive oil for the base, then press the mixture into the bottom and up the sides of the tin in an even layer. Pack the base down firmly with a flat-bottomed glass.
 3. In a large bowl, beat the cream cheese with a hand mixer (about 60-90 seconds). Beating constantly, add the eggs one at a time, then mix in the plant-based sour cream, the 100 g of honey for the filling and the vanilla extract. Beat for a few more seconds until the mixture is smooth. Pour the cream onto the biscuit base, put it in the oven and bake at 160 °C for 85-95 minutes.
 4. After baking, leave the cheesecake to cool in the open oven for 2 hours. Then take it out and let it cool for another 1-2 hours at room temperature.
-5. Meanwhile, make the caramel sauce. Put the 100 g of honey for the sauce in a medium frying pan and heat it over low to medium heat for 4-6 minutes until it darkens and caramelises. Do not stir, just watch it so it does not burn. Meanwhile, warm the plant-based cream in a small saucepan. When the honey has caramelised, pour in the warm cream and stir until smooth. Add the olive oil for the sauce and stir it in. Cook over low heat for another 1-2 minutes. Take it off the heat, stir in the salt and leave to cool for at least 10-15 minutes.
+5. Meanwhile, make the caramel sauce. Put the 100 g of honey for the sauce in a medium frying pan and heat it over low to medium heat for 4-6 minutes until it darkens and caramelises. Do not stir, just watch it so it does not burn. Meanwhile, warm the plant-based cream in a small saucepan. When the honey has caramelised, pour in the warm cream and stir until smooth. Add the olive oil for the sauce and stir it in. Cook over low heat for another 1-2 minutes. Take it off the heat and leave to cool for at least 10-15 minutes.
 6. Pour the caramel sauce over the cooled cheesecake and serve.
 7. If you would rather not make a sauce at all, add another 50 g of honey to the cheesecake filling.

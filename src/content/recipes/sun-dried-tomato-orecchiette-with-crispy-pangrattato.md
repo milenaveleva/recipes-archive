@@ -90,16 +90,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 77.3
     fiber_g: 11
     sugar_g: 10.8
-    sodium_mg: 974
+    sodium_mg: 402
     availableCarb_g: 66.3
   glycemic:
     gi: 54
@@ -131,26 +121,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 28.5
+    score: 5
+    band: moderate
+    nrf: 32.6
     nr: 40.4
-    lim: 11.9
+    lim: 7.8
     penalties:
       satFat: 4.6
       freeSugar: 0.2
-      sodium: 7
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
@@ -229,8 +219,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil and salt it well. Cook the orecchiette 1–2 minutes less than the packet says, so it stays firm and al dente. Before draining, scoop out a mugful (about 150 ml) of the starchy cooking water for the sauce.
-2. In a frying pan, heat 1 tbsp olive oil. Add the breadcrumbs and one finely grated garlic clove. Toast over medium heat, stirring constantly, for 2–3 minutes until golden and fragrant (this is the Italians' favourite crunchy topping, pangrattato). Tip into a small bowl to cool and toss with a pinch of salt.
+1. Bring a large pot of water to the boil. Cook the orecchiette 1–2 minutes less than the packet says, so it stays firm and al dente. Before draining, scoop out a mugful (about 150 ml) of the starchy cooking water for the sauce.
+2. In a frying pan, heat 1 tbsp olive oil. Add the breadcrumbs and one finely grated garlic clove. Toast over medium heat, stirring constantly, for 2–3 minutes until golden and fragrant (this is the Italians' favourite crunchy topping, pangrattato). Tip into a small bowl to cool and toss.
 3. In the same pan, heat the remaining olive oil (you can use some of the flavoured oil from the sun-dried tomato jar too). Add the sliced chilli and the remaining 3 thinly sliced garlic cloves. Fry over low to medium heat for 1 minute, taking care they do not burn.
 4. Add the sun-dried tomatoes cut into strips and fry for 2 minutes so they release their deep, sweet flavour. Season with freshly ground black pepper.
 5. Tip the cooked pasta into the pan with the sun-dried tomato base. Add 4–5 tablespoons of the reserved cooking water and toss over high heat for 1 minute, until the oil and the starchy water form a glossy, creamy coating on the pasta.

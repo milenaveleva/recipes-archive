@@ -60,15 +60,6 @@ ingredients:
     fdcId: 169103
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -107,7 +98,7 @@ nutrition:
     carbs_g: 31.6
     fiber_g: 2.3
     sugar_g: 28.3
-    sodium_mg: 450
+    sodium_mg: 164
     availableCarb_g: 29.3
   glycemic:
     gi: 56
@@ -118,26 +109,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 12.1
+    nrf: 17.8
     nr: 47.5
-    lim: 35.4
+    lim: 29.7
     penalties:
       satFat: 3.4
       freeSugar: 23
-      sodium: 9
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -200,7 +191,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the olive oil in a large sauté pan with a tight lid over a high heat.
-2. Add the carrots, honey, orange juice, zest, mustard if using, salt and pepper, stir to coat and bring to the boil.
+2. Add the carrots, honey, orange juice, zest, mustard if using and pepper, stir to coat and bring to the boil.
 3. Cover, lower the heat and cook for about 4 minutes, then uncover and keep cooking for around 15 minutes, shaking the pan now and then, until the carrots are tender and glazed. Put the lid back on for a while if the liquid runs low before they are done.
 4. Serve hot, scattered with the parsley.
 5. Bigger carrots may need a splash of water and longer cooking; full-size carrots can be cut into 1 cm sticks about 8 cm long.

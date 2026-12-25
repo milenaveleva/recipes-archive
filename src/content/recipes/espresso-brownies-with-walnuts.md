@@ -1,6 +1,6 @@
 ---
 title: Espresso Brownies with Walnuts
-description: Fudgy dark chocolate and espresso brownies made with olive oil, honey and whole-wheat flour, topped with walnuts and flaky salt.
+description: Fudgy dark chocolate and espresso brownies made with olive oil, honey and whole-wheat flour, topped with walnuts.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13364_1787933924475_fudgy-espresso-brownies-with-walnuts-and-sea-salt_6a441c02.jpg
 source:
   name: kifli.hu
@@ -87,16 +87,6 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Brownie batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 30 g walnuts, roughly chopped
     group: Topping
     quantity: 30
@@ -107,16 +97,6 @@ ingredients:
     fdcId: 170187
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch flaky salt
-    group: Topping
-    quantity: 1
-    unit: pinch
-    item: flaky salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 365
@@ -127,7 +107,7 @@ nutrition:
     carbs_g: 36.1
     fiber_g: 4
     sugar_g: 23.2
-    sodium_mg: 57
+    sodium_mg: 23
     availableCarb_g: 32.1
   glycemic:
     gi: 59
@@ -150,13 +130,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.4
+    nrf: 0.8
     nr: 23.8
-    lim: 23.3
+    lim: 22.9
     penalties:
       satFat: 10
       freeSugar: 12.6
-      sodium: 0.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -231,8 +211,8 @@ createdAt: "2026-12-22"
 4. Meanwhile, preheat the oven to 180 °C and line a 20 × 20 cm square tin with baking paper.
 5. In a mixing bowl, whisk the 2 whole eggs, the egg yolk and the remaining 100 g honey with an electric mixer for about 5 minutes into a pale, thick, foamy cream.
 6. Gently fold the cooled chocolate and espresso mixture into the whisked eggs.
-7. Sift in the flour, the Dutch-process cocoa and a pinch of salt, then fold together with a spatula into a smooth, fairly thick batter.
-8. Pour the batter into the prepared tin, smooth the top, then sprinkle with the roughly chopped walnuts and the flaky sea salt.
+7. Sift in the flour, the Dutch-process cocoa, then fold together with a spatula into a smooth, fairly thick batter.
+8. Pour the batter into the prepared tin, smooth the top, then sprinkle with the roughly chopped walnuts.
 9. Bake in the preheated oven for 20-25 minutes. The perfect brownie has a glossy, finely cracked top while the centre stays fudgy.
 10. Leave to cool in the tin for 15 minutes, then lift out onto a board, cut into 9 squares and serve.
 11. Do not overbake: the brownies are perfect when a skewer comes out not completely dry but with a few moist chocolate crumbs clinging to it.

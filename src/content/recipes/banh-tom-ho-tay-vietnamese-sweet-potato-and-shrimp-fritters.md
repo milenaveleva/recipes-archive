@@ -63,16 +63,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: ¾ tsp fine salt
-    group: For the batter and crispy shrimp
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 60 ml sunflower oil, for frying
     group: For frying
     quantity: 60
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 66.6
     fiber_g: 5.4
     sugar_g: 12.5
-    sodium_mg: 2064
+    sodium_mg: 1587
     availableCarb_g: 61.2
   glycemic:
     gi: 55
@@ -179,7 +169,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -191,13 +181,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40
+    nrf: 44.3
     nr: 63.3
-    lim: 23.4
+    lim: 19
     penalties:
       satFat: 1.8
       freeSugar: 2.7
-      sodium: 18.9
+      sodium: 14.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -281,8 +271,8 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation and mixing the batter:** Peel the sweet potato and cut it into matchstick-thin (julienne) strips with a sharp knife or mandoline. Soak in cold water for 10 minutes to remove excess starch, then dry thoroughly with paper towels.
-2. Wash and peel the shrimp (you can leave the tail on for looks if you like), wipe them completely dry and sprinkle with a pinch of salt.
-3. In a bowl, mix the brown rice flour, cornstarch, ground turmeric and fine salt. Gradually pour in about 150 ml of cold water and whisk into a smooth, thick pancake-batter consistency. Fold in the dried sweet potato strips so the batter coats every strand.
+2. Wash and peel the shrimp (you can leave the tail on for looks if you like), wipe them completely dry.
+3. In a bowl, mix the brown rice flour, cornstarch and ground turmeric. Gradually pour in about 150 ml of cold water and whisk into a smooth, thick pancake-batter consistency. Fold in the dried sweet potato strips so the batter coats every strand.
 4. **Making the nước chấm dipping sauce:** In a small bowl, mix 4 tablespoons (about 60 ml) of warm water with the honey until the honey has completely dissolved. Add the fish sauce and the freshly squeezed lime juice. Stir in the finely crushed garlic and the thinly sliced red chilli. Taste: the flavour should be perfectly balanced between sweet, salty, sour and spicy notes.
 5. **Frying until golden brown and serving:** In a deeper pan, heat the sunflower oil to medium-high heat (about 170-175 °C). Put a portion of the battered sweet potato strips on a flat slotted spatula or ladle, shape it into a palm-sized fritter, then lay 1-2 shrimp on top, pressing them lightly into the mixture.
 6. Carefully slide the shaped fritter into the hot oil. Fry for 3-4 minutes per side until the sweet potato is crispy golden and the shrimp is nicely pink. Lift out onto a rack or paper towel to drain.

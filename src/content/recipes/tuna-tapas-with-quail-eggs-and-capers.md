@@ -139,16 +139,6 @@ ingredients:
     fdcId: 174091
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 16.8
     fiber_g: 1.7
     sugar_g: 0.8
-    sodium_mg: 284
+    sodium_mg: 265
     availableCarb_g: 15.1
   glycemic:
     gi: 63
@@ -180,25 +170,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.1
+    nrf: 23.7
     nr: 35.4
-    lim: 12.2
+    lim: 11.6
     penalties:
       satFat: 3.3
       freeSugar: 0.1
-      sodium: 8.9
+      sodium: 8.3
     coverage: 0.95
     energySources:
       - name: "whole-wheat baguette"
@@ -267,7 +257,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the cottage cheese, Greek yogurt, mustard, salt, pepper and lemon juice until creamy.
+1. In a bowl, mix the cottage cheese, Greek yogurt, mustard, pepper and lemon juice until creamy.
 2. Put the drained tuna in another bowl and add the chopped chives, dill and spring onion and the chopped hard-boiled egg. Finally fold in the seasoned cheese mixture.
 3. Mix gently with a spatula without beating, so the spread keeps its texture.
 4. Put the quail eggs into cold water, bring to the boil and cook for exactly 80–90 seconds. Cool them, then peel.

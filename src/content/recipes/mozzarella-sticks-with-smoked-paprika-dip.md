@@ -123,16 +123,6 @@ ingredients:
     fdcId: 88143836
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dip
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 514
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 28.7
     fiber_g: 4.6
     sugar_g: 4.6
-    sodium_mg: 797
+    sodium_mg: 758
     availableCarb_g: 24
   glycemic:
     gi: 48
@@ -155,7 +145,7 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -167,13 +157,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.2
+    nrf: 31.5
     nr: 48.4
-    lim: 17.3
+    lim: 16.9
     penalties:
       satFat: 9.8
       freeSugar: 0.7
-      sodium: 6.7
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -252,8 +242,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the mozzarella into sticks about 1 cm thick. Beat the eggs with a little salt, and mix the breadcrumbs with the Italian seasoning.
+1. Cut the mozzarella into sticks about 1 cm thick. Beat the eggs, and mix the breadcrumbs with the Italian seasoning.
 2. Dip the cheese sticks first in the egg, then in the seasoned breadcrumbs. Freeze for 30 minutes. Then repeat the coating: dip again in egg, then in breadcrumbs, pressing the crumbs firmly onto the cheese so it does not leak while frying. Return to the freezer for another hour.
-3. Meanwhile make the dip. Mix the plant-based sour cream with the ketchup, crushed garlic and smoked paprika. Season with salt to taste and add the finely chopped chilli and basil. Chill until serving.
+3. Meanwhile make the dip. Mix the plant-based sour cream with the ketchup, crushed garlic and smoked paprika. Add the finely chopped chilli and basil. Chill until serving.
 4. Deep-fry the frozen cheese sticks in plenty of hot oil until golden. Lift out onto kitchen paper to absorb the excess oil. Serve with the cold dip.
 5. About 60 % of the breadcrumbs end up on the sticks; about 10 % of the frying oil (≈ 46 g) is absorbed.

@@ -100,16 +100,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pantry
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 81.9
     fiber_g: 11.3
     sugar_g: 18.3
-    sodium_mg: 1142
+    sodium_mg: 570
     availableCarb_g: 68.8
   glycemic:
     gi: 48
@@ -142,24 +132,24 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14
+    nrf: 17.8
     nr: 28.9
-    lim: 14.9
+    lim: 11.1
     penalties:
       satFat: 5.9
       freeSugar: 1.4
-      sodium: 7.6
+      sodium: 3.8
     coverage: 0.94
     energySources:
       - name: "whole-wheat orzo"
@@ -238,7 +228,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat 1 tablespoon of the olive oil in a deep frying pan. Add the dry orzo and toast over medium heat for 2–3 minutes until golden and nutty.
-2. Pour in the hot vegetable stock, add a pinch of salt, bring to the boil, then turn the heat down. Cover and simmer for about 9–10 minutes until the pasta is tender but still al dente and has absorbed the stock. Turn off the heat and leave to rest, keeping warm.
+2. Pour in the hot vegetable stock, bring to the boil, then turn the heat down. Cover and simmer for about 9–10 minutes until the pasta is tender but still al dente and has absorbed the stock. Turn off the heat and leave to rest, keeping warm.
 3. Toast the roughly chopped walnuts in a dry frying pan for 2–3 minutes until fragrant, then tip onto a small plate to cool.
 4. Wash and core the pears and cut into thin wedges or dice. Heat 1 tablespoon of the olive oil in the same pan, drizzle in the honey, then add the pear slices. Fry over higher heat for 3–4 minutes until the edges caramelise but the pears keep their shape.
 5. Toss the warm orzo with the fresh rocket in a large bowl so the leaves just wilt slightly in the heat. Season with a little freshly ground black pepper and the remaining olive oil.

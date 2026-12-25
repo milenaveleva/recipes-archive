@@ -45,16 +45,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Crisp dough
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 7 g dried yeast
     group: Crisp dough
     quantity: 7
@@ -101,16 +91,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch flaky salt
-    group: Cheese topping
-    quantity: 1
-    unit: pinch
-    item: flaky salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 665
@@ -121,7 +101,7 @@ nutrition:
     carbs_g: 72.4
     fiber_g: 11.1
     sugar_g: 0.5
-    sodium_mg: 1312
+    sodium_mg: 701
     availableCarb_g: 61.2
   glycemic:
     gi: 69
@@ -133,24 +113,24 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 15
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.4
+    score: 3
+    band: low
+    nrf: 22.4
     nr: 36.6
-    lim: 18.2
+    lim: 14.2
     penalties:
       satFat: 9.7
       freeSugar: 0
-      sodium: 8.6
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -164,8 +144,8 @@ nutrition:
   micronutrients:
     manganese: 156
     selenium: 53
-    copper: 52
     thiamin: 51
+    copper: 51
     phosphorus: 46
     zinc: 46
     calcium: 38
@@ -179,7 +159,6 @@ nutrition:
     vitB6: 19
     pantothenicAcid: 17
     vitE: 13
-    potassium: 10
   processing:
     minimallyProcessedPct: 65.6
     ultraProcessedPct: 0
@@ -210,7 +189,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
@@ -226,12 +204,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a mixing bowl, combine the flour with the dried yeast and fine salt.
+1. In a mixing bowl, combine the flour with the dried yeast.
 2. Add the lukewarm water and 20 ml of the olive oil (keep the remaining 10 ml for brushing). Knead into a smooth, elastic dough for 8–10 minutes by hand or with a stand mixer.
 3. Shape the dough into a ball, oil the surface lightly, then cover and leave in a warm place for 45–60 minutes until doubled in size.
 4. Preheat the oven to its maximum (230–250 °C, fan), and if you have a pizza stone or an upturned baking tray, heat it in the lower third of the oven.
 5. Turn the risen dough onto a floured surface, divide it in two and roll each half out very thinly (2–3 mm thick) into a rectangle or oval. Place on a baking tray lined with baking paper.
-6. Drizzle the dough with the reserved olive oil, then spread over the drained, torn mozzarella, the finely grated pecorino and the Parmesan. Sprinkle with the finely chopped rosemary leaves and a pinch of flaky salt.
+6. Drizzle the dough with the reserved olive oil, then spread over the drained, torn mozzarella, the finely grated pecorino and the Parmesan. Sprinkle with the finely chopped rosemary leaves.
 7. Bake in the hot oven for 8–10 minutes, until the edges are golden and blistered-crisp and the cheeses have melted and browned lightly. Cut into slices and serve hot.
 8. The secret of Roman scrocchiarella is a very hot oven and thin dough: this gives the characteristic crackling texture of Roman pizzerias (scrocchiare means to crunch in Italian).
 9. Just before serving, drizzle with a few drops of good olive oil, or serve with fresh cherry tomatoes and rocket.

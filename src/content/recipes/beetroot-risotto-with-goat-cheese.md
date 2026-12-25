@@ -132,15 +132,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -160,7 +151,7 @@ nutrition:
     carbs_g: 84.3
     fiber_g: 7.3
     sugar_g: 14.8
-    sodium_mg: 2428
+    sodium_mg: 1951
     availableCarb_g: 77
   glycemic:
     gi: 63
@@ -172,7 +163,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -182,15 +173,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 6.4
+    nrf: 8.7
     nr: 28.7
-    lim: 22.4
+    lim: 20
     penalties:
       satFat: 9.9
       freeSugar: 0.3
-      sodium: 12.1
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -203,7 +194,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 159
-    copper: 47
+    copper: 46
     magnesium: 40
     vitE: 38
     vitB6: 37
@@ -275,7 +266,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Roast the beetroot in the oven. Sprinkle a spoonful of sea salt onto a piece of foil, add a crushed garlic clove and 1–2 sprigs of thyme, wrap the beetroot in it and roast at 160 °C (320 °F) for about 1 hour.
+1. Roast the beetroot in the oven. Put a crushed garlic clove and 1–2 sprigs of thyme on a piece of foil, wrap the beetroot in it and roast at 160 °C (320 °F) for about 1 hour.
 2. Peel them while still warm. Cut half into wedges and blend the other half until smooth with the mascarpone.
 3. For the risotto, heat the broth and keep it hot.
 4. Finely chop the onion and sauté it with the crushed garlic in the olive oil.
@@ -283,5 +274,5 @@ createdAt: "2026-11-14"
 6. Pour in the first 200 ml of hot vegetable broth and stir it in.
 7. The rice absorbs it in about 2 minutes, then you can keep adding the rest of the hot broth.
 8. Add it one ladleful at a time, as much as the rice takes up, making sure the grains always stay under the liquid and the risotto keeps simmering gently. Brown arborio needs about 40-45 minutes and more broth than white risotto rice. These two points are very important!
-9. When the rice is almost tender, season with salt, pepper, a few drops of lemon juice and the mascarpone-beetroot puree. Always leave the result a little looser, because it will thicken by the time it reaches the table. Stir in the olive oil and grated Parmesan only at the very end with a wooden spoon or silicone spatula. The ideal texture is when it spreads slightly on the plate by itself once served.
+9. When the rice is almost tender, season with pepper, a few drops of lemon juice and the mascarpone-beetroot puree. Always leave the result a little looser, because it will thicken by the time it reaches the table. Stir in the olive oil and grated Parmesan only at the very end with a wooden spoon or silicone spatula. The ideal texture is when it spreads slightly on the plate by itself once served.
 10. Serve with good soft goat cheese, the roasted beetroot wedges, a few beet leaves and fresh herbs; you can brighten it with a little grated lemon zest or preserved lemon.

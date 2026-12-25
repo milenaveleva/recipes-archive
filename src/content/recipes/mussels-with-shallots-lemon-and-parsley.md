@@ -93,14 +93,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: steamed
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: steamed
 nutrition:
   perServing:
     energyKcal: 425
@@ -111,7 +103,7 @@ nutrition:
     carbs_g: 32.7
     fiber_g: 4.1
     sugar_g: 5.1
-    sodium_mg: 1004
+    sodium_mg: 813
     availableCarb_g: 28.6
   glycemic:
     gi: 52
@@ -122,26 +114,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 65
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
+    nrf: 34.7
     nr: 48.3
-    lim: 15.6
+    lim: 13.6
     penalties:
       satFat: 4.1
       freeSugar: 1.2
-      sodium: 10.3
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -219,7 +211,7 @@ createdAt: "2026-12-22"
 1. Clean the mussels and throw away any that are open. Put the closed ones in a large bowl of ice-cold water and leave them to soak for 10 minutes.
 2. Pick the parsley leaves off the stalks, chop them and set the stalks aside. Chop the shallots too. In a pan over medium heat, warm half the olive oil and soften the shallots in it. Add the parsley stalks, then turn the heat up to maximum.
 3. Add the rinsed mussels and stir for half a minute. Pour in the broth and 1½ tablespoons of the lemon juice, add 2 pinches of pepper, cover and steam for 3 minutes.
-4. Remove the lid, add 50 ml hot water, stir, cover again and steam for another 2 minutes. Take off the heat and discard any mussels that have not opened. Add the remaining lemon juice and salt if needed. Stir in the remaining olive oil and the chopped parsley and toss well.
+4. Remove the lid, add 50 ml hot water, stir, cover again and steam for another 2 minutes. Take off the heat and discard any mussels that have not opened. Add the remaining lemon juice. Stir in the remaining olive oil and the chopped parsley and toss well.
 5. Serve with bread and a lemon wedge.
 6. Fresh mussels should be closed, not dried out, and cooked within 3 days of leaving the farm, or the same day if eaten raw. Scrub them thoroughly with a brush, and after cooking throw away any that have not opened.
 7. If a mussel is slightly open, hold it in the fingers of one hand and tap it firmly with the other. If it is fresh and alive, it will close.

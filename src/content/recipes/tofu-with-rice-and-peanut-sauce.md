@@ -167,15 +167,6 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 pinches salt
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 742
@@ -186,7 +177,7 @@ nutrition:
     carbs_g: 92.1
     fiber_g: 10.5
     sugar_g: 14.4
-    sodium_mg: 823
+    sodium_mg: 721
     availableCarb_g: 81
   glycemic:
     gi: 61
@@ -198,7 +189,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -210,13 +201,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49
+    nrf: 49.6
     nr: 58.2
-    lim: 9.2
+    lim: 8.6
     penalties:
       satFat: 3.3
       freeSugar: 1
-      sodium: 4.8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -228,7 +219,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 180
+    manganese: 179
     vitC: 120
     vitK: 108
     copper: 81
@@ -301,8 +292,8 @@ createdAt: "2026-12-22"
 
 1. First put the rice on: rinse it under cold water, put it in a pan with 350 ml of the water and bring to the boil over a high heat. As soon as it boils, turn the heat to low, cover and cook until tender (brown rice needs about 30–35 minutes). Then take it off the heat and leave it covered for another 5–10 minutes.
 2. Meanwhile prepare the vegetables: peel the carrot and slice it thinly. Trim the green beans. Peel the onion and slice it thinly. Deseed the pepper and cut it into thin strips. Break the broccoli into small florets. Finely chop the coriander and spring onions.
-3. Halve the tofu lengthways, then cut each half into 4 triangles, giving 8 pieces. Put the tofu in a lidded container with 1 tablespoon of the rapeseed oil, the cornstarch, 1 tablespoon of the soy sauce, salt and pepper. Close the lid and shake so the tofu is evenly coated.
-4. Make the sauce: peel the garlic and crush it into a small bowl, then mix in the honey, vinegar, the remaining 50 ml water, 50 ml soy sauce and the peanut butter until smooth. Season with salt and pepper and set aside.
+3. Halve the tofu lengthways, then cut each half into 4 triangles, giving 8 pieces. Put the tofu in a lidded container with 1 tablespoon of the rapeseed oil, the cornstarch, 1 tablespoon of the soy sauce and pepper. Close the lid and shake so the tofu is evenly coated.
+4. Make the sauce: peel the garlic and crush it into a small bowl, then mix in the honey, vinegar, the remaining 50 ml water, 50 ml soy sauce and the peanut butter until smooth. Season with pepper and set aside.
 5. Heat the remaining tablespoon of rapeseed oil in a large frying pan over a medium heat. Fry the seasoned tofu for 1–2 minutes per side, until golden. Add the carrot, onion and pepper and stir-fry for 2–3 minutes. Finally add the broccoli and green beans and stir-fry for another 2 minutes. Pour over the sauce and cook for 3–4 minutes over a medium heat.
 6. Take off the heat, stir in the fresh coriander and spring onions, and serve with the cooked rice.
 7. Any vegetables you have at home work here; zucchini or peas are great too.

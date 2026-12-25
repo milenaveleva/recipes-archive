@@ -86,15 +86,6 @@ ingredients:
     fdcId: 171315
     matchConfidence: medium
     cooking: raw
-  - raw: pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tbsp raisins
     group: Topping
     quantity: 1
@@ -126,7 +117,7 @@ nutrition:
     carbs_g: 60.7
     fiber_g: 6.3
     sugar_g: 30.8
-    sodium_mg: 220
+    sodium_mg: 67
     availableCarb_g: 54.4
   glycemic:
     gi: 59
@@ -138,24 +129,24 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
+    nrf: 27.5
     nr: 38.6
-    lim: 12.7
+    lim: 11.1
     penalties:
       satFat: 1.9
       freeSugar: 8.5
-      sodium: 2.3
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -226,7 +217,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the oat milk, almond butter, honey, vanilla, cinnamon, allspice and salt together in a bowl.
+1. Whisk the oat milk, almond butter, honey, vanilla, cinnamon and allspice together in a bowl.
 2. Stir in the oats, grated carrot, raisins and walnuts.
 3. Spoon into a jar, close it and refrigerate overnight. Eat it cold, or warm it gently in a pan or the microwave.
 4. The jar keeps in the fridge for up to 5 days. Pecans or sunflower seeds can replace the walnuts.

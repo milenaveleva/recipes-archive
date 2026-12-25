@@ -68,15 +68,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -106,7 +97,7 @@ nutrition:
     carbs_g: 31.8
     fiber_g: 4.7
     sugar_g: 3
-    sodium_mg: 1194
+    sodium_mg: 30
     availableCarb_g: 27.2
   glycemic:
     gi: 73
@@ -117,26 +108,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 7
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 7
-    band: high
-    nrf: 51
-    nr: 88.8
-    lim: 37.8
+    score: 9
+    band: excellent
+    nrf: 87
+    nr: 88.6
+    lim: 1.6
     penalties:
       satFat: 0.4
       freeSugar: 0.3
-      sodium: 37.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "potato"
@@ -201,5 +192,5 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Bring a few centimetres of water to the boil under a steamer basket. Steam the potato and carrot, covered, for 25–30 minutes until very soft. Keep some of the steaming water.
-2. Blend the vegetables with the turmeric, garlic powder, cayenne, lemon juice, salt, pepper and 60 ml of the steaming water until completely smooth, adding a splash more water if it is too thick.
+2. Blend the vegetables with the turmeric, garlic powder, cayenne, lemon juice, pepper and 60 ml of the steaming water until completely smooth, adding a splash more water if it is too thick.
 3. Serve warm with fries, nachos or roasted vegetables.

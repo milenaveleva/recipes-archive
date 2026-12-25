@@ -84,16 +84,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1¼ tsp salt
-    group: Dough
-    quantity: 1.25
-    unit: tsp
-    item: salt
-    grams: 7.5
-    milliliters: 6.161149999999999
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 250 g quark (túró)
     group: Filling
     quantity: 250
@@ -160,7 +150,7 @@ nutrition:
     carbs_g: 40
     fiber_g: 5
     sugar_g: 10.4
-    sodium_mg: 263
+    sodium_mg: 43
     availableCarb_g: 35
   glycemic:
     gi: 65
@@ -172,7 +162,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -183,13 +173,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.9
+    nrf: 15.2
     nr: 25.3
-    lim: 12.4
+    lim: 10.1
     penalties:
       satFat: 6.2
       freeSugar: 3.5
-      sodium: 2.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -263,7 +253,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour, honey, salt and dry yeast in a bowl. Gradually add the lukewarm oat milk and start kneading in a stand mixer fitted with a dough hook. After a few minutes add the dough olive oil and knead for at least 10 minutes until the dough is completely smooth and elastic.
+1. Mix the flour, honey and dry yeast in a bowl. Gradually add the lukewarm oat milk and start kneading in a stand mixer fitted with a dough hook. After a few minutes add the dough olive oil and knead for at least 10 minutes until the dough is completely smooth and elastic.
 2. Put the dough into a lightly oiled bowl, cover with cling film and leave to rise until it has grown to about one and a half times its size.
 3. Roll the risen dough into a rectangle, wrap it in cling film and chill for 1–2 hours.
 4. Chill the laminating olive oil until it is thick and spreadable. The cold dough is rolled out on a floured surface into a 22 × 36 cm rectangle. Spread the olive oil over the middle, then fold the edges of the dough over it to enclose it completely. Press the edges together.

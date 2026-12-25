@@ -97,15 +97,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 258
@@ -116,7 +107,7 @@ nutrition:
     carbs_g: 33.5
     fiber_g: 3.5
     sugar_g: 15.2
-    sodium_mg: 372
+    sodium_mg: 296
     availableCarb_g: 29.9
   glycemic:
     gi: 56
@@ -128,25 +119,25 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
+    score: 3
+    band: low
+    nrf: 21.1
     nr: 47
-    lim: 27.1
+    lim: 25.9
     penalties:
       satFat: 11.3
       freeSugar: 9.6
-      sodium: 6.3
+      sodium: 5
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -217,6 +208,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 170 °C. Set two small ramekins (about 200 ml each) on a baking tray and have a medium mixing bowl ready.
-2. Make the batter: peel the carrot and grate it finely into the bowl. Add the spelt flour, baking powder, egg, cinnamon, nutmeg, ginger, half the honey (15 g) and a pinch of salt. Mix to a smooth batter. Divide it between the two ramekins and bake at 170–175 °C for 25–30 minutes. Take out of the oven and leave to cool in the ramekins for at least 30 minutes.
+2. Make the batter: peel the carrot and grate it finely into the bowl. Add the spelt flour, baking powder, egg, cinnamon, nutmeg, ginger, half the honey (15 g). Mix to a smooth batter. Divide it between the two ramekins and bake at 170–175 °C for 25–30 minutes. Take out of the oven and leave to cool in the ramekins for at least 30 minutes.
 3. Meanwhile make the glaze: in a small bowl, mix the cream cheese, the remaining honey (15 g) and the lemon juice. Spread it over the cooled cakes and serve.
 4. Dust the tops with a little ground cinnamon before serving for an even stronger aroma.

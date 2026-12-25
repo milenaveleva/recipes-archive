@@ -107,16 +107,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 75.2
     fiber_g: 16.6
     sugar_g: 23.6
-    sodium_mg: 129
+    sodium_mg: 52
     availableCarb_g: 58.5
   glycemic:
     gi: 37
@@ -161,13 +151,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.8
+    nrf: 60.4
     nr: 63.9
-    lim: 4.1
+    lim: 3.5
     penalties:
       satFat: 2.9
       freeSugar: 0.2
-      sodium: 1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -250,8 +240,8 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse and drain the chickpeas well in a sieve. Pat off the excess moisture with kitchen paper so they can toast nicely.
 3. Wash the vegetables and herbs. Finely chop the parsley and mint leaves with a sharp knife. Quarter the cherry tomatoes, dice the cucumber small and finely chop the red onion.
-4. Heat 1 tablespoon of the olive oil in a frying pan. Add the chickpeas, sprinkle with the cumin and a little salt and toast over medium heat for 4–5 minutes until fragrant and golden. Take off the heat and let them cool to lukewarm.
-5. In a small bowl, whisk the remaining olive oil with the lemon juice, salt and freshly ground black pepper.
+4. Heat 1 tablespoon of the olive oil in a frying pan. Add the chickpeas, sprinkle with the cumin and toast over medium heat for 4–5 minutes until fragrant and golden. Take off the heat and let them cool to lukewarm.
+5. In a small bowl, whisk the remaining olive oil with the lemon juice and freshly ground black pepper.
 6. In a large bowl, toss the parsley, mint, cucumber, tomato and red onion. Add the lukewarm chickpeas and the pomegranate seeds, pour over the lemon dressing, toss gently and serve straight away.
 7. The secret of tabbouleh is a sharp knife: chop the herbs with clean cuts rather than crushing them, so the parsley stays crisp and fresh.
 8. Serve with warm whole-wheat pitta or a spoonful of plain yogurt for an even richer meal.

@@ -68,15 +68,6 @@ ingredients:
     fdcId: 173573
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 425
@@ -87,7 +78,7 @@ nutrition:
     carbs_g: 31.4
     fiber_g: 5.2
     sugar_g: 26.2
-    sodium_mg: 875
+    sodium_mg: 589
     availableCarb_g: 26.2
   glycemic:
     gi: 40
@@ -99,7 +90,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -110,13 +101,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
+    nrf: 45.7
     nr: 66.2
-    lim: 23.4
+    lim: 20.5
     penalties:
       satFat: 3.5
       freeSugar: 10.9
-      sodium: 9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "extra firm tofu"
@@ -172,7 +163,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -185,7 +175,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut each tofu block in half through its thickness to make four thinner slabs. Lay a chopstick along each side of a slab and cut across it every 5 mm; the chopsticks stop the knife before it goes all the way through.
-2. In a small bowl, whisk the miso with the oil until smooth, then whisk in the honey, soy sauce, vinegar and salt.
+2. In a small bowl, whisk the miso with the oil until smooth, then whisk in the honey, soy sauce and vinegar.
 3. Arrange the tofu in a 23 cm square dish and pour the glaze over, easing the cuts open with your fingers so it runs inside. Leave to marinate for at least 2 hours, ideally overnight.
 4. Heat the oven to 220 °C. Move the tofu to a lined baking tray and roast for 20 minutes, spoon the glaze back over and into the cuts, roast 20 minutes more, then baste once more and roast a final 10–20 minutes until browned and crisp at the edges.
 5. Garlic-infused olive oil in place of the avocado oil adds a garlicky note.

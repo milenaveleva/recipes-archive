@@ -76,15 +76,6 @@ ingredients:
     fdcId: 170919
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 5 tbsp extra virgin olive oil
     quantity: 5
     unit: tbsp
@@ -132,7 +123,7 @@ nutrition:
     carbs_g: 51.4
     fiber_g: 12.9
     sugar_g: 18.8
-    sodium_mg: 197
+    sodium_mg: 7
     availableCarb_g: 38.5
   glycemic:
     gi: 52
@@ -144,24 +135,24 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 27.9
+    nrf: 29.1
     nr: 41.7
-    lim: 13.7
+    lim: 12.5
     penalties:
       satFat: 8
       freeSugar: 4.5
-      sodium: 1.2
+      sodium: 0
     coverage: 1
     energySources:
       - name: "raw almonds"
@@ -238,7 +229,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Heat the oven to 160°C and line a large baking tray with baking paper.
-2. Mix the oats, almonds, pumpkin seeds, coconut flakes, mixed seeds, cinnamon, cardamom and salt in a large bowl.
+2. Mix the oats, almonds, pumpkin seeds, coconut flakes, mixed seeds, cinnamon and cardamom in a large bowl.
 3. Warm the olive oil and honey together until runny, stir in the vanilla and orange zest, then pour over the dry mixture and stir until everything is evenly coated.
 4. Spread the granola on the tray and press it down firmly with a spatula so it forms clusters.
 5. Bake for 20–25 minutes, turning the tray halfway, until golden. Leave it to cool completely on the tray without stirring, then break into clusters.

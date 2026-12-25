@@ -62,16 +62,6 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 249
@@ -82,7 +72,7 @@ nutrition:
     carbs_g: 18.9
     fiber_g: 3.1
     sugar_g: 3.2
-    sodium_mg: 661
+    sodium_mg: 508
     availableCarb_g: 15.8
   glycemic:
     gi: 54
@@ -93,8 +83,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -105,13 +95,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
-    nr: 53.4
-    lim: 19.5
+    nrf: 36.5
+    nr: 53.3
+    lim: 16.8
     penalties:
       satFat: 6.9
       freeSugar: 1.1
-      sodium: 11.6
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "eggs"
@@ -185,6 +175,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Beat the eggs with the oat milk and a pinch of salt. Pour the mixture into a non-stick pan over low heat. Leave it for 30 seconds without touching, then tilt the pan slightly and move the eggs around.
+1. Beat the eggs with the oat milk. Pour the mixture into a non-stick pan over low heat. Leave it for 30 seconds without touching, then tilt the pan slightly and move the eggs around.
 2. Cook for another 2 minutes, then stir in the kimchi and break up the eggs to a scrambled texture.
 3. Serve the kimchi scrambled eggs on toast, sprinkled with spring onion.

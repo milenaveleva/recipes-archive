@@ -97,13 +97,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -121,7 +114,7 @@ nutrition:
     carbs_g: 6
     fiber_g: 2
     sugar_g: 2.8
-    sodium_mg: 151
+    sodium_mg: 123
     availableCarb_g: 4
   glycemic:
     gi: 35
@@ -133,7 +126,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -144,13 +137,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.5
+    nrf: 63.5
     nr: 76.5
-    lim: 14
+    lim: 13
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 5.5
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
@@ -211,7 +204,7 @@ createdAt: "2026-12-22"
 1. Heat the oven to 200 °C. Spread the carrot pieces on a baking tray, coat them lightly with oil and the balsamic vinegar, and toss well.
 2. Roast for about 30 minutes, until soft and caramelised at the edges.
 3. Toast the pumpkin seeds on a separate tray at 180 °C for about 8 minutes. Once cool, grind them to a fine meal in a food processor.
-4. Add the roasted carrot, feta, curry powder, both oils, salt and pepper and process until smooth, pouring in the water gradually until the dip is firm but spreadable. It thickens further as it stands.
+4. Add the roasted carrot, feta, curry powder, both oils and pepper and process until smooth, pouring in the water gradually until the dip is firm but spreadable. It thickens further as it stands.
 5. Kabocha or Kent pumpkin can be roasted in the same way.
 6. Chilli, turmeric, cumin or coriander can take the place of some or all of the curry powder.
 7. It freezes well in small tubs, which are handy for lunch boxes.

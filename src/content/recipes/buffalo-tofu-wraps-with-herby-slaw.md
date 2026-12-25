@@ -44,16 +44,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Buffalo tofu
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp cayenne pepper
     group: Buffalo tofu
     quantity: 0.5
@@ -92,16 +82,6 @@ ingredients:
     milliliters: 9.85784
     fdcId: 82011013
     matchConfidence: high
-    cooking: raw
-  - raw: ¼ tsp salt
-    group: Slaw
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: raw
   - raw: 5 g dill, fresh, chopped
     group: Slaw
@@ -142,7 +122,7 @@ nutrition:
     carbs_g: 40.9
     fiber_g: 12.3
     sugar_g: 6.3
-    sodium_mg: 2017
+    sodium_mg: 1302
     availableCarb_g: 28.7
   glycemic:
     gi: 43
@@ -153,25 +133,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 8
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 41.9
+    score: 7
+    band: high
+    nrf: 47.4
     nr: 64.3
-    lim: 22.4
+    lim: 16.8
     penalties:
       satFat: 6.3
       freeSugar: 0.4
-      sodium: 15.7
+      sodium: 10.1
     coverage: 0.94
     energySources:
       - name: "extra firm tofu"
@@ -191,7 +171,7 @@ nutrition:
     phosphorus: 49
     folate: 43
     vitK: 41
-    magnesium: 41
+    magnesium: 40
     zinc: 39
     iron: 38
     riboflavin: 35
@@ -249,9 +229,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 205 °C and line a large rimmed baking tray with baking paper. Coarsely grate the tofu straight onto the tray.
-2. Whisk the hot sauce, garlic-infused oil, salt and cayenne in a small bowl, pour it over the tofu and rub it through with your hands until every shred is coated.
+2. Whisk the hot sauce, garlic-infused oil and cayenne in a small bowl, pour it over the tofu and rub it through with your hands until every shred is coated.
 3. Spread the tofu out in an even layer and bake for 20–25 minutes, stirring once after 15 minutes, until it has shrunk a little and is dry and crisp in places.
-4. Meanwhile, whisk the yoghurt, mustard and salt in a bowl, then add the cabbage, dill and chives and toss well.
+4. Meanwhile, whisk the yoghurt and mustard in a bowl, then add the cabbage, dill and chives and toss well.
 5. Lay a tortilla flat, spoon a quarter of the tofu in a line across the middle and top it with a quarter of the slaw. Fold in the sides, then roll it up tightly from the bottom. Repeat with the rest.
 6. The tofu and slaw keep separately in the fridge for 3 days, and the wraps are good cold.
 7. For a bowl instead of a wrap, serve the tofu and slaw over brown rice.

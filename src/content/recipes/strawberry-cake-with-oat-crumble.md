@@ -146,16 +146,6 @@ ingredients:
     fdcId: 170567
     matchConfidence: high
     cooking: baked
-  - raw: 2 pinches salt
-    group: Cake
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 247
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 30.6
     fiber_g: 3.7
     sugar_g: 11.4
-    sodium_mg: 90
+    sodium_mg: 59
     availableCarb_g: 26.9
   glycemic:
     gi: 62
@@ -178,7 +168,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -187,15 +177,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
+    nrf: 26.3
     nr: 37.3
-    lim: 11.5
+    lim: 11
     penalties:
       satFat: 2.6
       freeSugar: 7.3
-      sodium: 1.6
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -261,7 +251,7 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 180 °C. Grease a cake tin with olive oil and dust it with flour.
 3. Wash the strawberries well, hull them and toss them in a little flour.
 4. In a large bowl mix the wet ingredients for the batter: the egg, oil, plant-based sour cream, lime juice, vanilla extract and the 80 g honey. Whisk well by hand.
-5. Add the flour, baking powder and a pinch of salt. Bring the batter together with a spatula.
-6. Make the crumble: in a small bowl rub together the oats, the remaining 30 g honey, the olive oil, the almonds and a pinch of salt.
+5. Add the flour and baking powder. Bring the batter together with a spatula.
+6. Make the crumble: in a small bowl rub together the oats, the remaining 30 g honey, the olive oil and the almonds.
 7. Spread the batter in the tin (it is thick, so smooth it with wet hands). Arrange the strawberries on top, then sprinkle with the crumble.
 8. Bake for 30 minutes. Leave to cool completely after baking.

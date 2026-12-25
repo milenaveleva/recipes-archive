@@ -98,16 +98,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and oil
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 18.3
     fiber_g: 4
     sugar_g: 9.6
-    sodium_mg: 925
+    sodium_mg: 353
     availableCarb_g: 13.7
   glycemic:
     gi: 12
@@ -150,25 +140,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 74.7
-    nr: 91.1
-    lim: 16.4
+    nrf: 82.6
+    nr: 91
+    lim: 8.4
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 12.9
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -245,9 +235,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the cod fillets thoroughly dry with kitchen paper, then season both sides with salt and pepper. Slice the kapia peppers and onions thinly and finely chop the garlic.
+1. Pat the cod fillets thoroughly dry with kitchen paper, then season both sides with pepper. Slice the kapia peppers and onions thinly and finely chop the garlic.
 2. Heat the extra virgin olive oil in a large, deep frying pan. Add the sliced onion and pepper and cook over medium heat for 8–10 minutes until soft and sweet. Stir in the chopped garlic and smoked paprika and cook for another minute, taking care that the paprika does not burn.
-3. Pour the broth over the vegetables and let it bubble for 2 minutes. Add the canned chopped tomatoes, season with salt and pepper to taste, then simmer over low heat for 10–12 minutes, until the sauce is thick and fragrant.
+3. Pour the broth over the vegetables and let it bubble for 2 minutes. Add the canned chopped tomatoes, season with pepper to taste, then simmer over low heat for 10–12 minutes, until the sauce is thick and fragrant.
 4. Carefully lay the seasoned cod fillets in the bubbling pepper sauce. Cover the pan and cook the fish over low heat for 6–8 minutes, until the flesh is snow-white and flakes easily with a fork.
 5. Spoon the silky vizcaína sauce into deep plates, put the juicy cod fillets on top and sprinkle with finely chopped fresh parsley. Serve with fresh crusty bread or boiled potatoes.
 6. The secret of a silky vizcaína sauce is slowly caramelising the onion and pepper: give them time over a low heat and you get a full, sweetish flavour without added sugar.

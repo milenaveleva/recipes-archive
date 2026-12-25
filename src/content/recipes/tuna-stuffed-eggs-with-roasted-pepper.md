@@ -126,16 +126,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1¼ tsp ground black pepper
     group: Pantry staples
     quantity: 1.25
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 13.5
     fiber_g: 2.8
     sugar_g: 7.3
-    sodium_mg: 582
+    sodium_mg: 506
     availableCarb_g: 9.9
   glycemic:
     gi: 16
@@ -190,13 +180,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.9
+    nrf: 74
     nr: 88.4
-    lim: 15.5
+    lim: 14.5
     penalties:
       satFat: 7.2
       freeSugar: 0.4
-      sodium: 7.9
+      sodium: 6.8
     coverage: 0.95
     energySources:
       - name: "eggs"
@@ -229,7 +219,6 @@ nutrition:
     thiamin: 11
     magnesium: 11
     potassium: 11
-    calcium: 10
   processing:
     minimallyProcessedPct: 76.3
     ultraProcessedPct: 0
@@ -284,7 +273,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Hard-boil the eggs. Preheat the oven to 250 °C. Wash the pepper, pat it dry, rub it with oil, salt it and put it on a baking tray. Roast in the hot oven for 8 minutes.
+1. Hard-boil the eggs. Preheat the oven to 250 °C. Wash the pepper, pat it dry, rub it with oil and put it on a baking tray. Roast in the hot oven for 8 minutes.
 2. Put the roasted pepper in a bowl, cover tightly with cling film and leave to steam for 6 minutes. Then peel off the skin with a small knife, halve the pepper and remove the seeds. Cut half of the flesh into 0.5 cm cubes and the other half into thin strips.
 3. In a small bowl, mix two thirds of the onion (about 40 g), finely sliced, with 2 tbsp water, the vinegar and the honey. Set aside to pickle.
 4. Finely chop the olives and the garlic. Drain the tuna, put it in a bowl and add the Greek yogurt, the rest of the onion, finely chopped, the mustard, the olives, the garlic, the pepper, the chopped chives and the diced roasted pepper. Mix well.

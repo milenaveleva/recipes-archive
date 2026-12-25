@@ -237,5 +237,5 @@ createdAt: "2026-11-29"
 2. Put the eggs in a pan of cold water, bring to a simmer and cook for 6 minutes for slightly soft yolks. Cool under cold running water, peel and halve.
 3. Steam the broccoli for 3–4 minutes, until still firm to the bite, then refresh under cold water.
 4. Toast the seeds in a small non-stick pan over medium heat for a few minutes, then add 1 tbsp of the honey and the tamari and cook for 1–2 minutes more, until sticky. Leave to cool.
-5. Shake the olive oil, lemon juice, the remaining honey, ½ tsp water and a little salt and pepper together in a jar.
+5. Shake the olive oil, lemon juice, the remaining honey, ½ tsp water and a little pepper together in a jar.
 6. Toss the warm lentils with the kale, avocado, broccoli and most of the dressing in a large bowl. Top with the eggs and seeds, drizzle over the rest of the dressing and scatter with basil.

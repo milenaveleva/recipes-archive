@@ -42,15 +42,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tbsp tahini
     quantity: 1
     unit: tbsp
@@ -88,7 +79,7 @@ nutrition:
     carbs_g: 28
     fiber_g: 3.6
     sugar_g: 20
-    sodium_mg: 358
+    sodium_mg: 206
     availableCarb_g: 24.3
   glycemic:
     gi: 51
@@ -99,25 +90,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: E
-    points: 10
+    grade: D
+    points: 9
     category: beverage
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 3.5
-    nr: 30.9
-    lim: 27.4
+    nrf: 6.5
+    nr: 30.8
+    lim: 24.4
     penalties:
       satFat: 4.4
       freeSugar: 15.9
-      sodium: 7.1
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "tahini"
@@ -166,7 +157,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -183,5 +173,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the almond milk in a small saucepan over a medium heat until it just begins to steam, then take it off the heat.
-2. Add the cocoa, tahini, honey, vanilla, cinnamon and salt and whisk hard until smooth and frothy, or blitz with a stick blender. Pour into a mug.
+2. Add the cocoa, tahini, honey, vanilla and cinnamon and whisk hard until smooth and frothy, or blitz with a stick blender. Pour into a mug.
 3. Swap the cinnamon for ½ tsp rose water or ¼ tsp ground cardamom for a different flavour.

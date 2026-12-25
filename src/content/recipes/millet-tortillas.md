@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 93
@@ -63,7 +53,7 @@ nutrition:
     carbs_g: 18.2
     fiber_g: 0.9
     sugar_g: 0.4
-    sodium_mg: 58
+    sodium_mg: 1
     availableCarb_g: 17.4
   glycemic:
     gi: 80
@@ -74,26 +64,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 3
     band: low
-    nrf: 20.6
+    nrf: 23.3
     nr: 24
-    lim: 3.4
+    lim: 0.7
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 2.7
+      sodium: 0
     coverage: 1
     energySources:
       - name: "millet flour"
@@ -155,6 +145,6 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Bring the water to a boil in a wide saucepan and tip in the millet flour without stirring. Let it bubble gently for 2 minutes.
-2. Add the garlic and salt (if using), take the pan off the heat and mix into a dough; it will feel dry. Move it to a bowl and let it cool until you can handle it.
+2. Add the garlic and take the pan off the heat and mix into a dough; it will feel dry. Move it to a bowl and let it cool until you can handle it.
 3. Roll the dough into balls about 5 cm across. Flatten each one between two sheets of plastic wrap and cut a neat round using a small bowl as a guide.
 4. Toast the tortillas in a single layer in a nonstick skillet over medium-high heat, turning every 2 minutes, until golden and speckled on both sides.

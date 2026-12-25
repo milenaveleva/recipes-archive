@@ -83,16 +83,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    group: Main ingredients
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ¾ tsp ground black pepper
     group: Main ingredients
     quantity: 0.75
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 70.8
     fiber_g: 11.4
     sugar_g: 5.3
-    sodium_mg: 1484
+    sodium_mg: 530
     availableCarb_g: 59.4
   glycemic:
     gi: 45
@@ -124,26 +114,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 2
     band: poor
-    nrf: 12.3
+    nrf: 16.3
     nr: 28.7
-    lim: 16.4
+    lim: 12.4
     penalties:
       satFat: 10.2
       freeSugar: 0
-      sodium: 6.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -225,9 +215,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Making the pesto and cooking the pasta:** Bring plenty of salted water to the boil in a large pot for the pasta.
+1. **Making the pesto and cooking the pasta:** Bring water to the boil in a large pot for the pasta.
 2. Toast the shelled pistachios in a dry frying pan over low heat for 2–3 minutes until fragrant. Set aside one tablespoon for serving.
-3. Put the toasted pistachios, fresh basil, grated Parmesan, peeled garlic clove, extra virgin olive oil, a pinch of salt and ground black pepper in a food processor and blend into a creamy pesto.
+3. Put the toasted pistachios, fresh basil, grated Parmesan, peeled garlic clove, extra virgin olive oil and a pinch of ground black pepper in a food processor and blend into a creamy pesto.
 4. **Assembly:** Cook the tagliatelle al dente according to the packet instructions. Before draining, set aside a ladleful of the cooking water.
 5. Mix the warm pasta with the freshly made pistachio pesto and add 2–3 tablespoons of cooking water so the sauce coats the pasta beautifully.
 6. Serve the pasta in deep plates, top with the halved fresh burrata, and sprinkle with the reserved pistachios and fresh basil leaves.

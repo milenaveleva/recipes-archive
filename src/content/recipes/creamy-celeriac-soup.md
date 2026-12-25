@@ -108,13 +108,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: a pinch of ground black pepper
     group: Ingredients
     item: a pinch of ground black pepper
@@ -132,7 +125,7 @@ nutrition:
     carbs_g: 54.1
     fiber_g: 7.6
     sugar_g: 10.7
-    sodium_mg: 1341
+    sodium_mg: 1303
     availableCarb_g: 41
   glycemic:
     gi: 46
@@ -144,7 +137,7 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +149,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
+    nrf: 32.9
     nr: 50.7
-    lim: 18.2
+    lim: 17.8
     penalties:
       satFat: 3.9
       freeSugar: 1
-      sodium: 13.2
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "celeriac"
@@ -243,7 +236,7 @@ createdAt: "2026-12-22"
 1. Peel the celeriac and the potatoes and cut them into small cubes. Finely chop the onion.
 2. Warm the olive oil in a large saucepan and cook the onion in it until translucent.
 3. Add the diced celeriac and potatoes and fry them briefly with the onion.
-4. Pour in the stock, season with salt and pepper and cook over medium heat until the vegetables are completely soft (about 20–25 minutes).
+4. Pour in the stock, season with pepper and cook over medium heat until the vegetables are completely soft (about 20–25 minutes).
 5. When the vegetables are soft, blend the soup with a stick blender until perfectly silky.
 6. In a small bowl, mix the plant cream with the egg yolks. Pour the mixture into the soup while stirring constantly (do not let it boil again, so the egg doesn't curdle).
 7. Season the soup to taste with the vinegar, honey and lemon juice. Serve hot, perhaps garnished with toasted bread cubes or fresh herbs.

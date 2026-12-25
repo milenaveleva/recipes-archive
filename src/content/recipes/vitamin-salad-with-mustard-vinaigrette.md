@@ -88,13 +88,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -112,7 +105,7 @@ nutrition:
     carbs_g: 12.1
     fiber_g: 5.1
     sugar_g: 5.3
-    sodium_mg: 324
+    sodium_mg: 134
     availableCarb_g: 7
   glycemic:
     gi: 28
@@ -124,7 +117,7 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +129,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.6
+    nrf: 63.7
     nr: 71.9
-    lim: 11.3
+    lim: 8.2
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 5.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -212,7 +205,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. For the vinaigrette, put the mustard, vinegar, a pinch of salt and pepper in a tall glass, add the oil and, starting from the bottom, draw up an immersion blender until you get an even, creamy dressing.
+1. For the vinaigrette, put the mustard, vinegar and a pinch of pepper in a tall glass, add the oil and, starting from the bottom, draw up an immersion blender until you get an even, creamy dressing.
 2. Wash and dry the salad greens if necessary.
 3. Cut the tomatoes into wedges.
 4. Cut the carrots into strips.

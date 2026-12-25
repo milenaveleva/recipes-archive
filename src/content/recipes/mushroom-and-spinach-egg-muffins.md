@@ -80,16 +80,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 250
@@ -100,7 +90,7 @@ nutrition:
     carbs_g: 5
     fiber_g: 1.2
     sugar_g: 1.7
-    sodium_mg: 209
+    sodium_mg: 158
     availableCarb_g: 3.8
   glycemic:
     gi: 10
@@ -124,13 +114,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
+    nrf: 37.8
     nr: 48.3
-    lim: 11.3
+    lim: 10.4
     penalties:
       satFat: 7.7
       freeSugar: 0
-      sodium: 3.6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "eggs"
@@ -202,6 +192,6 @@ createdAt: "2026-12-22"
 
 1. Peel the onion and chop it finely. Clean the mushrooms, then slice them thinly. Heat the oil in a frying pan, add the onion and the mushrooms, then fry over a medium heat for 3-4 minutes. Take off the heat, put the mixture in a bowl and leave to cool for 10 minutes.
 2. While the mushroom mixture cools, preheat the oven to 180-185°C. Get a 12-hole silicone muffin tin ready and finely chop the baby spinach.
-3. When the mushrooms have cooled, add the salt, the pepper, the dried marjoram, the eggs and the chopped spinach, then mix well. Fill the muffin holes about 3/4 full with the mixture. Slide the tin into the preheated oven and bake for 30-35 minutes.
+3. When the mushrooms have cooled, add the pepper, the dried marjoram, the eggs and the chopped spinach, then mix well. Fill the muffin holes about 3/4 full with the mixture. Slide the tin into the preheated oven and bake for 30-35 minutes.
 4. After baking, take the muffins out of the oven and serve warm. You can garnish them with fresh herbs.
 5. Before serving, garnish the muffins with a few sprigs of fresh marjoram or parsley.

@@ -140,16 +140,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 227
@@ -160,7 +150,7 @@ nutrition:
     carbs_g: 24.8
     fiber_g: 3
     sugar_g: 5.7
-    sodium_mg: 687
+    sodium_mg: 661
     availableCarb_g: 21.8
   glycemic:
     gi: 63
@@ -171,8 +161,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 40
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -182,15 +172,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
+    score: 3
+    band: low
+    nrf: 20.5
     nr: 48.2
-    lim: 28.1
+    lim: 27.7
     penalties:
       satFat: 14.6
       freeSugar: 0.4
-      sodium: 13.2
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
@@ -267,6 +257,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the onion and the garlic; chop the onion finely and slice the garlic. Heat both measures of olive oil in a pot and sweat the onion until golden. Add the garlic and let it colour slightly. Add the cleaned, sliced leeks and the potatoes cut into small pieces. Sprinkle with the spices (cumin, ginger), and season with salt and pepper to taste. Pour in the stock and simmer over low heat for 15–20 minutes, until the potatoes are soft.
+1. Peel the onion and the garlic; chop the onion finely and slice the garlic. Heat both measures of olive oil in a pot and sweat the onion until golden. Add the garlic and let it colour slightly. Add the cleaned, sliced leeks and the potatoes cut into small pieces. Sprinkle with the spices (cumin, ginger), and season with pepper to taste. Pour in the stock and simmer over low heat for 15–20 minutes, until the potatoes are soft.
 2. Preheat the oven to 200 °C. On a tray lined with baking parchment, make 12 small mounds of grated parmesan and flatten them into discs. Sprinkle each disc with a little chopped coriander (keep the rest for the soup). Bake the cheese for a few minutes, until melted and golden. Leave to cool, then carefully peel off the paper.
-3. When the potatoes are cooked, purée the soup with a stick blender. Stir in the coconut milk but do not let it boil again. Season with salt and pink peppercorns. Finally add the rest of the chopped coriander. Serve with the crisp parmesan wafers.
+3. When the potatoes are cooked, purée the soup with a stick blender. Stir in the coconut milk but do not let it boil again. Season with pink peppercorns. Finally add the rest of the chopped coriander. Serve with the crisp parmesan wafers.

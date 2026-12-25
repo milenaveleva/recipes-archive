@@ -187,5 +187,5 @@ createdAt: "2026-11-29"
 
 1. Heat the olive oil in a frying pan over medium heat and add the mustard seeds. When they start to pop, add the bay leaves, cinnamon sticks and star anise.
 2. Stir in the ginger and cook for a few seconds, until fragrant.
-3. Add the blueberries, lemon juice, chili powder and a pinch of salt. Simmer for 5–7 minutes, stirring, until the berries burst and the juices thicken.
+3. Add the blueberries, lemon juice and chili powder. Simmer for 5–7 minutes, stirring, until the berries burst and the juices thicken.
 4. Take off the heat and remove the bay leaves, cinnamon and star anise. Cool completely, then keep in a clean jar in the fridge.

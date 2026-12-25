@@ -83,15 +83,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 5.8
     fiber_g: 1.6
     sugar_g: 2.4
-    sodium_mg: 363
+    sodium_mg: 286
     availableCarb_g: 4.2
   glycemic:
     gi: 14
@@ -135,13 +126,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
+    nrf: 28.7
     nr: 40.6
-    lim: 12.9
+    lim: 11.8
     penalties:
       satFat: 7.9
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"

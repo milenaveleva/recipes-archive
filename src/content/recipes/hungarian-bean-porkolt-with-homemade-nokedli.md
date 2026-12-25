@@ -88,16 +88,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tsp salt
-    group: Bean stew base
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Bean stew base
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 96.6
     fiber_g: 24.5
     sugar_g: 7.6
-    sodium_mg: 1193
+    sodium_mg: 49
     availableCarb_g: 72.1
   glycemic:
     gi: 56
@@ -169,25 +159,25 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -3
+    points: -7
     category: general
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: -1.2
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 48.2
+    nrf: 56.4
     nr: 58.9
-    lim: 10.7
+    lim: 2.5
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 8.6
+      sodium: 0.4
     coverage: 0.92
     energySources:
       - name: "whole-wheat flour"
@@ -271,13 +261,13 @@ createdAt: "2026-12-22"
 
 1. Soak the borlotti beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Finely dice the onions, crush the garlic, and cut the wax peppers and tomatoes into 1 cm pieces.
-3. Heat the olive oil in a large saucepan over medium heat. Add the onions and a pinch of the measured salt and cook for 8–10 minutes until nicely golden and caramelised.
+3. Heat the olive oil in a large saucepan over medium heat. Add the onions and cook for 8–10 minutes until nicely golden and caramelised.
 4. Add the peppers, tomatoes and garlic and cook together for another 4–5 minutes until the vegetables collapse and release their juices.
-5. Take the pan off the heat and stir in the sweet paprika, ground caraway, black pepper and half of the salt. Mix well, then add about 150 ml warm water so the paprika doesn't burn.
+5. Take the pan off the heat and stir in the sweet paprika, ground caraway and black pepper. Mix well, then add about 150 ml warm water so the paprika doesn't burn.
 6. Return the pan to the heat and add the well-rinsed and drained beans. Add just enough water (about 300–400 ml) to cover the beans.
 7. Bring to the boil, then cover and simmer gently for 35–40 minutes until the sauce has thickened beautifully and the flavours have come together. Top up with a little water at the end if needed.
-8. While the stew simmers, mix the flour, eggs and remaining salt in a bowl. Gradually add about 150–200 ml cold water and beat quickly with a wooden spoon into a smooth, nokedli-style batter (no need to overwork it).
-9. Bring a large pot of lightly salted water to a rolling boil. Press the batter through a nokedli maker into the water and cook for 2–3 minutes until the dumplings rise to the surface. Lift them out with a slotted spoon and rinse with cold water.
+8. While the stew simmers, mix the flour and eggs in a bowl. Gradually add about 150–200 ml cold water and beat quickly with a wooden spoon into a smooth, nokedli-style batter (no need to overwork it).
+9. Bring a large pot of water to a rolling boil. Press the batter through a nokedli maker into the water and cook for 2–3 minutes until the dumplings rise to the surface. Lift them out with a slotted spoon and rinse with cold water.
 10. Spoon the hot dumplings into deep plates and ladle plenty of the thick, fragrant bean pörkölt on top. Serve with pickles and a spoonful of plant-based sour cream.
 11. For a fuller, silkier sauce, lightly crush a ladleful of beans with a fork against the side of the pan at the end of cooking.
 12. If you start from dried beans, soak them overnight in cold water and pre-cook them with a bay leaf before adding them to the stew base.

@@ -74,15 +74,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1¼ tsp salt
-    quantity: 1.25
-    unit: tsp
-    item: salt
-    grams: 8
-    milliliters: 6.161149999999999
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 534
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 67.6
     fiber_g: 13.4
     sugar_g: 12.1
-    sodium_mg: 794
+    sodium_mg: 31
     availableCarb_g: 54.1
   glycemic:
     gi: 39
@@ -105,25 +96,25 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: -3
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.5
-    nr: 43
-    lim: 8.5
+    nrf: 40.7
+    nr: 42.9
+    lim: 2.3
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 6.5
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -202,7 +193,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation:** Soak the dried chickpeas in cold water for 10–12 hours. Then drain, rinse thoroughly with cold water and let drain completely in a colander.
-2. Finely chop the onion, garlic, parsley and chilli pepper. Put them in a food processor with the chickpeas, salt and cumin and blend finely. Let the resulting mixture rest in the fridge for at least 2 hours.
+2. Finely chop the onion, garlic, parsley and chilli pepper. Put them in a food processor with the chickpeas and cumin and blend finely. Let the resulting mixture rest in the fridge for at least 2 hours.
 3. **Shaping and frying:** Form 20 balls from the rested mixture, then press them lightly with your palm into patties about 1 cm thick.
 4. Heat plenty of oil to 160 °C (320 °F) in a pot over medium heat. Fry the falafel in batches for 2–2.5 minutes per side until golden brown. It is important that the falafel floats in the oil. Transfer the finished falafel to a plate lined with paper towels to absorb excess fat.
 5. You can add a pinch of baking soda to the mixture to make the falafel even lighter and crispier.

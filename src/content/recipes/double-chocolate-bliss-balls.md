@@ -75,15 +75,6 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 10 g desiccated coconut (optional)
     quantity: 10
     unit: g
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 10.8
     fiber_g: 1.7
     sugar_g: 6.7
-    sodium_mg: 10
+    sodium_mg: 2
     availableCarb_g: 9.1
   glycemic:
     gi: 56
@@ -126,13 +117,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.2
+    nrf: 3.6
     nr: 19
-    lim: 15.8
+    lim: 15.5
     penalties:
       satFat: 8.6
       freeSugar: 6.8
-      sodium: 0.4
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "dry-roasted macadamia nuts"
@@ -192,7 +183,7 @@ createdAt: "2026-12-22"
 
 1. Toast the teff in a dry frying pan over a medium-low heat until the grains begin to pop, then tip it straight out of the pan.
 2. Roughly chop the macadamias.
-3. Pulse the macadamias, cranberries, honey, cacao, vanilla and salt in a food processor until they clump into a sticky crumb; stop before it turns to paste.
+3. Pulse the macadamias, cranberries, honey, cacao and vanilla in a food processor until they clump into a sticky crumb; stop before it turns to paste.
 4. Transfer to a bowl and mix in the chopped chocolate and most of the toasted teff, keeping the chocolate in visible pieces.
 5. With lightly oiled hands, roll small spoonfuls into balls.
 6. Roll the balls in the rest of the teff or the coconut and set them on a lined tray.

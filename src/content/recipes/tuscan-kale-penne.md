@@ -93,18 +93,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tbsp fine salt, for the pasta water
-    group: Ingredients
-    quantity: 1
-    unit: tbsp
-    item: fine salt
-    note: for the pasta water
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.2
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -136,7 +124,7 @@ nutrition:
     carbs_g: 64.3
     fiber_g: 10.6
     sugar_g: 3.2
-    sodium_mg: 584
+    sodium_mg: 241
     availableCarb_g: 53.7
   glycemic:
     gi: 49
@@ -147,26 +135,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.7
-    nr: 47.7
-    lim: 9.9
+    nrf: 40.7
+    nr: 47.6
+    lim: 6.9
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 5.1
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -250,8 +238,8 @@ createdAt: "2026-12-22"
 
 1. Wash the kale leaves thoroughly, cut out the thick, woody central ribs and cut the tender leaves into smaller bite-sized pieces. Peel the garlic and slice it thinly. Finely grate the lemon zest and squeeze the juice.
 2. Heat the 3 tablespoons of olive oil in a wide, deep frying pan over medium heat. Add the sliced garlic and half the chilli flakes and fry for about 1 minute until wonderfully fragrant, taking care it does not burn.
-3. Add the prepared kale and fry for 3–4 minutes until it wilts slightly and colours in places. Pour in about 50 ml water, season with salt and pepper and steam, covered, for another 4–5 minutes until the kale is tender but keeps its deep green colour and a pleasant crunch.
-4. Meanwhile, bring plenty of water to the boil in a large pot with the tablespoon of salt and cook the penne al dente, 1 minute less than the packet time. Before draining, scoop out 150 ml of the starchy cooking water.
+3. Add the prepared kale and fry for 3–4 minutes until it wilts slightly and colours in places. Pour in about 50 ml water, season with pepper and steam, covered, for another 4–5 minutes until the kale is tender but keeps its deep green colour and a pleasant crunch.
+4. Meanwhile, bring plenty of water to the boil in a large pot and cook the penne al dente, 1 minute less than the packet time. Before draining, scoop out 150 ml of the starchy cooking water.
 5. Tip the drained hot penne straight onto the braised kale in the pan. Stir in the remaining 1½ tablespoons of olive oil, the grated lemon zest and 1 tablespoon of lemon juice. Stir over medium heat while gradually adding the reserved pasta water and two thirds of the grated Parmesan, until a glossy, silky sauce coats the pasta.
 6. Serve straight away in deep bowls, topped with the remaining Parmesan and chilli flakes and a few drops of extra virgin olive oil for the perfect Tuscan finish.
 7. Starchy pasta water is the real secret of Italian cooking: simmered with the olive oil and Parmesan it emulsifies into a soft, creamy coating for the pasta.

@@ -158,16 +158,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -188,7 +178,7 @@ nutrition:
     carbs_g: 69.8
     fiber_g: 11.3
     sugar_g: 28.6
-    sodium_mg: 1066
+    sodium_mg: 1028
     availableCarb_g: 58.5
   glycemic:
     gi: 50
@@ -212,13 +202,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.4
+    nrf: 34.7
     nr: 49.3
-    lim: 14.9
+    lim: 14.6
     penalties:
       satFat: 2.6
       freeSugar: 3.9
-      sodium: 8.4
+      sodium: 8.1
     coverage: 0.96
     energySources:
       - name: "whole-wheat hamburger buns"
@@ -291,8 +281,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Make the dill dressing: in a bowl, mix the wholegrain mustard, Dijon mustard, white wine vinegar and honey. Add the finely chopped dill (5 sprigs), then slowly drizzle in the olive oil while stirring until creamy. Season with salt and pepper and chill.
-2. For the mango salsa, purée half of the ripe mango with a little lime juice, salt and pepper. Cut the other half of the mango into small dice and stir it into the purée.
+1. Make the dill dressing: in a bowl, mix the wholegrain mustard, Dijon mustard, white wine vinegar and honey. Add the finely chopped dill (5 sprigs), then slowly drizzle in the olive oil while stirring until creamy. Season with pepper and chill.
+2. For the mango salsa, purée half of the ripe mango with a little lime juice and pepper. Cut the other half of the mango into small dice and stir it into the purée.
 3. For the caramelised onion, heat the olive oil in a frying pan and add the sliced red onions. Cook covered for 15 minutes, stirring now and then. When the onion has collapsed and turned golden, add the honey and the balsamic vinegar. Cook for another 5 minutes, until syrupy.
 4. Fry the vegan patties in a hot frying pan or on a grill for 2-3 minutes on each side. Cut the buns in half and toast them on the cut side.
 5. Assemble the burgers: spread the bottom of each bun with the dill dressing, add salad leaves, then the cooked patty. Pile on caramelised onion and mango salsa. Garnish with fresh dill and close with the top of the bun. Enjoy!

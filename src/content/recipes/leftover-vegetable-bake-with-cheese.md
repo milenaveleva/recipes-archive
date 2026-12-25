@@ -117,16 +117,6 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 37.5
     fiber_g: 6.7
     sugar_g: 5.8
-    sodium_mg: 1072
+    sodium_mg: 500
     availableCarb_g: 29.7
   glycemic:
     gi: 56
@@ -170,25 +160,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.8
-    nr: 68
-    lim: 23.2
+    score: 7
+    band: high
+    nrf: 50.7
+    nr: 67.9
+    lim: 17.2
     penalties:
       satFat: 11.9
       freeSugar: 0.1
-      sodium: 11.2
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -273,7 +263,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 190 °C (top and bottom heat). Grease a medium ovenproof dish with 10 ml of the sunflower oil, then sprinkle evenly with 15 g of the breadcrumbs so the bake does not stick and gets a nice crisp base.
 2. If the carrots, celeriac and potatoes are left over from a soup, simply mash them with a fork or cut into small dice; if using raw vegetables, grate them coarsely or precook until tender. Grate the cheese, finely chop the parsley and crush the garlic.
-3. In a large mixing bowl, separate the eggs: mix the yolks with the sour cream, crushed garlic, salt, pepper and marjoram. Add the vegetables, the chopped parsley, the flour and two-thirds of the grated cheese. Whisk the egg whites with a pinch of salt to stiff peaks, then fold gently into the vegetable mixture so it stays light and airy.
+3. In a large mixing bowl, separate the eggs: mix the yolks with the sour cream, crushed garlic, pepper and marjoram. Add the vegetables, the chopped parsley, the flour and two-thirds of the grated cheese. Whisk the egg whites to stiff peaks, then fold gently into the vegetable mixture so it stays light and airy.
 4. Spread the mixture in the prepared dish, sprinkle the top with the remaining 15 g of breadcrumbs and the rest of the cheese, then drizzle over the remaining 10 ml of oil.
 5. Bake in the preheated oven at 190 °C for about 30–35 minutes until risen, cooked through and the cheese on top is golden and crisp. Leave to cool for 10 minutes before slicing so it holds together. Serve with a fresh salad or extra cold sour cream.
 6. This is the most efficient way to use up the carrots, celeriac and potatoes from a Sunday soup. Feel free to add other leftover vegetables too, such as cauliflower, broccoli or peas.

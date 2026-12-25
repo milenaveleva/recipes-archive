@@ -74,15 +74,6 @@ ingredients:
     fdcId: 9000139
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch fine salt
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -102,7 +93,7 @@ nutrition:
     carbs_g: 65.1
     fiber_g: 9.3
     sugar_g: 3.8
-    sodium_mg: 383
+    sodium_mg: 345
     availableCarb_g: 55.8
   glycemic:
     gi: 49
@@ -124,15 +115,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
+    score: 3
+    band: low
+    nrf: 20.5
     nr: 28
-    lim: 7.8
+    lim: 7.5
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -212,10 +203,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put a large pot of water on to boil for the pasta and, once it is at a rolling boil, salt it well. Cook the spaghetti for 1 minute less than the packet time so it stays perfectly al dente. Before draining, scoop out a mugful of the starchy cooking water.
+1. Put a large pot of water on to boil for the pasta. Cook the spaghetti for 1 minute less than the packet time so it stays perfectly al dente. Before draining, scoop out a mugful of the starchy cooking water.
 2. Toast the roughly chopped walnuts in a dry, hot frying pan over medium heat for 2–3 minutes until fragrant and golden. Take them out and set half aside for serving.
 3. Pour the olive oil into the same pan and fry the thinly sliced garlic over low-medium heat for 1 minute, taking care not to burn it.
-4. Add the washed radicchio, cut into thin strips. Fry over high heat for 2–3 minutes until it wilts slightly. Drizzle with the balsamic vinegar so it caramelises nicely, then season with salt and freshly ground black pepper.
+4. Add the washed radicchio, cut into thin strips. Fry over high heat for 2–3 minutes until it wilts slightly. Drizzle with the balsamic vinegar so it caramelises nicely, then season with freshly ground black pepper.
 5. Tip the cooked spaghetti into the pan with the radicchio, along with the other half of the toasted walnuts. Add about half a mug of hot pasta water and toss well over high heat. Turn off the heat, scatter over most of the finely grated pecorino, and keep tossing until a creamy, glossy sauce coats the pasta.
 6. Divide the pasta between deep plates and top with the reserved crunchy walnuts and the remaining grated pecorino. Serve at once, piping hot.
 7. A quick sear in the pan and the gentle sweetness of the balsamic vinegar soften the natural bitterness of radicchio into a mellow, rounded flavour.

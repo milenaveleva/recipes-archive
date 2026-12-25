@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ground black pepper, to taste
     group: Pantry staples
     item: ground black pepper
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 100.8
     fiber_g: 28.4
     sugar_g: 37.8
-    sodium_mg: 1338
+    sodium_mg: 194
     availableCarb_g: 72.4
   glycemic:
     gi: 41
@@ -133,25 +123,25 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.2
-    nr: 75
-    lim: 11.8
+    nrf: 69.4
+    nr: 74.9
+    lim: 5.5
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 7.3
+      sodium: 1.1
     coverage: 0.5
     energySources:
       - name: "rapeseed oil"

@@ -94,16 +94,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 31.6
     fiber_g: 8
     sugar_g: 22.8
-    sodium_mg: 296
+    sodium_mg: 258
     availableCarb_g: 23.6
   glycemic:
     gi: 36
@@ -136,7 +126,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -147,13 +137,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
+    nrf: 33.6
     nr: 53.7
-    lim: 20.4
+    lim: 20.1
     penalties:
       satFat: 13.5
       freeSugar: 4.7
-      sodium: 2.3
+      sodium: 2
     coverage: 1
     energySources:
       - name: "hard goat cheese"
@@ -226,7 +216,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Cut the cabbage through the core into 8 wedges, keeping the leaves together.
-2. Rub the cabbage wedges well with 2 tablespoons of olive oil, salt and freshly ground black pepper.
+2. Rub the cabbage wedges well with 2 tablespoons of olive oil and freshly ground black pepper.
 3. Heat a large ovenproof frying pan with the remaining 2 tablespoons of olive oil, then sear the cabbage wedges cut side down for 4–5 minutes, until they have a deep brown crust.
 4. Put the pan with the cabbage into the oven at 200 °C and roast for 15–20 minutes, until the inside is tender and the core can easily be pierced with a knife.
 5. While the cabbage roasts, toast the roughly chopped hazelnuts in a dry frying pan for 2–3 minutes until fragrant and golden, then set aside.

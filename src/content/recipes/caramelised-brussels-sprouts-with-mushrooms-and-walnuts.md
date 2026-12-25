@@ -80,16 +80,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Spices and fat
     quantity: 0.5
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 41.4
     fiber_g: 16.2
     sugar_g: 14.8
-    sodium_mg: 1172
+    sodium_mg: 28
     availableCarb_g: 25
   glycemic:
     gi: 19
@@ -131,25 +121,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
-    score: 8
-    band: high
-    nrf: 79.8
-    nr: 92.3
-    lim: 12.5
+    score: 9
+    band: excellent
+    nrf: 87.8
+    nr: 92.2
+    lim: 4.4
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 8.2
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -164,7 +154,7 @@ nutrition:
     vitK: 386
     vitC: 289
     copper: 153
-    manganese: 96
+    manganese: 95
     selenium: 82
     riboflavin: 75
     vitE: 69
@@ -236,7 +226,7 @@ createdAt: "2026-12-22"
 2. Toast the roughly chopped walnuts in a hot dry pan over low heat for 2–3 minutes until fragrant and crisp, then tip them into a bowl and set aside.
 3. In the same pan heat the sunflower oil with half of the olive oil. Lay the sprouts cut side down and fry over medium-high heat for 4–5 minutes until golden and lightly caramelised. Turn them and fry for another 2–3 minutes, then lift onto a plate.
 4. Add the remaining olive oil and the diced onion to the pan; after 2 minutes add the mushrooms. Fry over high heat for 4–5 minutes until the mushrooms have released their liquid and browned.
-5. Add the garlic and thyme, toss for 1 minute, then return the sprouts to the pan. Season with salt and freshly ground black pepper and fry together for another 2–3 minutes, until the sprouts are crisp outside and tender inside.
+5. Add the garlic and thyme, toss for 1 minute, then return the sprouts to the pan. Season with freshly ground black pepper and fry together for another 2–3 minutes, until the sprouts are crisp outside and tender inside.
 6. Spoon into deep plates and scatter generously with the toasted walnuts. Serve as a light main on its own or with whole-grain sourdough bread.
 7. Do not steam the sprouts: let the cut surface brown well, as the caramelisation gives them their deep, sweet, nutty flavour.
 8. For a sharper finish, drizzle with a few drops of good balsamic vinegar or some grated lemon zest before serving.

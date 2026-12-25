@@ -80,16 +80,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Spices and hot oil
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 15 g coriander, fresh
     group: To serve
     quantity: 15
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 57.4
     fiber_g: 11
     sugar_g: 4
-    sodium_mg: 610
+    sodium_mg: 38
     availableCarb_g: 46.4
   glycemic:
     gi: 43
@@ -133,25 +123,25 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.3
-    nr: 43.7
-    lim: 8.4
+    nrf: 40.3
+    nr: 43.6
+    lim: 3.3
     penalties:
       satFat: 2.8
       freeSugar: 0.1
-      sodium: 5.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -167,8 +157,8 @@ nutrition:
     copper: 41
     manganese: 31
     phosphorus: 29
-    magnesium: 24
     thiamin: 23
+    magnesium: 23
     iron: 22
     vitB6: 20
     folate: 20
@@ -231,7 +221,7 @@ createdAt: "2026-12-22"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat 1 tablespoon of the oil in a frying pan, add 1 finely chopped onion and the crushed garlic, and soften for 3–4 minutes until translucent and fragrant.
-3. Add the drained black beans, the cumin and the salt. Mash the beans thoroughly in the pan with a potato masher or fork into a thick, creamy purée while cooking them together for 3–5 minutes.
+3. Add the drained black beans and the cumin. Mash the beans thoroughly in the pan with a potato masher or fork into a thick, creamy purée while cooking them together for 3–5 minutes.
 4. Warm the corn tortillas for about 20 seconds in a hot dry frying pan or the microwave so they are pliable and easy to fold.
 5. Spread 1–2 tablespoons of warm bean purée over one half of each tortilla, fold them into half-moons and pack them tightly in layers in a deep heatproof dish or pot.
 6. Slice the remaining onion thinly and scatter it over and between the layered tacos. Heat the rest of the oil in a small pan until hot, stir in the smoked paprika, then carefully pour the sizzling spiced oil over the tacos and onion.

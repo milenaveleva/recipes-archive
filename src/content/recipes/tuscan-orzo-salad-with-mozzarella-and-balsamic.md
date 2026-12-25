@@ -81,16 +81,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper
     group: Dressing and spices
     quantity: 0.5
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 66.2
     fiber_g: 9.5
     sugar_g: 5.9
-    sodium_mg: 920
+    sodium_mg: 348
     availableCarb_g: 56.7
   glycemic:
     gi: 48
@@ -141,26 +131,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.3
+    nrf: 29.6
     nr: 39
-    lim: 13.7
+    lim: 9.4
     penalties:
       satFat: 6.7
       freeSugar: 0
-      sodium: 7
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -237,9 +227,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring plenty of salted water to the boil and cook the orzo following the packet instructions until al dente (about 8-9 minutes). Drain, rinse under cold water and drain well.
+1. Bring water to the boil and cook the orzo following the packet instructions until al dente (about 8-9 minutes). Drain, rinse under cold water and drain well.
 2. Wash and halve the cherry tomatoes. Drain the mini mozzarella and the olives, and toast the pine nuts in a dry frying pan over low heat for 2-3 minutes until golden, then set aside to cool.
-3. In a large salad bowl, whisk the olive oil, balsamic vinegar, salt and freshly ground black pepper into a dressing.
+3. In a large salad bowl, whisk the olive oil, balsamic vinegar and freshly ground black pepper into a dressing.
 4. Add the cooled orzo, the halved cherry tomatoes, the mini mozzarella, the olives and the fresh rocket. Toss gently so the dressing coats every grain evenly.
 5. Sprinkle with the toasted pine nuts and fresh basil leaves before serving. Eat straight away as a refreshing summer main, or chill it for even more flavour.
 6. For a richer flavour, roast half of the cherry tomatoes with the olive oil in a 200 °C oven for 10 minutes so they turn caramelised and intensely sweet.

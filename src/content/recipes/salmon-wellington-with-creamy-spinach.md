@@ -123,16 +123,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp black pepper
     group: Pantry staples
     quantity: 0.5
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 33.6
     fiber_g: 2.3
     sugar_g: 3.4
-    sodium_mg: 900
+    sodium_mg: 519
     availableCarb_g: 31.4
   glycemic:
     gi: 47
@@ -165,7 +155,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 15
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.7
+    nrf: 15.5
     nr: 33.1
-    lim: 20.4
+    lim: 17.6
     penalties:
       satFat: 13.3
       freeSugar: 0.4
-      sodium: 6.7
+      sodium: 3.9
     coverage: 0.68
     energySources:
       - name: "sheets puff pastry"
@@ -271,10 +261,10 @@ createdAt: "2026-12-22"
 
 1. Thaw the puff pastry in the fridge overnight, then take it out onto the counter 10 minutes before using.
 2. Heat the olive oil in a large frying pan over medium heat. Add the finely chopped shallot and garlic and cook until fragrant, about 3–4 minutes. Lower the heat, add the chopped baby spinach and stir until wilted. Cook off the excess liquid.
-3. Add the dill and the cream cheese, take off the heat and stir until smooth. Season with salt, pepper and the lemon zest. Let it cool for 5–10 minutes, then stir in the egg yolk.
+3. Add the dill and the cream cheese, take off the heat and stir until smooth. Season with pepper and the lemon zest. Let it cool for 5–10 minutes, then stir in the egg yolk.
 4. In a small bowl, beat the egg with the oat milk for the egg wash.
 5. On floured baking paper, roll the puff pastry out large enough to hold the salmon, leaving 2–3 cm at the edges for sealing.
-6. Season the salmon well with salt and pepper on both sides. Place it on one side of the pastry and brush it with the Dijon mustard.
+6. Season the salmon well with pepper on both sides. Place it on one side of the pastry and brush it with the Dijon mustard.
 7. Spoon the spinach filling over the salmon and smooth it out. Brush the pastry edges with egg wash, fold the pastry over the salmon and press the edges down. Trim off the excess pastry.
 8. Cut slits or a lattice pattern into the top for decoration. Brush the top and sides with egg wash.
 9. Chill the assembled Wellington for 30 minutes. Preheat the oven to 200 °C (190 °C fan).

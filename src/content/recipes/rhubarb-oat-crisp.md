@@ -140,16 +140,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Topping
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 299
@@ -160,7 +150,7 @@ nutrition:
     carbs_g: 38.1
     fiber_g: 4.2
     sugar_g: 22.3
-    sodium_mg: 78
+    sodium_mg: 7
     availableCarb_g: 34
   glycemic:
     gi: 55
@@ -184,13 +174,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
+    nrf: 17.2
     nr: 34.1
-    lim: 17.9
+    lim: 16.9
     penalties:
       satFat: 3.1
       freeSugar: 13.7
-      sodium: 1.1
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
@@ -266,7 +256,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 175 °C and line a 23 cm square baking tin with baking paper.
 2. In a large bowl, toss the rhubarb with the honey, cornstarch, ginger, vanilla and cinnamon until coated, then scrape it into the tin.
-3. Without washing the bowl, mix the oats, hemp seeds, walnuts, olive oil, honey, vanilla, cinnamon and salt for the topping.
+3. Without washing the bowl, mix the oats, hemp seeds, walnuts, olive oil, honey, vanilla and cinnamon for the topping.
 4. Scatter the topping evenly over the rhubarb and bake for 45–55 minutes, until the top is golden and the fruit is bubbling and thick.
 5. Let it cool for at least 10 minutes; it is good warm, at room temperature or cold.
 6. Covered, it keeps for a day at room temperature or up to 4 days in the fridge.

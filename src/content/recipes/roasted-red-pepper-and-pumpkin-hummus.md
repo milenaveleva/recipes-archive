@@ -89,13 +89,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -123,7 +116,7 @@ nutrition:
     carbs_g: 12.7
     fiber_g: 2.2
     sugar_g: 4.2
-    sodium_mg: 34
+    sodium_mg: 2
     availableCarb_g: 10.2
   glycemic:
     gi: 42
@@ -140,20 +133,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 110.8
+    nrf: 112.4
     nr: 115.8
-    lim: 5
+    lim: 3.4
     penalties:
       satFat: 3.1
       freeSugar: 0.2
-      sodium: 1.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "kabocha squash"
@@ -219,7 +212,7 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat the oven to 190 °C. Toss the pepper strips with the olive oil in a roasting tin and roast for about 10 minutes, until the edges begin to char.
 3. Meanwhile, put the pumpkin in a microwave-safe bowl with a few tablespoons of water, cover and microwave on high for 7–9 minutes until soft. Drain off any water.
-4. Put the chickpeas in a food processor with the garlic-infused oil, the tablespoon of water, the lemon juice and cumin, and season with salt and pepper.
+4. Put the chickpeas in a food processor with the garlic-infused oil, the tablespoon of water, the lemon juice and cumin, and season with pepper.
 5. Add the roasted pepper with its oil and the pumpkin and process for 3–4 minutes until smooth.
 6. Spoon into a bowl, sprinkle with chilli flakes if you like and serve with crackers or carrot sticks.
 7. It keeps in the fridge for up to 5 days.

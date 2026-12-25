@@ -109,16 +109,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Seasonings and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp black pepper
     group: Seasonings and fat
     quantity: 1
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 31.1
     fiber_g: 4.5
     sugar_g: 6.4
-    sodium_mg: 1485
+    sodium_mg: 913
     availableCarb_g: 26.6
   glycemic:
     gi: 53
@@ -158,8 +148,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 64
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -171,13 +161,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9
+    nrf: 17
     nr: 35.7
-    lim: 26.7
+    lim: 18.7
     penalties:
       satFat: 4.7
       freeSugar: 1.3
-      sodium: 20.7
+      sodium: 12.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -254,7 +244,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Thinly slice the onions; peel the garlic cloves and cut them into fine slivers. Separate the eggs, putting the yolks and whites into two small bowls.
-2. Warm the olive oil in a heavy-based pot over medium heat. Add the sliced onion and garlic, season with salt and cook slowly over low heat for 12–15 minutes, until the onions are silky soft and lightly golden.
+2. Warm the olive oil in a heavy-based pot over medium heat. Add the sliced onion and garlic and cook slowly over low heat for 12–15 minutes, until the onions are silky soft and lightly golden.
 3. Sprinkle the softened onion base with the whole-wheat flour and stir for 1 minute so the flour toasts slightly.
 4. Gradually pour in the hot vegetable broth, stirring constantly so no lumps form. Add the bay leaves and thyme and season with pepper to taste. Bring to the boil, then simmer, half-covered, over low heat for 20 minutes.
 5. Remove the bay leaves and thyme sprigs from the soup. Turn the heat down low and, whisking the soup constantly with a whisk or fork, drizzle in the egg whites to form fine, silky strands.

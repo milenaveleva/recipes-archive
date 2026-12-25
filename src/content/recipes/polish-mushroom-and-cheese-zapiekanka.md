@@ -83,16 +83,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Seasoning
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 74.2
     fiber_g: 7.3
     sugar_g: 4.8
-    sodium_mg: 1152
+    sodium_mg: 1076
     availableCarb_g: 66.9
   glycemic:
     gi: 62
@@ -147,13 +137,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.2
+    nrf: 13.6
     nr: 30.7
-    lim: 17.5
+    lim: 17.1
     penalties:
       satFat: 11.6
       freeSugar: 0
-      sodium: 5.9
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguettes (about 150 g each)"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 
 1. Halve the baguettes lengthways, then carefully scoop out a little of the crumb with a spoon to make a hollow for the topping.
 2. Thinly slice the mushrooms and onion and finely chop the garlic.
-3. Heat all the olive oil in a pan and cook the onion over a medium heat until translucent. Add the garlic and mushrooms and fry for 6–8 minutes, until the mushroom juices have evaporated and they are nicely golden. Season with salt and pepper.
+3. Heat all the olive oil in a pan and cook the onion over a medium heat until translucent. Add the garlic and mushrooms and fry for 6–8 minutes, until the mushroom juices have evaporated and they are nicely golden. Season with pepper.
 4. Spread the inside of the hollowed baguettes thinly with Greek yogurt, then spread the mushroom and onion mixture evenly over them.
 5. Sprinkle generously with the grated gouda and bake in an oven preheated to 200 °C (or under the grill) for about 8–10 minutes, until the cheese has melted and turned golden on top.
 6. Take out of the oven, sprinkle with finely chopped fresh parsley and serve hot.

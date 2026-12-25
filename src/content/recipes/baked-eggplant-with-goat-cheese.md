@@ -79,16 +79,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and flavourings
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Spices and flavourings
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 48
     fiber_g: 13.8
     sugar_g: 32.5
-    sodium_mg: 1505
+    sodium_mg: 361
     availableCarb_g: 33.8
   glycemic:
     gi: 46
@@ -130,26 +120,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 26
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 2
-    band: poor
-    nrf: 18.6
-    nr: 41.9
-    lim: 23.3
+    score: 3
+    band: low
+    nrf: 25.7
+    nr: 41.8
+    lim: 16.1
     penalties:
       satFat: 11.3
       freeSugar: 2.5
-      sodium: 9.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "goat cheese"
@@ -180,7 +170,6 @@ nutrition:
     vitC: 19
     selenium: 19
     choline: 12
-    calcium: 10
   processing:
     minimallyProcessedPct: 68.6
     ultraProcessedPct: 0
@@ -234,7 +223,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Wash the eggplants and cut them into slices about 1.5–2 cm thick. Lay the slices on a tray lined with baking paper.
-2. In a small bowl, mix the olive oil, crushed garlic, finely chopped rosemary leaves, salt and ground black pepper. Brush both sides of the eggplant slices well with the seasoned oil.
+2. In a small bowl, mix the olive oil, crushed garlic, finely chopped rosemary leaves and ground black pepper. Brush both sides of the eggplant slices well with the seasoned oil.
 3. Put the tray in the oven for 15 minutes, until the eggplant slices soften a little and brown.
 4. Take out the tray, crumble or slice the goat cheese over the eggplant slices, then sprinkle with the sliced sun-dried tomatoes and the pine nuts.
 5. Return to the oven for another 8–10 minutes, until the goat cheese melts with golden edges and the pine nuts are fragrant and crunchy. Drizzle with a little honey and serve straight away, warm.

@@ -112,15 +112,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 148
@@ -131,7 +122,7 @@ nutrition:
     carbs_g: 5.5
     fiber_g: 2
     sugar_g: 2
-    sodium_mg: 262
+    sodium_mg: 224
     availableCarb_g: 3.5
   glycemic:
     gi: 20
@@ -143,7 +134,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 0.98
@@ -154,13 +145,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.5
+    nrf: 51.6
     nr: 64.2
-    lim: 13.7
+    lim: 12.6
     penalties:
       satFat: 5.4
       freeSugar: 0.6
-      sodium: 7.7
+      sodium: 6.6
     coverage: 0.98
     energySources:
       - name: "ripe avocado"
@@ -228,10 +219,10 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Cook the prawns in simmering salted water for 2–3 minutes, until pink, then drain and cool them in cold water.
+1. Cook the prawns in simmering water for 2–3 minutes, until pink, then drain and cool them in cold water.
 2. If you use larger prawns, cut them into smaller pieces. Chop the kimchi very finely.
-3. In a bowl, mix the Greek yogurt, the ketchup and the chopped kimchi. Season with salt and freshly ground black pepper.
-4. Peel and stone the avocado and cut it into cubes the same size as the prawns. Drizzle with a little lemon juice so it doesn't brown, and salt it lightly.
+3. In a bowl, mix the Greek yogurt, the ketchup and the chopped kimchi. Season with freshly ground black pepper.
+4. Peel and stone the avocado and cut it into cubes the same size as the prawns. Drizzle with a little lemon juice so it doesn't brown.
 5. Add the prawns and avocado to the sauce. If you like, stir in some chopped fresh herbs (coriander, mint or basil) too. Fold everything together gently.
 6. Cover the bowl with cling film and chill for at least an hour (it can stand for up to a day) so the flavours come together.
 7. Serve in glasses, on lettuce leaves or on bruschetta. Top with the fish roe and fresh microgreens for a special occasion.

@@ -98,16 +98,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -146,7 +136,7 @@ nutrition:
     carbs_g: 85.8
     fiber_g: 7
     sugar_g: 18.3
-    sodium_mg: 2711
+    sodium_mg: 1567
     availableCarb_g: 78.8
   glycemic:
     gi: 60
@@ -157,8 +147,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -168,15 +158,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 4
-    band: low
-    nrf: 26.8
-    nr: 46.3
-    lim: 19.4
+    score: 5
+    band: moderate
+    nrf: 33
+    nr: 46.2
+    lim: 13.2
     penalties:
       satFat: 2.5
       freeSugar: 2.2
-      sodium: 14.8
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -255,8 +245,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the rice well in cold water, then cook it, covered, in twice its volume of lightly salted water over low heat until tender.
-2. Rinse the cod fillets and pat them very dry with kitchen paper. Cut into large, even pieces and season with a pinch of salt and ground black pepper. Dice the tomatoes, finely chop the shallots and garlic, and slice the spring onions and chilli.
+1. Rinse the rice well in cold water, then cook it, covered, in twice its volume of water over low heat until tender.
+2. Rinse the cod fillets and pat them very dry with kitchen paper. Cut into large, even pieces and season with a pinch of ground black pepper. Dice the tomatoes, finely chop the shallots and garlic, and slice the spring onions and chilli.
 3. Heat 2 tablespoons of the sunflower oil in a non-stick frying pan over medium-high heat. Add the cod and fry for 2–3 minutes on each side until golden. Carefully lift the fish onto a plate and set aside.
 4. Add the remaining tablespoon of oil to the same pan, then the chopped shallots, garlic and the white parts of the spring onions. Fry for 1 minute until fragrant.
 5. Add the diced tomatoes, the fish sauce and the honey. Stir and cook over medium heat for 5–6 minutes, crushing the tomatoes a little with a wooden spoon, until you have a thick, glossy sauce.

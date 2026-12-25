@@ -231,7 +231,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the jasmine rice well in cold water, then cook it in twice its volume of lightly salted water until tender (about 25–30 minutes for brown rice). Turn off the heat and leave it covered to rest until serving.
+1. Rinse the jasmine rice well in cold water, then cook it in twice its volume of water until tender (about 25–30 minutes for brown rice). Turn off the heat and leave it covered to rest until serving.
 2. Peel the pineapple, remove the woody core and cut into bite-sized chunks. Rinse the prawns and pat them dry with kitchen paper. Slice the chilli thinly.
 3. Heat the sunflower oil in a deep frying pan or wok over medium heat. Add the red curry paste and fry for 1–2 minutes until intensely fragrant.
 4. Pour in a little of the coconut milk (about 100 ml) and stir well until the paste dissolves and the spiced oil separates as a red layer on top.

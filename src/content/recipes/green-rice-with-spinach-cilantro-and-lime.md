@@ -25,15 +25,6 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp fine sea salt
-    quantity: 0.5
-    unit: tsp
-    item: fine sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 285 g brown basmati rice
     quantity: 285
     unit: g
@@ -96,7 +87,7 @@ nutrition:
     carbs_g: 37
     fiber_g: 1.9
     sugar_g: 1.1
-    sodium_mg: 501
+    sodium_mg: 311
     availableCarb_g: 35.1
   glycemic:
     gi: 68
@@ -107,25 +98,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.5
+    score: 3
+    band: low
+    nrf: 22.3
     nr: 31
-    lim: 12.5
+    lim: 8.7
     penalties:
       satFat: 2.2
       freeSugar: 0.3
-      sodium: 10.1
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -185,8 +176,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring the stock and salt to the boil in a medium saucepan, add the rice and boil for 2 minutes. Turn the heat down, cover and simmer until the rice is tender and the liquid absorbed. Take off the heat and keep the lid on.
+1. Bring the stock to the boil in a medium saucepan, add the rice and boil for 2 minutes. Turn the heat down, cover and simmer until the rice is tender and the liquid absorbed. Take off the heat and keep the lid on.
 2. Heat the garlic-infused oil in a small frying pan over a medium-high heat. Add the spinach and spring onion greens and stir for 2–3 minutes until the spinach collapses.
 3. Scrape the greens and their juices into a blender with the cilantro and lime juice. Pulse, scraping down the sides, until you have a rough pesto-like paste; add a spoonful of water if it will not catch.
-4. Fold the green paste through the rice with a fork, taste for salt and lime, and serve hot.
+4. Fold the green paste through the rice with a fork, taste for lime, and serve hot.
 5. Covered in the fridge, it keeps for up to 3 days.

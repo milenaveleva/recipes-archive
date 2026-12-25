@@ -99,16 +99,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Seasoning and dressing
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Seasoning and dressing
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 63.2
     fiber_g: 8.7
     sugar_g: 9.2
-    sodium_mg: 1017
+    sodium_mg: 941
     availableCarb_g: 54.5
   glycemic:
     gi: 48
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
+    nrf: 34.7
     nr: 50
-    lim: 15.9
+    lim: 15.3
     penalties:
       satFat: 8.3
       freeSugar: 0.1
-      sodium: 7.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -241,9 +231,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the quinoa well in a fine sieve under cold water, then bring it to the boil in twice its volume of lightly salted water. Cover and simmer on a low heat for 12–15 minutes, until it has absorbed the water and is tender. Leave to stand covered for 5 minutes, then fluff with a fork.
+1. Rinse the quinoa well in a fine sieve under cold water, then bring it to the boil in twice its volume of water. Cover and simmer on a low heat for 12–15 minutes, until it has absorbed the water and is tender. Leave to stand covered for 5 minutes, then fluff with a fork.
 2. Wash the zucchini and cut into half-moons or cubes. Halve the cherry tomatoes and dice the cucumber.
-3. Heat 1 tablespoon of olive oil in a frying pan, add the zucchini and cherry tomatoes, sprinkle with the dried oregano and a little salt and pepper, and fry over a medium-high heat for 5–7 minutes, until golden and nicely charred.
+3. Heat 1 tablespoon of olive oil in a frying pan, add the zucchini and cherry tomatoes, sprinkle with the dried oregano and a little pepper, and fry over a medium-high heat for 5–7 minutes, until golden and nicely charred.
 4. In a small bowl, mix the remaining tablespoon of olive oil with the lemon juice and the finely chopped parsley.
 5. To serve, divide the quinoa between two bowls. Top with the grilled zucchini and tomatoes and the fresh cucumber, then crumble the feta over. Drizzle with the lemon and olive oil dressing.
 6. For a more filling bowl, add a few Kalamata olives or some toasted pine nuts.

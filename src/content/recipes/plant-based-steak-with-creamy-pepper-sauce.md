@@ -124,12 +124,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: salt to taste
-    item: salt to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 853
@@ -140,7 +134,7 @@ nutrition:
     carbs_g: 28.9
     fiber_g: 8.4
     sugar_g: 10.7
-    sodium_mg: 1377
+    sodium_mg: 996
     availableCarb_g: 20.5
   glycemic:
     gi: 18
@@ -152,25 +146,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
     score: 3
     band: low
-    nrf: 23.5
+    nrf: 25.5
     nr: 36.2
-    lim: 12.7
+    lim: 10.7
     penalties:
       satFat: 5.5
       freeSugar: 0.1
-      sodium: 7
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -250,11 +244,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the onion and 3 cloves of garlic and chop them finely. Crush the peppercorns coarsely in a mortar.
-2. Salt the plant-based steaks on all sides and leave them at room temperature for 10 minutes.
+2. Leave them at room temperature for 10 minutes.
 3. Heat about 2 tbsp sunflower oil in a frying pan. When hot, add the steaks and sear one side for about 3 minutes. Turn them, add a few thyme sprigs, the two remaining garlic cloves crushed with a knife and about 2 tbsp olive oil. Spoon the hot oil over the steaks continuously for another 3–4 minutes, until they have a nice crust on all sides. Lift them out, cover with foil and leave to rest.
 4. Pour the excess fat out of the pan and discard the fried thyme and garlic. Add another 2 tbsp olive oil. When hot, add the chopped onion, garlic and crushed pepper. Fry until the onion is light brown, taking care that the garlic does not burn.
-5. Pour in all the vegetable stock, add the cream and the remaining thyme. Season with salt, stir and simmer for about 12 minutes, until the sauce reaches the consistency you want.
+5. Pour in all the vegetable stock, add the cream and the remaining thyme. Stir and simmer for about 12 minutes, until the sauce reaches the consistency you want.
 6. Take the sauce off the heat, remove the thyme sprigs and pass the sauce through a fine sieve.
-7. Finally, stir the crème fraîche and the remaining olive oil into the sauce. Season with a few drops of lemon juice and more salt if needed.
+7. Finally, stir the crème fraîche and the remaining olive oil into the sauce. Season with a few drops of lemon juice.
 8. To serve, place the steaks on plates and pour the rich pepper sauce over them. If the steaks have cooled, briefly warm them in the hot sauce.
 9. Roast potatoes or a fresh, crisp green salad make an excellent side.

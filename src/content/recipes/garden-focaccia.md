@@ -41,15 +41,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 1½ tsp salt
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp honey
     quantity: 1
     unit: tsp
@@ -120,15 +111,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp flaky sea salt
-    quantity: 1
-    unit: tsp
-    item: flaky sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 338
@@ -139,7 +121,7 @@ nutrition:
     carbs_g: 51.4
     fiber_g: 8.2
     sugar_g: 3.6
-    sodium_mg: 776
+    sodium_mg: 61
     availableCarb_g: 43.2
   glycemic:
     gi: 69
@@ -150,26 +132,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 0.89
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 4
-    band: low
-    nrf: 26.3
-    nr: 39
-    lim: 12.7
+    score: 5
+    band: moderate
+    nrf: 35.5
+    nr: 38.9
+    lim: 3.5
     penalties:
       satFat: 2.2
       freeSugar: 0.5
-      sodium: 10
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -226,7 +208,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -242,12 +223,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, salt and honey.
+1. In a large bowl, mix the flour and honey.
 2. Measure the lukewarm water, sprinkle in the dry yeast and leave for 5 minutes until small bubbles appear on the surface.
 3. Pour the foamy yeast water over the flour, add 1 tbsp olive oil and mix into a very sticky, soft dough.
 4. Cover the bowl tightly with cling film and refrigerate for 24 hours. In that time the dough doubles or triples in size and fills with air bubbles.
 5. Grease a tin of about 40 × 30 cm generously with 2 tbsp olive oil. Gently tip the risen dough into the tin and stretch it out evenly to the edges with your fingers.
 6. Drizzle with the remaining 2 tbsp olive oil and press dimples into the surface with your fingertips. Decorate with the sliced cherry tomatoes, olives, sun-dried tomatoes, red onion and parsley leaves and stems to form a garden flower pattern.
-7. Sprinkle with the sea salt flakes and leave to rise at room temperature for another 30 minutes.
+7. Leave to rise at room temperature for another 30 minutes.
 8. Preheat the oven to 220 °C. When the focaccia has risen nicely, bake it for about 30 minutes, until golden and crisp.
 9. Let your imagination run free with the garden pattern: rosemary sprigs make stems, cherry tomato slices make petals and red onion makes the flower heads.

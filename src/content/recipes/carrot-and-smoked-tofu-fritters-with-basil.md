@@ -84,15 +84,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 291
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 19.3
     fiber_g: 3.8
     sugar_g: 4.3
-    sodium_mg: 309
+    sodium_mg: 271
     availableCarb_g: 15.5
   glycemic:
     gi: 41
@@ -115,7 +106,7 @@ nutrition:
     measuredGiPct: 33
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -126,13 +117,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.9
+    nrf: 56.5
     nr: 66.3
-    lim: 10.3
+    lim: 9.8
     penalties:
       satFat: 5.7
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4
     coverage: 1
     energySources:
       - name: "smoked tofu"
@@ -203,7 +194,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Coarsely grate the smoked tofu and the peeled carrots and put both in a bowl. Add the eggs, the spelt flour, the dried basil, the curry powder and a pinch each of salt and pepper. Mix well until you have an even batter.
+1. Coarsely grate the smoked tofu and the peeled carrots and put both in a bowl. Add the eggs, the spelt flour, the dried basil, the curry powder and a pinch of pepper. Mix well until you have an even batter.
 2. Heat the olive oil in a large frying pan. Drop spoonfuls of the mixture straight into the pan to form small fritters (about 4 fit at a time). Fry over medium heat for 2–4 minutes on each side, until golden and crisp. The mixture makes about 16 fritters in all.
 3. Divide the fritters between plates and serve warm.
 4. Serve the carrot fritters with plain yogurt and a fresh salad.

@@ -98,15 +98,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 225
@@ -117,7 +108,7 @@ nutrition:
     carbs_g: 37.3
     fiber_g: 5.4
     sugar_g: 4.7
-    sodium_mg: 677
+    sodium_mg: 296
     availableCarb_g: 31.5
   glycemic:
     gi: 70
@@ -128,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.91
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 56
-    nr: 72.7
-    lim: 16.7
+    nrf: 63.3
+    nr: 72.6
+    lim: 9.3
     penalties:
       satFat: 3.6
       freeSugar: 0
-      sodium: 13.1
+      sodium: 5.7
     coverage: 0.91
     energySources:
       - name: "waxy potatoes"
@@ -225,9 +216,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the cleaned potatoes in their skins in salted water until tender, then drain and peel them while still warm. Cook the carrot, celeriac and parsley root until almost tender too, then leave to cool.
+1. Boil the cleaned potatoes in their skins in water until tender, then drain and peel them while still warm. Cook the carrot, celeriac and parsley root until almost tender too, then leave to cool.
 2. Cut the cooked vegetables into roughly 1 cm cubes and put them in a large bowl. Finely chop the onion and cut the gherkins into 0.5 cm cubes, then add them to the bowl. Peel the boiled eggs and cut them into 1 cm cubes.
-3. Add the Greek yogurt, mustard, salt and freshly ground black pepper, and mix thoroughly. Add 2 tablespoons of the gherkin brine for extra flavour. Finally, gently fold in the diced eggs. Season with more salt if needed.
+3. Add the Greek yogurt, mustard and freshly ground black pepper, and mix thoroughly. Add 2 tablespoons of the gherkin brine for extra flavour. Finally, gently fold in the diced eggs.
 4. Chill the salad for at least 4 hours (or better, overnight) before serving so the flavours come together.
 5. Don't overcook the potatoes and vegetables, so they don't fall apart in the salad.
 6. You can use fresh lemon juice instead of the gherkin brine.

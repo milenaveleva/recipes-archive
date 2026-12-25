@@ -64,16 +64,6 @@ ingredients:
     fdcId: 170581
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 tsp black pepper
     group: Spices
     quantity: 1
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 25.9
     fiber_g: 5.4
     sugar_g: 11.9
-    sodium_mg: 1124
+    sodium_mg: 542
     availableCarb_g: 20.5
   glycemic:
     gi: 60
@@ -115,26 +105,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 39.6
-    lim: 19.5
+    score: 4
+    band: low
+    nrf: 27.9
+    nr: 39.5
+    lim: 11.6
     penalties:
       satFat: 4
       freeSugar: 0.2
-      sodium: 15.3
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "shallots"
@@ -204,10 +194,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Peel the shallots and slice them finely. In a heavy-bottomed pot, warm the olive oil over medium heat, add the shallots and a pinch of salt and slowly sweat for about 15-20 minutes until golden and sweet, taking care not to let them burn.
+1. Peel the shallots and slice them finely. In a heavy-bottomed pot, warm the olive oil over medium heat, add the shallots and slowly sweat for about 15-20 minutes until golden and sweet, taking care not to let them burn.
 2. Sprinkle with the thyme and freshly ground black pepper and stir for 1-2 minutes over higher heat until the aromas are released.
 3. Pour in the vegetable broth, bring to a boil, then simmer covered over low heat for another 15 minutes until the shallots are completely soft.
-4. Take off the heat, add the cream, then blend with a hand blender until completely smooth and velvety. Adjust the salt and pepper to taste.
+4. Take off the heat, add the cream, then blend with a hand blender until completely smooth and velvety. Adjust the pepper to taste.
 5. In a dry pan without any fat, toast the hazelnuts for 2-3 minutes until fragrant and golden brown, then chop them coarsely.
 6. Serve the hot shallot cream soup in deep bowls, generously topped with the freshly toasted crunchy hazelnuts and a few drops of cream.
 7. For an even more intense texture, you can serve whole-wheat baguette slices fried in olive oil alongside the toasted hazelnuts.

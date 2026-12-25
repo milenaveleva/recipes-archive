@@ -51,13 +51,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 5 g parsley, fresh, chopped, to serve
     quantity: 5
     unit: g
@@ -77,7 +70,7 @@ nutrition:
     carbs_g: 79.8
     fiber_g: 9.7
     sugar_g: 3.8
-    sodium_mg: 220
+    sodium_mg: 29
     availableCarb_g: 70
   glycemic:
     gi: 78
@@ -94,20 +87,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 59.6
+    nrf: 61.8
     nr: 62.7
-    lim: 3.2
+    lim: 0.9
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 2.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "baby potatoes"
@@ -189,6 +182,6 @@ updatedAt: "2026-12-22"
 1. Steam the whole potatoes, covered, for 15–25 minutes until a knife slides in easily, then let them cool completely.
 2. Heat the oven to 220°C (425°F) and line a baking sheet with parchment.
 3. Spread the potatoes on the sheet and press each one flat with the base of a glass or the back of a spoon. Drizzle with the olive oil and scatter over the garlic and rosemary.
-4. Roast for 20–35 minutes until golden and crisp at the edges. Season with salt, sprinkle with parsley and serve hot.
+4. Roast for 20–35 minutes until golden and crisp at the edges. Sprinkle with parsley and serve hot.
 5. Leave out the oil for an oil-free version; the potatoes still brown.
 6. Chives can replace the parsley.

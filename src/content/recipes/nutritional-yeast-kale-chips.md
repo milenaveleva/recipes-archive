@@ -1,6 +1,6 @@
 ---
 title: Nutritional Yeast Kale Chips
-description: Crisp oven-baked curly kale seasoned with nutritional yeast, paprika and salt.
+description: Crisp oven-baked curly kale seasoned with nutritional yeast and paprika.
 imageUrl: https://desireerd.com/wp-content/uploads/2024/08/KaleChips-2113.jpg
 imageAlt: Nutritional Yeast Kale Chips
 source:
@@ -50,15 +50,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 47
@@ -69,7 +60,7 @@ nutrition:
     carbs_g: 4.3
     fiber_g: 3.2
     sugar_g: 0.7
-    sodium_mg: 170
+    sodium_mg: 27
     availableCarb_g: 1.2
   glycemic:
     gi: 23
@@ -81,7 +72,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -9
     category: general
     version: "2023"
     coverage: 1
@@ -92,13 +83,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 185.2
-    nr: 204.7
-    lim: 19.5
+    nrf: 198.4
+    nr: 204.6
+    lim: 6.2
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 15.8
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "avocado oil"
@@ -147,7 +138,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -169,7 +159,7 @@ createdAt: "2026-12-22"
 1. Heat the oven to 150 °C and line two rimmed baking trays with baking paper.
 2. Strip the kale leaves off the stems and tear them into pieces of about 7–8 cm.
 3. Wash the pieces and dry them very well, first in a salad spinner and then by patting them with a tea towel; any water left on them stops them crisping.
-4. Pile the kale on one tray, sprinkle over the oil, nutritional yeast, paprika and salt and turn the leaves lightly with your hands until evenly seasoned, without rubbing or crushing them.
+4. Pile the kale on one tray, sprinkle over the oil, nutritional yeast and paprika and turn the leaves lightly with your hands until evenly seasoned, without rubbing or crushing them.
 5. Spread the kale in a single layer over both trays and bake for 8 minutes. Swap the trays round and bake for another 5–8 minutes, checking often, until the leaves are dry and crisp.
 6. Let them cool on the trays for a couple of minutes; they crisp further as they cool.
 7. Store any leftovers in an airtight container with a sheet of kitchen paper to absorb moisture.

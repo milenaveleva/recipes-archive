@@ -85,16 +85,6 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tbsp plant-based sour cream
     group: To decorate
     quantity: 1
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 46.2
     fiber_g: 8.4
     sugar_g: 22.3
-    sodium_mg: 640
+    sodium_mg: 487
     availableCarb_g: 37.8
   glycemic:
     gi: 56
@@ -135,25 +125,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 21.5
+    nrf: 23.2
     nr: 48.2
-    lim: 26.7
+    lim: 25
     penalties:
       satFat: 10.4
       freeSugar: 9.1
-      sodium: 7.2
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -204,7 +194,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -224,7 +213,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C.
 2. Sift the spelt flour, cocoa powder and baking powder into a bowl and set aside. Take an ovenproof mug, brush the inside with the olive oil and coat it with the honey.
 3. Melt the dark chocolate over a pan of steaming water, then leave it to cool for at least 5 minutes.
-4. Meanwhile whisk the egg whites: put them in a tall container with a pinch of salt and beat with a hand mixer to stiff peaks. The whites are ready when the peaks stand upright on the lifted whisk.
+4. Meanwhile whisk the egg whites: put them in a tall container and beat with a hand mixer to stiff peaks. The whites are ready when the peaks stand upright on the lifted whisk.
 5. When the chocolate is no longer too hot (test it with a finger), fold it gently into the egg whites with a silicone spatula. When the mixture is even and airy, add the flour and cocoa mix and fold it in gently again.
 6. Spoon the batter into the prepared mug, wipe the rim clean and bake at 180 °C for exactly 18 minutes. Serve with a spoonful of plant-based sour cream or the berries.
 7. For the water bath, bring a little water to the boil in a saucepan and set a heatproof bowl with the chocolate over it, so that the bottom of the bowl does not touch the water. Melt the chocolate over low heat, stirring constantly.

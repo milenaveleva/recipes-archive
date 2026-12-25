@@ -36,16 +36,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: ½ tsp sea salt
-    group: Dip
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 70 g raw cashews, soaked overnight
     group: Dip
     quantity: 70
@@ -125,14 +115,6 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste
-    group: Dip
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Dip
     item: black pepper
@@ -209,7 +191,7 @@ nutrition:
     carbs_g: 28.7
     fiber_g: 4.9
     sugar_g: 7.5
-    sodium_mg: 563
+    sodium_mg: 54
     availableCarb_g: 23.2
   glycemic:
     gi: 49
@@ -220,26 +202,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 9
     band: excellent
-    nrf: 89.2
+    nrf: 99.1
     nr: 104.9
-    lim: 15.7
+    lim: 5.8
     penalties:
       satFat: 4.3
       freeSugar: 0.4
-      sodium: 11
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -317,7 +299,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Put the potato in a small pan with the water and salt, bring to the boil and cook uncovered for 10–15 minutes until soft. Drain, saving the cooking water in a jug.
+1. Put the potato in a small pan with the water, bring to the boil and cook uncovered for 10–15 minutes until soft. Drain, saving the cooking water in a jug.
 2. Blend the potato with the drained cashews, lime juice, garlic powder, onion powder, cumin, jalapeño, paprika, tomato paste and turmeric, adding about ⅔ cup of the cooking water, until very smooth. Add a splash more water if it is too thick, then season to taste.
 3. Spoon into a bowl, top with jalapeño slices, diced tomato and cilantro, and serve with the vegetable sticks.
 4. Corn-free tortilla chips and any other raw vegetables are good for dipping too.

@@ -32,13 +32,6 @@ ingredients:
     fdcId: 173573
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -164,7 +157,7 @@ nutrition:
     carbs_g: 73.9
     fiber_g: 11
     sugar_g: 4.4
-    sodium_mg: 454
+    sodium_mg: 359
     availableCarb_g: 62.9
   glycemic:
     gi: 66
@@ -188,13 +181,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 73.5
+    nrf: 74.2
     nr: 79.8
-    lim: 6.4
+    lim: 5.6
     penalties:
       satFat: 2.5
       freeSugar: 0.3
-      sodium: 3.5
+      sodium: 2.8
     coverage: 0.98
     energySources:
       - name: "brown rice"
@@ -271,7 +264,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 200 °C and line two large rimmed baking trays with baking paper.
 2. Pat the tofu dry, cut it into 1 cm slices, then cut each slice corner to corner both ways into four triangles.
-3. Toss the tofu with the oil, salt and pepper in a bowl and spread it on one tray. Toss the broccoli with the second tablespoon of oil and a little salt and spread it on the other.
+3. Toss the tofu with the oil and pepper in a bowl and spread it on one tray. Toss the broccoli with the second tablespoon of oil and spread it on the other.
 4. Roast both for 30–35 minutes, turning halfway, until the tofu is browned and crisp; put the tofu on the shelf nearest the heat. Cook the rice in the meantime.
 5. Whisk the black bean sauce, broth, lemon juice, soy sauce, sesame oil, ginger and honey in the bowl you used for the tofu.
 6. Return the hot tofu to the bowl and toss it in the sauce. Serve over the rice with the broccoli and a scattering of spring onion.

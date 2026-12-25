@@ -43,15 +43,6 @@ ingredients:
     fdcId: 2346397
     matchConfidence: high
     cooking: boiled
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 4 tbsp natural peanut butter
     quantity: 4
     unit: tbsp
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 63.6
     fiber_g: 11.1
     sugar_g: 18.4
-    sodium_mg: 155
+    sodium_mg: 104
     availableCarb_g: 52.5
   glycemic:
     gi: 52
@@ -137,13 +128,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.4
+    nrf: 34.9
     nr: 45
-    lim: 10.6
+    lim: 10.1
     penalties:
       satFat: 3.4
       freeSugar: 5.8
-      sodium: 1.5
+      sodium: 1
     coverage: 0.83
     energySources:
       - name: "steel-cut oats"
@@ -198,7 +189,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -214,7 +204,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the almond milk, water, oats and salt in a medium saucepan over high heat and take it off the heat the moment it boils.
+1. Put the almond milk, water and oats in a medium saucepan over high heat and take it off the heat the moment it boils.
 2. Whisk in the peanut butter, flaxseed, honey, vanilla and cinnamon.
 3. Divide between three 500 ml jars and top each with the strawberries.
 4. Close the jars and refrigerate overnight. Eat them cold, or warm a jar's contents gently with a splash of water, loosening with a little more almond milk if needed.

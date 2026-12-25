@@ -101,16 +101,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 314
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 42.4
     fiber_g: 8.1
     sugar_g: 3.1
-    sodium_mg: 124
+    sodium_mg: 93
     availableCarb_g: 34.3
   glycemic:
     gi: 56
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54
+    nrf: 54.4
     nr: 58.4
-    lim: 4.5
+    lim: 4
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -222,4 +212,4 @@ createdAt: "2026-12-22"
 1. Boil the carrots until soft, then purée them with a stick blender.
 2. In a large bowl, mix the oats, the seeds and nuts, the peanut butter, the soy sauce and the spices thoroughly with the carrot purée.
 3. Spread the mixture on a baking tray lined with baking parchment and bake in an oven preheated to 180 °C for about 20–30 minutes, until golden and crisp. Turn it once or twice while baking.
-4. Serve, for example, with cottage cheese or lightly salted quark. It is also an excellent topping for cream soups or salads.
+4. Serve, for example, with cottage cheese or quark. It is also an excellent topping for cream soups or salads.

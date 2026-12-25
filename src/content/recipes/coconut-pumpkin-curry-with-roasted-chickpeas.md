@@ -357,7 +357,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Cook the brown rice in plenty of boiling salted water until tender; drain.
+2. Cook the brown rice in plenty of boiling water until tender; drain.
 3. Heat the oven to 180 °C. Toss the eggplant and chickpeas with the 1 tbsp olive oil on a baking tray and roast for 10 minutes, then turn the eggplant and shake the chickpeas and roast for 10 minutes more, until the chickpeas are evenly browned and the eggplant is cooked through.
 4. Meanwhile stir the second tablespoon of olive oil with the chilli flakes, ground coriander, turmeric, cumin, ginger and garlic-infused oil.
 5. Fry the spice paste and spring onion greens in a large frying pan over a medium heat for 1–2 minutes, until fragrant.

@@ -60,15 +60,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp garlic, finely minced
     quantity: 2
     unit: tbsp
@@ -125,7 +116,7 @@ nutrition:
     carbs_g: 77.7
     fiber_g: 11.9
     sugar_g: 16.1
-    sodium_mg: 891
+    sodium_mg: 128
     availableCarb_g: 65.1
   glycemic:
     gi: 58
@@ -136,26 +127,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 8
     band: high
-    nrf: 72.7
-    nr: 83.8
-    lim: 11.1
+    nrf: 80.7
+    nr: 83.7
+    lim: 3
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 9.4
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -240,6 +231,6 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F) and line a baking tray with parchment.
 2. Peel the vegetables and cut them into fry-shaped sticks. Put them in a large pot, cover with water and bring to the boil, then cook for 5–7 minutes until barely tender; keep an eye on them so they stay firm.
-3. Drain and return the vegetables to the pot. Add the olive oil, salt, garlic and herbs, put the lid on and shake hard so everything is coated and the edges rough up a little.
+3. Drain and return the vegetables to the pot. Add the olive oil, garlic and herbs, put the lid on and shake hard so everything is coated and the edges rough up a little.
 4. Spread the fries out on the tray without overlapping and bake for 20–25 minutes, turning once, until crisp and golden at the edges.
 5. Celery root is a good addition or swap for any of the vegetables; keep the total at about 1.4 kg.

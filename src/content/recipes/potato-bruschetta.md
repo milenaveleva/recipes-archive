@@ -49,15 +49,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 22 ml lemon juice (from ½ lemon)
     quantity: 22
     unit: ml
@@ -95,7 +86,7 @@ nutrition:
     carbs_g: 37.8
     fiber_g: 3.7
     sugar_g: 5.3
-    sodium_mg: 157
+    sodium_mg: 14
     availableCarb_g: 34.1
   glycemic:
     gi: 67
@@ -112,20 +103,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 58
+    nrf: 61.7
     nr: 64.2
-    lim: 6.2
+    lim: 2.4
     penalties:
       satFat: 0.2
       freeSugar: 1.9
-      sodium: 4.2
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -199,6 +190,6 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 220°C (425°F) and line a baking tray with parchment.
 2. Cut the potatoes lengthwise into ovals about 6 mm thick, lay them on the tray and bake for about 30 minutes, until golden on top.
-3. Meanwhile, whisk the lemon juice, salt, garlic and honey in a small bowl and toss the tomatoes through it.
-4. Arrange the potato slices on a platter, spoon the tomatoes over them and finish with the basil and a little more salt, dulse or pepper.
+3. Meanwhile, whisk the lemon juice, garlic and honey in a small bowl and toss the tomatoes through it.
+4. Arrange the potato slices on a platter, spoon the tomatoes over them and finish with the basil and dulse or pepper.
 5. Use grape tomatoes when cherry tomatoes are not around.

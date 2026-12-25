@@ -112,16 +112,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 65.6
     fiber_g: 9.5
     sugar_g: 5.6
-    sodium_mg: 901
+    sodium_mg: 329
     availableCarb_g: 56.1
   glycemic:
     gi: 48
@@ -154,25 +144,25 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.9
-    nr: 39
-    lim: 14.1
+    nrf: 28.9
+    nr: 38.9
+    lim: 10.1
     penalties:
       satFat: 7.7
       freeSugar: 0
-      sodium: 6.4
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -184,7 +174,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 147
+    manganese: 146
     selenium: 122
     copper: 61
     vitK: 49
@@ -195,8 +185,8 @@ nutrition:
     vitB12: 32
     riboflavin: 28
     vitC: 26
-    calcium: 26
     thiamin: 25
+    calcium: 25
     vitE: 23
     iron: 21
     pantothenicAcid: 20
@@ -254,10 +244,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Wash and halve the cherry tomatoes and lay them on a baking tray lined with baking paper. Drizzle with 1 tbsp of the olive oil, season with salt and pepper and roast for 15–20 minutes, until slightly caramelised and soft.
-2. Bring a large pan of salted water to the boil. Cook the orzo until al dente, as the packet says (about 8–9 minutes). Drain, rinse under cold water so it doesn't stick together and drain well.
+1. Preheat the oven to 200 °C. Wash and halve the cherry tomatoes and lay them on a baking tray lined with baking paper. Drizzle with 1 tbsp of the olive oil, season with pepper and roast for 15–20 minutes, until slightly caramelised and soft.
+2. Bring a large pan of water to the boil. Cook the orzo until al dente, as the packet says (about 8–9 minutes). Drain, rinse under cold water so it doesn't stick together and drain well.
 3. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes until golden, taking care they don't burn, then set aside to cool.
-4. Make the pesto: in a food processor, blend the fresh basil leaves, the garlic, the grated Parmesan, the remaining olive oil and the lemon juice. Season with a pinch of salt and freshly ground black pepper and blend to a smooth emulsion.
+4. Make the pesto: in a food processor, blend the fresh basil leaves, the garlic, the grated Parmesan, the remaining olive oil and the lemon juice. Season with a pinch of freshly ground black pepper and blend to a smooth emulsion.
 5. In a large bowl, toss the cooked orzo with the fresh pesto. Add the lukewarm roasted tomatoes, the drained mini mozzarella balls and the rocket. Mix gently so the tomatoes don't break up.
 6. Scatter the toasted pine nuts on top and serve lukewarm or at room temperature as a hearty main-course salad.
 7. The salad can be made ahead: mix the pasta and roasted tomatoes with the pesto, but add the rocket and pine nuts only just before serving so they stay crisp.

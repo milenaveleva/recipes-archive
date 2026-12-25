@@ -70,16 +70,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Seasoning and fat
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning and fat
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 62.5
     fiber_g: 6.6
     sugar_g: 13.9
-    sodium_mg: 1098
+    sodium_mg: 1060
     availableCarb_g: 55.2
   glycemic:
     gi: 60
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.8
+    nrf: 20.1
     nr: 38.2
-    lim: 18.4
+    lim: 18.1
     penalties:
       satFat: 8.5
       freeSugar: 0.2
-      sodium: 9.8
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -243,8 +233,8 @@ createdAt: "2026-12-22"
 
 1. Wash the white and light green parts of the leeks thoroughly, then slice them into rings. Peel, core and dice the apples. Crush the garlic.
 2. Heat the olive oil in a heavy-based pan, add the leeks and garlic and cook over medium heat for about 6–8 minutes, until soft and collapsed but not browned.
-3. Add the diced apple and the thyme, then pour in the hot vegetable broth. Season with salt and pepper. Bring to the boil, then cover and cook over low heat for 15 minutes, until the apple and leeks are completely soft.
-4. Take off the heat, add the cream and blend the soup with a stick blender until completely smooth and velvety. Adjust the seasoning with salt and freshly ground black pepper if needed.
+3. Add the diced apple and the thyme, then pour in the hot vegetable broth. Season with pepper. Bring to the boil, then cover and cook over low heat for 15 minutes, until the apple and leeks are completely soft.
+4. Take off the heat, add the cream and blend the soup with a stick blender until completely smooth and velvety. Adjust the seasoning with freshly ground black pepper if needed.
 5. Preheat the oven to 200 °C (grill setting). Slice the baguette diagonally and lay the slices on a tray lined with baking paper. Top each with a thick slice of brie and, if you like, a little thyme. Put in the hot oven for 4–6 minutes, until the cheese melts and browns lightly.
 6. Ladle the hot, silky apple and leek soup into deep bowls and serve at once with the warm brie baguette slices.
 7. For an even silkier soup, pass it through a fine sieve after blending.

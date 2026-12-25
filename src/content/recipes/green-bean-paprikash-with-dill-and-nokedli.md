@@ -136,16 +136,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tsp salt
-    group: Pantry and spices
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -178,7 +168,7 @@ nutrition:
     carbs_g: 76.3
     fiber_g: 15
     sugar_g: 9.1
-    sodium_mg: 1211
+    sodium_mg: 67
     availableCarb_g: 61.2
   glycemic:
     gi: 59
@@ -189,26 +179,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 7
     band: high
-    nrf: 49.9
+    nrf: 60
     nr: 62.8
-    lim: 12.9
+    lim: 2.8
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 10.7
+      sodium: 0.6
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
@@ -237,7 +227,7 @@ nutrition:
     pantothenicAcid: 23
     folate: 23
     choline: 20
-    potassium: 20
+    potassium: 19
     vitA: 18
     calcium: 10
   processing:
@@ -291,10 +281,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Trim the ends of the green beans, cut them into 3–4 cm pieces and wash them well. Finely dice the onion, wax pepper and tomato, and crush the garlic.
-2. Heat the sunflower oil in a deep pan, add the finely chopped onion and cook with a pinch of salt until translucent. Add the diced pepper and tomato and fry for 2–3 minutes until they release their juices. Take the pan off the heat and stir in the sweet paprika and crushed garlic.
-3. Add the prepared green beans, toss them well in the spiced stew base, then pour in just enough water to half-cover them (about 200–300 ml). Season with 1 teaspoon of salt and the black pepper, cover and cook over medium heat for 15–20 minutes until tender but still crisp.
+2. Heat the sunflower oil in a deep pan, add the finely chopped onion and cook until translucent. Add the diced pepper and tomato and fry for 2–3 minutes until they release their juices. Take the pan off the heat and stir in the sweet paprika and crushed garlic.
+3. Add the prepared green beans, toss them well in the spiced stew base, then pour in just enough water to half-cover them (about 200–300 ml). Season with the black pepper, cover and cook over medium heat for 15–20 minutes until tender but still crisp.
 4. While the beans cook, whisk the plant-based sour cream and 20 g of the flour (about 1 tablespoon) with a little hot cooking liquid into a smooth, lump-free thickener. Pour it into the beans and simmer for 2–3 minutes until pleasantly thickened, then sprinkle with the finely chopped fresh dill.
-5. Bring a large pot of water seasoned with 1 teaspoon of salt to the boil. Mix the remaining 300 g of flour with the 2 eggs and about 150–180 ml of water into a loose nokedli batter (do not overwork it). Press it through a nokedli maker into the boiling water; once the dumplings float to the surface, cook them for 1–2 more minutes, then drain.
+5. Bring a large pot of water to the boil. Mix the remaining 300 g of flour with the 2 eggs and about 150–180 ml of water into a loose nokedli batter (do not overwork it). Press it through a nokedli maker into the boiling water; once the dumplings float to the surface, cook them for 1–2 more minutes, then drain.
 6. Spoon the warm homemade nokedli onto plates, top with the saucy, fragrant dill and sour-cream green bean stew, and garnish with a spoonful of plant-based sour cream and a sprig of dill.
 7. Fried oyster mushrooms in the stew base make the dish even richer.
 8. Mix the nokedli batter just before you press it, because it softens if it stands too long.

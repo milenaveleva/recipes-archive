@@ -88,26 +88,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 230
@@ -118,7 +98,7 @@ nutrition:
     carbs_g: 19.8
     fiber_g: 3.8
     sugar_g: 11.3
-    sodium_mg: 307
+    sodium_mg: 231
     availableCarb_g: 16
   glycemic:
     gi: 50
@@ -130,25 +110,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 55.8
+    nrf: 57.2
     nr: 66.3
-    lim: 10.6
+    lim: 9.1
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 5.8
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "pumpkin"
@@ -220,7 +200,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Halve the pumpkin and scrape out the seeds. Cut the flesh (with the skin, for Hokkaido) into roughly 3 cm cubes. Hokkaido needs no peeling, as its skin softens in the oven, but butternut is best peeled first.
-2. Line a tray with baking paper, spread the pumpkin cubes on it, salt them and drizzle with the olive oil. Toss well. Add the fresh herbs and the whole garlic cloves (they can stay in their skins), then roast in an oven preheated to 200 °C for about 45–60 minutes, until the pumpkin is completely soft.
-3. Remove the herbs. Squeeze the roasted garlic out of its skins and put it in a blender with the pumpkin. Add the hot vegetable stock and blend until silky. Pour into a saucepan, bring to the boil, then take off the heat. Stir in the cream and season with freshly grated nutmeg, salt and pepper.
+2. Line a tray with baking paper, spread the pumpkin cubes on it and drizzle with the olive oil. Toss well. Add the fresh herbs and the whole garlic cloves (they can stay in their skins), then roast in an oven preheated to 200 °C for about 45–60 minutes, until the pumpkin is completely soft.
+3. Remove the herbs. Squeeze the roasted garlic out of its skins and put it in a blender with the pumpkin. Add the hot vegetable stock and blend until silky. Pour into a saucepan, bring to the boil, then take off the heat. Stir in the cream and season with freshly grated nutmeg and pepper.
 4. To serve, garnish with a little cream, olive oil, pumpkin seed oil or a few reserved roasted pumpkin cubes.
 5. Toasted pumpkin seeds scattered on top make it even better.

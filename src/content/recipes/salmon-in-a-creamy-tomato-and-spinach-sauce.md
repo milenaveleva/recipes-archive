@@ -110,13 +110,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ground black pepper, to taste
     item: ground black pepper
     note: to taste
@@ -134,7 +127,7 @@ nutrition:
     carbs_g: 12.1
     fiber_g: 2.5
     sugar_g: 6
-    sodium_mg: 786
+    sodium_mg: 596
     availableCarb_g: 9.6
   glycemic:
     gi: 20
@@ -145,8 +138,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -158,13 +151,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
+    nrf: 34.6
     nr: 45.1
-    lim: 11.7
+    lim: 10.5
     penalties:
       satFat: 6.3
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 4
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -248,6 +241,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat a frying pan and add the rapeseed oil. When the oil is hot, add the salmon fillets and fry them golden on both sides. Take the salmon out of the pan (it doesn't need to be cooked through) and set it aside. Add the olive oil to the pan and cook the finely chopped onion until translucent, then add the sliced garlic.
-2. Add the halved cherry tomatoes and fry for another two minutes until they soften. Stir in the tomato paste and fry for one more minute, stirring constantly. Pour in the vegetable stock and the cooking cream, season with salt and pepper, and stir into a smooth sauce.
+2. Add the halved cherry tomatoes and fry for another two minutes until they soften. Stir in the tomato paste and fry for one more minute, stirring constantly. Pour in the vegetable stock and the cooking cream, season with pepper, and stir into a smooth sauce.
 3. Return the salmon to the sauce and let it simmer gently until the sauce is velvety and thick and the salmon is cooked through; this takes a few minutes. Finally stir in the baby spinach and the finely chopped basil. Serve with fresh pasta or roast potatoes.
 4. A little grated Parmesan makes the sauce even richer.

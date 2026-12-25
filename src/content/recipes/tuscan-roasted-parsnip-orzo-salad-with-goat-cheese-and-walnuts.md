@@ -111,16 +111,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper
     group: Dressing and seasoning
     quantity: 0.5
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 79.8
     fiber_g: 12.9
     sugar_g: 12.1
-    sodium_mg: 758
+    sodium_mg: 186
     availableCarb_g: 66.1
   glycemic:
     gi: 50
@@ -152,26 +142,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 2
-    band: poor
-    nrf: 18.8
+    score: 3
+    band: low
+    nrf: 22.3
     nr: 30.4
-    lim: 11.7
+    lim: 8.1
     penalties:
       satFat: 6.5
       freeSugar: 0.4
-      sodium: 4.7
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -255,10 +245,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper. Peel the parsnips and cut them into bite-sized cubes. Crush the garlic cloves finely.
-2. Toss the parsnip cubes with 2 tablespoons of olive oil, the crushed garlic, the fresh thyme and half of the salt and black pepper. Spread evenly on the tray and roast for 25–30 minutes until the edges are caramelised golden brown and the parsnips are meltingly soft.
-3. Bring plenty of lightly salted water to the boil in a pan. Add the orzo and cook al dente according to the packet (about 8–10 minutes). Drain, rinse with cold water and drain well.
+2. Toss the parsnip cubes with 2 tablespoons of olive oil, the crushed garlic, the fresh thyme and half of the black pepper. Spread evenly on the tray and roast for 25–30 minutes until the edges are caramelised golden brown and the parsnips are meltingly soft.
+3. Bring plenty of water to the boil in a pan. Add the orzo and cook al dente according to the packet (about 8–10 minutes). Drain, rinse with cold water and drain well.
 4. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant. Leave to cool, then chop roughly.
-5. In a small bowl, whisk the remaining olive oil with the balsamic vinegar, the honey and a pinch of salt and pepper.
+5. In a small bowl, whisk the remaining olive oil with the balsamic vinegar, the honey and a pinch of pepper.
 6. In a large mixing bowl, toss the cooked orzo with the hot roasted parsnips and the Tuscan balsamic dressing.
 7. Just before serving, gently fold in the rocket, crumble the soft goat cheese over the top and scatter with the crunchy toasted walnuts. Serve lukewarm as a main course.
 8. Roasting brings out the parsnips' natural sweetness, which the tangy balsamic and soft goat cheese balance perfectly.

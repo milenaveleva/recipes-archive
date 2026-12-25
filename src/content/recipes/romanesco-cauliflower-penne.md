@@ -91,15 +91,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 67.5
     fiber_g: 10.5
     sugar_g: 5.3
-    sodium_mg: 805
+    sodium_mg: 223
     availableCarb_g: 55.3
   glycemic:
     gi: 48
@@ -130,26 +121,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 30.9
-    nr: 41.8
-    lim: 10.8
+    score: 5
+    band: moderate
+    nrf: 35.3
+    nr: 41.7
+    lim: 6.4
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 6.1
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -231,11 +222,11 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Put a large pot of generously salted water on to boil for the pasta. Wash the Romanesco cauliflower, then cut it into bite-sized florets. Put the pasta into the rolling boiling water, and halfway through the cooking time (after about 5–6 minutes) add the cauliflower florets too, so that they cook al dente (crisp) together with the pasta.
+1. Put a large pot of water on to boil for the pasta. Wash the Romanesco cauliflower, then cut it into bite-sized florets. Put the pasta into the rolling boiling water, and halfway through the cooking time (after about 5–6 minutes) add the cauliflower florets too, so that they cook al dente (crisp) together with the pasta.
 2. Toast the pine nuts in a dry frying pan over medium heat until golden, 1–2 minutes, taking care that they do not burn, then set them aside in a small bowl.
 3. In the same pan, heat the extra virgin olive oil together with the additional olive oil. Add the thinly sliced garlic and the pinch of chilli flakes, and fry gently for 1 minute until fragrant.
 4. Before draining the pasta and cauliflower, set aside a small mugful (about 100 ml) of the starchy cooking water. Drain the pasta and cauliflower florets, then pour them into the garlicky oil in the pan.
-5. Add the finely grated Parmesan, the grated zest of the organic lemon and a little lemon juice, plus salt and freshly ground black pepper to taste. Pour in 2–3 tablespoons of cooking water and toss, shaking the pan, until a silky emulsion coats the pasta.
+5. Add the finely grated Parmesan, the grated zest of the organic lemon and a little lemon juice, plus freshly ground black pepper to taste. Pour in 2–3 tablespoons of cooking water and toss, shaking the pan, until a silky emulsion coats the pasta.
 6. Serve immediately while hot, sprinkled with the toasted pine nuts and a little extra grated Parmesan.
 7. It is worth cooking the Romanesco florets with the pasta for the last few minutes: they stay crunchy, and the pasta water gives even richer flavour to the emulsion sauce.
 8. If you like it hotter, fry a little fresh chilli pepper with the garlic in the pan.

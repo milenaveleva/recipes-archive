@@ -100,16 +100,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Seasoning and pantry
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Seasoning and pantry
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 89.8
     fiber_g: 12.2
     sugar_g: 11.4
-    sodium_mg: 369
+    sodium_mg: 293
     availableCarb_g: 77.5
   glycemic:
     gi: 54
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
+    nrf: 20.7
     nr: 33.5
-    lim: 13.1
+    lim: 12.7
     penalties:
       satFat: 11.4
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -245,8 +235,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the leeks thoroughly, remove the dark green ends and slice the white and pale green parts into thin rounds. Crush the garlic. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly.
-2. Warm both measures of olive oil in a wide frying pan. Add the leeks, garlic and thyme and season with a pinch of salt and pepper. Cook covered over low to medium heat for about 10–12 minutes until soft and sweet, taking care that nothing burns.
-3. Cook the tagliatelle al dente in plenty of boiling salted water according to the packet. Before draining, scoop out about 100–150 ml of the starchy cooking water.
+2. Warm both measures of olive oil in a wide frying pan. Add the leeks, garlic and thyme and season with a pinch of pepper. Cook covered over low to medium heat for about 10–12 minutes until soft and sweet, taking care that nothing burns.
+3. Cook the tagliatelle al dente in plenty of boiling water according to the packet. Before draining, scoop out about 100–150 ml of the starchy cooking water.
 4. Stir the mascarpone and half of the grated Parmesan into the softened leeks, then gradually add 50–80 ml of the pasta water and emulsify into a creamy, silky sauce.
 5. Toss the hot drained tagliatelle straight into the leek sauce so every strand is coated, loosening with a little more cooking water if needed. Serve topped with the remaining Parmesan, the toasted walnuts and a little freshly ground black pepper.
 6. Always soften the leeks slowly and patiently: their natural sugars caramelise, making the dish irresistibly sweet and creamy.

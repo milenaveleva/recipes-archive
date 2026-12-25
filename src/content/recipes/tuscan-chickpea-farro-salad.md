@@ -93,15 +93,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch fine salt
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 134.6
     fiber_g: 21.9
     sugar_g: 33.7
-    sodium_mg: 821
+    sodium_mg: 744
     availableCarb_g: 112.7
   glycemic:
     gi: 55
@@ -145,13 +136,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
+    nrf: 35.3
     nr: 43.2
-    lim: 8.2
+    lim: 7.9
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 3.1
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "farro"
@@ -234,9 +225,9 @@ createdAt: "2026-11-14"
 
 1. **Preparation and roasting:** Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. Preheat the oven to 200 °C and line a baking tray with baking paper. Drain the cooked chickpeas thoroughly, then pat off the moisture with a kitchen towel.
-3. Toss the dry chickpeas with 2 tablespoons of extra virgin olive oil and half of the salt and ground black pepper, then spread out on the tray and bake for 20-25 minutes until nicely crisp.
-4. **Making the farro and dressing:** Meanwhile, rinse the farro and cook it in lightly salted boiling water until tender but still pleasantly chewy (al dente), about 20-25 minutes. When done, drain and let it cool to lukewarm.
-5. In a small bowl, mix the remaining extra virgin olive oil with the squeezed juice and finely grated zest of the organic lemon, the crushed fresh garlic, and the remaining salt and pepper.
+3. Toss the dry chickpeas with 2 tablespoons of extra virgin olive oil and half of the ground black pepper, then spread out on the tray and bake for 20-25 minutes until nicely crisp.
+4. **Making the farro and dressing:** Meanwhile, rinse the farro and cook it in boiling water until tender but still pleasantly chewy (al dente), about 20-25 minutes. When done, drain and let it cool to lukewarm.
+5. In a small bowl, mix the remaining extra virgin olive oil with the squeezed juice and finely grated zest of the organic lemon, the crushed fresh garlic, and the pepper.
 6. In a dry pan over low heat, toast the pine nuts for 2-3 minutes until golden, then remove from the heat and let cool.
 7. **Assembly and serving:** In a large salad bowl, toss the lukewarm farro with the drained sun-dried tomatoes cut into strips and the fresh rocket.
 8. Drizzle with the aromatic lemon-garlic olive oil dressing and mix thoroughly so it coats every grain.

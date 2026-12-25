@@ -81,16 +81,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry basics
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry basics
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 63.3
     fiber_g: 9.1
     sugar_g: 3.4
-    sodium_mg: 516
+    sodium_mg: 478
     availableCarb_g: 54.2
   glycemic:
     gi: 48
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.2
+    nrf: 27.5
     nr: 38.7
-    lim: 11.5
+    lim: 11.2
     penalties:
       satFat: 8
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.2
     coverage: 0.89
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -245,12 +235,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the pasta water on to boil in a large pot and salt it well once it boils. Toast the roughly chopped walnuts in a dry non-stick frying pan over medium heat for 2–3 minutes until golden and fragrant, then set aside to cool in a small bowl.
+1. Put the pasta water on to boil in a large pot. Toast the roughly chopped walnuts in a dry non-stick frying pan over medium heat for 2–3 minutes until golden and fragrant, then set aside to cool in a small bowl.
 2. Crush the garlic finely, wash and drain the baby spinach, and cut the gorgonzola into small cubes so it melts more easily.
 3. In the same pan, heat the olive oil over medium heat. Add the crushed garlic and fry gently for about 1 minute, taking care it does not burn.
-4. Add the fresh baby spinach and toss for 1–2 minutes until it wilts but stays bright green. Then pour in the cooking cream, add the diced gorgonzola, and melt everything into a creamy sauce over low heat, stirring constantly. Season with a little freshly ground black pepper and a pinch of ground nutmeg. Salt carefully, as the cheese is naturally salty.
-5. Meanwhile cook the tagliatelle in the boiling salted water until al dente, according to the packet (about 7–8 minutes). Before draining, scoop out a small cup of the starchy cooking water.
+4. Add the fresh baby spinach and toss for 1–2 minutes until it wilts but stays bright green. Then pour in the cooking cream, add the diced gorgonzola, and melt everything into a creamy sauce over low heat, stirring constantly. Season with a little freshly ground black pepper and a pinch of ground nutmeg.
+5. Meanwhile cook the tagliatelle in the boiling water until al dente, according to the packet (about 7–8 minutes). Before draining, scoop out a small cup of the starchy cooking water.
 6. Toss the drained hot tagliatelle straight into the creamy gorgonzola and spinach sauce in the pan. If needed, loosen with a few spoonfuls of the reserved pasta water so the sauce coats the strands evenly and glossily.
 7. Serve warm in deep plates, topped with the toasted crunchy walnuts and plenty of freshly grated Parmesan.
 8. Always keep back some pasta water: its starch helps emulsify the gorgonzola sauce into a creamy one that clings beautifully to the pasta.
-9. Gorgonzola is rich and salty on its own, so only add extra salt to the sauce after tasting.

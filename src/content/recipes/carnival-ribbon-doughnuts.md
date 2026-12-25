@@ -98,16 +98,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 814
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 103.5
     fiber_g: 13.9
     sugar_g: 10.8
-    sodium_mg: 71
+    sodium_mg: 33
     availableCarb_g: 89.6
   glycemic:
     gi: 69
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.8
-    nr: 31.5
-    lim: 5.7
+    nrf: 26
+    nr: 31.4
+    lim: 5.5
     penalties:
       satFat: 3.3
       freeSugar: 2
-      sodium: 0.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -225,7 +215,7 @@ createdAt: "2026-12-22"
 
 1. Sift the flour into a large bowl, make a well in the middle and pour in the lukewarm oat milk.
 2. Add half the honey to the milk, crumble in the yeast and add the rest of the honey.
-3. Add the egg yolks, the olive oil, the lemon zest, the vanilla extract and the salt. Work it together and knead until the dough is smooth.
+3. Add the egg yolks, the olive oil, the lemon zest and the vanilla extract. Work it together and knead until the dough is smooth.
 4. Cover with a tea towel and leave in a warm place for about 1 hour, until doubled. Once risen, roll it out 1-1.5 cm thick on a floured surface and cut out rounds. Leave a few cm between them, cover and leave to rise for another 15 minutes.
 5. In a pot or deep frying pan, heat enough oil to come halfway up the doughnuts without them touching the bottom while they fry.
 6. Press in the middle of each doughnut (or cut a hole), put only a few into the oil at a time, pressed side down, and cover.

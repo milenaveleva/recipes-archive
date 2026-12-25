@@ -228,8 +228,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the jasmine rice well under cold water, then cook in twice its volume of lightly salted water, covered, for about 25–30 minutes until tender. Leave to rest, covered.
-2. Trim both ends of the green beans and cut them into 4–5 cm pieces. Blanch in boiling lightly salted water for 2 minutes, then drain at once and plunge into iced water so they stay crisp and bright green.
+1. Rinse the jasmine rice well under cold water, then cook in twice its volume of water, covered, for about 25–30 minutes until tender. Leave to rest, covered.
+2. Trim both ends of the green beans and cut them into 4–5 cm pieces. Blanch in boiling water for 2 minutes, then drain at once and plunge into iced water so they stay crisp and bright green.
 3. Peel and devein the prawns, then pat them completely dry with kitchen paper. Finely chop the garlic, slice the chilli into thin rings and cut the lime into wedges.
 4. Heat the sunflower oil in a wok or deep frying pan over medium heat. Add the garlic and the red curry paste and fry, stirring constantly, for 1 minute until the paste releases its intense aroma.
 5. Turn the heat up high and add the dried prawns. Toss for 1.5–2 minutes until they turn pink and are coated in the curry paste.

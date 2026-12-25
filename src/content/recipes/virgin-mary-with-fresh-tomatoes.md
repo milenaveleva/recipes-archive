@@ -72,16 +72,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 12.3
     fiber_g: 3.7
     sugar_g: 7.7
-    sodium_mg: 249
+    sodium_mg: 97
     availableCarb_g: 8.2
   glycemic:
     gi: 15
@@ -119,20 +109,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 10
     band: excellent
-    nrf: 187.7
-    nr: 216.6
-    lim: 28.9
+    nrf: 199.6
+    nr: 216.5
+    lim: 16.9
     penalties:
       satFat: 0.9
       freeSugar: 8.4
-      sodium: 19.6
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "ripe tomatoes"
@@ -200,7 +190,7 @@ createdAt: "2026-12-22"
 
 1. Wash the tomatoes thoroughly and cut them into smaller pieces. Blend until smooth and you have an even juice. For a finer texture, strain the juice through a fine sieve to remove the skins and seeds; skip this if you like a more rustic texture.
 2. Pour the fresh tomato juice into a shaker or a large glass.
-3. Add the lemon juice, the Worcestershire sauce, the Tabasco, the salt and the pepper. A pinch of celery salt is a good addition.
+3. Add the lemon juice, the Worcestershire sauce, the Tabasco and the pepper.
 4. Stir well or shake in the shaker so the flavours blend completely.
 5. Put the ice cubes into a tall glass and pour the drink over them.
 6. Garnish with the celery stalk and serve immediately.

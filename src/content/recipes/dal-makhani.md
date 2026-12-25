@@ -93,14 +93,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    group: Lentils and beans
-    item: salt
-    note: to taste
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: boiled
   - raw: 2½ tbsp extra virgin olive oil
     group: Sauce
     quantity: 2.5
@@ -224,14 +216,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Sauce
-    item: salt
-    note: to taste
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 709
@@ -355,8 +339,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Soak the dry lentils and beans overnight so they cook faster. The next day rinse them and put them in a pot with about 1.5 litres of water. Add the ginger, garlic, spices and salt. Cover and simmer over low heat for 1–1.5 hours, until completely tender.
+1. Soak the dry lentils and beans overnight so they cook faster. The next day rinse them and put them in a pot with about 1.5 litres of water. Add the ginger, garlic and spices. Cover and simmer over low heat for 1–1.5 hours, until completely tender.
 2. Meanwhile make the sauce: finely chop the onion and slice the garlic and ginger. Heat a large pan, add the olive oil and cook the onion until translucent. Add the ginger and garlic and fry for a few minutes. Add the spices and stir for about 1 minute until fragrant, then add the tomato paste and fry for another half minute.
-3. Add the chopped tomatoes, pour in the cooked lentils and beans and season with salt. Add about 1 litre of water, cover and simmer over low heat for at least 2.5 hours (the longer the better). Stir now and then and top up the water if needed.
+3. Add the chopped tomatoes, pour in the cooked lentils and beans. Add about 1 litre of water, cover and simmer over low heat for at least 2.5 hours (the longer the better). Stir now and then and top up the water if needed.
 4. It is ready when the lentils and beans have almost completely broken down into a creamy, thick texture. Then stir in the olive oil and the cream and warm through gently so the flavours come together.
 5. To serve, sprinkle with fresh coriander and add a drizzle of cream.

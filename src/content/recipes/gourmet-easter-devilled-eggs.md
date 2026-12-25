@@ -178,7 +178,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the eggs in rapidly boiling salted water for exactly 9 minutes (or to taste), then drain and cool under cold running water.
+1. Boil the eggs in rapidly boiling water for exactly 9 minutes (or to taste), then drain and cool under cold running water.
 2. Blend the vacuum-packed beetroot until smooth in a food processor and put it in a bowl. Peel the eggs and submerge them in the beetroot purée (add a little water if needed so they are fully covered). Leave to marinate in the fridge for 2–16 hours (2–6 hours gives a pink colour, 16 hours a deeper purple). You can leave some eggs white for contrast.
 3. Peel and halve the eggs lengthways. Scoop the yolks into a bowl and mix them with the Greek yogurt and English mustard until creamy.
 4. Fill the egg whites with the mixture. Use a piping bag for a more elegant look.

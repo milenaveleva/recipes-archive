@@ -106,16 +106,6 @@ ingredients:
     fdcId: 86000560
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 465
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 70.7
     fiber_g: 9.1
     sugar_g: 16.5
-    sodium_mg: 140
+    sodium_mg: 102
     availableCarb_g: 61.5
   glycemic:
     gi: 66
@@ -149,13 +139,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
+    nrf: 35
     nr: 41.4
-    lim: 6.8
+    lim: 6.4
     penalties:
       satFat: 3.2
       freeSugar: 2.2
-      sodium: 1.3
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 2. Put the yolks in a large bowl, add the honey and whisk until pale and much increased in volume.
 3. Pour the oat milk and the olive oil into the yolk mixture and mix well.
 4. Mix the flour with the cocoa powder, then sift it into the wet ingredients and stir until smooth.
-5. Whisk the egg whites with a pinch of salt to stiff peaks, then fold them gently into the batter so it stays light and airy.
+5. Whisk the egg whites to stiff peaks, then fold them gently into the batter so it stays light and airy.
 6. Heat a frying pan and cook round pancakes without fat, a ladleful of batter at a time, until golden brown on both sides.
 7. Serve the pancakes with sliced banana, kiwi, mandarin segments and fresh blueberries. You can even arrange them into playful shapes for children.
 8. This batter also works very well for waffles.

@@ -82,16 +82,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Tetelas and filling
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 270 ml lukewarm water
     group: Tetelas and filling
     quantity: 270
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 80.4
     fiber_g: 10.9
     sugar_g: 2.3
-    sodium_mg: 1055
+    sodium_mg: 483
     availableCarb_g: 69.4
   glycemic:
     gi: 53
@@ -161,26 +151,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.7
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
+    score: 3
+    band: low
+    nrf: 24.5
     nr: 34.8
-    lim: 15
+    lim: 10.4
     penalties:
       satFat: 6.4
       freeSugar: 0
-      sodium: 8.6
+      sodium: 4
     coverage: 0.7
     energySources:
       - name: "masa harina"
@@ -264,8 +254,8 @@ createdAt: "2026-12-22"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Finely chop the onion and garlic. Heat the olive oil in a frying pan and sweat the onion over medium heat until translucent, then add the garlic, ground cumin and smoked paprika.
-3. Add the drained black beans and the salt, and roughly mash them with a fork or potato masher while frying for 3–4 minutes, to get a creamy but easily shaped bean purée. Set aside to cool.
-4. Mix the masa harina with a pinch of salt, then gradually add about 250–280 ml lukewarm water and knead into a smooth, elastic dough that does not stick to your fingers.
+3. Add the drained black beans, and roughly mash them with a fork or potato masher while frying for 3–4 minutes, to get a creamy but easily shaped bean purée. Set aside to cool.
+4. Mix the masa harina, then gradually add about 250–280 ml lukewarm water and knead into a smooth, elastic dough that does not stick to your fingers.
 5. Shape the dough into 8 equal balls. Press or roll each ball between two sheets of baking paper or plastic film into a thin round about 12–14 cm across.
 6. Put 1 heaped tablespoon of bean filling in the middle of each round, then fold up three sides of the dough so they meet over the filling, forming a neat triangle, and gently pinch the edges together.
 7. Heat a heavy-bottomed frying pan, dry or very lightly oiled, over medium heat. Put the tetelas in the pan and cook for 3–4 minutes per side until golden and crisp.

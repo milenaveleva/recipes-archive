@@ -93,15 +93,6 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 641
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 58.4
     fiber_g: 3.9
     sugar_g: 30.4
-    sodium_mg: 705
+    sodium_mg: 552
     availableCarb_g: 54.5
   glycemic:
     gi: 63
@@ -124,7 +115,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -135,13 +126,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.8
+    nrf: 1.9
     nr: 25.6
-    lim: 24.8
+    lim: 23.8
     penalties:
       satFat: 12.1
       freeSugar: 8
-      sodium: 4.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -221,7 +212,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a shallow dish, beat the egg with the instant coffee and 2 tbsp of the oat milk. Add the teaspoon of honey and a pinch of salt and mix well. Soak the slices of bread in the mixture for about 60–90 seconds per side so they absorb the liquid well.
+1. In a shallow dish, beat the egg with the instant coffee and 2 tbsp of the oat milk. Add the teaspoon of honey and mix well. Soak the slices of bread in the mixture for about 60–90 seconds per side so they absorb the liquid well.
 2. Meanwhile, heat the olive oil in a medium frying pan over a medium heat.
 3. Put the soaked slices into the hot pan and fry for 2–3 minutes on each side, until golden brown. Set the toasts aside.
 4. Make the cream: in a bowl, combine the cream cheese, the tablespoon of honey and the remaining 2 tbsp of oat milk. Whisk with an electric mixer on high for 1–2 minutes until light and fluffy.

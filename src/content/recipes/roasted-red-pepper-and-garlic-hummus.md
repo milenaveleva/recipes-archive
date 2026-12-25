@@ -93,16 +93,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 20.5
     fiber_g: 3.9
     sugar_g: 4.5
-    sodium_mg: 52
+    sodium_mg: 13
     availableCarb_g: 16.2
   glycemic:
     gi: 38
@@ -147,13 +137,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.9
+    nrf: 53.6
     nr: 58.5
-    lim: 5.6
+    lim: 4.9
     penalties:
       satFat: 4.4
       freeSugar: 0.2
-      sodium: 1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -228,7 +218,7 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven or grill to 200°C. Put the pepper and the garlic in a small baking tray, drizzle with a little olive oil and roast for about 20 minutes, until the skin of the pepper starts to brown.
 3. Peel the roasted pepper and remove the stalk and the seeds. Put the flesh in a blender. Squeeze the roasted garlic cloves out of their skins and add them to the pepper.
-4. Drain the chickpeas (keep the liquid) and put them in the blender with the other ingredients. Season with salt and pepper and add about 4-5 tablespoons of the reserved chickpea liquid.
+4. Drain the chickpeas (keep the liquid) and put them in the blender with the other ingredients. Season with pepper and add about 4-5 tablespoons of the reserved chickpea liquid.
 5. Blend everything until completely smooth and creamy. If it seems too thick, add a little more chickpea liquid.
 6. Serve the hummus as a cold starter with a fresh salad and crusty bread, or as a dip with fresh carrot and celery sticks.
 7. For an even silkier texture, you can remove the skins of the chickpeas before blending.

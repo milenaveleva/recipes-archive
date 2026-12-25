@@ -54,16 +54,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tsp salt
-    group: Dough
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 250 g mozzarella
     group: Cheese filling
     quantity: 250
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 75.5
     fiber_g: 11.3
     sugar_g: 0.6
-    sodium_mg: 1363
+    sodium_mg: 504
     availableCarb_g: 64.3
   glycemic:
     gi: 66
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: D
-    points: 14
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 2
-    band: poor
-    nrf: 19
-    nr: 37.7
-    lim: 18.7
+    score: 3
+    band: low
+    nrf: 24.2
+    nr: 37.6
+    lim: 13.4
     penalties:
       satFat: 10.3
       freeSugar: 0
-      sodium: 8.4
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -182,7 +172,7 @@ nutrition:
     folate: 22
     vitK: 19
     vitE: 13
-    potassium: 12
+    potassium: 11
   processing:
     minimallyProcessedPct: 62
     ultraProcessedPct: 0
@@ -226,7 +216,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour with the dried yeast and salt. Pour in the lukewarm water and half of the olive oil (1 tablespoon).
+1. In a large bowl, mix the flour with the dried yeast. Pour in the lukewarm water and half of the olive oil (1 tablespoon).
 2. Knead by hand or in a stand mixer for 8–10 minutes into an elastic, soft and smooth dough. Shape into a ball, oil the bowl lightly, cover with a clean tea towel and leave to rise in a warm place for 60 minutes until doubled.
 3. Preheat the oven to its maximum, 240–250 °C, with a baking tray on a lower shelf.
 4. Turn the risen dough onto a lightly floured surface and divide into 4 equal pieces. Shape into tight balls and rest, covered, for 10 minutes.

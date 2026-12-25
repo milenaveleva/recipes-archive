@@ -83,13 +83,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -107,7 +100,7 @@ nutrition:
     carbs_g: 46
     fiber_g: 7.4
     sugar_g: 4.5
-    sodium_mg: 261
+    sodium_mg: 165
     availableCarb_g: 38.2
   glycemic:
     gi: 73
@@ -131,13 +124,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 73.1
+    nrf: 74.9
     nr: 79.5
-    lim: 6.4
+    lim: 4.5
     penalties:
       satFat: 1
       freeSugar: 0.3
-      sodium: 5
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "baby potatoes"
@@ -207,5 +200,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the potatoes, covered, over boiling water for 15–20 minutes until tender, then let them cool completely.
-2. Put the cooled potatoes in a large bowl with the tomatoes, celery, onion, olives, basil, parsley, lemon juice, salt and pepper.
+2. Put the cooled potatoes in a large bowl with the tomatoes, celery, onion, olives, basil, parsley, lemon juice and pepper.
 3. Toss gently and serve.

@@ -100,15 +100,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -147,7 +138,7 @@ nutrition:
     carbs_g: 56.3
     fiber_g: 8.8
     sugar_g: 7.8
-    sodium_mg: 973
+    sodium_mg: 391
     availableCarb_g: 47.5
   glycemic:
     gi: 52
@@ -158,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 11
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 58.2
-    nr: 72.2
-    lim: 14
+    nrf: 65.2
+    nr: 72.1
+    lim: 6.9
     penalties:
       satFat: 2
       freeSugar: 0.1
-      sodium: 11.9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -258,11 +249,11 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and vegetable base:** Rinse the pearl barley thoroughly in a sieve, then cook in twice its volume of lightly salted water or broth for about 25-30 minutes until half-soft, then drain.
-2. Boil water with a little salt in a large pot. Carefully peel 8 intact, nice outer leaves from the savoy cabbage and blanch them in the boiling water for 2-3 minutes until pliable. Plunge into ice water, then drain and carefully trim the thicker leaf ribs thinner.
+1. **Preparation and vegetable base:** Rinse the pearl barley thoroughly in a sieve, then cook in twice its volume of water or broth for about 25-30 minutes until half-soft, then drain.
+2. Boil water in a large pot. Carefully peel 8 intact, nice outer leaves from the savoy cabbage and blanch them in the boiling water for 2-3 minutes until pliable. Plunge into ice water, then drain and carefully trim the thicker leaf ribs thinner.
 3. Chop the onion finely, peel the pumpkin and cut it into small half-centimetre cubes, and chop the cleaned cremini mushrooms finely too.
 4. **Filling and assembly:** Heat 2 tablespoons of sunflower oil in a pan. Add the diced onion and sauté until glassy, then add two thirds of the crushed garlic, the pumpkin cubes and the mushrooms. Fry over medium heat for 6-8 minutes until the vegetables brown slightly and collapse.
-5. Take the pan off the heat and stir in the pre-cooked barley, 1 teaspoon of sweet paprika, half of the caraway, salt, ground black pepper and half of the finely chopped fresh parsley. Taste and adjust the seasoning if needed.
+5. Take the pan off the heat and stir in the pre-cooked barley, 1 teaspoon of sweet paprika, half of the caraway, ground black pepper and half of the finely chopped fresh parsley. Taste and adjust the seasoning if needed.
 6. Spread the blanched cabbage leaves on a cutting board. Divide the pumpkin-mushroom-barley filling evenly among them, fold in the two sides of the leaves, then roll up tightly, just like stuffed cabbage.
 7. **Baking and serving:** Pour 1 tablespoon of sunflower oil into the bottom of an ovenproof dish or tray, stir in 1 teaspoon of paprika, the remaining crushed garlic and the remaining caraway, then pour in the hot vegetable broth. Arrange the cabbage rolls tightly in it.
 8. Cover the dish with aluminium foil and bake in an oven preheated to 180 °C for 35-40 minutes. Remove the foil for the last 10 minutes so the tops of the rolls brown slightly and the paprika sauce thickens.

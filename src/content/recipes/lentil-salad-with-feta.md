@@ -166,16 +166,6 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 596
@@ -186,7 +176,7 @@ nutrition:
     carbs_g: 41.8
     fiber_g: 8.5
     sugar_g: 6.7
-    sodium_mg: 991
+    sodium_mg: 953
     availableCarb_g: 33.2
   glycemic:
     gi: 32
@@ -210,13 +200,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.7
+    nrf: 21
     nr: 37.3
-    lim: 16.6
+    lim: 16.3
     penalties:
       satFat: 9.3
       freeSugar: 0
-      sodium: 7.2
+      sodium: 7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -306,7 +296,7 @@ createdAt: "2026-12-22"
 1. **Cooking the lentils:** Rinse the lentils in cold water, then put them in a pan. Add the peeled carrot, garlic and shallot, the thyme, bay leaf and celery. Cover with water and cook until the lentils are al dente, about 18 minutes.
 2. Drain, and remove the thyme, bay leaf and celery.
 3. Cut the cooked carrot, garlic and shallot into small cubes, about 0.5 cm.
-4. Mix the chopped vegetables with the cooked lentils. Add the red wine vinegar, 4 tablespoons of olive oil and the finely chopped basil, chives and parsley. Season with salt and pepper.
+4. Mix the chopped vegetables with the cooked lentils. Add the red wine vinegar, 4 tablespoons of olive oil and the finely chopped basil, chives and parsley. Season with pepper.
 5. **Assembling the salad:** Roughly chop the iceberg lettuce. Halve the cherry tomatoes. Crumble the feta into smaller pieces.
-6. In a large bowl, toss the lettuce, tomatoes and cheese with the prepared lentils. Season with salt and pepper, then drizzle with the remaining 4 tablespoons of olive oil just before serving.
+6. In a large bowl, toss the lettuce, tomatoes and cheese with the prepared lentils. Season with pepper, then drizzle with the remaining 4 tablespoons of olive oil just before serving.
 7. The salad tastes even better if you let the flavours meld in the fridge for a little while before serving.

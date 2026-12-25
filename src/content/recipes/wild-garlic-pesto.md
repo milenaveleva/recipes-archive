@@ -68,15 +68,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 343
@@ -87,7 +78,7 @@ nutrition:
     carbs_g: 3.4
     fiber_g: 1.2
     sugar_g: 1.1
-    sodium_mg: 252
+    sodium_mg: 214
     availableCarb_g: 2.3
   glycemic:
     gi: 17
@@ -99,7 +90,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -110,13 +101,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.6
+    nrf: 19.1
     nr: 30.5
-    lim: 11.9
+    lim: 11.4
     penalties:
       satFat: 8.6
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -186,5 +177,5 @@ createdAt: "2026-12-22"
 
 1. Wash the wild garlic thoroughly, then dry it. Put it into a food processor or blender and chop it.
 2. Add the grated Parmesan and the pine nuts (toast them first in a dry frying pan until golden for a deeper flavour). With the motor running, pour in the olive oil until you reach the consistency you like.
-3. Finally season with salt, freshly ground pepper and a little lemon juice. Mix well and serve straight away, or put it into a clean jar and keep it in the fridge.
+3. Finally season with freshly ground pepper and a little lemon juice. Mix well and serve straight away, or put it into a clean jar and keep it in the fridge.
 4. Pour a thin layer of olive oil over the pesto in the jar: it then keeps longer in the fridge without browning.

@@ -46,9 +46,9 @@ ingredients:
     fdcId: 9000149
     matchConfidence: medium
     cooking: fried
-  - raw: salt and black pepper, to taste
+  - raw: black pepper, to taste
     group: Potato dough
-    item: salt and black pepper
+    item: black pepper
     note: to taste
     fdcId: 170931
     matchConfidence: medium
@@ -128,9 +128,9 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
-  - raw: sea salt and black pepper, to taste
+  - raw: black pepper, to taste
     group: Tomato sauce
-    item: sea salt and black pepper
+    item: black pepper
     note: to taste
     fdcId: 170931
     matchConfidence: medium
@@ -173,14 +173,6 @@ ingredients:
     grams: 1
     fdcId: 172232
     matchConfidence: high
-    cooking: fried
-  - raw: sea salt, to taste
-    group: Olive filling
-    item: sea salt
-    note: to taste
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
     cooking: fried
   - raw: black pepper, to taste
     group: Olive filling
@@ -303,9 +295,9 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the potatoes over a few centimetres of water for 45–60 minutes until very soft, then leave for 10–15 minutes until cool enough to handle.
-2. Mash the potatoes in a wide bowl, then work in the salt, pepper, potato starch, tapioca starch and oregano. Add a few drops of warm water if the dough is dry, or a little more tapioca if it is sticky; it should hold together without clinging to your fingers.
-3. For the sauce, stir the tomato paste, oregano, thyme, honey, water, salt and pepper together until smooth.
-4. For the filling, mix the tomato, zucchini, olives, basil, salt and pepper.
+2. Mash the potatoes in a wide bowl, then work in the pepper, potato starch, tapioca starch and oregano. Add a few drops of warm water if the dough is dry, or a little more tapioca if it is sticky; it should hold together without clinging to your fingers.
+3. For the sauce, stir the tomato paste, oregano, thyme, honey, water and pepper together until smooth.
+4. For the filling, mix the tomato, zucchini, olives, basil and pepper.
 5. Roll a small handful of dough into a ball and press a hollow into the centre. Spoon in a couple of teaspoons each of sauce and filling, pinch the dough closed and smooth the seams. Repeat with the rest.
 6. Cook the pockets in a non-stick pan over medium-low heat for 5–10 minutes per side until browned and crisp. For an extra-crisp finish, bake them at 180°C (350°F) for another 20 minutes.
 7. Serve any leftover tomato sauce on the side for dipping.

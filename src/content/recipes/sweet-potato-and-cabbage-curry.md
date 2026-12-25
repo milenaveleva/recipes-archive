@@ -95,15 +95,6 @@ ingredients:
     fdcId: 171319
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 10 g cilantro, fresh, chopped
     quantity: 10
     unit: g
@@ -150,7 +141,7 @@ nutrition:
     carbs_g: 80.7
     fiber_g: 19
     sugar_g: 26.1
-    sodium_mg: 2495
+    sodium_mg: 168
     availableCarb_g: 57.4
   glycemic:
     gi: 36
@@ -161,26 +152,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 60
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 8
-    band: high
-    nrf: 73.2
-    nr: 95
-    lim: 21.8
+    score: 9
+    band: excellent
+    nrf: 90
+    nr: 94.9
+    lim: 4.8
     penalties:
       satFat: 3.5
       freeSugar: 0.1
-      sodium: 18.2
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -197,8 +188,8 @@ nutrition:
     manganese: 89
     vitA: 75
     vitB6: 73
-    copper: 65
     pantothenicAcid: 64
+    copper: 64
     folate: 57
     potassium: 45
     vitE: 41
@@ -267,7 +258,7 @@ createdAt: "2026-11-29"
 
 1. Heat the olive oil in a wide frying pan over medium-low heat. Add the cumin seeds and dried chili and cook for 30–45 seconds, until fragrant, without letting the seeds darken.
 2. Add the onion and cook for 5–6 minutes, until soft and translucent.
-3. Add the turmeric, coriander, chili powder and salt and stir for 30 seconds off the heat.
+3. Add the turmeric, coriander and chili powder and stir for 30 seconds off the heat.
 4. Add the sweet potato and the water, cover and cook for 8–10 minutes, stirring once, until just tender.
 5. Add the cabbage, toss, cover and cook for 4–6 minutes more, until softened but still bright. Take off the heat and stir in the lime juice and cilantro.
 6. Steam the cauliflower rice for 3–4 minutes, drain well and fluff with a fork. Serve the curry over it.

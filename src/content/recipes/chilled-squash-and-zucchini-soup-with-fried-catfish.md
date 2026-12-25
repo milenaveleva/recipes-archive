@@ -126,13 +126,6 @@ ingredients:
     fdcId: 171411
     matchConfidence: medium
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -150,7 +143,7 @@ nutrition:
     carbs_g: 45.5
     fiber_g: 5.3
     sugar_g: 10.3
-    sodium_mg: 1448
+    sodium_mg: 1162
     availableCarb_g: 40.2
   glycemic:
     gi: 45
@@ -162,25 +155,25 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 32
+    nrf: 33.9
     nr: 47.6
-    lim: 15.6
+    lim: 13.7
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 9.9
+      sodium: 8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -267,9 +260,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Peel the squash, halve the zucchini lengthwise and scrape out the seeds, then do the same with the squash. Cut both into small cubes and salt lightly.
+1. Peel the squash, halve the zucchini lengthwise and scrape out the seeds, then do the same with the squash. Cut both into small cubes.
 2. Cut the onion into small dice and sweat it with the crushed garlic in a little oil. Add three quarters of the zucchini and squash and cook them together.
-3. Pour in the broth, season with salt and pepper, then blend and chill immediately so the soup keeps its nice colour. Season it properly at the end, when it is cold.
-4. Cut the catfish into cubes, season with salt and pepper, toss in a little cornmeal and fry in plenty of oil until golden.
-5. Season the soup with a little vinegar and salt and serve cold with the freshly fried catfish, fresh herbs, the remaining salted raw squash and zucchini cubes, and the Greek yogurt.
+3. Pour in the broth, season with pepper, then blend and chill immediately so the soup keeps its nice colour. Season it properly at the end, when it is cold.
+4. Cut the catfish into cubes, season with pepper, toss in a little cornmeal and fry in plenty of oil until golden.
+5. Season the soup with a little vinegar and serve cold with the freshly fried catfish, fresh herbs, the remaining raw squash and zucchini cubes, and the Greek yogurt.
 6. You can use another fish instead of catfish, and the soup is also perfect as a vegetarian summer refresher. You can use pattypan squash or yellow and green zucchini too; it is worth playing with colours.

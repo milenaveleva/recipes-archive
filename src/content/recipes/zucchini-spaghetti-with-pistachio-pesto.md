@@ -84,15 +84,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 572
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 23.8
     fiber_g: 6
     sugar_g: 12
-    sodium_mg: 415
+    sodium_mg: 377
     availableCarb_g: 17.8
   glycemic:
     gi: 39
@@ -127,13 +118,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
+    nrf: 33.9
     nr: 44.8
-    lim: 11.1
+    lim: 10.8
     penalties:
       satFat: 8
       freeSugar: 0
-      sodium: 3.2
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -216,8 +207,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the zucchini, then cut them into spaghetti strands with a julienne peeler or a spiralizer. Salt lightly, leave for a few minutes, then pour off the liquid and gently pat dry.
-2. Meanwhile make the pesto. In a food processor blend the pistachios, half the sprouts, half the grated Parmesan and most of the olive oil (about 6 tbsp). If it is too thick, add a little more oil. Season with salt.
+1. Wash the zucchini, then cut them into spaghetti strands with a julienne peeler or a spiralizer. Leave for a few minutes, then pour off the liquid and gently pat dry.
+2. Meanwhile make the pesto. In a food processor blend the pistachios, half the sprouts, half the grated Parmesan and most of the olive oil (about 6 tbsp). If it is too thick, add a little more oil.
 3. Heat the remaining olive oil in a frying pan, add the sliced garlic and fry until golden. Add the zucchini spaghetti and cook for a few minutes until tender but still crisp.
 4. Gently toss in the pesto and the chopped sun-dried tomatoes, then season with pepper. Serve sprinkled with the remaining grated Parmesan and the fresh sprouts.
 5. For an even creamier pesto, add a little fresh basil.

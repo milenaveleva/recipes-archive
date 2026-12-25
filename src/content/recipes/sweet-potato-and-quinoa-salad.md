@@ -119,15 +119,6 @@ ingredients:
     fdcId: 82011013
     matchConfidence: medium
     cooking: raw
-  - raw: 2 pinches salt
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 2 pinches black pepper
     quantity: 2
     unit: pinches
@@ -157,7 +148,7 @@ nutrition:
     carbs_g: 57.6
     fiber_g: 10
     sugar_g: 10.3
-    sodium_mg: 179
+    sodium_mg: 103
     availableCarb_g: 47.6
   glycemic:
     gi: 46
@@ -181,13 +172,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
+    nrf: 42.8
     nr: 49.4
-    lim: 7.3
+    lim: 6.6
     penalties:
       satFat: 4
       freeSugar: 1.8
-      sodium: 1.5
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -272,10 +263,10 @@ createdAt: "2026-12-22"
 
 1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 190 °C and line a baking tray with baking paper.
-3. Wash the sweet potato and cut it into roughly 2 × 2 cm cubes. Spread on the tray, drizzle with the rapeseed oil, season with salt and pepper and toss well. Roast at 185–190 °C for 35–40 minutes, until tender. Scatter the pumpkin seeds alongside for the last 5–8 minutes so they toast.
-4. Meanwhile cook the quinoa: put it in a small pan with 250 ml of the water and a little salt and bring to the boil over a high heat. Cover, lower the heat and cook for 15–18 minutes, until the quinoa has absorbed all the water and is tender.
-5. While the quinoa cooks, make the dressing: peel and crush the garlic. In a small jar or bowl, combine the garlic, olive oil, honey, lemon juice, Dijon mustard and the remaining 20 ml water. Shake or whisk well and season with salt and pepper. Chill until serving.
+3. Wash the sweet potato and cut it into roughly 2 × 2 cm cubes. Spread on the tray, drizzle with the rapeseed oil, season with pepper and toss well. Roast at 185–190 °C for 35–40 minutes, until tender. Scatter the pumpkin seeds alongside for the last 5–8 minutes so they toast.
+4. Meanwhile cook the quinoa: put it in a small pan with 250 ml of the water and bring to the boil over a high heat. Cover, lower the heat and cook for 15–18 minutes, until the quinoa has absorbed all the water and is tender.
+5. While the quinoa cooks, make the dressing: peel and crush the garlic. In a small jar or bowl, combine the garlic, olive oil, honey, lemon juice, Dijon mustard and the remaining 20 ml water. Shake or whisk well and season with pepper. Chill until serving.
 6. Prepare the rest: roughly chop the baby spinach. Peel and stone the avocado and cut it into roughly 1 cm cubes. Drain and rinse the red beans.
-7. Finally, in a large bowl, combine the cooked quinoa, roasted sweet potato, spinach, avocado and beans. Pour over the dressing, season with more salt and pepper if needed, and serve.
+7. Finally, in a large bowl, combine the cooked quinoa, roasted sweet potato, spinach, avocado and beans. Pour over the dressing, season with more pepper if needed, and serve.
 8. Rinse the quinoa well in a fine sieve before cooking to remove any bitterness.
 9. For a heartier salad, crumble a little feta over the top.

@@ -100,15 +100,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 791
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 88.6
     fiber_g: 17.4
     sugar_g: 34.3
-    sodium_mg: 220
+    sodium_mg: 144
     availableCarb_g: 71.2
   glycemic:
     gi: 50
@@ -136,19 +127,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30.8
+    nrf: 31.3
     nr: 41.6
-    lim: 10.8
+    lim: 10.4
     penalties:
       satFat: 5.2
       freeSugar: 4.4
-      sodium: 1.2
+      sodium: 0.8
     coverage: 0.93
     energySources:
       - name: "peanut butter"
@@ -226,7 +217,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Cook the chickpeas from dry, then drain and rinse. Put them in a blender with the 70 g peanut butter, the honey, cocoa powder, almond milk and a pinch of salt. Blend to a smooth cream.
+2. Cook the chickpeas from dry, then drain and rinse. Put them in a blender with the 70 g peanut butter, the honey, cocoa powder and almond milk. Blend to a smooth cream.
 3. If the hummus is still too thick, add a little more almond milk.
 4. Hull the strawberries and cut them into small pieces. Break the biscuits into large pieces and finely chop the pistachios.
 5. Smear the remaining peanut butter around the insides of the glasses. Spoon a layer of chocolate hummus into the bottom.

@@ -111,15 +111,6 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 245
@@ -130,7 +121,7 @@ nutrition:
     carbs_g: 47.1
     fiber_g: 9
     sugar_g: 34.8
-    sodium_mg: 44
+    sodium_mg: 13
     availableCarb_g: 37.6
   glycemic:
     gi: 53
@@ -153,13 +144,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.2
+    nrf: 50.7
     nr: 59.8
-    lim: 9.7
+    lim: 9.1
     penalties:
       satFat: 1.6
       freeSugar: 7.3
-      sodium: 0.8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "mixed berries"

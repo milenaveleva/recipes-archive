@@ -102,13 +102,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -126,7 +119,7 @@ nutrition:
     carbs_g: 39.5
     fiber_g: 7.7
     sugar_g: 5.8
-    sodium_mg: 1283
+    sodium_mg: 902
     availableCarb_g: 32.1
   glycemic:
     gi: 49
@@ -137,26 +130,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.4
+    score: 7
+    band: high
+    nrf: 47.9
     nr: 60.3
-    lim: 16
+    lim: 12.4
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 12
+      sodium: 8.4
     coverage: 0.96
     energySources:
       - name: "canned tuna in oil"

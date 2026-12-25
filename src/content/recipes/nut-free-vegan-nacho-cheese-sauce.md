@@ -152,13 +152,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 128
@@ -169,7 +162,7 @@ nutrition:
     carbs_g: 23.5
     fiber_g: 3.6
     sugar_g: 3.1
-    sodium_mg: 571
+    sodium_mg: 476
     availableCarb_g: 19.9
   glycemic:
     gi: 64
@@ -193,13 +186,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.8
+    nrf: 62
     nr: 79.5
-    lim: 20.8
+    lim: 17.5
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 19.4
+      sodium: 16.2
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -269,4 +262,4 @@ createdAt: "2026-11-29"
 
 1. Put the potatoes and carrot in a small pot, cover with water and bring to the boil. Simmer for about 13 minutes, until tender, then drain.
 2. Tip the vegetables into a high-speed blender with every remaining ingredient except the green chilies and blend on high until smooth and creamy, adding a little more water for a thinner sauce.
-3. Pour into a bowl, stir in the green chilies with their liquid and season with salt.
+3. Pour into a bowl, stir in the green chilies with their liquid.

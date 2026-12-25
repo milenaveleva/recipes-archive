@@ -108,16 +108,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Quark dumplings
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 286
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 37
     fiber_g: 3.7
     sugar_g: 27.1
-    sodium_mg: 97
+    sodium_mg: 58
     availableCarb_g: 33.3
   glycemic:
     gi: 50
@@ -145,19 +135,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
+    nrf: 40.2
     nr: 63
-    lim: 23.3
+    lim: 22.7
     penalties:
       satFat: 9.6
       freeSugar: 12.3
-      sodium: 1.5
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "quark"
@@ -226,8 +216,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mash the quark with a fork, then mix it with the egg, the semolina, the honey, a pinch of salt and the finely chopped fresh basil. Leave to rest in the fridge for 20–30 minutes so the semolina swells.
-2. Shape small dumplings from the mixture. Cook them in gently simmering salted water for 4–5 minutes until they rise to the surface, then lift them out with a slotted spoon and leave to cool.
+1. Mash the quark with a fork, then mix it with the egg, the semolina, the honey and the finely chopped fresh basil. Leave to rest in the fridge for 20–30 minutes so the semolina swells.
+2. Shape small dumplings from the mixture. Cook them in gently simmering water for 4–5 minutes until they rise to the surface, then lift them out with a slotted spoon and leave to cool.
 3. Wash and hull the strawberries and put them into a blender. Add the Greek yogurt, the honey, the freshly squeezed juice and finely grated zest of the lime, and a few fresh mint leaves.
 4. Blend the strawberries until completely silky. Taste and adjust the sweetness with honey or the acidity with a little more lime. Chill well in the fridge.
 5. To serve, ladle the cold strawberry soup into bowls, place 3–4 basil quark dumplings in the middle and garnish with fresh mint, strawberry slices and grated lime zest.

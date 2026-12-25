@@ -88,16 +88,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: ¾ tsp sea salt (optional)
-    quantity: 0.75
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 469
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 102.6
     fiber_g: 8.1
     sugar_g: 5
-    sodium_mg: 493
+    sodium_mg: 63
     availableCarb_g: 94.5
   glycemic:
     gi: 57
@@ -119,26 +109,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 29
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.4
+    nrf: 42.3
     nr: 43.1
-    lim: 4.8
+    lim: 0.8
     penalties:
       satFat: 0.1
       freeSugar: 0.1
-      sodium: 4.6
+      sodium: 0.6
     coverage: 0.57
     energySources:
       - name: "brown rice elbow pasta"
@@ -210,5 +200,5 @@ updatedAt: "2026-12-22"
 1. Heat the oven to 200°C (400°F).
 2. Set a steamer basket over about 7 cm of water in a pot, add the potato and carrot, cover and steam for 15–20 minutes until soft.
 3. Meanwhile, cook the pasta in boiling water according to the packet, drain and return it to its pot.
-4. Tip the steamed vegetables into a food processor with the onion powder, garlic powder, paprika, cayenne, lemon juice and salt and process to a smooth sauce. Stir it through the pasta.
+4. Tip the steamed vegetables into a food processor with the onion powder, garlic powder, paprika, cayenne and lemon juice and process to a smooth sauce. Stir it through the pasta.
 5. Spread the pasta in a medium baking dish, smooth the top and bake for 25–30 minutes until browned. Let it rest for 5 minutes before serving.

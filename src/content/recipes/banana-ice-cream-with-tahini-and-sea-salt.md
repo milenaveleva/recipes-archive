@@ -81,15 +81,6 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch sea salt
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 217
@@ -100,7 +91,7 @@ nutrition:
     carbs_g: 26.8
     fiber_g: 3.2
     sugar_g: 13.8
-    sodium_mg: 46
+    sodium_mg: 24
     availableCarb_g: 23.6
   glycemic:
     gi: 50
@@ -123,13 +114,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
+    nrf: 17.3
     nr: 29.2
-    lim: 12.3
+    lim: 11.9
     penalties:
       satFat: 5.1
       freeSugar: 6.3
-      sodium: 0.9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "bananas"
@@ -190,6 +181,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Slice the bananas and toast them on both sides in a dry frying pan until golden (about 2–3 minutes). Let them cool, then freeze them.
-2. Once the bananas are frozen, put them in a blender with the cream, the tahini, the honey, the vanilla and the salt, and blend into a smooth cream.
+2. Once the bananas are frozen, put them in a blender with the cream, the tahini, the honey and the vanilla, and blend into a smooth cream.
 3. Finely chop the pecans and the dark chocolate and fold them into the cream (keep a little back for decoration).
 4. Pour the mixture into a container and freeze for at least 6 hours, ideally overnight. To serve, scoop into the wafer cones and sprinkle with the remaining nuts and chocolate.

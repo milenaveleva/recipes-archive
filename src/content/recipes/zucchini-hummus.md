@@ -53,16 +53,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 148
@@ -73,7 +63,7 @@ nutrition:
     carbs_g: 10
     fiber_g: 3.3
     sugar_g: 5.1
-    sodium_mg: 102
+    sodium_mg: 25
     availableCarb_g: 6.8
   glycemic:
     gi: 21
@@ -90,20 +80,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 59.3
+    nrf: 61.5
     nr: 67.8
-    lim: 8.5
+    lim: 6.3
     penalties:
       satFat: 5.5
       freeSugar: 0
-      sodium: 3
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "tahini"
@@ -178,5 +168,5 @@ createdAt: "2026-12-22"
 
 1. Cut the zucchini into rounds about 1 cm thick and lay them on a baking tray lined with baking paper.
 2. Roast in an oven preheated to 180 °C for about 40 minutes, until soft.
-3. Put the roasted zucchini into a tall container with the tahini, olive oil, crushed garlic and salt. Blend with a stick blender until smooth and creamy. Serve fresh.
+3. Put the roasted zucchini into a tall container with the tahini, olive oil and crushed garlic. Blend with a stick blender until smooth and creamy. Serve fresh.
 4. To serve, drizzle with a little extra virgin olive oil and sprinkle with sesame seeds for a richer flavour.

@@ -149,17 +149,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp sea salt (optional)
-    group: Broth
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 zucchini
     group: Broth
     quantity: 1
@@ -239,7 +228,7 @@ nutrition:
     carbs_g: 18.9
     fiber_g: 2.4
     sugar_g: 13.9
-    sodium_mg: 1703
+    sodium_mg: 1417
     availableCarb_g: 16.4
   glycemic:
     gi: 40
@@ -250,8 +239,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 54
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -262,13 +251,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -33.5
-    nr: 85
-    lim: 118.5
+    nrf: -18.1
+    nr: 84.9
+    lim: 102.9
     penalties:
       satFat: 1.1
       freeSugar: 24.7
-      sodium: 92.7
+      sodium: 77.1
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -335,7 +324,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the grill (broiler) and line a baking sheet with parchment. Spread out the onion rounds, ginger and garlic and grill on the top shelf for 4 to 8 minutes, until browned in patches but not burnt.
 2. Toast the cinnamon, star anise, cardamom, coriander seeds, fennel seeds and cloves in a large, deep pot over medium-high heat for about 30 seconds, stirring.
-3. Add the charred onion, ginger and garlic, the broth, the shiitake stems, the dulse, honey and salt (if using). Bring to a simmer, cover and cook gently for at least 2 hours and up to 6; the longer it goes, the deeper the flavour.
+3. Add the charred onion, ginger and garlic, the broth, the shiitake stems, the dulse and honey. Bring to a simmer, cover and cook gently for at least 2 hours and up to 6; the longer it goes, the deeper the flavour.
 4. Meanwhile, trim the zucchini and spiralize it into noodles.
 5. Strain the broth and discard the vegetables and spices. Return it to the pot, add the sliced shiitake caps and simmer for 5 to 6 minutes, until tender. Stir in the lime juice and take it off the heat.
 6. Divide the zucchini noodles between bowls, ladle the hot broth over them and top with mint, cilantro, basil, chili and a lime wedge.

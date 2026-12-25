@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Curry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 106.6
     fiber_g: 13.4
     sugar_g: 15
-    sodium_mg: 806
+    sodium_mg: 234
     availableCarb_g: 93
   glycemic:
     gi: 55
@@ -180,26 +170,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
-    nr: 47.2
-    lim: 12.4
+    nrf: 38.5
+    nr: 47.1
+    lim: 8.6
     penalties:
       satFat: 7
       freeSugar: 0
-      sodium: 5.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -284,10 +274,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel the onion, garlic and ginger. Finely dice the onion and finely grate the garlic and ginger. Peel the kohlrabi thoroughly and cut into even 1.5–2 cm cubes.
-3. Rinse the rice, then cook it in twice its volume of lightly salted boiling water over low heat for about 25 minutes. Turn off the heat and leave covered until serving.
+3. Rinse the rice, then cook it in twice its volume of boiling water over low heat for about 25 minutes. Turn off the heat and leave covered until serving.
 4. Heat the olive oil in a deep frying pan or cast-iron pot. Add the onion and cook over medium heat for 4–5 minutes until translucent. Stir in the garlic and ginger and fry for 1 more minute until fragrant.
 5. Add the garam masala, turmeric and cumin and fry for 30 seconds over low heat, stirring constantly, so the spices bloom without burning.
-6. Add the kohlrabi and the chickpeas, then pour in the chopped tomatoes and the coconut milk. Season with the salt and stir well.
+6. Add the kohlrabi and the chickpeas, then pour in the chopped tomatoes and the coconut milk. Stir well.
 7. Bring to the boil, then lower the heat, half-cover and simmer for 18–20 minutes until the kohlrabi is tender but still has a pleasant bite and the sauce has thickened.
 8. Take the curry off the heat and stir in the lime juice. Spoon the hot rice into bowls, top generously with the curry and finish with chopped fresh coriander.
 9. Don't throw away the tender inner kohlrabi leaves: chop them finely and stir them into the sauce for the last 3 minutes of cooking.

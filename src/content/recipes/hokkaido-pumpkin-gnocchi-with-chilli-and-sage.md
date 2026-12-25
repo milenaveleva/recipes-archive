@@ -104,16 +104,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 979
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 158.9
     fiber_g: 28.8
     sugar_g: 9.5
-    sodium_mg: 883
+    sodium_mg: 302
     availableCarb_g: 130
   glycemic:
     gi: 64
@@ -136,25 +126,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
+    nrf: 42.7
     nr: 47.2
-    lim: 7.1
+    lim: 4.5
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 3.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -241,8 +231,8 @@ createdAt: "2026-11-22"
 ## Method
 
 1. **Preparation and roasting:** Peel the pumpkin, cut it into cubes and roast it in an oven preheated to 180 degrees for about 30 minutes, until completely soft.
-2. After roasting, leave it to cool, then mix in the white pepper, the ground nutmeg and the salt. Gradually work in the flour until you get a soft, non-sticky dough. If necessary, add a little more flour.
+2. After roasting, leave it to cool, then mix in the white pepper and the ground nutmeg. Gradually work in the flour until you get a soft, non-sticky dough. If necessary, add a little more flour.
 3. **Shaping and cooking the gnocchi:** Divide the dough into 4 equal parts. Shape each into a roll, then cut it into 1 cm pieces. Shape these into balls and press them with a fork to give them the characteristic gnocchi shape.
-4. Cook the gnocchi in salted water enriched with a little oil. Cook for about 2-3 minutes, until they float to the surface.
-5. **Finishing and serving:** In a frying pan, in the olive oil, fry the sliced garlic and the chilli cut into strips, then add the whole sage leaves and the thyme sprigs. Finally toss with the cooked gnocchi and fry them together. Season with salt and pepper to taste.
+4. Cook the gnocchi in water enriched with a little oil. Cook for about 2-3 minutes, until they float to the surface.
+5. **Finishing and serving:** In a frying pan, in the olive oil, fry the sliced garlic and the chilli cut into strips, then add the whole sage leaves and the thyme sprigs. Finally toss with the cooked gnocchi and fry them together. Season with pepper to taste.
 6. Serve the gnocchi sprinkled with freshly grated Parmesan.

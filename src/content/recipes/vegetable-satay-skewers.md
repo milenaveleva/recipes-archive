@@ -71,17 +71,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Skewers
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 4 g cilantro leaves, fresh, chopped, for garnish
     group: Skewers
     quantity: 4
@@ -203,7 +192,7 @@ nutrition:
     carbs_g: 29
     fiber_g: 6.6
     sugar_g: 17.2
-    sodium_mg: 417
+    sodium_mg: 131
     availableCarb_g: 21.6
   glycemic:
     gi: 43
@@ -215,25 +204,25 @@ nutrition:
     measuredGiPct: 20
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.4
+    nrf: 69.7
     nr: 81.4
-    lim: 16.1
+    lim: 11.7
     penalties:
       satFat: 6
       freeSugar: 3.7
-      sodium: 6.4
+      sodium: 2
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -316,7 +305,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Soak 10–14 wooden skewers in cold water. Heat the oven to 200°C (400°F).
-2. Toss the zucchini, mushrooms, peppers, eggplant and onion in a large bowl with the lime juice and salt, if using.
+2. Toss the zucchini, mushrooms, peppers, eggplant and onion in a large bowl with the lime juice.
 3. Thread the vegetables onto the skewers and lay them on a lined baking tray. Roast for 10–15 minutes until tender and browned at the edges.
 4. Blend all the sauce ingredients until very smooth, adding a splash more water if it is too thick.
 5. Drizzle the sauce over the skewers, scatter with cilantro and serve straight away.

@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Basics
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 84.1
     fiber_g: 12.3
     sugar_g: 12.2
-    sodium_mg: 771
+    sodium_mg: 190
     availableCarb_g: 71.8
   glycemic:
     gi: 49
@@ -159,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 4
-    band: low
-    nrf: 27.8
+    score: 5
+    band: moderate
+    nrf: 32.6
     nr: 36.7
-    lim: 8.9
+    lim: 4.1
     penalties:
       satFat: 2.1
       freeSugar: 0.4
-      sodium: 6.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -262,9 +252,9 @@ createdAt: "2026-11-22"
 
 1. **Prepare and make the breadcrumbs:** Soak the raisins in warm water for about 10 minutes, so that they soften nicely. Cut off the fennel fronds (the delicate, dill-like sprigs) and set them aside for serving, halve the bulbs, remove the core and slice them into hair-thin strips. Finely chop the onion and garlic.
 2. Toast the pine nuts golden brown in a dry frying pan, then set aside on a plate. In the same pan pour 1 tablespoon of olive oil, add the breadcrumbs and a pinch of chili flakes, and toast over medium heat, stirring constantly, into golden, crunchy crumbs (the Sicilian "mollica atturrata"). Set aside to cool.
-3. **Caramelise the fennel and toss the pasta:** In a large frying pan heat the remaining extra virgin olive oil. Add the chopped onion and the thinly sliced fennel. Sweat over medium heat for 8–10 minutes, until the fennel is soft and starts to caramelise lightly. Then add the crushed garlic and the drained raisins, and season with salt and pepper to taste.
+3. **Caramelise the fennel and toss the pasta:** In a large frying pan heat the remaining extra virgin olive oil. Add the chopped onion and the thinly sliced fennel. Sweat over medium heat for 8–10 minutes, until the fennel is soft and starts to caramelise lightly. Then add the crushed garlic and the drained raisins, and season with pepper to taste.
 4. Pour the vegetable broth and a squeeze of lemon juice into the pan and simmer for 2–3 minutes, until the fennel forms a silky, aromatic base.
-5. Meanwhile, boil plenty of salted water in a large pot and cook the spaghetti until al dente. Drain the pasta, but keep 1 ladleful (about 80 ml) of the pasta cooking water.
+5. Meanwhile, boil water in a large pot and cook the spaghetti until al dente. Drain the pasta, but keep 1 ladleful (about 80 ml) of the pasta cooking water.
 6. Toss the hot pasta directly into the fennel sauce in the pan. Pour in the reserved pasta cooking water, grate in the zest of the organic lemon and squeeze in its juice. Toss over high heat for 1–2 minutes, so that the silky emulsion coats the strands perfectly.
 7. Serve in deep plates: sprinkle with the toasted pine nuts, the fresh fennel fronds and the crunchy, spiced Sicilian breadcrumbs.
 8. In Sicilian cooking, toasted spiced breadcrumbs (mollica atturrata) are the "poor man's Parmesan", which gives pasta dishes an irresistible crunchy texture.

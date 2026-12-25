@@ -78,16 +78,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 3½ tsp salt
-    group: Pantry staples
-    quantity: 3.5
-    unit: tsp
-    item: salt
-    grams: 21
-    milliliters: 17.25122
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 380 ml lukewarm water
     quantity: 380
     unit: ml
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 24.1
     fiber_g: 3.4
     sugar_g: 1.5
-    sodium_mg: 275
+    sodium_mg: 8
     availableCarb_g: 20.7
   glycemic:
     gi: 69
@@ -119,25 +109,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 9
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
+    score: 4
+    band: low
+    nrf: 26.6
     nr: 31.1
-    lim: 11.4
+    lim: 4.5
     penalties:
       satFat: 2.6
       freeSugar: 1.6
-      sodium: 7.2
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -184,7 +174,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -200,7 +189,7 @@ createdAt: "2026-12-22"
 1. For the starter, crumble 10 g yeast into 30 ml lukewarm water and stir until smooth.
 2. Sift 350 g flour into the bowl of a stand mixer, then, mixing on medium speed, gradually add the yeast mixture and another 150 ml lukewarm water. Knead for about 5 minutes until smooth and elastic.
 3. Grease a bowl with 1½ tbsp olive oil, put the dough in it and cover with cling film. Leave to ripen in a warm place for 12–15 hours, or overnight.
-4. Pour 200 ml lukewarm water into the mixer bowl and add the starter, the remaining 600 g flour, 15 g yeast, 5 tbsp olive oil (keep a little back for brushing), the 3½ tbsp olive oil, the honey and the eggs. Knead on high speed for about 7 minutes, until the dough is smooth and slightly sticky. Then add the salt and knead for another 3 minutes.
+4. Pour 200 ml lukewarm water into the mixer bowl and add the starter, the remaining 600 g flour, 15 g yeast, 5 tbsp olive oil (keep a little back for brushing), the 3½ tbsp olive oil, the honey and the eggs. Knead on high speed for about 7 minutes, until the dough is smooth and slightly sticky. Knead for another 3 minutes.
 5. Dust the work surface with flour, turn the dough out onto it, cover with a clean tea towel and leave to rise for 1 hour, until doubled in size.
 6. Shape the risen dough into a cylinder by hand, divide it into 3 equal parts and shape each into an oval loaf. Place them seam side up on a floured baking tray and leave to rise for another 45 minutes.
 7. Preheat the oven to 240 °C. Brush the risen loaves thinly with the reserved olive oil, put them in the hot oven and bake for 10 minutes. Then lower the temperature to 210 °C and bake for another 15 minutes, until the crust is deep brown and crisp.

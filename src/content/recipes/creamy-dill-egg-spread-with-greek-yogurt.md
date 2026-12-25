@@ -66,15 +66,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch sea salt
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 134
@@ -85,7 +76,7 @@ nutrition:
     carbs_g: 2.2
     fiber_g: 0.3
     sugar_g: 1.5
-    sodium_mg: 210
+    sodium_mg: 172
     availableCarb_g: 1.9
   glycemic:
     gi: 10
@@ -108,13 +99,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
+    nrf: 37.6
     nr: 54.1
-    lim: 17.7
+    lim: 16.4
     penalties:
       satFat: 10.8
       freeSugar: 0.1
-      sodium: 6.8
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -175,5 +166,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Boil the eggs: bring water to the boil in a small pan. When it boils, carefully lower in the eggs and cook over a medium heat for 10 minutes. Take off the heat and cool straight away in cold water.
-2. In a large bowl, mix the Greek yogurt, finely chopped dill and mustard. Peel the cooled eggs, dice them finely and add them to the yogurt base. Mix well, then season with salt, pepper and the freshly squeezed lemon juice. Serve with fresh bread or vegetables.
+2. In a large bowl, mix the Greek yogurt, finely chopped dill and mustard. Peel the cooled eggs, dice them finely and add them to the yogurt base. Mix well, then season with pepper and the freshly squeezed lemon juice. Serve with fresh bread or vegetables.
 3. Serve with whole-grain bread and fresh vegetables such as radishes or cucumber.

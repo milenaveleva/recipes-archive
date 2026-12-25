@@ -41,15 +41,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 tbsp water
     quantity: 2
     unit: tbsp
@@ -70,7 +61,7 @@ nutrition:
     carbs_g: 4.3
     fiber_g: 3.5
     sugar_g: 0.9
-    sodium_mg: 174
+    sodium_mg: 31
     availableCarb_g: 0.8
   glycemic:
     gi: 10
@@ -82,24 +73,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 131.3
-    nr: 146.4
-    lim: 15.1
+    nrf: 138.6
+    nr: 146.3
+    lim: 7.7
     penalties:
       satFat: 6.1
       freeSugar: 0
-      sodium: 9
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -145,7 +136,6 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -168,5 +158,5 @@ createdAt: "2026-12-22"
 2. Warm the oil in a large frying pan over a medium heat and cook the stems for about 3 minutes, stirring now and then, until they start to soften.
 3. Add the chilli flakes and stir for a minute.
 4. Add the leaves and the water and toss for 3–5 minutes until just wilted.
-5. Take the pan off the heat, season with the salt, toss and taste for seasoning.
+5. Take the pan off the heat, toss and taste for seasoning.
 6. A squeeze of lemon or a few drops of honey softens any bitterness.

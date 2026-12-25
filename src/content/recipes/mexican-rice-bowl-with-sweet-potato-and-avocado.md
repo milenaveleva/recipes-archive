@@ -133,16 +133,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -163,7 +153,7 @@ nutrition:
     carbs_g: 108.9
     fiber_g: 13.3
     sugar_g: 9.1
-    sodium_mg: 709
+    sodium_mg: 658
     availableCarb_g: 95.4
   glycemic:
     gi: 59
@@ -180,19 +170,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33
+    nrf: 33.3
     nr: 42.4
-    lim: 9.4
+    lim: 9.1
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 4.3
+      sodium: 4
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -278,9 +268,9 @@ createdAt: "2026-12-22"
 
 1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 220 °C and line a baking tray with baking parchment.
-3. Wash the sweet potato and cut it into roughly 2x2 cm cubes. Put them on the tray, drizzle with the oil, season with salt and pepper and toss well. Roast for 25-30 minutes until tender and lightly browned.
+3. Wash the sweet potato and cut it into roughly 2x2 cm cubes. Put them on the tray, drizzle with the oil, season with pepper and toss well. Roast for 25-30 minutes until tender and lightly browned.
 4. Meanwhile cook the rice: rinse it, put it in a saucepan with the water and bring to the boil. Then turn the heat down low, cover and cook until tender, about 25-30 minutes for brown rice. When done, take it off the heat and leave it to rest, covered, for another 10 minutes.
-5. For the dressing, put the white cheese, 70 g of the cucumber and the parsley in a food processor. Blend until smooth, then season with the lemon juice, salt and pepper. Keep it in the fridge until serving.
+5. For the dressing, put the white cheese, 70 g of the cucumber and the parsley in a food processor. Blend until smooth, then season with the lemon juice and pepper. Keep it in the fridge until serving.
 6. Drain and rinse the beans. Pour boiling water over the frozen corn, then drain. Quarter the cherry tomatoes and cut the remaining 150 g of cucumber into small cubes.
 7. Stir the beans into the cooked rice. Peel the avocado, remove the stone and slice it thinly.
 8. To serve, divide the rice base, roasted sweet potato, corn, tomatoes and cucumber between three bowls. Drizzle with the dressing, garnish with the avocado slices and serve.

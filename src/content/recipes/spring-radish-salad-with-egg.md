@@ -79,15 +79,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 240
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 14.7
     fiber_g: 5
     sugar_g: 6.9
-    sodium_mg: 223
+    sodium_mg: 185
     availableCarb_g: 9.5
   glycemic:
     gi: 19
@@ -110,7 +101,7 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 0.99
@@ -121,13 +112,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.3
+    nrf: 62
     nr: 73.8
-    lim: 12.5
+    lim: 11.8
     penalties:
       satFat: 8.2
       freeSugar: 0.2
-      sodium: 4
+      sodium: 3.4
     coverage: 0.99
     energySources:
       - name: "eggs"
@@ -212,5 +203,5 @@ createdAt: "2026-12-22"
 1. Drop the peas into boiling water and cook for 1–1.5 minutes. Drain straight away and put them into iced water to stop the cooking and keep their lovely green colour.
 2. Hard-boil the eggs (about 7–9 minutes, depending on size). Once cool, peel and dice them.
 3. Wash the radishes and slice them into thin rounds. In a bowl, mix them with the peas, the eggs, the lemon juice and the Greek yogurt.
-4. Season with salt and pepper. Finally fold in the finely chopped wild garlic and sprinkle with fresh radish sprouts to serve.
+4. Season with pepper. Finally fold in the finely chopped wild garlic and sprinkle with fresh radish sprouts to serve.
 5. When wild garlic is out of season, use chives or spring onions instead.

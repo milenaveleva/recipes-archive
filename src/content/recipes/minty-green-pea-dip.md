@@ -89,13 +89,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: chilli flakes, to taste
     item: chilli flakes
     note: to taste
@@ -120,7 +113,7 @@ nutrition:
     carbs_g: 16.6
     fiber_g: 5.7
     sugar_g: 6.9
-    sodium_mg: 98
+    sodium_mg: 22
     availableCarb_g: 10.9
   glycemic:
     gi: 35
@@ -137,20 +130,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 9
     band: excellent
-    nrf: 92.2
+    nrf: 94.9
     nr: 100.1
-    lim: 7.9
+    lim: 5.2
     penalties:
       satFat: 4.2
       freeSugar: 0.2
-      sodium: 3.6
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "frozen green peas"
@@ -228,5 +221,5 @@ createdAt: "2026-11-29"
 
 1. Cover the peas with warm water and leave until thawed, then drain them well.
 2. Blend the peas, onion, garlic and mint leaves in a food processor until smooth.
-3. Stir in the yogurt, cumin, coriander, lime juice and chilli, and season with salt and pepper.
+3. Stir in the yogurt, cumin, coriander, lime juice and chilli, and season with pepper.
 4. Spoon into a bowl and drizzle with the olive oil before serving.

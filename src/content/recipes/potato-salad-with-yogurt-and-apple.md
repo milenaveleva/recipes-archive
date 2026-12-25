@@ -100,16 +100,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 269
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 41.8
     fiber_g: 7.2
     sugar_g: 13.6
-    sodium_mg: 271
+    sodium_mg: 233
     availableCarb_g: 34.1
   glycemic:
     gi: 58
@@ -143,13 +133,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.3
+    nrf: 59.9
     nr: 72
-    lim: 12.7
+    lim: 12.1
     penalties:
       satFat: 8.3
       freeSugar: 0.1
-      sodium: 4.4
+      sodium: 3.8
     coverage: 0.94
     energySources:
       - name: "waxy potatoes"
@@ -224,8 +214,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins in salted water (about 22–25 minutes), then drain and leave to cool completely. They can be cooked up to 12 hours ahead. Hard-boil the eggs as well and leave them to cool.
+1. Boil the potatoes in their skins in water (about 22–25 minutes), then drain and leave to cool completely. They can be cooked up to 12 hours ahead. Hard-boil the eggs as well and leave them to cool.
 2. Prepare the other ingredients: finely chop the gherkins and spring onion, cut the apple into 1 × 1 cm cubes, and coarsely grate the carrot and the hard-boiled eggs.
-3. Peel the cooled potatoes, dice them and put them in a large bowl. Add the Greek yogurt, peas, gherkins, spring onion, carrot, lemon juice, salt, pepper, apple and egg and mix well.
+3. Peel the cooled potatoes, dice them and put them in a large bowl. Add the Greek yogurt, peas, gherkins, spring onion, carrot, lemon juice, pepper, apple and egg and mix well.
 4. Leave the salad in the fridge for at least 1 hour before serving so the flavours develop.
 5. The salad is even better after a night in the fridge, when the flavours have fully melded.

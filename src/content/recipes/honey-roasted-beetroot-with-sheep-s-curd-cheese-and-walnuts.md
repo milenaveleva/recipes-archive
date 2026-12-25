@@ -92,16 +92,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Marinade and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Marinade and seasoning
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 31.1
     fiber_g: 6.8
     sugar_g: 22.9
-    sodium_mg: 893
+    sodium_mg: 855
     availableCarb_g: 24.3
   glycemic:
     gi: 60
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.4
+    nrf: 12.8
     nr: 35.7
-    lim: 23.3
+    lim: 22.9
     penalties:
       satFat: 9.5
       freeSugar: 4.3
-      sodium: 9.5
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "sheep's curd cheese"
@@ -246,7 +236,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (180 °C fan). Wash and peel the beetroot and cut into wedges or thick cubes of about 2–3 cm.
-2. In a small bowl, mix the olive oil, honey, crushed garlic, picked thyme leaves, salt and ground black pepper.
+2. In a small bowl, mix the olive oil, honey, crushed garlic, picked thyme leaves and ground black pepper.
 3. Toss the beetroot thoroughly in the honey and thyme marinade on a tray lined with baking paper, spreading it in a single layer.
 4. Roast for 35–40 minutes, until the beetroot is tender inside and the edges are lightly caramelised.
 5. While the beetroot roasts, toast the walnuts in a dry frying pan over medium heat for 3–4 minutes until fragrant and golden. Leave to cool, then chop roughly.

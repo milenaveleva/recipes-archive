@@ -76,15 +76,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 137
@@ -95,7 +86,7 @@ nutrition:
     carbs_g: 5.8
     fiber_g: 1.4
     sugar_g: 3.6
-    sodium_mg: 56
+    sodium_mg: 9
     availableCarb_g: 4.4
   glycemic:
     gi: 48
@@ -107,24 +98,24 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: D
-    points: 16
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20
+    score: 3
+    band: low
+    nrf: 21.6
     nr: 30.4
-    lim: 10.4
+    lim: 8.9
     penalties:
       satFat: 4.3
       freeSugar: 4.2
-      sodium: 1.8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -182,6 +173,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 160 °C and line a small baking tray with baking paper.
-2. Grind two-thirds of the pecans to a coarse flour in a small food processor and chop the rest finely. Tip them into a bowl with the almond flour, arrowroot, baking powder and salt and mix.
+2. Grind two-thirds of the pecans to a coarse flour in a small food processor and chop the rest finely. Tip them into a bowl with the almond flour, arrowroot and baking powder and mix.
 3. Add the oil, honey and vanilla and stir until it all comes together. Roll level tablespoons of the dough into balls and set them on the tray.
 4. Bake for 13–15 minutes until the bases are lightly golden and the tops just begin to crack. Leave them to cool completely on the tray, pinching any cracks closed.

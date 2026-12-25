@@ -92,16 +92,6 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: For flavouring
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 3 spring onions
     group: For serving and garnish
     quantity: 3
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 10.3
     fiber_g: 4.3
     sugar_g: 3.7
-    sodium_mg: 1068
+    sodium_mg: 1030
     availableCarb_g: 6
   glycemic:
     gi: 22
@@ -161,13 +151,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.5
+    nrf: 73.4
     nr: 104.2
-    lim: 31.7
+    lim: 30.8
     penalties:
       satFat: 5
       freeSugar: 0.6
-      sodium: 26.2
+      sodium: 25.3
     coverage: 1
     energySources:
       - name: "tofu"
@@ -249,7 +239,7 @@ createdAt: "2026-11-14"
 1. **Preparation:** Take the tofu out of its packaging, drain it and gently blot off the excess moisture with paper towel, then cut into even 2 cm cubes. Clean the shiitake mushrooms and slice them thinly. Wash the fresh spinach thoroughly and drain.
 2. Peel the ginger and cut it into fine matchsticks (julienne). Peel the garlic and crush or finely chop it. Slice the spring onions thinly, keeping the white and green stalk parts separate. Slice the red chilli into thin rings for garnish.
 3. **Cooking:** In a larger pot, heat 10 ml of the sesame oil over medium heat. Add the ginger strips, crushed garlic and the white part of the spring onion, and fry for about 1 minute until an intense, pleasant aroma is released (take care not to burn it).
-4. Add the sliced shiitake mushrooms and fry for another 2 minutes. Then pour in the vegetable broth, add the soy sauce and a pinch of salt. Bring the soup to the boil, then reduce the heat and simmer for 5 minutes so the flavours meld nicely.
+4. Add the sliced shiitake mushrooms and fry for another 2 minutes. Then pour in the vegetable broth, add the soy sauce. Bring the soup to the boil, then reduce the heat and simmer for 5 minutes so the flavours meld nicely.
 5. Carefully slide the diced tofu into the soup. Cook over low heat for another 3-4 minutes so the tofu cubes heat through and soak up the aromatic ginger broth. Finally add the fresh spinach and stir it into the hot broth: the spinach leaves wilt to a beautiful deep green in 1 minute. Turn off the heat and drizzle the soup with the remaining 5 ml of fragrant sesame oil.
 6. **Serving:** Ladle the hot tofu and spinach soup into deep Asian bowls. Garnish with the reserved green spring onion rings, toasted sesame seeds and, to taste, the sliced red chilli for a pleasantly spicy kick. Serve immediately while hot!
 7. For an even crunchier texture, add fresh mung bean sprouts or bamboo shoots to the soup when serving.

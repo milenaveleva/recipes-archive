@@ -88,15 +88,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 25 ml cold water
     quantity: 25
     unit: ml
@@ -117,7 +108,7 @@ nutrition:
     carbs_g: 71.5
     fiber_g: 8.8
     sugar_g: 29.5
-    sodium_mg: 59
+    sodium_mg: 21
     availableCarb_g: 61.6
   glycemic:
     gi: 53
@@ -140,13 +131,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.2
+    nrf: 17.5
     nr: 26.1
-    lim: 8.9
+    lim: 8.5
     penalties:
       satFat: 3.3
       freeSugar: 5.1
-      sodium: 0.5
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -209,7 +200,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C (top and bottom heat).
-2. Separate the egg. Put the yolk in a bowl with the flour, the olive oil, the honey, the vanilla extract, the finely grated lemon zest and the salt. Rub everything together with your fingertips into a crumbly dough, then add 25 ml cold water and quickly knead it together. Shape into a ball, wrap in cling film and rest in the fridge for at least 30 minutes.
+2. Separate the egg. Put the yolk in a bowl with the flour, the olive oil, the honey, the vanilla extract and the finely grated lemon zest. Rub everything together with your fingertips into a crumbly dough, then add 25 ml cold water and quickly knead it together. Shape into a ball, wrap in cling film and rest in the fridge for at least 30 minutes.
 3. Wash the apples, halve them, remove the cores and cut them into thick wedges.
 4. Divide the dough in two and roll each half into a circle about 26 cm across. Place the circles on a baking tray lined with baking paper.
 5. Arrange the apple wedges on the dough, leaving a border of about 4 cm. Fold the edges of the dough over the filling, brush with the beaten egg white and scatter with the sliced almonds.

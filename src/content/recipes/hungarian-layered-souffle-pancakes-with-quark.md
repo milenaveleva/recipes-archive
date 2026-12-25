@@ -62,16 +62,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 250 g quark (túró)
     group: Quark cream
     quantity: 250
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 52.4
     fiber_g: 4.2
     sugar_g: 21.8
-    sodium_mg: 170
+    sodium_mg: 132
     availableCarb_g: 48.1
   glycemic:
     gi: 63
@@ -152,13 +142,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.4
+    nrf: 11.8
     nr: 26.6
-    lim: 15.1
+    lim: 14.8
     penalties:
       satFat: 7.3
       freeSugar: 6.4
-      sodium: 1.4
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Separate the eggs. Whisk the yolks with 30 g honey and 2 tbsp olive oil until frothy, then pour in the oat milk. Gradually sift in the flour and stir into a smooth, lump-free batter.
-2. Whisk the egg whites with the pinch of salt to stiff, glossy peaks. Fold them into the yolk batter with a spatula in gentle circular movements so it stays light and soufflé-like.
+2. Whisk the egg whites to stiff, glossy peaks. Fold them into the yolk batter with a spatula in gentle circular movements so it stays light and soufflé-like.
 3. In a bowl mash the quark with a fork. Add the plant-based sour cream, the remaining 30 g honey, the vanilla extract and the finely grated zest of the well-washed lemon. Stir until silky and creamy.
 4. Heat a 20–22 cm frying pan over medium heat and brush it with a little of the remaining olive oil. Ladle in a generous, thick layer of the fluffy batter, cover and cook for 2–3 minutes, until the underside is golden and the top has just set. Do not turn it over.
 5. Slide the pancake onto a round plate with the pale, uncooked side up. Spread it evenly with 2–3 tbsp of the lemon vanilla quark cream. Cook the next pancake, slide it onto the first and repeat the layering.

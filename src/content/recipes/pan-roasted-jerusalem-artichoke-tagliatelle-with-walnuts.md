@@ -72,16 +72,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Pantry and spices
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 79.3
     fiber_g: 10
     sugar_g: 12.4
-    sodium_mg: 215
+    sodium_mg: 177
     availableCarb_g: 69.3
   glycemic:
     gi: 54
@@ -137,20 +127,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 4
     band: low
-    nrf: 26.2
+    nrf: 26.5
     nr: 31.7
-    lim: 5.5
+    lim: 5.2
     penalties:
       satFat: 3.9
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -233,8 +223,8 @@ createdAt: "2026-12-22"
 
 1. Scrub the Jerusalem artichokes well with a brush under running water (there is no need to peel them fully: the thin skin gives a pleasant nutty flavour), then slice them into thin 2–3 mm rounds. Slice the garlic thinly and chop the walnuts coarsely.
 2. Toast the chopped walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, then tip them into a small bowl and set aside.
-3. Bring a large pot of generously salted water to the boil. When it is boiling hard, add the tagliatelle and cook until al dente, 1 minute less than the packet says. Before draining, set aside about 150 ml of the starchy cooking water.
-4. In a large frying pan, heat most of the olive oil. Add the sliced Jerusalem artichokes and fry over medium-high heat for 6–8 minutes, until tender with a golden, caramelised crust. Season with salt and pepper to taste.
+3. Bring a large pot of water to the boil. When it is boiling hard, add the tagliatelle and cook until al dente, 1 minute less than the packet says. Before draining, set aside about 150 ml of the starchy cooking water.
+4. In a large frying pan, heat most of the olive oil. Add the sliced Jerusalem artichokes and fry over medium-high heat for 6–8 minutes, until tender with a golden, caramelised crust. Season with pepper to taste.
 5. Lower the heat slightly, add the sliced garlic, the thyme leaves stripped from the sprigs and the remaining olive oil. Fry for 1–2 more minutes until the garlic is fragrant, taking care that it does not burn.
 6. Lift the cooked tagliatelle straight into the pan. Add a little of the reserved cooking water (about 80–100 ml), squeeze over a few drops of fresh lemon juice and finely grate over a little lemon zest. Toss and stir constantly for 1 minute, until the pasta is coated in a silky, glossy sauce.
 7. Take off the heat, sprinkle in half of the grated Parmesan and toss once more. Serve at once on warm plates, topped with the toasted walnuts and the remaining Parmesan.

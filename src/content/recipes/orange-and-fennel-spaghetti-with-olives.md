@@ -80,16 +80,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 69.7
     fiber_g: 10.8
     sugar_g: 6.9
-    sodium_mg: 876
+    sodium_mg: 304
     availableCarb_g: 58.9
   glycemic:
     gi: 47
@@ -131,8 +121,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.3
+    nrf: 31.2
     nr: 38.6
-    lim: 12.3
+    lim: 7.4
     penalties:
       satFat: 4
       freeSugar: 0.7
-      sodium: 7.6
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -233,8 +223,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put a large pot of well-salted water on to boil. Halve the fennel bulbs, remove the hard core and slice them into thin strips, setting the fine green fronds aside for garnish. Finely grate the orange zest and squeeze the juice.
-2. Heat 3 tbsp olive oil in a deep frying pan over medium heat. Add the fennel with a pinch of salt and black pepper and fry for 7–8 minutes until golden and caramelised.
+1. Put a large pot of water on to boil. Halve the fennel bulbs, remove the hard core and slice them into thin strips, setting the fine green fronds aside for garnish. Finely grate the orange zest and squeeze the juice.
+2. Heat 3 tbsp olive oil in a deep frying pan over medium heat. Add the fennel with a pinch of black pepper and fry for 7–8 minutes until golden and caramelised.
 3. Meanwhile cook the spaghetti 1 minute less than the packet says, so it stays al dente.
 4. Add the thinly sliced garlic and the chilli flakes to the fennel and fry for 1 minute until fragrant, then pour in the orange juice. Simmer for 2 minutes until it reduces slightly and glazes the vegetables.
 5. Stir in the drained, roughly chopped black olives and the orange zest. Drain the pasta, keeping a little cooking water. Toss the spaghetti straight into the fennel sauce with 1–2 tbsp of the cooking water and the remaining 1 tbsp olive oil to make a silky emulsion.

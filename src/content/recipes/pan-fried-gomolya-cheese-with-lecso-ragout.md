@@ -86,16 +86,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Spices and fat
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 50.7
     fiber_g: 9.7
     sugar_g: 11.9
-    sodium_mg: 946
+    sodium_mg: 870
     availableCarb_g: 41
   glycemic:
     gi: 51
@@ -150,13 +140,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
+    nrf: 41.7
     nr: 65.4
-    lim: 24.2
+    lim: 23.7
     penalties:
       satFat: 17.1
       freeSugar: 0.9
-      sodium: 6.2
+      sodium: 5.7
     coverage: 0.83
     energySources:
       - name: "gomolya cheese"
@@ -240,7 +230,7 @@ createdAt: "2026-12-22"
 1. Peel the onion and cut it into fine dice. Crush or finely chop the garlic cloves. Wash and deseed the wax peppers and cut them into rings or strips. Dice the tomatoes into smaller pieces.
 2. Cut the gomolya cheese into slices 1.5–2 cm thick, then gently blot off the excess moisture with kitchen paper so they get a nice crisp crust when fried.
 3. Heat half of the olive oil in a frying pan over medium heat. Add the chopped onion and sweat for 3–4 minutes until translucent. Stir in the garlic and pepper strips and fry for another 4–5 minutes, until the peppers soften slightly.
-4. Take the pan off the heat, sprinkle with the sweet paprika, stir, then add the diced tomatoes. Season with a pinch of salt and freshly ground black pepper. Return to the heat and simmer, covered, over low heat for 8–10 minutes, until you have a thick, juicy lecsó ragout.
+4. Take the pan off the heat, sprinkle with the sweet paprika, stir, then add the diced tomatoes. Season with a pinch of freshly ground black pepper. Return to the heat and simmer, covered, over low heat for 8–10 minutes, until you have a thick, juicy lecsó ragout.
 5. In another frying pan (or griddle pan) heat the remaining olive oil until hot. Add the gomolya slices and fry over high heat for 2–3 minutes per side, until a golden, crisp crust forms outside and the inside is pleasantly melted.
 6. Toast the sourdough slices in a dry frying pan or toaster.
 7. Divide the warm lecsó ragout between plates, lay the freshly fried gomolya slices on top, sprinkle with finely chopped fresh parsley and serve immediately with the crisp sourdough toast.

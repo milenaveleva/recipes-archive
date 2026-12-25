@@ -90,15 +90,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 3 tbsp cacao powder
     quantity: 3
     unit: tbsp
@@ -127,7 +118,7 @@ nutrition:
     carbs_g: 9.9
     fiber_g: 2.4
     sugar_g: 6
-    sodium_mg: 11
+    sodium_mg: 2
     availableCarb_g: 7.4
   glycemic:
     gi: 49
@@ -150,13 +141,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
+    nrf: 38.5
     nr: 49.9
-    lim: 11.6
+    lim: 11.4
     penalties:
       satFat: 4.5
       freeSugar: 6.8
-      sodium: 0.3
+      sodium: 0
     coverage: 1
     energySources:
       - name: "almond butter"
@@ -226,6 +217,6 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Heat the oven to 175 °C and toast the sunflower and pumpkin seeds on a tray for 8–10 minutes until fragrant. Line a 20 cm square tin with baking paper.
-2. Warm the almond butter, honey and olive oil in a saucepan over low heat, stirring until smooth. Take off the heat and stir in the vanilla, salt, cacao and cinnamon.
+2. Warm the almond butter, honey and olive oil in a saucepan over low heat, stirring until smooth. Take off the heat and stir in the vanilla, cacao and cinnamon.
 3. Mix the puffed rice, toasted seeds, chia and hemp seeds in a large bowl, pour over the chocolate mixture and stir until everything is coated.
 4. Press firmly into the tin and chill for at least 1 hour until set, then cut into 16 bars. Keep in the fridge.

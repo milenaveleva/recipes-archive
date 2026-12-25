@@ -92,16 +92,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper
     group: Dressing and seasoning
     quantity: 0.5
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 68.6
     fiber_g: 11.4
     sugar_g: 5
-    sodium_mg: 773
+    sodium_mg: 201
     availableCarb_g: 57.2
   glycemic:
     gi: 47
@@ -144,8 +134,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -155,15 +145,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 4
-    band: low
-    nrf: 28.5
+    score: 5
+    band: moderate
+    nrf: 33
     nr: 41.2
-    lim: 12.8
+    lim: 8.2
     penalties:
       satFat: 6.5
       freeSugar: 0.1
-      sodium: 6.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -239,10 +229,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring plenty of lightly salted water to the boil in a large pot. Add the orzo and cook until al dente, as the packet says (about 9–10 minutes). Drain, rinse under cold water and drain well.
+1. Bring plenty of water to the boil in a large pot. Add the orzo and cook until al dente, as the packet says (about 9–10 minutes). Drain, rinse under cold water and drain well.
 2. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes until golden, taking care that they do not burn. Set aside to cool.
 3. Wash the cherry tomatoes and halve them. Drain the marinated artichokes and cut them into smaller wedges. Drain the mini mozzarella balls (or cut the mozzarella into bite-sized pieces).
-4. Make the dressing: in a small bowl, whisk the finely grated zest and juice of the lemon with the extra virgin olive oil, salt and freshly ground black pepper.
+4. Make the dressing: in a small bowl, whisk the finely grated zest and juice of the lemon with the extra virgin olive oil and freshly ground black pepper.
 5. In a large salad bowl, toss the cooled orzo with the cherry tomatoes, artichokes and mozzarella. Pour over the lemon dressing and mix well so the flavours coat every grain.
 6. Sprinkle with the finely chopped fresh basil and the toasted pine nuts. Serve straight away, lukewarm or chilled, as a filling main course.
 7. The salad can be made ahead and keeps for 2 days in the fridge. If it has stood, refresh it with a little extra olive oil and lemon juice before serving.

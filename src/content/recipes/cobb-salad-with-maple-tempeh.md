@@ -128,16 +128,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Dressing
     item: black pepper
@@ -226,7 +216,7 @@ nutrition:
     carbs_g: 33.6
     fiber_g: 10.4
     sugar_g: 13.1
-    sodium_mg: 1272
+    sodium_mg: 699
     availableCarb_g: 23.2
   glycemic:
     gi: 40
@@ -237,27 +227,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 19
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 0.86
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 4
-    band: low
-    nrf: 27.9
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 53.7
-    lim: 25.8
+    lim: 20.7
     penalties:
       satFat: 12.7
       freeSugar: 1.8
-      sodium: 11.3
-    coverage: 0.87
+      sodium: 6.2
+    coverage: 0.86
     energySources:
       - name: "extra virgin olive oil"
         pct: 24
@@ -269,8 +259,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 133
-    manganese: 60
     copper: 59
+    manganese: 59
     vitA: 57
     folate: 49
     vitE: 36
@@ -338,6 +328,6 @@ createdAt: "2026-12-22"
 
 1. Whisk the tamari, honey, cider vinegar, cumin and smoked paprika in a lidded container. Lay the tempeh slices in it, close the lid and turn it over a few times so every slice is coated. Leave it for up to an hour at room temperature, or up to a day in the fridge.
 2. Heat the avocado oil in a non-stick frying pan over a medium heat. Lift the tempeh out of the marinade and fry it for 2–4 minutes on each side, until browned.
-3. Put the red wine vinegar, olive oil, mustard, oregano, salt and pepper in a jar, close it and shake well.
+3. Put the red wine vinegar, olive oil, mustard, oregano and pepper in a jar, close it and shake well.
 4. Toss the romaine with half of the dressing and spread it over a large platter.
 5. Arrange the cucumber, corn, tomatoes, feta, avocado and tempeh in rows over the lettuce, scatter the chives on top and spoon over the rest of the dressing.

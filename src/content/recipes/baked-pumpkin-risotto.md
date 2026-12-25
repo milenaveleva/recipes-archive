@@ -87,16 +87,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp sea salt (optional)
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 20 g pumpkin seeds, to serve
     quantity: 20
     unit: g
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 73.9
     fiber_g: 3.3
     sugar_g: 4.9
-    sodium_mg: 1288
+    sodium_mg: 715
     availableCarb_g: 70.6
   glycemic:
     gi: 66
@@ -128,25 +118,25 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.7
-    nr: 40.8
-    lim: 17.1
+    nrf: 30.5
+    nr: 40.7
+    lim: 10.3
     penalties:
       satFat: 1.4
       freeSugar: 0.3
-      sodium: 15.4
+      sodium: 8.5
     coverage: 0.63
     energySources:
       - name: "short-grain brown rice"
@@ -224,6 +214,6 @@ updatedAt: "2026-12-22"
 1. Heat the oven to 180°C (350°F).
 2. Set an ovenproof pot or Dutch oven over medium heat and cook the onion and garlic for about 5 minutes until soft and fragrant, adding a spoonful of water if they stick.
 3. Add the pumpkin and cook for about 5 minutes, stirring now and then, until it starts to colour.
-4. Stir in the sage, rosemary and rice, then add the broth, lemon juice and salt.
+4. Stir in the sage, rosemary and rice, then add the broth and lemon juice.
 5. Cover and bake for 40–50 minutes, stirring once or twice, until the rice is tender and the liquid absorbed; add a little more broth or water if it dries out too soon.
 6. Stir well so the pumpkin breaks down into the rice, adjust the seasoning, and serve in bowls topped with pumpkin seeds.

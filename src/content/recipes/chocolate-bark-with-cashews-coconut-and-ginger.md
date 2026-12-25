@@ -1,6 +1,6 @@
 ---
 title: Chocolate Bark with Cashews, Coconut and Ginger
-description: Dark chocolate spread thin and scattered with toasted cashews, coconut flakes and sesame seeds, chopped crystallised ginger and a little salt, then broken into shards.
+description: Dark chocolate spread thin and scattered with toasted cashews, coconut flakes and sesame seeds and chopped crystallised ginger, then broken into shards.
 image: ./images/chocolate-bark-with-cashews-coconut-and-ginger.jpg
 imageUrl: https://art.whisk.com/image/upload/fl_progressive,h_600,w_800,c_fill/v1763960202/recipe/3df826be8fec9b96afb58fc54ad96153.jpg
 imageAlt: Chocolate Bark with Cashews, Coconut and Ginger
@@ -58,15 +58,6 @@ ingredients:
     fdcId: 9000143
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 154
@@ -77,7 +68,7 @@ nutrition:
     carbs_g: 10.3
     fiber_g: 2.2
     sugar_g: 4.9
-    sodium_mg: 9
+    sodium_mg: 5
     availableCarb_g: 8.1
   glycemic:
     gi: 42
@@ -100,13 +91,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.6
+    nrf: 7.7
     nr: 30
-    lim: 22.4
+    lim: 22.3
     penalties:
       satFat: 16.9
       freeSugar: 5.3
-      sodium: 0.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
@@ -166,5 +157,5 @@ createdAt: "2026-11-29"
 1. Heat the oven to 175 °C. Spread the cashews on one tray and the coconut flakes and sesame seeds on another, and toast for 8–12 minutes, taking the coconut out as soon as it turns golden. Leave to cool.
 2. Melt the chocolate in a heatproof bowl over barely simmering water, stirring until smooth.
 3. Line a large tray with baking paper and spread the chocolate over it in a thin layer.
-4. Scatter over the cashews, coconut, sesame seeds and ginger, press them in lightly and sprinkle with salt.
+4. Scatter over the cashews, coconut, sesame seeds and ginger, press them in lightly.
 5. Chill for about 30 minutes until firm, then break into pieces. Keep in an airtight container in the fridge.

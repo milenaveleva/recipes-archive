@@ -34,17 +34,6 @@ ingredients:
     fdcId: 87006184
     matchConfidence: medium
     cooking: fried
-  - raw: ¼ tsp sea salt (optional)
-    group: Potato-cassava tortillas
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 15 ml fresh lime juice
     group: Chipotle cauliflower
     quantity: 15
@@ -93,17 +82,6 @@ ingredients:
     grams: 6.5
     milliliters: 9.85784
     fdcId: 171325
-    matchConfidence: medium
-    cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Chipotle cauliflower
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 430 g cauliflower florets
@@ -166,17 +144,6 @@ ingredients:
     fdcId: 168576
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    group: Mango salsa
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 70 g red cabbage, shredded
     group: To serve
     quantity: 70
@@ -216,7 +183,7 @@ nutrition:
     carbs_g: 68.8
     fiber_g: 7.8
     sugar_g: 21.7
-    sodium_mg: 738
+    sodium_mg: 22
     availableCarb_g: 59.4
   glycemic:
     gi: 64
@@ -227,26 +194,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 48
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 59.1
-    nr: 77.1
-    lim: 18
+    nrf: 70
+    nr: 77
+    lim: 7
     penalties:
       satFat: 0.4
       freeSugar: 6.3
-      sodium: 11.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -326,8 +293,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the potatoes for 15–20 minutes until tender, then let them cool.
-2. Mash the potatoes until smooth and knead in the cassava flour and salt, a little at a time, to a soft dough that is neither sticky nor wet.
+2. Mash the potatoes until smooth and knead in the cassava flour, a little at a time, to a soft dough that is neither sticky nor wet.
 3. Roll the dough out 3–6 mm thick between two sheets of baking paper (knead in a drop of water if it crumbles) and cut out rounds with an upturned bowl. Cook each one in a dry non-stick pan over high heat for 3–4 minutes per side until browned.
-4. Heat the oven to 200°C (400°F) and line a large tray with baking paper. Whisk the lime juice, honey, chipotle, paprika, garlic powder and salt in a big bowl, toss in the cauliflower until coated, and roast on the tray for 25–30 minutes until tender and lightly charred.
-5. Mix the mango, red onion, cilantro, lime juice, jalapeño and salt for the salsa.
+4. Heat the oven to 200°C (400°F) and line a large tray with baking paper. Whisk the lime juice, honey, chipotle, paprika and garlic powder in a big bowl, toss in the cauliflower until coated, and roast on the tray for 25–30 minutes until tender and lightly charred.
+5. Mix the mango, red onion, cilantro, lime juice and jalapeño for the salsa.
 6. Fill each tortilla with cauliflower, cabbage, salsa and cilantro and serve with lime wedges.

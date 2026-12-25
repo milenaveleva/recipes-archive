@@ -72,16 +72,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Spread
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Spread
     quantity: 1
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 28.4
     fiber_g: 4.2
     sugar_g: 3
-    sodium_mg: 332
+    sodium_mg: 294
     availableCarb_g: 24.2
   glycemic:
     gi: 69
@@ -136,13 +126,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
+    nrf: 23.8
     nr: 33.7
-    lim: 10.4
+    lim: 9.9
     penalties:
       satFat: 4.3
       freeSugar: 1.5
-      sodium: 4.6
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
@@ -215,8 +205,8 @@ createdAt: "2026-12-22"
 
 1. Cut the stale bread into small cubes of about 1–2 cm. Heat the 2 tablespoons olive oil in a frying pan, add the bread cubes and toast over medium heat, tossing, until golden and crisp.
 2. In the last minute, grate or crush the garlic over the bread so it turns fragrant without burning. Take off the heat and let it cool for a few minutes until lukewarm.
-3. Put three quarters of the toasted bread cubes in a food processor (keep the last quarter for garnish). Add the remaining olive oil, the plant-based sour cream, the lemon juice, a pinch of salt and freshly ground black pepper.
-4. Blend until smooth and creamy. If it is too thick, add another spoonful of sour cream or a few drops of olive oil. Taste and adjust the salt and pepper.
+3. Put three quarters of the toasted bread cubes in a food processor (keep the last quarter for garnish). Add the remaining olive oil, the plant-based sour cream, the lemon juice and a pinch of freshly ground black pepper.
+4. Blend until smooth and creamy. If it is too thick, add another spoonful of sour cream or a few drops of olive oil. Taste and adjust the pepper.
 5. Spoon the garlic bread spread into a bowl and top with the reserved crunchy bread cubes and freshly chopped parsley. Serve with fresh vegetables such as radishes or peppers.
 6. Any stale bread or roll works well: sourdough, rye or whole-wheat.
 7. Covered in the fridge it keeps for 2–3 days, and the flavours meld nicely in the cold.

@@ -110,16 +110,6 @@ ingredients:
     fdcId: 172183
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.5
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 80
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 12.9
     fiber_g: 1.2
     sugar_g: 5
-    sodium_mg: 34
+    sodium_mg: 26
     availableCarb_g: 11.7
   glycemic:
     gi: 66
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.3
+    nrf: 9.7
     nr: 26
-    lim: 16.7
+    lim: 16.2
     penalties:
       satFat: 2.6
       freeSugar: 12.2
-      sodium: 1.8
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -201,7 +191,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -217,7 +206,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Time to knead! In a bowl, mix the flour, the spice mix, the cocoa, the baking powder, the baking soda and the pinch of salt.
+1. Time to knead! In a bowl, mix the flour, the spice mix, the cocoa, the baking powder and the baking soda.
 2. Mix this dry base well, then add the olive oil and the egg. Rub it together with your fingers or in a food processor until it is crumbly.
 3. Finally pour in the honey and knead into a slightly sticky, smooth dough with the texture of modelling clay.
 4. Wrap it in cling film and chill for at least 3 hours, ideally overnight.

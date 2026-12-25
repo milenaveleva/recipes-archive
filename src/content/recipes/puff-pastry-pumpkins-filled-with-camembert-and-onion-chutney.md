@@ -123,16 +123,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 1458
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 96.9
     fiber_g: 15.6
     sugar_g: 21
-    sodium_mg: 946
+    sodium_mg: 908
     availableCarb_g: 81.3
   glycemic:
     gi: 56
@@ -167,13 +157,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4
+    nrf: 4.1
     nr: 24.9
-    lim: 20.9
+    lim: 20.8
     penalties:
       satFat: 16.3
       freeSugar: 1.8
-      sodium: 2.8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -251,5 +241,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the peeled red onions into half-rings. Heat the olive oil in a frying pan and sweat the onions in it until translucent. Then add the spices (allspice, cinnamon, ginger), the rosemary, the honey and the red wine vinegar. Lower the heat and let it reduce for about an hour, until the onion is completely soft and the liquid has the consistency of honey. If needed, top up the liquid with a little red wine vinegar or water. Once the chutney is ready, remove the allspice berries and the woody rosemary stalks.
-2. Cut the corners off each sheet of puff pastry in a curve to get a roughly round shape (it does not need to be a perfect circle). Pile a portion of the onion chutney in the middle of each sheet, then place a whole camembert on top. Fold the pastry over the cheese and press the edges together firmly with your fingers to make a parcel. Then tie 4 pieces of string around each parcel so that the pastry is divided into 8 sections, like the segments of a pumpkin. Brush the tops with the egg beaten with a pinch of salt.
+2. Cut the corners off each sheet of puff pastry in a curve to get a roughly round shape (it does not need to be a perfect circle). Pile a portion of the onion chutney in the middle of each sheet, then place a whole camembert on top. Fold the pastry over the cheese and press the edges together firmly with your fingers to make a parcel. Then tie 4 pieces of string around each parcel so that the pastry is divided into 8 sections, like the segments of a pumpkin. Brush the tops with the egg beaten.
 3. Put the parcels in an oven preheated to 180 °C (top and bottom heat). Bake for about 30 minutes until golden brown. After baking, carefully cut off and remove the strings. Push a small piece of woody rosemary stalk into the top of each pumpkin in place of a stem as decoration.

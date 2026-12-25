@@ -90,16 +90,6 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Sponge
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 30 g flaked almonds
     group: To finish
     quantity: 30
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 57
     fiber_g: 5.5
     sugar_g: 31
-    sodium_mg: 207
+    sodium_mg: 181
     availableCarb_g: 51.3
   glycemic:
     gi: 64
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.9
+    nrf: 20.1
     nr: 37
-    lim: 17.1
+    lim: 16.8
     penalties:
       satFat: 2.8
       freeSugar: 12
-      sodium: 2.3
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -217,7 +207,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -234,7 +223,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C (top and bottom heat) and line a roughly 20 × 30 cm tin with baking paper.
 2. Wash the peaches well, pat them dry, halve them, remove the stones and cut the flesh into even, thin wedges.
 3. Separate the eggs. Beat the yolks with the honey and the vanilla extract until pale and foamy, then trickle in the sunflower oil and grate in the zest of the washed lemon.
-4. Whisk the egg whites with a pinch of salt into a stiff, glossy meringue.
+4. Whisk the egg whites into a stiff, glossy meringue.
 5. Sift the flour with the baking powder, then gently fold the flour mixture and the whisked whites alternately into the yolk mixture with a wooden spoon or spatula, taking care not to knock the air out.
 6. Spread the soft batter in the prepared tin, arrange the peach wedges on top and sprinkle with the flaked almonds.
 7. Bake in the preheated oven for about 30-35 minutes, until the sponge is golden and a toothpick inserted comes out clean.

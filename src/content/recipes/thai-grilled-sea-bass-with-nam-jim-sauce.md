@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: grilled
-  - raw: 1 pinch fine salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
   - raw: 160 g brown jasmine rice, dry
     group: Side
     quantity: 160
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 76.2
     fiber_g: 3.9
     sugar_g: 8.8
-    sodium_mg: 2343
+    sodium_mg: 2267
     availableCarb_g: 72.3
   glycemic:
     gi: 60
@@ -152,15 +142,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
+    nrf: 26.3
     nr: 45.1
-    lim: 19.3
+    lim: 18.8
     penalties:
       satFat: 2.2
       freeSugar: 1.9
-      sodium: 15.2
+      sodium: 14.7
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -243,9 +233,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and marinade:** Rinse the sea bass fillets thoroughly with cold water, then pat dry with kitchen paper. Score the skin side shallowly with a sharp knife in 2-3 places, then gently rub with a pinch of fine salt and 1 tablespoon of sunflower oil.
+1. **Preparation and marinade:** Rinse the sea bass fillets thoroughly with cold water, then pat dry with kitchen paper. Score the skin side shallowly with a sharp knife in 2-3 places, then gently rub with 1 tablespoon of sunflower oil.
 2. Bruise the lemongrass with the back of a heavy knife or a rolling pin so the aromatic oils are released, then chop the tender white part very finely. Also chop one clove of garlic finely and spread it, together with the lemongrass, over the fish.
-3. **The spicy nam jim sauce and the rice:** Rinse the brown jasmine rice thoroughly, then cook it covered over low heat in about 2-2.25 times its volume of lightly salted water for 30-40 minutes until tender and fluffy, then leave to rest covered in its steam for 10 minutes.
+3. **The spicy nam jim sauce and the rice:** Rinse the brown jasmine rice thoroughly, then cook it covered over low heat in about 2-2.25 times its volume of water for 30-40 minutes until tender and fluffy, then leave to rest covered in its steam for 10 minutes.
 4. For the sauce, chop the remaining two cloves of garlic and the red chilli and crush them in a mortar or food processor. Add the fish sauce, honey and freshly squeezed lime juice. Stir until the honey dissolves, giving a balanced, spicy sauce.
 5. **Cooking and serving:** Heat a grill pan to medium-high with the remaining 1 tablespoon of sunflower oil. Place the sea bass fillets skin side down in the hot pan and cook for 3-4 minutes until the skin is nice and crisp. Then carefully turn them over and cook the flesh side for another 2 minutes until done.
 6. Place the crispy fillets on plates with the steamed brown jasmine rice, drizzle with the spicy lemongrass-chilli sauce, and serve immediately garnished with fresh coriander leaves and lime wedges.

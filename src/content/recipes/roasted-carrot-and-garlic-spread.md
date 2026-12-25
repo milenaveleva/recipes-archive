@@ -102,16 +102,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 118
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 13.8
     fiber_g: 2.8
     sugar_g: 4.2
-    sodium_mg: 140
+    sodium_mg: 121
     availableCarb_g: 11
   glycemic:
     gi: 56
@@ -146,13 +136,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.7
+    nrf: 82.4
     nr: 93.8
-    lim: 12.1
+    lim: 11.4
     penalties:
       satFat: 5.8
       freeSugar: 1.1
-      sodium: 5.2
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "slices whole-grain bread"
@@ -218,8 +208,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200°C and get a small baking dish ready. You will also need a blender.
-2. Peel the carrots and the garlic and cut the carrots into smaller pieces. Put them in the baking dish, drizzle with the sunflower oil, season with salt and toss well. Roast for 20 minutes at 190-200°C. Then pour in 50 ml water and roast for another 15-20 minutes, until the carrots are completely soft.
-3. Put the roasted vegetables into the blender together with the juices left in the dish. Add the lemon juice, the olive oil and the quark, then blend until silky smooth. Taste and add a little more salt if needed.
+2. Peel the carrots and the garlic and cut the carrots into smaller pieces. Put them in the baking dish, drizzle with the sunflower oil and toss well. Roast for 20 minutes at 190-200°C. Then pour in 50 ml water and roast for another 15-20 minutes, until the carrots are completely soft.
+3. Put the roasted vegetables into the blender together with the juices left in the dish. Add the lemon juice, the olive oil and the quark, then blend until silky smooth.
 4. Serve with fresh bread and garnish the top with fresh cress. It keeps for 2-3 days in the fridge.
 5. Cut the carrots into even pieces so that they roast at the same rate.
 6. For an even creamier texture, you can use a creamy quark.

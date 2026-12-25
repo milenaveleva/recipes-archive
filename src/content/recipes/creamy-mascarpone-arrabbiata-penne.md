@@ -70,16 +70,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 68.3
     fiber_g: 9.4
     sugar_g: 7.8
-    sodium_mg: 920
+    sodium_mg: 348
     availableCarb_g: 58.8
   glycemic:
     gi: 46
@@ -132,25 +122,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 2
     band: poor
-    nrf: 16.1
+    nrf: 20
     nr: 33.5
-    lim: 17.5
+    lim: 13.5
     penalties:
       satFat: 11.1
       freeSugar: 0
-      sodium: 6.4
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -231,9 +221,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil and salt it. When it is at a rolling boil, add the penne and cook until al dente as the packet says (about 10–11 minutes). Before draining, set aside a cupful (about 100 ml) of the starchy pasta water.
+1. Bring a large pot of water to the boil. When it is at a rolling boil, add the penne and cook until al dente as the packet says (about 10–11 minutes). Before draining, set aside a cupful (about 100 ml) of the starchy pasta water.
 2. While the pasta cooks, heat the olive oil in a wide, deep frying pan over medium heat. Add the thinly sliced red chilli and the finely crushed garlic and fry for about 1 minute until fragrant, taking care the garlic does not brown too much.
-3. Pour the chopped tomatoes into the pan and season with salt and freshly ground black pepper. Simmer over medium heat for 5–6 minutes until the sauce thickens slightly and the flavours come together.
+3. Pour the chopped tomatoes into the pan and season with freshly ground black pepper. Simmer over medium heat for 5–6 minutes until the sauce thickens slightly and the flavours come together.
 4. Lower the heat and stir the mascarpone into the sauce. Keep stirring over low heat until the cheese melts completely into a velvety, creamy orange-red sauce. Add a little of the reserved pasta water if needed for a silky consistency.
 5. Toss the drained penne into the hot mascarpone arrabbiata sauce and stir well for 1 minute so every piece is coated. Serve at once in deep plates, topped with freshly grated Parmesan and fresh basil leaves.
 6. If you prefer it milder, remove the ribs and seeds of the chilli before slicing, or use only half of it.

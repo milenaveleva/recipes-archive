@@ -95,14 +95,6 @@ ingredients:
     fdcId: 92006194
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    group: Hummus
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: black pepper, to taste
     group: Hummus
     item: black pepper
@@ -184,7 +176,7 @@ nutrition:
     carbs_g: 34.9
     fiber_g: 9.4
     sugar_g: 9.9
-    sodium_mg: 172
+    sodium_mg: 77
     availableCarb_g: 24.9
   glycemic:
     gi: 30
@@ -208,13 +200,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 157.6
+    nrf: 159.7
     nr: 164
-    lim: 6.4
+    lim: 4.4
     penalties:
       satFat: 2.4
       freeSugar: 0.3
-      sodium: 3.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "black beans"
@@ -300,6 +292,6 @@ updatedAt: "2026-11-26"
 
 1. Drain the soaked beans, cover with fresh water in a pot and simmer for 45–75 minutes, until very tender.
 2. Keep 4 tbsp of the cooking water, then drain the beans and let them cool.
-3. Blend the beans, reserved cooking water, avocado, cilantro, jalapeño, lime juice, garlic, cumin and coriander until completely smooth. Season with salt and pepper.
+3. Blend the beans, reserved cooking water, avocado, cilantro, jalapeño, lime juice, garlic, cumin and coriander until completely smooth. Season with pepper.
 4. Spoon the dip into a bowl, scatter over a little cilantro and serve with the vegetables arranged around it.
 5. Short on time? Use 1½ cups canned black beans, rinsed, and a few spoonfuls of the liquid from the can.

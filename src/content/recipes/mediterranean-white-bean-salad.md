@@ -77,16 +77,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp salt
-    group: Dressing
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ¼ tsp ground black pepper
     group: Dressing
     quantity: 0.25
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 67.6
     fiber_g: 22.7
     sugar_g: 7.1
-    sodium_mg: 824
+    sodium_mg: 251
     availableCarb_g: 44.6
   glycemic:
     gi: 39
@@ -148,25 +138,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -7
+    points: -9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 59.8
+    nrf: 65
     nr: 70.1
-    lim: 10.3
+    lim: 5
     penalties:
       satFat: 2.4
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "great northern beans"
@@ -243,5 +233,5 @@ createdAt: "2026-11-29"
 
 1. Soak the great northern beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Mix the beans, sun-dried tomatoes, olives, celery and red onion in a bowl.
-3. In a separate small bowl, whisk together the lemon juice, olive oil, salt, pepper, Italian seasoning, parsley and olive brine.
+3. In a separate small bowl, whisk together the lemon juice, olive oil, pepper, Italian seasoning, parsley and olive brine.
 4. Pour the dressing over the beans and toss well. Eat straight away or chill for 30–60 minutes; it tastes even better the next day.

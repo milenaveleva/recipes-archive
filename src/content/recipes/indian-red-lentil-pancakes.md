@@ -33,16 +33,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: fried
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 180 ml water
     group: Pantry staples
     quantity: 180
@@ -64,7 +54,7 @@ nutrition:
     carbs_g: 15.8
     fiber_g: 2.7
     sugar_g: 0.3
-    sodium_mg: 192
+    sodium_mg: 2
     availableCarb_g: 13.1
   glycemic:
     gi: 32
@@ -76,24 +66,24 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -4
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 26
-    nr: 34.4
-    lim: 8.4
+    score: 5
+    band: moderate
+    nrf: 32.8
+    nr: 34.3
+    lim: 1.5
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 6.9
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "split red lentils"
@@ -147,6 +137,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cover the red lentils with water and leave them to soak for 8 hours (ideally overnight).
-2. After soaking, drain the lentils and rinse them well under cold water. Put them in a blender with 180 ml of water, the oil and the salt, and blend into a smooth batter.
+2. After soaking, drain the lentils and rinse them well under cold water. Put them in a blender with 180 ml of water and the oil, and blend into a smooth batter.
 3. Heat a medium (about 20 cm) non-stick frying pan over medium heat without any fat. Then turn the heat down to low-medium and make 4 pancakes from the batter: pour a quarter of the batter into the pan each time and cook for 2–3 minutes on each side.
 4. Serve the pancakes straight away, or keep them in the fridge and eat within 2–3 days.

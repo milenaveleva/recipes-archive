@@ -121,16 +121,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp black pepper
     group: Pantry staples
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 35.2
     fiber_g: 8.3
     sugar_g: 13.7
-    sodium_mg: 250
+    sodium_mg: 21
     availableCarb_g: 25.9
   glycemic:
     gi: 42
@@ -175,13 +165,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 52.4
-    lim: 7.8
+    nrf: 46
+    nr: 52.3
+    lim: 6.3
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 1.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -261,6 +251,6 @@ createdAt: "2026-12-22"
 
 1. Preparation: preheat the oven to 190 °C. Cut all the vegetables into thin slices.
 2. Make the marinade: in a small bowl, mix the olive oil, the chopped garlic and the chopped fresh herbs.
-3. Season: put the tomato slices in a bowl, salt them and toss them with the marinade. Repeat with the potatoes, aubergine and peppers. Drizzle the onions with the balsamic vinegar instead of salt, then toss them in the marinade.
+3. Season: put the tomato slices in a bowl and toss them with the marinade. Repeat with the potatoes, aubergine and peppers. Drizzle the onions with the balsamic vinegar, then toss them in the marinade.
 4. Layer: arrange the vegetables in layers or rows in a baking dish. Pour the remaining marinade over them. Drizzle the top with 2 tablespoons of tomato sauce or passata, and pour about ⅓ cup of water into a corner of the dish (not directly onto the vegetables).
 5. Bake: bake for 45–60 minutes, until golden and tender. Let it rest for 15 minutes before serving, then serve with feta.

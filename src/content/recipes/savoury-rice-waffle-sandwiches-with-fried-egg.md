@@ -85,16 +85,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 464
@@ -105,7 +95,7 @@ nutrition:
     carbs_g: 77
     fiber_g: 5
     sugar_g: 1.3
-    sodium_mg: 151
+    sodium_mg: 100
     availableCarb_g: 71.9
   glycemic:
     gi: 67
@@ -122,19 +112,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 26.3
+    nrf: 26.8
     nr: 30.6
-    lim: 4.3
+    lim: 3.9
     penalties:
       satFat: 2.9
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -209,5 +199,5 @@ createdAt: "2026-12-22"
 1. Rinse the brown jasmine rice, cover it generously with water and simmer for 30–35 minutes until soft. Drain and let it cool.
 2. Preheat the waffle iron.
 3. Put the cooked rice, 3 eggs and the flour in a tall container and blend smooth with a stick blender. Pour the batter into the waffle iron in batches and cook each batch for about 5 minutes, making small waffles of about 7 × 7 cm.
-4. Meanwhile, toss the lamb’s lettuce in a bowl with the salt, pepper, chilli flakes and lemon juice. Set aside, then fry the remaining egg in a small frying pan (about 3–4 minutes over low to medium heat).
+4. Meanwhile, toss the lamb’s lettuce in a bowl with the pepper, chilli flakes and lemon juice. Set aside, then fry the remaining egg in a small frying pan (about 3–4 minutes over low to medium heat).
 5. Serve the waffles with the seasoned lamb’s lettuce and the fried egg.

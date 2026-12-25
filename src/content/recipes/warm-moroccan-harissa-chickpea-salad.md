@@ -143,15 +143,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -171,7 +162,7 @@ nutrition:
     carbs_g: 85.1
     fiber_g: 16.8
     sugar_g: 32.5
-    sodium_mg: 1188
+    sodium_mg: 1112
     availableCarb_g: 68.3
   glycemic:
     gi: 42
@@ -188,20 +179,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
+    nrf: 36.8
     nr: 51
-    lim: 14.7
+    lim: 14.3
     penalties:
       satFat: 6.8
       freeSugar: 1.7
-      sodium: 6.2
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -288,11 +279,11 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the chickpeas under cold running water, drain them well in a sieve and pat dry with a kitchen towel so they can crisp up nicely.
-3. In a small bowl, whisk the tahini with the juice of half the lemon, 1 tablespoon of lukewarm water and a pinch of salt and pepper until creamy and smooth.
+3. In a small bowl, whisk the tahini with the juice of half the lemon, 1 tablespoon of lukewarm water and a pinch of pepper until creamy and smooth.
 4. Toast the almonds in a dry frying pan over medium heat for 2–3 minutes until golden, then set aside to cool. Stone and thinly slice the dates and chop the parsley.
 5. Heat the olive oil in a deep frying pan. Add the crushed garlic, harissa paste, cumin and smoked paprika and fry for half a minute until fragrant.
 6. Add the drained chickpeas and the honey. Fry over medium-high heat, shaking the pan, for 6–8 minutes until the chickpeas have a glossy, fragrant, caramelised spice glaze.
-7. Take off the heat, squeeze over the juice of the remaining lemon half, season with a pinch of salt and freshly ground pepper and toss.
+7. Take off the heat, squeeze over the juice of the remaining lemon half, season with a pinch of freshly ground pepper and toss.
 8. Pile the baby spinach into a large bowl. Tip the still-warm spiced chickpeas over it with the pan juices; the heat will just wilt the leaves.
 9. Scatter with the sliced dates, crumble over the feta and sprinkle with the toasted almonds and fresh parsley.
 10. Finally drizzle generously with the lemony tahini dressing and serve straight away, warm, as a main course.

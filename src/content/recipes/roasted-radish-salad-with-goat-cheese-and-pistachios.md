@@ -103,13 +103,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -127,7 +120,7 @@ nutrition:
     carbs_g: 15.2
     fiber_g: 5.1
     sugar_g: 8.5
-    sodium_mg: 619
+    sodium_mg: 237
     availableCarb_g: 9.9
   glycemic:
     gi: 29
@@ -139,25 +132,25 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 2
-    band: poor
-    nrf: 17.5
+    score: 3
+    band: low
+    nrf: 21.3
     nr: 36.4
-    lim: 18.8
+    lim: 15.1
     penalties:
       satFat: 11.3
       freeSugar: 1.4
-      sodium: 6.1
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "pistachios"
@@ -179,8 +172,8 @@ nutrition:
     folate: 18
     phosphorus: 18
     vitA: 17
-    potassium: 16
     riboflavin: 15
+    potassium: 15
     magnesium: 13
     selenium: 13
     iron: 12
@@ -239,8 +232,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Preheat the oven to 200 °C (400 °F) and line a baking tray with baking paper. Wash the radishes, trim off the stems and roots, and cut them in half. Season with salt and pepper, drizzle with olive oil and toss so the oil coats everything.
+1. Preheat the oven to 200 °C (400 °F) and line a baking tray with baking paper. Wash the radishes, trim off the stems and roots, and cut them in half. Season with pepper, drizzle with olive oil and toss so the oil coats everything.
 2. Spread the radishes evenly on the tray and roast in the preheated oven for about 35 minutes until tender and lightly browned.
 3. When done, warm the olive oil in a pan until it shimmers. Add the finely chopped garlic and the roasted radishes and sauté for a few minutes, stirring occasionally.
-4. Remove the radishes from the pan. Pour the remaining oil into a small bowl, add a pinch of salt and pepper, the lemon juice and the honey. Whisk into a creamy dressing.
+4. Remove the radishes from the pan. Pour the remaining oil into a small bowl, add a pinch of pepper, the lemon juice and the honey. Whisk into a creamy dressing.
 5. In a large bowl, combine the arugula, goat cheese pieces, roasted radishes, chopped mint and pistachios. Drizzle with the dressing and toss everything together.

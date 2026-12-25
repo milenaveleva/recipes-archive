@@ -87,16 +87,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 797
@@ -107,7 +97,7 @@ nutrition:
     carbs_g: 147.1
     fiber_g: 18.5
     sugar_g: 28
-    sodium_mg: 771
+    sodium_mg: 294
     availableCarb_g: 127.1
   glycemic:
     gi: 71
@@ -118,8 +108,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -128,15 +118,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31
+    score: 5
+    band: moderate
+    nrf: 33.6
     nr: 40.2
-    lim: 9.2
+    lim: 6.6
     penalties:
       satFat: 1.4
       freeSugar: 3.6
-      sodium: 4.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -196,7 +186,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -210,8 +199,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins, peel them while still hot and press them through a ricer. When lukewarm, work in the flour, 1 tbsp of the olive oil, the egg and a pinch of salt until you have a smooth dough.
+1. Boil the potatoes in their skins, peel them while still hot and press them through a ricer. When lukewarm, work in the flour, 1 tbsp of the olive oil and the egg until you have a smooth dough.
 2. Roll the dough out to about 1 cm thick and cut it into 14 squares. Wash, dry and pit the plums, and put a little of the 10 g honey in place of each stone.
-3. Bring a large pot of lightly salted water to the boil. Set a plum in the middle of each square, pinch the corners together and roll into balls with floured hands. Boil for about 15 minutes.
+3. Bring a large pot of water to the boil. Set a plum in the middle of each square, pinch the corners together and roll into balls with floured hands. Boil for about 15 minutes.
 4. While the dumplings cook, heat the remaining olive oil, add the breadcrumbs and toast until light brown, stirring constantly.
 5. Lift the dumplings out of the water, let them drain, roll them in the toasted crumbs and drizzle with the 50 g honey to serve.

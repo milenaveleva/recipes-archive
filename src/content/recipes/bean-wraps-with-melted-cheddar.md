@@ -121,16 +121,6 @@ ingredients:
     fdcId: 174524
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 60.6
     fiber_g: 14.9
     sugar_g: 8.1
-    sodium_mg: 1107
+    sodium_mg: 1068
     availableCarb_g: 45.3
   glycemic:
     gi: 42
@@ -175,13 +165,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
+    nrf: 36.7
     nr: 53.7
-    lim: 17.3
+    lim: 17
     penalties:
       satFat: 9.4
       freeSugar: 0.5
-      sodium: 7.4
+      sodium: 7.2
     coverage: 0.83
     energySources:
       - name: "whole-wheat tortillas"
@@ -264,7 +254,7 @@ createdAt: "2026-12-22"
 1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water, boil hard for 10 minutes and simmer for about 1 hour until tender. Drain and rinse them in cold water.
 2. Peel the onion and garlic. Slice the onion thinly and crush the garlic. Core the red pepper and cut it into thin strips. Dice the tomatoes (into pieces of about 1 x 1 cm).
 3. Heat the 2 tablespoons of oil in a medium frying pan over medium heat. Add the sliced onion and fry for about 1 minute.
-4. Add the pepper, season with salt and pepper to taste, then fry for another 2 minutes over medium heat.
+4. Add the pepper, season with pepper to taste, then fry for another 2 minutes over medium heat.
 5. Stir in the cooked beans and the crushed garlic. Fry for another 1-2 minutes, then take off the heat.
 6. Lay out the tortillas and pile a quarter of the bean mixture in the middle of each. Top with salad leaves and the diced tomato, then sprinkle generously with grated cheddar.
 7. Fold two opposite sides of each tortilla over the filling, then roll it up tightly from the bottom edge into a wrap. Heat a clean frying pan, dry, over medium heat. Place the wraps in it seam side down so they seal. Toast for 2-3 minutes on each side until golden and crisp and the cheese inside has melted.

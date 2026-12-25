@@ -85,15 +85,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 102.7
     fiber_g: 9.6
     sugar_g: 10.3
-    sodium_mg: 2380
+    sodium_mg: 1216
     availableCarb_g: 93.1
   glycemic:
     gi: 57
@@ -125,7 +116,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -135,15 +126,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 18.6
+    score: 3
+    band: low
+    nrf: 23.2
     nr: 36
-    lim: 17.4
+    lim: 12.8
     penalties:
       satFat: 8
       freeSugar: 0
-      sodium: 9.4
+      sodium: 4.8
     coverage: 0.91
     energySources:
       - name: "potato gnocchi"
@@ -226,9 +217,8 @@ createdAt: "2026-11-22"
 ## Method
 
 1. In a dry frying pan over medium heat, toast the roughly chopped walnuts for 2-3 minutes until fragrant and crisp, then put them in a small bowl to cool.
-2. In a larger pot, bring plenty of salted water to the boil for the gnocchi. When the water is boiling vigorously, add the gnocchi and cook until they float to the surface (about 2-3 minutes). Drain, but set aside a little (about half a ladleful) of the cooking water for the sauce.
+2. In a larger pot, bring water to the boil for the gnocchi. When the water is boiling vigorously, add the gnocchi and cook until they float to the surface (about 2-3 minutes). Drain, but set aside a little (about half a ladleful) of the cooking water for the sauce.
 3. In a deeper frying pan, heat the olive oil, add the finely crushed garlic and fry for half a minute, taking care that it does not burn. Add the thoroughly washed, drained fresh spinach and just wilt it in 1-2 minutes.
-4. Pour the plant-based cooking cream over the wilted spinach and crumble in the gorgonzola. Stir constantly over low heat until the cheese has melted completely and you have a silky, creamy sauce. Season with a pinch of ground nutmeg and freshly ground black pepper, and add fine salt if needed. If the sauce is too thick, loosen it with the reserved cooking water.
+4. Pour the plant-based cooking cream over the wilted spinach and crumble in the gorgonzola. Stir constantly over low heat until the cheese has melted completely and you have a silky, creamy sauce. Season with a pinch of ground nutmeg and freshly ground black pepper. If the sauce is too thick, loosen it with the reserved cooking water.
 5. Pour the cooked gnocchi into the gorgonzola and spinach pan and gently toss with the hot sauce so that it coats each piece richly. Serve on warm plates and sprinkle generously with the toasted, crunchy walnuts. Serve immediately.
-6. If the gorgonzola is on the saltier side, taste the sauce only after the cheese has melted, and add salt only if necessary.
-7. With Gorgonzola Dolce you get a distinctly soft, sweet-creamy sauce, while Gorgonzola Picante provides a spicier, more pronounced flavour.
+6. With Gorgonzola Dolce you get a distinctly soft, sweet-creamy sauce, while Gorgonzola Picante provides a spicier, more pronounced flavour.

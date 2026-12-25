@@ -122,16 +122,6 @@ ingredients:
     fdcId: 171330
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp sea salt
-    group: Lemon poppy seed dressing
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 1029
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 125.2
     fiber_g: 25.1
     sugar_g: 45.6
-    sodium_mg: 821
+    sodium_mg: 249
     availableCarb_g: 100.1
   glycemic:
     gi: 53
@@ -154,25 +144,25 @@ nutrition:
     measuredGiPct: 52
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
+    nrf: 43.7
     nr: 50.3
-    lim: 9
+    lim: 6.6
     penalties:
       satFat: 4
       freeSugar: 1.6
-      sodium: 3.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -258,8 +248,8 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Rinse the quinoa, simmer it in twice its volume of water for about 15 minutes, until the water is absorbed, then leave to cool slightly.
-2. Whisk the lemon juice, honey, coconut aminos, olive oil, poppy seeds and salt together in a large bowl.
+2. Whisk the lemon juice, honey, coconut aminos, olive oil and poppy seeds together in a large bowl.
 3. Shave the fennel very thinly with a mandoline or a sharp knife.
 4. Add the tangerine, fennel, shallot, avocado and pistachios to the dressing and toss well.
-5. Serve over the quinoa, with a pinch of flaky salt on top.
+5. Serve over the quinoa, on top.
 6. Walnuts or hazelnuts can replace the pistachios.

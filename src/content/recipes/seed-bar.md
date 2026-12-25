@@ -63,15 +63,6 @@ ingredients:
     fdcId: 169414
     matchConfidence: medium
     cooking: baked
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 tsp vanilla extract
     quantity: 1
     unit: tsp
@@ -101,7 +92,7 @@ nutrition:
     carbs_g: 20.6
     fiber_g: 5.3
     sugar_g: 15
-    sodium_mg: 21
+    sodium_mg: 6
     availableCarb_g: 15.3
   glycemic:
     gi: 57
@@ -124,13 +115,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.4
+    nrf: 19.7
     nr: 42.5
-    lim: 23.1
+    lim: 22.8
     penalties:
       satFat: 10.5
       freeSugar: 12.1
-      sodium: 0.4
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
@@ -201,7 +192,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Heat the oven to 150 °C and line a 20 cm square tin with baking paper.
-2. Mix the pumpkin, sunflower, sesame, chia and flax seeds with the coconut flakes and salt in a bowl.
+2. Mix the pumpkin, sunflower, sesame, chia and flax seeds with the coconut flakes in a bowl.
 3. Stir the vanilla into the warmed honey, pour over the seeds and mix until everything is evenly coated.
 4. Press the mixture firmly and evenly into the tin with the back of a wet spoon.
 5. Bake for 40–45 minutes, until golden all over. Leave to cool completely in the tin before lifting out and cutting into 10 bars.

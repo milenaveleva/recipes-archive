@@ -110,15 +110,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch freshly ground black pepper
     quantity: 1
     unit: pinch
@@ -138,7 +129,7 @@ nutrition:
     carbs_g: 24.2
     fiber_g: 5.3
     sugar_g: 7
-    sodium_mg: 665
+    sodium_mg: 627
     availableCarb_g: 18.9
   glycemic:
     gi: 34
@@ -162,13 +153,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.6
+    nrf: 23.2
     nr: 41.3
-    lim: 18.7
+    lim: 18.2
     penalties:
       satFat: 9.1
       freeSugar: 0.1
-      sodium: 9.5
+      sodium: 9
     coverage: 0.96
     energySources:
       - name: "chickpeas"
@@ -245,6 +236,6 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas overnight in plenty of cold water, then drain, cover with fresh water and simmer for 1–1½ hours until tender. Drain, rinse under cold water and leave to cool.
 2. Prepare the rest of the salad: peel the red onion and slice it thinly. Cut the cucumber and tomatoes into roughly 0.5 cm cubes.
 3. Put the chickpeas, sliced onion, cucumber and tomatoes into a large bowl. Add the whole olives, and finally crumble the feta over the top.
-4. Make the dressing: in a small jar or bowl, mix the olive oil, dried oregano, lemon juice, a teaspoon of water, the Dijon mustard, salt and pepper. If using a jar, close it and shake well.
+4. Make the dressing: in a small jar or bowl, mix the olive oil, dried oregano, lemon juice, a teaspoon of water, the Dijon mustard and pepper. If using a jar, close it and shake well.
 5. Pour the dressing over the salad, then toss everything gently. The salad can be served straight away.
 6. Garnish with a little more freshly ground black pepper to serve.

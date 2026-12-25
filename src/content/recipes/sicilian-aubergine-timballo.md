@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 2 tsp salt
-    group: Pantry and seasoning
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 85.4
     fiber_g: 16.1
     sugar_g: 14.6
-    sodium_mg: 1800
+    sodium_mg: 656
     availableCarb_g: 69.1
   glycemic:
     gi: 45
@@ -159,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.6
+    nrf: 31.8
     nr: 44.2
-    lim: 19.7
+    lim: 12.4
     penalties:
       satFat: 8.2
       freeSugar: 0.1
-      sodium: 11.4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -200,7 +190,7 @@ nutrition:
     magnesium: 38
     thiamin: 36
     vitB6: 35
-    calcium: 35
+    calcium: 34
     vitK: 33
     pantothenicAcid: 33
     vitE: 29
@@ -260,9 +250,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C and line a large baking tray with baking paper. Wash the aubergines, trim the ends and cut them lengthwise into slices about 5–7 mm thick. Lay the slices side by side on the tray, brush them with 2 tbsp olive oil and season with 1 tsp salt and freshly ground pepper. Roast for about 15–18 minutes, until soft and lightly golden, then take them out and let them cool a little.
-2. Meanwhile, bring plenty of lightly salted water to the boil in a large pan and cook the penne 2 minutes less than the packet says (al dente), as it softens further in the oven. Drain, but do not rinse.
-3. Heat 1 tbsp olive oil in a deep pan. Add the finely chopped onion and cook until translucent, 4–5 minutes. Stir in the crushed garlic and dried oregano, fry for half a minute until fragrant, then pour in the chopped tomatoes. Season with 1 tsp salt and black pepper and simmer gently over low heat for 10–12 minutes, until pleasantly thick. Finally stir in half of the finely chopped basil.
+1. Preheat the oven to 200 °C and line a large baking tray with baking paper. Wash the aubergines, trim the ends and cut them lengthwise into slices about 5–7 mm thick. Lay the slices side by side on the tray, brush them with 2 tbsp olive oil and season with freshly ground pepper. Roast for about 15–18 minutes, until soft and lightly golden, then take them out and let them cool a little.
+2. Meanwhile, bring plenty of water to the boil in a large pan and cook the penne 2 minutes less than the packet says (al dente), as it softens further in the oven. Drain, but do not rinse.
+3. Heat 1 tbsp olive oil in a deep pan. Add the finely chopped onion and cook until translucent, 4–5 minutes. Stir in the crushed garlic and dried oregano, fry for half a minute until fragrant, then pour in the chopped tomatoes. Season with black pepper and simmer gently over low heat for 10–12 minutes, until pleasantly thick. Finally stir in half of the finely chopped basil.
 4. Toss the cooked pasta with the warm tomato sauce, the diced mozzarella and half of the grated Parmesan (about 25 g). Taste and adjust the seasoning if needed.
 5. Brush a 22–24 cm springform tin or round baking dish thinly with olive oil and sprinkle it evenly with 20 g breadcrumbs so the layers do not stick. Line the tin with the roasted aubergine slices, overlapping them from the centre out towards the rim, with their ends hanging loosely over the edge.
 6. Spoon the tomato and mozzarella pasta into the lined tin and press it down lightly with a spoon so it is compact. Fold the overhanging aubergine ends over the filling, and close the top with any remaining slices. Sprinkle with the rest of the Parmesan and the remaining 10 g breadcrumbs, then drizzle with a few drops of olive oil for a crisp crust.

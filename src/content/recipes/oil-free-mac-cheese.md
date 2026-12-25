@@ -96,15 +96,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 120 ml water
     quantity: 120
     unit: ml
@@ -132,7 +123,7 @@ nutrition:
     carbs_g: 81.6
     fiber_g: 4.2
     sugar_g: 1.7
-    sodium_mg: 307
+    sodium_mg: 21
     availableCarb_g: 77.4
   glycemic:
     gi: 55
@@ -143,26 +134,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 18
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
     score: 3
     band: low
-    nrf: 20.9
+    nrf: 24.2
     nr: 24.5
-    lim: 3.7
+    lim: 0.4
     penalties:
       satFat: 0.1
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 0.2
     coverage: 0.38
     energySources:
       - name: "gluten-free elbow pasta"
@@ -225,6 +216,6 @@ updatedAt: "2026-12-22"
 
 1. Cook the pasta in a large pot of boiling water until tender, then drain.
 2. Steam the potatoes and carrot, covered, for 10–15 minutes until tender.
-3. Blend them with the garlic powder, onion powder, paprika, oregano, turmeric, lemon juice, salt and water until smooth.
+3. Blend them with the garlic powder, onion powder, paprika, oregano, turmeric, lemon juice and water until smooth.
 4. Return the pasta to the pot, pour in the sauce and warm through for 3–5 minutes, stirring. Season with pepper and serve.
 5. Vegetable broth in place of the water gives a richer sauce.

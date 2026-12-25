@@ -108,16 +108,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Spices
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 66.4
     fiber_g: 11.6
     sugar_g: 8.9
-    sodium_mg: 1034
+    sodium_mg: 461
     availableCarb_g: 54.8
   glycemic:
     gi: 34
@@ -169,25 +159,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 7
     band: high
-    nrf: 58.3
+    nrf: 64.1
     nr: 70.4
-    lim: 12.2
+    lim: 6.3
     penalties:
       satFat: 1.4
       freeSugar: 0.1
-      sodium: 10.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -267,9 +257,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash and prepare the vegetables. Finely chop the onions and crush the garlic. Peel the pumpkin (Hokkaido skin can stay on), deseed it and cut into 1.5–2 cm cubes. Slice the carrots into thin rounds and rinse the red lentils in a fine sieve under cold running water.
-2. Heat the sunflower oil in a large pan. Add the onion with a pinch of salt and soften over medium heat for 4–5 minutes until translucent. Stir in the garlic and caraway and fry for another half minute to release their aroma.
+2. Heat the sunflower oil in a large pan. Add the onion and soften over medium heat for 4–5 minutes until translucent. Stir in the garlic and caraway and fry for another half minute to release their aroma.
 3. Take the pan off the heat, stir in the sweet paprika and immediately add about 100 ml of the hot stock so the paprika does not burn and turn bitter.
-4. Return to the heat and add the carrots, pumpkin and bay leaves. Season with salt and pepper and pour in the rest of the hot stock. Cover and simmer over moderate heat for 8–10 minutes.
+4. Return to the heat and add the carrots, pumpkin and bay leaves. Season with pepper and pour in the rest of the hot stock. Cover and simmer over moderate heat for 8–10 minutes.
 5. Stir in the rinsed lentils. Add a little more water or stock if needed to keep it saucy. Cook for another 10–12 minutes until the lentils and pumpkin are creamy and soft and the ragout is thick.
 6. Turn off the heat, remove the bay leaves and ladle the ragout into deep plates. Top each portion with cool plant-based sour cream and plenty of chopped parsley. Serve with crusty whole-grain bread.
 7. Red lentils cook in 10–12 minutes and thicken the sauce naturally, so no roux or flour thickening is needed.

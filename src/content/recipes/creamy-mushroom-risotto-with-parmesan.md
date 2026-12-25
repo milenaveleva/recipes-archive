@@ -112,12 +112,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: salt to taste
-    item: salt to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 881
@@ -128,7 +122,7 @@ nutrition:
     carbs_g: 76.2
     fiber_g: 3.3
     sugar_g: 5.6
-    sodium_mg: 1920
+    sodium_mg: 1538
     availableCarb_g: 72.9
   glycemic:
     gi: 61
@@ -140,7 +134,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -152,13 +146,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
+    nrf: 13.8
     nr: 28.4
-    lim: 16.4
+    lim: 14.5
     penalties:
       satFat: 6.7
       freeSugar: 0.2
-      sodium: 9.5
+      sodium: 7.6
     coverage: 0.72
     energySources:
       - name: "short-grain brown rice"
@@ -236,10 +230,10 @@ createdAt: "2026-12-22"
 
 1. Peel and finely chop the onion; slice the mushrooms thinly.
 2. Heat the rapeseed oil in a deep frying pan over medium heat. Add the chopped onion, turn the heat down and cook for 4–5 minutes until translucent.
-3. Add the sliced mushrooms and 1 tablespoon of the olive oil. Season with salt and cook gently for another 4–5 minutes over low heat until the mushrooms soften and release their juices.
+3. Add the sliced mushrooms and 1 tablespoon of the olive oil. Cook gently for another 4–5 minutes over low heat until the mushrooms soften and release their juices.
 4. Turn up the heat, add the rice, another tablespoon of olive oil and the thyme. Toast the rice for 1–2 minutes, then pour in the 80 ml broth and the lemon juice and let it bubble away.
 5. Add about 100 ml of the stock, return the heat to medium and cook until the rice has absorbed almost all the liquid. Then add another 100–200 ml stock and repeat until all the stock is used up (about 30–35 minutes in total for brown rice; add a little hot water if the rice needs longer).
 6. Meanwhile, finely grate the Parmesan.
-7. When all the stock is absorbed and the rice is tender but still has bite, take the pan off the heat. Stir in the remaining olive oil and 80 g of the grated Parmesan. Taste and season with salt and pepper as needed.
+7. When all the stock is absorbed and the rice is tender but still has bite, take the pan off the heat. Stir in the remaining olive oil and 80 g of the grated Parmesan. Taste and season with pepper as needed.
 8. Divide the risotto between plates, sprinkle with the remaining Parmesan and serve at once.
 9. Always add the stock hot so the rice keeps cooking without cooling down.

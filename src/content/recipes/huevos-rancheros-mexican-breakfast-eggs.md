@@ -113,14 +113,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ground black pepper, to taste
     group: Pantry staples
     item: ground black pepper
@@ -139,7 +131,7 @@ nutrition:
     carbs_g: 23
     fiber_g: 5.5
     sugar_g: 6.6
-    sodium_mg: 728
+    sodium_mg: 633
     availableCarb_g: 17.5
   glycemic:
     gi: 25
@@ -156,20 +148,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
+    nrf: 38.1
     nr: 55
-    lim: 18.2
+    lim: 16.9
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 9.6
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -257,6 +249,6 @@ createdAt: "2026-12-22"
 1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel the onions and garlic and chop both finely.
 3. In a large frying pan, heat 3 tablespoons of oil over a medium heat. Add the chopped onion and garlic and sauté for 2–3 minutes. Pour in the chopped tomatoes, add the drained red beans and sprinkle with cumin and chili. Stir well, turn the heat down, cover the pan and simmer the sauce for 7–8 minutes.
-4. Season the sauce with salt and pepper. With a spoon, make 4 hollows in the sauce and crack an egg into each. Cover the pan again and cook over a medium heat for another 3–4 minutes, until the egg whites have set but the yolks are still soft.
+4. Season the sauce with pepper. With a spoon, make 4 hollows in the sauce and crack an egg into each. Cover the pan again and cook over a medium heat for another 3–4 minutes, until the egg whites have set but the yolks are still soft.
 5. Turn off the heat and divide the contents of the pan into 4 portions, one egg each. Crumble the white cheese over the top, sprinkle with fresh coriander and serve at once.
 6. Serve the huevos rancheros with warmed whole-wheat tortillas or crusty sourdough bread.

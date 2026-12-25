@@ -57,16 +57,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 171
@@ -77,7 +67,7 @@ nutrition:
     carbs_g: 14
     fiber_g: 3.2
     sugar_g: 5.7
-    sodium_mg: 542
+    sodium_mg: 65
     availableCarb_g: 9.4
   glycemic:
     gi: 25
@@ -88,25 +78,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 42
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.8
-    nr: 38.1
-    lim: 17.3
+    score: 5
+    band: moderate
+    nrf: 32.9
+    nr: 38
+    lim: 5.2
     penalties:
       satFat: 3.2
       freeSugar: 0.3
-      sodium: 13.8
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -175,4 +165,4 @@ createdAt: "2026-12-22"
 
 1. Peel the celeriac and cut it into matchsticks about 3 mm thick and 5 cm long. Bring a pan of water to the boil, drop the celeriac in for 20 seconds, then transfer it straight to iced water to stop the cooking. Once cool, drain it well.
 2. Cut the apple into strips the same size as the celeriac and roughly chop the walnuts.
-3. Put the drained celeriac, the apple and the walnuts in a bowl. Add the sour cream, lemon juice and a pinch of salt. Toss well and chill thoroughly in the fridge before serving.
+3. Put the drained celeriac, the apple and the walnuts in a bowl. Add the sour cream and lemon juice. Toss well and chill thoroughly in the fridge before serving.

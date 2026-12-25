@@ -148,26 +148,6 @@ ingredients:
     fdcId: 9000167
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the tin
     quantity: 0.5
     unit: tbsp
@@ -189,7 +169,7 @@ nutrition:
     carbs_g: 28.3
     fiber_g: 2.2
     sugar_g: 17
-    sodium_mg: 604
+    sodium_mg: 223
     availableCarb_g: 26
   glycemic:
     gi: 60
@@ -200,8 +180,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: E
-    points: 21
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -212,13 +192,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.1
+    nrf: 5.2
     nr: 22.4
-    lim: 20.4
+    lim: 17.3
     penalties:
       satFat: 10.1
       freeSugar: 5.3
-      sodium: 4.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -283,9 +263,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Line the base of a 24 cm cake tin with baking paper, grease the sides with olive oil and dust with flour. Preheat the oven to 170 °C (fan).
-2. Sift the flour, then stir in the salt and the ground walnuts.
+2. Sift the flour, then stir in the ground walnuts.
 3. Whisk the egg in a bowl by hand, then add the oil gradually, whisking constantly, until thick and emulsified. Mix in the buttermilk and the honey, then finally the dry ingredients.
 4. Mix the vinegar with the baking soda in a small glass. When it starts to fizz, fold it quickly into the batter. Pour straight into the tin, smooth the top and bake for about 30 minutes. Check with a skewer. Leave to cool completely in the tin.
 5. For the frosting, simmer the 100 g honey with the cream, stirring, until it thickens into a light golden sauce, then leave to cool completely.
-6. Beat the olive oil with the cream cheese, then add the cooled honey sauce. Beat briefly until smooth. Finally stir in the sea salt flakes.
+6. Beat the olive oil with the cream cheese, then add the cooled honey sauce. Beat briefly until smooth.
 7. Crush or grind the biscuits. Take the cooled sponge out of the tin, put the cake ring back around it, spread the frosting on top and sprinkle with the biscuit crumbs. Decorate with fresh berries and chill for at least 2 hours before serving.

@@ -122,13 +122,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -146,7 +139,7 @@ nutrition:
     carbs_g: 55.5
     fiber_g: 8.6
     sugar_g: 7
-    sodium_mg: 1005
+    sodium_mg: 719
     availableCarb_g: 46.9
   glycemic:
     gi: 44
@@ -157,26 +150,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
+    nrf: 37
     nr: 48.9
-    lim: 15.6
+    lim: 11.9
     penalties:
       satFat: 2
       freeSugar: 0.6
-      sodium: 12.9
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "red lentils (rinsed)"
@@ -255,10 +248,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Heat the olive oil in a pot and sauté the onion with a pinch of salt for 2-3 minutes.
+1. Heat the olive oil in a pot and sauté the onion for 2-3 minutes.
 2. Add the garlic, sauté briefly, then stir in the tomato paste and let it cook.
 3. Add the rinsed red lentils and the diced potatoes and stir to coat.
-4. Pour in the water or broth, add salt and cook covered over medium-low heat for about 20 minutes, until the lentils and potatoes are completely soft.
-5. After cooking, add the parsley, then blend until creamy (adjust the consistency by adding water or broth), and finally correct the seasoning with salt and pepper to taste.
+4. Pour in the water or broth and cook covered over medium-low heat for about 20 minutes, until the lentils and potatoes are completely soft.
+5. After cooking, add the parsley, then blend until creamy (adjust the consistency by adding water or broth), and finally correct the seasoning with pepper to taste.
 6. Serve with a few drops of lemon juice, a spoonful of yoghurt (optional/plant-based), fresh parsley and a few chilli flakes on top.
 7. Tip: in my video on the ZsomBisztró YouTube channel I show the recipe in more detail.

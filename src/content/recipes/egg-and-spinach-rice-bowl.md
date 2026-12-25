@@ -82,15 +82,6 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 68.6
     fiber_g: 5.5
     sugar_g: 2.9
-    sodium_mg: 803
+    sodium_mg: 651
     availableCarb_g: 63
   glycemic:
     gi: 68
@@ -134,13 +125,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
+    nrf: 34.1
     nr: 42.6
-    lim: 9.9
+    lim: 8.6
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 7
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -216,8 +207,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Cook the brown rice in about 2-2.25 times its volume of lightly salted water for 35-45 minutes, then let it rest covered for 10 minutes. Prepare the ingredients: cut the broccoli into small florets, peel the onion and slice it thinly together with the mushrooms.
-2. Heat the rapeseed oil in a medium frying pan over medium heat. Add the mushrooms and onion, salt them and cook for 3-4 minutes.
-3. Add the broccoli and baby spinach to the pan and fry for another 1-2 minutes. Push the vegetables to the edges of the pan to form a ring in the middle. Crack the egg into the centre, season with salt and pepper, then cook covered for 3-4 minutes until the white is set.
+1. Cook the brown rice in about 2-2.25 times its volume of water for 35-45 minutes, then let it rest covered for 10 minutes. Prepare the ingredients: cut the broccoli into small florets, peel the onion and slice it thinly together with the mushrooms.
+2. Heat the rapeseed oil in a medium frying pan over medium heat. Add the mushrooms and onion and cook for 3-4 minutes.
+3. Add the broccoli and baby spinach to the pan and fry for another 1-2 minutes. Push the vegetables to the edges of the pan to form a ring in the middle. Crack the egg into the centre, season with pepper, then cook covered for 3-4 minutes until the white is set.
 4. Meanwhile, put the cooked rice into a bowl. As soon as the egg is done, carefully transfer the contents of the pan on top of the rice. Drizzle with soy sauce and serve immediately.
 5. It is worth cooking the rice in advance, or you can use leftover rice and reheat it before serving.

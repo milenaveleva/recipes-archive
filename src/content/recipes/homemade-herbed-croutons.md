@@ -68,14 +68,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 0.5
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ground black pepper, to taste
     group: Pantry staples
     item: ground black pepper
@@ -94,7 +86,7 @@ nutrition:
     carbs_g: 16.8
     fiber_g: 2.4
     sugar_g: 1.7
-    sodium_mg: 277
+    sodium_mg: 230
     availableCarb_g: 14.3
   glycemic:
     gi: 69
@@ -106,7 +98,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -118,13 +110,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.7
+    nrf: 19.7
     nr: 31.8
-    lim: 13.1
+    lim: 12.1
     penalties:
       satFat: 5.9
       freeSugar: 1.4
-      sodium: 5.8
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "slices stale whole-wheat bread"
@@ -141,8 +133,8 @@ nutrition:
     vitE: 17
     thiamin: 13
     niacin: 11
-    copper: 11
     calcium: 10
+    copper: 10
   processing:
     minimallyProcessedPct: 44.7
     ultraProcessedPct: 45.8
@@ -193,7 +185,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the stale bread into small cubes of about 1-2 cm. If the bread is very hard, use a serrated knife.
-2. In a bowl mix the olive oil with the crushed garlic, the dried herbs, salt and pepper. Add the bread cubes and toss well so the seasoned oil reaches every piece.
+2. In a bowl mix the olive oil with the crushed garlic, the dried herbs and pepper. Add the bread cubes and toss well so the seasoned oil reaches every piece.
 3. Preheat the oven to 180°C. Spread the bread cubes in a single layer on a baking tray lined with baking paper. Bake for 10-15 minutes, or until golden and crisp, stirring once or twice so they brown evenly.
 4. Take them out of the oven and let them cool slightly. If you like, sprinkle with grated parmesan while still warm.
 5. Kept in an airtight container, the croutons stay crisp for days. They are excellent with cream soups such as tomato or garlic soup, and on a Caesar salad.

@@ -85,16 +85,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Cauliflower paprikás
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Cauliflower paprikás
     quantity: 1
@@ -176,7 +166,7 @@ nutrition:
     carbs_g: 80.1
     fiber_g: 16.5
     sugar_g: 9.8
-    sodium_mg: 649
+    sodium_mg: 77
     availableCarb_g: 60.8
   glycemic:
     gi: 60
@@ -188,25 +178,25 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.3
+    nrf: 67.7
     nr: 71
-    lim: 7.7
+    lim: 3.2
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 5
+      sodium: 0.6
     coverage: 0.97
     energySources:
       - name: "whole-wheat flour"
@@ -290,11 +280,11 @@ createdAt: "2026-12-22"
 
 1. Break the cauliflower into small florets, wash well and drain. Finely chop the onions and garlic, and dice the pepper and tomato.
 2. Heat the oil in a deep pan, add the chopped onion and soften until translucent. Then add the garlic, the diced pepper and tomato and fry for another 2-3 minutes.
-3. Take the pan off the heat, sprinkle in the paprika, stir, then immediately add about 50 ml water so the paprika does not burn. Return to the heat, add the cauliflower florets and season with salt and pepper to taste.
+3. Take the pan off the heat, sprinkle in the paprika, stir, then immediately add about 50 ml water so the paprika does not burn. Return to the heat, add the cauliflower florets and season with pepper to taste.
 4. Add enough water (about 300-400 ml) to half cover the cauliflower, then cover and braise over medium heat for about 15-20 minutes until tender but still crisp.
 5. For the thickening, stir the plant-based sour cream smooth with 1 tbsp of the flour and a few spoonfuls of the warm paprika sauce. Pour it over the cauliflower, fold in gently and boil for another 2-3 minutes until the sauce thickens silkily.
-6. For the nokedli, mix the remaining 300 g flour with the eggs, a pinch of salt and about 150-200 ml water into a soft batter (do not overwork it).
-7. Press the dumplings into plenty of boiling salted water. When they rise to the surface, cook for another 1-2 minutes, then drain and toss with the olive oil.
+6. For the nokedli, mix the remaining 300 g flour with the eggs and about 150-200 ml water into a soft batter (do not overwork it).
+7. Press the dumplings into plenty of boiling water. When they rise to the surface, cook for another 1-2 minutes, then drain and toss with the olive oil.
 8. Serve the hot, silky cauliflower paprikás with the fresh nokedli, sprinkled with freshly chopped parsley.
 9. Do not overcook the cauliflower, so it keeps a pleasant texture.
 10. Leftover paprikás tastes even better the next day and keeps perfectly for 2-3 days in a closed container in the fridge.

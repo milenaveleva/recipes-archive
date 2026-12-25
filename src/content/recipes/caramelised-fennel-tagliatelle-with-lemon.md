@@ -78,17 +78,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Base and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.3
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Base and seasoning
     quantity: 1
@@ -119,7 +108,7 @@ nutrition:
     carbs_g: 64.8
     fiber_g: 9.4
     sugar_g: 4.4
-    sodium_mg: 449
+    sodium_mg: 278
     availableCarb_g: 55.4
   glycemic:
     gi: 48
@@ -136,20 +125,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
+    nrf: 27.4
     nr: 35
-    lim: 9.1
+    lim: 7.6
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 4
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -230,9 +219,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put a large pot of water on to boil for the pasta and salt it well with the teaspoon of salt.
+1. Put a large pot of water on to boil for the pasta.
 2. Wash the fennel, cut off the feathery fronds (set them aside for garnish), then halve the bulb and slice it into very thin wedges or strips. Peel the garlic and slice it thinly. Finely grate the lemon zest and squeeze the juice.
-3. In a large, deep frying pan, heat most of the olive oil. Add the sliced fennel with a pinch of salt and pepper and fry over medium heat for 7–8 minutes, until the fennel collapses, softens and caramelises golden at the edges.
+3. In a large, deep frying pan, heat most of the olive oil. Add the sliced fennel with a pinch of pepper and fry over medium heat for 7–8 minutes, until the fennel collapses, softens and caramelises golden at the edges.
 4. Meanwhile, drop the tagliatelle into the boiling water and cook until al dente (1–2 minutes less than the packet says). Before draining, scoop out 150–200 ml of the starchy cooking water.
 5. Add the garlic and the pinch of chilli flakes to the golden fennel and fry for another minute, taking care the garlic doesn't burn.
 6. Pour about 100 ml of the pasta water into the pan and add the remaining olive oil, the lemon zest and lemon juice to taste. Swirl and stir vigorously until a glossy, creamy emulsion forms.

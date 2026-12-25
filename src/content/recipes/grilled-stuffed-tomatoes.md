@@ -90,16 +90,6 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: grilled
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
 nutrition:
   perServing:
     energyKcal: 128
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 6.9
     fiber_g: 1.5
     sugar_g: 4
-    sodium_mg: 181
+    sodium_mg: 162
     availableCarb_g: 5.3
   glycemic:
     gi: 23
@@ -134,13 +124,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
+    nrf: 42.1
     nr: 62.3
-    lim: 20.9
+    lim: 20.2
     penalties:
       satFat: 14.7
       freeSugar: 0
-      sodium: 6.2
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "parmesan"
@@ -210,7 +200,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the shallots, cut them into half-moons and soften them in the olive oil until golden. Add the crushed garlic and fry together for another 2 minutes, then leave to cool.
-2. Crumble the quark or grate it on the coarse side of a grater. Finely grate the parmesan and chop the chives. Mix the cheese, chives and shallot mixture into the quark. Season with salt and white pepper.
+2. Crumble the quark or grate it on the coarse side of a grater. Finely grate the parmesan and chop the chives. Mix the cheese, chives and shallot mixture into the quark. Season with white pepper.
 3. Cut the tops off the tomatoes and scoop out the insides. Trim a very thin slice off the bottoms too so they stand steadily. Fill each tomato with the quark mixture.
 4. Preheat the grill and cook the tomatoes under the closed lid at 300–400 °C (or over medium heat) for 30–35 minutes, depending on their size. At the end you can sprinkle them with a little more parmesan. Serve straight from the grill or cold.
 5. Without a grill, bake the tomatoes in the oven at 200 °C until the filling is golden brown.

@@ -58,15 +58,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -86,7 +77,7 @@ nutrition:
     carbs_g: 2.2
     fiber_g: 1.2
     sugar_g: 1
-    sodium_mg: 621
+    sodium_mg: 144
     availableCarb_g: 1
   glycemic:
     gi: 16
@@ -97,26 +88,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 4
-    band: low
-    nrf: 26.5
-    nr: 47.7
-    lim: 21.1
+    score: 5
+    band: moderate
+    nrf: 37.5
+    nr: 47.6
+    lim: 10.1
     penalties:
       satFat: 6.7
       freeSugar: 0.1
-      sodium: 14.3
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -178,7 +169,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Clean the vegetables and cut them into bite-sized pieces.
-2. Season with salt, pepper and lemon juice, then roast the root vegetables on a baking tray at 180 °C for 10-15 minutes.
-3. If you are also using green vegetables, blanch them in salted water and refresh in ice water.
+2. Season with pepper and lemon juice, then roast the root vegetables on a baking tray at 180 °C for 10-15 minutes.
+3. If you are also using green vegetables, blanch them in water and refresh in ice water.
 4. Mix the vegetables with the herbs and olive oil and adjust the seasoning if needed.
 5. Serve your modern-style stew with tofu or vegan cheese.

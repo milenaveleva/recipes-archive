@@ -92,16 +92,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Flatbread and topping
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp honey
     group: Flatbread and topping
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 76.9
     fiber_g: 12.1
     sugar_g: 3.4
-    sodium_mg: 841
+    sodium_mg: 269
     availableCarb_g: 64.8
   glycemic:
     gi: 68
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 9
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.6
+    nrf: 28.6
     nr: 38.9
-    lim: 14.3
+    lim: 10.3
     penalties:
       satFat: 8
       freeSugar: 0.5
-      sodium: 5.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -164,7 +154,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 164
+    manganese: 163
     copper: 57
     selenium: 51
     thiamin: 48
@@ -211,7 +201,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -229,7 +218,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, mix the lukewarm water with the honey and dry yeast, then leave for 5 minutes until it starts to foam gently.
-2. Sift the whole-wheat flour and salt into a larger bowl. Make a well in the centre, pour in the yeasted water and the olive oil, then knead into a soft, elastic dough.
+2. Sift the whole-wheat flour into a larger bowl. Make a well in the centre, pour in the yeasted water and the olive oil, then knead into a soft, elastic dough.
 3. Shape the dough into a ball, cover with a clean tea towel and leave to rise in a warm place for about 45–50 minutes, until doubled in size.
 4. Preheat the oven to 220 °C and line a large baking tray with baking paper.
 5. Turn the risen dough out onto a lightly floured surface and press it out with your fingertips into a rustic flatbread about 1.5 cm thick.

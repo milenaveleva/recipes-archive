@@ -60,16 +60,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 2 pinches salt (for the fritters and the dip)
-    quantity: 2
-    unit: pinches
-    item: salt
-    note: for the fritters and the dip
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 31.2
     fiber_g: 5.9
     sugar_g: 7.1
-    sodium_mg: 321
+    sodium_mg: 168
     availableCarb_g: 25.3
   glycemic:
     gi: 50
@@ -129,8 +119,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -142,13 +132,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
+    nrf: 45.1
     nr: 55.3
-    lim: 11.6
+    lim: 10.1
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 3.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -232,7 +222,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the carrots and grate them finely. Put them in a bowl and add the finely chopped spring onion, one crushed garlic clove, the thyme leaves, the eggs and the flour. Season with salt and pepper and mix well into a cohesive, slightly sticky batter.
+1. Peel the carrots and grate them finely. Put them in a bowl and add the finely chopped spring onion, one crushed garlic clove, the thyme leaves, the eggs and the flour. Season with pepper and mix well into a cohesive, slightly sticky batter.
 2. Heat the oil in a frying pan. When it is hot, spoon in mounds of the batter and flatten them into small fritters. Fry on both sides until golden and crisp. Lift them onto paper towels to drain.
-3. Finally make the dip: mix the quark with the other crushed garlic clove and the finely chopped parsley. Season with salt and stir well. Serve the warm carrot fritters with the cool garlic quark dip.
+3. Finally make the dip: mix the quark with the other crushed garlic clove and the finely chopped parsley. Stir well. Serve the warm carrot fritters with the cool garlic quark dip.
 4. The quark dip gets even creamier with a spoonful of plain yogurt stirred in.

@@ -229,10 +229,10 @@ createdAt: "2026-12-22"
 
 1. Drain the tofu on kitchen paper, then cut it into even 2 cm cubes. Peel the garlic and ginger and chop them very finely. Slice the chilli thinly. Slice the spring onions, keeping the white parts for frying and the greens for serving.
 2. In a small bowl, mix the cornstarch with 100 ml cold water, the soy sauce and the sesame oil. This will thicken the sauce in the wok.
-3. Rinse the rice in cold water, then cook it in twice its volume of lightly salted water until tender and fluffy (about 25–30 minutes for brown rice).
+3. Rinse the rice in cold water, then cook it in twice its volume of water until tender and fluffy (about 25–30 minutes for brown rice).
 4. Heat the sunflower oil in a wok or deep frying pan over medium-high heat. Add the garlic, ginger, chilli and the white parts of the spring onion and fry, stirring constantly, for about 1 minute until intensely fragrant.
 5. Carefully slide the tofu cubes into the wok, add 100 ml hot water, bring to the boil and simmer for 3–4 minutes so the tofu absorbs the spicy flavours.
 6. Stir the cornstarch and soy mixture again and drizzle it slowly into the wok, stirring gently in circles so the tofu does not break. Boil for 1–2 more minutes, until the sauce thickens into a glossy, silky coating on the tofu.
 7. Turn off the heat, scatter with the reserved spring onion greens and serve hot with the steamed rice.
-8. For a softer texture, blanch the tofu cubes in hot salted water for 2 minutes before adding them to the wok: they become even silkier but keep their shape.
+8. For a softer texture, blanch the tofu cubes in hot water for 2 minutes before adding them to the wok: they become even silkier but keep their shape.
 9. Adjust the heat easily: less chilli makes a mild dish, extra chilli flakes give an authentically fiery Sichuan flavour.

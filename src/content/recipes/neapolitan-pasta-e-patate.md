@@ -115,16 +115,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 2 tsp fine salt
-    group: Seasoning and fat
-    quantity: 2
-    unit: tsp
-    item: fine salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Seasoning and fat
     quantity: 1
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 88.4
     fiber_g: 11.8
     sugar_g: 6.8
-    sodium_mg: 1543
+    sodium_mg: 399
     availableCarb_g: 76.5
   glycemic:
     gi: 56
@@ -167,26 +157,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
-    band: low
-    nrf: 25.1
-    nr: 43.1
-    lim: 18
+    score: 5
+    band: moderate
+    nrf: 33.1
+    nr: 43
+    lim: 9.9
     penalties:
       satFat: 7
       freeSugar: 0.1
-      sodium: 10.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -270,7 +260,7 @@ createdAt: "2026-12-22"
 
 1. Peel the carrot, celery and onion and cut them into very small, fine dice (a classic Italian soffritto). Crush the garlic. Peel the potatoes and cut them into even cubes of about 1.5 cm.
 2. Heat the olive oil in a heavy pot or cast-iron casserole over medium heat. Add the diced onion, carrot and celery and the garlic, and cook for 5–6 minutes until soft and fragrant, taking care that they do not burn.
-3. Stir in the tomato paste and the rosemary sprig and fry for 1 minute to deepen the tomato flavour. Add the cubed potatoes, season with salt and pepper and stir well so the spiced oil coats them.
+3. Stir in the tomato paste and the rosemary sprig and fry for 1 minute to deepen the tomato flavour. Add the cubed potatoes, season with pepper and stir well so the spiced oil coats them.
 4. Pour in about 700–800 ml hot water, just enough to cover the potatoes well. Cover and cook over medium heat for 15–18 minutes until the potatoes are completely soft.
 5. When the potatoes are tender, remove the rosemary sprig. With a wooden spoon or potato masher, crush roughly a third of the potato cubes against the side of the pot: the released starch gives the dish its famous thick, creamy texture.
 6. Tip the dry penne straight into the bubbling potato base (the Neapolitan risottata method). Cook over low-medium heat, stirring constantly, for the time on the pasta packet (about 9–11 minutes). If the pasta absorbs the liquid before it is cooked, add 1–2 more ladles of hot water a little at a time. The result should be a rich, thick, creamy ragù.

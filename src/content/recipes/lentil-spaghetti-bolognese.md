@@ -188,17 +188,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp sea salt (optional)
-    group: Sauce
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 5 g basil, finely chopped, to serve, fresh, optional
     group: To serve
     quantity: 5
@@ -226,7 +215,7 @@ nutrition:
     carbs_g: 113.8
     fiber_g: 12.9
     sugar_g: 14.4
-    sodium_mg: 939
+    sodium_mg: 367
     availableCarb_g: 100.4
   glycemic:
     gi: 41
@@ -238,7 +227,7 @@ nutrition:
     measuredGiPct: 18
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -250,13 +239,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51
+    nrf: 55.6
     nr: 58.8
-    lim: 7.7
+    lim: 3.2
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 7.5
+      sodium: 2.9
     coverage: 0.71
     energySources:
       - name: "brown rice spaghetti"
@@ -344,7 +333,7 @@ updatedAt: "2026-12-22"
 1. Rinse the lentils and simmer them in plenty of unsalted water for 20–25 minutes until just tender. Drain.
 2. Warm a saucepan over medium heat, add the water with the onion, bell pepper, celery and mushrooms and cook for 6–8 minutes until soft. Top up with a little more water if the pan dries out before the onion is tender.
 3. Stir in the garlic, coriander, onion powder, thyme, oregano, Italian herbs, chili flakes and garlic powder and cook for 3 minutes, stirring now and then.
-4. Add the crushed tomatoes, lentils, parsley and salt. Bring to a gentle bubble, lower the heat and cook uncovered for 25–30 minutes, stirring from time to time, until thick and rich.
+4. Add the crushed tomatoes, lentils and parsley. Bring to a gentle bubble, lower the heat and cook uncovered for 25–30 minutes, stirring from time to time, until thick and rich.
 5. While the sauce cooks, boil the spaghetti until al dente as the packet directs, then drain.
 6. Toss the spaghetti through the sauce until coated and serve hot with fresh herbs and lemon wedges for squeezing.
 7. The sauce tastes even better the next day, so it is a good one to make in a large batch.

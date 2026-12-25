@@ -126,16 +126,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 107.1
     fiber_g: 12.5
     sugar_g: 15.5
-    sodium_mg: 775
+    sodium_mg: 202
     availableCarb_g: 94.2
   glycemic:
     gi: 55
@@ -178,25 +168,25 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 52.4
+    nrf: 56.6
     nr: 59.5
-    lim: 7.1
+    lim: 2.9
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 5.7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -281,10 +271,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the chickpeas well in a sieve and drain. Cut the red and yellow peppers and one of the onions into large, bite-sized pieces. Finely chop the other onion, the garlic and the peeled ginger.
-3. Bring the rice to the boil in twice its volume of lightly salted water, then cook covered over low heat until tender (brown basmati needs about 25–30 minutes). Leave covered to steam until serving.
+3. Bring the rice to the boil in twice its volume of water, then cook covered over low heat until tender (brown basmati needs about 25–30 minutes). Leave covered to steam until serving.
 4. Heat half of the olive oil in a deep frying pan or wok. Add the large pieces of pepper and onion and fry over high heat for 3–4 minutes until lightly charred but still crunchy. Lift them out into a bowl.
 5. Add the rest of the olive oil to the pan with the finely chopped onion, garlic and ginger, and cook over medium heat for 3 minutes. Sprinkle in the garam masala, ground cumin, ground coriander and turmeric and fry for 30 seconds until fragrant.
-6. Pour in the chopped tomatoes and add the salt. Stir and simmer for 5 minutes until the tomato sauce thickens slightly into a creamy base.
+6. Pour in the chopped tomatoes. Stir and simmer for 5 minutes until the tomato sauce thickens slightly into a creamy base.
 7. Add the drained chickpeas and the fried, crunchy peppers and onion to the sauce. Toss over low heat for 4–5 minutes so the flavours come together while the peppers stay crisp.
 8. Serve the hot, fragrant chickpea curry with the freshly steamed rice, generously sprinkled with roughly chopped fresh coriander.
 9. If you like it spicy, add a pinch of chilli flakes or a thinly sliced fresh green chilli when frying the spices.

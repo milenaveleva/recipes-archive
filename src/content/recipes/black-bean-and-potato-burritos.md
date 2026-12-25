@@ -33,13 +33,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 105 g black beans, dry, soaked and cooked
     quantity: 105
     unit: g
@@ -187,7 +180,7 @@ nutrition:
     carbs_g: 97.4
     fiber_g: 18
     sugar_g: 5.9
-    sodium_mg: 729
+    sodium_mg: 539
     availableCarb_g: 79.4
   glycemic:
     gi: 57
@@ -199,7 +192,7 @@ nutrition:
     measuredGiPct: 29
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -211,13 +204,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
+    nrf: 42.6
     nr: 49.5
-    lim: 8.5
+    lim: 6.9
     penalties:
       satFat: 1.9
       freeSugar: 0.5
-      sodium: 6.1
+      sodium: 4.5
     coverage: 0.79
     energySources:
       - name: "black beans"
@@ -296,8 +289,8 @@ updatedAt: "2026-12-22"
 
 1. Soak the black beans overnight, then drain, cover with fresh water and simmer for about 1 hour until tender. Drain.
 2. Steam the potatoes over 5 cm of boiling water, covered, until soft, then let them cool a little.
-3. Mash the potatoes with the cilantro and a pinch of salt, leaving a few chunks.
-4. Put the beans, water, smoked paprika, coriander, cayenne, garlic powder, oregano, onion powder, cumin, paprika and a pinch of salt in a frying pan and cook for 5–7 minutes, stirring, until the liquid has cooked off.
+3. Mash the potatoes with the cilantro, leaving a few chunks.
+4. Put the beans, water, smoked paprika, coriander, cayenne, garlic powder, oregano, onion powder, cumin and paprika in a frying pan and cook for 5–7 minutes, stirring, until the liquid has cooked off.
 5. Lay a tortilla flat and spoon some potato down the middle, then add beans, red onion, lettuce and salsa. Fold in the sides and roll it up tightly. Repeat with the remaining tortillas.
 6. Cut each burrito in half and serve with guacamole.
 7. Cooked brown rice can stand in for the mashed potato.

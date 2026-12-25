@@ -78,16 +78,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 71.9
     fiber_g: 11.1
     sugar_g: 7.7
-    sodium_mg: 785
+    sodium_mg: 213
     availableCarb_g: 60.8
   glycemic:
     gi: 45
@@ -119,8 +109,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -132,13 +122,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
+    nrf: 37.8
     nr: 43.9
-    lim: 10.1
+    lim: 6
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 5.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -222,9 +212,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Slice or shred the red cabbage thinly. Crush the garlic. Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then chop roughly and set aside for serving.
-2. Heat 2 tablespoons of olive oil in a deep pan, add the garlic and the shredded cabbage, season with salt and pepper and cook over medium heat for 8–10 minutes, until the cabbage is soft.
+2. Heat 2 tablespoons of olive oil in a deep pan, add the garlic and the shredded cabbage, season with pepper and cook over medium heat for 8–10 minutes, until the cabbage is soft.
 3. Transfer the cabbage to a food processor or blender. Squeeze in the lemon juice (the acid turns the sauce a brilliant magenta), add 1–2 ladles of hot pasta water and 2 more tablespoons of olive oil, and blend into a completely smooth, creamy sauce.
-4. Bring a large pot of salted water to the boil and cook the spaghetti al dente according to the packet. Before draining, scoop out a mug of the pasta water.
+4. Bring a large pot of water to the boil and cook the spaghetti al dente according to the packet. Before draining, scoop out a mug of the pasta water.
 5. Tip the hot spaghetti straight into the pan with the red cabbage sauce. Toss over low heat, add half of the finely grated Parmesan and, if needed, a few tablespoons of pasta water to make it silky.
 6. Divide between deep plates and top with the toasted walnuts, the remaining Parmesan, finely grated lemon zest and a little freshly ground black pepper.
 7. The lemon juice is key: it balances the natural sweetness of the cabbage and keeps the sauce a brilliant purple.

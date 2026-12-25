@@ -133,17 +133,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: ⅛ tsp sea salt (optional)
-    group: Orange dressing (optional)
-    quantity: 0.125
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ⅛ tsp cayenne pepper (optional)
     group: Orange dressing (optional)
     quantity: 0.125
@@ -165,7 +154,7 @@ nutrition:
     carbs_g: 97.5
     fiber_g: 18.5
     sugar_g: 62.9
-    sodium_mg: 644
+    sodium_mg: 339
     availableCarb_g: 77.9
   glycemic:
     gi: 37
@@ -189,13 +178,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 209.6
+    nrf: 212.7
     nr: 235.1
-    lim: 25.4
+    lim: 22.4
     penalties:
       satFat: 0.7
       freeSugar: 18.3
-      sodium: 6.4
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "orange juice"
@@ -222,7 +211,7 @@ nutrition:
     vitE: 62
     pantothenicAcid: 50
     niacin: 47
-    calcium: 39
+    calcium: 38
     phosphorus: 35
     zinc: 34
     choline: 24

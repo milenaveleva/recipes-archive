@@ -92,16 +92,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 84.4
     fiber_g: 8.8
     sugar_g: 7.7
-    sodium_mg: 799
+    sodium_mg: 226
     availableCarb_g: 75.6
   glycemic:
     gi: 51
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.3
-    nr: 32.7
-    lim: 10.4
+    nrf: 26.9
+    nr: 32.6
+    lim: 5.7
     penalties:
       satFat: 3.8
       freeSugar: 0
-      sodium: 6.6
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -234,11 +224,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the pearl barley under cold running water. Put it in a pan with three times its volume of lightly salted water and bring to the boil. Cover and cook over low heat for 25 minutes, until al dente and pleasantly springy. Drain and let it cool to lukewarm.
+1. Rinse the pearl barley under cold running water. Put it in a pan with three times its volume of water and bring to the boil. Cover and cook over low heat for 25 minutes, until al dente and pleasantly springy. Drain and let it cool to lukewarm.
 2. Clean the cremini mushrooms and cut them into quarters or thick slices. Roughly chop the cooked chestnuts and finely chop the garlic.
-3. Heat 1 tablespoon of olive oil in a large pan. Add the mushrooms and fry over high heat for 4–5 minutes until nicely golden. Don't salt them at the start, so they brown well and don't release liquid.
-4. Add the chopped garlic and the chestnut pieces to the browned mushrooms. Fry together for another 2–3 minutes, until the garlic is fragrant and the chestnuts lightly caramelised. Season with salt and freshly ground black pepper, then take off the heat.
-5. In a small bowl, whisk the remaining olive oil with the balsamic vinegar and a pinch of salt and pepper into a creamy dressing.
+3. Heat 1 tablespoon of olive oil in a large pan. Add the mushrooms and fry over high heat for 4–5 minutes until nicely golden.
+4. Add the chopped garlic and the chestnut pieces to the browned mushrooms. Fry together for another 2–3 minutes, until the garlic is fragrant and the chestnuts lightly caramelised. Season with freshly ground black pepper, then take off the heat.
+5. In a small bowl, whisk the remaining olive oil with the balsamic vinegar and a pinch of pepper into a creamy dressing.
 6. In a large salad bowl, combine the still-warm barley with the mushroom and chestnut mixture and the fresh rocket. Drizzle with the balsamic dressing and toss gently.
 7. Serve the salad in deep plates, generously topped with thinly shaved Parmesan. It is best warm or lukewarm.
 8. Vacuum-packed pre-cooked chestnuts make this very quick, but in autumn freshly roasted chestnuts give wonderful flavour too.

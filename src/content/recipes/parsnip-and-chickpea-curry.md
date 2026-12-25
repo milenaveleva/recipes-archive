@@ -119,16 +119,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -170,7 +160,7 @@ nutrition:
     carbs_g: 106.6
     fiber_g: 13.3
     sugar_g: 15.2
-    sodium_mg: 788
+    sodium_mg: 216
     availableCarb_g: 92.7
   glycemic:
     gi: 57
@@ -181,8 +171,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -192,15 +182,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 28.8
+    score: 5
+    band: moderate
+    nrf: 32.7
     nr: 39.4
-    lim: 10.6
+    lim: 6.7
     penalties:
       satFat: 5.1
       freeSugar: 0
-      sodium: 5.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -212,7 +202,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 156
+    manganese: 155
     copper: 89
     niacin: 53
     magnesium: 43
@@ -284,10 +274,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel the parsnips and cut them into bite-sized cubes. Finely chop the onion, garlic and ginger. Rinse and drain the chickpeas in a sieve.
-3. Cook the basmati rice in twice its volume of lightly salted water until tender, then leave it to steam under a lid until serving.
+3. Cook the basmati rice in twice its volume of water until tender, then leave it to steam under a lid until serving.
 4. Heat the olive oil in a deep pan or saucepan. Add the chopped onion and cook until translucent, 3–4 minutes. Stir in the crushed garlic and grated ginger and fry for another minute until fragrant.
 5. Sprinkle in the ground cumin, turmeric and garam masala and stir over low heat for 30 seconds so the spices release their aroma without burning.
-6. Add the diced parsnip and the drained chickpeas. Pour in the chopped tomatoes and the coconut milk, season with salt and mix well.
+6. Add the diced parsnip and the drained chickpeas. Pour in the chopped tomatoes and the coconut milk and mix well.
 7. Bring to the boil, then cover and simmer over low heat for 20–25 minutes, until the parsnip is tender and the sauce is silky and creamy.
 8. Serve the curry with the warm basmati rice, sprinkled generously with chopped fresh coriander and a squeeze of fresh lime juice.
 9. The natural sweetness of parsnip goes beautifully with warm Indian spices and creamy coconut milk.

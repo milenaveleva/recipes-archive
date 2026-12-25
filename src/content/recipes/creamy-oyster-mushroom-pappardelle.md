@@ -83,16 +83,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Basics
     quantity: 0.5
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 67.9
     fiber_g: 10.1
     sugar_g: 4.4
-    sodium_mg: 893
+    sodium_mg: 321
     availableCarb_g: 57.4
   glycemic:
     gi: 47
@@ -145,25 +135,25 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
+    score: 5
+    band: moderate
+    nrf: 32.2
     nr: 39.4
-    lim: 11.8
+    lim: 7.2
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 7.2
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat pappardelle"
@@ -185,12 +175,12 @@ nutrition:
     phosphorus: 38
     zinc: 35
     thiamin: 30
-    magnesium: 30
+    magnesium: 29
     vitE: 28
     iron: 24
     vitB6: 21
     folate: 21
-    calcium: 16
+    calcium: 15
     potassium: 14
     vitC: 13
     vitA: 10
@@ -245,9 +235,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the oyster mushrooms with kitchen paper, then tear or cut them into rustic bite-sized pieces. Finely chop the garlic and the fresh parsley.
-2. Bring plenty of water to the boil in a large pot and add a teaspoon of salt. When it is at a rolling boil, cook the pappardelle al dente, 1 minute less than the packet says. Before draining, set aside a small mug (about 100 ml) of the starchy cooking water.
+2. Bring plenty of water to the boil in a large pot. When it is at a rolling boil, cook the pappardelle al dente, 1 minute less than the packet says. Before draining, set aside a small mug (about 100 ml) of the starchy cooking water.
 3. Heat half of the olive oil in a deep pan over medium-high heat. Add the mushrooms in a single layer and fry over high heat for 4–5 minutes without stirring, until a beautiful golden-brown crust forms.
-4. Lower the heat, add the chopped garlic and the remaining olive oil, and season with salt and pepper to taste. Cook for another minute, stirring constantly, until the garlic releases its aroma.
+4. Lower the heat, add the chopped garlic and the remaining olive oil, and season with pepper to taste. Cook for another minute, stirring constantly, until the garlic releases its aroma.
 5. Pour in the broth and lemon juice and boil briskly for 2 minutes, until the browned bits on the bottom of the pan dissolve.
 6. Pour the cooking cream into the pan and simmer for 2–3 minutes, until the sauce thickens slightly and turns velvety.
 7. Toss the drained hot pappardelle straight into the sauce. If the sauce is too thick, add 2–3 tablespoons of the reserved pasta water and shake the pan for 1 minute so the silky emulsion coats the ribbons.

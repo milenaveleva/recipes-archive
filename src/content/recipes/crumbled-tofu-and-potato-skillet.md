@@ -52,15 +52,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -140,7 +131,7 @@ nutrition:
     carbs_g: 29.3
     fiber_g: 8.5
     sugar_g: 3.7
-    sodium_mg: 1139
+    sodium_mg: 567
     availableCarb_g: 20.8
   glycemic:
     gi: 47
@@ -152,7 +143,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -164,13 +155,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.2
+    nrf: 81.3
     nr: 90.4
-    lim: 14.2
+    lim: 9.1
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 10.3
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -250,8 +241,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Halve the block of tofu through its thickness, then cut each half across to give four flat squares.
-2. Heat 1 tbsp of the oil in a non-stick frying pan over a medium heat. Lay in the tofu, season with a little salt and pepper and fry for 3–5 minutes until crisp and brown underneath; turn, season again and brown the other side for 3–4 minutes. Set aside on a plate.
+2. Heat 1 tbsp of the oil in a non-stick frying pan over a medium heat. Lay in the tofu, season with a little pepper and fry for 3–5 minutes until crisp and brown underneath; turn, season again and brown the other side for 3–4 minutes. Set aside on a plate.
 3. Add the remaining oil to the pan with the potato and the water, cover with the lid slightly open and cook for 5–8 minutes until the potato starts to soften, lowering the heat if it bubbles hard and adding a splash more water if the pan dries out.
-4. Uncover, add the ½ tsp salt, some pepper, the paprika, cumin, turmeric and thyme, and cook for 2–3 minutes more, stirring often, until the potato is tender.
+4. Uncover, add some pepper, the paprika, cumin, turmeric and thyme, and cook for 2–3 minutes more, stirring often, until the potato is tender.
 5. Stir in the spinach and spring onion greens, crumble the tofu back into the pan, add the tamari and cook for 1–2 minutes until the spinach has wilted and everything is hot.
 6. A drizzle of garlic-infused olive oil at the end adds garlic flavour.

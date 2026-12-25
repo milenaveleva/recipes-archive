@@ -103,16 +103,6 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: fried
-  - raw: ¼ tsp sea salt
-    group: Sauce
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 27 g sun-dried tomatoes, soaked
     group: Sauce
     quantity: 27
@@ -131,17 +121,6 @@ ingredients:
     grams: 35
     fdcId: 84006087
     matchConfidence: high
-    cooking: raw
-  - raw: ¼ tsp sea salt, for the topping
-    group: Brazil nut parmesan
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: for the topping
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: raw
   - raw: ¼ tsp dried basil
     group: Brazil nut parmesan
@@ -172,7 +151,7 @@ nutrition:
     carbs_g: 76.2
     fiber_g: 19.4
     sugar_g: 33.4
-    sodium_mg: 741
+    sodium_mg: 169
     availableCarb_g: 56.9
   glycemic:
     gi: 29
@@ -184,25 +163,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.3
+    nrf: 68.7
     nr: 74.1
-    lim: 10.7
+    lim: 5.4
     penalties:
       satFat: 3.8
       freeSugar: 0
-      sodium: 7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "spaghetti squash"
@@ -288,7 +267,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F). Halve the squash lengthways and scoop out the seeds. Pour about 1 cm of water into a baking dish and lay the halves in it, cut side down.
 2. Roast for 30–40 minutes, until the skin gives when pressed with a finger. Once cool enough to handle, rake the flesh into strands with a fork and divide between two bowls.
-3. For the topping, pulse the Brazil nuts, salt, basil and garlic in a food processor just until they form small crumbs.
+3. For the topping, pulse the Brazil nuts, basil and garlic in a food processor just until they form small crumbs.
 4. For the sauce, cook the onion in a saucepan with 2 tbsp water over medium-high heat until soft and translucent, adding water a spoonful at a time if it sticks.
-5. Add the garlic, cherry tomatoes, mushrooms, chili powder, poultry seasoning, garlic powder, curry powder, salt and drained sun-dried tomatoes. Cook, stirring often, for 5–7 minutes until the tomatoes collapse.
+5. Add the garlic, cherry tomatoes, mushrooms, chili powder, poultry seasoning, garlic powder, curry powder and drained sun-dried tomatoes. Cook, stirring often, for 5–7 minutes until the tomatoes collapse.
 6. Pulse the sauce with a stick blender, leaving it chunky (or pulse in a blender with the lid vented). Spoon it over the squash, sprinkle with the Brazil nut topping and serve.

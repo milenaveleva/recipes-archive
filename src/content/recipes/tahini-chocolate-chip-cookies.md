@@ -83,15 +83,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 200 g dark chocolate chips
     quantity: 200
     unit: g
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 27.6
     fiber_g: 2.8
     sugar_g: 14.9
-    sodium_mg: 221
+    sodium_mg: 68
     availableCarb_g: 20.2
   glycemic:
     gi: 60
@@ -122,24 +113,24 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: E
-    points: 24
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -2.8
+    nrf: -0.2
     nr: 22.3
-    lim: 25.1
+    lim: 22.4
     penalties:
       satFat: 9.3
       freeSugar: 11.9
-      sodium: 3.9
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
@@ -206,7 +197,7 @@ createdAt: "2026-12-22"
 1. Heat the oven to 180 °C and line a baking tray with baking paper.
 2. Beat the oil, tahini and honey with an electric mixer on medium speed for about 5 minutes, until light and creamy.
 3. Add the egg and vanilla and beat for 2 minutes more.
-4. Sift in the flour, baking soda, baking powder and salt and stir with a spatula until a dough forms.
+4. Sift in the flour, baking soda and baking powder and stir with a spatula until a dough forms.
 5. Work in the chocolate chips until evenly spread through.
 6. Shape into about 15 balls, set them 5 cm apart on the tray and press each down a little. Dot any leftover chips on top.
 7. Bake for about 15 minutes, until golden brown, and let them cool for 10–15 minutes before eating.

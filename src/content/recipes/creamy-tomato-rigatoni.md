@@ -104,15 +104,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 601
@@ -123,7 +114,7 @@ nutrition:
     carbs_g: 78.9
     fiber_g: 11.9
     sugar_g: 13.3
-    sodium_mg: 725
+    sodium_mg: 687
     availableCarb_g: 67
   glycemic:
     gi: 42
@@ -145,15 +136,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
+    nrf: 39.7
     nr: 49.6
-    lim: 10.2
+    lim: 9.9
     penalties:
       satFat: 4.9
       freeSugar: 0
-      sodium: 5.2
+      sodium: 5
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
@@ -235,8 +226,8 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Cook the pasta in boiling salted water according to the packet instructions, taking care that it stays al dente.
-2. In a frying pan, heat the olive oil and sweat the finely chopped onion until translucent. Add the crushed garlic and fry briefly until fragrant. Pour in the peeled tomatoes, rinse the cans with about 100 ml of water and add that to the sauce as well. Season with salt and pepper, then cook over low heat for about 20 minutes.
-3. Blend the tomato base with a stick blender until silky smooth. Take the pan off the heat and stir in the plant-based cooking cream (do not boil it any further). Taste and, if needed, season with more salt and pepper, and add chili flakes to taste.
+1. Cook the pasta in boiling water according to the packet instructions, taking care that it stays al dente.
+2. In a frying pan, heat the olive oil and sweat the finely chopped onion until translucent. Add the crushed garlic and fry briefly until fragrant. Pour in the peeled tomatoes, rinse the cans with about 100 ml of water and add that to the sauce as well. Season with pepper, then cook over low heat for about 20 minutes.
+3. Blend the tomato base with a stick blender until silky smooth. Take the pan off the heat and stir in the plant-based cooking cream (do not boil it any further). Taste and, if needed, season with more pepper, and add chili flakes to taste.
 4. Toss the cooked pasta with the sauce and the chopped parsley. Serve sprinkled generously with finely grated Parmesan.
 5. If you want an even creamier result, set aside a little of the pasta cooking water and stir it into the sauce when you add the pasta.

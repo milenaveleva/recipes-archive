@@ -112,16 +112,6 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Ingredients
     quantity: 1
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 14.2
     fiber_g: 3.5
     sugar_g: 4.8
-    sodium_mg: 698
+    sodium_mg: 660
     availableCarb_g: 10.2
   glycemic:
     gi: 28
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
+    nrf: 24.6
     nr: 41.4
-    lim: 17.4
+    lim: 16.8
     penalties:
       satFat: 5.4
       freeSugar: 0.5
-      sodium: 11.5
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -204,8 +194,8 @@ nutrition:
     phosphorus: 16
     vitB6: 15
     potassium: 15
-    manganese: 15
     iron: 14
+    manganese: 14
     folate: 12
     zinc: 12
     vitK: 11
@@ -261,11 +251,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the oyster mushrooms with a dry cloth, trim off the tougher stem ends and tear or cut the caps into bite-sized pieces. Finely chop the shallots and garlic. Finely shred the fresh tarragon leaves, setting a few nice leaves aside for garnish.
-2. Heat the 2 tablespoons of olive oil and 1 tablespoon of the extra olive oil in a heavy-based pot. Add the oyster mushrooms with a pinch of salt and fry over brisk heat for 6–8 minutes until golden brown. Lift out 2–3 tablespoons of the crisp mushrooms and set aside for serving.
+2. Heat the 2 tablespoons of olive oil and 1 tablespoon of the extra olive oil in a heavy-based pot. Add the oyster mushrooms and fry over brisk heat for 6–8 minutes until golden brown. Lift out 2–3 tablespoons of the crisp mushrooms and set aside for serving.
 3. Add the remaining tablespoon of olive oil, the shallots and the garlic to the mushrooms in the pot. Soften over medium heat for 2–3 minutes until translucent and fragrant.
 4. Pour in the 100 ml of stock and the tablespoon of lemon juice and boil over high heat for 1–2 minutes, scraping up the caramelised bits from the bottom of the pot.
 5. Pour in the hot vegetable stock, stir and bring to the boil. Turn the heat down, cover and simmer for 15 minutes so the mushrooms give the soup their full flavour.
-6. Stir in the plant-based cooking cream and the chopped tarragon and simmer for 2 more minutes over low heat until velvety and creamy. Season to taste with salt, freshly ground black pepper and a few drops of fresh lemon juice, which lifts the anise character of the tarragon.
+6. Stir in the plant-based cooking cream and the chopped tarragon and simmer for 2 more minutes over low heat until velvety and creamy. Season to taste with freshly ground black pepper and a few drops of fresh lemon juice, which lifts the anise character of the tarragon.
 7. Ladle the hot, silky soup into deep bowls. Garnish with the reserved golden mushrooms and fresh tarragon leaves. Serve with fresh, crusty whole-grain baguette.
 8. Do not overcrowd the pot when frying the oyster mushrooms: they only develop a deep brown crust when they fry rather than stew in their own juice.
 9. For a creamier, smoother texture, blend half of the soup with a stick blender before adding the cream and tarragon, then stir it back into the pot.

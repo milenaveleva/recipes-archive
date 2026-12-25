@@ -108,15 +108,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -136,7 +127,7 @@ nutrition:
     carbs_g: 29.2
     fiber_g: 3.6
     sugar_g: 3
-    sodium_mg: 183
+    sodium_mg: 166
     availableCarb_g: 25.6
   glycemic:
     gi: 60
@@ -160,13 +151,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.4
+    nrf: 25.7
     nr: 37.8
-    lim: 12.4
+    lim: 12.1
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 3
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -242,8 +233,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Get ready a 27 cm pie dish, lined with baking paper if needed.
-2. In a large bowl, knead together the crust ingredients: the spelt flour, oats, cream cheese, 130 ml of the oat milk and a little salt and pepper. Roll out on a floured surface to about 0.5 cm thick and lay it in the dish, pressing it over the base and 1–2 cm up the sides.
+2. In a large bowl, knead together the crust ingredients: the spelt flour, oats, cream cheese, 130 ml of the oat milk and a little pepper. Roll out on a floured surface to about 0.5 cm thick and lay it in the dish, pressing it over the base and 1–2 cm up the sides.
 3. Preheat the oven to 180 °C.
 4. Slice the leeks into rings, crush the garlic and finely grate the Edam. Heat the rapeseed oil in a frying pan and soften the leeks in it for 5–6 minutes.
-5. Put the softened leeks into a bowl and add the grated cheese, garlic, eggs, the rest of the oat milk, the thyme, salt and pepper. Mix well, pour over the crust and bake at 180–185 °C for 33–35 minutes.
+5. Put the softened leeks into a bowl and add the grated cheese, garlic, eggs, the rest of the oat milk, the thyme and pepper. Mix well, pour over the crust and bake at 180–185 °C for 33–35 minutes.
 6. Let the quiche cool for at least 30 minutes before slicing and serving.

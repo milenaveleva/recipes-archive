@@ -107,16 +107,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tbsp salt
-    group: Pantry
-    quantity: 1
-    unit: tbsp
-    item: salt
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 33
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 7.8
     fiber_g: 1.3
     sugar_g: 6
-    sodium_mg: 233
+    sodium_mg: 4
     availableCarb_g: 6.4
   glycemic:
     gi: 38
@@ -139,25 +129,25 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 49.9
-    nr: 98.3
-    lim: 48.4
+    nrf: 80.3
+    nr: 98.2
+    lim: 17.9
     penalties:
       satFat: 0.5
       freeSugar: 16.8
-      sodium: 31.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "tomatoes"
@@ -216,6 +206,6 @@ createdAt: "2026-12-22"
 
 1. Wash the produce thoroughly. Quarter the tomatoes. Quarter the apples too, remove the cores, then cut them into smaller pieces. Peel the onions and quarter them.
 2. Put the prepared ingredients in a large pan. Add the whole cloves, allspice, black peppercorns and bay leaves. Cook over medium heat, stirring now and then, for about 45 minutes.
-3. Purée the cooked mixture with a stick blender, then press it through a fine sieve so it is completely smooth. Pour it back into the pan, then add the honey, cider vinegar, paprika and salt. Cook on the lowest heat for about 4 hours, or until it reaches the thickness you want. Test it by dropping a little onto a saucer: if no water separates from it, it is ready. At the end, blend it thoroughly once more for a silky texture.
+3. Purée the cooked mixture with a stick blender, then press it through a fine sieve so it is completely smooth. Pour it back into the pan, then add the honey, cider vinegar and paprika. Cook on the lowest heat for about 4 hours, or until it reaches the thickness you want. Test it by dropping a little onto a saucer: if no water separates from it, it is ready. At the end, blend it thoroughly once more for a silky texture.
 4. Fill the hot ketchup into sterilised jars, seal them, then process them in a water bath at 85 °C for 20 minutes.
 5. You control the thickness with the cooking time. If you like it thicker, keep cooking it patiently.

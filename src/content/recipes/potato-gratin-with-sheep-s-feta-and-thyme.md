@@ -98,16 +98,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 384
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 39
     fiber_g: 5.1
     sugar_g: 3.3
-    sodium_mg: 761
+    sodium_mg: 723
     availableCarb_g: 34
   glycemic:
     gi: 73
@@ -140,15 +130,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
+    score: 5
+    band: moderate
+    nrf: 32.4
     nr: 49.5
-    lim: 17.6
+    lim: 17.2
     penalties:
       satFat: 9
       freeSugar: 0
-      sodium: 8.6
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
@@ -231,6 +221,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 180 °C (top and bottom heat). Peel the potatoes and slice them thinly. In a small pan warm the plant-based cream with half the olive oil, without boiling. Add the crushed garlic, the leaves picked from 4 thyme sprigs, salt, pepper and the nutmeg. Take off the heat and stir in the crumbled feta until it melts into the warm cream.
-2. Slice the spring onions. Grease an ovenproof dish with the remaining olive oil. Layer in half the potatoes, season lightly with salt, pepper and a little nutmeg, and scatter over some spring onion and thyme. Keep layering until everything is used up.
+1. Preheat the oven to 180 °C (top and bottom heat). Peel the potatoes and slice them thinly. In a small pan warm the plant-based cream with half the olive oil, without boiling. Add the crushed garlic, the leaves picked from 4 thyme sprigs, pepper and the nutmeg. Take off the heat and stir in the crumbled feta until it melts into the warm cream.
+2. Slice the spring onions. Grease an ovenproof dish with the remaining olive oil. Layer in half the potatoes, season lightly with pepper and a little nutmeg, and scatter over some spring onion and thyme. Keep layering until everything is used up.
 3. Pour the cheese and cream mixture over the top. Bake for 50–55 minutes until the potatoes are completely tender and the top is golden brown. Serve hot.

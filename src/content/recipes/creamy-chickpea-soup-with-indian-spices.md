@@ -120,16 +120,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 300
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 30.8
     fiber_g: 5.9
     sugar_g: 6.7
-    sodium_mg: 500
+    sodium_mg: 462
     availableCarb_g: 24.9
   glycemic:
     gi: 35
@@ -152,7 +142,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -164,13 +154,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.9
+    nrf: 24.5
     nr: 34.8
-    lim: 10.9
+    lim: 10.3
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 7.3
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -245,7 +235,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. At least 3-4 hours before cooking, soak the chickpeas in cold water. When they have softened, drain them. Peel the onion and chop it finely, and peel the garlic cloves.
-2. In a medium saucepan, heat the 2 tbsp olive oil over medium heat. Add the drained chickpeas and the chopped onion and fry for 3-4 minutes, stirring occasionally. Then add the peeled garlic, curry powder, paprika, cumin and the remaining olive oil, and fry for another 1-2 minutes. Pour in the vegetable stock, season with salt and pepper, and cook over medium heat until the chickpeas are completely tender.
+2. In a medium saucepan, heat the 2 tbsp olive oil over medium heat. Add the drained chickpeas and the chopped onion and fry for 3-4 minutes, stirring occasionally. Then add the peeled garlic, curry powder, paprika, cumin and the remaining olive oil, and fry for another 1-2 minutes. Pour in the vegetable stock, season with pepper, and cook over medium heat until the chickpeas are completely tender.
 3. When the cooking time is up, turn off the heat, pour in the plant-based cream and blend the soup with a stick blender until completely smooth and creamy.
 4. Divide the finished soup among 4 bowls and serve warm.
 5. When serving, drizzle the soup with a little olive oil and garnish with fresh cress or coriander.

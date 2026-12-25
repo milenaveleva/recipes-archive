@@ -1,6 +1,6 @@
 ---
 title: Baked Zucchini Tater Tots
-description: Little oven-baked bites of grated steamed potato and squeezed zucchini seasoned with oregano and salt.
+description: Little oven-baked bites of grated steamed potato and squeezed zucchini seasoned with oregano.
 imageUrl: https://www.medicalmedium.com/blog-images-optimised/zucchini-tater-tots.jpg
 imageAlt: Baked Zucchini Tater Tots
 source:
@@ -31,15 +31,6 @@ ingredients:
     fdcId: 170027
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -59,7 +50,7 @@ nutrition:
     carbs_g: 22.5
     fiber_g: 2.5
     sugar_g: 3.2
-    sodium_mg: 586
+    sodium_mg: 13
     availableCarb_g: 20
   glycemic:
     gi: 67
@@ -70,26 +61,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 49.3
-    nr: 74.9
-    lim: 25.6
+    nrf: 73.6
+    nr: 74.7
+    lim: 1.1
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 25
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -133,7 +124,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -151,5 +141,5 @@ updatedAt: "2026-12-22"
 1. Steam the whole potatoes in a covered steamer basket over a few centimetres of boiling water until soft but still slightly firm in the middle, about 1 hour. Drain and leave to cool completely.
 2. Heat the oven to 180°C (350°F) and line a baking tray with baking paper.
 3. Grate the potatoes into a bowl. Grate the zucchini, wrap it in a clean tea towel or nut-milk bag and squeeze out as much liquid as you can, then add it to the potato.
-4. Mix in the salt and oregano and shape the mixture into about 40 small cylinders.
+4. Mix in the oregano and shape the mixture into about 40 small cylinders.
 5. Bake for 20–30 minutes, turning them halfway, until golden. Serve with ketchup for dipping.

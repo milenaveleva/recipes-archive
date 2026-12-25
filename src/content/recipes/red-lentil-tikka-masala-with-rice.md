@@ -138,12 +138,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: salt to taste
-    item: salt to taste
-    grams: 4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1450 ml water
     quantity: 1450
     unit: ml
@@ -164,7 +158,7 @@ nutrition:
     carbs_g: 99.8
     fiber_g: 11.1
     sugar_g: 14
-    sodium_mg: 573
+    sodium_mg: 319
     availableCarb_g: 88.7
   glycemic:
     gi: 56
@@ -176,25 +170,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 7
     band: high
-    nrf: 49
+    nrf: 50.9
     nr: 54.9
-    lim: 5.9
+    lim: 4
     penalties:
       satFat: 1.5
       freeSugar: 0
-      sodium: 4.4
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -280,7 +274,7 @@ createdAt: "2026-12-22"
 
 1. Dice the onion small and crush the garlic. Cut the carrots, fresh tomatoes and sweet potato into roughly equal cubes of about 1 × 1 cm.
 2. Put the prepared vegetables in a large pot and add 700 ml water. Add the red lentils, the spices (cumin, curry powder, cinnamon, cayenne) and the canned tomatoes. Bring to the boil, stirring constantly, then turn the heat to medium and simmer for 20–25 minutes, until the lentils are soft and the sauce has thickened.
-3. Meanwhile, cook the rice: put it in another pan with about 750 ml water, salt it and simmer over low heat for about 25 minutes, until tender (brown rice may need a few minutes and a splash of water more).
+3. Meanwhile, cook the rice: put it in another pan with about 750 ml water and simmer over low heat for about 25 minutes, until tender (brown rice may need a few minutes and a splash of water more).
 4. When the lentils are cooked and the sauce is thick, pour in the cream. Turn the heat to low and cook for another 5–10 minutes.
 5. Serve the tikka masala with the cooked basmati rice, sprinkled with freshly chopped coriander.
 6. For an even creamier result, add a little coconut milk at the end of cooking.

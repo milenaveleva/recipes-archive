@@ -1,6 +1,6 @@
 ---
 title: Heirloom Tomato Salad
-description: Thick slices of ripe heirloom tomato with torn basil, a thread of olive oil, sea salt and cracked pepper.
+description: Thick slices of ripe heirloom tomato with torn basil, a thread of olive oil and cracked pepper.
 imageUrl: https://www.medicalmedium.com/blog-images-optimised/heirloom-tomato-salad.jpg
 imageAlt: Heirloom Tomato Salad
 source:
@@ -40,13 +40,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: pinch of sea salt and black pepper
+  - raw: pinch of black pepper
     quantity: 1
     unit: pinch
-    item: sea salt and black pepper
-    grams: 0.5
+    item: black pepper
+    grams: 0.1
     milliliters: 0.3080575
-    fdcId: 94402918
+    fdcId: 170931
     matchConfidence: medium
     cooking: raw
 nutrition:
@@ -57,9 +57,9 @@ nutrition:
     fat_g: 2.7
     satFat_g: 0.4
     carbs_g: 7.9
-    fiber_g: 2.4
+    fiber_g: 2.5
     sugar_g: 5.3
-    sodium_mg: 106
+    sodium_mg: 10
     availableCarb_g: 5.4
   glycemic:
     gi: 15
@@ -76,23 +76,24 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
+    aromaticAdjustment: -0.01
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 138.4
-    nr: 149.8
-    lim: 11.4
+    nrf: 145.7
+    nr: 149.7
+    lim: 4
     penalties:
       satFat: 3.3
       freeSugar: 0
-      sodium: 8.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "heirloom tomatoes"
-        pct: 64
+        pct: 63
       - name: "extra virgin olive oil"
         pct: 35
     version: NRF9.3 (vitamin E, free sugars)
@@ -138,6 +139,7 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
@@ -148,5 +150,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Cut the tomatoes into thick slices and lay them on a plate.
-2. Tear the basil over the top, drizzle with the olive oil and finish with a little salt and freshly cracked pepper.
+2. Tear the basil over the top, drizzle with the olive oil and finish with a little freshly cracked pepper.
 3. Mixing tomatoes of different colours makes the plate more striking.

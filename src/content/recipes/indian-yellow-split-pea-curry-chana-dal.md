@@ -129,16 +129,6 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve with
     quantity: 320
@@ -180,7 +170,7 @@ nutrition:
     carbs_g: 116.7
     fiber_g: 13.6
     sugar_g: 10.4
-    sodium_mg: 792
+    sodium_mg: 220
     availableCarb_g: 103.1
   glycemic:
     gi: 54
@@ -192,7 +182,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -204,13 +194,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
+    nrf: 37.9
     nr: 43.4
-    lim: 9.3
+    lim: 5.5
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 5.3
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -297,10 +287,10 @@ createdAt: "2026-12-22"
 2. Finely chop the onion, the garlic and the peeled fresh ginger. Peel the carrots and slice them thinly.
 3. In a deep saucepan, heat the olive oil over medium heat. Add the chopped onion and cook for about 4–5 minutes until translucent. Add the garlic and ginger and fry for 1 more minute until fragrant.
 4. Sprinkle in the ground cumin, turmeric and garam masala. Stir constantly for about 30 seconds (tadka) so the spices bloom in the hot fat, taking care they do not burn.
-5. Stir in the chopped tomatoes, the rinsed split peas and the sliced carrots. Pour in about 600 ml water (or vegetable stock), season with 1 tsp salt and bring to the boil.
+5. Stir in the chopped tomatoes, the rinsed split peas and the sliced carrots. Pour in about 600 ml water (or vegetable stock) and bring to the boil.
 6. Turn the heat down low, cover and simmer for about 35–40 minutes until the split peas and carrots are completely soft and the sauce has thickened slightly (stir now and then, topping up the water if needed).
-7. While the curry cooks, cook the basmati rice in twice its volume of lightly salted water, then leave it covered to rest for 5 minutes.
-8. When the split peas are soft, pour in the coconut milk and cook for 3–5 more minutes, stirring, until silky and creamy. Taste and adjust the salt if needed.
+7. While the curry cooks, cook the basmati rice in twice its volume of water, then leave it covered to rest for 5 minutes.
+8. When the split peas are soft, pour in the coconut milk and cook for 3–5 more minutes, stirring, until silky and creamy.
 9. Spoon the steaming rice into deep plates with the rich, spiced split pea curry alongside. Scatter with freshly chopped coriander and serve with lime wedges to squeeze over.
 10. For a creamier texture, take out 1–2 ladles of the cooked split peas at the end, blend them smooth with a stick blender and stir them back in.
 11. It tastes even better the next day once the spices have melded. It keeps for 3–4 days in an airtight container in the fridge; add a few spoonfuls of water when reheating, as it thickens.

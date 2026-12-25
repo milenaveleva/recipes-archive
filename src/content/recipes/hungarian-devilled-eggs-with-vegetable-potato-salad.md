@@ -96,16 +96,6 @@ ingredients:
     fdcId: 172234
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 27.6
     fiber_g: 6.2
     sugar_g: 7.4
-    sodium_mg: 440
+    sodium_mg: 402
     availableCarb_g: 21.5
   glycemic:
     gi: 49
@@ -153,19 +143,19 @@ nutrition:
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 53.6
+    nrf: 54.1
     nr: 65.9
-    lim: 12.3
+    lim: 11.9
     penalties:
       satFat: 7
       freeSugar: 0
-      sodium: 5.3
+      sodium: 4.9
     coverage: 0.93
     energySources:
       - name: "eggs"
@@ -243,11 +233,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash and peel the potatoes and carrots, then cut them into small, even dice (about 0.5 cm). Cook in lightly salted water until tender but not too soft, about 10–12 minutes, adding the frozen peas for the last 4–5 minutes. Drain, rinse with cold water and leave to cool completely.
+1. Wash and peel the potatoes and carrots, then cut them into small, even dice (about 0.5 cm). Cook in water until tender but not too soft, about 10–12 minutes, adding the frozen peas for the last 4–5 minutes. Drain, rinse with cold water and leave to cool completely.
 2. Put the eggs in a pan, cover with cold water and boil for 9–10 minutes from when the water comes to the boil. Transfer straight into iced or cold water so they peel easily. Peel, halve lengthways and carefully scoop the yolks into a bowl.
-3. For the dressing, mix the Greek yogurt, plant-based sour cream and mustard in a large bowl and season with salt and freshly ground black pepper. Cut the gherkins into fine dice to match the vegetables.
+3. For the dressing, mix the Greek yogurt, plant-based sour cream and mustard in a large bowl and season with freshly ground black pepper. Cut the gherkins into fine dice to match the vegetables.
 4. Toss half of the dressing with the cooled vegetables and the gherkins to make the vegetable salad, and spread it on a serving platter.
 5. Mash the egg yolks with a fork, add the olive oil and the rest of the dressing, and beat until completely smooth and fluffy. Spoon into a piping bag with a star nozzle and pipe the filling back into the egg white halves.
 6. Set the filled eggs on the bed of vegetable salad, scatter with finely chopped parsley and chill for at least 30 minutes before serving so the flavours come together.
-7. Adding a pinch of salt to the cooking water and plunging the eggs into ice-cold water straight after boiling makes them easier to peel.
+7. Plunging the eggs into ice-cold water straight after boiling makes them easier to peel.
 8. Best served with a fresh, crusty whole-grain baguette for brunch.

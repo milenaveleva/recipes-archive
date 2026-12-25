@@ -81,16 +81,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 47.7
     fiber_g: 6
     sugar_g: 3.1
-    sodium_mg: 1421
+    sodium_mg: 849
     availableCarb_g: 41.7
   glycemic:
     gi: 74
@@ -133,7 +123,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -143,15 +133,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.9
-    nr: 46.8
-    lim: 22.9
+    nrf: 29.5
+    nr: 46.7
+    lim: 17.3
     penalties:
       satFat: 8.6
       freeSugar: 0.3
-      sodium: 13.9
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -233,7 +223,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (180 °C fan). Wash and peel the potatoes well and cut them into thick wedges.
-2. In a bowl, mix the freshly squeezed lemon juice, crushed garlic, extra virgin olive oil, vegetable stock, dried oregano, salt and freshly ground black pepper.
+2. In a bowl, mix the freshly squeezed lemon juice, crushed garlic, extra virgin olive oil, vegetable stock, dried oregano and freshly ground black pepper.
 3. Arrange the potato wedges in a single layer in a large baking tin, then pour over the lemon and garlic mixture. Toss so every piece of potato is evenly coated.
 4. Cover the tin with foil and bake for 30 minutes, until the potatoes are tender and have soaked up the fragrant lemony stock.
 5. Remove the foil, raise the oven to 220 °C and bake for another 15–20 minutes, until the edges of the potatoes are crisp and golden brown.

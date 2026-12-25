@@ -97,16 +97,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp fine salt
-    group: Balsamic dressing and seasonings
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¾ tsp ground black pepper
     group: Balsamic dressing and seasonings
     quantity: 0.75
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 69
     fiber_g: 8.1
     sugar_g: 6.2
-    sodium_mg: 714
+    sodium_mg: 237
     availableCarb_g: 60.9
   glycemic:
     gi: 57
@@ -139,7 +129,7 @@ nutrition:
     measuredGiPct: 5
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -151,13 +141,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.3
+    nrf: 19.8
     nr: 28.8
-    lim: 12.5
+    lim: 9
     penalties:
       satFat: 6.2
       freeSugar: 1
-      sodium: 5.2
+      sodium: 1.7
     coverage: 0.93
     energySources:
       - name: "bulgur"
@@ -240,8 +230,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparing and cooking the bulgur:** Cook the bulgur in twice its volume of lightly salted boiling water for 12–15 minutes until tender yet pleasantly chewy, then drain and leave to cool to lukewarm. In a dry pan, toast the walnuts over medium heat for 2–3 minutes until fragrant, then tip them onto a chopping board and chop coarsely.
+1. **Preparing and cooking the bulgur:** Cook the bulgur in twice its volume of boiling water for 12–15 minutes until tender yet pleasantly chewy, then drain and leave to cool to lukewarm. In a dry pan, toast the walnuts over medium heat for 2–3 minutes until fragrant, then tip them onto a chopping board and chop coarsely.
 2. **Grilling the radicchio:** Wash the radicchio head, wipe it dry and cut it lengthwise into wedges so that the core holds the leaves together. Brush with a little olive oil, then grill in a hot grill pan for 2–3 minutes per side until nicely striped, so the outer leaves caramelise and the inside stays crunchy. Place the grilled radicchio on a board, cut out the thicker core part and chop the leaves into bite-sized pieces.
-3. **Making the dressing and assembling:** In a small bowl, whisk the remaining extra virgin olive oil smooth with the balsamic vinegar, honey, crushed garlic, a pinch of salt and freshly ground black pepper. In a large salad bowl, toss the lukewarm bulgur, fresh arugula and grilled radicchio with the balsamic dressing. Divide the salad among plates, crumble the creamy gorgonzola over it and finally sprinkle with the toasted fragrant walnuts. Serve lukewarm or at room temperature.
+3. **Making the dressing and assembling:** In a small bowl, whisk the remaining extra virgin olive oil smooth with the balsamic vinegar, honey, crushed garlic and a pinch of freshly ground black pepper. In a large salad bowl, toss the lukewarm bulgur, fresh arugula and grilled radicchio with the balsamic dressing. Divide the salad among plates, crumble the creamy gorgonzola over it and finally sprinkle with the toasted fragrant walnuts. Serve lukewarm or at room temperature.
 4. The slightly bitter character of radicchio is brought into perfect balance by caramelising it in the grill pan and by the sweetness of the silky honey-balsamic dressing.
 5. For an even richer dish, you can top the salad with crispy roasted chickpeas.

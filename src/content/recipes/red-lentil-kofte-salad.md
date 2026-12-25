@@ -100,16 +100,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 65
     fiber_g: 11.7
     sugar_g: 7.8
-    sodium_mg: 603
+    sodium_mg: 30
     availableCarb_g: 53.3
   glycemic:
     gi: 39
@@ -189,25 +179,25 @@ nutrition:
     measuredGiPct: 49
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 52.8
-    nr: 61.4
-    lim: 8.6
+    nrf: 58.5
+    nr: 61.3
+    lim: 2.8
     penalties:
       satFat: 2.3
       freeSugar: 0.3
-      sodium: 6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -229,9 +219,9 @@ nutrition:
     thiamin: 28
     zinc: 27
     phosphorus: 22
-    magnesium: 21
     potassium: 21
     vitB6: 20
+    magnesium: 20
     niacin: 18
     vitE: 17
     riboflavin: 13
@@ -292,8 +282,8 @@ createdAt: "2026-12-22"
 1. Rinse the red lentils well in a sieve under cold water, then put them in a medium saucepan with 500 ml water. Bring to the boil and cook over medium heat for about 12–15 minutes until completely soft and falling apart.
 2. When the lentils are creamy and still a little moist, stir in the bulgur, turn off the heat, cover and leave for 15 minutes so the bulgur absorbs the steam and moisture.
 3. Meanwhile heat the olive oil in a frying pan, add the very finely chopped onion and cook for about 5 minutes until translucent. Stir in the crushed garlic and the tomato paste and fry for 2 more minutes until the oil turns deep red.
-4. Add the fried onion and tomato mixture, the cumin, salt, freshly ground black pepper and the lemon juice to the lukewarm lentil and bulgur mixture. Knead well by hand or with a spatula until smooth and easy to shape.
-5. Fold in the finely sliced spring onions and half of the parsley. Taste and add a pinch more salt or lemon juice if needed. Shape small, elongated köfte in your palm, pressing finger ridges into them.
+4. Add the fried onion and tomato mixture, the cumin, freshly ground black pepper and the lemon juice to the lukewarm lentil and bulgur mixture. Knead well by hand or with a spatula until smooth and easy to shape.
+5. Fold in the finely sliced spring onions and half of the parsley. Taste and add lemon juice if needed. Shape small, elongated köfte in your palm, pressing finger ridges into them.
 6. Separate the lettuce into leaves, wash and dry them, and arrange them on a large platter as a bed. Halve or quarter the cherry tomatoes, slice or dice the cucumber and scatter them among the leaves.
 7. Nestle the köfte into the lettuce leaves, sprinkle with the remaining parsley and garnish with lemon wedges. They are best wrapped in a lettuce leaf and eaten with a squeeze of lemon.
 8. Mercimek köftesi is best at room temperature or lightly chilled, so it can be made hours ahead for a picnic or a party platter.

@@ -160,16 +160,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 448
@@ -180,7 +170,7 @@ nutrition:
     carbs_g: 35.7
     fiber_g: 9.4
     sugar_g: 5.8
-    sodium_mg: 386
+    sodium_mg: 348
     availableCarb_g: 26
   glycemic:
     gi: 43
@@ -204,13 +194,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
+    nrf: 35.3
     nr: 45.4
-    lim: 10.5
+    lim: 10.1
     penalties:
       satFat: 6.4
       freeSugar: 0.4
-      sodium: 3.8
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -296,11 +286,11 @@ createdAt: "2026-12-22"
 
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Trim the woody ends of the asparagus and remove the small leaves from the stems. Prepare a bowl of iced water.
-3. Bring plenty of water to the boil in a saucepan, add a tablespoon of salt, and cook the asparagus for 1 minute. Transfer it straight into the iced water and leave to cool for a few minutes. Drain, then cut into 3 cm pieces.
+3. Bring plenty of water to the boil in a saucepan and cook the asparagus for 1 minute. Transfer it straight into the iced water and leave to cool for a few minutes. Drain, then cut into 3 cm pieces.
 4. Finely chop the shallots and the garlic. Tear the oyster mushrooms into smaller pieces. Let the peas thaw.
 5. Heat the olive oil in a saucepan over a medium heat, add the oyster mushrooms and fry for 2 minutes, stirring often. Add the shallots and garlic and fry for another minute.
 6. Pour in the vegetable broth and lemon juice and let it reduce completely. Add 300 ml water (or vegetable stock), bring to the boil, then lower the heat and simmer until the liquid has reduced by half. Add the peas and cook for another 2 minutes.
-7. Finally stir in the asparagus and the rinsed white beans. Heat through, then remove from the heat and stir in the chopped parsley. Season with salt and pepper to taste.
+7. Finally stir in the asparagus and the rinsed white beans. Heat through, then remove from the heat and stir in the chopped parsley. Season with pepper to taste.
 8. Preheat the oven to 160 °C. Rub the Parmesan, breadcrumbs and olive oil together with your fingers, spread on a baking tray lined with baking paper and bake for 5 minutes until golden. Leave to cool.
 9. To serve, sprinkle the cassoulet with the crisp Parmesan crumb.
 10. You can use vegetable stock instead of water for a richer flavour. The ice bath keeps the asparagus bright green and crisp.

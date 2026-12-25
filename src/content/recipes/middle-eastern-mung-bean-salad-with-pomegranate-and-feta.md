@@ -134,16 +134,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch fine salt
-    group: Lemon-cumin dressing
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Lemon-cumin dressing
     quantity: 1
@@ -172,7 +162,7 @@ nutrition:
     carbs_g: 99.3
     fiber_g: 21.1
     sugar_g: 17.2
-    sodium_mg: 964
+    sodium_mg: 926
     availableCarb_g: 78.1
   glycemic:
     gi: 46
@@ -196,13 +186,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.6
+    nrf: 36.8
     nr: 47.7
-    lim: 11.1
+    lim: 10.9
     penalties:
       satFat: 5.3
       freeSugar: 0.5
-      sodium: 5.3
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "mung beans"
@@ -288,9 +278,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and dressing:** Rinse the mung beans thoroughly in cold water, then put them in a saucepan with three times their volume of lightly salted water. Bring to the boil, then simmer over low heat for about 25-30 minutes until tender, taking care that the beans do not fall apart. Drain and let cool completely.
+1. **Preparation and dressing:** Rinse the mung beans thoroughly in cold water, then put them in a saucepan with three times their volume of water. Bring to the boil, then simmer over low heat for about 25-30 minutes until tender, taking care that the beans do not fall apart. Drain and let cool completely.
 2. Toast the walnuts in a dry pan over medium heat for 2-3 minutes until golden brown and fragrant, then chop roughly. Cut the red onion and long cucumber into fine cubes and halve or quarter the cherry tomatoes. Remove the fresh, crunchy seeds from the pomegranate. Finely chop the parsley and mint leaves.
-3. In a small bowl, mix the freshly squeezed lemon juice, crushed garlic, ground cumin, fine salt and ground black pepper. Trickle in the extra virgin olive oil while stirring constantly until you get a nice, smooth vinaigrette.
+3. In a small bowl, mix the freshly squeezed lemon juice, crushed garlic, ground cumin and ground black pepper. Trickle in the extra virgin olive oil while stirring constantly until you get a nice, smooth vinaigrette.
 4. **Assembly and serving:** In a large salad bowl, mix the cooled mung beans with the chopped red onion, cucumber, cherry tomatoes and two thirds of the finely chopped herbs.
 5. Pour the lemon-cumin dressing over the salad and toss gently so that the spicy flavours permeate every ingredient evenly. Let it stand for 5-10 minutes.
 6. Before serving, sprinkle the top with crumbled feta, toasted walnuts, fresh pomegranate seeds and the remaining herbs. Serve with soft pita warmed in a pan or the oven.

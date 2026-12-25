@@ -73,13 +73,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 508
@@ -90,7 +83,7 @@ nutrition:
     carbs_g: 58.1
     fiber_g: 5.4
     sugar_g: 13.6
-    sodium_mg: 709
+    sodium_mg: 422
     availableCarb_g: 52.6
   glycemic:
     gi: 43
@@ -102,25 +95,25 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 6
     band: moderate
-    nrf: 43.6
+    nrf: 46
     nr: 59.8
-    lim: 16.3
+    lim: 13.8
     penalties:
       satFat: 10.2
       freeSugar: 0
-      sodium: 6.1
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -200,6 +193,6 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Cook the peeled, diced sweet potatoes with a whole onion, 2-3 cloves of garlic, salt to taste, a little ginger and a pinch of nutmeg. Any other spices you like can go in too.
+1. Cook the peeled, diced sweet potatoes with a whole onion, 2-3 cloves of garlic, a little ginger and a pinch of nutmeg. Any other spices you like can go in too.
 2. When everything is soft, blend it with the plant-based cooking cream.
 3. When serving, you can grate cheese into it, and toasted bread cubes are also delicious with it.

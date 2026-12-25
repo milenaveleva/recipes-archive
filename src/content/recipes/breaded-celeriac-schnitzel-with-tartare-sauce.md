@@ -66,16 +66,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.2
     cooking: fried
-  - raw: 1 tsp salt
-    group: Breaded celeriac
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Breaded celeriac
     quantity: 1
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 51.8
     fiber_g: 8.6
     sugar_g: 6.7
-    sodium_mg: 1082
+    sodium_mg: 510
     availableCarb_g: 38.9
   glycemic:
     gi: 52
@@ -145,26 +135,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35
+    nrf: 40.7
     nr: 50.2
-    lim: 15.2
+    lim: 9.5
     penalties:
       satFat: 3.6
       freeSugar: 0.8
-      sodium: 10.7
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
@@ -176,7 +166,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 89
+    manganese: 88
     vitK: 75
     selenium: 52
     vitE: 47
@@ -193,8 +183,8 @@ nutrition:
     choline: 19
     potassium: 19
     vitC: 18
-    calcium: 17
     vitB12: 16
+    calcium: 16
     folate: 13
   processing:
     minimallyProcessedPct: 69.2
@@ -240,11 +230,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the celeriac thoroughly, then cut it into even slices about 1–1.5 cm thick.
-2. Bring a large pot of water to the boil with part of the salt. Add the celeriac slices and cook for 6–8 minutes until half-tender but still holding their shape. Drain, then pat dry thoroughly with kitchen paper.
-3. Set up the classic breading station: whole-wheat flour in one shallow dish, the eggs beaten with a pinch of salt and pepper in another, and the breadcrumbs in a third.
-4. Season the dried celeriac slices lightly on both sides with salt and pepper, then dredge in flour, dip in the beaten egg and finally coat thoroughly in breadcrumbs.
+2. Bring a large pot of water to the boil. Add the celeriac slices and cook for 6–8 minutes until half-tender but still holding their shape. Drain, then pat dry thoroughly with kitchen paper.
+3. Set up the classic breading station: whole-wheat flour in one shallow dish, the eggs beaten with a pinch of pepper in another, and the breadcrumbs in a third.
+4. Season the dried celeriac slices lightly on both sides with pepper, then dredge in flour, dip in the beaten egg and finally coat thoroughly in breadcrumbs.
 5. Heat the sunflower oil in a frying pan to a medium heat. Fry the breaded celeriac for 3–4 minutes per side until evenly golden and crisp. Drain off the excess fat on kitchen paper.
-6. In a small bowl, stir the plant-based sour cream, Greek yogurt, mustard and fresh lemon juice until smooth. Season to taste with a pinch of salt and ground black pepper.
+6. In a small bowl, stir the plant-based sour cream, Greek yogurt, mustard and fresh lemon juice until smooth. Season to taste with a pinch of ground black pepper.
 7. Serve the hot, crisp breaded celeriac with the homemade tartare sauce, alongside parsley potatoes or steamed brown rice.
 8. Par-boiling is the key to perfect breaded celeriac: without it the coating would burn before the thick slices were tender.
 9. Stir a little finely chopped fresh parsley or chives into the tartare sauce for extra freshness.

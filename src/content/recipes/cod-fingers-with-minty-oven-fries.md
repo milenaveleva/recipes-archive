@@ -119,16 +119,6 @@ ingredients:
     fdcId: 173475
     matchConfidence: medium
     cooking: raw
-  - raw: ⅓ tsp salt
-    group: Main ingredients
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: Main ingredients
     quantity: 0.5
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 44.3
     fiber_g: 5.1
     sugar_g: 2
-    sodium_mg: 287
+    sodium_mg: 96
     availableCarb_g: 39.2
   glycemic:
     gi: 58
@@ -161,7 +151,7 @@ nutrition:
     measuredGiPct: 25
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -171,15 +161,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.9
+    nrf: 40.3
     nr: 43.7
-    lim: 5.8
+    lim: 3.4
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 3.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "corn crumbs"
@@ -252,8 +242,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 215–220 °C and line a baking tray (about 30 × 40 cm) with baking paper.
-2. Wash the potatoes and cut them into thin fries (about 1 × 3 cm). Spread them on one half of the tray, drizzle with the olive oil, salt, toss well and bake for 12–13 minutes at 215–220 °C.
-3. Meanwhile, set out two bowls. In one, beat the egg and add the flour, chilli flakes, oat milk, most of the lime juice, the grated lime zest, salt and pepper, then whisk smooth. Put the corn crumbs in the other.
+2. Wash the potatoes and cut them into thin fries (about 1 × 3 cm). Spread them on one half of the tray, drizzle with the olive oil, toss well and bake for 12–13 minutes at 215–220 °C.
+3. Meanwhile, set out two bowls. In one, beat the egg and add the flour, chilli flakes, oat milk, most of the lime juice, the grated lime zest and pepper, then whisk smooth. Put the corn crumbs in the other.
 4. Rinse the cod, pat it dry and cut it into pieces of about 3 × 8 cm. Dip the pieces first in the egg batter, then coat them well in the corn crumbs.
 5. When the potatoes have had their first bake, take out the tray and lay the coated cod fingers beside them. Return to the oven and bake everything for another 12–18 minutes at 215–220 °C.
 6. Scatter the finely chopped fresh mint over the fries. Serve with the crisp cod fingers, with a few drops of lime juice over the fish just before eating.

@@ -32,16 +32,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 90 ml lukewarm water
     quantity: 90
     unit: ml
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 123.3
     fiber_g: 12.3
     sugar_g: 37.4
-    sodium_mg: 336
+    sodium_mg: 298
     availableCarb_g: 111
   glycemic:
     gi: 67
@@ -122,7 +112,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -133,13 +123,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.2
+    nrf: 14.5
     nr: 28.4
-    lim: 14.2
+    lim: 14
     penalties:
       satFat: 1.8
       freeSugar: 10.4
-      sodium: 2.1
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -198,7 +188,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -214,10 +203,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Sift the flour into a bowl or onto a pastry board, make a well in the middle, crack in the egg and add a pinch of salt and about 80–100 ml of lukewarm water. Knead into an elastic, non-sticky dough, shape it into a ball, cover with a tea towel and rest for 20 minutes.
+1. Sift the flour into a bowl or onto a pastry board, make a well in the middle, crack in the egg and add about 80–100 ml of lukewarm water. Knead into an elastic, non-sticky dough, shape it into a ball, cover with a tea towel and rest for 20 minutes.
 2. On a lightly floured board, roll the dough out thinly (about 2 mm). Imagine the sheet divided in two, and on one half place small mounds of the thick plum jam 4–5 cm apart.
 3. Fold the empty half of the dough over the jam. Press the dough down firmly with your fingers between the mounds and around the edges to push out the air, then cut out the pockets with a pastry wheel or knife.
-4. Bring a large pot of lightly salted water to a rolling boil and carefully drop in the derelye. Once they float to the surface, cook for another 2–3 minutes, then lift them out with a slotted spoon and drain well.
+4. Bring a large pot of water to a rolling boil and carefully drop in the derelye. Once they float to the surface, cook for another 2–3 minutes, then lift them out with a slotted spoon and drain well.
 5. Meanwhile heat the olive oil in a frying pan, add the breadcrumbs and toast, stirring constantly, until golden brown. Roll the cooked, drained derelye in the toasted crumbs so they are coated all over.
 6. Stir the cinnamon into the honey. Serve the warm crumbed derelye straight away, drizzled generously with the cinnamon honey.
 7. Choose a thick, traditional Szatmár-style plum jam: softer jams can leak out during cooking.

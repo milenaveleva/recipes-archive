@@ -101,16 +101,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Pantry
     quantity: 0.5
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 55.2
     fiber_g: 8.4
     sugar_g: 10.9
-    sodium_mg: 1788
+    sodium_mg: 1216
     availableCarb_g: 46.8
   glycemic:
     gi: 49
@@ -162,7 +152,7 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -172,15 +162,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 2
-    band: poor
-    nrf: 16.4
-    nr: 39.7
-    lim: 23.2
+    score: 3
+    band: low
+    nrf: 21
+    nr: 39.6
+    lim: 18.6
     penalties:
       satFat: 8.7
       freeSugar: 0.3
-      sodium: 14.3
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -263,7 +253,7 @@ createdAt: "2026-12-22"
 
 1. Peel the onions and trim the fennel, then slice both thinly (set the fine fennel fronds aside for serving). Finely chop the garlic.
 2. Heat the olive oil in a heavy-based pot over medium heat, then add the sliced onion and fennel.
-3. Season with the salt and caramelise over low heat, stirring often, for about 30–35 minutes until deep golden brown.
+3. Caramelise over low heat, stirring often, for about 30–35 minutes until deep golden brown.
 4. Add the garlic and fry for 1 more minute until fragrant.
 5. Pour in 150 ml of the broth and the lemon juice, scrape up the caramelised bits from the bottom of the pot and simmer for 2–3 minutes.
 6. Add the remaining vegetable broth, the thyme sprigs and bay leaves, season with pepper, cover and simmer gently for 20 minutes.

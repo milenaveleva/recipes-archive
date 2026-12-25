@@ -69,15 +69,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -97,7 +88,7 @@ nutrition:
     carbs_g: 20.5
     fiber_g: 4.7
     sugar_g: 16.2
-    sodium_mg: 917
+    sodium_mg: 841
     availableCarb_g: 15.4
   glycemic:
     gi: 41
@@ -121,13 +112,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.2
+    nrf: 27.9
     nr: 50.5
-    lim: 23.3
+    lim: 22.6
     penalties:
       satFat: 15.3
       freeSugar: 0
-      sodium: 8
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "halloumi cheese"
@@ -206,7 +197,7 @@ createdAt: "2026-11-14"
 
 1. **Preparation and grilling:** Wash the peaches, remove the stones and cut into slices or wedges about 1 cm thick. Slice the halloumi as well.
 2. Heat a grill pan or grill and cook the cheese and peaches for about 2-3 minutes per side until they get nice grill marks.
-3. **Assembly and serving:** In a small bowl, make the dressing: mix the olive oil, balsamic vinegar, salt and pepper.
+3. **Assembly and serving:** In a small bowl, make the dressing: mix the olive oil, balsamic vinegar and pepper.
 4. Toss the rocket with the dressing, then arrange the grilled peaches and halloumi on top. Sprinkle with the mixed seeds and serve immediately.
 5. For an even more intense flavour, briefly toast the seeds in a dry pan before serving.
 6. The recipe also works very well with nectarines instead of peaches.

@@ -127,16 +127,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 94.9
     fiber_g: 14.7
     sugar_g: 15.3
-    sodium_mg: 1111
+    sodium_mg: 538
     availableCarb_g: 80.1
   glycemic:
     gi: 54
@@ -169,25 +159,25 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.2
+    nrf: 39.9
     nr: 47.1
-    lim: 10.9
+    lim: 7.2
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 7.3
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -212,7 +202,7 @@ nutrition:
     thiamin: 34
     folate: 28
     pantothenicAcid: 25
-    calcium: 23
+    calcium: 22
     vitE: 20
     riboflavin: 20
     selenium: 20
@@ -273,11 +263,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the cannellini beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Bring the vegetable stock to the boil in a saucepan with a pinch of salt. Add the bulgur, turn the heat down to the lowest setting and simmer, covered, for 12–15 minutes, until it has absorbed all the liquid. Turn off the heat, leave it to stand covered for 5 minutes, then fluff the grains with a fork.
-3. Drain the cannellini beans well. In a small bowl mix them with the finely crushed garlic, 1 tablespoon of the olive oil, half of the lemon juice and a little salt, then leave them to stand so the beans take on the flavours.
+2. Bring the vegetable stock to the boil in a saucepan. Add the bulgur, turn the heat down to the lowest setting and simmer, covered, for 12–15 minutes, until it has absorbed all the liquid. Turn off the heat, leave it to stand covered for 5 minutes, then fluff the grains with a fork.
+3. Drain the cannellini beans well. In a small bowl mix them with the finely crushed garlic, 1 tablespoon of the olive oil and half of the lemon juice, then leave them to stand so the beans take on the flavours.
 4. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes until golden, shaking the pan constantly, then tip them straight into a small bowl so they do not burn.
 5. Halve or quarter the cherry tomatoes depending on their size. Cut the sun-dried tomatoes into thin strips and slice the red onion into fine half-moons.
-6. In a large salad bowl whisk the remaining olive oil, the remaining lemon juice, a pinch of salt and freshly ground black pepper. Add the lukewarm bulgur, the marinated beans, the cherry tomatoes, the sun-dried tomatoes and the red onion, and toss gently.
+6. In a large salad bowl whisk the remaining olive oil, the remaining lemon juice and a pinch of freshly ground black pepper. Add the lukewarm bulgur, the marinated beans, the cherry tomatoes, the sun-dried tomatoes and the red onion, and toss gently.
 7. Just before serving, gently fold in the fresh rocket and sprinkle with the toasted pine nuts and freshly shaved or grated Parmesan. Serve fresh, lukewarm or at room temperature as a filling Tuscan main course.
 8. Marinating cannellini beans while warm is a classic Tuscan trick: pulses soak up the olive oil, garlic and lemon much better when dressed while still lukewarm.
 9. To make it even more filling, add olives or marinated artichoke hearts.

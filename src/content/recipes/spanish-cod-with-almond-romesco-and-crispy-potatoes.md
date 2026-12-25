@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Flavourings and spices
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Flavourings and spices
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 53.4
     fiber_g: 10.4
     sugar_g: 9.4
-    sodium_mg: 227
+    sodium_mg: 151
     availableCarb_g: 41.5
   glycemic:
     gi: 50
@@ -146,20 +136,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
-    band: high
-    nrf: 86.1
+    score: 9
+    band: excellent
+    nrf: 86.6
     nr: 90.7
-    lim: 4.6
+    lim: 4.1
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -241,11 +231,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Wash the peppers, place them on a tray lined with baking paper and roast for 25–30 minutes until the skins blacken and blister. Transfer to a bowl, cover with foil for 10 minutes, then slip off the skins and remove the seeds and cores.
-2. Wash, peel and cut the potatoes into 2 cm cubes. Parboil in lightly salted water for 8–10 minutes until half tender, then drain well and let them steam dry.
+2. Wash, peel and cut the potatoes into 2 cm cubes. Parboil in water for 8–10 minutes until half tender, then drain well and let them steam dry.
 3. Toast the almonds in a dry frying pan over medium heat for 2–3 minutes until golden, taking care not to burn them, then set aside to cool.
-4. Put the roasted peppers, toasted almonds, peeled garlic, smoked paprika, white wine vinegar, 2 tablespoons of the olive oil and a pinch of salt and black pepper into a food processor or blender. Blend into a silky yet pleasantly rustic, creamy sauce.
-5. Heat about half of the remaining olive oil in a large frying pan over medium-high heat. Add the parboiled potatoes and fry for 8–10 minutes, turning, until golden and crisp. Season with salt, pepper and half of the finely chopped parsley.
-6. Pat the cod fillets dry with kitchen paper and season both sides with salt and pepper. Heat the rest of the olive oil in the pan and sear the fish for 3–4 minutes on each side, until golden outside and juicy and flaky inside.
+4. Put the roasted peppers, toasted almonds, peeled garlic, smoked paprika, white wine vinegar, 2 tablespoons of the olive oil and a pinch of black pepper into a food processor or blender. Blend into a silky yet pleasantly rustic, creamy sauce.
+5. Heat about half of the remaining olive oil in a large frying pan over medium-high heat. Add the parboiled potatoes and fry for 8–10 minutes, turning, until golden and crisp. Season with pepper and half of the finely chopped parsley.
+6. Pat the cod fillets dry with kitchen paper and season both sides with pepper. Heat the rest of the olive oil in the pan and sear the fish for 3–4 minutes on each side, until golden outside and juicy and flaky inside.
 7. To serve, spoon plenty of romesco onto each plate, lay the seared cod on top, add the crispy potatoes alongside and scatter with the remaining parsley.
 8. The romesco keeps for 2–3 days in the fridge, so dinner can be on the table in 15 minutes.
 9. For an even creamier sauce, toast a slice of whole-grain bread in a little olive oil and blend it in with the peppers, as in the classic Spanish recipe.

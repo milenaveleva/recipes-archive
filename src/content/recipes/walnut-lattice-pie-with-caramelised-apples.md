@@ -116,16 +116,6 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 50 ml water
     quantity: 50
     unit: ml
@@ -146,7 +136,7 @@ nutrition:
     carbs_g: 49
     fiber_g: 5.6
     sugar_g: 30.8
-    sodium_mg: 51
+    sodium_mg: 35
     availableCarb_g: 42.3
   glycemic:
     gi: 53
@@ -169,13 +159,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.4
+    nrf: 10.6
     nr: 22.5
-    lim: 12.1
+    lim: 11.9
     penalties:
       satFat: 3.1
       freeSugar: 8.3
-      sodium: 0.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour with the baking powder, then stir in the salt and the finely ground walnuts. Add the olive oil, the honey and the egg yolk and bring the dough together quickly.
+1. Mix the flour with the baking powder, then stir in the finely ground walnuts. Add the olive oil, the honey and the egg yolk and bring the dough together quickly.
 2. Divide the dough into two equal parts. Wrap one half in cling film and put it in the fridge. Press the other half into the base of a 23 cm cake tin lined with baking paper. Prick it with a fork and chill for 30 minutes.
 3. Pre-bake the base in a fan oven preheated to 160 °C for 15 minutes.
 4. Wash, peel and quarter the apples, remove the cores, then cut each quarter into three slices.

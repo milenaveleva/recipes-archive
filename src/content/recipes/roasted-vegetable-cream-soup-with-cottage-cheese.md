@@ -122,15 +122,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -148,7 +139,7 @@ nutrition:
     carbs_g: 26.6
     fiber_g: 7.6
     sugar_g: 14.4
-    sodium_mg: 1045
+    sodium_mg: 663
     availableCarb_g: 18
   glycemic:
     gi: 21
@@ -160,25 +151,25 @@ nutrition:
     measuredGiPct: 15
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 9
     band: excellent
-    nrf: 103.9
-    nr: 122.3
-    lim: 18.3
+    nrf: 108.9
+    nr: 122.2
+    lim: 13.3
     penalties:
       satFat: 4.4
       freeSugar: 0.2
-      sodium: 13.7
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "cottage cheese"
@@ -257,6 +248,6 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Wash and clean the vegetables. Cut the zucchini and carrots in half, then into quarters, halve the peppers and cut the onion into quarters.
-2. Line a baking tray with baking paper, place the vegetables on it, sprinkle with dried thyme and salt, and drizzle with olive oil. Roast at 200 °C for about 25 minutes, or until the vegetables are soft.
+2. Line a baking tray with baking paper, place the vegetables on it, sprinkle with dried thyme, and drizzle with olive oil. Roast at 200 °C for about 25 minutes, or until the vegetables are soft.
 3. Chop the almonds and hazelnuts into smaller pieces, then mix with the poppy seeds. Heat a pan and toast the mixture over medium heat, stirring constantly.
-4. Put the roasted vegetables in a blender, add the vegetable broth and cottage cheese, and blend to a silky cream. Season with salt and pepper. Serve sprinkled with the toasted seeds and garnished with fresh basil.
+4. Put the roasted vegetables in a blender, add the vegetable broth and cottage cheese, and blend to a silky cream. Season with pepper. Serve sprinkled with the toasted seeds and garnished with fresh basil.

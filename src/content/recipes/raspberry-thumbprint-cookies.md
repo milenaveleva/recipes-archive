@@ -34,15 +34,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ cup tahini
     quantity: 0.5
     unit: cup
@@ -99,7 +90,7 @@ nutrition:
     carbs_g: 68.9
     fiber_g: 8.1
     sugar_g: 52.8
-    sodium_mg: 319
+    sodium_mg: 33
     availableCarb_g: 60.8
   glycemic:
     gi: 57
@@ -111,24 +102,24 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: D
-    points: 17
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 30
+    nrf: 31.8
     nr: 50.8
-    lim: 20.8
+    lim: 19
     penalties:
       satFat: 3.7
       freeSugar: 15.1
-      sodium: 2
+      sodium: 0.2
     coverage: 0.75
     energySources:
       - name: "plus 2 tbsp almond flour"
@@ -182,7 +173,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -197,7 +187,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 180°C (350°F) and line a baking tray with parchment. Whisk the almond flour, baking soda and salt in a bowl.
+1. Heat the oven to 180°C (350°F) and line a baking tray with parchment. Whisk the almond flour and baking soda in a bowl.
 2. Process the tahini, honey and vanilla in a food processor until smooth, then add the almond flour mixture and pulse to a dough. If it is too sticky to roll, chill it for 15 minutes; if it is crumbly, add water a spoonful at a time.
 3. Roll the dough into 2.5 cm balls, coat them in sesame seeds and set them on the tray about 5 cm apart. Press a thumb into the middle of each.
 4. Bake for 8–10 minutes.

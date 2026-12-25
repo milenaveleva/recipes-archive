@@ -97,13 +97,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -121,7 +114,7 @@ nutrition:
     carbs_g: 23.7
     fiber_g: 4.1
     sugar_g: 5.6
-    sodium_mg: 1697
+    sodium_mg: 1125
     availableCarb_g: 19.5
   glycemic:
     gi: 33
@@ -132,8 +125,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -143,15 +136,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 2
-    band: poor
-    nrf: 18.5
+    score: 3
+    band: low
+    nrf: 21.9
     nr: 44.4
-    lim: 25.9
+    lim: 22.4
     penalties:
       satFat: 15.5
       freeSugar: 0.1
-      sodium: 10.4
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "halloumi cheese"
@@ -229,6 +222,6 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Cook the bulgur in plenty of salted water, drain and leave to cool. Finely chop all the other tabbouleh ingredients and mix everything together.
+1. Cook the bulgur in water, drain and leave to cool. Finely chop all the other tabbouleh ingredients and mix everything together.
 2. Fry the sliced cheese in the olive oil until golden and serve with the tabbouleh.
 3. If you have a little mint at home, add it for extra freshness.

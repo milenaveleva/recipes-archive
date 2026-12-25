@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: Pantry
     quantity: 0.5
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 39.5
     fiber_g: 5.2
     sugar_g: 16.1
-    sodium_mg: 896
+    sodium_mg: 133
     availableCarb_g: 31.9
   glycemic:
     gi: 40
@@ -141,25 +131,25 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 9
     band: excellent
-    nrf: 104.7
-    nr: 116.5
-    lim: 11.7
+    nrf: 111.5
+    nr: 116.4
+    lim: 4.9
     penalties:
       satFat: 3.8
       freeSugar: 0
-      sodium: 8
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -244,7 +234,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C. Wash and dry the peppers and place them on a tray lined with baking paper. Drizzle with 1 tbsp olive oil and roast for about 15–20 minutes, until the skins are lightly charred and blistered. Take them out, cover with a bowl or foil for 10 minutes to steam, then carefully peel off the skins, cut off the tops and remove the seeds so the peppers stay whole.
 2. Finely chop the onion and garlic. In a frying pan, heat 3 tbsp of the olive oil over medium heat. Cook the onion until translucent (about 5 minutes), then add the garlic and fry for another minute until fragrant.
 3. Cut the cod into small dice or mince it finely. Add it to the onion and cook for 3–4 minutes, until the fish turns white and falls apart into fine flakes.
-4. Sprinkle over the flour and stir for 1–2 minutes in the fat, then gradually pour in the milk in a thin stream, whisking or stirring constantly so no lumps form. Cook over low heat for 3–4 minutes into a thick, creamy béchamel ragout. Season with salt, freshly ground black pepper and a pinch of nutmeg. Leave the filling to cool until lukewarm.
+4. Sprinkle over the flour and stir for 1–2 minutes in the fat, then gradually pour in the milk in a thin stream, whisking or stirring constantly so no lumps form. Cook over low heat for 3–4 minutes into a thick, creamy béchamel ragout. Season with freshly ground black pepper and a pinch of nutmeg. Leave the filling to cool until lukewarm.
 5. With a teaspoon or a piping bag, fill the peeled peppers with the cod ragout, so they are nicely full without splitting.
 6. Place the filled peppers in an ovenproof dish brushed with a little of the oil. Spoon any leftover filling around the peppers. Bake in the oven heated to 190 °C for 15–20 minutes, until heated through and lightly browned on top. Scatter with freshly chopped parsley before serving, with crusty bread or baguette.
 7. Frozen cod works perfectly: thaw it fully in the fridge and pat off the moisture with kitchen paper before using.

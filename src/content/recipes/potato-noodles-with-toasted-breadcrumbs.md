@@ -65,16 +65,6 @@ ingredients:
     fdcId: 9000124
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 500
@@ -85,7 +75,7 @@ nutrition:
     carbs_g: 82.2
     fiber_g: 11
     sugar_g: 3.8
-    sodium_mg: 649
+    sodium_mg: 267
     availableCarb_g: 71.2
   glycemic:
     gi: 73
@@ -96,8 +86,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -108,13 +98,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
+    nrf: 37.1
     nr: 42.2
-    lim: 8.4
+    lim: 5.1
     penalties:
       satFat: 2
       freeSugar: 0.8
-      sodium: 5.6
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -188,9 +178,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of generously salted water to the boil.
-2. In another pot, boil the potatoes in their skins until half-cooked. Once cool, peel them and grate them finely onto a board or into a large bowl. Add the starch, the flour, the eggs and 1 teaspoon of salt, and knead into a soft but firm dough as quickly as possible.
+1. Bring a large pot of water to the boil.
+2. In another pot, boil the potatoes in their skins until half-cooked. Once cool, peel them and grate them finely onto a board or into a large bowl. Add the starch, the flour and the eggs, and knead into a soft but firm dough as quickly as possible.
 3. On a floured surface, roll the dough into ropes about 2 cm thick, then cut them into pieces 6–8 cm long.
-4. Drop the noodles straight into the boiling salted water and cook for 6–7 minutes. Lift them out with a slotted spoon into a dish holding 2 tablespoons of warm olive oil and toss them so they do not stick together.
+4. Drop the noodles straight into the boiling water and cook for 6–7 minutes. Lift them out with a slotted spoon into a dish holding 2 tablespoons of warm olive oil and toss them so they do not stick together.
 5. Heat a frying pan over medium heat, add the breadcrumbs and toast them, stirring constantly, until golden brown. Tip the toasted crumbs into a bowl.
 6. Just before serving, quickly fry the noodles in the remaining tablespoon of olive oil, then toss them, still hot, thoroughly in the toasted breadcrumbs.

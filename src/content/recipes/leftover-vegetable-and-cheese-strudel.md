@@ -91,16 +91,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Filling
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Filling
     quantity: 1
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 39.5
     fiber_g: 8.1
     sugar_g: 8
-    sodium_mg: 1158
+    sodium_mg: 586
     availableCarb_g: 29.6
   glycemic:
     gi: 43
@@ -161,25 +151,25 @@ nutrition:
     measuredGiPct: 19
   nutriScore:
     grade: C
-    points: 9
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.5
+    nrf: 30.6
     nr: 47.4
-    lim: 21.9
+    lim: 16.8
     penalties:
       satFat: 11.3
       freeSugar: 0.3
-      sodium: 10.3
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -263,7 +253,7 @@ createdAt: "2026-12-22"
 
 1. Cut the leftover boiled or steamed mixed vegetables (such as carrot, parsley root, celeriac or peas) into small dice if needed, and drain them well.
 2. Heat a little of the olive oil in a frying pan and sweat the finely chopped onion and crushed garlic until translucent. Take off the heat, sprinkle with the sweet paprika and leave to cool slightly.
-3. In a large mixing bowl, toss together the vegetables, the onion mixture, the grated cheese, the breadcrumbs and the finely chopped parsley. Mix in 1 egg and 2 tablespoons of the plant-based sour cream, then season with salt and freshly ground black pepper.
+3. In a large mixing bowl, toss together the vegetables, the onion mixture, the grated cheese, the breadcrumbs and the finely chopped parsley. Mix in 1 egg and 2 tablespoons of the plant-based sour cream, then season with freshly ground black pepper.
 4. Preheat the oven to 190 °C and line a baking tray with baking paper. Mix the remaining olive oil with 2 tablespoons of the plant-based sour cream.
 5. Spread a clean tea towel on the work surface and lay the first filo sheet on it. Brush it thinly with the oil mixture, then lay the next sheet on top. Repeat the layering with 3–4 sheets so the pastry bakes crisp and flaky.
 6. Pile the vegetable and cheese filling onto the bottom third of the pastry, fold in the edges, then roll up the strudel tightly with the help of the tea towel. Place it on the tray seam side down.

@@ -55,16 +55,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Frying and seasoning
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 11.7
     fiber_g: 1.6
     sugar_g: 1.9
-    sodium_mg: 734
+    sodium_mg: 162
     availableCarb_g: 10.1
   glycemic:
     gi: 40
@@ -134,25 +124,25 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: 0
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36
-    nr: 52.2
-    lim: 16.1
+    nrf: 44.6
+    nr: 52.1
+    lim: 7.5
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 11.1
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "hake fillets"
@@ -228,9 +218,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the thawed hake fillets thoroughly dry with kitchen paper, then cut them into even pieces about 5–6 cm long. Sprinkle both sides with salt and freshly ground black pepper and a few drops of fresh lemon juice. Leave for 5–10 minutes so the flavours penetrate the fish.
-2. Make the garlic sauce: stir the finely grated or crushed garlic, a teaspoon of fresh lemon juice and a pinch of salt into the Greek yogurt. Mix well, then chill until serving so the flavours come together.
-3. Set up the coating in two deep plates: put the flour in one, and loosely beat the eggs with a pinch of salt with a fork in the other.
+1. Pat the thawed hake fillets thoroughly dry with kitchen paper, then cut them into even pieces about 5–6 cm long. Sprinkle both sides with freshly ground black pepper and a few drops of fresh lemon juice. Leave for 5–10 minutes so the flavours penetrate the fish.
+2. Make the garlic sauce: stir the finely grated or crushed garlic and a teaspoon of fresh lemon juice into the Greek yogurt. Mix well, then chill until serving so the flavours come together.
+3. Set up the coating in two deep plates: put the flour in one, and loosely beat the eggs with a fork in the other.
 4. In a wide, heavy frying pan heat the olive oil over medium heat. The oil is ready when a drop of egg sizzles immediately.
 5. Dust the fish pieces thinly in the flour (shake off the excess), then dip them in the beaten egg so they are coated all over.
 6. Lay the coated hake pieces in the hot oil and fry for 2–3 minutes per side, until the coating is beautifully golden and crisp and the fish stays juicy and tender inside. Lift them onto a plate lined with kitchen paper to absorb the excess oil.

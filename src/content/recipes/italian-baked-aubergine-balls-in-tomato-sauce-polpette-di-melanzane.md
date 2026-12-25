@@ -60,16 +60,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Aubergine balls
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Aubergine balls
     quantity: 1
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 40.5
     fiber_g: 11.1
     sugar_g: 13.6
-    sodium_mg: 1290
+    sodium_mg: 717
     availableCarb_g: 29.2
   glycemic:
     gi: 46
@@ -148,26 +138,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 58
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
+    nrf: 37.8
     nr: 55.2
-    lim: 22.9
+    lim: 17.4
     penalties:
       satFat: 9.7
       freeSugar: 0.8
-      sodium: 12.4
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
@@ -250,10 +240,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Wash the aubergines, halve them lengthwise and score the flesh in a criss-cross pattern. Brush with a little olive oil, salt lightly and place cut side down on a baking tray lined with baking paper. Roast for 25–30 minutes, until completely soft inside.
+1. Preheat the oven to 200 °C. Wash the aubergines, halve them lengthwise and score the flesh in a criss-cross pattern. Brush with a little olive oil and place cut side down on a baking tray lined with baking paper. Roast for 25–30 minutes, until completely soft inside.
 2. Leave the roasted aubergines to cool slightly, then scoop the soft flesh into a bowl with a spoon. Chop it to a pulp with a fork or knife; if it is too wet, press out the excess liquid in a sieve.
-3. Add the breadcrumbs, the egg, half of the grated Parmesan, one finely crushed garlic clove, half of the dried oregano, and salt and pepper to the aubergine pulp. Knead into an even, mouldable mixture and shape it into walnut-sized balls.
-4. Heat 2 tablespoons of olive oil in a frying pan, add the remaining 2 chopped garlic cloves and fry for half a minute. Add the chopped tomatoes, the rest of the oregano, salt and pepper and simmer gently for 5 minutes. Stir in half of the chopped fresh basil.
+3. Add the breadcrumbs, the egg, half of the grated Parmesan, one finely crushed garlic clove, half of the dried oregano, and pepper to the aubergine pulp. Knead into an even, mouldable mixture and shape it into walnut-sized balls.
+4. Heat 2 tablespoons of olive oil in a frying pan, add the remaining 2 chopped garlic cloves and fry for half a minute. Add the chopped tomatoes, the rest of the oregano and pepper and simmer gently for 5 minutes. Stir in half of the chopped fresh basil.
 5. Pour the thick tomato sauce into a medium baking dish and arrange the aubergine balls evenly in it.
 6. Tear the mozzarella over the top, sprinkle with the remaining grated Parmesan and drizzle with a few drops of olive oil.
 7. Bake at 200 °C for 20–25 minutes, until the balls are cooked through, the sauce is bubbling and the mozzarella is golden on top. Scatter with fresh basil leaves and serve with crusty whole-wheat bread.

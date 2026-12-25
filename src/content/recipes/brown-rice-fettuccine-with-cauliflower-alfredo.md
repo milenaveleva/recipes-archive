@@ -60,15 +60,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¼ tsp ground black pepper
     quantity: 0.25
     unit: tsp
@@ -106,7 +97,7 @@ nutrition:
     carbs_g: 72.2
     fiber_g: 4.5
     sugar_g: 3.8
-    sodium_mg: 824
+    sodium_mg: 61
     availableCarb_g: 66.1
   glycemic:
     gi: 49
@@ -117,26 +108,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 4
-    band: low
-    nrf: 26.2
+    score: 5
+    band: moderate
+    nrf: 35.8
     nr: 36.9
-    lim: 10.7
+    lim: 1
     penalties:
       satFat: 0.2
       freeSugar: 0.1
-      sodium: 10.4
+      sodium: 0.8
     coverage: 0.54
     energySources:
       - name: "brown rice fettuccine"
@@ -151,7 +142,7 @@ nutrition:
     folate: 16
     pantothenicAcid: 14
     vitB6: 14
-    manganese: 13
+    manganese: 12
     choline: 10
     potassium: 10
   processing:
@@ -207,6 +198,6 @@ updatedAt: "2026-12-22"
 
 1. Steam the cauliflower, covered, for 5–10 minutes until tender.
 2. Cook the onion in a small dry pan for 2–3 minutes until translucent, then add the garlic and cook for 2 minutes more.
-3. Blend the cauliflower, onion and garlic with the almond milk, lemon juice, salt and pepper until smooth.
-4. Boil the fettuccine in salted water until al dente and drain. Toss with the sauce and serve topped with parsley and a little more black pepper.
+3. Blend the cauliflower, onion and garlic with the almond milk, lemon juice and pepper until smooth.
+4. Boil the fettuccine in water until al dente and drain. Toss with the sauce and serve topped with parsley and a little more black pepper.
 5. Lentil or chickpea pasta, or zucchini or sweet potato noodles, all work in place of the fettuccine.

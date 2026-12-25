@@ -85,15 +85,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: 3/4 tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 242
@@ -104,7 +95,7 @@ nutrition:
     carbs_g: 23.3
     fiber_g: 3.2
     sugar_g: 2.1
-    sodium_mg: 165
+    sodium_mg: 22
     availableCarb_g: 20.2
   glycemic:
     gi: 69
@@ -115,8 +106,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -127,13 +118,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.3
+    nrf: 19.9
     nr: 26.3
-    lim: 9
+    lim: 6.4
     penalties:
       satFat: 4.6
       freeSugar: 1.4
-      sodium: 3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -201,7 +192,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In the bowl of a food processor, mix the flour and salt.
+1. In the bowl of a food processor, mix the flour.
 2. Mix the olive oil with the honey. Crumble the yeast into the lukewarm milk and stir.
 3. Make a well in the centre of the flour, pour in the yeasted milk and add the 3 eggs. Knead on a medium speed for 5 minutes.
 4. Gradually add the honeyed olive oil to the dough in small portions, adding the next only when the dough has fully absorbed the previous one. Knead for another 4 minutes into a smooth, glossy dough. Cover with a clean tea towel and leave to rise in a warm place for 2 hours until doubled in size.

@@ -106,13 +106,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 1915
@@ -123,7 +116,7 @@ nutrition:
     carbs_g: 174.1
     fiber_g: 18.2
     sugar_g: 49.4
-    sodium_mg: 241
+    sodium_mg: 165
     availableCarb_g: 156
   glycemic:
     gi: 65
@@ -146,13 +139,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.9
+    nrf: 18.1
     nr: 27.7
-    lim: 9.8
+    lim: 9.6
     penalties:
       satFat: 5
       freeSugar: 4.3
-      sodium: 0.5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -234,7 +227,7 @@ createdAt: "2026-12-22"
 
 1. Crumble the yeast into a bowl, add 1 teaspoon of the honey and 2 tablespoons of the lukewarm oat milk, and leave the starter to rise at room temperature for 10 minutes.
 2. Warm the rest of the oat milk gently in a small saucepan and stir in two thirds of the 5½ tablespoons of olive oil.
-3. Sift the flour into a bowl, add a pinch of salt, about a third of the remaining honey and the egg, then pour in the oat milk mixture and the risen yeast. Work it into a smooth dough, dust with a little flour and leave it to rise in a warm place for 1 hour, until at least doubled in volume.
+3. Sift the flour into a bowl, add about a third of the remaining honey and the egg, then pour in the oat milk mixture and the risen yeast. Work it into a smooth dough, dust with a little flour and leave it to rise in a warm place for 1 hour, until at least doubled in volume.
 4. Preheat the oven to 160 °C. Grease a baking tin with some of the 3 tablespoons of olive oil.
 5. On a floured surface, shape the risen dough into a rope about 3 cm thick, cut it into equal pieces, then roll them into small balls between your palms.
 6. Place the balls side by side in the greased tin. Brush each one on all sides with the olive oil. Bake in the preheated oven for 20 minutes, until golden brown.

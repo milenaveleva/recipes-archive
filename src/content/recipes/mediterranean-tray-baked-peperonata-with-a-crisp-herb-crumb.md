@@ -99,16 +99,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 30.4
     fiber_g: 6.2
     sugar_g: 13.4
-    sodium_mg: 1057
+    sodium_mg: 484
     availableCarb_g: 22.9
   glycemic:
     gi: 35
@@ -170,25 +160,25 @@ nutrition:
     measuredGiPct: 24
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
     score: 9
     band: excellent
-    nrf: 127
+    nrf: 134.7
     nr: 148
-    lim: 21.1
+    lim: 13.2
     penalties:
       satFat: 6.3
       freeSugar: 0.4
-      sodium: 14.5
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -271,7 +261,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C. Wash and deseed the pointed and yellow peppers, then cut them into strips about 2–3 cm wide. Peel the red onions and cut into thin wedges; crush or finely chop the garlic. Halve the cherry tomatoes.
 2. In a small bowl, mix the breadcrumbs with the finely grated parmesan, a little of the oregano and 1 tablespoon of the olive oil to make a crumbly, slightly moist seasoned mixture.
-3. Arrange the pepper strips, red onion, crushed garlic and halved cherry tomatoes in a large baking tray or ovenproof dish. Scatter over the drained olives and capers. Drizzle with the remaining olive oil, season with the rest of the oregano, the salt and freshly ground black pepper, and toss well so the oil and spices coat the vegetables evenly.
+3. Arrange the pepper strips, red onion, crushed garlic and halved cherry tomatoes in a large baking tray or ovenproof dish. Scatter over the drained olives and capers. Drizzle with the remaining olive oil, season with the rest of the oregano and the freshly ground black pepper, and toss well so the oil and spices coat the vegetables evenly.
 4. Roast in the preheated oven at 200 °C for about 25 minutes until the vegetables are soft and the edges of the peppers begin to caramelise.
 5. Take the tray out, scatter the parmesan crumb evenly over the top, then return to the oven for another 10–12 minutes until golden and crisp.
 6. Leave the peperonata to rest for 5 minutes out of the oven, then scatter with fresh basil leaves before serving. Serve warm or lukewarm with crusty whole-grain sourdough, or as a light Mediterranean side.

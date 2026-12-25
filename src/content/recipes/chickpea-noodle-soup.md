@@ -124,13 +124,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 686
@@ -141,7 +134,7 @@ nutrition:
     carbs_g: 139
     fiber_g: 13.2
     sugar_g: 12.8
-    sodium_mg: 297
+    sodium_mg: 106
     availableCarb_g: 125.3
   glycemic:
     gi: 46
@@ -158,20 +151,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
+    nrf: 34.6
     nr: 35.6
-    lim: 2.2
+    lim: 1
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 1.9
+      sodium: 0.7
     coverage: 0.58
     energySources:
       - name: "brown rice fusilli"
@@ -192,7 +185,7 @@ nutrition:
     iron: 26
     vitC: 22
     thiamin: 21
-    potassium: 18
+    potassium: 17
     zinc: 16
     pantothenicAcid: 15
     riboflavin: 14
@@ -248,5 +241,5 @@ updatedAt: "2026-12-22"
 1. Soak the chickpeas overnight, drain, then simmer in fresh water for about 1 hour until tender. Drain.
 2. Cook the onion, carrot and celery in a large non-stick pot over medium-high heat for 5–7 minutes until the onion softens, adding a splash of water if they stick.
 3. Add the water, onion powder, garlic powder, turmeric, dried parsley, oregano, chickpeas and pasta. Bring to a boil, then simmer for 13–18 minutes until the pasta and vegetables are tender.
-4. Stir in the fresh parsley, season with salt and serve hot.
+4. Stir in the fresh parsley and serve hot.
 5. Vegetable broth gives a fuller flavour than water.

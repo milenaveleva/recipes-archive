@@ -127,16 +127,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 559
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 77.7
     fiber_g: 5.4
     sugar_g: 7.5
-    sodium_mg: 579
+    sodium_mg: 503
     availableCarb_g: 72.2
   glycemic:
     gi: 63
@@ -168,15 +158,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39
+    nrf: 39.6
     nr: 47.1
-    lim: 8.1
+    lim: 7.5
     penalties:
       satFat: 3.2
       freeSugar: 0.4
-      sodium: 4.5
+      sodium: 3.9
     coverage: 0.62
     energySources:
       - name: "brown short-grain rice"
@@ -251,8 +241,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the rice thoroughly, then put it in a pan. Add the water (about 375 ml) and the sesame oil. Salt it, cover and bring to the boil. Then lower the heat and cook until the rice is tender and has absorbed the water. Take it off the heat and leave it to rest, covered.
-2. Make the filling. Drain the tuna, then mix it with the Greek yogurt and the sriracha. Cut the cucumber, carrot and cabbage into thin strips (as long as the nori sheet). Salt the cucumber and cabbage lightly and put them in the fridge. Fry the carrot on all sides in a frying pan with the sunflower oil, then let it cool.
-3. Beat the eggs with a fork and season with salt. Cook a thin omelette in a non-stick frying pan. When it has set, turn it over, then let it cool and cut it into thin strips.
+1. Rinse the rice thoroughly, then put it in a pan. Add the water (about 375 ml) and the sesame oil. Cover and bring to the boil. Then lower the heat and cook until the rice is tender and has absorbed the water. Take it off the heat and leave it to rest, covered.
+2. Make the filling. Drain the tuna, then mix it with the Greek yogurt and the sriracha. Cut the cucumber, carrot and cabbage into thin strips (as long as the nori sheet). Put the cucumber and cabbage in the fridge. Fry the carrot on all sides in a frying pan with the sunflower oil, then let it cool.
+3. Beat the eggs with a fork. Cook a thin omelette in a non-stick frying pan. When it has set, turn it over, then let it cool and cut it into thin strips.
 4. To assemble, place a nori sheet shiny side down on a bamboo rolling mat. With wet fingers, spread the cooled rice over it, leaving a strip of about 1 cm free along one edge. Pile the tuna mixture along the other edge, then lay the carrot, cabbage, cucumber and egg strips next to it. Moisten the free strip lightly.
 5. Using the bamboo mat, roll it up tightly. Cut the rolls into slices about 1 cm thick with a wet knife.

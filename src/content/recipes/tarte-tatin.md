@@ -79,15 +79,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 567
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 71.5
     fiber_g: 8.2
     sugar_g: 32
-    sodium_mg: 30
+    sodium_mg: 4
     availableCarb_g: 62.5
   glycemic:
     gi: 61
@@ -121,13 +112,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.1
+    nrf: 10.3
     nr: 21.2
-    lim: 11.1
+    lim: 10.9
     penalties:
       satFat: 3.6
       freeSugar: 7.2
-      sodium: 0.2
+      sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -196,7 +187,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Weigh the flour into a bowl and add a pinch of salt. Add the pastry olive oil and the water and quickly bring together into a dough. Wrap in cling film and chill while you prepare the apples.
+1. Weigh the flour into a bowl. Add the pastry olive oil and the water and quickly bring together into a dough. Wrap in cling film and chill while you prepare the apples.
 2. Peel and core the apples and cut them into quarters.
 3. For the caramel, warm the remaining olive oil in an ovenproof frying pan, then gradually add the honey. Heat over a medium flame until it turns a nice amber colour. Take care not to let it burn or it will turn bitter.
 4. Arrange the apple quarters in the caramel and cook over a medium heat for about 10 minutes so the fruit softens slightly and takes on the caramel flavour. Sprinkle with the ground cinnamon.

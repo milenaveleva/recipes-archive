@@ -80,16 +80,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.5
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 40 g honey
     group: Coconut coating
     quantity: 40
@@ -206,7 +196,7 @@ nutrition:
     carbs_g: 153.7
     fiber_g: 16
     sugar_g: 42.8
-    sodium_mg: 302
+    sodium_mg: 254
     availableCarb_g: 137.7
   glycemic:
     gi: 67
@@ -229,13 +219,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.8
+    nrf: 11
     nr: 23.8
-    lim: 13
+    lim: 12.8
     penalties:
       satFat: 6
       freeSugar: 5.8
-      sodium: 1.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -312,7 +302,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the dough, sprinkle the yeast into the lukewarm oat milk, then stir in the honey and the egg yolks. Add the olive oil, lemon zest and salt to the flour, mix, then knead for 20 minutes. Leave to rise at room temperature for about 40-60 minutes, until doubled.
+1. For the dough, sprinkle the yeast into the lukewarm oat milk, then stir in the honey and the egg yolks. Add the olive oil and lemon zest to the flour, mix, then knead for 20 minutes. Leave to rise at room temperature for about 40-60 minutes, until doubled.
 2. For the coating, mix the desiccated coconut, the baking powder and the honey in a bowl.
 3. Turn the risen dough out onto a floured board and, without kneading, cut it into 4-5 cm pieces with a cutter dipped in flour. Dip the pieces first in the olive oil, then in the honeyed coconut, and arrange them a little apart in an oiled and floured bundt tin. Scatter coconut chips over each layer. Cover and leave to rise for 30 minutes, then bake in an oven preheated to 180°C for 10 minutes, then at 160°C for another 20 minutes.
-4. For the vanilla custard, mix the vanilla seeds and the scraped pod into 90 % of the oat milk and heat it with the honey, then add the cornstarch mixed into the remaining oat milk and cook for 1-2 minutes. Take off the heat and stir in the olive oil and a pinch of salt.
+4. For the vanilla custard, mix the vanilla seeds and the scraped pod into 90 % of the oat milk and heat it with the honey, then add the cornstarch mixed into the remaining oat milk and cook for 1-2 minutes. Take off the heat and stir in the olive oil.

@@ -25,16 +25,6 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 9½ tbsp extra virgin olive oil
     group: Pastry
     quantity: 9.5
@@ -126,16 +116,6 @@ ingredients:
     fdcId: 82011009
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    group: Filling
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, a pinch
     group: Filling
     item: black pepper
@@ -174,7 +154,7 @@ nutrition:
     carbs_g: 38
     fiber_g: 4.7
     sugar_g: 1.6
-    sodium_mg: 329
+    sodium_mg: 113
     availableCarb_g: 33.3
   glycemic:
     gi: 61
@@ -185,8 +165,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -198,13 +178,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 43.8
-    lim: 7.7
+    nrf: 37.9
+    nr: 43.7
+    lim: 5.9
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 2.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -278,11 +258,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pastry: mix the flour and salt in a large bowl and work in the oil with your fingertips until the mixture looks like coarse crumbs.
+1. Pastry: mix the flour in a large bowl and work in the oil with your fingertips until the mixture looks like coarse crumbs.
 2. Stir the cold water and vinegar together, sprinkle over the flour and bring it together with a knife or your hands, stopping as soon as it forms a dough.
 3. Shape into a disc, wrap and chill for at least 30 minutes. Heat the oven to 180 °C.
 4. Roll the dough out between two sheets of baking paper, dusting with a little flour, to fit a 25 cm tart tin. Press it in, trim the edges, prick the base all over and chill for another 15–20 minutes.
 5. Line the case with baking paper, fill with baking weights or rice and bake for 15 minutes, then remove the weights and bake for 5–10 minutes more, until dry and lightly golden. Let it cool a little.
-6. Filling: process the tofu, garlic-infused oil, lemon juice, vinegar, miso, nutritional yeast, salt, pepper and basil until smooth and creamy.
+6. Filling: process the tofu, garlic-infused oil, lemon juice, vinegar, miso, nutritional yeast, pepper and basil until smooth and creamy.
 7. Thaw the spinach and squeeze out as much liquid as you can in a clean towel, then mix it into the tofu.
 8. Spread the filling in the pastry case, level the top and bake uncovered for 28–30 minutes. Cool before slicing and serve with vegetables.

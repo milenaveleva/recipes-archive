@@ -126,16 +126,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Ingredients
     quantity: 0.5
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 33.4
     fiber_g: 7.3
     sugar_g: 8.3
-    sodium_mg: 1206
+    sodium_mg: 634
     availableCarb_g: 26.1
   glycemic:
     gi: 24
@@ -168,25 +158,25 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 7
     band: high
-    nrf: 49.7
+    nrf: 55.5
     nr: 65.2
-    lim: 15.5
+    lim: 9.7
     penalties:
       satFat: 3.1
       freeSugar: 0.1
-      sodium: 12.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -270,12 +260,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Rinse the cod fillet, pat it dry with kitchen paper, then cut into larger pieces of 4–5 cm. Season lightly with salt and pepper.
+2. Rinse the cod fillet, pat it dry with kitchen paper, then cut into larger pieces of 4–5 cm. Season lightly with pepper.
 3. Finely dice the onion and chop or crush the garlic. Drain the chickpeas and rinse well under cold water. Wash the fresh spinach and drain.
 4. Hard-boil the eggs (about 9–10 minutes from boiling), cool them in cold water, peel, then halve or cut into wedges for serving.
 5. Heat the extra virgin olive oil in a deep, heavy-bottomed pan over medium heat. Add the diced onion and sweat until translucent, about 5 minutes.
 6. Stir in the crushed garlic, the smoked paprika and the ground cumin. Fry for half a minute until fragrant (take care the paprika does not burn!).
-7. Add the chopped tomatoes, the rinsed chickpeas and the bay leaves, then pour in the vegetable stock. Season with salt and pepper and bring to the boil, then simmer, covered, over low heat for 15 minutes so the flavours come together.
+7. Add the chopped tomatoes, the rinsed chickpeas and the bay leaves, then pour in the vegetable stock. Season with pepper and bring to the boil, then simmer, covered, over low heat for 15 minutes so the flavours come together.
 8. Stir the fresh spinach leaves into the simmering stew (they wilt in 1–2 minutes), then lay the cod pieces on top. Press them gently into the liquid, cover and simmer over low heat for 6–8 minutes, until the fish is tender and flakes.
 9. Take the stew off the heat and carefully remove the bay leaves. Arrange the halved hard-boiled eggs on top. Serve warm in deep plates, with crusty bread alongside.
 10. For a creamier, thicker stew, blend a fifth of the chickpeas with some of the stock using a stick blender before adding the fish, then stir it back in.

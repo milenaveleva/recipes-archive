@@ -56,16 +56,6 @@ ingredients:
     fdcId: 92005020
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 277
@@ -76,7 +66,7 @@ nutrition:
     carbs_g: 42.5
     fiber_g: 5.3
     sugar_g: 1.5
-    sodium_mg: 404
+    sodium_mg: 22
     availableCarb_g: 37.2
   glycemic:
     gi: 75
@@ -87,25 +77,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
+    nrf: 38.2
     nr: 41.2
-    lim: 9
+    lim: 3
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 6.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -173,6 +163,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins until half-cooked. Once cool, peel them and grate them finely onto a board or into a large bowl. Add the starch, the flour, the egg and 1 teaspoon of salt, and quickly work everything into a soft but firm dough with a wooden spoon or by hand.
+1. Boil the potatoes in their skins until half-cooked. Once cool, peel them and grate them finely onto a board or into a large bowl. Add the starch, the flour and the egg, and quickly work everything into a soft but firm dough with a wooden spoon or by hand.
 2. On a floured table or board, shape the dough into a log and divide it into equal pieces. Shape them by hand into cakes about 8 cm across and 6 mm thick.
 3. Heat the olive oil in a frying pan over medium heat and fry the cakes until golden brown on both sides.

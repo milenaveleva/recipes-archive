@@ -73,16 +73,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Frying and seasoning
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 79.9
     fiber_g: 13.7
     sugar_g: 9.6
-    sodium_mg: 744
+    sodium_mg: 172
     availableCarb_g: 65.2
   glycemic:
     gi: 50
@@ -140,8 +130,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -151,15 +141,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.9
+    nrf: 27.7
     nr: 33.1
-    lim: 9.2
+    lim: 5.4
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -242,9 +232,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the parsnips, halve them lengthways and cut into thin half-moons. Crush or finely chop the garlic. Wash the sage leaves and pat them dry. Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then chop roughly.
-2. Bring a large pot of water to the boil, salt it well and cook the tagliatelle 1 minute less than the packet says (al dente). Before draining, set aside 150–200 ml of the cooking water for the sauce.
+2. Bring a large pot of water to the boil and cook the tagliatelle 1 minute less than the packet says (al dente). Before draining, set aside 150–200 ml of the cooking water for the sauce.
 3. In a large frying pan, heat the 2 tablespoons of olive oil and half of the remaining olive oil over medium heat. Add the parsnip and fry for 8–10 minutes, stirring now and then, until caramelised, sweet-smelling and golden.
-4. Add the garlic, the sage leaves and the rest of the olive oil. Fry for 2 more minutes, until the sage leaves are crisp. Season with salt and freshly ground black pepper.
+4. Add the garlic, the sage leaves and the rest of the olive oil. Fry for 2 more minutes, until the sage leaves are crisp. Season with freshly ground black pepper.
 5. Add the cooked tagliatelle straight to the pan with the parsnip. Pour in some of the reserved cooking water and toss briskly for 1 minute so the starchy water and oil form a creamy emulsion.
 6. Take the pan off the heat, sprinkle with half the grated Parmesan, grate over a little lemon zest and squeeze in a few drops of lemon juice for freshness. Toss well.
 7. Serve the pasta in deep plates, topped with the crunchy toasted walnuts and the remaining Parmesan. Eat straight away, while hot.

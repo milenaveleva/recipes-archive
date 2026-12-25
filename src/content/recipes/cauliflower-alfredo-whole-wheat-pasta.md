@@ -94,13 +94,6 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -118,7 +111,7 @@ nutrition:
     carbs_g: 71
     fiber_g: 11.7
     sugar_g: 6.3
-    sodium_mg: 330
+    sodium_mg: 44
     availableCarb_g: 57.7
   glycemic:
     gi: 48
@@ -129,8 +122,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -140,15 +133,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.3
+    score: 7
+    band: high
+    nrf: 48.4
     nr: 50.6
-    lim: 5.3
+    lim: 2.3
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 3.5
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -232,6 +225,6 @@ createdAt: "2026-11-14"
 1. Meanwhile, cook the pasta according to the package instructions. Drain, return it to the pot and set aside.
 2. Steam the cauliflower in a pot of water for 8-15 minutes until tender, then drain well.
 3. In a small pan, heat the oil, add the finely chopped onion and garlic and cook over low heat for 4-5 minutes until soft and fragrant. Take care not to burn them.
-4. Put the softened cauliflower, the sautéed onion and garlic, the milk, nutritional yeast, lemon juice, salt and pepper into a high-powered blender. Blend until you get a very smooth, creamy sauce. Taste and adjust the seasoning if needed.
-5. Pour the cauliflower sauce into the pot with the pasta and mix thoroughly. Heat over low-medium heat until everything is hot. Because the pasta mellows the flavour of the sauce, taste it and add more salt, pepper, lemon or other seasoning if needed.
-6. To serve, divide the warm pasta among plates and sprinkle with a little more salt and pepper. Squeeze over a little lemon juice and garnish with freshly chopped parsley. If you like, add your favourite cooked vegetables, such as broccoli, peas, leeks, asparagus or pumpkin.
+4. Put the softened cauliflower, the sautéed onion and garlic, the milk, nutritional yeast, lemon juice and pepper into a high-powered blender. Blend until you get a very smooth, creamy sauce. Taste and adjust the seasoning if needed.
+5. Pour the cauliflower sauce into the pot with the pasta and mix thoroughly. Heat over low-medium heat until everything is hot. Because the pasta mellows the flavour of the sauce, taste it and add more pepper, lemon or other seasoning if needed.
+6. To serve, divide the warm pasta among plates and sprinkle with a little more pepper. Squeeze over a little lemon juice and garnish with freshly chopped parsley. If you like, add your favourite cooked vegetables, such as broccoli, peas, leeks, asparagus or pumpkin.

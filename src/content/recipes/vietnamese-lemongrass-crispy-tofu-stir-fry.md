@@ -245,7 +245,7 @@ createdAt: "2026-12-22"
 
 1. Drain the tofu and press out the excess moisture firmly with kitchen paper, then cut it into even 2 cm cubes. Toss them in the cornflour so every side is thinly coated.
 2. Remove the woody outer leaves of the lemongrass, then split the tender inner stalk lengthwise and chop it very finely. Finely chop the garlic, the shallots and the deseeded red chilli too. Slice the spring onions, keeping the green tops for garnish.
-3. In a small bowl, stir the soy sauce with the honey and 1 tbsp water until the honey dissolves. Rinse the jasmine rice, then cook it in twice its volume of lightly salted water for about 12–14 minutes until tender, and leave it to rest covered.
+3. In a small bowl, stir the soy sauce with the honey and 1 tbsp water until the honey dissolves. Rinse the jasmine rice, then cook it in twice its volume of water for about 12–14 minutes until tender, and leave it to rest covered.
 4. Heat a wok or deep frying pan over high heat and pour in two thirds of the sunflower oil (about 20 ml). Add the coated tofu cubes and fry for 4–5 minutes, shaking the pan, until golden and crisp on every side. Lift the tofu out onto a plate.
 5. Pour the rest of the oil into the hot wok, then add the chopped lemongrass, garlic, shallots, the white parts of the spring onions and the chilli. Fry for about 1 minute, stirring constantly, until it smells intensely fresh and citrusy.
 6. Return the crisp tofu to the wok with the aromatics, pour over the soy sauce mixture and toss over high heat for 1 minute so the lemongrass glaze coats the crisp pieces evenly.

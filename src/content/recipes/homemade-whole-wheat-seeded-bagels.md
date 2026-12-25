@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1¾ tsp Himalayan salt
-    group: Dough and topping
-    quantity: 1.75
-    unit: tsp
-    item: Himalayan salt
-    grams: 10.5
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 20 g poppy seeds
     group: Dough and topping
     quantity: 20
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 48.6
     fiber_g: 7.7
     sugar_g: 2.7
-    sodium_mg: 546
+    sodium_mg: 46
     availableCarb_g: 40.8
   glycemic:
     gi: 69
@@ -147,25 +137,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 25.3
+    score: 5
+    band: moderate
+    nrf: 32.3
     nr: 38
-    lim: 12.7
+    lim: 5.7
     penalties:
       satFat: 3.7
       freeSugar: 1.3
-      sodium: 7.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pour 300 ml of water into a mixing bowl. Add all the other dough ingredients except the salt and start kneading. The dough will be fairly stiff, but if it feels too dry, add another 10 ml of water. After 5 minutes of kneading, add the salt and knead for another 5 minutes. Cover with a tea towel and leave to rise in a warm place for 1 hour.
+1. Pour 300 ml of water into a mixing bowl. Add all the other dough ingredients and start kneading. The dough will be fairly stiff, but if it feels too dry, add another 10 ml of water. After 5 minutes of kneading and knead for another 5 minutes. Cover with a tea towel and leave to rise in a warm place for 1 hour.
 2. Divide the risen dough into 8 equal pieces (about 100-110 g each). Shape them into balls. Take the first ball, flatten it slightly and push a hole through the middle with your finger or the end of a wooden spoon. Widen the hole to about 3-4 cm across. Place the bagels on a floured surface and leave to rise for another 30 minutes under a tea towel.
 3. Preheat the oven to 250 °C (top and bottom heat). Bring water to the boil in a wide saucepan. Boil the bagels three at a time for 1 minute on each side. Lift them out and place them briefly on a tea towel to drain, but do not leave them there long or they will stick. Sprinkle the tops with poppy and sesame seeds, then place them on a baking tray lined with baking paper. Put a small dish of hot water at the bottom of the oven to create steam during baking. Bake the bagels in the middle of the oven for about 15 minutes.
 4. Cut the finished bagels in half and fill them to taste with cream cheese, cheddar, a fried egg and fresh vegetables.

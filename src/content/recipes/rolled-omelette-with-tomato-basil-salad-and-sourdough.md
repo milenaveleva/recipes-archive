@@ -66,15 +66,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 403
@@ -85,7 +76,7 @@ nutrition:
     carbs_g: 35.1
     fiber_g: 5.6
     sugar_g: 6.3
-    sodium_mg: 543
+    sodium_mg: 466
     availableCarb_g: 29.4
   glycemic:
     gi: 60
@@ -107,15 +98,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.8
+    nrf: 39.6
     nr: 51.1
-    lim: 12.3
+    lim: 11.5
     penalties:
       satFat: 5.2
       freeSugar: 1.3
-      sodium: 5.8
+      sodium: 5
     coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
@@ -191,7 +182,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Slice the tomatoes into thin half-moons, then mix them in a small bowl with the finely chopped basil, salt and pepper.
-2. Beat the eggs in a medium bowl and season with salt and pepper. Heat the oil in a frying pan (about 18 cm across), pour in the eggs and stir over low-medium heat until most of the omelette has set. Then turn the heat to the lowest setting and wait until the surface is glossy but no longer runny. Roll up the finished omelette and slide it onto a plate.
+1. Slice the tomatoes into thin half-moons, then mix them in a small bowl with the finely chopped basil and pepper.
+2. Beat the eggs in a medium bowl and season with pepper. Heat the oil in a frying pan (about 18 cm across), pour in the eggs and stir over low-medium heat until most of the omelette has set. Then turn the heat to the lowest setting and wait until the surface is glossy but no longer runny. Roll up the finished omelette and slide it onto a plate.
 3. Serve with fresh sourdough bread and the tomato and basil salad.
 4. For a richer flavour, sprinkle a little grated Parmesan on top.

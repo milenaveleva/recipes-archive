@@ -25,16 +25,6 @@ ingredients:
     fdcId: 2710835
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: For the sopes
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 190 ml lukewarm water
     group: For the sopes
     quantity: 190
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 65.7
     fiber_g: 8.7
     sugar_g: 3.6
-    sodium_mg: 1051
+    sodium_mg: 479
     availableCarb_g: 57
   glycemic:
     gi: 52
@@ -180,26 +170,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.76
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.7
+    nrf: 28.9
     nr: 40
-    lim: 16.3
+    lim: 11
     penalties:
       satFat: 6.5
       freeSugar: 0.1
-      sodium: 9.8
+      sodium: 4.4
     coverage: 0.76
     energySources:
       - name: "masa harina"
@@ -280,7 +270,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Mix the masa harina with the salt in a bowl, then gradually add about 180–200 ml lukewarm water until you have a soft dough that holds its shape.
+2. Mix the masa harina in a bowl, then gradually add about 180–200 ml lukewarm water until you have a soft dough that holds its shape.
 3. Divide the dough into 8 equal balls and flatten them into discs about 1 cm thick. Cook them in a dry, hot pan for 1–2 minutes on each side until they form a crust.
 4. Take the discs off the heat and, while still warm, pinch up the edges with your fingers to form a small rim. Then fry them in 3 tbsp hot oil until crisp on both sides.
 5. Heat 1 tbsp oil in a pan, add the finely chopped onion and the crushed garlic and soften until translucent.

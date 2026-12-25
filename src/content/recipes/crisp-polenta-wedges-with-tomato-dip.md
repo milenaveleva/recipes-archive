@@ -112,16 +112,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 500 ml water
     quantity: 500
     unit: ml
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 64.5
     fiber_g: 8.5
     sugar_g: 11.2
-    sodium_mg: 552
+    sodium_mg: 266
     availableCarb_g: 56
   glycemic:
     gi: 53
@@ -154,25 +144,25 @@ nutrition:
     measuredGiPct: 13
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 4
-    band: low
-    nrf: 28.9
+    score: 5
+    band: moderate
+    nrf: 32.4
     nr: 39.5
-    lim: 10.6
+    lim: 7.1
     penalties:
       satFat: 2.1
       freeSugar: 1.6
-      sodium: 6.8
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "whole-grain polenta"
@@ -250,8 +240,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a saucepan combine 500 ml water, ½ tsp salt and ½ tbsp olive oil and bring to the boil. Mix the polenta with the oregano, crumbling it between your palms to release its aroma. Pour the polenta into the boiling water and cook over low heat, stirring constantly, for about 5 minutes until thick.
-2. Meanwhile finely chop the onion and slice the garlic. Soften them in 1 tbsp olive oil until translucent, then fry until golden. Add the canned tomatoes and the honey, season with salt and pepper and simmer for about 5 minutes until the sauce thickens.
+1. In a saucepan combine 500 ml water and ½ tbsp olive oil and bring to the boil. Mix the polenta with the oregano, crumbling it between your palms to release its aroma. Pour the polenta into the boiling water and cook over low heat, stirring constantly, for about 5 minutes until thick.
+2. Meanwhile finely chop the onion and slice the garlic. Soften them in 1 tbsp olive oil until translucent, then fry until golden. Add the canned tomatoes and the honey, season with pepper and simmer for about 5 minutes until the sauce thickens.
 3. When the polenta is ready, stir in the drained sweetcorn. Brush a large frying pan thinly with olive oil and spread the polenta mixture evenly in it. Leave it to set over medium heat, then cut into 8 wedges. Fry until a golden crust forms underneath, then carefully turn and fry the other side.
 4. Blend the thickened tomato sauce with a stick blender until creamy.
 5. Serve the polenta wedges with the tomato dip, as a snack or a side. Sprinkled with fresh spring onion they are even better.

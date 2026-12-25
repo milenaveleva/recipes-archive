@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 97.4
     fiber_g: 11.5
     sugar_g: 10.9
-    sodium_mg: 704
+    sodium_mg: 132
     availableCarb_g: 85.8
   glycemic:
     gi: 57
@@ -178,26 +168,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
+    nrf: 29.8
     nr: 38.3
-    lim: 12.5
+    lim: 8.5
     penalties:
       satFat: 7.5
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -280,11 +270,11 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Remove the outer leaves of the savoy cabbage, cut out the thick core and slice the leaves into 1.5–2 cm strips. Finely dice the onion. Peel the garlic and fresh ginger and grate them finely. Rinse the chickpeas under cold running water and drain well.
-3. Bring the basmati rice to the boil in twice its volume of lightly salted water, then cover and simmer over low heat until it has absorbed all the water. Turn off the heat and leave it to rest covered.
+3. Bring the basmati rice to the boil in twice its volume of water, then cover and simmer over low heat until it has absorbed all the water. Turn off the heat and leave it to rest covered.
 4. Heat the olive oil in a large pan or deep pot. Add the chopped onion and cook over medium heat until translucent, 3–4 minutes. Stir in the grated garlic and ginger and fry for another minute until fragrant.
 5. Sprinkle in the spices: garam masala, ground turmeric and ground cumin. Fry for half a minute, stirring constantly, so the aromas release into the oil.
 6. Add the sliced savoy cabbage and toss it with the spiced onion base for 2–3 minutes, until the leaves wilt slightly.
-7. Pour in the chopped tomatoes and the creamy coconut milk, stir in the drained chickpeas and season with the salt. Bring to the boil, then lower the heat and simmer, covered, for 15–18 minutes, until the cabbage is pleasantly tender and the curry has thickened silkily.
+7. Pour in the chopped tomatoes and the creamy coconut milk, stir in the drained chickpeas. Bring to the boil, then lower the heat and simmer, covered, for 15–18 minutes, until the cabbage is pleasantly tender and the curry has thickened silkily.
 8. Take the curry off the heat and squeeze in the fresh lime juice. Spoon warm basmati rice onto plates, ladle the rich savoy and chickpea curry on top, and scatter generously with freshly chopped coriander.
 9. The mildly nutty, rustic flavour of savoy cabbage pairs beautifully with creamy coconut milk and warm Indian spices. For more heat, fry a finely chopped green chilli with the onion.
 10. The dish is fully vegan and gluten-free, and even better the next day once the spices have melded with the cabbage and chickpeas.

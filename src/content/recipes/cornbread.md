@@ -49,15 +49,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 270 g canned creamed corn
     quantity: 270
     unit: g
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 41
     fiber_g: 2.9
     sugar_g: 7.8
-    sodium_mg: 417
+    sodium_mg: 188
     availableCarb_g: 38.1
   glycemic:
     gi: 64
@@ -115,24 +106,24 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 8.8
-    nr: 22.7
-    lim: 13.9
+    nrf: 12.3
+    nr: 22.6
+    lim: 10.4
     penalties:
       satFat: 3.4
       freeSugar: 4.1
-      sodium: 6.4
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -199,7 +190,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200 °C and grease or line a 23 cm square baking tin.
-2. Stir the polenta, rice flour, baking powder and salt together in a large bowl.
+2. Stir the polenta, rice flour and baking powder together in a large bowl.
 3. In a second bowl mix the creamed corn, honey, olive oil, eggs and oat milk.
 4. Pour the wet mixture into the dry one and stir just until no dry patches remain.
 5. Scrape into the tin and bake for 25–30 minutes, until a skewer pushed into the middle comes out clean.

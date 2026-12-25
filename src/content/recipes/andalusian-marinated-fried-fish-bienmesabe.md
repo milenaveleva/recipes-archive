@@ -97,17 +97,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: Fish and marinade
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.3
-    cooking: fried
   - raw: 100 g whole-wheat flour, for coating
     group: Frying and serving
     quantity: 100
@@ -152,7 +141,7 @@ nutrition:
     carbs_g: 10
     fiber_g: 1.6
     sugar_g: 0.3
-    sodium_mg: 270
+    sodium_mg: 99
     availableCarb_g: 8.5
   glycemic:
     gi: 46
@@ -164,7 +153,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -4
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -176,13 +165,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.1
-    nr: 57.5
-    lim: 7.4
+    nrf: 53.4
+    nr: 57.4
+    lim: 4.1
     penalties:
       satFat: 2
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "cod fillet"
@@ -250,7 +239,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the cod fillet, pat it dry with kitchen paper and cut into bite-sized cubes of about 3–4 cm.
-2. In a bowl, mix the white wine vinegar, 40 ml water, the crushed garlic, dried oregano, ground cumin, smoked paprika, salt and the two bay leaves.
+2. In a bowl, mix the white wine vinegar, 40 ml water, the crushed garlic, dried oregano, ground cumin, smoked paprika and the two bay leaves.
 3. Turn the fish cubes in the aromatic marinade so every piece is evenly coated. Cover the bowl and refrigerate for at least 3–4 hours (or even overnight) so the flavours penetrate the fish.
 4. Lift the fish out of the marinade and pat off the excess moisture thoroughly with kitchen paper so the coating stays crisp.
 5. Put the whole-wheat flour in a shallow dish and turn the drained fish cubes in it. Gently shake off the excess flour.

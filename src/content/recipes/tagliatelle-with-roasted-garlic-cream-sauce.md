@@ -97,14 +97,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: ground black pepper, to taste
     group: Pantry staples
     item: ground black pepper
@@ -123,7 +115,7 @@ nutrition:
     carbs_g: 70.5
     fiber_g: 9.1
     sugar_g: 4.9
-    sodium_mg: 303
+    sodium_mg: 112
     availableCarb_g: 61.4
   glycemic:
     gi: 51
@@ -135,7 +127,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -145,15 +137,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.7
+    nrf: 27.2
     nr: 31.8
-    lim: 6.2
+    lim: 4.6
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 2.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -235,9 +227,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. First prepare the garlic. Preheat the oven to 185-190 °C. Cut the top (about 1 cm) off the heads of garlic so the cloves are exposed. Drizzle 2 tablespoons of olive oil over them, salt them, then wrap them in aluminium foil. Place on a baking tray and roast in the preheated oven for 40-45 minutes.
-2. Meanwhile, bring salted water to the boil in a large pot. Add the tagliatelle and cook for the time given on the packet (about 9-11 minutes) until al dente. When done, drain and rinse with cold water.
+1. First prepare the garlic. Preheat the oven to 185-190 °C. Cut the top (about 1 cm) off the heads of garlic so the cloves are exposed. Drizzle 2 tablespoons of olive oil over them, then wrap them in aluminium foil. Place on a baking tray and roast in the preheated oven for 40-45 minutes.
+2. Meanwhile, bring water to the boil in a large pot. Add the tagliatelle and cook for the time given on the packet (about 9-11 minutes) until al dente. When done, drain and rinse with cold water.
 3. When the garlic is roasted, take it out of the oven. In a frying pan or saucepan, heat the remaining 2 tablespoons of olive oil over medium heat. Peel and finely chop the onion and sweat it in the oil for 4-5 minutes, until translucent.
-4. Pour in the 150 ml of plant-based cooking cream and the 80 ml of oat milk. Add the finely grated Parmesan, season with salt and pepper, and cook over medium heat for 4-5 minutes until the sauce thickens slightly. Then take it off the heat.
+4. Pour in the 150 ml of plant-based cooking cream and the 80 ml of oat milk. Add the finely grated Parmesan, season with pepper, and cook over medium heat for 4-5 minutes until the sauce thickens slightly. Then take it off the heat.
 5. Take the roasted garlic out of the foil and squeeze the creamy cloves straight into the cream base. Throw away the garlic skins.
 6. Blend the sauce completely smooth with a stick blender. Finally stir in the finely chopped parsley and the cooked pasta. Toss thoroughly, then serve immediately.

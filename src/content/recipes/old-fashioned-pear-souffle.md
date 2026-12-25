@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Basics
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp honey
     group: To serve
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 54.2
     fiber_g: 7
     sugar_g: 33.8
-    sodium_mg: 135
+    sodium_mg: 97
     availableCarb_g: 43.6
   glycemic:
     gi: 53
@@ -143,13 +133,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.6
+    nrf: 15
     nr: 27.2
-    lim: 12.6
+    lim: 12.2
     penalties:
       satFat: 4.1
       freeSugar: 7
-      sodium: 1.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "pears"
@@ -226,7 +216,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C (top and bottom heat). Thinly grease a soufflé dish or baking dish of about 22–24 cm with a little of the olive oil.
 2. Wash, peel and core the pears, then cut them into thin wedges or dice. Heat 1 tbsp of the olive oil in a frying pan, add the pears, drizzle with 22 g of the honey, add the ground cinnamon, and cook over medium heat for 4–5 minutes until the fruit softens and caramelises lightly. Spread them evenly over the bottom of the greased dish.
 3. Separate the eggs. Heat the remaining olive oil in a small saucepan, add the flour and cook gently for 1 minute. Gradually pour in the milk, whisking, and cook over low heat until thickened. Stir in the vanilla extract and 19 g of the honey, then take it off the heat and let it cool until lukewarm.
-4. Beat the egg yolks one at a time into the lukewarm milk base. Start whisking the egg whites with the pinch of salt, then add the remaining honey a little at a time and whisk to a glossy, stiff meringue.
+4. Beat the egg yolks one at a time into the lukewarm milk base. Start whisking the egg whites, then add the remaining honey a little at a time and whisk to a glossy, stiff meringue.
 5. Stir a third of the beaten whites briskly into the yolk mixture, then fold in the remaining two thirds gently with a spatula, keeping the mixture airy.
 6. Pour the light, fluffy mixture over the cinnamon pears in the dish and smooth the top.
 7. Bake in the preheated oven for 25–30 minutes until well risen and golden on top.

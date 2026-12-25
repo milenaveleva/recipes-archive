@@ -109,16 +109,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing
     quantity: 1
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 163.1
     fiber_g: 28.1
     sugar_g: 22.8
-    sodium_mg: 2782
+    sodium_mg: 1637
     availableCarb_g: 135
   glycemic:
     gi: 42
@@ -178,7 +168,7 @@ nutrition:
     measuredGiPct: 23
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -188,15 +178,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23
+    nrf: 26.4
     nr: 37.8
-    lim: 14.8
+    lim: 11.3
     penalties:
       satFat: 6
       freeSugar: 0.4
-      sodium: 8.5
+      sodium: 5
     coverage: 1
     energySources:
       - name: "yellow split peas"
@@ -219,8 +209,8 @@ nutrition:
     pantothenicAcid: 76
     folate: 64
     iron: 64
-    magnesium: 59
     vitB6: 58
+    magnesium: 58
     vitB12: 53
     vitC: 52
     potassium: 41
@@ -282,10 +272,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the yellow split peas well in cold water, then put them in a pan with plenty of lightly salted water. Bring to the boil and simmer on low heat for 20–25 minutes until tender but still whole and slightly firm; do not let them turn to mush. Drain, rinse with cold water and drain well.
+1. Rinse the yellow split peas well in cold water, then put them in a pan with plenty of water. Bring to the boil and simmer on low heat for 20–25 minutes until tender but still whole and slightly firm; do not let them turn to mush. Drain, rinse with cold water and drain well.
 2. Toast the walnuts in a dry frying pan over medium heat for 3–4 minutes, shaking the pan, until fragrant and golden. Let them cool a little, then chop roughly.
 3. Quarter the cucumber lengthways and dice it finely. Finely chop the red onion. Wash, dry and finely chop the mint and parsley. Halve the pomegranate and take out the seeds.
-4. In a small bowl, whisk the olive oil with the lemon juice, crushed garlic, cumin, salt and freshly ground black pepper.
+4. In a small bowl, whisk the olive oil with the lemon juice, crushed garlic, cumin and freshly ground black pepper.
 5. In a large salad bowl, mix the cooled peas with the cucumber, red onion, herbs and two-thirds of the pomegranate seeds. Pour over the dressing and toss well so the flavours mingle.
 6. Divide between plates, crumble the feta over the top and scatter with the toasted walnuts and the remaining pomegranate seeds. Serve with warm whole-wheat pita as a filling main course.
 7. Timing is everything: start tasting the peas after 20 minutes so they keep their bite and do not turn to purée.

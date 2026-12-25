@@ -136,16 +136,6 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 44.4
     fiber_g: 8.1
     sugar_g: 22.9
-    sodium_mg: 659
+    sodium_mg: 506
     availableCarb_g: 36.3
   glycemic:
     gi: 47
@@ -188,15 +178,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 2
-    band: poor
-    nrf: 19.9
+    score: 3
+    band: low
+    nrf: 20.6
     nr: 37.8
-    lim: 17.9
+    lim: 17.2
     penalties:
       satFat: 12.7
       freeSugar: 2
-      sodium: 3.1
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -278,7 +268,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Halve the vine tomatoes, drizzle with a little of the honey and put them in a roasting tin with the canned tomatoes. Season with salt and pepper and drizzle with olive oil, then roast with the red onion, garlic and chili at 160°C until golden, about an hour. If the juices evaporate too much, top up with a little water or broth.
+1. Halve the vine tomatoes, drizzle with a little of the honey and put them in a roasting tin with the canned tomatoes. Season with pepper and drizzle with olive oil, then roast with the red onion, garlic and chili at 160°C until golden, about an hour. If the juices evaporate too much, top up with a little water or broth.
 2. Put the roasted, golden vegetables in a blender and blend into a silky-smooth soup.
 3. Drizzle the cherry tomatoes with olive oil and sear them quickly in a hot frying pan until golden.
 4. Ladle the blended soup into a bowl, add the seared cherry tomatoes, fresh basil and a spoonful of mascarpone, sprinkle with parmesan, and serve with the ciabatta slice toasted in the teaspoon of olive oil.

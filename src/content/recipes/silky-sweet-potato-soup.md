@@ -57,13 +57,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -101,7 +94,7 @@ nutrition:
     carbs_g: 48.8
     fiber_g: 4.9
     sugar_g: 13
-    sodium_mg: 263
+    sodium_mg: 72
     availableCarb_g: 43.9
   glycemic:
     gi: 47
@@ -113,25 +106,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 8
     band: high
-    nrf: 77.7
-    nr: 83.5
-    lim: 5.8
+    nrf: 81.7
+    nr: 83.4
+    lim: 1.7
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 5.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -206,6 +199,6 @@ updatedAt: "2026-12-22"
 
 1. Steam the sweet potato, onion, garlic and ginger together until very soft, about 45 minutes.
 2. While everything is hot, tip it into a blender with 240 ml of the water from the steamer and blend until velvety. Add a little more of the water if you want it thinner.
-3. Season with a pinch of cinnamon, salt and pepper and finish with chopped rosemary.
+3. Season with a pinch of cinnamon and pepper and finish with chopped rosemary.
 4. Nutmeg or cardamom can stand in for the cinnamon, and thyme or parsley for the rosemary.
 5. A spoonful of coconut or cashew cream on top makes it richer.

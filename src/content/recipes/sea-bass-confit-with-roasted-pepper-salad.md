@@ -140,16 +140,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    group: Ingredients
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -170,7 +160,7 @@ nutrition:
     carbs_g: 34.6
     fiber_g: 10.6
     sugar_g: 16.5
-    sodium_mg: 1672
+    sodium_mg: 813
     availableCarb_g: 22.5
   glycemic:
     gi: 15
@@ -181,26 +171,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 10
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 9
     band: excellent
-    nrf: 115.7
+    nrf: 121.7
     nr: 133.4
-    lim: 17.7
+    lim: 11.6
     penalties:
       satFat: 5
       freeSugar: 0.9
-      sodium: 11.8
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "black olives"
@@ -233,7 +223,7 @@ nutrition:
     choline: 19
     vitB12: 17
     zinc: 14
-    calcium: 11
+    calcium: 10
   processing:
     minimallyProcessedPct: 71.8
     ultraProcessedPct: 0
@@ -285,9 +275,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the 10 tablespoons of olive oil with the crushed garlic, the chopped thyme and sage, the honey, the finely chopped chilli and a little salt. Marinate the fish fillets in this in the fridge for at least three hours.
+1. In a bowl, mix the 10 tablespoons of olive oil with the crushed garlic, the chopped thyme and sage, the honey and the finely chopped chilli. Marinate the fish fillets in this in the fridge for at least three hours.
 2. Preheat the oven grill to 240 °C. Wash the peppers and put them whole on a baking tray lined with baking paper. Roast for about 30 minutes, turning several times, until the skins are dark or even black all over.
 3. Put the roasted peppers in a bag or cover them with a bowl and leave to cool. The skins will then pull off easily. Remove the seeds and cut the flesh into cubes.
 4. Preheat the oven to 150 °C (top and bottom heat). Pour the fish and its marinade into a small ovenproof dish and bake (confit) for 30 minutes.
-5. Meanwhile, finish the salad: mix the pepper cubes with the sliced olives, parsley, lemon juice and the remaining tablespoon of olive oil. Season with salt and pepper to taste and chill. Serve the freshly cooked, tender fish with the cold pepper salad.
+5. Meanwhile, finish the salad: mix the pepper cubes with the sliced olives, parsley, lemon juice and the remaining tablespoon of olive oil. Season with pepper to taste and chill. Serve the freshly cooked, tender fish with the cold pepper salad.
 6. Pepper skins come off most easily if you cover the peppers straight after roasting and let them soften in their own steam.

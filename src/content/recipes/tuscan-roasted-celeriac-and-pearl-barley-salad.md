@@ -100,16 +100,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 76.8
     fiber_g: 9.9
     sugar_g: 6.7
-    sodium_mg: 920
+    sodium_mg: 348
     availableCarb_g: 64.2
   glycemic:
     gi: 54
@@ -142,7 +132,7 @@ nutrition:
     measuredGiPct: 2
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -152,15 +142,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 2
-    band: poor
-    nrf: 17.6
-    nr: 30.3
-    lim: 12.7
+    score: 3
+    band: low
+    nrf: 21.4
+    nr: 30.2
+    lim: 8.9
     penalties:
       satFat: 6.1
       freeSugar: 0.4
-      sodium: 6.1
+      sodium: 2.3
     coverage: 0.92
     energySources:
       - name: "pearl barley"
@@ -242,8 +232,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel the celeriac and cut it into even 1.5 cm cubes. Toss with 2 tbsp olive oil and half of the salt and pepper, spread on a lined baking tray and roast for 25–30 minutes, until golden, lightly caramelised and very tender inside.
-2. Meanwhile rinse the pearl barley well. Heat 1 tbsp olive oil in a pot and toast the barley for 1–2 minutes until it smells nutty. Add twice its volume of lightly salted water, bring to the boil, cover and simmer for about 25–30 minutes until pleasantly chewy. Drain and let it cool to room temperature.
-3. Toast the walnuts in a dry pan over medium heat for 2–3 minutes, taking care they do not burn, then chop roughly. For the dressing whisk the remaining olive oil with the balsamic vinegar, honey, crushed garlic and the rest of the salt and pepper.
+1. Preheat the oven to 200 °C. Peel the celeriac and cut it into even 1.5 cm cubes. Toss with 2 tbsp olive oil and half of the pepper, spread on a lined baking tray and roast for 25–30 minutes, until golden, lightly caramelised and very tender inside.
+2. Meanwhile rinse the pearl barley well. Heat 1 tbsp olive oil in a pot and toast the barley for 1–2 minutes until it smells nutty. Add twice its volume of water, bring to the boil, cover and simmer for about 25–30 minutes until pleasantly chewy. Drain and let it cool to room temperature.
+3. Toast the walnuts in a dry pan over medium heat for 2–3 minutes, taking care they do not burn, then chop roughly. For the dressing whisk the remaining olive oil with the balsamic vinegar, honey, crushed garlic and the pepper.
 4. In a large bowl toss the warm barley with the roasted celeriac and the dressing so the barley soaks up the flavours. Gently fold in the rocket, then crumble the gorgonzola on top and scatter with the toasted walnuts. Serve warm or cold.
 5. The bold, creamy gorgonzola pairs beautifully with the sweet, nutty celeriac; for a milder flavour use gorgonzola dolce.

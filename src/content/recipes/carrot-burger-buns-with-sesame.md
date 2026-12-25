@@ -90,16 +90,6 @@ ingredients:
     fdcId: 175042
     matchConfidence: medium
     cooking: baked
-  - raw: 1¼ tsp salt
-    group: Ingredients
-    quantity: 1.25
-    unit: tsp
-    item: salt
-    grams: 7.5
-    milliliters: 6.161149999999999
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 egg, beaten, for brushing
     group: Ingredients
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 51.1
     fiber_g: 7.6
     sugar_g: 2.2
-    sodium_mg: 519
+    sodium_mg: 43
     availableCarb_g: 43.5
   glycemic:
     gi: 69
@@ -142,25 +132,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.2
-    nr: 37
-    lim: 9.8
+    score: 5
+    band: moderate
+    nrf: 33.4
+    nr: 36.9
+    lim: 3.5
     penalties:
       satFat: 2.4
       freeSugar: 0.6
-      sodium: 6.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -236,7 +226,7 @@ createdAt: "2026-12-22"
 1. An hour before you start, take all the ingredients out of the fridge so they come to room temperature; the dough will rise more easily.
 2. Sift the flour into a large bowl and make a well in the centre. Pour in the lukewarm oat milk (not hot, 40 °C at most), add the honey and crumble in the fresh yeast. Stir in a little of the flour to make a thick paste in the middle, then cover and leave to froth for 15 minutes.
 3. Meanwhile, peel the carrot and grate it finely. Its moisture makes the buns especially soft.
-4. Once the yeast is frothy, add the salt (scattered around the edge of the flour), the grated carrot, the eggs, the olive oil and about 130 ml water. Knead until the dough is smooth and elastic. If it sticks, don't add more flour; rest it for a few minutes or oil your hands lightly instead. Shape it into a ball.
+4. Once the yeast is frothy, (scattered around the edge of the flour), the grated carrot, the eggs, the olive oil and about 130 ml water. Knead until the dough is smooth and elastic. If it sticks, don't add more flour; rest it for a few minutes or oil your hands lightly instead. Shape it into a ball.
 5. Put the dough in an oiled bowl, cover with cling film and leave to rise in a warm place for 1 hour.
 6. Line two baking trays with baking paper. Divide the risen dough into 6 equal pieces, shape them into neat round buns and set them on the trays. Leave to rise for another 15 minutes.
 7. Preheat the oven to 200 °C. Brush the tops of the buns generously with beaten egg and sprinkle with plenty of sesame seeds.

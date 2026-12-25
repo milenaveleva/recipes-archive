@@ -77,15 +77,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: juiced
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 135
@@ -96,7 +87,7 @@ nutrition:
     carbs_g: 4.6
     fiber_g: 0.6
     sugar_g: 3.5
-    sodium_mg: 164
+    sodium_mg: 126
     availableCarb_g: 4
   glycemic:
     gi: 10
@@ -108,7 +99,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -117,15 +108,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.6
+    nrf: 67.9
     nr: 77.1
-    lim: 10.5
+    lim: 9.3
     penalties:
       satFat: 4.8
       freeSugar: 0.4
-      sodium: 5.3
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "cocktail shrimp"
@@ -187,8 +178,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Cook the shrimp in boiling salted water for 2–3 minutes until pink, then drain and cool.
+1. Cook the shrimp in boiling water for 2–3 minutes until pink, then drain and cool.
 2. Cut the cherry tomatoes into sixths and lightly press them with a spoon in a bowl so they release their juices.
-3. Add the remaining ingredients: the cooked shrimp, Greek yogurt, finely chopped spring onion and garden cress. Season with a pinch of salt and freshly squeezed lemon juice.
+3. Add the remaining ingredients: the cooked shrimp, Greek yogurt, finely chopped spring onion and garden cress. Season with freshly squeezed lemon juice.
 4. Mix everything thoroughly, then garnish with fresh basil leaves. Chill in the fridge before serving so the flavours meld and the cocktail is pleasantly cold.
 5. Serve the cocktail in elegant glasses, or on iceberg lettuce leaves for an even more striking effect.

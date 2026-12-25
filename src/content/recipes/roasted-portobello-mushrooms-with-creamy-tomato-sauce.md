@@ -158,17 +158,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt (plus a pinch for the mushrooms)
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: plus a pinch for the mushrooms
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 340
@@ -179,7 +168,7 @@ nutrition:
     carbs_g: 11.2
     fiber_g: 2.4
     sugar_g: 7.4
-    sodium_mg: 651
+    sodium_mg: 79
     availableCarb_g: 8.8
   glycemic:
     gi: 36
@@ -190,26 +179,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 2
-    band: poor
-    nrf: 17.1
+    score: 3
+    band: low
+    nrf: 24.4
     nr: 31.8
-    lim: 14.7
+    lim: 7.4
     penalties:
       satFat: 6.3
       freeSugar: 0
-      sodium: 8.3
+      sodium: 1
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -286,11 +275,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C.
-2. Clean the mushrooms and cut off the stalks. Place the caps gill side up on a chopping board and press the pine nuts and broken pieces of Parmesan into them. Drizzle with 4 teaspoons of olive oil and 4 teaspoons of balsamic vinegar, season with salt and pepper, and scatter over the thyme leaves.
+2. Clean the mushrooms and cut off the stalks. Place the caps gill side up on a chopping board and press the pine nuts and broken pieces of Parmesan into them. Drizzle with 4 teaspoons of olive oil and 4 teaspoons of balsamic vinegar, season with pepper, and scatter over the thyme leaves.
 3. Heat 3 tablespoons of olive oil in a frying pan, add the mushroom caps gill side up and fry over a medium heat for 2 minutes. Then transfer them to a baking tray and roast in the preheated oven for 8 minutes.
 4. Halve the tomatoes, remove the seeds and the hard core, then cut the flesh into small dice. Peel and finely chop the shallots.
 5. Heat 2 tablespoons of olive oil in a frying pan over a high heat, sweat the shallots until translucent, then pour in the vegetable broth and lemon juice and let it reduce.
-6. Add the tablespoon of balsamic vinegar and let it thicken slightly, then pour in the cream. Season with salt and pepper and cook for 1 minute, stirring constantly.
+6. Add the tablespoon of balsamic vinegar and let it thicken slightly, then pour in the cream. Season with pepper and cook for 1 minute, stirring constantly.
 7. Stir in the diced tomatoes, cook for another minute, then remove from the heat. Finally stir in the fresh herbs (basil, chives) and adjust the seasoning to taste.
 8. To serve, pour the sauce onto the plate and set a roasted portobello in the middle.
 9. Do not wash portobello mushrooms in water; clean them with a damp paper towel or a mushroom brush so they do not soak up moisture.

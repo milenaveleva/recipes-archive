@@ -63,16 +63,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 250 g plain hazelnut butter
     group: Filling
     quantity: 250
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 29.9
     fiber_g: 5.2
     sugar_g: 7.7
-    sodium_mg: 90
+    sodium_mg: 77
     availableCarb_g: 24.7
   glycemic:
     gi: 63
@@ -153,15 +143,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
+    score: 3
+    band: low
+    nrf: 20.5
     nr: 32.7
-    lim: 12.3
+    lim: 12.2
     penalties:
       satFat: 8.1
       freeSugar: 3.1
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "plain hazelnut butter"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 175 °C. Line a baking dish of about 30 × 25 cm with baking paper.
-2. In a large bowl, mix the flour with the oat milk, the olive oil, the honey, the yeast and a pinch of salt. Knead into a smooth dough by hand or in a stand mixer (medium speed) for about 5–10 minutes.
+2. In a large bowl, mix the flour with the oat milk, the olive oil, the honey and the yeast. Knead into a smooth dough by hand or in a stand mixer (medium speed) for about 5–10 minutes.
 3. On a floured surface, roll the dough out into a rectangle of about 30 × 40 cm.
 4. In a small bowl, mix the hazelnut butter, the cocoa powder and the cream cheese. Spread the filling over the dough, leaving a 1–2 cm strip clear along one long side.
 5. Roll the dough up from the long side, then cut it into 12 equal pieces. Arrange the rolls in the prepared dish.

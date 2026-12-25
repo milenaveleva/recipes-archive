@@ -75,13 +75,6 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -99,7 +92,7 @@ nutrition:
     carbs_g: 19.1
     fiber_g: 2.3
     sugar_g: 1.7
-    sodium_mg: 241
+    sodium_mg: 178
     availableCarb_g: 16.8
   glycemic:
     gi: 44
@@ -111,7 +104,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -123,13 +116,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
+    nrf: 35.6
     nr: 48.2
-    lim: 13.4
+    lim: 12.5
     penalties:
       satFat: 10.1
       freeSugar: 0
-      sodium: 3.2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "eggs"
@@ -210,6 +203,6 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 180 °C.
 2. Cover the potatoes with cold water, bring to the boil and cook for about 15 minutes, until just tender. Cool under cold water, drain and cut into 1 cm rounds.
-3. Oil a round baking dish about 27 cm across and lay the potato slices over the base in a single layer. Season with salt and pepper.
+3. Oil a round baking dish about 27 cm across and lay the potato slices over the base in a single layer. Season with pepper.
 4. Stir the eggs, ricotta, parsley, salmon and peas together in a bowl and pour over the potatoes.
 5. Bake for about 40 minutes, until set in the centre.

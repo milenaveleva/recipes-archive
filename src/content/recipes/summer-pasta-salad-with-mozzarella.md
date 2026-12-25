@@ -108,15 +108,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -136,7 +127,7 @@ nutrition:
     carbs_g: 31.2
     fiber_g: 4.8
     sugar_g: 4.8
-    sodium_mg: 332
+    sodium_mg: 306
     availableCarb_g: 26.4
   glycemic:
     gi: 47
@@ -160,13 +151,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.4
+    nrf: 24.7
     nr: 37.9
-    lim: 13.5
+    lim: 13.2
     penalties:
       satFat: 10.1
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -247,6 +238,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the penne from dry in plenty of salted water according to the packet instructions. Drain, rinse under cold water and let it drain thoroughly.
+1. Cook the penne from dry in water according to the packet instructions. Drain, rinse under cold water and let it drain thoroughly.
 2. Wash and halve the cherry tomatoes. Clean and slice the mushrooms. Wash the rocket and spin it dry. Cut the artichokes and peppers into smaller pieces and slice the olives into rings. Drain the mozzarella and dice it. Put all the prepared ingredients except the rocket into a large bowl and mix.
-3. Peel and finely chop the garlic. Make a dressing from the balsamic vinegar, olive oil, salt, pepper and garlic. Pour it over the salad, toss well, then leave it in the fridge for about 1 hour. Just before serving, gently fold in the rocket, taste and adjust the seasoning if needed.
+3. Peel and finely chop the garlic. Make a dressing from the balsamic vinegar, olive oil, pepper and garlic. Pour it over the salad, toss well, then leave it in the fridge for about 1 hour. Just before serving, gently fold in the rocket, taste and adjust the seasoning if needed.

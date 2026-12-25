@@ -118,16 +118,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Basic seasoning and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Basic seasoning and oil
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 78.4
     fiber_g: 11.5
     sugar_g: 11.7
-    sodium_mg: 908
+    sodium_mg: 335
     availableCarb_g: 66.9
   glycemic:
     gi: 57
@@ -159,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 4
-    band: low
-    nrf: 30.4
+    score: 5
+    band: moderate
+    nrf: 34.4
     nr: 43.1
-    lim: 12.6
+    lim: 8.7
     penalties:
       satFat: 6.3
       freeSugar: 0.1
-      sodium: 6.3
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -200,7 +190,7 @@ nutrition:
     iron: 34
     vitC: 33
     thiamin: 31
-    potassium: 29
+    potassium: 28
     vitB12: 27
     riboflavin: 23
     vitB6: 22
@@ -261,10 +251,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the bulgur in a heatproof bowl or saucepan. Pour over twice its volume (about 500 ml) of hot, lightly salted water, cover tightly with a lid or plate and leave for 15 minutes, until the grains have absorbed the water and softened. Fluff with a fork and leave to cool to room temperature.
+1. Put the bulgur in a heatproof bowl or saucepan. Pour over twice its volume (about 500 ml) of hot water, cover tightly with a lid or plate and leave for 15 minutes, until the grains have absorbed the water and softened. Fluff with a fork and leave to cool to room temperature.
 2. Toast the shelled pistachios in a dry frying pan over medium heat for 2–3 minutes until fragrant and lightly browned. Take off the heat, leave to cool, then chop roughly with a sharp knife.
 3. Wash and halve the cherry tomatoes. Slice the sun-dried tomatoes into thin strips. Drain the mini mozzarella balls and the olives, halving any larger ones. Rinse and drain the arugula well.
-4. In a small bowl, make the dressing: whisk the olive oil with the juice and finely grated zest of the lemon, the salt and the freshly ground black pepper until creamy and evenly combined.
+4. In a small bowl, make the dressing: whisk the olive oil with the juice and finely grated zest of the lemon and the freshly ground black pepper until creamy and evenly combined.
 5. In a large bowl, toss the cooled bulgur with the cherry tomatoes, sun-dried tomatoes, olives and mini mozzarella. Pour over the lemon dressing, then gently fold in the arugula and the hand-torn basil leaves.
 6. Serve in deep bowls, sprinkled generously with the crunchy toasted pistachios. Perfect fresh, warm or cold as a main course.
 7. Soak the bulgur in hot vegetable broth instead of water for a more aromatic base.

@@ -58,15 +58,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: pinch dried chilli flakes
     quantity: 1
     unit: pinch
@@ -86,7 +77,7 @@ nutrition:
     carbs_g: 12.2
     fiber_g: 1.9
     sugar_g: 6.6
-    sodium_mg: 444
+    sodium_mg: 15
     availableCarb_g: 10.3
   glycemic:
     gi: 44
@@ -97,25 +88,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 60
   nutriScore:
-    grade: E
-    points: 22
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -1
+    nrf: 10
     nr: 23.4
-    lim: 24.4
+    lim: 13.4
     penalties:
       satFat: 5.4
       freeSugar: 7.6
-      sodium: 11.4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
@@ -171,6 +162,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the tahini, water, lemon juice, honey, olive oil, salt and chilli flakes with a stick blender in a wide jar, or whisk them in a small bowl, until smooth.
+1. Blend the tahini, water, lemon juice, honey, olive oil and chilli flakes with a stick blender in a wide jar, or whisk them in a small bowl, until smooth.
 2. Keep it in a jar in the fridge until needed.
 3. It thickens as it chills; whisk in a splash of water or lemon juice to loosen it again.

@@ -132,13 +132,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 480 g brown rice penne, dry
     quantity: 480
     unit: g
@@ -167,7 +160,7 @@ nutrition:
     carbs_g: 92.9
     fiber_g: 7.6
     sugar_g: 7.1
-    sodium_mg: 570
+    sodium_mg: 443
     availableCarb_g: 85.1
   glycemic:
     gi: 47
@@ -191,13 +184,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.1
+    nrf: 22.1
     nr: 26.9
-    lim: 5.8
+    lim: 4.8
     penalties:
       satFat: 1.3
       freeSugar: 0.2
-      sodium: 4.3
+      sodium: 3.4
     coverage: 0.56
     energySources:
       - name: "brown rice penne"
@@ -280,4 +273,4 @@ updatedAt: "2026-12-22"
 1. Set a large nonstick pot over medium heat and cook the onion, celery and mushrooms for 5 to 8 minutes, until soft and browned, adding a splash of water if they stick. Add the carrot and garlic and cook for 2 to 3 minutes more.
 2. Stir in the walnuts, lentils, broth, tomatoes, tomato paste, garlic powder, dried basil and oregano. Bring to a simmer and cook on low for 30 to 40 minutes, until the lentils are soft and the sauce is thick.
 3. While the sauce cooks, boil the pasta until al dente and drain.
-4. Season the sauce with salt, add the pasta and stir until every piece is coated. Serve topped with fresh basil.
+4. Add the pasta and stir until every piece is coated. Serve topped with fresh basil.

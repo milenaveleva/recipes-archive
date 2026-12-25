@@ -268,7 +268,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the jasmine rice, then cook it covered in twice its volume of lightly salted water until done, and leave it to rest covered.
+1. Rinse the jasmine rice, then cook it covered in twice its volume of water until done, and leave it to rest covered.
 2. In a small bowl, make the curry and egg base: beat the 2 eggs with the coconut milk, the yellow curry powder, the soy sauce, the oyster sauce and the honey until smooth.
 3. Prepare the vegetables: finely chop the garlic, slice the onion and the red pepper into thin strips, and cut the spring onions into 3 cm pieces. Pat the shrimp dry with kitchen paper.
 4. Heat a wok or large pan over high heat with 1 tbsp sunflower oil. Add the shrimp and stir-fry for 1–2 minutes until nicely pink, then lift them straight out onto a plate so they don't overcook.

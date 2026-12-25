@@ -89,16 +89,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch fine salt
-    group: Seasoning and dressing
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Seasoning and dressing
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 81.1
     fiber_g: 15.9
     sugar_g: 17.2
-    sodium_mg: 184
+    sodium_mg: 108
     availableCarb_g: 64.9
   glycemic:
     gi: 50
@@ -162,13 +152,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
+    nrf: 37.3
     nr: 43.9
-    lim: 7
+    lim: 6.5
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 1.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "farro (whole spelt grains)"
@@ -249,11 +239,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Wash the aubergine, cut it into 1.5–2 cm cubes and spread on a baking tray lined with baking paper. Drizzle with 2 tablespoons of olive oil and season with salt, freshly ground black pepper and the crushed garlic. Roast for 20–25 minutes until golden and soft.
+1. Preheat the oven to 200 °C. Wash the aubergine, cut it into 1.5–2 cm cubes and spread on a baking tray lined with baking paper. Drizzle with 2 tablespoons of olive oil and season with freshly ground black pepper and the crushed garlic. Roast for 20–25 minutes until golden and soft.
 2. For the last 10 minutes of roasting, add the halved cherry tomatoes to the tray next to the aubergine so they caramelise lightly.
-3. Meanwhile, rinse the farro, bring it to the boil in plenty of lightly salted water and simmer over medium heat until tender but still pleasantly firm (al dente, about 20–25 minutes). Drain and leave to cool to lukewarm.
+3. Meanwhile, rinse the farro, bring it to the boil in plenty of water and simmer over medium heat until tender but still pleasantly firm (al dente, about 20–25 minutes). Drain and leave to cool to lukewarm.
 4. Toast the pine nuts in a dry frying pan over low heat, shaking constantly, for 2–3 minutes until golden, then tip them straight into a small bowl.
-5. In a large salad bowl, combine the warm farro with the roasted aubergine and tomatoes. Make the dressing by mixing the remaining 1 tablespoon of olive oil with the balsamic vinegar and a little salt and pepper, then toss it through the grain.
+5. In a large salad bowl, combine the warm farro with the roasted aubergine and tomatoes. Make the dressing by mixing the remaining 1 tablespoon of olive oil with the balsamic vinegar and a little pepper, then toss it through the grain.
 6. Gently fold in the rocket. Divide among plates, crumble or spoon the fresh ricotta on top, and scatter with the toasted pine nuts and torn basil leaves. Serve lukewarm or at room temperature.
 7. Season the ricotta with a little pepper before serving for a richer flavour.
 8. This filling grain salad also packs well for lunch the next day; add the rocket and basil just before eating.

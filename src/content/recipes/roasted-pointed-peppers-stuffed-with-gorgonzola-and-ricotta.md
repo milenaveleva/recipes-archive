@@ -79,16 +79,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Stuffed peppers
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Stuffed peppers
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 17.8
     fiber_g: 2.7
     sugar_g: 9.9
-    sodium_mg: 347
+    sodium_mg: 308
     availableCarb_g: 14
   glycemic:
     gi: 27
@@ -131,7 +121,7 @@ nutrition:
     measuredGiPct: 31
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +133,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.9
+    nrf: 62.4
     nr: 82
-    lim: 20
+    lim: 19.6
     penalties:
       satFat: 13.7
       freeSugar: 2.3
-      sodium: 4
+      sodium: 3.6
     coverage: 0.83
     energySources:
       - name: "gorgonzola"
@@ -232,7 +222,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 200 °C. Wash the peppers, halve them lengthways keeping the stalks on, and carefully remove the seeds and membranes.
 2. Roughly chop the walnuts and toast them in a dry frying pan over medium heat for 2–3 minutes until fragrant; do not let them burn. Set aside to cool.
-3. In a bowl, mash the gorgonzola and ricotta together with a fork. Mix in the crushed garlic, half the thyme leaves, a pinch of salt and freshly ground black pepper. Finally fold in two-thirds of the toasted walnuts.
+3. In a bowl, mash the gorgonzola and ricotta together with a fork. Mix in the crushed garlic, half the thyme leaves and a pinch of freshly ground black pepper. Finally fold in two-thirds of the toasted walnuts.
 4. Place the pepper halves cut side up in a lightly oiled baking dish. Brush the insides with a little olive oil, then divide the gorgonzola and ricotta filling evenly between them.
 5. Drizzle the stuffed peppers with the remaining olive oil and bake for 20–25 minutes until the peppers are soft and the cheese is golden and bubbling.
 6. Scatter with the remaining toasted walnuts and fresh thyme leaves and finish with a drizzle of honey. Serve warm with sourdough bread or a green salad.

@@ -85,15 +85,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 6.6
     fiber_g: 1
     sugar_g: 2.5
-    sodium_mg: 265
+    sodium_mg: 227
     availableCarb_g: 5.6
   glycemic:
     gi: 10
@@ -124,8 +115,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -137,13 +128,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
+    nrf: 28.3
     nr: 42
-    lim: 14.3
+    lim: 13.7
     penalties:
       satFat: 9.9
       freeSugar: 0
-      sodium: 4.4
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -218,5 +209,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 185–190 °C and have an ovenproof frying pan ready.
-2. Cut the mushrooms into large pieces of about 2 cm. Heat all the olive oil in the frying pan over medium heat. When the oil is hot, add the onion and the mushrooms and fry for 6–7 minutes. Meanwhile, finely chop the parsley. After frying, add the parsley, thyme, salt and pepper to the mushrooms, stir and turn off the heat.
+2. Cut the mushrooms into large pieces of about 2 cm. Heat all the olive oil in the frying pan over medium heat. When the oil is hot, add the onion and the mushrooms and fry for 6–7 minutes. Meanwhile, finely chop the parsley. After frying, add the parsley, thyme and pepper to the mushrooms, stir and turn off the heat.
 3. Crack the eggs over the mushroom mixture and sprinkle everything with parmesan. Put the pan in the preheated oven and bake for 4–5 minutes at 185–190 °C. Serve straight away.

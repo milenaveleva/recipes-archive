@@ -156,16 +156,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 518
@@ -176,7 +166,7 @@ nutrition:
     carbs_g: 73
     fiber_g: 5.4
     sugar_g: 8.4
-    sodium_mg: 3029
+    sodium_mg: 2991
     availableCarb_g: 67.6
   glycemic:
     gi: 47
@@ -200,13 +190,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.5
+    nrf: 19.8
     nr: 46.9
-    lim: 27.5
+    lim: 27.1
     penalties:
       satFat: 1.2
       freeSugar: 0.8
-      sodium: 25.4
+      sodium: 25.1
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
@@ -281,6 +271,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Bring 1.5 litres of water to the boil in a large pot. Peel the shrimp and put the heads and shells into the water. Simmer for 10 minutes, then leave the stock to reduce over low heat for another 10 minutes. Strain it, then add the ginger or galangal slices, the kaffir lime leaves, the fish sauce, the honey and the sliced shallots.
-2. Cut the tomatoes into small pieces. Fry the garlic in a little oil in a frying pan, then add the tomatoes and the shrimp meat. Season with salt and pepper. Lift out the shrimp and set aside, and add the tomatoes to the stock. Adjust the seasoning with salt or fish sauce as needed. Finally add the lime juice.
+2. Cut the tomatoes into small pieces. Fry the garlic in a little oil in a frying pan, then add the tomatoes and the shrimp meat. Season with pepper. Lift out the shrimp and set aside, and add the tomatoes to the stock. Adjust the seasoning with fish sauce as needed. Finally add the lime juice.
 3. Cook the rice vermicelli according to the packet (about 5–6 minutes) and rinse with cold water so it does not stick together. Just before serving, pour hot water over it to warm it through, then drain.
 4. Put the noodles, shrimp, tomatoes, spring onions, coriander and sliced chilli into bowls and ladle over the hot broth.

@@ -54,16 +54,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 150 g mozzarella
     group: Topping
     quantity: 150
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 112.6
     fiber_g: 16.8
     sugar_g: 0.8
-    sodium_mg: 1894
+    sodium_mg: 749
     availableCarb_g: 95.8
   glycemic:
     gi: 66
@@ -152,25 +142,25 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 15
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 2
-    band: poor
-    nrf: 17.4
+    score: 3
+    band: low
+    nrf: 21.7
     nr: 35.7
-    lim: 18.3
+    lim: 14
     penalties:
       satFat: 11.2
       freeSugar: 0
-      sodium: 7.1
+      sodium: 2.8
     coverage: 0.89
     energySources:
       - name: "whole-wheat flour"
@@ -183,8 +173,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 236
-    copper: 80
     selenium: 79
+    copper: 79
     thiamin: 77
     phosphorus: 76
     zinc: 75
@@ -254,7 +244,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, salt and dried yeast. Pour in the lukewarm water and 1 tablespoon of the olive oil.
+1. In a large bowl, mix the flour and dried yeast. Pour in the lukewarm water and 1 tablespoon of the olive oil.
 2. Knead into a smooth, elastic dough in about 8–10 minutes. Shape it into a ball, brush it thinly with olive oil, then cover and leave to rise in a warm place for 45–60 minutes, until doubled in size.
 3. Preheat the oven to 240–250 °C (fan or pizza setting). Heat a baking tray or pizza stone in the oven.
 4. On a floured surface, stretch the risen dough by hand or with a rolling pin into a round base of about 30 cm. Place it on a sheet of baking paper.

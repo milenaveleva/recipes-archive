@@ -1,6 +1,6 @@
 ---
 title: Chanterelle and Rosemary Focaccia
-description: An airy overnight-starter focaccia topped with chanterelles, rosemary and flaky salt, baked in a deep tray.
+description: An airy overnight-starter focaccia topped with chanterelles and rosemary, baked in a deep tray.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12480_1777215746124_focaccia-with-chanterelles-and-rosemary_89dd629d.jpg
 source:
   name: kifli.hu
@@ -54,25 +54,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch flaky sea salt
-    quantity: 1
-    unit: pinch
-    item: flaky sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
-  - raw: 2 tsp salt
-    group: Pantry staples
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 350 ml lukewarm water
     group: Pantry staples
     quantity: 350
@@ -94,7 +75,7 @@ nutrition:
     carbs_g: 41.5
     fiber_g: 6.9
     sugar_g: 0.6
-    sodium_mg: 594
+    sodium_mg: 3
     availableCarb_g: 34.6
   glycemic:
     gi: 69
@@ -105,25 +86,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 9
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 20.7
+    nrf: 28.7
     nr: 31.7
-    lim: 11
+    lim: 3
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 8.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -173,7 +154,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -191,7 +171,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. For the starter, mix 150 g of the flour and the yeast with 150 ml lukewarm water in a bowl. Cover with cling film and leave in a warm place for 10–12 hours.
-2. In a large bowl, mix the starter, 200 ml lukewarm water, the remaining 300 g flour, 2 tbsp olive oil and the salt (keeping a pinch back for the mushrooms). Knead briefly into a soft, slightly sticky dough. Put it in an oiled bowl, cover with a tea towel and leave to rise for 2 hours, folding the dough every 30 minutes (lift it and fold it in half) to make it airier.
-3. Meanwhile prepare the chanterelles: clean them, halve the larger ones, and toss them in a bowl with 1 tbsp olive oil and a pinch of salt. Strip the leaves from the rosemary sprig.
-4. Oil a deep tray of about 35 × 24 cm well and spread the risen dough in it. Press dimples into the dough with your fingers, scatter over the chanterelles and pour the remaining olive oil into the dimples. Sprinkle with flaky salt and the rosemary and press them gently into the dough. Leave to rise for another 1–2 hours, until doubled.
+2. In a large bowl, mix the starter, 200 ml lukewarm water, the remaining 300 g flour and 2 tbsp olive oil (keeping a pinch back for the mushrooms). Knead briefly into a soft, slightly sticky dough. Put it in an oiled bowl, cover with a tea towel and leave to rise for 2 hours, folding the dough every 30 minutes (lift it and fold it in half) to make it airier.
+3. Meanwhile prepare the chanterelles: clean them, halve the larger ones, and toss them in a bowl with 1 tbsp olive oil. Strip the leaves from the rosemary sprig.
+4. Oil a deep tray of about 35 × 24 cm well and spread the risen dough in it. Press dimples into the dough with your fingers, scatter over the chanterelles and pour the remaining olive oil into the dimples. Sprinkle with the rosemary and press them gently into the dough. Leave to rise for another 1–2 hours, until doubled.
 5. Bake in an oven preheated to 230 °C for 25–30 minutes, until golden brown.

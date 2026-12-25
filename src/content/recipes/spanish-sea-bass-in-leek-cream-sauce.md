@@ -92,16 +92,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Sauce and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Sauce and seasoning
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 52
     fiber_g: 7
     sugar_g: 8.9
-    sodium_mg: 1889
+    sodium_mg: 745
     availableCarb_g: 44.9
   glycemic:
     gi: 55
@@ -152,26 +142,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 66
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
+    nrf: 38.8
     nr: 47.8
-    lim: 15.5
+    lim: 9
     penalties:
       satFat: 3.9
       freeSugar: 0.9
-      sodium: 10.8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -255,10 +245,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the sea bass fillets thoroughly dry with kitchen paper. Score the skin lightly in 2–3 places with a sharp knife and season both sides lightly with salt and pepper. Halve the leek lengthways, wash it well between the layers and slice it into thin half-moons. Finely chop or crush the garlic and chop the parsley.
+1. Pat the sea bass fillets thoroughly dry with kitchen paper. Score the skin lightly in 2–3 places with a sharp knife and season both sides lightly with pepper. Halve the leek lengthways, wash it well between the layers and slice it into thin half-moons. Finely chop or crush the garlic and chop the parsley.
 2. In a wide frying pan, heat the 2 tablespoons of olive oil with half of the remaining olive oil over medium-high heat. Lay the fillets in skin side down and press them gently with a spatula for the first 30 seconds so the skin does not curl. Fry for 3–4 minutes until the skin is crisp and golden, then turn them carefully and cook the flesh side for 1–2 minutes, until just cooked through. Lift the fillets onto a warm plate and keep them warm.
 3. Add the rest of the olive oil to the same pan with the sliced leek and garlic. Cook over medium heat for 3–4 minutes, until the leek is completely soft and fragrant but not coloured.
-4. Pour in the vegetable broth and lemon juice and scrape up the tasty bits from the bottom of the pan. Boil briskly for 2–3 minutes until reduced by half. Add the cooking cream, lower the heat and simmer for another 2–3 minutes, until the sauce is velvety and creamy. Taste and season with salt and freshly ground black pepper if needed.
+4. Pour in the vegetable broth and lemon juice and scrape up the tasty bits from the bottom of the pan. Boil briskly for 2–3 minutes until reduced by half. Add the cooking cream, lower the heat and simmer for another 2–3 minutes, until the sauce is velvety and creamy. Taste and season with freshly ground black pepper if needed.
 5. Return the fillets to the pan, crisp skin side up so it stays crunchy, and let them warm through in the sauce for 1 minute.
 6. To serve, spoon the silky leek sauce onto the plates, place the crisp sea bass on top and scatter generously with fresh parsley. Serve with toasted whole-wheat sourdough to mop up every drop of sauce.
 7. Make sure the skin is completely dry when the fish goes into the pan: that is what makes it blister and turn irresistibly crisp.

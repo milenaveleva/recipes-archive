@@ -59,15 +59,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, 1 pinch
     quantity: 1
     unit: pinch
@@ -96,7 +87,7 @@ nutrition:
     carbs_g: 77.6
     fiber_g: 10.7
     sugar_g: 5.7
-    sodium_mg: 845
+    sodium_mg: 264
     availableCarb_g: 66.9
   glycemic:
     gi: 50
@@ -107,26 +98,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.6
+    score: 7
+    band: high
+    nrf: 50.2
     nr: 57
-    lim: 11.4
+    lim: 6.7
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 6.8
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
@@ -206,8 +197,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and roasting the squash:** Peel the butternut squash, remove the seeds and cut the flesh into even cubes of about 1.5 cm. Put plenty of water on to boil in a large pot for the pasta and salt it with the fine salt. In a wide frying pan, heat the extra virgin olive oil and half of the additional olive oil (15 g). Add the squash cubes, season with salt and pepper, then fry over medium heat for 8–10 minutes until golden outside and creamy-soft inside.
-2. **Sage base and cooking the pasta:** When the squash is almost soft, add the remaining olive oil (15 g), the finely chopped garlic and the whole fresh sage leaves to the pan. Cook over medium heat for 2–3 minutes, until the oil is fragrant, the garlic is golden and the sage leaves are crisp. Take care that the garlic does not burn. Meanwhile, drop the dry rigatoni into the rolling boiling salted water and cook for 1 minute less than the package time (al dente). Before draining, set aside about 1.5 dl of the starchy cooking water.
+1. **Preparation and roasting the squash:** Peel the butternut squash, remove the seeds and cut the flesh into even cubes of about 1.5 cm. Put plenty of water on to boil in a large pot for the pasta. In a wide frying pan, heat the extra virgin olive oil and half of the additional olive oil (15 g). Add the squash cubes, season with pepper, then fry over medium heat for 8–10 minutes until golden outside and creamy-soft inside.
+2. **Sage base and cooking the pasta:** When the squash is almost soft, add the remaining olive oil (15 g), the finely chopped garlic and the whole fresh sage leaves to the pan. Cook over medium heat for 2–3 minutes, until the oil is fragrant, the garlic is golden and the sage leaves are crisp. Take care that the garlic does not burn. Meanwhile, drop the dry rigatoni into the rolling boiling water and cook for 1 minute less than the package time (al dente). Before draining, set aside about 1.5 dl of the starchy cooking water.
 3. **Tossing and serving:** Using a slotted spoon, lift the cooked rigatoni straight into the pan with the squash and crispy sage. Add 1 dl of cooking water and toss over high heat, shaking continuously, for 1–2 minutes, until the olive oil and starchy water form a silky, glossy emulsion on the pasta. Take off the heat, sprinkle with half of the freshly grated Parmesan and stir once more. Serve immediately in deep plates, topped with the remaining Parmesan and the crispy sage leaves.
 4. When frying the squash, do not keep moving the pan: let the cubes caramelise nicely in the olive oil, as this gives the deep, sweet aroma.
 5. The pasta water is essential for the silky sauce: the starch and olive oil form a perfect emulsion on the surface of the pasta.

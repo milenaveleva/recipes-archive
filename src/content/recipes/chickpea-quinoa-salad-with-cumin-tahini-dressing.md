@@ -133,16 +133,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp sea salt
-    group: Dressing
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tbsp water
     group: Dressing
     quantity: 1
@@ -164,7 +154,7 @@ nutrition:
     carbs_g: 120.8
     fiber_g: 22.4
     sugar_g: 17.6
-    sodium_mg: 616
+    sodium_mg: 44
     availableCarb_g: 98.4
   glycemic:
     gi: 43
@@ -176,25 +166,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.4
-    nr: 44.3
-    lim: 5.8
+    nrf: 41.1
+    nr: 44.2
+    lim: 3.2
     penalties:
       satFat: 2.9
       freeSugar: 0.1
-      sodium: 2.9
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -214,7 +204,7 @@ nutrition:
     vitB6: 70
     magnesium: 65
     phosphorus: 63
-    zinc: 56
+    zinc: 55
     vitC: 51
     pantothenicAcid: 48
     iron: 47
@@ -282,5 +272,5 @@ createdAt: "2026-11-29"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the quinoa and simmer it in twice its volume of water or vegetable broth for about 15 minutes, until the liquid is absorbed. Spread it out to cool.
 3. Put the chickpeas, quinoa, tomato, cucumber, red onion, parsley, avocado and pistachios in a large bowl.
-4. Whisk the tahini, olive oil, lemon juice, cumin, salt and water in a small bowl until smooth.
+4. Whisk the tahini, olive oil, lemon juice, cumin and water in a small bowl until smooth.
 5. Pour the dressing over the salad and toss until everything is well coated.

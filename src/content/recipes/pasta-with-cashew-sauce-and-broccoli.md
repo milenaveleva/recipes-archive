@@ -85,15 +85,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 100 ml water
     quantity: 100
     unit: ml
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 82.3
     fiber_g: 14.8
     sugar_g: 9
-    sodium_mg: 358
+    sodium_mg: 72
     availableCarb_g: 66.9
   glycemic:
     gi: 43
@@ -131,20 +122,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 71.4
+    nrf: 73.8
     nr: 76.9
-    lim: 5.4
+    lim: 3
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 3
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -218,7 +209,7 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Soak the cashews in water for at least 2 hours. Then pour off the water, put them in a blender, add 100 ml of fresh water and blend until smooth. Add the nutritional yeast, garlic granules, salt and pepper and blend again until you get a creamy sauce. Do not worry if it looks a little thin, the pasta will absorb the excess liquid.
+1. Soak the cashews in water for at least 2 hours. Then pour off the water, put them in a blender, add 100 ml of fresh water and blend until smooth. Add the nutritional yeast, garlic granules and pepper and blend again until you get a creamy sauce. Do not worry if it looks a little thin, the pasta will absorb the excess liquid.
 2. Cook the pasta according to the packet instructions. Divide the broccoli into florets and steam until tender. Halve the cherry tomatoes and cube the marinated tofu or tear it into smaller pieces.
 3. Mix the cooked pasta with the cashew sauce, then gently fold in the steamed broccoli, tomatoes and tofu. Mix thoroughly and it is ready to serve.
 4. For an even creamier texture, you can use plant-based cream instead of the soaking water in the sauce.

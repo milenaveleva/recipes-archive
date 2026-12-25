@@ -117,16 +117,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 29.7
     fiber_g: 12.4
     sugar_g: 13.6
-    sodium_mg: 1252
+    sodium_mg: 680
     availableCarb_g: 17.2
   glycemic:
     gi: 31
@@ -159,25 +149,25 @@ nutrition:
     measuredGiPct: 33
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
+    nrf: 38.8
     nr: 58.2
-    lim: 25.8
+    lim: 19.4
     penalties:
       satFat: 11.4
       freeSugar: 0.3
-      sodium: 14.1
+      sodium: 7.6
     coverage: 0.97
     energySources:
       - name: "mozzarella"
@@ -260,9 +250,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 190 °C (fan). Wash the aubergines and halve them lengthwise. With a sharp knife or a spoon, carefully scoop out the flesh, leaving a shell with a rim about 1 cm thick. Lightly salt the inside of the boats and set aside.
+1. Preheat the oven to 190 °C (fan). Wash the aubergines and halve them lengthwise. With a sharp knife or a spoon, carefully scoop out the flesh, leaving a shell with a rim about 1 cm thick. Set aside.
 2. Cut the scooped-out flesh into small 1 cm cubes. Heat 2 tbsp olive oil in a large frying pan over medium heat, add the aubergine cubes and fry for 6–8 minutes until soft and lightly golden.
-3. Stir in the crushed garlic, the rinsed and drained capers, the sliced olives and the quartered cherry tomatoes. Season with the oregano, salt and freshly ground black pepper and fry for another 3–4 minutes until the tomatoes collapse slightly. Take off the heat and leave to cool for a few minutes.
+3. Stir in the crushed garlic, the rinsed and drained capers, the sliced olives and the quartered cherry tomatoes. Season with the oregano and freshly ground black pepper and fry for another 3–4 minutes until the tomatoes collapse slightly. Take off the heat and leave to cool for a few minutes.
 4. Mix three quarters of the finely chopped basil, half of the breadcrumbs and the diced mozzarella into the warm vegetable filling.
 5. Blot the moisture from the aubergine boats with kitchen paper and place them in a lined baking dish. Spoon the filling evenly into the boats, pressing it down lightly.
 6. In a small bowl, mix the remaining breadcrumbs with the grated Parmesan and sprinkle it over the stuffed aubergines. Drizzle with the remaining olive oil.

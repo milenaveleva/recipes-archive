@@ -91,15 +91,6 @@ ingredients:
     fdcId: 168409
     matchConfidence: high
     cooking: raw
-  - raw: 2 pinches salt
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 pinches ground black pepper
     quantity: 2
     unit: pinches
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 62.6
     fiber_g: 9.6
     sugar_g: 6.2
-    sodium_mg: 241
+    sodium_mg: 88
     availableCarb_g: 53
   glycemic:
     gi: 46
@@ -143,13 +134,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
+    nrf: 45.7
     nr: 50.7
-    lim: 6
+    lim: 5
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 1.6
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "white quinoa"
@@ -233,9 +224,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Soak the quinoa in cold water for 10 minutes. Drain, add it to 300 ml lightly salted boiling water and simmer, covered, over low heat for 15 minutes. Turn off the heat and leave it to stand, covered, for another 15 minutes.
-2. Preheat the oven to 180 °C (top and bottom heat). Pat the salmon dry with kitchen paper and season with salt and ground pepper. Place on a baking tray lined with baking paper and bake for 15 minutes.
-3. For the dip, blend the stoned and peeled avocado half with the dill, yogurt, most of the olive oil and most of the lemon juice, plus a pinch each of salt and pepper.
-4. Wash and dry the rocket, then drizzle with the rest of the olive oil and lemon juice. Add a pinch of salt and toss.
+1. Soak the quinoa in cold water for 10 minutes. Drain, add it to 300 ml boiling water and simmer, covered, over low heat for 15 minutes. Turn off the heat and leave it to stand, covered, for another 15 minutes.
+2. Preheat the oven to 180 °C (top and bottom heat). Pat the salmon dry with kitchen paper and season with ground pepper. Place on a baking tray lined with baking paper and bake for 15 minutes.
+3. For the dip, blend the stoned and peeled avocado half with the dill, yogurt, most of the olive oil and most of the lemon juice, plus a pinch of pepper.
+4. Wash and dry the rocket, then drizzle with the rest of the olive oil and lemon juice. Toss.
 5. Divide the cooked quinoa between plates and top with the rocket, the baked salmon and the sliced cucumber. Drizzle with the avocado dip, or serve it on the side in a small bowl.
 6. Do not overbake the salmon so it stays juicy: 15 minutes is usually enough for an average fillet.

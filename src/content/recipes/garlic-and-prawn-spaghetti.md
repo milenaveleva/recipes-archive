@@ -84,15 +84,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 509
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 64.3
     fiber_g: 7.7
     sugar_g: 6.2
-    sodium_mg: 803
+    sodium_mg: 230
     availableCarb_g: 56.6
   glycemic:
     gi: 47
@@ -115,25 +106,25 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 43
-    lim: 11.3
+    score: 5
+    band: moderate
+    nrf: 36.5
+    nr: 42.9
+    lim: 6.4
     penalties:
       satFat: 3
       freeSugar: 1.5
-      sodium: 6.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -214,7 +205,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the spaghetti al dente in plenty of salted water (about 4–5 litres of water and 40 g salt). Drain, keeping back 100 ml of the cooking water.
+1. Cook the spaghetti al dente in water. Drain, keeping back 100 ml of the cooking water.
 2. Clean the prawns, cut them into 2–4 pieces depending on size, and toss them with the lemon juice in a bowl.
 3. Peel the garlic and slice it thinly. Slice the chilli into rings.
 4. Pour the olive oil into a cold frying pan, add the garlic and chilli, and start heating over a medium heat. Fry for about 4 minutes, stirring often. Pour in the reserved cooking water and heat for another 4 minutes.

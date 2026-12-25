@@ -54,16 +54,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1½ tsp salt
-    group: For the flatbread dough
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 250 g mozzarella
     group: For the cheese filling
     quantity: 250
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 90.7
     fiber_g: 14.2
     sugar_g: 0.8
-    sodium_mg: 1555
+    sodium_mg: 697
     availableCarb_g: 76.5
   glycemic:
     gi: 70
@@ -122,26 +112,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: D
-    points: 14
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 2
-    band: poor
-    nrf: 19.9
-    nr: 37.7
-    lim: 17.8
+    score: 3
+    band: low
+    nrf: 24.7
+    nr: 37.6
+    lim: 12.9
     penalties:
       satFat: 9
       freeSugar: 0
-      sodium: 8.8
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -215,7 +205,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the whole-wheat flour with the dry yeast and the salt. Gradually pour in the lukewarm water and 1½ tablespoons of the olive oil.
+1. In a large bowl, mix the whole-wheat flour with the dry yeast. Gradually pour in the lukewarm water and 1½ tablespoons of the olive oil.
 2. Knead the dough by hand or machine for 8–10 minutes, until elastic and smooth. Cover with a clean tea towel and leave to rise at room temperature for 50–60 minutes, until doubled.
 3. Divide the risen dough into 2 equal balls on a lightly floured surface. Roll each into a round flatbread about 1.5 cm thick and 24–26 cm across.
 4. Heat a heavy cast-iron or thick-based pan, dry, over medium heat. Before putting the flatbread in, prick both sides all over with a fork so the steam escapes evenly and it does not blister too much.

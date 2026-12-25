@@ -101,16 +101,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.15
     cooking: fried
-  - raw: 1 pinch salt
-    group: Tartar sauce and frying
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 1036
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 72.8
     fiber_g: 10.7
     sugar_g: 9.3
-    sodium_mg: 1537
+    sodium_mg: 1461
     availableCarb_g: 62.1
   glycemic:
     gi: 61
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20
+    nrf: 20.3
     nr: 40.2
-    lim: 20.2
+    lim: 19.9
     penalties:
       satFat: 12.8
       freeSugar: 0.9
-      sodium: 6.5
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -181,7 +171,7 @@ nutrition:
     vitB6: 30
     vitA: 27
     folate: 27
-    potassium: 16
+    potassium: 15
     vitK: 13
   processing:
     minimallyProcessedPct: 28.5
@@ -211,7 +201,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -227,8 +216,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a small bowl, stir the plant-based sour cream with the Greek yogurt and a pinch of salt until smooth to make the tartar sauce. Peel the red onion and slice it into thin rings.
-2. Cut the trappista cheese into two finger-thick slices. Set out three plates: flour in the first, the eggs lightly beaten with a pinch of salt in the second, and the breadcrumbs in the third.
+1. In a small bowl, stir the plant-based sour cream with the Greek yogurt until smooth to make the tartar sauce. Peel the red onion and slice it into thin rings.
+2. Cut the trappista cheese into two finger-thick slices. Set out three plates: flour in the first, the eggs lightly beaten in the second, and the breadcrumbs in the third.
 3. Coat the cheese slices first in flour, then in egg, then in breadcrumbs. For a secure coating and an irresistible crunch, dip them again in the egg and breadcrumbs, pressing the double coating on well.
 4. Heat plenty of sunflower oil in a frying pan over medium heat. Carefully lay in the breaded cheese and fry for 2–3 minutes on each side until evenly golden, then drain on kitchen paper.
 5. Lightly toast the bread slices in a frying pan or toaster. Spread the bottom slices generously with the tartar sauce, lay the hot, melting fried cheese on top, add the red onion rings, cover with the top slices and serve straight away.

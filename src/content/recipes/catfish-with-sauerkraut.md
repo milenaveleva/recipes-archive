@@ -80,14 +80,6 @@ ingredients:
     fdcId: 169279
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 6 black peppercorns
     group: Pantry staples
     quantity: 6
@@ -106,7 +98,7 @@ nutrition:
     carbs_g: 11.6
     fiber_g: 6.2
     sugar_g: 4.3
-    sodium_mg: 1347
+    sodium_mg: 1061
     availableCarb_g: 5.4
   glycemic:
     gi: 18
@@ -117,8 +109,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -128,15 +120,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.3
+    score: 7
+    band: high
+    nrf: 48.7
     nr: 73.2
-    lim: 29.9
+    lim: 24.5
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 25.2
+      sodium: 19.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -217,7 +209,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Dice the catfish fillet and put it in a separate bowl. Add 1 tablespoon of the oil, the crushed garlic and the paprika, salt it and mix thoroughly.
+1. Dice the catfish fillet and put it in a separate bowl. Add 1 tablespoon of the oil, the crushed garlic and the paprika and mix thoroughly.
 2. Heat the remaining oil in a pot and sweat the onion, then the garlic, until soft.
-3. Stir in the rinsed sauerkraut. Sprinkle with paprika, add the peppercorns and the bay leaves. Pour in a glass of water, salt it and cook for 30 minutes.
+3. Stir in the rinsed sauerkraut. Sprinkle with paprika, add the peppercorns and the bay leaves. Pour in a glass of water and cook for 30 minutes.
 4. Then add the pieces of catfish and cook for another 10 minutes. Serve with plant-based sour cream and finely chopped dill.

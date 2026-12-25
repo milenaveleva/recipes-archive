@@ -98,16 +98,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
-  - raw: 1 tsp salt
-    group: Base and mushroom ragout
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Base and mushroom ragout
     quantity: 1
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 49
     fiber_g: 8.7
     sugar_g: 7.4
-    sodium_mg: 1008
+    sodium_mg: 435
     availableCarb_g: 40.1
   glycemic:
     gi: 52
@@ -167,26 +157,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 57.2
-    lim: 17.6
+    nrf: 44.7
+    nr: 57.1
+    lim: 12.4
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 9.1
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -268,13 +258,13 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the rice in twice its volume of lightly salted water until tender, then take it off the heat and leave it covered.
-2. Separate the cabbage into leaves and cut out the thick central ribs. Blanch the leaves in boiling salted water with a little caraway for 4–5 minutes, until they wilt but stay pliable. Drain well.
+1. Cook the rice in twice its volume of water until tender, then take it off the heat and leave it covered.
+2. Separate the cabbage into leaves and cut out the thick central ribs. Blanch the leaves in boiling water with a little caraway for 4–5 minutes, until they wilt but stay pliable. Drain well.
 3. Clean the mushrooms and slice them thinly. Finely dice the onion and crush the garlic.
 4. Heat the 2 tablespoons of sunflower oil in a large frying pan and cook the chopped onion until translucent.
 5. Add the crushed garlic and the sliced mushrooms and fry over high heat for 6–8 minutes, until the mushrooms brown and their liquid has evaporated.
-6. Take the pan off the heat and season with the sweet paprika, ground caraway, salt and freshly ground black pepper. Add about 50 ml of water, bubble for 1–2 minutes into a saucy ragout, then stir in the cooked rice.
-7. Preheat the oven to 180 °C. In a small bowl, mix the sour cream with the egg and a pinch of salt.
+6. Take the pan off the heat and season with the sweet paprika, ground caraway and freshly ground black pepper. Add about 50 ml of water, bubble for 1–2 minutes into a saucy ragout, then stir in the cooked rice.
+7. Preheat the oven to 180 °C. In a small bowl, mix the sour cream with the egg.
 8. Grease an ovenproof dish thinly with the oil, then lay a third of the blanched cabbage leaves over the base. Spread over half of the mushroom and rice filling and drizzle with 2–3 tablespoons of the sour cream topping.
 9. Cover with the second third of the cabbage leaves, spread over the rest of the mushroom rice, then cover with the remaining cabbage. Spread the rest of the sour cream topping evenly over the top and sprinkle generously with the grated cheese.
 10. Bake in the oven at 180 °C for 30–35 minutes, until the bake is hot and bubbling and the cheese on top is crisp and golden. Rest for 10 minutes before slicing.

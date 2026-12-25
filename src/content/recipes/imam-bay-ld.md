@@ -88,16 +88,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 32.5
     fiber_g: 12
     sugar_g: 18.2
-    sodium_mg: 589
+    sodium_mg: 16
     availableCarb_g: 20.2
   glycemic:
     gi: 21
@@ -151,25 +141,25 @@ nutrition:
     measuredGiPct: 7
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
-    nr: 60.2
-    lim: 13.7
+    score: 7
+    band: high
+    nrf: 54.8
+    nr: 60.1
+    lim: 5.4
     penalties:
       satFat: 4
       freeSugar: 1.2
-      sodium: 8.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -247,9 +237,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Wash the aubergines, then peel them lengthways in stripes (zebra-style) with a vegetable peeler, leaving the stalks on. Cut a deep slit lengthways down the middle of each aubergine, taking care not to cut all the way through.
-2. Place the aubergines in a baking tin or dish. Drizzle with 2 tbsp of the olive oil, sprinkle with a pinch of salt and roast in the preheated oven for about 20-25 minutes, until the flesh is soft and slightly collapsed.
+2. Place the aubergines in a baking tin or dish. Drizzle with 2 tbsp of the olive oil and roast in the preheated oven for about 20-25 minutes, until the flesh is soft and slightly collapsed.
 3. While the aubergines roast, heat the remaining 2 tbsp olive oil in a frying pan over medium heat. Add the onions, cut into thin half-moons, and cook gently for 8-10 minutes until translucent and lightly caramelised.
-4. Add the finely chopped garlic, the diced fresh tomatoes, the pine nuts, the honey, 1 tsp salt and 1 tsp ground black pepper. Cook for another 5-7 minutes until you have a thick, fragrant ragout, then stir in the lemon juice.
+4. Add the finely chopped garlic, the diced fresh tomatoes, the pine nuts, the honey and 1 tsp ground black pepper. Cook for another 5-7 minutes until you have a thick, fragrant ragout, then stir in the lemon juice.
 5. Take the aubergines out of the oven. Gently open the slits with a spoon and fill them generously with the aromatic onion and tomato filling. Pour about 50 ml water into the bottom of the dish to keep it juicy.
 6. Return the dish to the oven and bake at 180 °C for another 20-25 minutes, until the aubergines are completely soft and the flavours of the ragout have melded. Sprinkle generously with chopped fresh parsley before serving. It is best warm or cold, with crusty bread.
 7. İmam bayıldı is traditionally best served warm or at room temperature, and its Mediterranean flavours come together even more by the next day.

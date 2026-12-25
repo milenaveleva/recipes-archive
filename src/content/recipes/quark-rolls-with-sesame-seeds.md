@@ -81,16 +81,6 @@ ingredients:
     fdcId: 82011060
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 143
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 14.5
     fiber_g: 3.8
     sugar_g: 1.4
-    sodium_mg: 113
+    sodium_mg: 87
     availableCarb_g: 10.7
   glycemic:
     gi: 50
@@ -113,7 +103,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -124,13 +114,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.3
+    nrf: 29.1
     nr: 41.8
-    lim: 13.5
+    lim: 12.7
     penalties:
       satFat: 10
       freeSugar: 0
-      sodium: 3.4
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-grain rye flour"
@@ -169,7 +159,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -184,7 +173,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the quark with the flour, sesame seeds, psyllium husk, baking powder, herbes de Provence and salt. Work it together well until you have an even dough.
+1. In a bowl, mix the quark with the flour, sesame seeds, psyllium husk, baking powder and herbes de Provence. Work it together well until you have an even dough.
 2. Put the dough in the fridge to rest for about 20 minutes. This lets the psyllium swell and the dough come together.
 3. After resting, shape 6 rolls of equal size. Tip: wet your hands with water before shaping, so the dough does not stick to your palms.
 4. Place the rolls on a baking tray lined with baking paper and bake in an oven preheated to 180 °C for about 40 minutes, until golden brown.

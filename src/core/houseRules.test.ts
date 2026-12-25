@@ -464,6 +464,35 @@ describe('there is no Salad or Breakfast course', () => {
   });
 });
 
+describe('the house cooks without salt', () => {
+  const salty: NormalizableRecipe = {
+    title: 'Tomato soup',
+    course: 'Soup',
+    servings: 4,
+    ingredients: [
+      { raw: '800 g canned chopped tomatoes', fdcId: 170502 },
+      { raw: '1 tsp salt', fdcId: 94402918 },
+      { raw: 'salt and black pepper, to taste', fdcId: 94402918 },
+    ],
+    steps: ['Simmer the tomatoes with a pinch of salt for 20 minutes.', 'Season with salt and pepper.', 'Add salt to taste.'],
+  };
+
+  it('flags a salt line and the fix drops it, keeping the pepper', () => {
+    const fixed = flagsAndFixes(salty, 'SALT');
+    expect(fixed.value.ingredients.map((l) => l.raw)).toEqual(['800 g canned chopped tomatoes', 'black pepper, to taste']);
+    expect(fixed.value.ingredients[1].fdcId).toBe(170931);
+  });
+
+  it('takes the salt out of the method and drops a salting-only step', () => {
+    expect(normalizeRecipe(salty, foodById).value.steps).toEqual(['Simmer the tomatoes for 20 minutes.', 'Season with pepper.']);
+  });
+
+  it('cooks a dry staple in unsalted water', () => {
+    const r = normalizeRecipe({ title: 'Bowl', course: 'Main Course', servings: 2, ingredients: [{ raw: '300 g cooked brown rice' }] }, foodById);
+    expect(r.value.steps!.join(' ')).not.toMatch(/\bsalt/i);
+  });
+});
+
 describe('kitchen kit is not an ingredient', () => {
   it.each(['sheet baking paper', 'baking parchment', 'cling film', 'plastic wrap', 'aluminium foil', 'kitchen string', 'preserving jar', 'glass jars', '1 piece aluminium foil'])('flags %s', (item) => {
     expect(isKitchenKit(item)).toBe(true);
@@ -488,9 +517,13 @@ describe('every record a house rule names is bundled', () => {
 
 describe('the plain record over a same-name variant', () => {
   it.each([
-    ['1 tsp salt', 89035555, 94402918],
-    ['1 tsp salt', 9000159, 94402918],
-    ['1 tsp black salt (kala namak)', 9000159, 9000159],
+    ['1 tsp salt', 89035555],
+    ['1 tsp salt', 9000159],
+    ['1 tsp black salt (kala namak)', 9000159],
+  ])('%s on %i is dropped (no added salt)', (raw, from) => {
+    expect(normalizeIngredient({ raw, fdcId: from, grams: 10 }, { foodById }).value.drop).toBe(true);
+  });
+  it.each([
     ['1 cup plain yogurt', 170887, 81013025],
     ['1 cup low-fat plain yogurt', 170886, 170886],
     ['100 g shiitake mushrooms', 168436, 91007034],

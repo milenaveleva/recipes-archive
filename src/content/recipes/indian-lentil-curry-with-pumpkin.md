@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and bases
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 109.8
     fiber_g: 11.7
     sugar_g: 11.1
-    sodium_mg: 805
+    sodium_mg: 223
     availableCarb_g: 98.1
   glycemic:
     gi: 55
@@ -178,26 +168,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.9
+    nrf: 41.6
     nr: 50
-    lim: 12.1
+    lim: 8.3
     penalties:
       satFat: 6.8
       freeSugar: 0.1
-      sodium: 5.2
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -228,7 +218,6 @@ nutrition:
     selenium: 28
     riboflavin: 27
     choline: 17
-    calcium: 10
   processing:
     minimallyProcessedPct: 83.5
     ultraProcessedPct: 0
@@ -282,11 +271,11 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation:** Peel and deseed the pumpkin and cut it into roughly 2 cm cubes. Finely chop the onion, garlic and fresh ginger. Rinse the lentils and simmer in plenty of water for 20–25 minutes until tender, then drain.
-2. Put the brown basmati rice on to cook in about 2-2.25 times its volume of lightly salted water, then after it boils, cook covered over low heat for 30-40 minutes until tender and fluffy, and let it rest covered for 10 minutes.
+2. Put the brown basmati rice on to cook in about 2-2.25 times its volume of water, then after it boils, cook covered over low heat for 30-40 minutes until tender and fluffy, and let it rest covered for 10 minutes.
 3. **Cooking:** In a large saucepan, heat 2 tablespoons of olive oil over medium heat. Add the chopped onion and fry for 4-5 minutes until translucent and golden. Add the crushed garlic and grated ginger and fry for another minute until fragrant.
 4. Sprinkle the ground cumin and garam masala into the pan and stir for half a minute so the spices release their aroma. Take care that they do not burn.
-5. Pour in the canned chopped tomatoes and the creamy coconut milk, stir thoroughly, then add the diced pumpkin and 1 teaspoon of salt. Bring to the boil, then reduce the heat to low, cover and simmer for 15-20 minutes until the pumpkin cubes are fork-tender.
-6. Add the cooked lentils and the fresh baby spinach to the curry. Cook for another 3-4 minutes until the spinach leaves have just wilted and the curry has thickened nicely. If needed, taste and season with another pinch of salt.
+5. Pour in the canned chopped tomatoes and the creamy coconut milk, stir thoroughly, then add the diced pumpkin. Bring to the boil, then reduce the heat to low, cover and simmer for 15-20 minutes until the pumpkin cubes are fork-tender.
+6. Add the cooked lentils and the fresh baby spinach to the curry. Cook for another 3-4 minutes until the spinach leaves have just wilted and the curry has thickened nicely.
 7. **Serving:** Serve the hot, fragrant pumpkin lentil curry alongside freshly steamed brown basmati rice. Sprinkle generously with fresh chopped coriander and drizzle with fresh lime juice for a perfectly balanced, exotic flavour.
 8. Leftover curry keeps perfectly for 3 days in a closed container in the fridge. When reheated the flavours meld even more; if it is too thick, loosen it with a little water or coconut milk.
 9. For an even more substantial meal, serve warm garlic naan bread or crispy papadums with it.

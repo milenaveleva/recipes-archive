@@ -146,16 +146,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tsp cold water
     group: Pastry
     quantity: 2
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 41.3
     fiber_g: 6.5
     sugar_g: 2.8
-    sodium_mg: 660
+    sodium_mg: 635
     availableCarb_g: 34.9
   glycemic:
     gi: 63
@@ -201,13 +191,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.9
+    nrf: 29.1
     nr: 43.4
-    lim: 14.5
+    lim: 14.3
     penalties:
       satFat: 8.8
       freeSugar: 0
-      sodium: 5.8
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -291,10 +281,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the flour, the turmeric and a pinch of salt.
+1. In a bowl, mix the flour and the turmeric.
 2. Add 6½ tbsp of the pastry olive oil and rub it in until the mixture resembles fine breadcrumbs. Add the 2 egg yolks and 2 tsp cold water and bring it together; if it is too dry, add more water a teaspoon at a time. Knead into a smooth dough.
 3. Roll the dough out thinly between two sheets of baking paper. Chill in the fridge for at least an hour.
-4. Put the pumpkin on a tray lined with baking paper. Drizzle with most of the 2 tbsp olive oil and season with salt and pepper. Roast at 180 °C (top and bottom heat) for about 20 minutes, until soft.
+4. Put the pumpkin on a tray lined with baking paper. Drizzle with most of the 2 tbsp olive oil and season with pepper. Roast at 180 °C (top and bottom heat) for about 20 minutes, until soft.
 5. Meanwhile cook the finely chopped onion in the rest of the 2 tbsp olive oil in a frying pan until translucent, then add the crushed garlic and fry until golden. Leave to cool. Mix the roasted pumpkin with the onion base, the nutmeg, the thyme leaves and the chilli flakes. Add the crumbled feta and fold gently.
 6. Grease a muffin tin with the remaining pastry oil and line the cups with strips of baking paper so the pies are easy to lift out. Cut 6 circles of 10 cm and 6 circles of 7 cm from the chilled pastry. Carve Halloween faces into the smaller circles.
 7. Press the larger circles into the muffin cups. Fill with the pumpkin mixture and cover with the carved lids. Brush the tops with the beaten egg. Bake at 180 °C for 40 minutes until golden brown. Let them cool before taking them out of the tin.

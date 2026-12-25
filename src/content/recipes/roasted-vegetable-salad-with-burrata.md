@@ -114,16 +114,6 @@ ingredients:
     fdcId: 172688
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 56.4
     fiber_g: 13.8
     sugar_g: 18
-    sodium_mg: 726
+    sodium_mg: 650
     availableCarb_g: 41.6
   glycemic:
     gi: 46
@@ -168,13 +158,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.6
+    nrf: 55.1
     nr: 72.9
-    lim: 18.3
+    lim: 17.8
     penalties:
       satFat: 13
       freeSugar: 0.7
-      sodium: 4.6
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "burrata"
@@ -255,8 +245,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash and dry the vegetables thoroughly. Cut the aubergine into thick rounds, salt them and leave them to stand for 15 minutes, then blot off the moisture with kitchen paper. Cut the courgette into thick batons, and deseed the bell pepper and cut it into quarters. Peel and slice the garlic.
-2. Lay the prepared vegetables on a tray lined with baking paper, add the cherry tomatoes, and scatter over the garlic slices, salt and fresh thyme. Drizzle with a little olive oil.
+1. Wash and dry the vegetables thoroughly. Cut the aubergine into thick rounds and leave them to stand for 15 minutes, then blot off the moisture with kitchen paper. Cut the courgette into thick batons, and deseed the bell pepper and cut it into quarters. Peel and slice the garlic.
+2. Lay the prepared vegetables on a tray lined with baking paper, add the cherry tomatoes, and scatter over the garlic slices and fresh thyme. Drizzle with a little olive oil.
 3. Roast the vegetables in an oven preheated to 200°C for about 20 minutes, until nicely tender and lightly browned.
-4. For the dressing, mix the balsamic vinegar, the olive oil, a little salt and the ground black pepper. Put the salad mix in a large bowl, pour over the dressing and toss gently.
+4. For the dressing, mix the balsamic vinegar, the olive oil and a little the ground black pepper. Put the salad mix in a large bowl, pour over the dressing and toss gently.
 5. Divide the salad between two plates. Pile the warm roasted vegetables on top, then place the burrata in the middle. Finally, drizzle with a little more olive oil and serve with fresh whole-wheat bread.

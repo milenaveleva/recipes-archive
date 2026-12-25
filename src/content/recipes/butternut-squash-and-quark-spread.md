@@ -79,16 +79,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 3 pinches salt
-    group: Pantry staples
-    quantity: 3
-    unit: pinches
-    item: salt
-    grams: 1.2
-    milliliters: 0.9241725
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 461
@@ -99,7 +89,7 @@ nutrition:
     carbs_g: 43.4
     fiber_g: 7
     sugar_g: 8.2
-    sodium_mg: 330
+    sodium_mg: 215
     availableCarb_g: 36.4
   glycemic:
     gi: 56
@@ -111,7 +101,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -123,13 +113,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.9
-    nr: 76.5
-    lim: 11.5
+    nrf: 66
+    nr: 76.4
+    lim: 10.5
     penalties:
       satFat: 7.8
       freeSugar: 0.6
-      sodium: 3.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -202,7 +192,7 @@ createdAt: "2026-12-22"
 
 1. Toast the pumpkin seeds in a dry frying pan over medium heat, stirring constantly, until golden. Tip them into a bowl and leave to cool.
 2. Preheat the oven to 180 °C.
-3. Peel the squash, cut it into roughly 2 cm cubes and put it in a bowl. Drizzle with 2 tbsp olive oil, add 3 pinches of salt and 2 pinches of freshly ground pepper, and toss well. Spread the squash in a single layer on a baking tray and roast in the hot oven for 30 minutes. Tip the roasted squash into a bowl and leave to cool.
-4. Blend the cooled squash with the remaining olive oil, then stir in the quark and the finely chopped coriander. Season with salt and pepper to taste and chill in the fridge.
+3. Peel the squash, cut it into roughly 2 cm cubes and put it in a bowl. Drizzle with 2 tbsp olive oil, add 2 pinches of freshly ground pepper, and toss well. Spread the squash in a single layer on a baking tray and roast in the hot oven for 30 minutes. Tip the roasted squash into a bowl and leave to cool.
+4. Blend the cooled squash with the remaining olive oil, then stir in the quark and the finely chopped coriander. Season with pepper to taste and chill in the fridge.
 5. Before serving, sprinkle the spread with the toasted pumpkin seeds and serve with fresh sourdough bread.
 6. You will need a stick blender.

@@ -132,15 +132,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 2 tsp sea salt
-    quantity: 2
-    unit: tsp
-    item: sea salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 262
@@ -151,7 +142,7 @@ nutrition:
     carbs_g: 45
     fiber_g: 10.4
     sugar_g: 13.5
-    sodium_mg: 819
+    sodium_mg: 56
     availableCarb_g: 34.4
   glycemic:
     gi: 40
@@ -163,25 +154,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 8
-    band: high
-    nrf: 74.8
-    nr: 89.5
-    lim: 14.6
+    score: 9
+    band: excellent
+    nrf: 87.4
+    nr: 89.4
+    lim: 2
     penalties:
       satFat: 0.9
       freeSugar: 0.2
-      sodium: 13.6
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -263,7 +254,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F). Spread the broccoli, tomatoes, red onion and garlic over two lined baking trays and roast for 15–20 minutes until tender.
-2. Squeeze the soft garlic out of its skins into a blender, add the water, chickpea flour, lemon juice, herbs, nutmeg, pepper and salt and blend to a smooth batter.
+2. Squeeze the soft garlic out of its skins into a blender, add the water, chickpea flour, lemon juice, herbs, nutmeg and pepper and blend to a smooth batter.
 3. Pour the batter into a large bowl, stir in the roasted vegetables and tip into a quiche dish lined with baking paper.
 4. Bake for 30–35 minutes, opening the oven door briefly halfway through to let out steam, until browned on top and a skewer comes out clean. Cool a little before slicing.
 5. Bake the mixture in a 12-hole muffin tin lined with paper cases for individual quiches.

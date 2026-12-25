@@ -93,15 +93,6 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     prep: juiced
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 52
     fiber_g: 7
     sugar_g: 2.8
-    sodium_mg: 700
+    sodium_mg: 223
     availableCarb_g: 45
   glycemic:
     gi: 67
@@ -133,25 +124,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.5
+    nrf: 42
     nr: 48.3
-    lim: 9.9
+    lim: 6.3
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 5.2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "new potatoes"
@@ -234,12 +225,11 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Salt the fish fillets on both sides.
-2. Halve the potatoes and boil them in salted water.
-3. Wash the spinach and wild garlic as well.
-4. Bring the broth to the boil in a frying pan, add the olive oil, season with salt and pepper, add a few drops of lemon and the fresh herbs, and simmer until slightly thickened.
-5. Toss the greens and the cooked potatoes in this sauce.
-6. Fry the fish fillets in a hot, preferably non-stick pan in a little oil until crisp, then add a small drizzle of olive oil and baste the fish with the hot oil.
-7. Serve with the silky vegetables.
-8. The fish can be replaced with other fish fillets.
-9. Vary the vegetables to taste; the potatoes can be left out or swapped for zucchini, broccoli, kohlrabi and so on if you want a low-carb version.
+1. Halve the potatoes and boil them in water.
+2. Wash the spinach and wild garlic as well.
+3. Bring the broth to the boil in a frying pan, add the olive oil, season with pepper, add a few drops of lemon and the fresh herbs, and simmer until slightly thickened.
+4. Toss the greens and the cooked potatoes in this sauce.
+5. Fry the fish fillets in a hot, preferably non-stick pan in a little oil until crisp, then add a small drizzle of olive oil and baste the fish with the hot oil.
+6. Serve with the silky vegetables.
+7. The fish can be replaced with other fish fillets.
+8. Vary the vegetables to taste; the potatoes can be left out or swapped for zucchini, broccoli, kohlrabi and so on if you want a low-carb version.

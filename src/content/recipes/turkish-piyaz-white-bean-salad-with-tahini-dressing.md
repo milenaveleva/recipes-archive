@@ -127,16 +127,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: For the tahini dressing
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: For the tahini dressing
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 41
     fiber_g: 11.2
     sugar_g: 4.9
-    sodium_mg: 751
+    sodium_mg: 178
     availableCarb_g: 29.9
   glycemic:
     gi: 28
@@ -169,25 +159,25 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38
+    nrf: 43.3
     nr: 50
-    lim: 12.1
+    lim: 6.7
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 7
+      sodium: 1.7
     coverage: 0.96
     energySources:
       - name: "white beans"
@@ -274,10 +264,10 @@ createdAt: "2026-12-22"
 
 1. Soak the white beans overnight in plenty of cold water, then drain, cover with fresh water and simmer for 60–90 minutes until tender. Drain and leave to cool.
 2. Put the eggs in a small saucepan, cover with cold water and boil for 9 minutes from when the water boils until hard-boiled. Cool them at once in cold water, peel and quarter.
-3. Slice the red onion into thin half-moons. Sprinkle with a pinch of the salt and gently massage with your fingers so it softens slightly and loses its raw bite.
+3. Slice the red onion into thin half-moons. Gently massage it with your fingers so it softens slightly and loses its raw bite.
 4. Halve the cherry tomatoes and finely chop the parsley.
-5. Make the classic Antalya-style tahini dressing: in a small bowl whisk the tahini, the crushed garlic, the lemon juice, the apple cider vinegar and the olive oil until smooth. Season with the cumin, the rest of the salt and freshly ground black pepper. If it is too thick, whisk in 1–2 tablespoons of cold water until silky and pourable.
+5. Make the classic Antalya-style tahini dressing: in a small bowl whisk the tahini, the crushed garlic, the lemon juice, the apple cider vinegar and the olive oil until smooth. Season with the cumin and the freshly ground black pepper. If it is too thick, whisk in 1–2 tablespoons of cold water until silky and pourable.
 6. In a large bowl toss the cooked beans with the cherry tomatoes, the parsley and the prepared red onion. Pour over two thirds of the dressing and mix gently so every bean is coated.
 7. Pile the salad onto a flat serving platter. Top with the quartered boiled eggs and the black olives, then drizzle with the remaining tahini dressing. Serve at room temperature with whole-wheat pita or crusty whole-grain bread.
-8. Salting and massaging the onion by hand tames its sharp bite, so it sits in perfect harmony with the creamy beans and dressing.
+8. Massaging the onion by hand tames its sharp bite, so it sits in perfect harmony with the creamy beans and dressing.
 9. Leave the salad to stand at room temperature for 15–20 minutes before serving so the beans soak up the spiced lemon and tahini flavours.

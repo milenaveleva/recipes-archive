@@ -94,16 +94,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 582
@@ -114,7 +104,7 @@ nutrition:
     carbs_g: 84.5
     fiber_g: 7.9
     sugar_g: 9.9
-    sodium_mg: 252
+    sodium_mg: 214
     availableCarb_g: 76.6
   glycemic:
     gi: 59
@@ -138,13 +128,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.6
+    nrf: 32.8
     nr: 36.9
-    lim: 4.4
+    lim: 4.1
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -219,6 +209,6 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel the onion and chop it finely.
-3. Cook the rice according to the packet instructions (usually simmered, covered, in 2–2.5 times its volume of salted water over low heat until tender).
-4. While the rice cooks, make the chickpea sauce. Heat the olive oil in a deep frying pan, add the chopped onion and sweat over low heat for about 2 minutes until translucent. Add the tomato paste, the chickpeas and the chopped canned tomatoes and cook for another 5 minutes. Finally add the chilli, the sweet paprika and a pinch of salt, stir, and pour in the soy cooking cream. Cover the pan and simmer over low heat for 5 minutes.
+3. Cook the rice according to the packet instructions (usually simmered, covered, in 2–2.5 times its volume of water over low heat until tender).
+4. While the rice cooks, make the chickpea sauce. Heat the olive oil in a deep frying pan, add the chopped onion and sweat over low heat for about 2 minutes until translucent. Add the tomato paste, the chickpeas and the chopped canned tomatoes and cook for another 5 minutes. Finally add the chilli and the sweet paprika, stir, and pour in the soy cooking cream. Cover the pan and simmer over low heat for 5 minutes.
 5. Serve the sauce with the cooked rice.

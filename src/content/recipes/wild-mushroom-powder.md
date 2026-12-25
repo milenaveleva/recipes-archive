@@ -32,15 +32,6 @@ ingredients:
     fdcId: 82020987
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -107,7 +98,7 @@ nutrition:
     carbs_g: 19.4
     fiber_g: 3.9
     sugar_g: 0.7
-    sodium_mg: 1178
+    sodium_mg: 34
     availableCarb_g: 14.2
   glycemic:
     gi: 69
@@ -118,26 +109,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 16
+    grade: A
+    points: -10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 2
-    band: poor
-    nrf: 11.7
-    nr: 77.2
-    lim: 65.5
+    score: 8
+    band: high
+    nrf: 74.3
+    nr: 76.9
+    lim: 2.6
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 64.8
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "dried mushrooms"
@@ -205,5 +196,5 @@ createdAt: "2026-11-29"
 
 1. Break the dried mushrooms into small pieces, making sure they are fully dry and brittle.
 2. Grind the mushrooms and nori in a spice grinder or high-speed blender to a fine powder.
-3. Add the salt, pepper, garlic and onion powder, thyme, chili flakes and sumac and pulse to mix.
+3. Add the pepper, garlic and onion powder, thyme, chili flakes and sumac and pulse to mix.
 4. Sift out any coarse bits if you like, and keep in an airtight jar. Stir a spoonful into soups, stews, beans or sauces.

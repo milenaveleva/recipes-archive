@@ -87,16 +87,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Spices and oil
     quantity: 1
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 42
     fiber_g: 6.6
     sugar_g: 9.7
-    sodium_mg: 584
+    sodium_mg: 12
     availableCarb_g: 34.7
   glycemic:
     gi: 62
@@ -128,26 +118,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
     score: 9
     band: excellent
-    nrf: 103.8
+    nrf: 111.6
     nr: 115.4
-    lim: 11.6
+    lim: 3.7
     penalties:
       satFat: 3.6
       freeSugar: 0
-      sodium: 8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -230,7 +220,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C (top and bottom heat) or 180 °C fan. Wash the vegetables well. Peel the potatoes and cut into rustic cubes of about 2–3 cm or thick wedges. Deseed and trim the red and yellow peppers and cut them into bite-sized pieces the same size as the potatoes.
 2. Peel the red onions and cut into thick wedges. Peel the garlic cloves and crush them lightly with the flat of a knife. Strip the rosemary leaves from the sprigs and chop roughly.
 3. Spread the potatoes, peppers, onion wedges and crushed garlic in a large, deep roasting tin, making sure the vegetables fit comfortably in a single layer so they roast rather than steam.
-4. Drizzle generously with the olive oil, then sprinkle with the salt, black pepper, dried oregano and fresh rosemary. Toss well so the seasoned oil coats every piece evenly.
+4. Drizzle generously with the olive oil, then sprinkle with the black pepper, dried oregano and fresh rosemary. Toss well so the seasoned oil coats every piece evenly.
 5. Roast at 200 °C for 40–45 minutes. Halfway through, after about 20–25 minutes, turn the vegetables once with a spatula so the potatoes and peppers soften evenly and turn golden and caramelised on all sides.
 6. When the potatoes are creamy inside and lightly crisp outside and the peppers sweetly caramelised, take the tin out of the oven and rest for 3–5 minutes. Serve as a vegetarian main with crusty whole-grain bread or focaccia.
 7. In Southern Italy a handful of black olives or capers is often added for the last 10 minutes of roasting for an extra piquant Mediterranean note.

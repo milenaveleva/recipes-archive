@@ -58,15 +58,6 @@ ingredients:
     fdcId: 169103
     matchConfidence: high
     cooking: boiled
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¼ tsp ground cinnamon (optional)
     quantity: 0.25
     unit: tsp
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 7.1
     fiber_g: 0.5
     sugar_g: 4.7
-    sodium_mg: 10
+    sodium_mg: 1
     availableCarb_g: 6.6
   glycemic:
     gi: 54
@@ -131,19 +122,19 @@ nutrition:
     version: "2023"
     coverage: 0.61
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 6.1
+    nrf: 7.6
     nr: 20.2
-    lim: 14.1
+    lim: 12.6
     penalties:
       satFat: 0.2
       freeSugar: 12.3
-      sodium: 1.6
+      sodium: 0.1
     coverage: 0.61
     energySources:
       - name: "dried cranberries"
@@ -201,7 +192,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the cranberries, blueberries, cranberry juice, honey, orange zest, salt and cinnamon in a small pan and bring to the boil.
+1. Put the cranberries, blueberries, cranberry juice, honey, orange zest and cinnamon in a small pan and bring to the boil.
 2. Lower the heat, cover and simmer for about 10 minutes, until the blueberries start to burst.
 3. Stir the rice flour and water into a smooth paste, then trickle it into the pan while stirring and keep stirring for about 1½ minutes until the sauce thickens. Stir in the lime juice.
 4. Let it cool in a covered container, then refrigerate until needed.

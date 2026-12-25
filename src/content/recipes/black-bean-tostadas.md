@@ -97,13 +97,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 45 g lettuce, shredded, to serve
     quantity: 45
     unit: g
@@ -152,7 +145,7 @@ nutrition:
     carbs_g: 34.7
     fiber_g: 6.6
     sugar_g: 2.8
-    sodium_mg: 289
+    sodium_mg: 194
     availableCarb_g: 28.1
   glycemic:
     gi: 45
@@ -164,25 +157,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 7
     band: high
-    nrf: 46.6
+    nrf: 48.9
     nr: 56.2
-    lim: 9.5
+    lim: 7.2
     penalties:
       satFat: 1.7
       freeSugar: 0.8
-      sodium: 7
+      sodium: 4.7
     coverage: 0.67
     energySources:
       - name: "black beans"
@@ -252,6 +245,6 @@ updatedAt: "2026-12-22"
 
 1. Soak the black beans overnight, then drain, cover with fresh water and simmer for about 1 hour until tender. Drain.
 2. Heat the oven to 200°C (400°F). Lay the tortillas directly on the oven rack and bake for 2–4 minutes, watching closely, until browned and crisp. Let them cool.
-3. Put the beans, water, lime juice, onion powder, garlic powder, smoked paprika, chili powder, cumin and a pinch of salt in a saucepan over medium-low heat. Simmer uncovered for 10–15 minutes, stirring now and then, until the water has gone.
+3. Put the beans, water, lime juice, onion powder, garlic powder, smoked paprika, chili powder and cumin in a saucepan over medium-low heat. Simmer uncovered for 10–15 minutes, stirring now and then, until the water has gone.
 4. Mash the beans with a fork or a stick blender until as smooth as you like.
 5. Spread the beans over the crisp tortillas, top with lettuce, tomato and salsa, squeeze over some lime and serve at once.

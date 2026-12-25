@@ -133,16 +133,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tsp salt
-    group: Dressing
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 2 pinches dried chilli flakes
     group: Dressing
     quantity: 2
@@ -163,7 +153,7 @@ nutrition:
     carbs_g: 40.7
     fiber_g: 8.4
     sugar_g: 10.2
-    sodium_mg: 468
+    sodium_mg: 39
     availableCarb_g: 32.1
   glycemic:
     gi: 46
@@ -174,25 +164,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
+    nrf: 44.7
     nr: 52.4
-    lim: 13.2
+    lim: 7.6
     penalties:
       satFat: 3.3
       freeSugar: 3.9
-      sodium: 6.1
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "tahini"
@@ -266,8 +256,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Make the dressing first: whisk or blend the tahini, water, lemon juice, honey, olive oil, salt and chilli flakes until smooth.
-2. Boil the pasta in plenty of salted water until fully tender, a minute or two past the al dente time on the packet.
+1. Make the dressing first: whisk or blend the tahini, water, lemon juice, honey, olive oil and chilli flakes until smooth.
+2. Boil the pasta in water until fully tender, a minute or two past the al dente time on the packet.
 3. While it cooks, tip the frozen peas into the colander you will drain the pasta in.
 4. Drain the hot pasta straight over the peas, then run cold water over both, stirring, until everything is cool.
 5. Tip the pasta and peas into a large bowl with the broccoli, celery, spring onion greens, dill and half of the dressing and mix well. Add the rest of the dressing, the sunflower seeds and the nutritional yeast and mix again.

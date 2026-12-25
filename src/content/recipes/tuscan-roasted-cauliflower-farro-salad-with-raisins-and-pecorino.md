@@ -91,16 +91,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Dressing and seasoning
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: Dressing and seasoning
     quantity: 0.5
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 76.3
     fiber_g: 10.1
     sugar_g: 17.3
-    sodium_mg: 746
+    sodium_mg: 460
     availableCarb_g: 64.1
   glycemic:
     gi: 60
@@ -133,7 +123,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.2
+    nrf: 37.3
     nr: 46.1
-    lim: 10.8
+    lim: 8.8
     penalties:
       satFat: 5.4
       freeSugar: 0
-      sodium: 5.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "farro"
@@ -233,10 +223,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Break the cauliflower into small florets, wash them, then dry thoroughly with a clean tea towel.
-2. Toss the florets on a baking tray with 2 tablespoons extra virgin olive oil, half of the salt and a pinch of ground black pepper, then roast for 20–25 minutes until golden and caramelised.
-3. While the cauliflower roasts, cook the farro in lightly salted boiling water for about 20 minutes until al dente, then drain and leave to cool slightly.
+2. Toss the florets on a baking tray with 2 tablespoons extra virgin olive oil and a pinch of ground black pepper, then roast for 20–25 minutes until golden and caramelised.
+3. While the cauliflower roasts, cook the farro in boiling water for about 20 minutes until al dente, then drain and leave to cool slightly.
 4. Soak the raisins in lukewarm water for a few minutes, then drain. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until golden.
-5. In a small bowl, whisk the remaining 2 tablespoons extra virgin olive oil with the balsamic vinegar, the rest of the salt and freshly ground black pepper.
+5. In a small bowl, whisk the remaining 2 tablespoons extra virgin olive oil with the balsamic vinegar and the freshly ground black pepper.
 6. In a large salad bowl, toss the warm farro with the roasted cauliflower, the drained raisins and the balsamic dressing. Gently fold in the fresh rocket, then scatter with the toasted pine nuts and freshly shaved aged pecorino. Serve warm.
 7. For even more flavour, soak the raisins for 10 minutes in a mixture of balsamic vinegar and a little warm water, which gives them a pleasant sweet-sour note.
 8. The salad is also excellent cold the next day, packed in a lunchbox; the grains soak up the rich flavours of the dressing.

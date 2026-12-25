@@ -73,16 +73,6 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 190
@@ -93,7 +83,7 @@ nutrition:
     carbs_g: 4.8
     fiber_g: 1.2
     sugar_g: 2.4
-    sodium_mg: 364
+    sodium_mg: 288
     availableCarb_g: 3.6
   glycemic:
     gi: 25
@@ -105,24 +95,24 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.8
+    nrf: 40.5
     nr: 55.1
-    lim: 16.3
+    lim: 14.5
     penalties:
       satFat: 7.6
       freeSugar: 0.4
-      sodium: 8.3
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -188,7 +178,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the carrot and cut it into very small dice. Slice the spring onion finely.
-2. Beat the eggs in a bowl, add the carrot, the spring onion and the salt, and mix well.
+2. Beat the eggs in a bowl, add the carrot and the spring onion, and mix well.
 3. Heat half the canola oil in a small frying pan over medium heat. Turn the heat down and pour in a third of the egg mixture, spreading it evenly like a pancake. When the bottom has set but the top is still slightly soft, start rolling up the omelette, leaving the last third flat. Two spatulas make the shaping easier.
 4. Push the roll to the edge of the pan, brush the free surface thinly with oil and pour in the next portion of egg so it touches the rolled part. Repeat until all the egg is used; with the last portion, roll up the omelette completely.
 5. Shape the finished roll into a rectangle in the pan with two spatulas and cook each side for 30-60 seconds so it holds its shape.

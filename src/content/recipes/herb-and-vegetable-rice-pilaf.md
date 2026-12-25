@@ -123,13 +123,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 30 ml lemon juice
     quantity: 30
     unit: ml
@@ -157,7 +150,7 @@ nutrition:
     carbs_g: 69.4
     fiber_g: 5.8
     sugar_g: 6.2
-    sodium_mg: 588
+    sodium_mg: 493
     availableCarb_g: 63.3
   glycemic:
     gi: 65
@@ -174,20 +167,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
+    nrf: 34
     nr: 42.2
-    lim: 9.1
+    lim: 8.2
     penalties:
       satFat: 3.1
       freeSugar: 0.2
-      sodium: 5.8
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -267,7 +260,7 @@ createdAt: "2026-12-22"
 
 1. Heat both oils in a heavy saucepan with a tight-fitting lid. Add the eggplant, zucchini and pepper and fry over a high heat for about 5 minutes, until they start to colour.
 2. Stir in the turmeric and curry powder and cook for another couple of minutes; add a little chopped chilli too if you like heat.
-3. Add the rice and stir to coat it in the spiced oil, then pour in the stock, bring to the boil and add the pepper and some salt.
+3. Add the rice and stir to coat it in the spiced oil, then pour in the stock, bring to the boil and add the pepper.
 4. Cover tightly and either bake at 180 °C (160 °C fan) or cook on the lowest heat on the hob for about 40 minutes, until the rice is tender and the liquid absorbed.
 5. Leave the pan covered off the heat for 15 minutes.
 6. Fluff the rice with a fork and fold through the basil and chives. Serve with a spoonful of yoghurt and a squeeze of lemon.

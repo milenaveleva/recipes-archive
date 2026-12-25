@@ -66,15 +66,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 85
@@ -85,7 +76,7 @@ nutrition:
     carbs_g: 12.9
     fiber_g: 1.1
     sugar_g: 4.2
-    sodium_mg: 39
+    sodium_mg: 23
     availableCarb_g: 11.8
   glycemic:
     gi: 60
@@ -96,25 +87,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 35
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.7
-    nr: 25.5
-    lim: 14.7
+    nrf: 11.5
+    nr: 25.4
+    lim: 13.9
     penalties:
       satFat: 3.1
       freeSugar: 9.7
-      sodium: 2
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -154,7 +145,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -169,7 +159,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and line a baking tray with baking paper.
-2. In a large bowl, combine the spelt flour, honey, olive oil, baking powder, egg, nutmeg and a pinch of salt. Knead into a smooth dough. Place it on the tray, shape it into a loaf about 1.5 cm high and bake at 175–180 °C for 25 minutes.
+2. In a large bowl, combine the spelt flour, honey, olive oil, baking powder, egg and nutmeg. Knead into a smooth dough. Place it on the tray, shape it into a loaf about 1.5 cm high and bake at 175–180 °C for 25 minutes.
 3. Take the tray out of the oven and, with a bread knife, cut the loaf diagonally into slices about 1 cm thick. Lay the slices back on the tray and bake for another 5 minutes at 175–180 °C. Turn them over and bake for 5 more minutes at the same temperature, until golden and crisp.
 4. Let the biscotti cool for at least 10 minutes before serving. Best dunked in coffee!
 5. Drizzle the finished biscotti with melted dark chocolate for an extra treat.

@@ -133,13 +133,6 @@ ingredients:
     fdcId: 9000122
     matchConfidence: high
     cooking: boiled
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 15 ml fresh lime juice, to serve
     quantity: 15
     unit: ml
@@ -169,7 +162,7 @@ nutrition:
     carbs_g: 69.2
     fiber_g: 16.7
     sugar_g: 15
-    sodium_mg: 698
+    sodium_mg: 443
     availableCarb_g: 52.2
   glycemic:
     gi: 37
@@ -181,7 +174,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
@@ -193,13 +186,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.8
+    nrf: 84.9
     nr: 91.9
-    lim: 10.1
+    lim: 7
     penalties:
       satFat: 0.5
       freeSugar: 1.1
-      sodium: 8.5
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "kidney beans"
@@ -286,7 +279,7 @@ createdAt: "2026-11-26"
 1. Soak the kidney beans overnight, drain, then boil hard in fresh water for 10 minutes and simmer for about 1 hour until tender. Drain.
 2. Set a deep pot over medium-high heat and cook the onion for 3–5 minutes until soft, adding a little water if it sticks.
 3. Add the garlic, carrot and red pepper and cook for another 3–5 minutes.
-4. Stir in the crushed tomatoes, tomato paste, beans, water, cumin, paprika, oregano, chili powder, coconut aminos and salt.
+4. Stir in the crushed tomatoes, tomato paste, beans, water, cumin, paprika, oregano, chili powder and coconut aminos.
 5. Bring to a boil, then lower to a simmer and cook uncovered for 15–20 minutes until the carrot is tender and the chili has thickened.
 6. Serve hot with a squeeze of lime and a scattering of cilantro.
 7. Use vegetable broth instead of water for a deeper flavour.

@@ -106,16 +106,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: steamed
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 2 pinches ground black pepper
     group: Pantry staples
     quantity: 2
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 70.9
     fiber_g: 9.9
     sugar_g: 2.2
-    sodium_mg: 1333
+    sodium_mg: 1181
     availableCarb_g: 60.9
   glycemic:
     gi: 50
@@ -160,13 +150,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.9
+    nrf: 50.8
     nr: 66.4
-    lim: 16.4
+    lim: 15.5
     penalties:
       satFat: 8.3
       freeSugar: 0.2
-      sodium: 8
+      sodium: 7
     coverage: 0.91
     energySources:
       - name: "ricotta"
@@ -254,10 +244,10 @@ createdAt: "2026-12-22"
 
 1. Sift the two flours onto a pastry board. Make a well in the middle, crack in the eggs and add the olive oil. Start working the eggs into a little of the flour with a fork, then knead the dough by hand until smooth and elastic. Shape it into a ball, wrap it in cling film and rest it in the fridge for at least 30 minutes.
 2. Divide the rested dough in two. Roll out both pieces as thinly as possible (into sheets about 15-16 cm wide). If you use a pasta machine, work gradually from the widest setting to the thinnest (usually setting 7).
-3. For the filling, chop the smoked salmon finely, then mix it with 150 g of the ricotta, the egg yolk and a tablespoon of chopped chives. Season with salt and pepper to taste.
-4. For the side, wash the spinach leaves, then wilt them in a frying pan with a little water. Add the remaining 100 g ricotta and the crushed garlic, then season with salt and pepper.
+3. For the filling, chop the smoked salmon finely, then mix it with 150 g of the ricotta, the egg yolk and a tablespoon of chopped chives. Season with pepper to taste.
+4. For the side, wash the spinach leaves, then wilt them in a frying pan with a little water. Add the remaining 100 g ricotta and the crushed garlic, then season with pepper.
 5. Place small mounds of filling on one pasta sheet, well spaced. Brush the dough around the filling with a little egg white, then cover with the other sheet. Press the dough down around the mounds, making sure no air is trapped. Cut into equal pieces with a pasta cutter or knife and press the edges together firmly.
-6. Bring about 4 litres of water to the boil in a large pan with 2 teaspoons of salt. When the water boils, carefully add the ravioli (not all at once, so they do not stick together) and simmer for about 8 minutes.
+6. Bring about 4 litres of water to the boil in a large pan. When the water boils, carefully add the ravioli (not all at once, so they do not stick together) and simmer for about 8 minutes.
 7. Serve the ravioli on the garlicky ricotta spinach, sprinkled with the remaining fresh chives and grated lemon zest to taste.
 8. Use as little flour as possible when rolling, so the pasta does not dry out.
 9. If you have no pasta cutter, cut out round shapes with the rim of a glass.

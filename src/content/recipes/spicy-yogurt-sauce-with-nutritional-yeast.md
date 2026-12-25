@@ -49,15 +49,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 23
@@ -68,7 +59,7 @@ nutrition:
     carbs_g: 1.3
     fiber_g: 0.2
     sugar_g: 1.1
-    sodium_mg: 114
+    sodium_mg: 42
     availableCarb_g: 1.2
   glycemic:
     gi: 20
@@ -80,24 +71,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 7
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 11.2
-    nr: 45.6
-    lim: 34.4
+    score: 3
+    band: low
+    nrf: 24.9
+    nr: 45.5
+    lim: 20.6
     penalties:
       satFat: 10.8
       freeSugar: 1.7
-      sodium: 21.9
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "plain Greek yogurt"
@@ -135,7 +126,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -147,6 +137,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the yogurt, hot sauce, nutritional yeast, paprika and salt together in a small jar until evenly coloured.
+1. Stir the yogurt, hot sauce, nutritional yeast and paprika together in a small jar until evenly coloured.
 2. Serve straight away, or close the jar and keep it chilled for up to a week.
 3. Pick a hot sauce made without garlic or onion to keep the sauce gentle on the gut.

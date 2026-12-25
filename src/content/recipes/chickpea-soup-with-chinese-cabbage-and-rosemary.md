@@ -128,16 +128,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 538
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 58.6
     fiber_g: 11.8
     sugar_g: 13.8
-    sodium_mg: 1459
+    sodium_mg: 887
     availableCarb_g: 46.5
   glycemic:
     gi: 35
@@ -159,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.4
+    nrf: 29
     nr: 39.9
-    lim: 15.5
+    lim: 10.8
     penalties:
       satFat: 3.5
       freeSugar: 0.2
-      sodium: 11.8
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -259,7 +249,7 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in cold water for at least 4 hours, ideally overnight.
 2. Finely chop the onion and garlic. Cut the celery and carrot into roughly 0.5 cm dice. Cut the Chinese cabbage crossways into 0.5 cm strips. Drain the chickpeas and let them drip dry.
 3. Heat the olive oil in a saucepan over medium heat, add the onion and garlic and cook until translucent. Add the chickpeas and fry for 30 seconds.
-4. Add the carrot and celery and 1 teaspoon of salt, mix and fry for another 30 seconds, stirring constantly. Add the rosemary, cayenne and canned tomatoes, mix, then pour in the stock.
+4. Add the carrot and celery, mix and fry for another 30 seconds, stirring constantly. Add the rosemary, cayenne and canned tomatoes, mix, then pour in the stock.
 5. Bring to the boil, then lower the heat and cook until the chickpeas are tender (about 40 minutes). Add the Chinese cabbage and cook for another 2 minutes.
-6. Take off the heat and remove the rosemary sprig. Season with salt and pepper to taste, and finally stir in the finely chopped parsley.
+6. Take off the heat and remove the rosemary sprig. Season with pepper to taste, and finally stir in the finely chopped parsley.
 7. Kale also works well in this soup instead of Chinese cabbage.

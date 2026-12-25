@@ -64,16 +64,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground white pepper
     group: Seasoning
     quantity: 1
@@ -115,7 +105,7 @@ nutrition:
     carbs_g: 33.1
     fiber_g: 4
     sugar_g: 10.5
-    sodium_mg: 1281
+    sodium_mg: 709
     availableCarb_g: 29.1
   glycemic:
     gi: 36
@@ -126,26 +116,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 37
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 2
     band: poor
-    nrf: 9.8
-    nr: 33.3
-    lim: 23.5
+    nrf: 18.4
+    nr: 33.2
+    lim: 14.9
     penalties:
       satFat: 3.8
       freeSugar: 0.3
-      sodium: 19.4
+      sodium: 10.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -217,11 +207,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the onions and slice them thinly.
-2. Warm the olive oil in a heavy-based pan over low heat. Add the sliced onions with a pinch of salt and sweat them slowly under a lid for 15–20 minutes until completely soft and sweet, taking care that they do not colour.
+2. Warm the olive oil in a heavy-based pan over low heat. Add the sliced onions and sweat them slowly under a lid for 15–20 minutes until completely soft and sweet, taking care that they do not colour.
 3. Add the well-rinsed rice to the softened onions, then pour in the hot vegetable stock.
 4. Bring to the boil, then lower the heat, cover and simmer gently for 30–35 minutes until the rice is completely soft and falling apart.
 5. Take the soup off the heat and blend it with a stick blender until completely smooth and silky. For a truly velvety texture, pass it through a fine sieve.
-6. Return the soup to the hob, pour in the plant-based cream and season with the salt, ground white pepper and a pinch of freshly grated nutmeg. Heat through thoroughly but do not let it boil again.
+6. Return the soup to the hob, pour in the plant-based cream and season with the ground white pepper and a pinch of freshly grated nutmeg. Heat through thoroughly but do not let it boil again.
 7. Ladle the hot Soubise soup into deep bowls and sprinkle with finely chopped fresh chives. Serve warm.
 8. A classic Soubise soup is snow-white or a delicate cream colour, so the onions must not brown, and finely ground white pepper is used instead of black.
 9. The starch in the rice is the soup's natural thickener: together with the cream it gives a light, velvety texture without a roux or flour.

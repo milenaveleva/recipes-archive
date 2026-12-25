@@ -120,16 +120,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ¼ tsp salt
-    group: Pantry staples
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp black pepper
     group: Pantry staples
     quantity: 0.5
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 30.1
     fiber_g: 6.8
     sugar_g: 13.7
-    sodium_mg: 358
+    sodium_mg: 167
     availableCarb_g: 23.3
   glycemic:
     gi: 18
@@ -162,25 +152,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.9
+    nrf: 69.5
     nr: 77.7
-    lim: 11.8
+    lim: 8.2
     penalties:
       satFat: 3.1
       freeSugar: 1.9
-      sodium: 6.8
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "spaghetti squash"
@@ -258,5 +248,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Scoop the seeds out of the squash, then fill it with the fresh herbs and the olive oil. Cover with foil and bake in an oven preheated to 160°C (fan) for 45 minutes. Scrape out the roasted flesh with a fork to get spaghetti-like strands.
-2. Halve the washed cherry tomatoes and crush the garlic. Pour the olive oil into a hot deep frying pan, then add the garlic and the peeled, deveined prawns. Fry briefly, then add the tomatoes and season with salt and pepper. Cook for about 2 more minutes, finally stir in the spaghetti squash and season to taste.
+2. Halve the washed cherry tomatoes and crush the garlic. Pour the olive oil into a hot deep frying pan, then add the garlic and the peeled, deveined prawns. Fry briefly, then add the tomatoes and season with pepper. Cook for about 2 more minutes, finally stir in the spaghetti squash and season to taste.
 3. Serve garnished with basil leaves and a lemon wedge.

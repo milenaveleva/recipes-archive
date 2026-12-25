@@ -102,16 +102,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Seasoning and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Seasoning and fat
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 66.9
     fiber_g: 10
     sugar_g: 11.8
-    sodium_mg: 1479
+    sodium_mg: 907
     availableCarb_g: 56.9
   glycemic:
     gi: 61
@@ -143,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 65
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 20.7
+    nrf: 26.8
     nr: 38.8
-    lim: 18.1
+    lim: 12
     penalties:
       satFat: 1.9
       freeSugar: 0.3
-      sodium: 15.9
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -239,8 +229,8 @@ createdAt: "2026-12-22"
 
 1. Soak the white beans in plenty of cold water overnight. Drain, cover with fresh water and simmer for 50–60 minutes until tender, then drain.
 2. Peel the shallots and slice them into thin rings. Heat the olive oil in a heavy-based pot over medium heat.
-3. Add the shallots with a pinch of salt and cook them slowly over moderate heat for 20–25 minutes, until deep golden and sweet.
+3. Add the shallots and cook them slowly over moderate heat for 20–25 minutes, until deep golden and sweet.
 4. Pour in 150 ml of the broth and the lemon juice and simmer for 2–3 minutes, scraping up the browned bits from the bottom of the pot. Add the thyme and bay leaves.
-5. Pour in the remaining broth, bring to the boil, then simmer gently for 15 minutes. Add the cooked white beans and cook for another 5 minutes until the flavours come together. Season with salt and freshly ground black pepper, and remove the bay leaves.
+5. Pour in the remaining broth, bring to the boil, then simmer gently for 15 minutes. Add the cooked white beans and cook for another 5 minutes until the flavours come together. Season with freshly ground black pepper, and remove the bay leaves.
 6. Slice the baguette and toast it in a dry pan or in the oven until crisp. Serve the hot soup with the toasted baguette slices.
 7. The slow caramelising of the shallots is the key: low heat brings out their sweet, full French flavour.

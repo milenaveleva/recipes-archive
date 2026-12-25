@@ -117,16 +117,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 20.3
     fiber_g: 4.5
     sugar_g: 10.5
-    sodium_mg: 897
+    sodium_mg: 325
     availableCarb_g: 15.2
   glycemic:
     gi: 12
@@ -169,25 +159,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 8
-    band: high
-    nrf: 84.5
+    score: 9
+    band: excellent
+    nrf: 90.4
     nr: 98.4
-    lim: 13.9
+    lim: 8
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 9.2
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "bluefin tuna"
@@ -270,12 +260,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the fresh tuna, pat it dry with kitchen paper and cut it into larger cubes of about 3–4 cm. Season with salt and freshly ground black pepper.
+1. Rinse the fresh tuna, pat it dry with kitchen paper and cut it into larger cubes of about 3–4 cm. Season with freshly ground black pepper.
 2. Peel the onions and dice them finely. Core the peppers and cut them into thin strips or dice. Peel the garlic and crush or chop it finely.
 3. In a deep frying pan, heat 2 tbsp olive oil over high heat. Add the tuna cubes and sear each side for 1–1.5 minutes until crusted but still pink and juicy inside. Lift them straight onto a plate to rest.
 4. Add 2 more tbsp olive oil to the pan, turn the heat down to medium, then add the chopped onion and the peppers. Cook slowly for 8–10 minutes until soft and sweet.
 5. Add the crushed garlic, smoked paprika, dried oregano and bay leaves and fry together for half a minute, taking care the paprika does not burn. Pour in the broth and boil for 2 minutes.
-6. Add the chopped tomatoes with their juice. Season with a little more salt and pepper, then cover and simmer the sofrito over low heat for 12–15 minutes until thick, silky and rich.
+6. Add the chopped tomatoes with their juice. Season with a little more pepper, then cover and simmer the sofrito over low heat for 12–15 minutes until thick, silky and rich.
 7. Turn the heat down, carefully return the seared tuna and its resting juices to the thick tomato sauce. Toss gently and warm through quietly for 2 more minutes so the flavours come together while the tuna stays tender. Remove the bay leaves.
 8. Take off the heat and sprinkle with finely chopped fresh parsley. Serve hot, with crusty whole-wheat bread or steamed brown rice to mop up every drop of the rich tomato sauce.
 9. The golden rule for tuna: do not overcook it. A quick sear and a short rest in the sauce keep it buttery and juicy.

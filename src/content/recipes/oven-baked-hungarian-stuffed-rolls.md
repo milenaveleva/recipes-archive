@@ -74,16 +74,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and baking
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning and baking
     quantity: 1
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 35.5
     fiber_g: 5.7
     sugar_g: 4.5
-    sodium_mg: 2029
+    sodium_mg: 885
     availableCarb_g: 29.8
   glycemic:
     gi: 52
@@ -123,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: D
-    points: 15
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 15.2
+    score: 3
+    band: low
+    nrf: 22.8
     nr: 42
-    lim: 26.9
+    lim: 19.2
     penalties:
       satFat: 12.4
       freeSugar: 0.8
-      sodium: 13.6
+      sodium: 6
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -220,7 +210,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Slice the tops off the rolls like little lids with a sharp knife, then carefully pull out the soft crumb so you are left with sturdy bowls with walls about 1 cm thick.
 2. Brush the insides of the rolls thinly with some of the olive oil. Coarsely grate the trappista cheese and thinly slice the spring onions.
-3. In a bowl, mix the sour cream with half of the spring onion, two thirds of the grated cheese, the paprika, the salt and the black pepper.
+3. In a bowl, mix the sour cream with half of the spring onion, two thirds of the grated cheese, the paprika and the black pepper.
 4. Divide the creamy filling between the four rolls, leaving a small hollow in the middle of each. Carefully crack a whole egg into each hollow, then sprinkle the tops with the remaining cheese.
 5. Place the filled rolls and their lids on a baking tray lined with baking paper, brush the lids with the rest of the olive oil and bake in the preheated oven for 15–18 minutes, until the cheese is golden, the rolls are crisp and the egg whites are set but the yolks still soft.
 6. Let the hot rolls cool for 2 minutes, then scatter with the remaining spring onion, set the crisp lids alongside and serve warm straight away.

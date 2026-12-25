@@ -43,16 +43,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: For the roasted eggplant
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: For the roasted eggplant
     quantity: 0.5
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 44.4
     fiber_g: 16.1
     sugar_g: 22
-    sodium_mg: 1183
+    sodium_mg: 38
     availableCarb_g: 28
   glycemic:
     gi: 38
@@ -163,25 +153,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 29.3
+    score: 5
+    band: moderate
+    nrf: 38
     nr: 43.4
-    lim: 14.2
+    lim: 5.3
     penalties:
       satFat: 4.9
       freeSugar: 0.2
-      sodium: 9.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -195,7 +185,7 @@ nutrition:
   micronutrients:
     vitK: 137
     copper: 113
-    manganese: 97
+    manganese: 96
     thiamin: 50
     vitC: 36
     vitE: 35
@@ -263,9 +253,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper. Wash the eggplants, halve them lengthways and score the flesh diagonally in a criss-cross pattern with a sharp knife, taking care not to cut through the skin.
-2. Place the eggplant halves cut side up on the tray. Brush generously with the olive oil and sprinkle evenly with salt, ground black pepper and ground cumin.
+2. Place the eggplant halves cut side up on the tray. Brush generously with the olive oil and sprinkle evenly with ground black pepper and ground cumin.
 3. Roast for 35–40 minutes, until the insides are buttery soft and creamy and the tops are caramelised golden brown.
-4. While the eggplant roasts, make the tahini sauce: in a small bowl mix the tahini, the grated garlic, the lemon juice, half of the grated lemon zest and a pinch of salt. Gradually add 3–4 tbsp cold water and stir until smooth, creamy and pourable.
+4. While the eggplant roasts, make the tahini sauce: in a small bowl mix the tahini, the grated garlic, the lemon juice and half of the grated lemon zest. Gradually add 3–4 tbsp cold water and stir until smooth, creamy and pourable.
 5. Toast the pine nuts in a dry pan over medium heat for 1–2 minutes until fragrant and golden, then set aside to cool. Halve the pomegranate and remove the seeds, and finely chop the fresh mint and parsley.
 6. Place the roasted eggplant, hot or warm, on a serving plate. Drizzle generously with the lemon-garlic tahini dressing and scatter with the pomegranate seeds and toasted pine nuts.
 7. Finally sprinkle with the chopped mint and parsley. Serve with whole-wheat pita or a light green salad.

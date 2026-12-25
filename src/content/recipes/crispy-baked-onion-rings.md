@@ -54,17 +54,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Chickpea crumbs
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp paprika
     group: Onion rings
     quantity: 1
@@ -73,16 +62,6 @@ ingredients:
     grams: 2.3
     milliliters: 4.92892
     fdcId: 171329
-    matchConfidence: medium
-    cooking: baked
-  - raw: 1 tsp sea salt
-    group: Onion rings
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp ground black pepper
@@ -136,7 +115,7 @@ nutrition:
     carbs_g: 39.8
     fiber_g: 8.6
     sugar_g: 8.1
-    sodium_mg: 896
+    sodium_mg: 38
     availableCarb_g: 31.2
   glycemic:
     gi: 35
@@ -148,25 +127,25 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -2
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 4
-    band: low
-    nrf: 28.3
-    nr: 45.4
-    lim: 17.1
+    score: 6
+    band: moderate
+    nrf: 43.6
+    nr: 45.3
+    lim: 1.7
     penalties:
       satFat: 1.1
       freeSugar: 0
-      sodium: 16
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -237,10 +216,10 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 180°C (350°F) and line a large baking sheet with baking paper.
 2. Pulse the soaked chickpeas in a food processor until coarsely chopped, stopping before they turn to paste. Spread them on the sheet and bake for 15–25 minutes until dry to the touch.
-3. Return the chickpeas to the processor with the garlic powder, thyme, ½ tsp paprika and ½ tsp salt and pulse to a fine crumb; a few larger bits are fine.
+3. Return the chickpeas to the processor with the garlic powder, thyme and ½ tsp paprika and pulse to a fine crumb; a few larger bits are fine.
 4. Spread the crumbs out again and bake for 10–15 minutes more until completely dry, watching that they do not scorch. Let them cool.
 5. Raise the oven to 205°C (400°F) and line a fresh baking sheet.
-6. Blitz the crumbs with 1 tsp paprika, 1 tsp salt and the pepper until fine, and tip into a shallow bowl.
+6. Blitz the crumbs with 1 tsp paprika and the pepper until fine, and tip into a shallow bowl.
 7. Whisk the flaxseed into the almond milk and leave for 5 minutes to thicken.
 8. Dip each onion ring into the flax mixture, then into the crumbs, and lay it on the sheet. Bake for 20–25 minutes until golden and crisp, and serve hot.
 9. Two drained cans of chickpeas can stand in for the soaked dry ones.

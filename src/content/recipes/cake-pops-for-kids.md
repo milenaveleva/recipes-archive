@@ -98,16 +98,6 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Sponge
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 90 ml water
     group: Sponge
     quantity: 90
@@ -176,7 +166,7 @@ nutrition:
     carbs_g: 27.3
     fiber_g: 2.8
     sugar_g: 19.5
-    sodium_mg: 93
+    sodium_mg: 78
     availableCarb_g: 24.5
   glycemic:
     gi: 63
@@ -199,13 +189,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.5
+    nrf: -6.2
     nr: 22.9
-    lim: 29.4
+    lim: 29.2
     penalties:
       satFat: 15.8
       freeSugar: 12.2
-      sodium: 1.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "white chocolate"
@@ -253,7 +243,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -269,7 +258,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the olive oil with 90 ml water in a small pan. Add the cocoa powder and stir until smooth.
-2. Sift the flour, baking powder, baking soda and salt into a bowl, then stir in the desiccated coconut.
+2. Sift the flour, baking powder and baking soda into a bowl, then stir in the desiccated coconut.
 3. Whisk the egg with the honey until thick. Turn the mixer down and add the flour mixture, the cocoa mixture and the yogurt alternately. Pour the batter into a small lined tin and bake at 180 °C for 15–20 minutes. Leave to cool completely.
 4. Crumble the cooled sponge finely by hand or in a food processor. Mix the mascarpone with the hazelnut butter, then work it into the crumbs. Shape into small balls, put them on a plate covered with cling film and chill for an hour.
 5. Melt 10 g of the white chocolate over simmering water. Dip the ends of 20 skewers in the chocolate and push them into the balls. Freeze for 30 minutes.

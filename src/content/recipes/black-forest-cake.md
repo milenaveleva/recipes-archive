@@ -116,16 +116,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: 1 pinch salt
-    group: Sponge
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 600 g frozen sour cherries
     group: Filling
     quantity: 600
@@ -210,7 +200,7 @@ nutrition:
     carbs_g: 60.8
     fiber_g: 6.5
     sugar_g: 38.7
-    sodium_mg: 90
+    sodium_mg: 78
     availableCarb_g: 54.1
   glycemic:
     gi: 57
@@ -233,13 +223,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.8
+    nrf: 7.9
     nr: 30.6
-    lim: 22.8
+    lim: 22.7
     penalties:
       satFat: 10.1
       freeSugar: 12
-      sodium: 0.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -311,7 +301,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 160 °C. Grease a cake tin with oil and dust it with flour.
 2. Melt half the chocolate (200 g) with the olive oil over a bain-marie, then leave to cool slightly. Set the rest of the chocolate aside for decorating.
-3. Separate the eggs. Whisk the whites with 200 g of the honey and a pinch of salt to stiff peaks. Stir the yolks into the cooled but still liquid chocolate mixture.
+3. Separate the eggs. Whisk the whites with 200 g of the honey to stiff peaks. Stir the yolks into the cooled but still liquid chocolate mixture.
 4. Sift the flour into a bowl, add the custard powder, the cocoa and the baking powder, and mix. Add the chocolate mixture and work it in thoroughly. Finally, gently fold in the beaten egg whites in several batches.
 5. Pour the batter into the prepared tin and bake in the preheated oven for 45–50 minutes.
 6. Let the sponge cool, take it out of the tin and chill it completely in the fridge.

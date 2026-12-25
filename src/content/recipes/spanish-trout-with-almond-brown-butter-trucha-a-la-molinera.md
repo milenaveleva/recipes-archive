@@ -87,16 +87,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.7
     cooking: fried
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Basics
     quantity: 1
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 7.9
     fiber_g: 1
     sugar_g: 1.7
-    sodium_mg: 1246
+    sodium_mg: 102
     availableCarb_g: 6.9
   glycemic:
     gi: 29
@@ -138,26 +128,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 49
   nutriScore:
-    grade: D
-    points: 12
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 29.8
+    score: 5
+    band: moderate
+    nrf: 36.8
     nr: 43.2
-    lim: 13.5
+    lim: 6.3
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 7.7
+      sodium: 0.6
     coverage: 0.9
     energySources:
       - name: "extra virgin olive oil"
@@ -190,7 +180,6 @@ nutrition:
     zinc: 17
     iron: 13
     folate: 12
-    calcium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -234,7 +223,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the cleaned trout thoroughly inside and out under cold water, then pat completely dry with kitchen paper. Season inside the belly and outside with the salt and the pinch of black pepper.
+1. Rinse the cleaned trout thoroughly inside and out under cold water, then pat completely dry with kitchen paper. Season inside the belly and outside with the pinch of black pepper.
 2. Dust the fish lightly with the flour and gently shake off the excess, so they fry with an even, crisp crust.
 3. In a large frying pan, heat the olive oil for frying over medium-high heat. Lay in the floured trout and fry for about 5–6 minutes per side, until the skin is golden and crisp and the flesh is cooked through and flaky. Carefully lift the fish onto a warmed plate.
 4. Add the remaining olive oil to the same pan, then add the flaked almonds. Stir over medium heat for 2–3 minutes, until the almonds are golden. Take care not to burn them.

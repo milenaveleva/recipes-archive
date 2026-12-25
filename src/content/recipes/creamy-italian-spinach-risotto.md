@@ -120,15 +120,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 908
@@ -139,7 +130,7 @@ nutrition:
     carbs_g: 76.9
     fiber_g: 4.4
     sugar_g: 5.9
-    sodium_mg: 2144
+    sodium_mg: 2068
     availableCarb_g: 72.6
   glycemic:
     gi: 64
@@ -163,13 +154,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.1
+    nrf: 15.5
     nr: 32.3
-    lim: 17.2
+    lim: 16.8
     penalties:
       satFat: 6.6
       freeSugar: 0.3
-      sodium: 10.3
+      sodium: 9.9
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
@@ -252,6 +243,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a pan of salted water to the boil and blanch the spinach for 1 minute, then plunge it straight into iced water to keep its bright colour. Squeeze it out thoroughly and put it in a blender with 20 g of the grated parmesan, a pinch of salt, 1 tablespoon of olive oil and a little of the spinach cooking water. Blend to a smooth purée and set aside.
+1. Bring a pan of water to the boil and blanch the spinach for 1 minute, then plunge it straight into iced water to keep its bright colour. Squeeze it out thoroughly and put it in a blender with 20 g of the grated parmesan, 1 tablespoon of olive oil and a little of the spinach cooking water. Blend to a smooth purée and set aside.
 2. Rinse the brown rice. Warm about 2 tablespoons of olive oil in a deep pan over a low heat.
-3. Finely chop the shallots, add them to the pan and soften until translucent, then add the crushed garlic and cook for 1 more minute. Add the rice and toast it, stirring constantly, until the grains turn glossy. Pour in the 150 ml broth and the lemon juice, add the thyme, salt and pepper, and let the liquid almost evaporate. Then add the hot broth one ladleful at a time, waiting until the rice has absorbed it before adding the next. Keep going until the rice is al dente (soft outside, with a slight bite in the middle); brown rice needs about 40–45 minutes. Take off the heat and stir in the spinach purée, the remaining parmesan and the remaining olive oil. Stir well until perfectly creamy.
+3. Finely chop the shallots, add them to the pan and soften until translucent, then add the crushed garlic and cook for 1 more minute. Add the rice and toast it, stirring constantly, until the grains turn glossy. Pour in the 150 ml broth and the lemon juice, add the thyme and pepper, and let the liquid almost evaporate. Then add the hot broth one ladleful at a time, waiting until the rice has absorbed it before adding the next. Keep going until the rice is al dente (soft outside, with a slight bite in the middle); brown rice needs about 40–45 minutes. Take off the heat and stir in the spinach purée, the remaining parmesan and the remaining olive oil. Stir well until perfectly creamy.

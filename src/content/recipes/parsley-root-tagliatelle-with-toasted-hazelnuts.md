@@ -100,16 +100,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 73
     fiber_g: 10.3
     sugar_g: 6.1
-    sodium_mg: 205
+    sodium_mg: 167
     availableCarb_g: 62
   glycemic:
     gi: 53
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.6
+    nrf: 36.8
     nr: 42.2
-    lim: 5.6
+    lim: 5.4
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 1.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -187,8 +177,8 @@ nutrition:
     calcium: 18
     pantothenicAcid: 17
     vitB6: 17
-    potassium: 16
     riboflavin: 15
+    potassium: 15
     folate: 14
   processing:
     minimallyProcessedPct: 92
@@ -243,8 +233,8 @@ createdAt: "2026-12-22"
 
 1. Wash and peel the parsley roots and cut them into thin rounds or diagonal slices, 2–3 mm thick. Crush or finely chop the garlic. Finely grate the lemon zest and squeeze out a teaspoon of juice. Strip the thyme leaves from the stalks.
 2. Toast the hazelnuts in a dry pan over medium heat for 2–3 minutes until fragrant and lightly golden. Let them cool, then chop roughly or crush lightly in a mortar.
-3. Bring a large pot of salted water to a rolling boil and cook the tagliatelle 1 minute less than the packet says. Before draining, scoop out 150 ml of the starchy cooking water.
-4. In a wide, deep frying pan heat 3 tbsp olive oil. Add the parsley root slices with a pinch of salt and fry over medium heat for 8–10 minutes, until golden and caramelised outside and creamy inside.
+3. Bring a large pot of water to a rolling boil and cook the tagliatelle 1 minute less than the packet says. Before draining, scoop out 150 ml of the starchy cooking water.
+4. In a wide, deep frying pan heat 3 tbsp olive oil. Add the parsley root slices and fry over medium heat for 8–10 minutes, until golden and caramelised outside and creamy inside.
 5. Add the garlic, thyme and the remaining olive oil and fry for 1 more minute, taking care the garlic does not burn.
 6. Tip the hot drained tagliatelle straight into the pan with the parsley root. Add about 100 ml of the starchy water, two-thirds of the Parmesan, the chopped parsley, lemon zest and the teaspoon of lemon juice. Toss over medium heat for 1 minute, shaking the pan, until it comes together into a silky, glossy sauce.
 7. Serve in deep plates, topped with the toasted hazelnuts, the remaining Parmesan and freshly ground black pepper. Serve at once, piping hot.

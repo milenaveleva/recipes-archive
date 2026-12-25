@@ -81,16 +81,6 @@ ingredients:
     fdcId: 83130245
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 296
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 47.3
     fiber_g: 5.7
     sugar_g: 4
-    sodium_mg: 242
+    sodium_mg: 203
     availableCarb_g: 41.6
   glycemic:
     gi: 73
@@ -118,20 +108,20 @@ nutrition:
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
+    nrf: 44.2
     nr: 48.6
-    lim: 5
+    lim: 4.4
     penalties:
       satFat: 1.3
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3
     coverage: 0.93
     energySources:
       - name: "waxy potatoes"
@@ -199,10 +189,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the potatoes well but do not peel them. Cook them in hot salted water (or better, steam them) until tender, about 25–30 minutes depending on size. Choose potatoes of the same size so they cook evenly.
+1. Wash the potatoes well but do not peel them. Cook them in hot water (or better, steam them) until tender, about 25–30 minutes depending on size. Choose potatoes of the same size so they cook evenly.
 2. Drain the potatoes and leave them uncovered for 10 minutes so the excess water evaporates and they cool a little. As soon as you can handle them, peel them and slice them straight away about half a centimetre thick.
-3. Heat the stock in a small saucepan until almost boiling, then add the oil and the vinegar. Season with salt and pepper. If you steamed the potatoes, add an extra big pinch of salt.
+3. Heat the stock in a small saucepan until almost boiling, then add the oil and the vinegar. Season with pepper.
 4. Pour the hot seasoned stock over the still-warm potato slices. Turn them gently from the bottom up with a large spoon. After 10–20 turns the dressing is partly absorbed, and the rest starts to thicken from the potato starch, which gives the salad its typical texture.
 5. Cut the onion and gherkins into small dice or thin slices and add them to the potatoes. Mix once more, then leave to rest for 15–20 minutes at room temperature.
-6. Taste again before serving and add more salt if needed; the potatoes absorb a lot of salt as they rest.
-7. The salad is best served lukewarm, but it is excellent cold too.
+6. The salad is best served lukewarm, but it is excellent cold too.

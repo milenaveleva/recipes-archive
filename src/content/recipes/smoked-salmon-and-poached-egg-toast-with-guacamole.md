@@ -68,13 +68,6 @@ ingredients:
     fdcId: 172237
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -92,7 +85,7 @@ nutrition:
     carbs_g: 25.6
     fiber_g: 4.5
     sugar_g: 2.2
-    sodium_mg: 814
+    sodium_mg: 624
     availableCarb_g: 21.2
   glycemic:
     gi: 46
@@ -103,8 +96,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -116,13 +109,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.8
-    nr: 44.8
-    lim: 18
+    nrf: 29.4
+    nr: 44.7
+    lim: 15.4
     penalties:
       satFat: 5.8
       freeSugar: 0.9
-      sodium: 11.2
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "slices rye bread"
@@ -212,5 +205,5 @@ createdAt: "2026-11-14"
 6. Crack the eggs into separate small bowls. Slowly pour each egg into the pot, one at a time.
 7. Cook the eggs for about 3-4 minutes, or until the white is set but the yolk is still runny.
 8. With a slotted spoon, carefully lift the poached eggs out of the water and place them on top of the salmon.
-9. Garnish with fresh parsley and season with salt and pepper to taste.
+9. Garnish with fresh parsley and season with pepper to taste.
 10. Serve immediately and enjoy the delicious salmon and egg toast with guacamole!

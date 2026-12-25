@@ -81,16 +81,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp salt
-    group: Frying and seasoning
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¼ tsp ground black pepper
     group: Frying and seasoning
     quantity: 0.25
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 6.1
     fiber_g: 1.2
     sugar_g: 3.7
-    sodium_mg: 952
+    sodium_mg: 380
     availableCarb_g: 4.9
   glycemic:
     gi: 10
@@ -132,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 2
-    band: poor
-    nrf: 16.6
-    nr: 42.7
-    lim: 26
+    score: 3
+    band: low
+    nrf: 22.3
+    nr: 42.6
+    lim: 20.4
     penalties:
       satFat: 16.6
       freeSugar: 0
-      sodium: 9.5
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "eggs"
@@ -227,8 +217,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Trim the spring onions and slice them thinly. Finely chop the fresh dill. Grate the trappista cheese.
-2. In a bowl, mix the quark with the plant-based sour cream, half of the chopped dill and a pinch of salt and pepper until creamy and soft.
-3. In another bowl, beat the 4 eggs with a pinch of salt and the paprika. Heat the olive oil in a medium frying pan over medium heat, add the sliced spring onions and soften for 1-2 minutes.
+2. In a bowl, mix the quark with the plant-based sour cream, half of the chopped dill and a pinch of pepper until creamy and soft.
+3. In another bowl, beat the 4 eggs with the paprika. Heat the olive oil in a medium frying pan over medium heat, add the sliced spring onions and soften for 1-2 minutes.
 4. Pour the beaten eggs into the pan. When the underside of the omelette has set but the top is still silky and soft, spoon the dill quark cream into the middle and sprinkle with the grated cheese.
 5. Fold the omelette in half with a spatula, then cover the pan for 1 minute so the cheese melts. Serve warm, sprinkled with the remaining fresh dill and a little paprika.
 6. A slice of crisp whole-grain sourdough bread and fresh summer tomatoes or peppers go perfectly with it.

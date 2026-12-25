@@ -110,16 +110,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 146
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 19
     fiber_g: 3.5
     sugar_g: 7
-    sodium_mg: 120
+    sodium_mg: 82
     availableCarb_g: 15.5
   glycemic:
     gi: 49
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.6
+    nrf: 70.7
     nr: 83.6
-    lim: 14
+    lim: 12.9
     penalties:
       satFat: 3.7
       freeSugar: 6.8
-      sodium: 3.6
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -224,6 +214,6 @@ createdAt: "2026-12-22"
 
 1. Cut the romaine into smaller pieces. Dice the cucumber and radishes finely. Finely chop the spring onions, parsley and mint. Put all the chopped ingredients into a large bowl.
 2. Preheat the oven to 200 °C and line a baking tray with baking paper. Split the pita in half horizontally, then cut it into small cubes of about 1 × 1 cm. Spread the pita cubes on the tray and bake for 4–5 minutes at 190–200 °C. Stir them, then bake for another 4–5 minutes until golden and crisp.
-3. While the pita bakes, make the dressing: shake the olive oil, lemon juice, honey and salt together in a jar with a tight lid until fully combined. Pour it over the vegetables and toss well.
+3. While the pita bakes, make the dressing: shake the olive oil, lemon juice and honey together in a jar with a tight lid until fully combined. Pour it over the vegetables and toss well.
 4. Finally, add the crisp pita cubes to the salad and toss once more. Serve at once so the pita stays crunchy.
 5. You can also toast the pita in a frying pan with a little olive oil if you'd rather not turn on the oven.

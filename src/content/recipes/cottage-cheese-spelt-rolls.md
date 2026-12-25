@@ -48,15 +48,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 202
@@ -67,7 +58,7 @@ nutrition:
     carbs_g: 31.2
     fiber_g: 3.6
     sugar_g: 1.5
-    sodium_mg: 388
+    sodium_mg: 349
     availableCarb_g: 27.5
   glycemic:
     gi: 57
@@ -78,25 +69,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
+    nrf: 33
     nr: 43.7
-    lim: 11.5
+    lim: 10.7
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 8.3
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "wholemeal spelt flour"
@@ -140,7 +131,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -154,6 +144,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the wholemeal spelt flour, cottage cheese, egg, baking powder and a pinch of salt. Work the dough thoroughly by hand until everything is evenly combined.
+1. In a bowl, mix the wholemeal spelt flour, cottage cheese, egg and baking powder. Work the dough thoroughly by hand until everything is evenly combined.
 2. Leave the dough to rest in the bowl for 10–15 minutes. Meanwhile, preheat the oven to 170 °C and line a baking tray with baking paper.
 3. Shape the rested dough into 4 equal rolls and put them on the prepared tray. Bake in the preheated oven at 165–170 °C for 30–35 minutes. The rolls should be golden brown on top and soft to the touch.

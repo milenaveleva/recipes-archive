@@ -22,16 +22,6 @@ ingredients:
     fdcId: 174290
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Tofu
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 2 tbsp potato starch, plus 1 tsp
     group: Tofu
     quantity: 2
@@ -182,7 +172,7 @@ nutrition:
     carbs_g: 42
     fiber_g: 5.7
     sugar_g: 23.2
-    sodium_mg: 1427
+    sodium_mg: 263
     availableCarb_g: 36.3
   glycemic:
     gi: 52
@@ -193,26 +183,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 48
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.4
-    nr: 40.2
-    lim: 17.8
+    nrf: 29.4
+    nr: 40.1
+    lim: 10.7
     penalties:
       satFat: 3.9
       freeSugar: 5.2
-      sodium: 8.7
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -295,7 +285,7 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Toss the tofu cubes with the salt and then the 2 tbsp potato starch until evenly coated.
+1. Toss the tofu cubes and then the 2 tbsp potato starch until evenly coated.
 2. Heat 4 tbsp of the oil in a large frying pan over medium-high heat and fry the tofu in a single layer, turning, for 8–10 minutes until golden and crisp on all sides. Lift out onto a plate.
 3. Stir the soy sauce, vinegar, honey, mirin and the remaining 1 tsp potato starch together with 3 tbsp water.
 4. Wipe out the pan, add the last 1 tbsp oil and fry the garlic, onion, scallion whites, green chilies and dried chilies for 1–2 minutes. Add the gochugaru and stir for a few seconds.

@@ -55,16 +55,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp sea salt
-    group: Base
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ cup tomato paste
     group: Sauce
     quantity: 0.5
@@ -283,7 +273,7 @@ nutrition:
     carbs_g: 83.6
     fiber_g: 13.2
     sugar_g: 28.4
-    sodium_mg: 1279
+    sodium_mg: 135
     availableCarb_g: 70.2
   glycemic:
     gi: 51
@@ -294,26 +284,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 7
     band: high
-    nrf: 47.2
+    nrf: 54.2
     nr: 62.3
-    lim: 15.1
+    lim: 8.1
     penalties:
       satFat: 4.8
       freeSugar: 2.5
-      sodium: 7.8
+      sodium: 0.8
     coverage: 0.99
     energySources:
       - name: "raw cashews"
@@ -400,10 +390,10 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line a baking tray with parchment.
-2. Steam the potatoes over about 5 cm of water for 25–30 minutes until soft. Blend them in a food processor with the garlic powder, onion powder, honey and salt until smooth.
+2. Steam the potatoes over about 5 cm of water for 25–30 minutes until soft. Blend them in a food processor with the garlic powder, onion powder and honey until smooth.
 3. With a wet spatula, spread the mash on the tray as 3–4 small rounds. Bake for 15–20 minutes until lightly browned, then press them flat again with the spatula.
-4. For the cashew cheese, blend the drained cashews, lemon juice, garlic, parsley and date with a pinch of salt and pepper in a food processor until smooth, scraping down the sides.
-5. Stir together the tomato paste, oregano, thyme, honey and water, seasoning with salt and pepper.
+4. For the cashew cheese, blend the drained cashews, lemon juice, garlic, parsley and date with a pinch of pepper in a food processor until smooth, scraping down the sides.
+5. Stir together the tomato paste, oregano, thyme, honey and water, seasoning with pepper.
 6. Spread the sauce over the bases and add the cooked toppings: cashew cheese, olives, zucchini and thyme on some; asparagus and red pepper on others. Bake for 5 minutes more.
 7. Finish with the fresh toppings (heirloom tomato, basil, sliced tomato, avocado, spinach and a squeeze of lemon) and serve straight away.
 8. Scale the recipe up for more people or bigger portions.

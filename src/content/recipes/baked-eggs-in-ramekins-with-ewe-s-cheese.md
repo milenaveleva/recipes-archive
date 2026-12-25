@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Spices and pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 38.6
     fiber_g: 6.2
     sugar_g: 4.8
-    sodium_mg: 1527
+    sodium_mg: 1451
     availableCarb_g: 32.4
   glycemic:
     gi: 57
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
+    nrf: 23.3
     nr: 46.4
-    lim: 23.7
+    lim: 23.1
     penalties:
       satFat: 10.7
       freeSugar: 1.1
-      sodium: 12
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
@@ -228,10 +218,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C (160 °C fan). Grease two small pots or ovenproof ceramic ramekins with the olive oil.
-2. In a small bowl, mix the ewe's cheese with the sour cream, a pinch of salt, freshly ground black pepper and half of the finely chopped spring onion greens.
+2. In a small bowl, mix the ewe's cheese with the sour cream, a pinch of freshly ground black pepper and half of the finely chopped spring onion greens.
 3. Divide the creamy ewe's cheese mixture evenly between the bottoms of the two greased ramekins.
 4. Carefully crack 2 whole eggs into each ramekin on top of the cheese layer, taking care to keep the yolks whole.
-5. Sprinkle the tops of the eggs with the sweet paprika and a little salt and pepper.
+5. Sprinkle the tops of the eggs with the sweet paprika and a little pepper.
 6. Bake for 12–15 minutes, until the egg whites have just set but the yolks are still pleasantly runny and creamy.
 7. Before serving, sprinkle with the remaining spring onion and fresh parsley. Serve with toasted, crisp sourdough bread for dipping.
 8. If you like it spicy, sprinkle a pinch of hot paprika or some sliced hot pepper on top.

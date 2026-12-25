@@ -25,16 +25,6 @@ ingredients:
     fdcId: 2710835
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Masa dough
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 210 ml lukewarm water
     group: Masa dough
     quantity: 210
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 72.5
     fiber_g: 10.3
     sugar_g: 3.7
-    sodium_mg: 1054
+    sodium_mg: 481
     availableCarb_g: 62.1
   glycemic:
     gi: 51
@@ -160,26 +150,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.78
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.2
-    nr: 38.9
-    lim: 15.6
+    nrf: 28.3
+    nr: 38.8
+    lim: 10.5
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 9.4
+      sodium: 4.3
     coverage: 0.78
     energySources:
       - name: "masa harina"
@@ -263,10 +253,10 @@ createdAt: "2026-12-22"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Fry the finely chopped onion and crushed garlic in 1 tablespoon of the olive oil in a frying pan for 2–3 minutes until translucent.
-3. Add the rinsed and drained black beans, the ground cumin and a pinch of salt. Mash with a fork or potato masher into a thick but still slightly rustic paste, fry for 3–4 minutes, then set aside to cool.
-4. In a bowl, mix the masa harina with the salt, then gradually pour in about 200–220 ml of lukewarm water. Knead into a pliable, shapeable dough that does not stick to your hands but does not crack either. Add a little more water if needed.
+3. Add the rinsed and drained black beans and the ground cumin. Mash with a fork or potato masher into a thick but still slightly rustic paste, fry for 3–4 minutes, then set aside to cool.
+4. In a bowl, mix the masa harina, then gradually pour in about 200–220 ml of lukewarm water. Knead into a pliable, shapeable dough that does not stick to your hands but does not crack either. Add a little more water if needed.
 5. Divide the dough into 6–8 equal balls. Press each into a flat round in your palm, place 1–1.5 tablespoons of the bean filling in the centre, fold the edges over and seal well. Shape into flattish ovals.
 6. Heat a dry or very lightly oiled cast-iron pan over medium heat, using the remaining olive oil. Cook the tlacoyos for 3–4 minutes on each side, until both sides have a nice golden, crisp crust and the dough is cooked through.
-7. Cut the tomatoes into small cubes and mix with the finely chopped fresh coriander, a little salt and the freshly squeezed lime juice. Pile the fresh salsa onto the hot tlacoyos, drizzle with the silky sour cream and sprinkle with crumbled feta. Serve hot straight away.
+7. Cut the tomatoes into small cubes and mix with the finely chopped fresh coriander and the freshly squeezed lime juice. Pile the fresh salsa onto the hot tlacoyos, drizzle with the silky sour cream and sprinkle with crumbled feta. Serve hot straight away.
 8. Tlacoyos are traditionally cooked on a comal (a dry cast-iron griddle) with no fat or very little oil, so they stay crisp outside and soft and juicy inside.
 9. For an even spicier Mexican experience, top with sliced fresh jalapeño or a few drops of hot chilli sauce.

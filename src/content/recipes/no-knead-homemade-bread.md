@@ -34,16 +34,6 @@ ingredients:
     fdcId: 81017083
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp salt
-    group: Pantry
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 375 ml lukewarm water
     group: Pantry
     quantity: 375
@@ -65,7 +55,7 @@ nutrition:
     carbs_g: 35.9
     fiber_g: 5.5
     sugar_g: 0.2
-    sodium_mg: 460
+    sodium_mg: 2
     availableCarb_g: 30.4
   glycemic:
     gi: 70
@@ -76,25 +66,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 10
+    grade: A
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 26.6
-    nr: 37.9
-    lim: 11.3
+    score: 5
+    band: moderate
+    nrf: 37.2
+    nr: 37.8
+    lim: 0.6
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 10.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -102,7 +92,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 78
+    manganese: 77
     copper: 25
     thiamin: 21
     selenium: 21
@@ -138,7 +128,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -152,7 +141,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, dry yeast and salt. Pour in the lukewarm water and work it together with a wooden spoon or your hand until you have a sticky but even dough. No kneading needed!
+1. In a large bowl, mix the flour, dry yeast. Pour in the lukewarm water and work it together with a wooden spoon or your hand until you have a sticky but even dough. No kneading needed!
 2. Cover the bowl with a clean tea towel or cling film and leave to rise at room temperature for 2-2½ hours until doubled in size.
 3. About 30 minutes before the end of the rising time, preheat the oven to 230 °C. At the same time, put a lidded ovenproof glass dish or cast-iron pot (about 15 x 20 cm) in the oven so it gets thoroughly hot.
 4. Turn the risen dough out onto floured baking paper. With a few gentle movements, shape it into a round loaf. Do not overwork it, so the dough stays airy! The dough will be sticky, but do not add more flour.

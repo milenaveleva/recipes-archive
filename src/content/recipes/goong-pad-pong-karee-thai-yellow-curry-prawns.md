@@ -275,7 +275,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the jasmine rice well in cold water, then cook it in twice its volume of lightly salted water, covered, at a gentle simmer for 25–30 minutes until tender. Take off the heat and leave to rest, covered.
+1. Rinse the jasmine rice well in cold water, then cook it in twice its volume of water, covered, at a gentle simmer for 25–30 minutes until tender. Take off the heat and leave to rest, covered.
 2. In a small bowl, mix the eggs with the coconut milk, curry powder, oyster sauce, soy sauce, fish sauce and honey. Whisk until smooth.
 3. Peel and devein the prawns and pat them thoroughly dry with kitchen paper. Thinly slice the shallots and celery, finely chop the garlic, slice the chilli on the diagonal and cut the spring onions into 3 cm pieces.
 4. Heat the sunflower oil in a wok or frying pan. Add the prawns and fry over high heat for 1–2 minutes until pink, then lift them onto a plate so they don't dry out.

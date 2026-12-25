@@ -109,15 +109,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1.5 tsp salt
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 285
@@ -128,7 +119,7 @@ nutrition:
     carbs_g: 38.7
     fiber_g: 4.3
     sugar_g: 2.5
-    sodium_mg: 910
+    sodium_mg: 223
     availableCarb_g: 34.4
   glycemic:
     gi: 63
@@ -139,26 +130,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 54
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.3
-    nr: 48.7
-    lim: 16.3
+    nrf: 42.7
+    nr: 48.6
+    lim: 5.9
     penalties:
       satFat: 2.3
       freeSugar: 0.2
-      sodium: 13.9
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -232,7 +223,7 @@ createdAt: "2026-12-22"
 
 1. Separate the egg into yolk and white.
 2. Crumble the yeast into the lukewarm milk in a small bowl and stir.
-3. In the bowl of a food processor, mix the two flours, a pinch of pepper and the salt. Add the egg yolk and the yeasted milk. Knead on a medium speed for about 5 minutes until completely smooth. Cover with a clean tea towel and leave to rise in a warm place for 1 hour.
+3. In the bowl of a food processor, mix the two flours and a pinch of pepper. Add the egg yolk and the yeasted milk. Knead on a medium speed for about 5 minutes until completely smooth. Cover with a clean tea towel and leave to rise in a warm place for 1 hour.
 4. Whisk the egg white to stiff peaks, then gently fold it into the risen batter.
 5. Lightly grease a heavy frying pan with oil and heat it over a medium heat. Spoon in the batter to make small pancakes about 5 cm across. Cook for 1–2 minutes on each side until golden brown.
 6. Serve the warm blini with a spoonful of sour cream, salmon roe, a slice of lemon and fresh dill. Sprinkle with grated lemon zest and the remaining freshly ground pepper.

@@ -141,16 +141,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 387
@@ -161,7 +151,7 @@ nutrition:
     carbs_g: 48.2
     fiber_g: 8.4
     sugar_g: 2.5
-    sodium_mg: 305
+    sodium_mg: 267
     availableCarb_g: 38.6
   glycemic:
     gi: 68
@@ -185,13 +175,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
+    nrf: 42.2
     nr: 47.6
-    lim: 5.8
+    lim: 5.4
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 3.4
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -273,7 +263,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. **The dough:** Mix the flour with a pinch of salt, make a well in the centre and pour in 80 ml hot water. Stir into a sticky mass, then knead into a smooth, elastic dough. Wrap in cling film and rest in the fridge for 30 minutes.
+1. **The dough:** Mix the flour, make a well in the centre and pour in 80 ml hot water. Stir into a sticky mass, then knead into a smooth, elastic dough. Wrap in cling film and rest in the fridge for 30 minutes.
 2. **The filling:** Press the water out of the tofu thoroughly, pat it dry with kitchen paper, then crumble it into small pieces. Soak the dried shiitake in warm water until soft, squeeze it out, then chop it very finely together with the cabbage. Grate the carrot coarsely and slice the spring onion thinly.
 3. Heat a frying pan and add a little rapeseed oil. Add the crumbled tofu and fry until golden, stirring now and then. Add the cabbage, mushrooms and grated carrot and fry for a few more minutes. Finally, stir in the spring onion and crushed garlic, fry for another minute, then pour over the soy sauce. Take off the heat and leave to cool completely.
 4. **Shaping and frying:** Roll the rested dough out very thinly (about 1 mm) on a surface dusted with cornflour. Cut out circles 9–10 cm in diameter with a cutter. Put a little filling in the centre of each circle, wet the edges, fold in half and seal the edges tightly in small pleats.

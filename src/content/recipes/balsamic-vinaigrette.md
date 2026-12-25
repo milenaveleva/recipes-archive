@@ -51,15 +51,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tbsp water
     quantity: 1
     unit: tbsp
@@ -80,7 +71,7 @@ nutrition:
     carbs_g: 16.3
     fiber_g: 0.1
     sugar_g: 16.3
-    sodium_mg: 594
+    sodium_mg: 22
     availableCarb_g: 16.3
   glycemic:
     gi: 62
@@ -92,24 +83,24 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: E
-    points: 31
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -14.4
+    nrf: -5.8
     nr: 9.7
-    lim: 24.1
+    lim: 15.5
     penalties:
       satFat: 6.1
       freeSugar: 9.1
-      sodium: 9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -165,6 +156,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the balsamic vinegar, honey, Dijon mustard, salt and a tablespoon of water into a tall, narrow container. Blend thoroughly with a stick blender.
+1. Put the balsamic vinegar, honey, Dijon mustard and a tablespoon of water into a tall, narrow container. Blend thoroughly with a stick blender.
 2. With the blender running, slowly pour in the olive oil until you have a smooth, silky emulsion. Serve straight away with your favourite salad.
 3. For a thicker dressing, use balsamic glaze instead of plain vinegar, or add a little more mustard.

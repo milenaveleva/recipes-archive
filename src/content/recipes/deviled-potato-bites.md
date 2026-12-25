@@ -86,13 +86,6 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -120,17 +113,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp black salt (optional)
-    group: Topping
-    quantity: 1
-    unit: tsp
-    item: black salt
-    note: optional
-    grams: 5
-    milliliters: 4.92892
-    fdcId: 9000159
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 38
@@ -141,7 +123,7 @@ nutrition:
     carbs_g: 7.1
     fiber_g: 1
     sugar_g: 0.6
-    sodium_mg: 119
+    sodium_mg: 4
     availableCarb_g: 6.1
   glycemic:
     gi: 74
@@ -152,27 +134,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.6
-    nr: 59.3
-    lim: 16.7
+    score: 7
+    band: high
+    nrf: 55.6
+    nr: 59.2
+    lim: 3.6
     penalties:
       satFat: 1.5
       freeSugar: 1.6
-      sodium: 13.5
-    coverage: 0.99
+      sodium: 0.5
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 71
@@ -236,7 +218,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180°C (350°F) and line a baking sheet with baking paper.
-2. Halve the potatoes, lay them cut side up on the sheet, season with salt and pepper and roast for 45–50 minutes until cooked through.
+2. Halve the potatoes, lay them cut side up on the sheet, season with pepper and roast for 45–50 minutes until cooked through.
 3. Cool for 10–15 minutes, then scoop out most of the flesh with a teaspoon or melon baller, leaving a sturdy shell.
-4. Mash the scooped potato with the lemon juice, garlic, tahini, turmeric, paprika, honey, salt and pepper until smooth, loosening with almond milk as needed.
-5. Pipe the filling back into the shells through a star nozzle, then sprinkle with paprika, chives and black salt. Serve straight away.
+4. Mash the scooped potato with the lemon juice, garlic, tahini, turmeric, paprika, honey and pepper until smooth, loosening with almond milk as needed.
+5. Pipe the filling back into the shells through a star nozzle, then sprinkle with paprika and chives. Serve straight away.

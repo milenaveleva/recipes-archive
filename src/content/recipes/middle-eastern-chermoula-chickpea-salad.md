@@ -137,16 +137,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 62.5
     fiber_g: 12.7
     sugar_g: 14.1
-    sodium_mg: 1790
+    sodium_mg: 1713
     availableCarb_g: 49.1
   glycemic:
     gi: 35
@@ -191,13 +181,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39
+    nrf: 39.4
     nr: 57.1
-    lim: 18.1
+    lim: 17.7
     penalties:
       satFat: 9.1
       freeSugar: 0.2
-      sodium: 8.8
+      sodium: 8.4
     coverage: 0.97
     energySources:
       - name: "chickpeas"
@@ -284,7 +274,7 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the chickpeas well under cold running water in a sieve, then drain and pat dry with kitchen paper.
-3. For the chermoula, finely chop the coriander and parsley together with the crushed garlic. Mix with 3 tbsp olive oil, the finely grated zest and freshly squeezed juice of the lemon, the cumin, the smoked paprika, and a pinch of salt and pepper.
+3. For the chermoula, finely chop the coriander and parsley together with the crushed garlic. Mix with 3 tbsp olive oil, the finely grated zest and freshly squeezed juice of the lemon, the cumin, the smoked paprika, and a pinch of pepper.
 4. Toast the flaked almonds in a dry frying pan over medium heat for 2–3 minutes until golden, then set aside on a small plate to cool.
 5. Heat the remaining ½ tbsp olive oil in a frying pan. Add the chickpeas and 2 tbsp of the chermoula.
 6. Toss and fry over medium heat for 4–5 minutes, until the chickpeas are warmed through and have soaked up the spices, then take off the heat.

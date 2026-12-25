@@ -146,16 +146,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 458
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 58.7
     fiber_g: 8.8
     sugar_g: 10.3
-    sodium_mg: 838
+    sodium_mg: 761
     availableCarb_g: 49.9
   glycemic:
     gi: 42
@@ -183,20 +173,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
+    nrf: 40
     nr: 50.1
-    lim: 10.9
+    lim: 10.2
     penalties:
       satFat: 2
       freeSugar: 0.9
-      sodium: 8
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
@@ -279,5 +269,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the pitas briefly in a frying pan or the oven, for about 2–3 minutes.
-2. Meanwhile, slice the red onion thinly, dice the tomato and cucumber, and tear the lettuce into smaller pieces. Heat the olive oil in a frying pan, add the seitan strips, season with oregano and smoked paprika, salt them, and fry for about 5–6 minutes until nicely browned and crispy.
-3. In a separate bowl, mix all the dip ingredients (plant-based yogurt, garlic, lemon juice, dill and a pinch of salt). Spread a layer of dip in the warm pitas, add lettuce, tomato, cucumber and finally the crispy gyros strips. Roll up and serve while still warm.
+2. Meanwhile, slice the red onion thinly, dice the tomato and cucumber, and tear the lettuce into smaller pieces. Heat the olive oil in a frying pan, add the seitan strips, season with oregano and smoked paprika and fry for about 5–6 minutes until nicely browned and crispy.
+3. In a separate bowl, mix all the dip ingredients. Spread a layer of dip in the warm pitas, add lettuce, tomato, cucumber and finally the crispy gyros strips. Roll up and serve while still warm.

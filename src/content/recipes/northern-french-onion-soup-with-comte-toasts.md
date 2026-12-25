@@ -91,16 +91,6 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: For the soup
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: For the soup
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 60.9
     fiber_g: 7.7
     sugar_g: 12.4
-    sodium_mg: 1888
+    sodium_mg: 1316
     availableCarb_g: 53.2
   glycemic:
     gi: 47
@@ -151,7 +141,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.7
+    nrf: 14.5
     nr: 34.9
-    lim: 25.2
+    lim: 20.5
     penalties:
       satFat: 9.3
       freeSugar: 0.3
-      sodium: 15.7
+      sodium: 10.9
     coverage: 0.94
     energySources:
       - name: "Comté cheese"
@@ -185,8 +175,8 @@ nutrition:
     selenium: 45
     thiamin: 43
     phosphorus: 36
-    calcium: 35
     riboflavin: 34
+    calcium: 34
     folate: 30
     manganese: 29
     vitB6: 26
@@ -251,7 +241,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the onions, halve them and slice into thin half-moons. Heat the olive oil in a heavy-based saucepan over medium heat.
-2. Add the sliced onions, the salt and the ground black pepper. Cook over low to medium heat, stirring often, for 25–30 minutes until deep golden brown and sweet.
+2. Add the sliced onions and the ground black pepper. Cook over low to medium heat, stirring often, for 25–30 minutes until deep golden brown and sweet.
 3. Add the finely chopped garlic and the whole-wheat flour and cook for another 1–2 minutes. Pour in the 330 ml of vegetable broth and scrape up the flavourful browned bits from the bottom of the pan with a wooden spoon.
 4. Boil for 3–4 minutes until reduced by half. Then pour in the remaining 1 litre of vegetable broth and add the thyme and bay leaves. Bring to the boil, then cover and simmer gently over low heat for 20–25 minutes.
 5. Meanwhile, cut the baguette into thick slices and toast both sides lightly in a dry frying pan or in the oven.

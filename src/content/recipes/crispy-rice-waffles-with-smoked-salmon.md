@@ -123,16 +123,6 @@ ingredients:
     fdcId: 171304
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¼ tsp ground black pepper
     group: Pantry staples
     quantity: 0.25
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 52.9
     fiber_g: 4.7
     sugar_g: 4.6
-    sodium_mg: 1008
+    sodium_mg: 932
     availableCarb_g: 48.2
   glycemic:
     gi: 66
@@ -165,7 +155,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.4
+    nrf: 27
     nr: 38.7
-    lim: 12.3
+    lim: 11.7
     penalties:
       satFat: 3.5
       freeSugar: 0.4
-      sodium: 8.4
+      sodium: 7.8
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -259,8 +249,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in salted water until tender, about 30-35 minutes, then drain and let it cool.
-2. In a large bowl mix the cooked rice, the flour, the oat milk, the egg, the oil, the baking powder, the salt, the pepper and the garlic granules. Work the batter together thoroughly.
+1. Cook the brown rice in water until tender, about 30-35 minutes, then drain and let it cool.
+2. In a large bowl mix the cooked rice, the flour, the oat milk, the egg, the oil, the baking powder, the pepper and the garlic granules. Work the batter together thoroughly.
 3. Preheat the waffle iron and brush it thinly with oil so the batter does not stick.
 4. Pour about half a cup of batter into the iron and bake until golden and crisp, following the appliance instructions.
 5. While the waffles bake, mix the finely chopped smoked salmon, the finely chopped cilantro, the Greek yogurt and the sriracha in a small bowl.

@@ -112,16 +112,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 53
     fiber_g: 7.5
     sugar_g: 8.3
-    sodium_mg: 464
+    sodium_mg: 388
     availableCarb_g: 45.5
   glycemic:
     gi: 50
@@ -166,13 +156,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
+    nrf: 45
     nr: 52.5
-    lim: 8
+    lim: 7.5
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 2.8
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -249,8 +239,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Fill a pot with enough water to cook the potatoes. Peel the potatoes, cut them into small cubes, put them in the pot and bring the water to the boil. Meanwhile peel the onions and slice them thinly. When the water boils, salt it, turn the heat down to medium, cover and cook the potatoes for 9-10 minutes. Then add the cod fillets and cook, covered, over medium heat for another 5 minutes.
-2. While the potatoes and cod cook, heat the canola oil and the olive oil in a large frying pan over medium heat. Add the sliced onions and cook for 4-5 minutes. Pour in the plant-based cooking cream and add the dried thyme, the dill, the ground caraway, the salt and the pepper. Stir and simmer the sauce for 3-4 minutes over medium heat, then take it off the heat.
+1. Fill a pot with enough water to cook the potatoes. Peel the potatoes, cut them into small cubes, put them in the pot and bring the water to the boil. Meanwhile peel the onions and slice them thinly. When the water boils, turn the heat down to medium, cover and cook the potatoes for 9-10 minutes. Then add the cod fillets and cook, covered, over medium heat for another 5 minutes.
+2. While the potatoes and cod cook, heat the canola oil and the olive oil in a large frying pan over medium heat. Add the sliced onions and cook for 4-5 minutes. Pour in the plant-based cooking cream and add the dried thyme, the dill, the ground caraway and the pepper. Stir and simmer the sauce for 3-4 minutes over medium heat, then take it off the heat.
 3. Preheat the oven to 200°C and have a baking dish ready (about 23 x 27 cm). When the potatoes and cod are cooked, drain them and add them to the sauce in the pan. Mash everything roughly with a fork (it should not be a smooth purée). Spread the mixture in the baking dish. Grate the edam and sprinkle it over the top. Bake for 20-25 minutes until the cheese is golden brown.
 4. Take it out of the oven, divide into two portions and serve warm.
 5. Serve with fresh rye bread for the true Icelandic experience.

@@ -95,16 +95,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Seasoning and oil
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning and oil
     quantity: 1
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 24.9
     fiber_g: 6.5
     sugar_g: 13.3
-    sodium_mg: 1677
+    sodium_mg: 1105
     availableCarb_g: 17.7
   glycemic:
     gi: 17
@@ -146,8 +136,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -159,13 +149,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 89.5
+    nrf: 95.7
     nr: 120.3
-    lim: 30.9
+    lim: 24.6
     penalties:
       satFat: 12.4
       freeSugar: 0
-      sodium: 18.4
+      sodium: 12.2
     coverage: 0.94
     energySources:
       - name: "feta"
@@ -194,7 +184,7 @@ nutrition:
     zinc: 19
     thiamin: 18
     niacin: 17
-    potassium: 16
+    potassium: 15
     selenium: 15
     magnesium: 12
   processing:
@@ -251,7 +241,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C (top and bottom heat). Wash and deseed the kápia and yellow peppers, then cut them into thick 2–3 cm strips or rustic chunks.
 2. Peel the red onions and cut into thick wedges. Peel the garlic cloves and flatten them with the blade of a knife. Wash the cherry tomatoes and leave them whole, halving any larger ones.
 3. Spread the pepper strips, onion wedges, garlic, cherry tomatoes and pitted olives evenly in a large baking tray or ovenproof dish.
-4. Drizzle the vegetables generously with the extra virgin olive oil, sprinkle with the dried oregano, fine salt and freshly ground black pepper, then toss well with your hands or a wooden spoon so the seasoned oil coats every piece.
+4. Drizzle the vegetables generously with the extra virgin olive oil, sprinkle with the dried oregano and freshly ground black pepper, then toss well with your hands or a wooden spoon so the seasoned oil coats every piece.
 5. Cut the feta into thick slices or break it into large rustic chunks and arrange on top of the seasoned vegetables. Drizzle a little more olive oil over the feta too.
 6. Put the tray in the preheated oven and roast at 200 °C for about 25–30 minutes, until the peppers are soft and lightly caramelised at the edges and the feta is golden on top.
 7. Take the hot tray out of the oven and leave to rest for 2–3 minutes. Scatter over the fresh basil leaves and serve with fresh, crusty sourdough bread or ciabatta.

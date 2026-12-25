@@ -105,13 +105,6 @@ ingredients:
     fdcId: 171705
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, freshly ground, to taste (optional)
     item: black pepper, freshly ground, to taste
     note: optional
@@ -129,7 +122,7 @@ nutrition:
     carbs_g: 27.9
     fiber_g: 11
     sugar_g: 13.2
-    sodium_mg: 217
+    sodium_mg: 26
     availableCarb_g: 16.1
   glycemic:
     gi: 26
@@ -146,20 +139,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 138.5
+    nrf: 141.5
     nr: 150.5
-    lim: 12
+    lim: 8.9
     penalties:
       satFat: 6.1
       freeSugar: 2.3
-      sodium: 3.5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "avocado"
@@ -242,6 +235,6 @@ updatedAt: "2026-12-22"
 1. In a large salad bowl, whisk the honey, lime juice and cumin until smooth; add more lime if you like it sharper.
 2. Add the tomatoes, red pepper, onion, romaine, jalapeño if using, and cilantro, and toss until coated.
 3. Fold in the avocado gently so the pieces keep their shape.
-4. Season with salt and pepper, if using, give one last toss and serve at once.
+4. Season with pepper, if using, give one last toss and serve at once.
 5. Pick avocados that give slightly but are still firm, so they hold together in the salad.
 6. Seed the jalapeño for a milder salad, or leave a few seeds in for more heat.

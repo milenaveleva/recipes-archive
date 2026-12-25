@@ -55,16 +55,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 167
@@ -75,7 +65,7 @@ nutrition:
     carbs_g: 29.9
     fiber_g: 1.9
     sugar_g: 16.8
-    sodium_mg: 45
+    sodium_mg: 29
     availableCarb_g: 27.9
   glycemic:
     gi: 64
@@ -98,13 +88,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1
+    nrf: 1.4
     nr: 25
-    lim: 24
+    lim: 23.6
     penalties:
       satFat: 3.1
       freeSugar: 19.8
-      sodium: 1.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -149,7 +139,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -164,7 +153,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 170 °C and line a baking tray with baking paper.
-2. Whisk the egg yolks with half of the honey until pale and fluffy. Whisk the egg whites with the remaining honey and a pinch of salt to stiff peaks.
+2. Whisk the egg yolks with half of the honey until pale and fluffy. Whisk the egg whites with the remaining honey to stiff peaks.
 3. Fold the whipped whites and the sifted flour into the yolk mixture alternately, in several additions, using a spatula and gentle folding movements so the foam does not collapse.
 4. Spoon the mixture into a piping bag with a plain nozzle and pipe strips about 10 cm long onto the lined tray.
 5. Bake in the hot oven for about 15 minutes, until golden. Brush the tops very thinly with the warmed honey and leave to cool completely on the tray.

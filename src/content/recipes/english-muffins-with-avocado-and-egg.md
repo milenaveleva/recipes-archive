@@ -92,16 +92,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
-  - raw: 1 tsp salt
-    group: Muffins
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 egg
     group: To serve
     quantity: 1
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 30
     fiber_g: 5
     sugar_g: 2
-    sodium_mg: 248
+    sodium_mg: 19
     availableCarb_g: 25.1
   glycemic:
     gi: 67
@@ -188,25 +178,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.8
+    score: 5
+    band: moderate
+    nrf: 32.5
     nr: 36.6
-    lim: 8.8
+    lim: 4.1
     penalties:
       satFat: 3.1
       freeSugar: 0.6
-      sodium: 5.1
+      sodium: 0.4
     coverage: 0.99
     energySources:
       - name: "whole-wheat flour"
@@ -283,10 +273,10 @@ createdAt: "2026-12-22"
 1. Crumble the fresh yeast into a large mug, add the honey and stir with a fork until liquid. Pour in half the lukewarm oat milk (no warmer than 40 °C).
 2. Take a tablespoon of the flour and stir it into the milk.
 3. Sprinkle a little flour on top, cover with a clean tea towel and leave in a warm place to froth for about 15 minutes.
-4. Meanwhile put the remaining flour, the whole-wheat flour, the salt (use about 5 g for the dough), the water, the olive oil, the remaining oat milk and finally the frothy starter into the bowl of a stand mixer. Knead thoroughly until smooth. Do not worry if it stays a little sticky.
+4. Meanwhile put the remaining flour, the whole-wheat flour, the water, the olive oil, the remaining oat milk and finally the frothy starter into the bowl of a stand mixer. Knead thoroughly until smooth. Do not worry if it stays a little sticky.
 5. Cover and leave to rise in a warm place for at least 30 minutes. Then turn out onto a floured surface and shape into a ball.
 6. Sprinkle the baking trays evenly with buckwheat. Roll out the dough, cut out rounds and place them on the buckwheat. Knead the trimmings together, roll out again and cut out the rest.
 7. Cover the trays and leave the muffins to rise for another 30 minutes in a warm place.
 8. Heat a non-stick frying pan. Carefully place the muffins in the pan buckwheat side down. Cook until golden on both sides, then leave to cool on a rack.
-9. Meanwhile wash the lettuce and the tomatoes and slice the avocado. Fry the egg in the pan and season with the remaining salt and the red pepper.
-10. Split the muffins and toast them in a dry pan. Layer with the lettuce, tomato and the avocado seasoned with salt, pepper and lime juice, and finally top with the egg and the sprouts. Enjoy!
+9. Meanwhile wash the lettuce and the tomatoes and slice the avocado. Fry the egg in the pan and season with the red pepper.
+10. Split the muffins and toast them in a dry pan. Layer with the lettuce, tomato and the avocado, pepper and lime juice, and finally top with the egg and the sprouts. Enjoy!

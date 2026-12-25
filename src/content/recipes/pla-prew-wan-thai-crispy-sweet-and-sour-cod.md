@@ -283,7 +283,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the brown jasmine rice under cold running water, then cook it covered over low heat in twice its volume of lightly salted water for 30–35 minutes, until it has absorbed the water and is tender. Leave to rest, covered.
+1. Rinse the brown jasmine rice under cold running water, then cook it covered over low heat in twice its volume of water for 30–35 minutes, until it has absorbed the water and is tender. Leave to rest, covered.
 2. Pat the cod fillet thoroughly dry with kitchen paper and cut it into bite-sized pieces of about 3 × 3 cm. Toss the pieces in the cornstarch so they are evenly coated in a thin layer all over.
 3. Prepare the vegetables and sauce: cut the bell pepper and pineapple into similar-sized cubes, slice the spring onions (keep the green tops aside for serving) and finely chop the garlic. In a small bowl, mix the tomato paste, rice vinegar, honey, soy sauce, fish sauce and 3 tablespoons of water.
 4. Heat the sunflower oil in a large frying pan or wok over medium-high heat. Add the coated fish and fry for 3–4 minutes on each side until crisp and light golden outside. Lift carefully onto a plate lined with kitchen paper.

@@ -42,15 +42,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 40
@@ -61,7 +52,7 @@ nutrition:
     carbs_g: 3.5
     fiber_g: 0.8
     sugar_g: 0.6
-    sodium_mg: 598
+    sodium_mg: 26
     availableCarb_g: 2.6
   glycemic:
     gi: 29
@@ -72,26 +63,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 1
-    band: poor
-    nrf: -1.1
-    nr: 66.1
-    lim: 67.2
+    score: 7
+    band: high
+    nrf: 60.8
+    nr: 65.7
+    lim: 5
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 65.1
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "plant-based sour cream"
@@ -155,6 +146,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, mix the sour cream, the crushed garlic and the chopped chives.
-2. Season with salt and mix everything together thoroughly.
+2. Mix everything together thoroughly.
 3. Chill for a short while before serving so the flavours come together.
 4. For a milder flavour, halve the garlic cloves and remove the green germ in the middle before crushing them.

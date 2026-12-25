@@ -83,16 +83,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Seasoning and pantry
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 66.3
     fiber_g: 9.7
     sugar_g: 6.7
-    sodium_mg: 1070
+    sodium_mg: 497
     availableCarb_g: 56.7
   glycemic:
     gi: 47
@@ -134,26 +124,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.7
-    nr: 40.8
-    lim: 15
+    nrf: 30.4
+    nr: 40.7
+    lim: 10.4
     penalties:
       satFat: 6.3
       freeSugar: 0
-      sodium: 8.7
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -234,10 +224,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash and halve the cherry tomatoes. Peel the garlic cloves and slice them thinly. Finely grate the Parmesan and pecorino and mix them in a small bowl.
-2. Put a large pot of water on to boil for the pasta and salt it once it boils.
+2. Put a large pot of water on to boil for the pasta.
 3. Heat the olive oil in a deep, wide frying pan over medium heat. Add the sliced garlic and a pinch of chilli flakes or chopped chilli to taste. Fry gently for 1 minute, taking care the garlic doesn't burn.
-4. Add the halved cherry tomatoes, season with salt and pepper and press them lightly with a wooden spoon so they release their juice. Tear in half of the basil, then cook over medium heat for 8–10 minutes, until the tomatoes collapse into a thick, glossy sauce.
-5. Meanwhile, cook the spaghetti in the boiling salted water until al dente, 2 minutes less than the packet says.
+4. Add the halved cherry tomatoes, season with pepper and press them lightly with a wooden spoon so they release their juice. Tear in half of the basil, then cook over medium heat for 8–10 minutes, until the tomatoes collapse into a thick, glossy sauce.
+5. Meanwhile, cook the spaghetti in the boiling water until al dente, 2 minutes less than the packet says.
 6. Lift the pasta straight into the tomato pan with a ladleful of the starchy cooking water. Toss over high heat for 1–2 minutes so the spaghetti soaks up the sauce.
 7. Take the pan off the heat. Gradually sprinkle in the mixed Parmesan and pecorino, shaking or stirring the pan constantly so the cheese and tomato juices form a silky, creamy emulsion (mantecatura). Add a few more drops of cooking water if needed.
 8. Stir in the remaining basil leaves and serve straight away in warm deep plates.

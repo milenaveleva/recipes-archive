@@ -33,16 +33,6 @@ ingredients:
     fdcId: 84003983
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt, divided
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: divided
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 cucumber, thinly sliced
     quantity: 1
     item: cucumber
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 70.6
     fiber_g: 5.5
     sugar_g: 11
-    sodium_mg: 602
+    sodium_mg: 30
     availableCarb_g: 65
   glycemic:
     gi: 66
@@ -128,24 +118,24 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37
+    nrf: 45.2
     nr: 49.8
-    lim: 12.8
+    lim: 4.6
     penalties:
       satFat: 0.3
       freeSugar: 3.9
-      sodium: 8.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -162,7 +152,7 @@ nutrition:
     vitK: 36
     potassium: 33
     vitC: 31
-    manganese: 30
+    manganese: 29
     pantothenicAcid: 26
     thiamin: 22
     magnesium: 22
@@ -223,8 +213,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 220°C (425°F) and line two baking trays with parchment.
-2. Mix the grated potato with the arrowroot and half the salt.
+2. Mix the grated potato with the arrowroot.
 3. Scoop the mixture onto the trays about ¼ cup at a time and shape into rounds about 7–8 cm wide and 6 mm thick. Bake for 20 minutes.
 4. Flip the pancakes by lifting the parchment by its edges and turning the whole sheet over. Peel off any that stick and return them to the oven on the bare trays for 5 minutes more.
-5. While they bake, toss the cucumber and radishes with the honey, lemon juice, dill, chives, red pepper and the rest of the salt.
+5. While they bake, toss the cucumber and radishes with the honey, lemon juice, dill, chives and red pepper.
 6. Serve the pancakes hot with the salad on top.

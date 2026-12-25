@@ -79,15 +79,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 10 ml lemon juice, to serve (optional)
     quantity: 10
     unit: ml
@@ -117,7 +108,7 @@ nutrition:
     carbs_g: 57.2
     fiber_g: 7.2
     sugar_g: 3.7
-    sodium_mg: 406
+    sodium_mg: 25
     availableCarb_g: 50
   glycemic:
     gi: 77
@@ -128,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 61.7
+    nrf: 68.2
     nr: 69.2
-    lim: 7.5
+    lim: 0.9
     penalties:
       satFat: 0.2
       freeSugar: 0.3
-      sodium: 7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "small potatoes"
@@ -216,7 +207,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F).
 2. Steam the potatoes in a covered steamer over boiling water for 10–15 minutes, until nearly tender. Tip into a large bowl.
-3. Whisk the tomato paste with the water, pour over the potatoes and toss to coat. Add the rice flour, smoked paprika, cayenne, garlic powder and salt and toss again.
+3. Whisk the tomato paste with the water, pour over the potatoes and toss to coat. Add the rice flour, smoked paprika, cayenne and garlic powder and toss again.
 4. Spread the potatoes in one layer on a lined baking tray and roast for 25–30 minutes, turning halfway, until crisp; give them a few minutes longer if needed.
 5. Squeeze over the lemon juice, scatter with parsley and serve.
 6. Aquafaba (the liquid from a can of chickpeas) in place of the water helps the coating cling.

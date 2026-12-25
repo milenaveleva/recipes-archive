@@ -109,13 +109,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -133,7 +126,7 @@ nutrition:
     carbs_g: 12
     fiber_g: 2.5
     sugar_g: 5.9
-    sodium_mg: 757
+    sodium_mg: 566
     availableCarb_g: 9.6
   glycemic:
     gi: 20
@@ -145,25 +138,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
+    nrf: 34.8
     nr: 45.1
-    lim: 11.6
+    lim: 10.3
     penalties:
       satFat: 6.3
       freeSugar: 0.2
-      sodium: 5.1
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -247,6 +240,6 @@ createdAt: "2026-11-22"
 ## Method
 
 1. Heat a frying pan and, once hot, add the canola oil and let it warm for a few seconds. When it is hot, add the salmon fillets and sear them until golden brown on both sides. Take the salmon out of the pan (it may not be cooked through yet) and add the olive oil. Once it is warm, add the finely chopped onion and let it brown, then add the sliced garlic and keep cooking gently.
-2. Add the halved cherry tomatoes to the pan as well and heat for another two minutes until the tomatoes soften, then stir in a tablespoon of tomato paste and cook for about a minute, stirring constantly. Pour in the vegetable broth and the plant-based cooking cream, season with salt and pepper, and stir until smooth.
+2. Add the halved cherry tomatoes to the pan as well and heat for another two minutes until the tomatoes soften, then stir in a tablespoon of tomato paste and cook for about a minute, stirring constantly. Pour in the vegetable broth and the plant-based cooking cream, season with pepper, and stir until smooth.
 3. Return the salmon fillets to the sauce and let it bubble gently until the sauce is thick and velvety and the salmon is cooked through, which takes a few minutes. Finally, stir in the baby spinach, and you can add some finely chopped basil as well. Serve with pasta or roast potatoes.
 4. The source suggests serving with roast potatoes or pasta; they are not included in the ingredient list.

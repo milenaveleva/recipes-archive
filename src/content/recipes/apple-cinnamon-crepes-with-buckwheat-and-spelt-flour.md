@@ -91,16 +91,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 309
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 50
     fiber_g: 5.5
     sugar_g: 16.8
-    sodium_mg: 110
+    sodium_mg: 79
     availableCarb_g: 43.8
   glycemic:
     gi: 56
@@ -134,13 +124,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.1
+    nrf: 24.5
     nr: 30.8
-    lim: 6.7
+    lim: 6.3
     penalties:
       satFat: 2.9
       freeSugar: 2.3
-      sodium: 1.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole spelt flour"
@@ -210,7 +200,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Sift the buckwheat flour and spelt flour into a large bowl. Add the eggs, oat milk and a pinch of salt and mix well. Leave the batter to rest for 10 minutes.
+1. Sift the buckwheat flour and spelt flour into a large bowl. Add the eggs and oat milk and mix well. Leave the batter to rest for 10 minutes.
 2. Meanwhile, make the apple filling: wash and core the apples and cut them into small cubes. Heat the olive oil in a non-stick frying pan, add the apple and cook over medium heat for about 5 minutes. Take off the heat and stir in the honey and cinnamon.
 3. Heat another non-stick frying pan without oil. Cook crêpes from the rested batter over medium heat, about 1 minute per side. The batter makes about 10 crêpes.
 4. Fill the crêpes with the apple mixture, roll them up and serve warm.

@@ -24,15 +24,6 @@ ingredients:
     fdcId: 172183
     matchConfidence: high
     cooking: baked
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 175 g honey
     quantity: 175
     unit: g
@@ -120,7 +111,7 @@ nutrition:
     carbs_g: 31.2
     fiber_g: 3.2
     sugar_g: 25.7
-    sodium_mg: 56
+    sodium_mg: 37
     availableCarb_g: 28
   glycemic:
     gi: 58
@@ -143,13 +134,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.2
+    nrf: 47.8
     nr: 76.9
-    lim: 29.7
+    lim: 29.1
     penalties:
       satFat: 1.8
       freeSugar: 26.1
-      sodium: 1.8
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "honey"
@@ -214,7 +205,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 110 °C and line a large baking tray with baking paper. Split the vanilla bean and scrape out the seeds.
-2. Whisk the egg whites with the salt using an electric mixer until they hold soft peaks.
+2. Whisk the egg whites using an electric mixer until they hold soft peaks.
 3. Warm the honey until runny, then pour it into the whites in a thin stream with the mixer running and keep whisking until the meringue is thick, glossy and holds firm peaks.
 4. Fold in the cornstarch and half the vanilla seeds with a spatula.
 5. Spoon the meringue onto the tray in 8 even rounds, making a shallow dip in each, and bake for about an hour, until dry and crisp but still pale. Switch off the oven, wedge the door slightly open and let them cool inside for 2–3 hours.

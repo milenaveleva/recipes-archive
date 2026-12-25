@@ -92,16 +92,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 82.5
     fiber_g: 10.1
     sugar_g: 10.3
-    sodium_mg: 325
+    sodium_mg: 287
     availableCarb_g: 72.4
   glycemic:
     gi: 57
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.2
+    nrf: 36.4
     nr: 46.1
-    lim: 9.9
+    lim: 9.6
     penalties:
       satFat: 6.5
       freeSugar: 1.3
-      sodium: 2.1
+      sodium: 1.8
     coverage: 0.93
     energySources:
       - name: "bulgur"
@@ -244,10 +234,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel the squash, cut it into 1.5–2 cm cubes and spread on a lined baking tray. Drizzle with 1 tablespoon of the olive oil, season with salt and freshly ground black pepper and roast for 20–25 minutes until golden and caramelised.
-2. While the squash roasts, pour twice its volume of hot, lightly salted water (about 500 ml) over the bulgur. Cover and leave for 12–15 minutes until the grains have absorbed all the water and swelled. Fluff with a fork.
+1. Preheat the oven to 200 °C. Peel the squash, cut it into 1.5–2 cm cubes and spread on a lined baking tray. Drizzle with 1 tablespoon of the olive oil, season with freshly ground black pepper and roast for 20–25 minutes until golden and caramelised.
+2. While the squash roasts, pour twice its volume of hot water (about 500 ml) over the bulgur. Cover and leave for 12–15 minutes until the grains have absorbed all the water and swelled. Fluff with a fork.
 3. Toast the walnuts in a dry frying pan over low heat for 2–3 minutes until fragrant, then leave to cool and chop roughly.
-4. In a small bowl mix the remaining 2 tablespoons of olive oil with the balsamic vinegar, the honey and a pinch each of salt and black pepper into a silky dressing.
+4. In a small bowl mix the remaining 2 tablespoons of olive oil with the balsamic vinegar, the honey and a pinch of black pepper into a silky dressing.
 5. In a large salad bowl combine the warm bulgur, roasted squash, rocket and toasted walnuts. Drizzle with the dressing and toss gently. Crumble the gorgonzola over the top and serve warm.
 6. You can use Hokkaido squash, which needs no peeling; its skin softens nicely in the oven.
 7. It keeps well for the next day: cook the bulgur and roast the squash ahead, but add the rocket and gorgonzola just before eating.

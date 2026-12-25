@@ -110,16 +110,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Topping and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp black pepper
     group: Topping and seasoning
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 39
     fiber_g: 8.7
     sugar_g: 21.2
-    sodium_mg: 1426
+    sodium_mg: 854
     availableCarb_g: 29.8
   glycemic:
     gi: 53
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 32
   nutriScore:
-    grade: C
-    points: 6
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.4
+    nrf: 42
     nr: 61.1
-    lim: 24.7
+    lim: 19.1
     penalties:
       satFat: 8.8
       freeSugar: 2
-      sodium: 14
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "sheep curd cheese"
@@ -258,7 +248,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C and line a baking tray with baking paper.
 2. Wash and peel the vegetables. Cut the beetroot, carrots and parsley root into evenly sized 2–3 cm batons or cubes so they roast evenly.
 3. Peel the red onions and cut them into wedges; leave the garlic cloves whole or crush them lightly with the flat of a knife.
-4. Put the vegetables in a large bowl or straight onto the tray. Drizzle with the olive oil and honey, sprinkle with the crumbled thyme, salt and black pepper, and toss well so everything is coated.
+4. Put the vegetables in a large bowl or straight onto the tray. Drizzle with the olive oil and honey, sprinkle with the crumbled thyme and black pepper, and toss well so everything is coated.
 5. Spread the vegetables in a single layer and roast for 30–35 minutes until caramelised outside and butter-soft inside, turning them once halfway through.
 6. In the last 5 minutes scatter the walnuts over the tray and crumble the sheep curd evenly on top, then return to the oven for 5 more minutes until the walnuts are toasted and the cheese softly melts.
 7. Take out of the oven, rest for 2–3 minutes and serve warm as a hearty vegetable main, or with crusty whole-grain bread.

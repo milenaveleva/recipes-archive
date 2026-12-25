@@ -79,16 +79,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Broth and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Broth and pantry
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 39.1
     fiber_g: 5.2
     sugar_g: 7.7
-    sodium_mg: 1248
+    sodium_mg: 675
     availableCarb_g: 33.8
   glycemic:
     gi: 61
@@ -131,7 +121,7 @@ nutrition:
     measuredGiPct: 52
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +133,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 66.5
-    lim: 17.4
+    nrf: 55.8
+    nr: 66.4
+    lim: 10.7
     penalties:
       satFat: 2.6
       freeSugar: 0.2
-      sodium: 14.6
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -168,7 +158,7 @@ nutrition:
     manganese: 32
     copper: 31
     vitE: 25
-    potassium: 24
+    potassium: 23
     iron: 22
     magnesium: 21
     folate: 18
@@ -227,7 +217,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the leeks thoroughly between the layers, then slice the white and light green parts into 1–2 cm rings. Peel and slice the carrots, and thinly slice the garlic cloves.
-2. Heat the olive oil in a heavy-based pan over medium heat. Add the garlic and leeks and sweat for 5–6 minutes with a little salt, without letting them brown, until soft and sweetly fragrant.
+2. Heat the olive oil in a heavy-based pan over medium heat. Add the garlic and leeks and sweat for 5–6 minutes with without letting them brown, until soft and sweetly fragrant.
 3. Peel the potatoes and break them into chunks the Spanish way: cut a little way into the potato with a knife, then lever the piece off, so the released starch thickens the broth.
 4. Add the potatoes and carrots to the leeks and pour in the hot vegetable broth. Bring to the boil, then cover and simmer gently over low heat for 15–20 minutes until the potatoes and carrots are completely tender.
 5. Cut the cod into large bite-sized pieces and season lightly with ground black pepper.

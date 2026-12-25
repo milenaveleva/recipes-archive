@@ -119,16 +119,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 23.8
     fiber_g: 4.2
     sugar_g: 10
-    sodium_mg: 1294
+    sodium_mg: 721
     availableCarb_g: 18.4
   glycemic:
     gi: 27
@@ -160,8 +150,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 30
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -171,15 +161,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 8
-    band: high
-    nrf: 84.9
-    nr: 111.1
-    lim: 26.2
+    score: 9
+    band: excellent
+    nrf: 90.3
+    nr: 111
+    lim: 20.8
     penalties:
       satFat: 13.7
       freeSugar: 0.2
-      sodium: 12.3
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -262,7 +252,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (180 °C fan). Wash the red and yellow peppers, halve them, remove the cores and ribs, and cut into wide, long strips. Crush or finely chop the garlic.
-2. Toss the pepper strips in a bowl with 20 ml olive oil, the chopped garlic and a little salt and pepper. Toast the pine nuts carefully in a dry frying pan for 1–2 minutes until fragrant.
+2. Toss the pepper strips in a bowl with 20 ml olive oil, the chopped garlic and a little pepper. Toast the pine nuts carefully in a dry frying pan for 1–2 minutes until fragrant.
 3. In a small bowl, mix the breadcrumbs with half of the grated Parmesan, the drained capers, the chopped olives, the toasted pine nuts and half of the roughly torn basil.
 4. Brush a medium ovenproof dish thinly with olive oil. Lay a layer of the seasoned pepper strips in the bottom, alternating red and yellow.
 5. Sprinkle with half of the crumb mixture and cover with thinly sliced mozzarella. Add the rest of the peppers and the rest of the crumb, then finish with the remaining Parmesan and mozzarella.

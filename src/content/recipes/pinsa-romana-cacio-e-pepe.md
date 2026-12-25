@@ -62,16 +62,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 200 g mozzarella
     group: Topping
     quantity: 200
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 128.6
     fiber_g: 17.9
     sugar_g: 0.6
-    sodium_mg: 2647
+    sodium_mg: 1503
     availableCarb_g: 110.8
   glycemic:
     gi: 69
@@ -122,25 +112,25 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 17
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 2
     band: poor
-    nrf: 14.7
-    nr: 34.9
-    lim: 20.2
+    nrf: 18.8
+    nr: 34.8
+    lim: 16
     penalties:
       satFat: 10.6
       freeSugar: 0
-      sodium: 9.6
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -158,7 +148,7 @@ nutrition:
     zinc: 76
     selenium: 76
     phosphorus: 72
-    calcium: 70
+    calcium: 69
     magnesium: 64
     niacin: 63
     riboflavin: 54
@@ -213,7 +203,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the whole-wheat flour, brown rice flour, yeast and salt. Gradually pour in the cold water and most of the olive oil and knead into a soft, smooth dough.
+1. In a bowl, mix the whole-wheat flour, brown rice flour and yeast. Gradually pour in the cold water and most of the olive oil and knead into a soft, smooth dough.
 2. Shape the dough into a ball, cover with a tea towel or cling film and leave to rise at room temperature for at least 60–90 minutes, until doubled and full of bubbles.
 3. Preheat the oven to 230 °C (220 °C fan). Line a baking tray with baking paper and brush it thinly with a little of the olive oil.
 4. Turn the risen dough out onto a surface lightly dusted with rice flour and gently press it with your fingertips into an oval (the pinsa shape), taking care to keep the air bubbles in the dough.

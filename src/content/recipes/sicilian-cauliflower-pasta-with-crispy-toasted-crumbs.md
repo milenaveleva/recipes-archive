@@ -71,16 +71,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Pantry and spices
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch chilli flakes
     group: Pantry and spices
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 84.2
     fiber_g: 12.7
     sugar_g: 13
-    sodium_mg: 418
+    sodium_mg: 380
     availableCarb_g: 69.4
   glycemic:
     gi: 52
@@ -165,13 +155,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.5
+    nrf: 38.7
     nr: 45.8
-    lim: 7.3
+    lim: 7.1
     penalties:
       satFat: 4.2
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -254,7 +244,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the cauliflower and break it into small, bite-sized florets. Toast the pine nuts in a dry frying pan until golden, then set aside. In the same pan, fry the breadcrumbs in 1 tablespoon of olive oil until crisp and golden (the Sicilian mollica atturrata), then put them in a separate bowl.
-2. Bring a large pot of plenty of salted water to the boil for the spaghetti. Drop the cauliflower florets into the boiling water and cook for 4–5 minutes, until just tender-crisp. Lift the cauliflower out with a slotted spoon, then cook the spaghetti al dente in the same boiling water.
+2. Bring a large pot of water to the boil for the spaghetti. Drop the cauliflower florets into the boiling water and cook for 4–5 minutes, until just tender-crisp. Lift the cauliflower out with a slotted spoon, then cook the spaghetti al dente in the same boiling water.
 3. Heat the remaining 3 tablespoons of olive oil in a deep frying pan. Add the finely chopped garlic and the chilli flakes and fry for half a minute until fragrant. Add the drained cauliflower florets and the raisins and fry over medium-high heat for 5–6 minutes, until the edges of the florets are nicely browned.
 4. Lift the cooked pasta straight into the cauliflower pan with a little of the cooking water (about half a ladle). Toss well over high heat for 1 minute so the silky sauce coats the spaghetti. Stir in the toasted pine nuts and the finely chopped parsley.
 5. Serve straight away in deep plates, sprinkled generously with the crisp toasted breadcrumbs and finely grated aged pecorino.

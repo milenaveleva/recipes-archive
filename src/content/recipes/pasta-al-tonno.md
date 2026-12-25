@@ -109,13 +109,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 452
@@ -126,7 +119,7 @@ nutrition:
     carbs_g: 66.2
     fiber_g: 9.5
     sugar_g: 5.5
-    sodium_mg: 479
+    sodium_mg: 352
     availableCarb_g: 56.7
   glycemic:
     gi: 48
@@ -150,13 +143,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43
+    nrf: 44.2
     nr: 49.4
-    lim: 6.4
+    lim: 5.2
     penalties:
       satFat: 1.7
       freeSugar: 0.1
-      sodium: 4.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -236,9 +229,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Pour 2.5 l of water into a large pot and bring it to the boil. Meanwhile, peel the garlic and cut it into thin slices, and halve the cherry tomatoes. When the water boils, salt it, add the pasta and cook for 8-12 minutes (or as long as the packet says) over medium heat.
+1. Pour 2.5 l of water into a large pot and bring it to the boil. Meanwhile, peel the garlic and cut it into thin slices, and halve the cherry tomatoes. When the water boils, add the pasta and cook for 8-12 minutes (or as long as the packet says) over medium heat.
 2. Meanwhile, heat 2 tablespoons of oil in a large frying pan. Add the sliced garlic, the anchovy fillets and the chili flakes. Fry over low to medium heat for 3-5 minutes until the garlic is fragrant and the anchovies have completely dissolved into the oil. Then add the halved cherry tomatoes (careful, they may spit!) and fry for another 2-3 minutes until the tomatoes release their juices.
 3. By now the pasta is almost done. Before draining, scoop out 100 ml of the cooking water and pour the rest away. When the tomatoes are soft, pour the reserved cooking water into the pan, add the drained tuna, and heat for 1-2 minutes, stirring constantly, until the sauce thickens slightly.
-4. Turn off the heat and stir the cooked pasta and the fresh basil leaves into the sauce. Season with freshly squeezed lemon juice, salt and pepper to taste. Toss thoroughly, divide among 3 plates and serve immediately.
+4. Turn off the heat and stir the cooked pasta and the fresh basil leaves into the sauce. Season with freshly squeezed lemon juice and pepper to taste. Toss thoroughly, divide among 3 plates and serve immediately.
 5. Anchovies add a natural salty depth to the dish, but you can leave them out if you do not like them.
 6. Use good-quality chunky canned tuna for the best texture.

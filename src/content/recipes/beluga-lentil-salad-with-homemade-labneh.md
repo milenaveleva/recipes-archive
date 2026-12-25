@@ -147,16 +147,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 60.1
     fiber_g: 11.3
     sugar_g: 13.7
-    sodium_mg: 623
+    sodium_mg: 51
     availableCarb_g: 48.7
   glycemic:
     gi: 32
@@ -189,25 +179,25 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
+    nrf: 38.6
     nr: 43.6
-    lim: 9.3
+    lim: 5
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "beluga lentils"
@@ -292,10 +282,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the Greek yogurt with a pinch of salt and half of the crushed garlic. Put it into a sieve lined with a clean tea towel or cheesecloth set over a bowl, and leave it to drain for at least 30–60 minutes (or even overnight) until thick and creamy.
-2. Rinse the beluga lentils, then cook them in twice their volume of lightly salted water until tender but still pleasantly firm (al dente), about 20–25 minutes. Drain and leave to cool to room temperature.
+1. Mix the Greek yogurt with half of the crushed garlic. Put it into a sieve lined with a clean tea towel or cheesecloth set over a bowl, and leave it to drain for at least 30–60 minutes (or even overnight) until thick and creamy.
+2. Rinse the beluga lentils, then cook them in twice their volume of water until tender but still pleasantly firm (al dente), about 20–25 minutes. Drain and leave to cool to room temperature.
 3. Finely dice the cucumber, halve the cherry tomatoes and slice the red onion into thin half-moons. Chop the fresh parsley and mint, toast the pistachios in a dry frying pan for 2–3 minutes until fragrant, then chop them roughly.
-4. In a large bowl combine the cooled lentils with the chopped vegetables and herbs. Toss with the olive oil, fresh lemon juice, ground cumin, the remaining garlic, and salt and freshly ground black pepper.
+4. In a large bowl combine the cooled lentils with the chopped vegetables and herbs. Toss with the olive oil, fresh lemon juice, ground cumin, the remaining garlic, and freshly ground black pepper.
 5. To serve, spread the thick garlicky labneh over a flat serving plate with the back of a spoon. Pile the lentil salad on top, then sprinkle with the toasted pistachios and fresh pomegranate seeds. Drizzle with a little extra olive oil and serve with fresh whole-wheat flatbread.
 6. To save time, drain the labneh the evening before in the fridge; the longer it stands, the thicker and more shapeable it becomes.
 7. Beluga lentils hold their shape especially well and do not turn mushy, which makes them a perfect base for hearty salads you can prepare ahead and serve cold or lukewarm.

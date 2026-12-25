@@ -52,16 +52,6 @@ ingredients:
     fdcId: 175042
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.5
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 egg, for brushing
     group: Dough
     quantity: 1
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 24.6
     fiber_g: 5
     sugar_g: 7.5
-    sodium_mg: 22
+    sodium_mg: 12
     availableCarb_g: 19.6
   glycemic:
     gi: 65
@@ -159,13 +149,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.7
+    nrf: 36.9
     nr: 46.8
-    lim: 10.1
+    lim: 9.9
     penalties:
       satFat: 2.9
       freeSugar: 6.8
-      sodium: 0.5
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "ground poppy seeds"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the dough ingredients except the salt, then add the salt and knead for about 7-8 minutes. Cover and leave in a warm place until doubled in size.
+1. Mix the dough ingredients and knead for about 7-8 minutes. Cover and leave in a warm place until doubled in size.
 2. For the filling, put all its ingredients into a saucepan, cook them together for 3-4 minutes, then leave to cool.
 3. Divide the risen dough in two and shape each half into a rectangle of about 25 x 30 cm on baking paper.
 4. Spread half of the filling on one of them, leaving a strip of about 2 cm free at the top for folding. Fold the sides in by 1 cm and roll it up (not too tightly, or it may crack). Do the same with the other.

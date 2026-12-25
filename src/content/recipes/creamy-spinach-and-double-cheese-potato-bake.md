@@ -91,16 +91,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.7
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1/2 tsp ground black pepper
     group: Seasoning and fat
     quantity: 0.5
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 50.2
     fiber_g: 7.8
     sugar_g: 3.1
-    sodium_mg: 1256
+    sodium_mg: 684
     availableCarb_g: 42.3
   glycemic:
     gi: 67
@@ -143,7 +133,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -153,15 +143,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
+    nrf: 43.3
     nr: 62.8
-    lim: 23.7
+    lim: 19.5
     penalties:
       satFat: 14.5
       freeSugar: 0
-      sodium: 9.1
+      sodium: 5
     coverage: 1
     energySources:
       - name: "waxy potatoes"
@@ -243,9 +233,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 190 °C (top and bottom heat). Wash and peel the potatoes and cut them into even slices about 3–4 mm thick. Parboil them in lightly salted water for 5–6 minutes from the boil, then drain and let the steam escape.
-2. Heat 1 tbsp of the olive oil in a frying pan, add the crushed garlic, then toss in the washed spinach. Wilt it for 2–3 minutes, season with a little salt and freshly ground black pepper, then take it off the heat.
-3. Stir the sour cream smooth with the remaining salt, the black pepper and a pinch of ground nutmeg. Grate the Trappist and the Gouda and mix the two cheeses together in a bowl.
+1. Preheat the oven to 190 °C (top and bottom heat). Wash and peel the potatoes and cut them into even slices about 3–4 mm thick. Parboil them in water for 5–6 minutes from the boil, then drain and let the steam escape.
+2. Heat 1 tbsp of the olive oil in a frying pan, add the crushed garlic, then toss in the washed spinach. Wilt it for 2–3 minutes, season with a little freshly ground black pepper, then take it off the heat.
+3. Stir the sour cream smooth with the black pepper and a pinch of ground nutmeg. Grate the Trappist and the Gouda and mix the two cheeses together in a bowl.
 4. Grease a deep baking tin or dish with the other 1 tbsp olive oil. Layer the dish: lay down half of the parboiled potato slices, spread the garlicky spinach over them, pour over half of the seasoned sour cream and sprinkle with a third of the cheese mixture.
 5. Cover with the remaining potato slices, spread the rest of the seasoned sour cream evenly on top and finish with all the remaining cheese.
 6. Bake in the preheated oven for 35–40 minutes, until the potatoes are completely tender, the sour cream base has thickened and the cheese on top is golden and crisp. Let it rest for 5–10 minutes before slicing.

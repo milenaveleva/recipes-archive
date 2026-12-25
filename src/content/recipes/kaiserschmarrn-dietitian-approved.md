@@ -84,16 +84,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: pinch of salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 308
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 35.9
     fiber_g: 3.2
     sugar_g: 12.1
-    sodium_mg: 261
+    sodium_mg: 108
     availableCarb_g: 32.7
   glycemic:
     gi: 63
@@ -116,7 +106,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -125,15 +115,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20
+    score: 3
+    band: low
+    nrf: 22.2
     nr: 33
-    lim: 13
+    lim: 10.8
     penalties:
       satFat: 4
       freeSugar: 5.3
-      sodium: 3.7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -206,6 +196,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Separate the egg. Mix the yolk with the skyr, the milk, the flour, the salt, the vanilla and the honey until smooth. Whisk the egg white to stiff peaks, then gently fold it into the batter to get a light, airy mixture.
+1. Separate the egg. Mix the yolk with the skyr, the milk, the flour, the vanilla and the honey until smooth. Whisk the egg white to stiff peaks, then gently fold it into the batter to get a light, airy mixture.
 2. Heat the olive oil in a frying pan, pour in the batter and fry over medium heat until golden brown on both sides. When cooked, tear it into pieces with two wooden spatulas and serve hot.
 3. Top with fresh raspberries or a raspberry chia jam.

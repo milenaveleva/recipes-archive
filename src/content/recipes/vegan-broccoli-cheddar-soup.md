@@ -236,4 +236,4 @@ createdAt: "2026-11-29"
 1. Heat the olive oil in a large pot over medium heat and cook the onion for about 5 minutes until soft. Add the garlic and cook for 1 minute more.
 2. Add the potato, carrots, half the broccoli, the cashews and the water. Bring to the boil, then simmer for 15 minutes until the potato is soft.
 3. Blend the soup until smooth with the nutritional yeast and smoked paprika.
-4. Return it to the pot, add the rest of the broccoli and simmer for 5 minutes until just tender. Stir in the vegan cheddar until melted, season with salt and serve.
+4. Return it to the pot, add the rest of the broccoli and simmer for 5 minutes until just tender. Stir in the vegan cheddar until melted and serve.

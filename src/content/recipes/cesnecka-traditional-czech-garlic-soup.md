@@ -80,14 +80,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    group: Ingredients
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 110
@@ -98,7 +90,7 @@ nutrition:
     carbs_g: 17.5
     fiber_g: 1.9
     sugar_g: 2.2
-    sodium_mg: 1025
+    sodium_mg: 834
     availableCarb_g: 15.5
   glycemic:
     gi: 67
@@ -109,8 +101,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -120,15 +112,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 4.3
-    nr: 48.6
-    lim: 44.3
+    nrf: 11.8
+    nr: 48.5
+    lim: 36.7
     penalties:
       satFat: 2.6
       freeSugar: 1.1
-      sodium: 40.6
+      sodium: 33
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
@@ -196,7 +188,7 @@ createdAt: "2026-12-22"
 
 1. Peel the potatoes and cut them into roughly 1 cm cubes. Peel the garlic and slice it thinly.
 2. Warm the olive oil in a pot over medium heat, add the potatoes and fry them golden brown, stirring often. Add the sliced garlic and the bay leaves, fry for 1 minute, then pour in the stock. Turn up the heat and bring the soup to the boil, then lower the heat.
-3. Season with salt and pepper, add the marjoram and simmer over low heat for 20 minutes. Serve with croutons.
+3. Season with pepper, add the marjoram and simmer over low heat for 20 minutes. Serve with croutons.
 4. Don't let the garlic brown too much when frying, or the soup can turn bitter.
 5. Rub the dried marjoram between your palms to release more of its aroma.
 6. The soup can also be served with cooked barley.

@@ -76,15 +76,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1½ tsp fine salt
-    quantity: 1.5
-    unit: tsp
-    item: fine salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 30.6
     fiber_g: 5.1
     sugar_g: 1.8
-    sodium_mg: 1050
+    sodium_mg: 191
     availableCarb_g: 25.5
   glycemic:
     gi: 56
@@ -124,26 +115,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.2
-    nr: 46.1
-    lim: 13.9
+    nrf: 39.7
+    nr: 46
+    lim: 6.4
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 9.2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "catfish fillet"
@@ -225,11 +216,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the catfish fillet, pat it dry and cut it into large 4–5 cm chunks. Season the fish lightly with salt and pepper and set aside at room temperature.
+1. Rinse the catfish fillet, pat it dry and cut it into large 4–5 cm chunks. Season the fish lightly with pepper and set aside at room temperature.
 2. Peel the potatoes and, rather than slicing them, crack them into large bite-sized pieces with a knife: the starch released this way naturally thickens the sauce. Peel the garlic cloves and slice them thinly.
 3. Heat the extra virgin olive oil in a deep frying pan or cast-iron pot over medium heat. Add the sliced garlic and fry for 1–2 minutes until fragrant and pale golden (don't let it burn).
 4. Pull the pan off the heat, sprinkle in the sweet and hot paprika and quickly stir them into the oil so they don't turn bitter. Immediately pour in the water and return to the heat.
-5. Add the potatoes and a little salt. Bring to the boil, then lower the heat and simmer, covered, for about 15–18 minutes until the potatoes are almost tender.
+5. Add the potatoes. Bring to the boil, then lower the heat and simmer, covered, for about 15–18 minutes until the potatoes are almost tender.
 6. Gently place the seasoned catfish among the potatoes in the bubbling paprika stew. Don't stir hard with a spoon; just shake the pan gently so the fish doesn't break up. Cook for another 8–10 minutes over low heat.
 7. When the catfish is silky and tender, sprinkle with freshly chopped parsley and serve at once, with crusty bread for mopping up the rich garlic and paprika sauce.
 8. The secret of a traditional Valencian all i pebre is cracking the potatoes (chascar): push the knife only halfway in, then twist to snap off the piece. The starch released from the rough surface gives the sauce its perfect silky thickness.

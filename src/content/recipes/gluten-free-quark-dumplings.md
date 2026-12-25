@@ -75,16 +75,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 500 ml water
     group: Pantry staples
     quantity: 500
@@ -106,7 +96,7 @@ nutrition:
     carbs_g: 45.8
     fiber_g: 4
     sugar_g: 8
-    sodium_mg: 146
+    sodium_mg: 115
     availableCarb_g: 41.8
   glycemic:
     gi: 54
@@ -129,13 +119,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.8
+    nrf: 12.1
     nr: 24.4
-    lim: 12.6
+    lim: 12.3
     penalties:
       satFat: 9.5
       freeSugar: 1.6
-      sodium: 1.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "quark"
@@ -180,7 +170,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -196,7 +185,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring 500 ml water to the boil with a pinch of salt.
+1. Bring 500 ml water to the boil.
 2. Sprinkle the cornmeal into the boiling water, stirring constantly.
 3. Cook over low heat until it is very thick and hard to stir; this takes about 4-5 minutes.
 4. Take it off the heat, crumble the quark into the hot cornmeal and mix well.

@@ -70,16 +70,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 503
@@ -90,7 +80,7 @@ nutrition:
     carbs_g: 31.7
     fiber_g: 4.1
     sugar_g: 3.7
-    sodium_mg: 345
+    sodium_mg: 307
     availableCarb_g: 27.7
   glycemic:
     gi: 63
@@ -114,13 +104,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
+    nrf: 33.4
     nr: 44.3
-    lim: 11.2
+    lim: 10.9
     penalties:
       satFat: 8.2
       freeSugar: 0
-      sodium: 3
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -199,7 +189,7 @@ createdAt: "2026-12-22"
 2. In a large frying pan, about 25 cm across, heat the 100 ml of sunflower oil over medium heat. Add the potato and onion slices and fry for 2-3 minutes.
 3. Turn the heat down to low-medium and, stirring constantly, fry for another 13-15 minutes until every piece is golden brown.
 4. Put the fried potato and onion in a large bowl and leave to cool for at least 15 minutes. Leave the pan on the hob (switched off) in the meantime.
-5. While the potatoes cool, make the egg mixture: grate the Edam finely (or chop it small), put it in a small bowl, add the eggs, salt and pepper, then beat with a fork.
+5. While the potatoes cool, make the egg mixture: grate the Edam finely (or chop it small), put it in a small bowl, add the eggs and pepper, then beat with a fork.
 6. When the potato and onion have cooled, pour over the egg mixture and toss well.
 7. Reheat the pan you fried the potatoes in over medium heat. Pour in the potato mixture from the bowl, immediately turn the heat down to low and level the top with a wooden spoon. Cook for 7-8 minutes until the bottom is golden brown.
 8. To turn the tortilla, place a lid or a large plate over the pan, flip the pan over in one quick movement, then slide the tortilla from the lid back into the pan with the uncooked side down. Cook for another 3-4 minutes over low heat.

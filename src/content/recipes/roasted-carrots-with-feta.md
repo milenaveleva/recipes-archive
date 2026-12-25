@@ -105,15 +105,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -133,7 +124,7 @@ nutrition:
     carbs_g: 29.6
     fiber_g: 7.7
     sugar_g: 15.1
-    sodium_mg: 1907
+    sodium_mg: 1831
     availableCarb_g: 21.9
   glycemic:
     gi: 39
@@ -157,13 +148,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.7
+    nrf: 70.5
     nr: 104.6
-    lim: 35
+    lim: 34.1
     penalties:
       satFat: 12
       freeSugar: 1.5
-      sodium: 21.4
+      sodium: 20.6
     coverage: 1
     energySources:
       - name: "feta"
@@ -239,5 +230,5 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 210 °C. Peel the carrots and cut them into diagonal slices. Put them in a small baking tin, drizzle with the olive oil and sprinkle with the smoked paprika, chilli, garlic granules, salt and pepper. Toss well, then roast in the preheated oven for about 25 minutes, until the carrots are tender.
+1. Preheat the oven to 210 °C. Peel the carrots and cut them into diagonal slices. Put them in a small baking tin, drizzle with the olive oil and sprinkle with the smoked paprika, chilli, garlic granules and pepper. Toss well, then roast in the preheated oven for about 25 minutes, until the carrots are tender.
 2. Take the tin out of the oven and, while it is still hot, add the honey, the soy sauce and 1 tbsp water. Toss well so the glaze coats every piece. Serve scattered with crumbled feta and finely chopped fresh parsley.

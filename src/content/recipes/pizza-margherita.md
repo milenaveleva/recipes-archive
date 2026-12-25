@@ -65,15 +65,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 1389
@@ -84,7 +75,7 @@ nutrition:
     carbs_g: 172.5
     fiber_g: 11.2
     sugar_g: 21.6
-    sodium_mg: 1251
+    sodium_mg: 1099
     availableCarb_g: 161.3
   glycemic:
     gi: 55
@@ -107,13 +98,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.1
-    nr: 27.1
-    lim: 5.9
+    nrf: 21.6
+    nr: 27
+    lim: 5.4
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 4.4
+      sodium: 3.8
     coverage: 0.9
     energySources:
       - name: "whole-wheat pizza dough"
@@ -167,7 +158,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
@@ -185,7 +175,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Score a cross in the top of the tomato with a small knife, then dip it in boiling water for 20 seconds. Transfer it straight away to a bowl of iced water and leave to cool for 1 minute. Peel it and cut into 0.5 cm thick slices.
-2. Slice the mozzarella. Blend or sieve the canned tomatoes, then mix them with the salt and olive oil.
+2. Slice the mozzarella. Blend or sieve the canned tomatoes, then mix them with the olive oil.
 3. Spread the tomato sauce over the prepared, rolled-out pizza dough, arrange the tomato slices evenly on top and bake on a hot tray or pizza stone in an oven preheated to its maximum temperature for 3 minutes.
 4. Take the pizza out of the oven, lay the mozzarella slices on top and return it for another minute, until the cheese is just melting but not running.
 5. Take the finished pizza out of the oven and scatter over the fresh basil leaves.

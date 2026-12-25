@@ -78,13 +78,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp dulse flakes (optional)
     quantity: 0.5
     unit: tsp
@@ -133,7 +126,7 @@ nutrition:
     carbs_g: 49.3
     fiber_g: 11.7
     sugar_g: 11.8
-    sodium_mg: 291
+    sodium_mg: 100
     availableCarb_g: 37.4
   glycemic:
     gi: 35
@@ -157,13 +150,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.2
+    nrf: 57.5
     nr: 61.3
-    lim: 6.2
+    lim: 3.8
     penalties:
       satFat: 2.3
       freeSugar: 0.3
-      sodium: 3.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -191,7 +184,7 @@ nutrition:
     pantothenicAcid: 20
     vitA: 16
     niacin: 16
-    calcium: 15
+    calcium: 14
     choline: 12
   processing:
     minimallyProcessedPct: 100
@@ -241,7 +234,7 @@ updatedAt: "2026-12-22"
 
 1. Soak the chickpeas overnight, drain, then simmer in fresh water for about 1 hour until tender. Drain and cool.
 2. Mash the chickpeas in a bowl until mostly smooth, leaving a few chunks.
-3. Stir in the shallots, celery, mustard, tahini, lemon juice, dill, salt and dulse until well combined.
+3. Stir in the shallots, celery, mustard, tahini, lemon juice, dill and dulse until well combined.
 4. Arrange the greens, tomato and cucumber on two plates and spoon the chickpea salad on top.
 5. Use it as a filling for lettuce cups, nori rolls or wraps.
 6. It keeps for up to 3 days in the fridge, and the flavour improves.

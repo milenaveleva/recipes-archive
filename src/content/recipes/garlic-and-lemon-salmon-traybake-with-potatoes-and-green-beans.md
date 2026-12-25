@@ -102,16 +102,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 30.5
     fiber_g: 5.1
     sugar_g: 4.1
-    sodium_mg: 157
+    sodium_mg: 106
     availableCarb_g: 25.4
   glycemic:
     gi: 49
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
+    nrf: 42
     nr: 48.7
-    lim: 7.1
+    lim: 6.7
     penalties:
       satFat: 5.7
       freeSugar: 0.1
-      sodium: 1.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -247,8 +237,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190–195°C. Line a baking tray of about 20 cm × 30 cm with baking paper.
-2. Peel the potatoes and cut them into cubes of about 2 cm. Put them on the tray, season with salt and pepper, then roast in the preheated oven for 15–20 minutes.
-3. Meanwhile, make the garlic oil: peel and finely grate the garlic and mix it with the olive oil, the dried dill and the lemon zest and juice. Rinse the salmon fillets, pat them dry, then season both sides with salt and pepper.
+2. Peel the potatoes and cut them into cubes of about 2 cm. Put them on the tray, season with pepper, then roast in the preheated oven for 15–20 minutes.
+3. Meanwhile, make the garlic oil: peel and finely grate the garlic and mix it with the olive oil, the dried dill and the lemon zest and juice. Rinse the salmon fillets, pat them dry, then season both sides with pepper.
 4. When the potatoes are part-roasted, take out the tray and lower the oven to 170–175°C. Add the green beans to the potatoes, drizzle with half of the garlic oil and toss. Place the salmon fillets on top of the vegetables and brush them with the rest of the garlic oil. Return the tray to the oven and bake for another 12–14 minutes. Meanwhile, finely chop the parsley.
 5. Before serving, sprinkle with the fresh parsley. Divide into three portions and serve hot.
 6. When serving, you can put a fresh lemon slice on each salmon fillet for an even fresher flavour.

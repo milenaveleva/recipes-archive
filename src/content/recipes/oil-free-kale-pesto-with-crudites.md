@@ -73,16 +73,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp sea salt
-    group: Pesto
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper, freshly cracked
     group: Pesto
     quantity: 0.5
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 12.8
     fiber_g: 5.3
     sugar_g: 5.1
-    sodium_mg: 314
+    sodium_mg: 28
     availableCarb_g: 7.2
   glycemic:
     gi: 18
@@ -165,7 +155,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 197
+    nrf: 207.5
     nr: 211.8
-    lim: 14.9
+    lim: 4.2
     penalties:
       satFat: 2.9
       freeSugar: 0.3
-      sodium: 11.6
+      sodium: 1
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -263,6 +253,6 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Pulse the kale, parsley, basil, garlic, walnuts, lemon juice, salt and pepper in a food processor to a coarse pesto.
+1. Pulse the kale, parsley, basil, garlic, walnuts, lemon juice and pepper in a food processor to a coarse pesto.
 2. With the motor running, trickle in the water until the pesto is as loose as you like. Taste and adjust the seasoning.
 3. Arrange the cucumber, pepper, lettuce leaves and tomato on a platter around the pesto and serve.

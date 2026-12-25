@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Flavourings and spices
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1½ tbsp honey
     group: To finish
     quantity: 1.5
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 62.3
     fiber_g: 7.1
     sugar_g: 21.7
-    sodium_mg: 46
+    sodium_mg: 20
     availableCarb_g: 54.1
   glycemic:
     gi: 66
@@ -143,13 +133,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.9
+    nrf: 16.1
     nr: 25
-    lim: 9.1
+    lim: 8.9
     penalties:
       satFat: 3.8
       freeSugar: 5
-      sodium: 0.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -203,7 +193,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -220,7 +209,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, rub the olive oil into the whole-wheat flour and a pinch of salt until it looks like fine crumbs.
+1. In a bowl, rub the olive oil into the whole-wheat flour until it looks like fine crumbs.
 2. Add the plant-based sour cream and quickly bring it together into a smooth dough. Take care not to overwork it, so it stays really tender. Shape it into a ball, wrap it in film and chill it for at least 30 minutes.
 3. Wash the plums well, stone them and cut them into wedges. In a small bowl toss them with the honey and ground cinnamon.
 4. Roll out the rested dough on a lightly floured work surface to about 3–4 mm thick, then cut it with a sharp knife into squares of roughly 8 × 8 cm.

@@ -164,16 +164,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -194,7 +184,7 @@ nutrition:
     carbs_g: 91.6
     fiber_g: 14.7
     sugar_g: 20.9
-    sodium_mg: 1140
+    sodium_mg: 1101
     availableCarb_g: 76.9
   glycemic:
     gi: 41
@@ -218,13 +208,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.8
+    nrf: 76.1
     nr: 91.3
-    lim: 15.5
+    lim: 15.2
     penalties:
       satFat: 7.6
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -306,12 +296,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the spinach purée (or the natural colouring of your choice) in a large pot and add enough water for the pasta to cook comfortably. Salt it and bring to the boil.
+1. Put the spinach purée (or the natural colouring of your choice) in a large pot and add enough water for the pasta to cook comfortably. Bring to the boil.
 2. Add the spaghetti to the boiling coloured water and cook for the time on the packet (al dente).
 3. Drain the pasta when cooked. If the bits of spinach bother you, rinse it quickly under running water.
 4. Finely chop the onion and soften it in the olive oil. Add the crushed garlic and stir.
 5. Stir in the tomato paste and fry for a minute over medium heat.
 6. Add the chopped tomatoes and simmer for at least 5 minutes, until the flavours come together.
-7. Season with salt and pepper, then stir in the grated mozzarella to make it creamy.
+7. Season with pepper, then stir in the grated mozzarella to make it creamy.
 8. Cut 8 larger circles (eyes) and 8 small triangles (teeth) from the sliced cheese. Cut 8 slightly smaller circles from the peppers, and halve the olives. Use the black olives for pupils and the green ones for mouths.
 9. To serve, pile pasta on each plate and put a round portion of tomato sauce in the middle. Place two cheese circles on the upper part of the sauce, the pepper circles on top, then half a black olive on each as a pupil. Make the mouth from green olives and tuck the cheese teeth underneath.

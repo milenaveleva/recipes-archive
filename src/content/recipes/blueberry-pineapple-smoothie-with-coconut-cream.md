@@ -80,15 +80,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 417
@@ -99,7 +90,7 @@ nutrition:
     carbs_g: 40.5
     fiber_g: 7.1
     sugar_g: 25.8
-    sodium_mg: 349
+    sodium_mg: 197
     availableCarb_g: 33.4
   glycemic:
     gi: 47
@@ -116,19 +107,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 23.2
+    nrf: 24.8
     nr: 47
-    lim: 23.8
+    lim: 22.2
     penalties:
       satFat: 17.7
       freeSugar: 2.4
-      sodium: 3.6
+      sodium: 2
     coverage: 1
     energySources:
       - name: "coconut cream"

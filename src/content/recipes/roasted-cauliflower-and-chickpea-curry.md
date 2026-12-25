@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Sides and serving
     quantity: 320
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 93.6
     fiber_g: 11.5
     sugar_g: 11.9
-    sodium_mg: 781
+    sodium_mg: 209
     availableCarb_g: 80.4
   glycemic:
     gi: 58
@@ -180,25 +170,25 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 6
     band: moderate
-    nrf: 39.5
+    nrf: 43.7
     nr: 49.8
-    lim: 10.3
+    lim: 6.1
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 5.7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -282,13 +272,13 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 200 °C. Break the cauliflower into small florets, wash and drain well.
-3. Spread the florets on a tray lined with baking paper, drizzle with 1 tablespoon of oil, sprinkle with half of the turmeric and a pinch of salt and toss. Roast for about 20 minutes until golden and tender but still with a bite.
+3. Spread the florets on a tray lined with baking paper, drizzle with 1 tablespoon of oil, sprinkle with half of the turmeric and toss. Roast for about 20 minutes until golden and tender but still with a bite.
 4. Heat the remaining 2 tablespoons of oil in a deep frying pan or saucepan. Add the finely chopped onion and cook for about 5 minutes until translucent.
 5. Add the crushed garlic and the finely grated fresh ginger. Fry for 1 minute, stirring constantly, until fragrant.
 6. Sprinkle in the garam masala, ground cumin and the remaining turmeric. Stir quickly in the hot oil so the spices release their aroma (about 30 seconds).
-7. Pour in the chopped tomatoes and the coconut milk. Add the rinsed, drained chickpeas and the salt. Stir, bring to the boil and simmer over medium heat for 10–12 minutes, so the flavours come together and the sauce thickens slightly.
+7. Pour in the chopped tomatoes and the coconut milk. Add the rinsed and drained chickpeas. Stir, bring to the boil and simmer over medium heat for 10–12 minutes, so the flavours come together and the sauce thickens slightly.
 8. Fold the roasted cauliflower into the hot sauce and cook together for another 2–3 minutes.
-9. Meanwhile, cook the brown basmati rice in twice its volume of lightly salted water until tender, then leave covered to rest for 5 minutes.
+9. Meanwhile, cook the brown basmati rice in twice its volume of water until tender, then leave covered to rest for 5 minutes.
 10. To serve, season the curry with freshly squeezed lime juice, sprinkle generously with freshly chopped coriander and serve with the hot basmati rice.
 11. For an even creamier texture, crush a few chickpeas with a fork in the pan while the sauce simmers, which thickens the curry naturally.
 12. Leftover curry tastes even better the next day, once the spices have soaked into the cauliflower and chickpeas. It keeps for 3 days in a well-sealed container in the fridge.

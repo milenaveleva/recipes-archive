@@ -51,15 +51,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -77,7 +68,7 @@ nutrition:
     carbs_g: 13.3
     fiber_g: 1.9
     sugar_g: 1.3
-    sodium_mg: 423
+    sodium_mg: 137
     availableCarb_g: 11.3
   glycemic:
     gi: 70
@@ -88,26 +79,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: E
-    points: 19
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 2
-    band: poor
-    nrf: 12.2
-    nr: 31.5
-    lim: 19.2
+    score: 3
+    band: low
+    nrf: 21.2
+    nr: 31.4
+    lim: 10.2
     penalties:
       satFat: 4.2
       freeSugar: 1.6
-      sodium: 13.4
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
@@ -163,7 +154,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200 °C and line a large rimmed baking tray with baking paper.
-2. Spread the bread cubes over the tray, pour the olive oil over them, scatter on the garlic powder, thyme, salt and pepper, and mix everything with your hands so each cube is coated.
+2. Spread the bread cubes over the tray, pour the olive oil over them, scatter on the garlic powder, thyme and pepper, and mix everything with your hands so each cube is coated.
 3. Bake for 5 minutes, give them a stir, then keep checking every few minutes until they are crisp and browned in places, 5–12 minutes more depending on how big the cubes are.
 4. Cut the cubes roughly the same size, about 2 cm, so they brown evenly; smaller ones end up crunchier, larger ones keep some chew.
 5. They keep, covered, at room temperature for up to 3 days.

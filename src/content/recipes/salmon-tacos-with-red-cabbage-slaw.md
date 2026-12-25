@@ -55,16 +55,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 100 g red cabbage
     group: Ingredients
     quantity: 100
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 51.1
     fiber_g: 10
     sugar_g: 8.8
-    sodium_mg: 778
+    sodium_mg: 701
     availableCarb_g: 41
   glycemic:
     gi: 39
@@ -170,15 +160,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
+    score: 5
+    band: moderate
+    nrf: 32.2
     nr: 44
-    lim: 12.2
+    lim: 11.8
     penalties:
       satFat: 7.7
       freeSugar: 0.4
-      sodium: 4
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "skin-on salmon fillet"
@@ -261,9 +251,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the Greek yogurt with the finely chopped coriander, the crushed garlic and a pinch of salt.
-2. Slice the red cabbage into thin strips and put it in a bowl. Add 2 tbsp of the yogurt dip, a few fresh coriander leaves and the juice of one lime, season with salt and toss.
-3. Remove the skin from the salmon and cut the flesh into large cubes. Put them in a bowl, sprinkle with salt, garlic granules and smoked paprika, drizzle with the olive oil and toss.
+1. Mix the Greek yogurt with the finely chopped coriander and the crushed garlic.
+2. Slice the red cabbage into thin strips and put it in a bowl. Add 2 tbsp of the yogurt dip, a few fresh coriander leaves and the juice of one lime and toss.
+3. Remove the skin from the salmon and cut the flesh into large cubes. Put them in a bowl, sprinkle with garlic granules and smoked paprika, drizzle with the olive oil and toss.
 4. Heat a pan and sear the salmon cubes until golden and juicy on all sides.
 5. Warm the small tortillas on both sides in a dry pan. Spread them with the rest of the yogurt dip, pile on the red cabbage slaw and divide the seared salmon between them.
 6. Sprinkle with the sweetcorn, sliced chilli and fresh coriander leaves, finish with a squeeze of fresh lime juice and serve straight away.

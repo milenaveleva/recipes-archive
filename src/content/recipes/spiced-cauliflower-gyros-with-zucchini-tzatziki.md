@@ -96,16 +96,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 cup rolled oats
     group: Oat wraps
     quantity: 1
@@ -175,17 +165,6 @@ ingredients:
     milliliters: 4.92892
     fdcId: 169640
     matchConfidence: high
-    cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    group: Zucchini tzatziki
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: raw
   - raw: 8 g cashews, raw (optional)
     group: Zucchini tzatziki
@@ -275,7 +254,7 @@ nutrition:
     carbs_g: 80
     fiber_g: 11.9
     sugar_g: 29.2
-    sodium_mg: 1236
+    sodium_mg: 91
     availableCarb_g: 65.9
   glycemic:
     gi: 53
@@ -286,26 +265,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 7
     band: high
-    nrf: 51.9
+    nrf: 64.3
     nr: 77.2
-    lim: 25.3
+    lim: 12.9
     penalties:
       satFat: 1.5
       freeSugar: 10.4
-      sodium: 13.4
+      sodium: 1
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -393,7 +372,7 @@ updatedAt: "2026-12-22"
 1. For the wraps, soak the oats in the water in a blender jug for at least 45 minutes, then add the potato starch and blend until very smooth.
 2. Heat a large non-stick pan over medium-low heat, pour in about ¾ cup of batter and swirl it into an even, not-too-thin layer. Cook for 8–12 minutes until the edges lift and the top is set, then flip and cook for 2–3 minutes more. Cool on a rack and repeat with the rest.
 3. Meanwhile heat the oven to 220°C (425°F) and line a tray with baking paper.
-4. Mix the honey, lemon juice, cumin, coriander, paprika, garlic powder, onion powder, pepper and salt in a large bowl. Toss the cauliflower in it, spread on the tray and roast for 25–30 minutes, stirring halfway, until tender and crisp at the edges.
-5. For the tzatziki, blend the zucchini, garlic, lemon juice, honey, salt and cashews until smooth, then stir in the dill.
+4. Mix the honey, lemon juice, cumin, coriander, paprika, garlic powder, onion powder and pepper in a large bowl. Toss the cauliflower in it, spread on the tray and roast for 25–30 minutes, stirring halfway, until tender and crisp at the edges.
+5. For the tzatziki, blend the zucchini, garlic, lemon juice, honey and cashews until smooth, then stir in the dill.
 6. Fill each wrap with cauliflower, lettuce, tomatoes, cucumber, onion, olives and herbs, drizzle with tzatziki, fold over and wrap in baking paper to eat.
 7. Mint or cilantro can replace the parsley.

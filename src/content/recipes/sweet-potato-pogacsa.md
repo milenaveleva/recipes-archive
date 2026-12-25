@@ -81,16 +81,6 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: baked
-  - raw: 1¾ tsp salt
-    group: Pantry staples
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 310
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 34
     fiber_g: 4.8
     sugar_g: 1.6
-    sodium_mg: 394
+    sodium_mg: 12
     availableCarb_g: 29.1
   glycemic:
     gi: 67
@@ -112,25 +102,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 29.3
-    lim: 9.6
+    score: 3
+    band: low
+    nrf: 25
+    nr: 29.2
+    lim: 4.2
     penalties:
       satFat: 3.9
       freeSugar: 0.2
-      sodium: 5.5
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -203,7 +193,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Steam the sweet potato or roast it in the oven, then mash it and leave to cool. Warm the oat milk, then add the honey and the yeast. Mix the egg yolk thoroughly with the mashed sweet potato and the olive oil. Add the frothy yeast, then start adding the flour and salt.
+1. Steam the sweet potato or roast it in the oven, then mash it and leave to cool. Warm the oat milk, then add the honey and the yeast. Mix the egg yolk thoroughly with the mashed sweet potato and the olive oil. Add the frothy yeast, then start adding the flour.
 2. Don't worry, you will get a very soft dough; don't add extra flour!
 3. Cover the dough and leave to rise for about 1 hour.
 4. After rising, turn it out onto a floured surface and fold it over a few times. Roll it out 1-1.5 cm thick, cut out small scones and leave them to rise for 20 minutes. Brush with beaten egg and bake at 180°C (fan) for about 20 minutes, until golden.

@@ -34,16 +34,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 400 ml boiling water
     quantity: 400
     unit: ml
@@ -64,7 +54,7 @@ nutrition:
     carbs_g: 47.4
     fiber_g: 2.8
     sugar_g: 1.4
-    sodium_mg: 576
+    sodium_mg: 3
     availableCarb_g: 44.6
   glycemic:
     gi: 65
@@ -75,25 +65,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.2
+    band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.2
-    nr: 19.3
-    lim: 11.1
+    nrf: 18
+    nr: 19.2
+    lim: 1.2
     penalties:
       satFat: 1.1
       freeSugar: 0
-      sodium: 9.9
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "couscous"
@@ -104,7 +94,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
-    copper: 17
+    copper: 16
     niacin: 14
     pantothenicAcid: 12
   processing:
@@ -151,7 +141,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Tip the couscous into a saucepan or a wide, shallow dish. Add the olive oil and salt and mix thoroughly with a fork until every grain is evenly coated.
+1. Tip the couscous into a saucepan or a wide, shallow dish. Add the olive oil and mix thoroughly with a fork until every grain is evenly coated.
 2. Pour 400 ml boiling water (or, even better, hot stock) over the couscous and cover with a tight-fitting lid. Leave to stand for 5 minutes. It is important that it stays covered and is not heated further.
 3. Loosen and fluff the softened couscous with a fork so it is light and airy. Serve warm as a side dish.
 4. For a richer flavour, use vegetable stock instead of water.

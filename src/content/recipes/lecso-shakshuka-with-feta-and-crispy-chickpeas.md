@@ -106,14 +106,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    group: Ingredients
-    item: salt
-    note: to taste
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: fried
   - raw: black pepper, to taste
     group: Ingredients
     item: black pepper
@@ -259,7 +251,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Drain the chickpeas thoroughly and pat them dry. Fry them in a little of the olive oil in a frying pan over fairly high heat for 6–8 minutes until crisp. Finally, sprinkle with a little of the smoked paprika and salt, then set aside.
+2. Drain the chickpeas thoroughly and pat them dry. Fry them in a little of the olive oil in a frying pan over fairly high heat for 6–8 minutes until crisp. Finally, sprinkle with a little of the smoked paprika, then set aside.
 3. In the same pan, soften the finely chopped onion. Add the chopped garlic, the cumin, the rest of the smoked paprika and the chilli flakes and fry together for a few seconds.
 4. Pour in the lecsó and cook over medium heat for 5–7 minutes so the flavours come together.
 5. Make four small hollows in the lecsó and crack an egg into each. Cover and cook for 5–7 minutes, until the whites have set but the yolks are still creamy.

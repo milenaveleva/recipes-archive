@@ -60,13 +60,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 8 g parsley, chopped, to serve, fresh, optional
     quantity: 8
     unit: g
@@ -86,7 +79,7 @@ nutrition:
     carbs_g: 17.3
     fiber_g: 7.7
     sugar_g: 8.7
-    sodium_mg: 369
+    sodium_mg: 178
     availableCarb_g: 8.9
   glycemic:
     gi: 19
@@ -98,7 +91,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -110,13 +103,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 173.5
-    nr: 195
-    lim: 21.5
+    nrf: 183.7
+    nr: 194.9
+    lim: 11.2
     penalties:
       satFat: 1.1
       freeSugar: 0.5
-      sodium: 19.9
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "radishes"
@@ -193,7 +186,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line a baking sheet with baking paper.
-2. Toss the radishes with the garlic, lemon juice, rosemary, pepper and salt.
+2. Toss the radishes with the garlic, lemon juice, rosemary and pepper.
 3. Spread them out in one layer and roast for 30–40 minutes, stirring halfway, until tender and crisp at the edges.
 4. Cool for 5 minutes and serve scattered with parsley.
 5. Chives work in place of the parsley.

@@ -104,16 +104,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 29.8
     fiber_g: 7.4
     sugar_g: 1.7
-    sodium_mg: 744
+    sodium_mg: 172
     availableCarb_g: 22.5
   glycemic:
     gi: 26
@@ -146,25 +136,25 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -2
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
-    band: moderate
-    nrf: 44
-    nr: 55.4
-    lim: 11.3
+    score: 7
+    band: high
+    nrf: 50.5
+    nr: 55.3
+    lim: 4.8
     penalties:
       satFat: 2.8
       freeSugar: 0.1
-      sodium: 8.4
+      sodium: 2
     coverage: 1
     energySources:
       - name: "white beans"
@@ -243,11 +233,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Heat the oven to 200 °C (top and bottom heat). Rinse the cod fillets, pat them completely dry with kitchen paper and cut into 4 equal portions. Season both sides with half the salt and pepper, then dredge lightly in the flour, shaking off the excess.
+2. Heat the oven to 200 °C (top and bottom heat). Rinse the cod fillets, pat them completely dry with kitchen paper and cut into 4 equal portions. Season both sides with half the pepper, then dredge lightly in the flour, shaking off the excess.
 3. Heat 3 tablespoons of the olive oil in a large frying pan over medium-high heat. Fry the floured fish for 2 minutes on each side until golden. Lift the fish carefully onto a plate.
 4. Add the remaining tablespoon of olive oil to the pan and turn the heat down to medium. Add the thinly sliced garlic and fry for about 1 minute until fragrant and pale golden; do not let it burn.
 5. Take the pan off the heat, sprinkle in the smoked paprika and stir it into the oil. Pour in the vegetable broth and lemon juice, return to the heat and simmer for 1–2 minutes until it reduces to a glossy sauce.
-6. Spread the drained white beans evenly over the bottom of a baking dish. Drizzle with half the garlic and paprika sauce and sprinkle with the remaining salt and pepper and half the chopped parsley.
+6. Spread the drained white beans evenly over the bottom of a baking dish. Drizzle with half the garlic and paprika sauce and sprinkle with the pepper and half the chopped parsley.
 7. Lay the seared cod on the beans, skin side down, and spoon the rest of the thick sauce and garlic slices over the top.
 8. Bake for 10–12 minutes until the fish is cooked through, lightly browned on top and the beans have taken on the smoky flavours. Scatter with fresh parsley and serve hot with whole-grain bread.
 9. Cod overcooks easily: take it out as soon as the flesh turns snow-white and separates into flakes, so it stays moist.

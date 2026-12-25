@@ -132,13 +132,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 10 ml lime juice, to serve
     quantity: 10
     unit: ml
@@ -210,17 +203,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: pinch of sea salt (optional)
-    group: Sauce
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    note: optional
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 411
@@ -231,7 +213,7 @@ nutrition:
     carbs_g: 79.9
     fiber_g: 12.8
     sugar_g: 10
-    sodium_mg: 348
+    sodium_mg: 81
     availableCarb_g: 66.7
   glycemic:
     gi: 62
@@ -248,20 +230,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 68.5
+    nrf: 71.3
     nr: 75.6
-    lim: 7.1
+    lim: 4.3
     penalties:
       satFat: 1.8
       freeSugar: 1.6
-      sodium: 3.7
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -349,5 +331,5 @@ updatedAt: "2026-12-22"
 1. Heat the oven to 200°C (400°F). Lay the tortillas straight on the oven rack and bake for 2–4 minutes until crisp and browned, watching closely as they burn quickly. Let them cool.
 2. Cook the onion in a medium nonstick skillet over medium-high heat for 3–5 minutes until soft and browned, adding a splash of water if it sticks. Stir in the garlic, potatoes and all the spices and toast for 2–3 minutes.
 3. Add the water, stir once and cover straight away. Cook for 10–15 minutes until the potatoes are soft and the water has gone, adding a little more if needed.
-4. For the sauce, blend the avocado, cilantro, lime juice, garlic, water, honey and salt until smooth.
+4. For the sauce, blend the avocado, cilantro, lime juice, garlic, water and honey until smooth.
 5. Spoon the potatoes onto the tostadas and top with the cabbage, red pepper, sauce and cilantro. Serve straight away with a squeeze of lime.

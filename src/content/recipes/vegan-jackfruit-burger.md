@@ -153,14 +153,6 @@ ingredients:
     fdcId: 82007262
     matchConfidence: medium
     cooking: baked
-  - raw: salt, to taste
-    group: Jackfruit
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 380
@@ -171,7 +163,7 @@ nutrition:
     carbs_g: 56.7
     fiber_g: 12.2
     sugar_g: 9.6
-    sodium_mg: 764
+    sodium_mg: 668
     availableCarb_g: 44.5
   glycemic:
     gi: 57
@@ -183,7 +175,7 @@ nutrition:
     measuredGiPct: 1
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -193,15 +185,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 6
-    band: moderate
-    nrf: 46
+    score: 7
+    band: high
+    nrf: 47
     nr: 59.7
-    lim: 13.8
+    lim: 12.7
     penalties:
       satFat: 2.9
       freeSugar: 2.1
-      sodium: 8.7
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "whole-wheat burger buns"
@@ -278,6 +270,6 @@ createdAt: "2026-11-29"
 
 1. Pat the jackfruit dry, cut away any hard core and pull the pieces apart into shreds with two forks.
 2. Heat the oil in a large frying pan over medium heat and cook the onion and green pepper for 5 minutes, until softened.
-3. Add the jackfruit, cayenne, smoked paprika and cinnamon and fry for 10 minutes, stirring, until the jackfruit starts to colour. Stir in the Worcestershire sauce and a pinch of salt and cook for 2–3 minutes more.
+3. Add the jackfruit, cayenne, smoked paprika and cinnamon and fry for 10 minutes, stirring, until the jackfruit starts to colour. Stir in the Worcestershire sauce and cook for 2–3 minutes more.
 4. Meanwhile roughly mash the avocado with the lime juice and fold in the sweetcorn, chopped coriander and parsley.
 5. Toast the buns, then fill each with the jackfruit and a spoonful of the avocado topping.

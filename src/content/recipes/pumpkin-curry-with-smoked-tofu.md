@@ -119,15 +119,6 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 551
@@ -138,7 +129,7 @@ nutrition:
     carbs_g: 81.5
     fiber_g: 8.5
     sugar_g: 9.4
-    sodium_mg: 781
+    sodium_mg: 304
     availableCarb_g: 73
   glycemic:
     gi: 61
@@ -149,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
+    score: 5
+    band: moderate
+    nrf: 35.1
     nr: 42.4
-    lim: 11.1
+    lim: 7.3
     penalties:
       satFat: 4.8
       freeSugar: 0.1
-      sodium: 6.2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -250,7 +241,7 @@ createdAt: "2026-11-14"
 
 1. **Preparation and roasting:** Preheat the oven to 200 °C. Wash the pumpkin, halve it and scrape out the seeds. Cut it into slices about 1.5 cm thick, place on a baking tray, drizzle with a little olive oil and roast for 15 minutes.
 2. **Making the curry:** Cut the onion into strips and slice the garlic. Heat 1 teaspoon of olive oil in a frying pan and fry the onion and garlic. Add the cubed smoked tofu and fry for a few minutes.
-3. Stir in the tomato paste and curry paste. Fry for a minute, then pour in 200 ml of water and the coconut milk. Finally add the roasted pumpkin pieces. Season with soy sauce and salt and simmer together. Serve sprinkled with fresh Thai basil and chilli to taste.
+3. Stir in the tomato paste and curry paste. Fry for a minute, then pour in 200 ml of water and the coconut milk. Finally add the roasted pumpkin pieces. Season with soy sauce and simmer together. Serve sprinkled with fresh Thai basil and chilli to taste.
 4. **Serving:** Serve the finished curry hot with steamed rice.
 5. For a creamier texture, purée some of the roasted pumpkin into the sauce.
 6. You can use fresh coriander instead of Thai basil for garnish.

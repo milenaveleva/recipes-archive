@@ -71,15 +71,6 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 352
@@ -90,7 +81,7 @@ nutrition:
     carbs_g: 48.8
     fiber_g: 5.1
     sugar_g: 22.1
-    sodium_mg: 316
+    sodium_mg: 163
     availableCarb_g: 43.7
   glycemic:
     gi: 51
@@ -101,8 +92,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 47
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -111,15 +102,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.1
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 42.6
-    lim: 11.5
+    lim: 9.6
     penalties:
       satFat: 3
       freeSugar: 4.7
-      sodium: 3.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "oat flour"
@@ -193,7 +184,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, mix the egg, the egg white, the skyr and the honey (plus a few drops of vanilla, if using).
-2. Add the oat flour and a pinch of salt, and stir until smooth.
+2. Add the oat flour, and stir until smooth.
 3. Fold in the blueberries.
 4. Heat a non-stick pancake pan (use a very little oil if needed).
 5. Spoon the batter into the pan and cook the pancakes for 2–3 minutes per side until golden brown.

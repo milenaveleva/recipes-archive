@@ -145,16 +145,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp salt
-    group: Dressing
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp honey
     group: Dressing
     quantity: 0.5
@@ -183,7 +173,7 @@ nutrition:
     carbs_g: 77.1
     fiber_g: 12.5
     sugar_g: 7.2
-    sodium_mg: 943
+    sodium_mg: 657
     availableCarb_g: 64.4
   glycemic:
     gi: 46
@@ -195,25 +185,25 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
+    nrf: 38.4
     nr: 46.9
-    lim: 11.1
+    lim: 8.5
     penalties:
       satFat: 2.2
       freeSugar: 0.5
-      sodium: 8.4
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
@@ -290,7 +280,7 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Cook the pasta as the packet directs, drain it and transfer it to a large salad bowl.
-3. Shake the lemon juice, olive oil, mustard, oregano, salt, honey and pepper together in a jar, taste and add more salt if needed.
+3. Shake the lemon juice, olive oil, mustard, oregano, honey and pepper together in a jar.
 4. Add the roasted peppers, cucumber, tomato, spinach, herbs, olives and chickpeas to the pasta and mix.
 5. Pour the dressing over and toss until everything is coated.
 6. It keeps in the fridge for 2–3 days and is good topped with crumbled marinated tofu feta.

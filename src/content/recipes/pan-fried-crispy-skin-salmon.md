@@ -59,13 +59,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: salt to taste
-    group: Pantry staples
-    item: salt to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 547
@@ -76,7 +69,7 @@ nutrition:
     carbs_g: 1.7
     fiber_g: 0.5
     sugar_g: 0.1
-    sodium_mg: 280
+    sodium_mg: 90
     availableCarb_g: 1.2
   glycemic:
     gi: 46
@@ -87,26 +80,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 11
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 3
     band: low
-    nrf: 20.9
+    nrf: 22.4
     nr: 30.5
-    lim: 9.7
+    lim: 8.2
     penalties:
       satFat: 7.4
       freeSugar: 0
-      sodium: 2.2
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "skin-on salmon fillets"
@@ -184,7 +177,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put about two thirds of the 1 tbsp olive oil in a frying pan and warm it over medium heat.
-2. Pat the salmon fillets thoroughly dry with kitchen paper, then salt the flesh side.
+2. Pat the salmon fillets thoroughly dry with kitchen paper.
 3. Cut two pieces of baking paper, one per fillet. Spread the rest of the 1 tbsp oil over them. Place the fillets on the paper skin side down, then put them into the hot pan together with the paper. Cook for about 3 minutes. For the first 10 seconds, press the fillets against the pan with your fingers so the skin cooks evenly.
 4. When the skin is golden, turn the salmon skin side up. Add the 3 tbsp olive oil, the herbs and the crushed garlic cloves to the pan. When the oil sizzles around the herbs, baste the fillets with it for another 2–3 minutes.
 5. Carefully lift out the salmon and let it rest on a rack for 5 minutes before serving.

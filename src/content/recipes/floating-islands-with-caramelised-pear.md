@@ -53,16 +53,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: For the floating islands and custard
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 3 pears
     group: For the caramelised pear
     quantity: 3
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 66
     fiber_g: 4.6
     sugar_g: 46.8
-    sodium_mg: 201
+    sodium_mg: 163
     availableCarb_g: 58.6
   glycemic:
     gi: 58
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.2
+    nrf: 5.6
     nr: 22.8
-    lim: 17.6
+    lim: 17.2
     penalties:
       satFat: 3.4
       freeSugar: 12
-      sodium: 2.2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "oat milk"
@@ -222,7 +212,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Separate the eggs. Add a pinch of salt to the whites and start whisking. Once foamy, add 30 g of the honey and whisk to stiff peaks.
+1. Separate the eggs. Start whisking the whites. Once foamy, add 30 g of the honey and whisk to stiff peaks.
 2. In a wide pan, heat the milk with the vanilla until it just simmers (do not let it boil). Using a tablespoon, drop large dumplings of the meringue onto the hot milk and poach them for 1–1½ minutes on each side. Lift them out carefully with a slotted spoon into a bowl.
 3. Beat the egg yolks with the remaining 70 g of honey until pale. Whisk in a ladleful of the warm milk to temper them, then pour the mixture back into the pan of milk, stirring constantly.
 4. Thicken the custard over low heat, stirring all the time (do not let it boil, or the egg may curdle). When it is creamy, take it off the heat, let it cool to room temperature, then chill it in the fridge.

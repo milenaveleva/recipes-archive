@@ -96,16 +96,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 586
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 6
     fiber_g: 2.5
     sugar_g: 0.9
-    sodium_mg: 533
+    sodium_mg: 57
     availableCarb_g: 3.5
   glycemic:
     gi: 32
@@ -127,26 +117,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 24
+    grade: D
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 6.5
+    nrf: 10
     nr: 17.8
-    lim: 11.3
+    lim: 7.8
     penalties:
       satFat: 7.4
       freeSugar: 0
-      sodium: 4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -219,4 +209,4 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 160 °C. Spread the walnuts in a single layer on a baking tray and toast them in the preheated oven for 15 minutes. Transfer to a bowl, leave to cool, then chop roughly.
 2. Roughly chop the garlic. Warm the extra virgin olive oil in a frying pan over a medium heat and cook the garlic for about 1 minute until fragrant. Remove from the heat and leave to cool. Do not let the garlic brown too much, or the pesto will turn bitter.
-3. Put all the ingredients (toasted walnuts, the garlic oil, grated Grana Padano, olive oil, white wine vinegar, chopped parsley, pepper and salt) into a blender. Add 4 tablespoons of water and blend to the texture you like. Taste and add a little more salt if needed.
+3. Put all the ingredients into a blender. Add 4 tablespoons of water and blend to the texture you like.

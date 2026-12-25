@@ -76,16 +76,6 @@ ingredients:
     fdcId: 9000166
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 329
@@ -96,7 +86,7 @@ nutrition:
     carbs_g: 38.9
     fiber_g: 5
     sugar_g: 22.7
-    sodium_mg: 139
+    sodium_mg: 63
     availableCarb_g: 33.9
   glycemic:
     gi: 58
@@ -119,13 +109,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.1
-    nr: 29.7
-    lim: 26.6
+    nrf: 4.1
+    nr: 29.6
+    lim: 25.6
     penalties:
       satFat: 14.4
       freeSugar: 10.4
-      sodium: 1.8
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -189,6 +179,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Pour the oat milk into a small pan. Add the halved vanilla pod and the cinnamon stick. Bring to the boil, then take off the heat and leave the spices to infuse in the milk for about 25 minutes.
-2. After resting, remove the cinnamon and the vanilla pod. Reheat the milk, then add the finely broken dark chocolate, the cocoa powder, the honey and a pinch of salt. Whisk until smooth and the chocolate has completely melted.
+2. After resting, remove the cinnamon and the vanilla pod. Reheat the milk, then add the finely broken dark chocolate, the cocoa powder and the honey. Whisk until smooth and the chocolate has completely melted.
 3. For an even creamier, frothier drink, blend it with a stick blender. Finally add a pinch of ground chilli to taste for a little heat, and serve hot.
 4. Top with vegan whipped cream or a little grated dark chocolate.

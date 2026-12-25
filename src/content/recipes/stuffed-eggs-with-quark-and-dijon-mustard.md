@@ -54,16 +54,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 4 slices whole-wheat bread
     group: To serve
     quantity: 4
@@ -92,7 +82,7 @@ nutrition:
     carbs_g: 29.2
     fiber_g: 4.1
     sugar_g: 5.2
-    sodium_mg: 761
+    sodium_mg: 685
     availableCarb_g: 25.1
   glycemic:
     gi: 48
@@ -116,13 +106,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.7
+    nrf: 29.4
     nr: 46.5
-    lim: 17.8
+    lim: 17.1
     penalties:
       satFat: 9.9
       freeSugar: 0.9
-      sodium: 7
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "eggs"
@@ -199,5 +189,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the eggs in a saucepan, pour hot water over them and boil over medium heat for 10 minutes, until hard. Cool them in cold water, peel them and halve them lengthways.
-2. Carefully lift out the yolks and mix them in a bowl with the quark and Dijon mustard, then season with salt and pepper. Spoon the cream into a piping bag and pipe it back into the cooked egg whites. Garnish with fresh parsley and serve with whole-wheat bread.
+2. Carefully lift out the yolks and mix them in a bowl with the quark and Dijon mustard, then season with pepper. Spoon the cream into a piping bag and pipe it back into the cooked egg whites. Garnish with fresh parsley and serve with whole-wheat bread.
 3. For an even creamier texture, press the quark through a sieve before using it.

@@ -32,15 +32,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp salt
-    quantity: 1
-    unit: tbsp
-    item: salt
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 2 tsp dried oregano
     quantity: 2
     unit: tsp
@@ -87,7 +78,7 @@ nutrition:
     carbs_g: 3.1
     fiber_g: 1.8
     sugar_g: 0.4
-    sodium_mg: 1149
+    sodium_mg: 5
     availableCarb_g: 1.3
   glycemic:
     gi: 56
@@ -98,26 +89,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 19
+    grade: A
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 1
-    band: poor
-    nrf: -38.7
-    nr: 244.9
-    lim: 283.6
+    score: 10
+    band: excellent
+    nrf: 239
+    nr: 243.2
+    lim: 4.2
     penalties:
       satFat: 3.1
       freeSugar: 0
-      sodium: 280.6
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "sweet paprika"
@@ -175,6 +166,5 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put all the spices and the salt in a clean jar that holds about 250 ml and stir until evenly mixed.
+1. Put all the spices in a clean jar that holds about 250 ml and stir until evenly mixed.
 2. Close the lid tightly and keep the jar at room temperature; it stays good for about 6 months.
-3. Leave the salt out if you prefer to season each dish separately.

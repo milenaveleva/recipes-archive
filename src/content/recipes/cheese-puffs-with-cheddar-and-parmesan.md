@@ -69,15 +69,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 200 ml water
     quantity: 200
     unit: ml
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 12.6
     fiber_g: 1.5
     sugar_g: 0.2
-    sodium_mg: 159
+    sodium_mg: 140
     availableCarb_g: 11.1
   glycemic:
     gi: 54
@@ -122,13 +113,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.9
-    nr: 33.7
-    lim: 14.8
+    nrf: 19.4
+    nr: 33.6
+    lim: 14.2
     penalties:
       satFat: 10.5
       freeSugar: 0
-      sodium: 4.3
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -193,7 +184,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. First grate the cheddar and Parmesan finely. Peel the garlic and grate it finely or crush it in a garlic press.
-2. Pour the water into a small pan and add the olive oil. Bring to the boil over a medium heat. As soon as it boils, lower the heat and, stirring constantly, sprinkle in the spelt flour. Cook the mixture, stirring all the time, until it forms a thick dough that comes away from the sides of the pan (about 10–13 minutes). Take off the heat and stir in the grated cheeses, garlic, salt and pepper. Transfer the dough to a bowl and let it cool for at least 30 minutes.
+2. Pour the water into a small pan and add the olive oil. Bring to the boil over a medium heat. As soon as it boils, lower the heat and, stirring constantly, sprinkle in the spelt flour. Cook the mixture, stirring all the time, until it forms a thick dough that comes away from the sides of the pan (about 10–13 minutes). Take off the heat and stir in the grated cheeses, garlic and pepper. Transfer the dough to a bowl and let it cool for at least 30 minutes.
 3. Once the dough has cooled, preheat the oven to 180–185 °C. Line a baking tray with baking paper.
 4. Work the egg into the cooled dough. Shape it into balls of about 27–30 g and place them on the tray. Bake in the preheated oven for 23–25 minutes, until golden.
 5. Leave the puffs to cool on the tray for at least 60 minutes. Serve cold or lukewarm.

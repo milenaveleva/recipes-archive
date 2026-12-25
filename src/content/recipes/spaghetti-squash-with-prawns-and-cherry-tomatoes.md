@@ -104,16 +104,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 229
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 21.6
     fiber_g: 4.3
     sugar_g: 9.9
-    sodium_mg: 224
+    sodium_mg: 147
     availableCarb_g: 17.3
   glycemic:
     gi: 18
@@ -148,13 +138,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.9
+    nrf: 53.4
     nr: 62.5
-    lim: 10.6
+    lim: 9.2
     penalties:
       satFat: 4.1
       freeSugar: 2.2
-      sodium: 4.3
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "spaghetti squash"
@@ -229,5 +219,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Halve the spaghetti squash, scrape out the seeds, then fill the halves with the fresh herbs and olive oil. Cover with foil and roast in a 160 °C fan oven for about 45 minutes. Scrape out the roasted flesh with a fork to get spaghetti-like strands, and discard the herb sprigs.
-2. Halve the washed cherry tomatoes and crush the garlic. Heat the olive oil in a deep frying pan, add the garlic and the peeled prawns and fry briefly, then add the tomatoes, salt and pepper. Fry for 2 more minutes, then toss in the squash strands and season to taste.
+2. Halve the washed cherry tomatoes and crush the garlic. Heat the olive oil in a deep frying pan, add the garlic and the peeled prawns and fry briefly, then add the tomatoes and pepper. Fry for 2 more minutes, then toss in the squash strands and season to taste.
 3. Serve garnished with fresh basil leaves and a lemon wedge.

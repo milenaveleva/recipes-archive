@@ -96,13 +96,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -120,7 +113,7 @@ nutrition:
     carbs_g: 21.2
     fiber_g: 2.9
     sugar_g: 2.2
-    sodium_mg: 520
+    sodium_mg: 329
     availableCarb_g: 18.4
   glycemic:
     gi: 63
@@ -132,25 +125,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.2
+    nrf: 41.8
     nr: 54.6
-    lim: 16.4
+    lim: 12.8
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 9.8
+      sodium: 6.2
     coverage: 0.98
     energySources:
       - name: "potatoes"
@@ -225,7 +218,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 180 °C and oil a small ovenproof dish.
 2. Cut the peeled potatoes into half-moons about 3 mm thick.
-3. In a large bowl, stir together the salmon, creamed corn, yogurt, almond milk, mustard, oregano, salt and pepper.
+3. In a large bowl, stir together the salmon, creamed corn, yogurt, almond milk, mustard, oregano and pepper.
 4. Add the potato slices and turn them until they are well coated.
 5. Spread the mixture evenly in the dish and scatter the mozzarella over the top.
 6. Bake for about 13 minutes, or until a skewer slides easily into the potatoes and the cheese is melted and golden; thicker slices will need longer.

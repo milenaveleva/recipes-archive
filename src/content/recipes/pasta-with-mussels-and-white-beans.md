@@ -92,15 +92,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 492
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 77.8
     fiber_g: 12
     sugar_g: 4.2
-    sodium_mg: 698
+    sodium_mg: 116
     availableCarb_g: 65.8
   glycemic:
     gi: 45
@@ -123,25 +114,25 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.6
+    nrf: 39.7
     nr: 42.8
-    lim: 8.2
+    lim: 3
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 6.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (preferably cavatelli or fusilli)"
@@ -226,7 +217,7 @@ createdAt: "2026-11-22"
 
 1. Soak the beans in water at least half a day before cooking so that they swell. Then cook them in fresh water together with the bay leaf until soft, about 45 minutes. When done, drain.
 2. Heat olive oil in a frying pan and sauté the crushed garlic and half of the finely chopped parsley in it. Add the cooked beans and fry briefly together.
-3. Cook the pasta in lightly salted water until al dente. It is worth taking it out a little early, because it will finish cooking in the pan with the sauce.
+3. Cook the pasta in water until al dente. It is worth taking it out a little early, because it will finish cooking in the pan with the sauce.
 4. Clean the mussels, open them and put the meat together with its juices in a bowl. Pour olive oil into another hot pan, add one crushed garlic clove and the remaining parsley, then pour in the mussel meat with its juices.
 5. Fry briefly, then add the quartered cherry tomatoes and the drained beans. Cook everything together for 2–3 minutes. Finally toss in the cooked pasta, season with pepper and drizzle with a little fresh olive oil. Serve in deep plates.
 6. Use a good-quality extra virgin olive oil for serving, to bring out the flavour of the seafood even more.

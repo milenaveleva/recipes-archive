@@ -76,13 +76,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -100,7 +93,7 @@ nutrition:
     carbs_g: 70.1
     fiber_g: 7.4
     sugar_g: 7
-    sodium_mg: 706
+    sodium_mg: 515
     availableCarb_g: 62.7
   glycemic:
     gi: 50
@@ -117,20 +110,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.3
+    nrf: 39.8
     nr: 48
-    lim: 9.7
+    lim: 8.3
     penalties:
       satFat: 4.2
       freeSugar: 0.1
-      sodium: 5.4
+      sodium: 4
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -215,4 +208,4 @@ createdAt: "2026-12-22"
 1. Heat the oven to 200 °C and line a tray with baking paper. Toss the sweet potato with the paprika and olive oil and roast for about 25 minutes, until golden.
 2. Meanwhile, bring the quinoa and stock to the boil in a small saucepan, then lower the heat and simmer for about 15 minutes, until the grains are tender and the liquid is absorbed.
 3. Heat the remaining oil in a large frying pan over a medium heat, crack in the eggs and fry for about 3 minutes, until the whites are fully set.
-4. Stir the quinoa and sweet potato together in two bowls, slide two eggs on top of each and season with salt and pepper.
+4. Stir the quinoa and sweet potato together in two bowls, slide two eggs on top of each and season with pepper.

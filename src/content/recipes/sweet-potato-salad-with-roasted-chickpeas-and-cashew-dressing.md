@@ -151,16 +151,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 379
@@ -171,7 +161,7 @@ nutrition:
     carbs_g: 43.2
     fiber_g: 6.8
     sugar_g: 8.7
-    sodium_mg: 203
+    sodium_mg: 165
     availableCarb_g: 36.4
   glycemic:
     gi: 39
@@ -182,8 +172,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -195,13 +185,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.7
+    nrf: 52.1
     nr: 58.2
-    lim: 6.5
+    lim: 6.1
     penalties:
       satFat: 4.1
       freeSugar: 0.1
-      sodium: 2.3
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "cashews"
@@ -283,6 +273,6 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 195–200°C. Line a baking tray (about 27 × 35 cm) with baking paper.
-3. Peel the sweet potato, cut it into large cubes and spread them out on the tray. Drain the chickpeas and add them to the sweet potato. Sprinkle with the paprika, caraway, oregano, salt and pepper, then drizzle with 2 tablespoons of olive oil. Toss well, then roast in the oven for 25–30 minutes, until the sweet potato is tender.
-4. While the vegetables roast, make the dressing: put the cashews, nutritional yeast, lemon zest and juice, Dijon mustard, almond milk, salt and pepper into a tall container and blend with a stick blender until completely smooth.
+3. Peel the sweet potato, cut it into large cubes and spread them out on the tray. Drain the chickpeas and add them to the sweet potato. Sprinkle with the paprika, caraway, oregano and pepper, then drizzle with 2 tablespoons of olive oil. Toss well, then roast in the oven for 25–30 minutes, until the sweet potato is tender.
+4. While the vegetables roast, make the dressing: put the cashews, nutritional yeast, lemon zest and juice, Dijon mustard, almond milk and pepper into a tall container and blend with a stick blender until completely smooth.
 5. Rinse the baby spinach under cold water, then put it in a large bowl. Add the roast sweet potato and chickpeas. Drizzle with the cashew dressing, toss and divide among 4 plates. Serve fresh.

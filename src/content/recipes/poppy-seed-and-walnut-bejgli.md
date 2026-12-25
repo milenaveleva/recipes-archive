@@ -81,16 +81,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 500 g ground walnuts
     group: Walnut filling
     quantity: 500
@@ -261,7 +251,7 @@ nutrition:
     carbs_g: 35.4
     fiber_g: 5.2
     sugar_g: 15.3
-    sodium_mg: 24
+    sodium_mg: 17
     availableCarb_g: 30.2
   glycemic:
     gi: 64
@@ -284,13 +274,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.1
+    nrf: 17.2
     nr: 28.8
-    lim: 11.7
+    lim: 11.6
     penalties:
       satFat: 3.6
       freeSugar: 7.8
-      sodium: 0.3
+      sodium: 0.2
     coverage: 0.96
     energySources:
       - name: "whole-wheat flour"
@@ -363,7 +353,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rub the flour with the olive oil and salt in a bowl. Mix the other dough ingredients into the cold oat milk, add to the crumbs and knead into a dough. Work quickly so the dough stays cool.
+1. Rub the flour with the olive oil in a bowl. Mix the other dough ingredients into the cold oat milk, add to the crumbs and knead into a dough. Work quickly so the dough stays cool.
 2. Divide the dough into eight equal pieces and shape each into a ball on the board.
 3. Cover with a damp cloth and chill for about 2 hours while you make the fillings.
 4. Mix the ground walnuts with the washed, drained raisins.

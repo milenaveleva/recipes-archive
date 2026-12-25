@@ -91,15 +91,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 232
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 9.8
     fiber_g: 1.2
     sugar_g: 2.8
-    sodium_mg: 311
+    sodium_mg: 272
     availableCarb_g: 8.4
   glycemic:
     gi: 45
@@ -134,13 +125,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
+    nrf: 35.7
     nr: 50.5
-    lim: 15.5
+    lim: 14.8
     penalties:
       satFat: 9.7
       freeSugar: 0
-      sodium: 5.8
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -216,7 +207,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200–205 °C. Get ready an ovenproof frying pan at least 27 cm across.
 2. Peel the onion and cut it into thin strips. Deseed the pepper and slice it thinly too. Peel the potato and grate it coarsely. Crumble the white cheese finely.
-3. Heat the olive oil in the pan over a medium heat. Add the pepper, onion and grated potato and fry together for 4–5 minutes. Season with salt and pepper, then stir in the baby spinach and cook for another 2 minutes.
+3. Heat the olive oil in the pan over a medium heat. Add the pepper, onion and grated potato and fry together for 4–5 minutes. Season with pepper, then stir in the baby spinach and cook for another 2 minutes.
 4. In a small bowl, beat the eggs with the oat milk and the crumbled cheese. Pour the egg mixture into the pan over the vegetables, stir, then put the pan in the preheated oven. Bake for 8–9 minutes at 200–205 °C.
 5. Take the pan out of the oven, divide into portions and serve warm.
 6. Sprinkle with fresh chives or parsley when serving for a brighter flavour.

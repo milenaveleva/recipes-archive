@@ -71,16 +71,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 86.4
     fiber_g: 9.8
     sugar_g: 8.8
-    sodium_mg: 225
+    sodium_mg: 187
     availableCarb_g: 76.6
   glycemic:
     gi: 48
@@ -124,13 +114,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.2
+    nrf: 38.5
     nr: 44.5
-    lim: 6.3
+    lim: 6
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
@@ -209,7 +199,7 @@ createdAt: "2026-11-22"
 ## Method
 
 1. First make the sweet potato purée. Peel the sweet potatoes, clean them and cut them into cubes. In a pot, bring 1.5 litres of water to the boil, add the diced sweet potato and cook until soft, about 15-20 minutes. Then drain and blend smooth with a stick blender. This quantity gives about 600 g of purée.
-2. Cook the pasta in lightly salted boiling water according to the packet instructions, then drain. The cooking time is usually 5-10 minutes, depending on the type of pasta.
-3. Put the sweet potato purée into a saucepan, add the rice-based cooking cream, stir together and cook over low heat for 5 minutes. Then add the grated cheddar and stir until the cheese has melted completely. Take it off the heat, season with salt and pepper, then fold in the cooked pasta.
+2. Cook the pasta in boiling water according to the packet instructions, then drain. The cooking time is usually 5-10 minutes, depending on the type of pasta.
+3. Put the sweet potato purée into a saucepan, add the rice-based cooking cream, stir together and cook over low heat for 5 minutes. Then add the grated cheddar and stir until the cheese has melted completely. Take it off the heat, season with pepper, then fold in the cooked pasta.
 4. Serve the mac 'n' cheese immediately, or, as in the traditional recipe, put it into an ovenproof dish and bake at 180 °C for 8-10 minutes until done.
 5. The traditional recipe uses elbow macaroni, but feel free to experiment with other whole-wheat or gluten-free versions.

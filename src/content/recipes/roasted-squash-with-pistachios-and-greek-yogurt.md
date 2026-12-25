@@ -122,16 +122,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 535
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 47.2
     fiber_g: 8.3
     sugar_g: 15.6
-    sodium_mg: 70
+    sodium_mg: 31
     availableCarb_g: 39
   glycemic:
     gi: 47
@@ -166,13 +156,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.3
+    nrf: 69.6
     nr: 76.7
-    lim: 7.4
+    lim: 7.1
     penalties:
       satFat: 5.1
       freeSugar: 1.7
-      sodium: 0.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "shelled plain pistachios"
@@ -203,7 +193,7 @@ nutrition:
     calcium: 16
     iron: 16
     selenium: 16
-    zinc: 13
+    zinc: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -252,8 +242,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Slice the onion into fine half-moons and dust it lightly with the flour. Heat the sunflower oil in a small pan to about 160 °C and fry the onion slowly until golden. Lift it out onto kitchen paper to absorb the excess fat.
-2. Preheat the oven to 200 °C. Cut the squash into slices about 1 cm thick and 8 cm long. Put them in a bowl, season with salt and pepper, add half of the olive oil (about 3 tablespoons) and toss well. Spread in a single layer on a baking tray lined with baking paper and roast for 10 minutes. Take out and leave to cool.
+2. Preheat the oven to 200 °C. Cut the squash into slices about 1 cm thick and 8 cm long. Put them in a bowl, season with pepper, add half of the olive oil (about 3 tablespoons) and toss well. Spread in a single layer on a baking tray lined with baking paper and roast for 10 minutes. Take out and leave to cool.
 3. Lower the oven to 160 °C. Spread the pistachios on a tray and toast them for 10 minutes. Leave to cool, then chop roughly. Set aside.
-4. Finely chop the chilli. In a small bowl, whisk the lime juice with the honey and the remaining olive oil. Add the chopped chilli and the coriander, season with salt and pepper and leave for 20 minutes for the flavours to blend.
+4. Finely chop the chilli. In a small bowl, whisk the lime juice with the honey and the remaining olive oil. Add the chopped chilli and the coriander, season with pepper and leave for 20 minutes for the flavours to blend.
 5. Toss half of the pistachios with the roasted squash. To serve, drizzle with the dressing and the Greek yogurt, then sprinkle with the remaining pistachios and the crispy fried onion.
 6. Do not roast the squash too soft: it should keep a little bite so the textures stand out.

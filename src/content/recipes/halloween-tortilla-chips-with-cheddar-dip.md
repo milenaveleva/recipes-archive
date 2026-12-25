@@ -115,16 +115,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 372
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 29.4
     fiber_g: 5.3
     sugar_g: 3
-    sodium_mg: 592
+    sodium_mg: 541
     availableCarb_g: 24.1
   glycemic:
     gi: 60
@@ -147,7 +137,7 @@ nutrition:
     measuredGiPct: 20
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -159,13 +149,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.9
+    nrf: 14.5
     nr: 34.3
-    lim: 20.4
+    lim: 19.8
     penalties:
       satFat: 13
       freeSugar: 0.5
-      sodium: 6.9
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -238,6 +228,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut bats or other Halloween shapes out of the tortillas. Lay them on a baking tray lined with baking paper, brush thinly with olive oil, season with salt and sprinkle with paprika. Bake in an oven preheated to 180 °C for about 15–20 minutes, until golden and crisp.
-2. Meanwhile, heat the olive oil in a pan, stir in the flour and cook a pale roux. Pour in the oat milk and cook, stirring constantly, into a thick béchamel. Season with salt and pepper and a little ground nutmeg. Finally stir in the grated cheddar and the finely chopped jalapeño to taste.
+1. Cut bats or other Halloween shapes out of the tortillas. Lay them on a baking tray lined with baking paper, brush thinly with olive oil and sprinkle with paprika. Bake in an oven preheated to 180 °C for about 15–20 minutes, until golden and crisp.
+2. Meanwhile, heat the olive oil in a pan, stir in the flour and cook a pale roux. Pour in the oat milk and cook, stirring constantly, into a thick béchamel. Season with pepper and a little ground nutmeg. Finally stir in the grated cheddar and the finely chopped jalapeño to taste.
 3. Serve the crisp Halloween chips with the warm cheddar dip.

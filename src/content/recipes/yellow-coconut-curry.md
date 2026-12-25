@@ -97,15 +97,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 1/2 tsp salt
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9.1
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 8 g cilantro, fresh
     quantity: 8
     unit: g
@@ -152,7 +143,7 @@ nutrition:
     carbs_g: 89.8
     fiber_g: 14.6
     sugar_g: 22.3
-    sodium_mg: 657
+    sodium_mg: 79
     availableCarb_g: 75.2
   glycemic:
     gi: 60
@@ -164,25 +155,25 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
     score: 8
     band: high
-    nrf: 73.7
-    nr: 90.3
-    lim: 16.6
+    nrf: 78.9
+    nr: 90.2
+    lim: 11.4
     penalties:
       satFat: 9.8
       freeSugar: 0.8
-      sodium: 5.9
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -199,7 +190,7 @@ nutrition:
     vitB6: 52
     vitE: 50
     copper: 50
-    manganese: 48
+    manganese: 47
     potassium: 41
     magnesium: 31
     iron: 26
@@ -265,6 +256,6 @@ createdAt: "2026-11-26"
 2. Cut the potatoes and carrots into rough chunks. Halve the cooled squash, scoop out the seeds and cut it into chunks.
 3. Return the squash, potatoes and carrots to the pot with about 5 cm of water, bring to a boil, cover and steam until just cooked, stirring now and then and topping up the water if needed.
 4. In a large pot, heat the olive oil and cook the onions over high heat for about 5 minutes until soft, adding a splash of water if they stick.
-5. Stir in the garlic, ginger and curry powder for 1 minute, then add the coconut milk, honey and salt.
+5. Stir in the garlic, ginger and curry powder for 1 minute, then add the coconut milk and honey.
 6. Add the steamed vegetables, bring to a gentle simmer and cook for 10–15 minutes until tender.
 7. Serve topped with cilantro, a squeeze of lime and a pinch of red pepper flakes.

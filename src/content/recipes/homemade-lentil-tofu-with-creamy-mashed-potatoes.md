@@ -134,16 +134,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: For the mash
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: For the mash
     quantity: 1
@@ -172,7 +162,7 @@ nutrition:
     carbs_g: 85
     fiber_g: 11.9
     sugar_g: 7.7
-    sodium_mg: 467
+    sodium_mg: 428
     availableCarb_g: 73.1
   glycemic:
     gi: 58
@@ -183,8 +173,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.91
@@ -196,13 +186,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.2
+    nrf: 37.5
     nr: 43.2
-    lim: 6
+    lim: 5.8
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.3
     coverage: 0.91
     energySources:
       - name: "floury potatoes"
@@ -282,11 +272,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the red lentils in a bowl and pour over 500 ml boiling water. Leave to stand for 15-20 minutes.
-2. Then blend the lentils with the water until smooth and pour into a saucepan. Cook over medium heat, stirring constantly, for 4-5 minutes until thickened. Season with salt or your favourite spices (e.g. oregano, basil, paprika).
+2. Then blend the lentils with the water until smooth and pour into a saucepan. Cook over medium heat, stirring constantly, for 4-5 minutes until thickened. Season with your favourite spices (e.g. oregano, basil, paprika).
 3. Pour the mixture into a small rectangular dish and leave to cool on the worktop for 1 hour, then put it in the fridge for another 2 hours to set completely.
-4. While the tofu cools, make the tartare sauce: finely chop the gherkins, fresh dill and onion. Mix with the Greek yogurt, white wine vinegar and Dijon mustard. Season with salt and pepper, then chill for at least 10 minutes.
-5. Peel the potatoes, cut them into small pieces and cook in salted water until tender (about 15-18 minutes). Meanwhile, take the tofu out of the fridge and cut it into cubes of about 2 x 2 cm.
+4. While the tofu cools, make the tartare sauce: finely chop the gherkins, fresh dill and onion. Mix with the Greek yogurt, white wine vinegar and Dijon mustard. Season with pepper, then chill for at least 10 minutes.
+5. Peel the potatoes, cut them into small pieces and cook in water until tender (about 15-18 minutes). Meanwhile, take the tofu out of the fridge and cut it into cubes of about 2 x 2 cm.
 6. Heat 2 tbsp oil in a frying pan and fry the tofu cubes over medium heat for 12-15 minutes until golden and crisp on all sides.
-7. Drain the cooked potatoes, add the olive oil and start mashing with an electric whisk, gradually adding the oat milk until you reach the consistency you like. Salt to taste.
+7. Drain the cooked potatoes, add the olive oil and start mashing with an electric whisk, gradually adding the oat milk until you reach the consistency you like.
 8. Serve the fried lentil tofu with the creamy mash and the cold tartare sauce. Garnish with sliced spring onion.
 9. You can stir smoked paprika into the lentil tofu mixture for extra depth of flavour.

@@ -93,15 +93,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 219
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 20.1
     fiber_g: 3.4
     sugar_g: 9.8
-    sodium_mg: 506
+    sodium_mg: 468
     availableCarb_g: 16.8
   glycemic:
     gi: 63
@@ -124,7 +115,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 0.37
@@ -136,13 +127,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.3
+    nrf: -2.6
     nr: 34.8
-    lim: 38.1
+    lim: 37.4
     penalties:
       satFat: 28
       freeSugar: 0.1
-      sodium: 10
+      sodium: 9.3
     coverage: 0.37
     energySources:
       - name: "sweet corn kernels"
@@ -214,7 +205,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the olive oil in a frying pan over a medium-high heat. Add the sweet corn and fry for 8–10 minutes, until golden and charred in places.
-2. Meanwhile, in a bowl, mix the Greek yogurt, the sour cream, the crushed garlic, the freshly squeezed lime juice and a pinch of salt.
+2. Meanwhile, in a bowl, mix the Greek yogurt, the sour cream, the crushed garlic and the freshly squeezed lime juice.
 3. Take the toasted corn off the heat, let it cool a little, then toss it with the creamy dressing.
 4. Crumble the feta over and sprinkle with the finely chopped coriander and the chilli flakes. Serve straight away, warm or chilled.
 5. For an extra smoky flavour, toast the corn over a very high heat, or grill whole cobs and cut the kernels off.

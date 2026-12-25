@@ -143,15 +143,6 @@ ingredients:
     fdcId: 172688
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 529
@@ -162,7 +153,7 @@ nutrition:
     carbs_g: 56.9
     fiber_g: 10.8
     sugar_g: 17.2
-    sodium_mg: 1228
+    sodium_mg: 1189
     availableCarb_g: 45.9
   glycemic:
     gi: 35
@@ -186,13 +177,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.8
+    nrf: 53.1
     nr: 70.3
-    lim: 17.5
+    lim: 17.2
     penalties:
       satFat: 6
       freeSugar: 1.4
-      sodium: 10.1
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "passata"
@@ -279,6 +270,6 @@ createdAt: "2026-12-22"
 
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel the carrots and cut them into small pieces together with the celery. Heat 1.5 tbsp of the olive oil and the rapeseed oil in a large pot, add the vegetables and fry until golden, stirring now and then. Meanwhile, finely chop the onion and slice the garlic. When the vegetables have browned, add the onion and cook until translucent, then add the garlic and fry briefly.
-3. Add the tomato paste and oregano, season with salt and pepper, and fry for a minute, stirring constantly. Pour in the passata and the stock and stir well. Simmer over low heat until the vegetables are completely soft, about 20–30 minutes. Then add the drained beans and heat for a few minutes, stir in the fresh basil and blend until smooth with a stick blender. Finish with the cooking cream and season with more salt and pepper if needed.
+3. Add the tomato paste and oregano, season with pepper, and fry for a minute, stirring constantly. Pour in the passata and the stock and stir well. Simmer over low heat until the vegetables are completely soft, about 20–30 minutes. Then add the drained beans and heat for a few minutes, stir in the fresh basil and blend until smooth with a stick blender. Finish with the cooking cream and season with more pepper if needed.
 4. Lay plenty of cheddar between the slices of bread, then fry the sandwich on both sides in the remaining olive oil (0.75 tbsp) in a hot pan until golden and the cheese has melted.
 5. Serve the soup with the cheese sandwich, garnished with a little cream and fresh basil leaves.

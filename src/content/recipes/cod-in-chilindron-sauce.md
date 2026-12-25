@@ -106,16 +106,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Basics and spices
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Basics and spices
     quantity: 1
@@ -146,7 +136,7 @@ nutrition:
     carbs_g: 17
     fiber_g: 4
     sugar_g: 9.2
-    sodium_mg: 390
+    sodium_mg: 352
     availableCarb_g: 12.4
   glycemic:
     gi: 12
@@ -170,13 +160,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 99
+    nrf: 99.6
     nr: 108.3
-    lim: 9.3
+    lim: 8.7
     penalties:
       satFat: 3
       freeSugar: 0.1
-      sodium: 6.1
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "cod fillets"
@@ -254,10 +244,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Prepare the vegetables: finely chop the onion, crush the garlic, and core the pointed and green peppers and cut them into thin strips.
-2. Rinse the cod fillets under cold water and pat them thoroughly dry with kitchen paper. Cut them into large, even portions and season lightly with salt and pepper.
+2. Rinse the cod fillets under cold water and pat them thoroughly dry with kitchen paper. Cut them into large, even portions and season lightly with pepper.
 3. Heat 2 tbsp olive oil in a large, deep frying pan. Add the onion and the pepper strips and cook over medium heat for about 8–10 minutes, until the vegetables are soft and smell sweet. Add the garlic and the smoked paprika and stir for half a minute, taking care the paprika does not burn.
-4. Pour in the broth and boil for 2 minutes. Add the canned tomatoes, season with a little salt and freshly ground black pepper, then simmer the sauce over low heat for 10 minutes until it thickens.
+4. Pour in the broth and boil for 2 minutes. Add the canned tomatoes, season with a little freshly ground black pepper, then simmer the sauce over low heat for 10 minutes until it thickens.
 5. Lay the seasoned cod in the thick chilindrón sauce. Cover the pan and cook over low heat for 8–10 minutes, until the fish is cooked through, white and flaky and has taken on the flavour of the vegetables.
 6. Drizzle with the remaining olive oil, scatter with finely chopped parsley and serve with crusty bread or roasted potatoes to mop up the thick sauce.
 7. The secret of chilindrón sauce is patience: the slower the peppers and onion cook, the sweeter and silkier the base becomes.
-8. Taste the sauce before adding extra salt.

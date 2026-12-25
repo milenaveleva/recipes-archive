@@ -99,16 +99,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 261
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 20.3
     fiber_g: 1.7
     sugar_g: 4.3
-    sodium_mg: 411
+    sodium_mg: 315
     availableCarb_g: 18.6
   glycemic:
     gi: 55
@@ -130,25 +120,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 4.1
+    nrf: 5.7
     nr: 29
-    lim: 24.8
+    lim: 23.2
     penalties:
       satFat: 17.6
       freeSugar: 0.4
-      sodium: 6.8
+      sodium: 5.3
     coverage: 0.6
     energySources:
       - name: "sheet puff pastry"
@@ -215,5 +205,5 @@ createdAt: "2026-12-22"
 2. Fold cone shapes from foil and wrap the pastry strips around them so that they overlap.
 3. Place them on a tray lined with baking paper and brush thinly with the beaten egg.
 4. Bake for 8-9 minutes, then let them cool on a wire rack.
-5. In a medium bowl, mix the cream cheese, yogurt, salt, chopped sun-dried tomatoes, chopped olives and grated carrot.
+5. In a medium bowl, mix the cream cheese, yogurt, chopped sun-dried tomatoes, chopped olives and grated carrot.
 6. Fill the cooled pastry cones with the cream and decorate the tops with grated cheese and parsley.

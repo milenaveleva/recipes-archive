@@ -71,16 +71,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry basics
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry basics
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 83.3
     fiber_g: 14.5
     sugar_g: 12.6
-    sodium_mg: 555
+    sodium_mg: 479
     availableCarb_g: 68.7
   glycemic:
     gi: 42
@@ -132,8 +122,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.9
+    nrf: 44.3
     nr: 55.1
-    lim: 11.2
+    lim: 10.7
     penalties:
       satFat: 7.8
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -232,11 +222,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put a large pan of generously salted water on to boil for the pasta.
+1. Put a large pan of water on to boil for the pasta.
 2. Halve the pointed cabbage, remove the core, then cut it into thin, fine strips. Peel the garlic and slice thinly. Wash the lemon well, finely grate its zest and squeeze the juice.
 3. When the water boils, add the penne and cook 1–2 minutes less than the packet time so it stays pleasantly al dente.
 4. Meanwhile heat the olive oil in a large, deep frying pan over medium heat. Add the sliced garlic and the chilli flakes and fry for 30–60 seconds until fragrant (take care it does not burn).
-5. Add the shredded cabbage, sprinkle with a pinch of salt and freshly ground black pepper. Fry over higher heat for 4–5 minutes, stirring often, until the cabbage softens and is nicely browned and caramelised in places.
+5. Add the shredded cabbage, sprinkle with a pinch of freshly ground black pepper. Fry over higher heat for 4–5 minutes, stirring often, until the cabbage softens and is nicely browned and caramelised in places.
 6. Before draining the pasta, scoop out 150–200 ml of the starchy cooking water. Drain the penne and tip it straight into the pan with the fried cabbage.
 7. Take the pan off the heat, spoon in the 150 g ricotta, and add the grated lemon zest, 1–2 tablespoons fresh lemon juice, half of the grated Parmesan and about 100 ml pasta water. Toss well until the ricotta emulsifies with the water and Parmesan into a silky, creamy sauce that coats the pasta.
 8. If needed, add a few more spoonfuls of cooking water to get a perfectly silky texture. Serve warm in deep plates, sprinkled with the remaining Parmesan, extra lemon zest and freshly ground black pepper to taste.

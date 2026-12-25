@@ -71,16 +71,6 @@ ingredients:
     fdcId: 168580
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 94.5
     fiber_g: 14.5
     sugar_g: 11.7
-    sodium_mg: 218
+    sodium_mg: 167
     availableCarb_g: 79.2
   glycemic:
     gi: 64
@@ -192,13 +182,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.4
+    nrf: 54.8
     nr: 59.3
-    lim: 4.9
+    lim: 4.5
     penalties:
       satFat: 3.3
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -282,7 +272,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the potatoes and cut them into small cubes. Clean the oyster mushrooms and pull them apart into larger pieces.
-2. Preheat the oven to 180-185 °C and line a baking tray with baking paper. Set out two bowls for breading: in one, mix the Greek yogurt, paprika, oregano, egg yolk, salt and pepper thoroughly. Put the corn breadcrumbs in the other. Dip the mushroom pieces first in the spiced yogurt, then in the crumbs, and place them on the tray. Bake for 25-30 minutes until golden and crisp.
-3. Meanwhile, cook the potatoes: put them in a pot with cold water, salt, bring to the boil, then cook for 13-15 minutes until tender. Drain, add the warm oat milk and the olive oil, then make a silky mash with a stick blender or potato masher.
+2. Preheat the oven to 180-185 °C and line a baking tray with baking paper. Set out two bowls for breading: in one, mix the Greek yogurt, paprika, oregano, egg yolk and pepper thoroughly. Put the corn breadcrumbs in the other. Dip the mushroom pieces first in the spiced yogurt, then in the crumbs, and place them on the tray. Bake for 25-30 minutes until golden and crisp.
+3. Meanwhile, cook the potatoes: put them in a pot with cold water, bring to the boil, then cook for 13-15 minutes until tender. Drain, add the warm oat milk and the olive oil, then make a silky mash with a stick blender or potato masher.
 4. For the salad, mix the rocket, the halved cherry tomatoes and the mixed leaves, then drizzle with a little olive oil. Serve the crisp mushrooms with the mash and the fresh salad.
 5. Do not soak the mushrooms in water when cleaning them, as they soak it up; just wipe them with damp kitchen paper.

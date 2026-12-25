@@ -120,16 +120,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 2 tsp fine salt
-    group: Pantry and spices
-    quantity: 2
-    unit: tsp
-    item: fine salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 66.6
     fiber_g: 11.3
     sugar_g: 16.4
-    sodium_mg: 1790
+    sodium_mg: 646
     availableCarb_g: 55.2
   glycemic:
     gi: 51
@@ -180,26 +170,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 18
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 2
-    band: poor
-    nrf: 18.5
+    score: 3
+    band: low
+    nrf: 26.1
     nr: 39.9
-    lim: 21.5
+    lim: 13.7
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 12.1
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "polenta"
@@ -285,9 +275,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C and line a baking tray with baking paper. Wash the eggplants, trim the ends and slice them lengthways or into rounds about 1 cm thick. Lay the slices on the tray, brush thinly with 2 tablespoons of the olive oil, season with salt and freshly ground black pepper and roast for about 18–20 minutes until golden and soft.
-2. Meanwhile make the spiced tomato sauce: heat 1 tablespoon of the olive oil in a frying pan, add the finely chopped onion and cook for about 4–5 minutes until translucent. Stir in the crushed garlic and the dried oregano, fry for 1 minute, then pour in the chopped tomatoes. Season with salt and pepper and simmer over medium heat for 10 minutes until slightly thickened.
-3. In a medium saucepan, bring the oat milk, 250 ml of water and 1 teaspoon of salt to the boil. When it boils, slowly sprinkle in the polenta while whisking quickly and constantly so no lumps form. Turn the heat down low and cook, stirring constantly, for 4–5 minutes until thick and creamy. Turn off the heat and stir in the 1 1/2 tablespoons of olive oil and half of the finely grated Parmesan (25 g).
+1. Preheat the oven to 200 °C and line a baking tray with baking paper. Wash the eggplants, trim the ends and slice them lengthways or into rounds about 1 cm thick. Lay the slices on the tray, brush thinly with 2 tablespoons of the olive oil, season with freshly ground black pepper and roast for about 18–20 minutes until golden and soft.
+2. Meanwhile make the spiced tomato sauce: heat 1 tablespoon of the olive oil in a frying pan, add the finely chopped onion and cook for about 4–5 minutes until translucent. Stir in the crushed garlic and the dried oregano, fry for 1 minute, then pour in the chopped tomatoes. Season with pepper and simmer over medium heat for 10 minutes until slightly thickened.
+3. In a medium saucepan, bring the oat milk and 250 ml of water to the boil. When it boils, slowly sprinkle in the polenta while whisking quickly and constantly so no lumps form. Turn the heat down low and cook, stirring constantly, for 4–5 minutes until thick and creamy. Turn off the heat and stir in the 1 1/2 tablespoons of olive oil and half of the finely grated Parmesan (25 g).
 4. Grease a medium ovenproof dish with a little of the olive oil. Spread the hot, creamy polenta evenly over the base. Spread half of the tomato sauce over it, then arrange the roasted eggplant slices on top. Spoon over the rest of the sauce, tear or slice the drained mozzarella over it and finally sprinkle with the remaining grated Parmesan.
 5. Bake the eggplant bake in the 200 °C oven for 20–25 minutes, until the sauce bubbles, the mozzarella melts and the cheese on top turns golden. For an extra-crisp cheese crust, switch on the grill for the last 2–3 minutes.
 6. Take it out of the oven and let it stand at room temperature for 8–10 minutes so the polenta and the layers set a little and are easy to slice. Garnish with fresh basil leaves before serving. It is a filling, warming Mediterranean main on its own.

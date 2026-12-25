@@ -126,16 +126,6 @@ ingredients:
     fdcId: 83140870
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 44.8
     fiber_g: 11
     sugar_g: 13.8
-    sodium_mg: 84
+    sodium_mg: 46
     availableCarb_g: 31.6
   glycemic:
     gi: 38
@@ -191,13 +181,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.3
+    nrf: 55.6
     nr: 60.2
-    lim: 4.9
+    lim: 4.5
     penalties:
       satFat: 4
       freeSugar: 0.1
-      sodium: 0.8
+      sodium: 0.4
     coverage: 0.98
     energySources:
       - name: "chickpeas"
@@ -281,9 +271,9 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 200 °C (180 °C fan) and line a large baking tray with baking paper. Break the cauliflower into small florets. Rinse the canned chickpeas, drain them well and pat completely dry with kitchen paper.
-3. Put the cauliflower and chickpeas on the tray. Drizzle with 30 ml olive oil (keep the remaining 10 ml for serving) and sprinkle with the cumin, a pinch of salt and black pepper. Toss well so the spiced oil coats everything evenly.
+3. Put the cauliflower and chickpeas on the tray. Drizzle with 30 ml olive oil (keep the remaining 10 ml for serving) and sprinkle with the cumin and a pinch of black pepper. Toss well so the spiced oil coats everything evenly.
 4. Roast in the preheated oven for about 25–30 minutes, turning once halfway, until the edges of the cauliflower are golden and lightly caramelised and the chickpeas are crisp.
-5. While the vegetables roast, toast the flaked almonds in a dry frying pan for 2–3 minutes until lightly golden, then set aside to cool. For the dressing, whisk the Greek yogurt, tahini, crushed garlic, freshly squeezed lemon juice, a pinch of salt and 2 tablespoons cold water in a small bowl until silky.
+5. While the vegetables roast, toast the flaked almonds in a dry frying pan for 2–3 minutes until lightly golden, then set aside to cool. For the dressing, whisk the Greek yogurt, tahini, crushed garlic, freshly squeezed lemon juice and 2 tablespoons cold water in a small bowl until silky.
 6. Take the seeds out of the pomegranate and finely chop the parsley and mint.
 7. Arrange the lukewarm roasted cauliflower and crisp chickpeas on a large platter. Drizzle with the silky tahini-yogurt dressing and scatter with the ruby pomegranate seeds, the fresh herbs and the toasted almonds. Finish with the reserved 10 ml olive oil and serve at once.
 8. For crisp chickpeas, dry them thoroughly with kitchen paper before roasting.

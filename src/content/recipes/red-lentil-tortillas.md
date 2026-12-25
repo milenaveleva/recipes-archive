@@ -34,16 +34,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 5 ml fresh lemon juice
     quantity: 5
     unit: ml
@@ -72,7 +62,7 @@ nutrition:
     carbs_g: 25.4
     fiber_g: 4.3
     sugar_g: 0.5
-    sodium_mg: 98
+    sodium_mg: 3
     availableCarb_g: 21.1
   glycemic:
     gi: 32
@@ -84,25 +74,25 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -7
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.6
+    nrf: 41.4
     nr: 42.1
-    lim: 3.5
+    lim: 0.6
     penalties:
       satFat: 0.5
       freeSugar: 0
-      sodium: 3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "split red lentils"
@@ -157,7 +147,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Put the lentils, water, salt, lemon juice and garlic powder into a blender jug and leave them to soak for 3–4 hours.
+1. Put the lentils, water, lemon juice and garlic powder into a blender jug and leave them to soak for 3–4 hours.
 2. Blend on high for 2–3 minutes until the batter is completely smooth.
 3. Warm a large non-stick ceramic pan over medium heat. Pour in about ½ cup of batter and swirl the pan so it spreads into a wide, thin round.
 4. Cook for 4–5 minutes, until the edges lift away from the pan, then turn it over and cook for 1–2 minutes more. Repeat with the remaining batter.

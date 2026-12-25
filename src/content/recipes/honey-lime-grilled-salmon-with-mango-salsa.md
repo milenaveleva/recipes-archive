@@ -87,16 +87,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 35.8
     fiber_g: 6.2
     sugar_g: 25.5
-    sodium_mg: 1243
+    sodium_mg: 98
     availableCarb_g: 29.7
   glycemic:
     gi: 33
@@ -128,26 +118,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
-    nrf: 26.4
+    score: 5
+    band: moderate
+    nrf: 33.8
     nr: 43.6
-    lim: 17.2
+    lim: 9.8
     penalties:
       satFat: 6.5
       freeSugar: 2.7
-      sodium: 8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -227,8 +217,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the mango and the avocado and cut them into small, even cubes. Finely chop the red onion and roughly chop the coriander leaves.
-2. In a bowl, mix the diced mango, avocado, red onion and coriander. Squeeze over the juice of 1 lime, drizzle with 1 tablespoon of extra virgin olive oil and season with salt and ground black pepper. Toss gently and put in the fridge so the flavours can blend.
-3. Rinse the salmon fillet, pat it dry with kitchen paper and season both sides with salt and pepper. In a small bowl, stir the honey, the juice of the other lime and 1 tablespoon of extra virgin olive oil until smooth.
+2. In a bowl, mix the diced mango, avocado, red onion and coriander. Squeeze over the juice of 1 lime, drizzle with 1 tablespoon of extra virgin olive oil and season with ground black pepper. Toss gently and put in the fridge so the flavours can blend.
+3. Rinse the salmon fillet, pat it dry with kitchen paper and season both sides with pepper. In a small bowl, stir the honey, the juice of the other lime and 1 tablespoon of extra virgin olive oil until smooth.
 4. Heat a grill pan over medium-high heat. Lay the salmon fillets in the hot pan skin side down and cook for 3–4 minutes. Turn the salmon, brush it with the honey-lime glaze and cook for another 2–3 minutes, until the outside caramelises but the inside stays juicy and tender.
 5. Put the salmon on plates, spoon plenty of the cool mango salsa alongside and garnish with extra lime slices. Serve straight away, while warm.
 6. For a spicier salsa, stir in a little finely chopped fresh chilli or jalapeño.

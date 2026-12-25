@@ -100,16 +100,6 @@ ingredients:
     fdcId: 167755
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 60 ml water
     group: Pantry staples
     quantity: 60
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 34
     fiber_g: 5.4
     sugar_g: 9.7
-    sodium_mg: 133
+    sodium_mg: 19
     availableCarb_g: 28.6
   glycemic:
     gi: 65
@@ -142,25 +132,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 18.1
+    nrf: 19.7
     nr: 28.6
-    lim: 10.5
+    lim: 8.9
     penalties:
       satFat: 3.6
       freeSugar: 5
-      sodium: 1.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In the bowl of a stand mixer, mix a tablespoon of the 50 g honey, the yeast and the warm oat milk, then leave for 5 minutes until foamy. Add the rest of the 50 g honey, the eggs, the flour and the salt.
+1. In the bowl of a stand mixer, mix a tablespoon of the 50 g honey, the yeast and the warm oat milk, then leave for 5 minutes until foamy. Add the rest of the 50 g honey, the eggs and the flour.
 2. Using the dough hook, mix on medium speed until the dough comes together into a ball. Lower the speed and add the olive oil a tablespoon at a time, keeping about a tablespoon back for the filling and waiting until each addition is fully absorbed.
 3. Knead on medium-high speed until the dough is smooth. Shape it into a ball, put it in an oiled bowl, cover and leave to rise in a warm place for about 30 minutes.
 4. Make the filling: mix the pistachio paste, the 45 g honey, the reserved olive oil and the vanilla extract. (You can add a little green food colouring for a deeper colour.)

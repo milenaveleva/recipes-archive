@@ -74,16 +74,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tbsp cold water
     group: Pastry
     quantity: 1
@@ -202,7 +192,7 @@ nutrition:
     carbs_g: 23.9
     fiber_g: 3.4
     sugar_g: 12.4
-    sodium_mg: 36
+    sodium_mg: 25
     availableCarb_g: 20.5
   glycemic:
     gi: 59
@@ -225,13 +215,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
+    nrf: 18.6
     nr: 32.4
-    lim: 14
+    lim: 13.8
     penalties:
       satFat: 7.5
       freeSugar: 5.9
-      sodium: 0.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -291,7 +281,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Quickly rub together the flour, almond flour, salt and 6 tablespoons of olive oil. Add 55 g honey, the egg yolk and a tablespoon of cold water and quickly knead into a smooth dough. Don't overwork it. Wrap in cling film and chill for at least an hour.
+1. Quickly rub together the flour, almond flour and 6 tablespoons of olive oil. Add 55 g honey, the egg yolk and a tablespoon of cold water and quickly knead into a smooth dough. Don't overwork it. Wrap in cling film and chill for at least an hour.
 2. Preheat the oven to 180 °C (top and bottom heat). Carefully roll the dough out between two sheets of baking paper.
 3. Lay the pastry in the tart tin, press it into the edges, then chill for half an hour. Then trim off the overhanging edges.
 4. Line the pastry with foil or baking paper and fill with baking weights (dried beans or rice). Bake for 25 minutes, then remove the weights and foil and bake for another 10 minutes. Leave to cool completely.

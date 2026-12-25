@@ -258,7 +258,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation:** If using fresh brown jasmine rice, cook it in lightly salted water, then spread it on a tray so it cools completely and the excess steam evaporates; the finest, loose fried rice is made from cold rice from the day before.
+1. **Preparation:** If using fresh brown jasmine rice, cook it in water, then spread it on a tray so it cools completely and the excess steam evaporates; the finest, loose fried rice is made from cold rice from the day before.
 2. Pat the cod fillet dry with paper towel, then cut it into roughly 2-3 cm bite-sized cubes. Crush the garlic finely, slice the spring onions into rings (separating the white and green parts), and slice the chilli thinly.
 3. In a small bowl, mix the fish sauce, soy sauce and honey until the honey is completely dissolved.
 4. **Stir-frying in the wok:** In a wok or deep frying pan, heat half of the sunflower oil. Add the cod pieces and fry over high heat for 2-3 minutes until they get a nice golden crust and are just cooked through. Carefully lift them onto a plate, taking care that the fish pieces don't fall apart.

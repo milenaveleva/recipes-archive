@@ -130,16 +130,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -179,7 +169,7 @@ nutrition:
     carbs_g: 119.6
     fiber_g: 15.2
     sugar_g: 10.8
-    sodium_mg: 781
+    sodium_mg: 209
     availableCarb_g: 102.9
   glycemic:
     gi: 52
@@ -190,26 +180,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
+    nrf: 38.1
     nr: 45.8
-    lim: 11.1
+    lim: 7.7
     penalties:
       satFat: 6.4
       freeSugar: 0
-      sodium: 4.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -227,7 +217,7 @@ nutrition:
     iron: 59
     niacin: 52
     thiamin: 50
-    magnesium: 46
+    magnesium: 45
     phosphorus: 42
     zinc: 40
     vitB6: 39
@@ -294,9 +284,9 @@ createdAt: "2026-12-22"
 1. Wash the vegetables. Break the cauliflower into small, bite-sized florets. Finely chop the onion and grate or very finely chop the garlic and fresh ginger. Rinse the red lentils in a fine sieve under cold water.
 2. Heat the olive oil in a large pot over medium heat. Add the onion and fry for 3–4 minutes until translucent and golden.
 3. Add the garlic and ginger, then sprinkle in the garam masala, turmeric and cumin. Fry the spices for 1 minute, stirring constantly, until fragrant.
-4. Add the chopped tomatoes, coconut milk, rinsed lentils and cauliflower florets. Season with the salt and pour in 200 ml water. Stir well and bring to the boil.
+4. Add the chopped tomatoes, coconut milk, rinsed lentils and cauliflower florets. Pour in 200 ml water. Stir well and bring to the boil.
 5. Lower the heat, half-cover the pot and simmer gently for 20–25 minutes, stirring now and then, until the lentils are silky and thick and the cauliflower is tender.
-6. While the dahl simmers, cook the brown basmati rice in twice its volume of lightly salted water for 30–35 minutes, then leave it covered for a few minutes.
+6. While the dahl simmers, cook the brown basmati rice in twice its volume of water for 30–35 minutes, then leave it covered for a few minutes.
 7. Spoon the hot cauliflower dahl into deep plates next to the rice. Sprinkle with freshly chopped coriander and serve with lime wedges.
 8. If you like heat, fry a thinly sliced fresh chilli with the onion.
 9. The spices soak into the lentils even more by the next day, so it is perfect for meal prep.

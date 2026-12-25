@@ -132,15 +132,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 153
@@ -151,7 +142,7 @@ nutrition:
     carbs_g: 9.3
     fiber_g: 2.6
     sugar_g: 4.6
-    sodium_mg: 354
+    sodium_mg: 258
     availableCarb_g: 6.8
   glycemic:
     gi: 38
@@ -163,7 +154,7 @@ nutrition:
     measuredGiPct: 34
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -173,15 +164,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.3
+    nrf: 27
     nr: 46.8
-    lim: 22.5
+    lim: 19.8
     penalties:
       satFat: 10.1
       freeSugar: 2.4
-      sodium: 10
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -250,7 +241,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the garlic-infused oil in a large non-stick frying pan over a medium-high heat. Once hot, add the chili powder, paprika, cinnamon, cumin and pepper and stir for a minute.
-2. Pour in the stock and stir, then turn the heat to medium and add the tomatoes, spring onion greens, peanut butter, cocoa, chocolate, honey and salt. Stir and scrape the base of the pan until the chocolate melts and the sauce reaches a gentle boil, then take it off the heat.
+2. Pour in the stock and stir, then turn the heat to medium and add the tomatoes, spring onion greens, peanut butter, cocoa, chocolate and honey. Stir and scrape the base of the pan until the chocolate melts and the sauce reaches a gentle boil, then take it off the heat.
 3. Transfer to a blender, cover the lid with a thick tea towel to guard against splashes, and blend on high for about 2 minutes until silky.
 4. Pour back into the pan and simmer over a medium heat, stirring constantly, for about 3 minutes until it thickens to a gravy-like consistency. Loosen with a spoonful of hot water if needed and season to taste.
 5. Use a plain chile powder whose only ingredient is red chile.

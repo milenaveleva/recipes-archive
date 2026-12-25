@@ -79,16 +79,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Chimichurri
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Chimichurri
     quantity: 1
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 15.7
     fiber_g: 7.1
     sugar_g: 5.5
-    sodium_mg: 1298
+    sodium_mg: 153
     availableCarb_g: 8.6
   glycemic:
     gi: 15
@@ -155,26 +145,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
-    nr: 45.9
-    lim: 13.7
+    nrf: 37.7
+    nr: 45.8
+    lim: 8.2
     penalties:
       satFat: 7.4
       freeSugar: 0.1
-      sodium: 6.3
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -262,8 +252,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Finely chop the parsley and coriander. Crush the garlic, and deseed and finely dice the red chilli.
-2. In a small bowl, mix the chopped herbs, garlic and chilli with the olive oil, the red wine vinegar and the juice of half the lime. Season with salt and ground black pepper and leave for 10 minutes for the flavours to come together.
-3. Pat the salmon fillets dry with kitchen paper and season lightly with salt and pepper. Heat a frying pan or griddle pan over a medium-high heat and cook the salmon skin side down for 3–4 minutes, then turn and cook for another 2–3 minutes, until cooked through.
+2. In a small bowl, mix the chopped herbs, garlic and chilli with the olive oil, the red wine vinegar and the juice of half the lime. Season with ground black pepper and leave for 10 minutes for the flavours to come together.
+3. Pat the salmon fillets dry with kitchen paper and season lightly with pepper. Heat a frying pan or griddle pan over a medium-high heat and cook the salmon skin side down for 3–4 minutes, then turn and cook for another 2–3 minutes, until cooked through.
 4. Meanwhile make the salad: peel and dice the ripe avocado and halve the cherry tomatoes. In a bowl, toss the rocket, avocado and tomatoes with 1–2 tablespoons of the chimichurri.
 5. Pile the avocado salad onto plates, lay the salmon on top and drizzle generously with the chimichurri. Serve with lime wedges.
 6. The chimichurri can be made ahead: it keeps for 3–4 days in the fridge and is also a great dressing for roasted vegetables.

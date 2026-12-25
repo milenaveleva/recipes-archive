@@ -106,16 +106,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.5
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 245
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 39.6
     fiber_g: 3.4
     sugar_g: 16.3
-    sodium_mg: 117
+    sodium_mg: 99
     availableCarb_g: 36.1
   glycemic:
     gi: 66
@@ -149,13 +139,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.5
+    nrf: 13.8
     nr: 29.8
-    lim: 16.2
+    lim: 15.9
     penalties:
       satFat: 2
       freeSugar: 12.2
-      sodium: 2.1
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -225,7 +215,7 @@ createdAt: "2026-12-22"
 
 1. Preparation: preheat the oven to 180 °C. Grease a bundt tin thoroughly with oil, then dust it with flour.
 2. Wet ingredients: in a large bowl, whisk together the oat milk, the oil, the vinegar and the vanilla.
-3. Dry ingredients: add the flour, the honey, the baking powder and the salt to the wet mixture. Stir until you have a smooth batter.
+3. Dry ingredients: add the flour, the honey and the baking powder to the wet mixture. Stir until you have a smooth batter.
 4. Chocolate batter: pour half the batter into another bowl and stir in the cocoa powder and the extra 2 tablespoons of oat milk.
 5. Filling the tin: spoon the plain and the chocolate batters alternately into the tin in layers. Gently draw a knife through the batter to make a marbled pattern.
 6. Baking: bake for 40–50 minutes, or until a toothpick inserted comes out clean.

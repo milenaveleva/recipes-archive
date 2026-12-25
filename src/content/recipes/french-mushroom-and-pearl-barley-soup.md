@@ -108,16 +108,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 42
     fiber_g: 5.4
     sugar_g: 6.6
-    sodium_mg: 1511
+    sodium_mg: 938
     availableCarb_g: 36.5
   glycemic:
     gi: 50
@@ -159,8 +149,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 6
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -170,15 +160,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 3
-    band: low
-    nrf: 24
+    score: 5
+    band: moderate
+    nrf: 32.3
     nr: 49.7
-    lim: 25.7
+    lim: 17.4
     penalties:
       satFat: 3.2
       freeSugar: 0.5
-      sodium: 22.1
+      sodium: 13.7
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -264,7 +254,7 @@ createdAt: "2026-12-22"
 3. Heat most of the olive oil in a heavy-based pot or cast-iron casserole. Add the shallots and carrots and cook over medium heat for 4–5 minutes until slightly softened.
 4. Add the sliced mushrooms and the remaining olive oil. Fry over higher heat for 5–6 minutes until the mushrooms are nicely golden. Stir in the crushed garlic and the thyme and fry for another minute.
 5. Pour in the 100 ml broth and the lemon juice and scrape up the tasty browned bits from the bottom of the pot with a wooden spoon. Let it bubble for 2 minutes.
-6. Add the rinsed pearl barley and pour in the hot vegetable stock. Season with salt and pepper. Bring to the boil, then turn the heat down, cover and simmer gently for 35–40 minutes, until the barley is tender but still pleasantly chewy.
-7. Turn off the heat, taste and adjust the seasoning with salt and freshly ground black pepper. Ladle into deep bowls and sprinkle generously with finely chopped fresh parsley. Serve with a crusty whole-wheat baguette.
+6. Add the rinsed pearl barley and pour in the hot vegetable stock. Season with pepper. Bring to the boil, then turn the heat down, cover and simmer gently for 35–40 minutes, until the barley is tender but still pleasantly chewy.
+7. Turn off the heat, taste and adjust the seasoning with freshly ground black pepper. Ladle into deep bowls and sprinkle generously with finely chopped fresh parsley. Serve with a crusty whole-wheat baguette.
 8. As it simmers slowly, the barley soaks up the deep, earthy flavour of the mushrooms and gives the soup a silky, rich body.
 9. For an even more indulgent bistro feel, grate a little aged Gruyère over the hot soup when serving.

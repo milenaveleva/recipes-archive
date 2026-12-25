@@ -92,16 +92,6 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Seasoning and serving
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground cinnamon
     group: Seasoning and serving
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 45.6
     fiber_g: 4.1
     sugar_g: 21
-    sodium_mg: 173
+    sodium_mg: 154
     availableCarb_g: 41.4
   glycemic:
     gi: 63
@@ -149,19 +139,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 15
+    nrf: 15.3
     nr: 28.7
-    lim: 13.7
+    lim: 13.4
     penalties:
       satFat: 3.3
       freeSugar: 8
-      sodium: 2.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -217,7 +207,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -237,7 +226,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C (top and bottom heat) and line a baking tin of about 20 × 30 cm with baking paper.
 2. Wash the grapes thoroughly, drain and pick them off the bunches. Halve the larger ones. Wash the lemon well and grate its zest.
 3. Whisk the olive oil with the honey and the vanilla extract until smooth, then add the eggs one at a time, mixing until smooth after each.
-4. Stir in the sour cream, the grated lemon zest and a pinch of salt.
+4. Stir in the sour cream and the grated lemon zest.
 5. In another bowl, mix the flour, baking powder and ground cinnamon, then fold it gradually into the wet mixture until you have a creamy, even batter.
 6. Spread the batter in the prepared tin, then scatter the grapes evenly over the top, pressing them lightly into the batter.
 7. Bake in the preheated oven for 30–35 minutes, until golden and a skewer comes out clean.

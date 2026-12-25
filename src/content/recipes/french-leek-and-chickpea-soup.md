@@ -102,16 +102,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Pantry basics
     quantity: 1
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 49.9
     fiber_g: 7.7
     sugar_g: 8.8
-    sodium_mg: 1266
+    sodium_mg: 693
     availableCarb_g: 42.2
   glycemic:
     gi: 55
@@ -153,26 +143,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 4
-    band: low
-    nrf: 29
-    nr: 48.8
-    lim: 19.8
+    score: 5
+    band: moderate
+    nrf: 36.8
+    nr: 48.7
+    lim: 11.9
     penalties:
       satFat: 2
       freeSugar: 0.4
-      sodium: 17.4
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -255,7 +245,7 @@ createdAt: "2026-12-22"
 2. Wash the leeks thoroughly between the layers, then slice the white and light green parts into rings. Peel the potatoes and cut into cubes of about 1.5–2 cm. Crush and finely chop the garlic cloves. Drain the chickpeas and rinse with cold water.
 3. Heat 2 tablespoons extra virgin olive oil in a medium pan over medium heat. Add the sliced leeks and sweat gently for 5–7 minutes until soft but not browned. Stir in the finely chopped garlic and the thyme and fry for another minute until fragrant.
 4. Pour in the broth and lemon juice and loosen the tasty browned bits from the bottom of the pan with a wooden spoon. Boil for 2–3 minutes until the liquid reduces by half.
-5. Add the diced potatoes and the rinsed chickpeas to the pan, then pour in the hot vegetable stock. Season with salt and pepper to taste. Bring to the boil, then lower the heat, cover and simmer gently for 15–20 minutes until the potatoes are completely tender.
+5. Add the diced potatoes and the rinsed chickpeas to the pan, then pour in the hot vegetable stock. Season with pepper to taste. Bring to the boil, then lower the heat, cover and simmer gently for 15–20 minutes until the potatoes are completely tender.
 6. Take the soup off the heat. Put a ladleful of soup (with potatoes and chickpeas) into a separate bowl and blend until creamy with a stick blender, then stir it back into the soup. This gives the soup a pleasantly thick, rustic texture without heavy cream.
 7. Ladle the hot leek and chickpea soup into deep bowls. Sprinkle with the fresh, finely chopped parsley, drizzle a few drops of good extra virgin olive oil on top and serve with a fresh, crusty baguette.
 8. For an even silkier texture, blend half of the soup with a stick blender, or drizzle a little coconut cream or plant-based cooking cream over it when serving.

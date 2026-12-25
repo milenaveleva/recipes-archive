@@ -82,16 +82,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the tin
     quantity: 0.5
     unit: tbsp
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 28.3
     fiber_g: 3.1
     sugar_g: 12.4
-    sodium_mg: 47
+    sodium_mg: 32
     availableCarb_g: 24.9
   glycemic:
     gi: 60
@@ -136,13 +126,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.8
+    nrf: 13.1
     nr: 24.9
-    lim: 12.2
+    lim: 11.9
     penalties:
       satFat: 3.5
       freeSugar: 7.7
-      sodium: 1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -200,7 +190,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Grease a 23 cm cake tin with olive oil and dust it with a little whole-wheat flour. Preheat the oven to 170 °C (fan).
-2. Sift the flour with the baking powder. Separate the eggs and whisk the whites with the pinch of salt to stiff peaks. Beat the olive oil with most of the honey and the vanilla, then add the yolks one at a time and beat until you have a light, thick cream.
+2. Sift the flour with the baking powder. Separate the eggs and whisk the whites to stiff peaks. Beat the olive oil with most of the honey and the vanilla, then add the yolks one at a time and beat until you have a light, thick cream.
 3. Mix the flour and the sparkling apple juice into the cream alternately, then gently fold in the egg whites by hand. Spread the batter evenly in the prepared tin and smooth the top.
 4. Peel and quarter the apples and remove the cores. Score each quarter lengthways into slices, leaving them joined at the base, then fan them out slightly. Arrange the apples on top of the batter and drizzle them lightly with the remaining honey.
 5. Bake for about 45 minutes, until a skewer comes out clean. Leave to cool completely in the tin.

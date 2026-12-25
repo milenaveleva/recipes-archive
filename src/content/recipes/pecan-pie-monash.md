@@ -27,16 +27,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 2 tsp salt
-    group: Pastry
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 5 tbsp extra virgin olive oil
     group: Pastry
     quantity: 5
@@ -161,7 +151,7 @@ nutrition:
     carbs_g: 59.3
     fiber_g: 3.9
     sugar_g: 40.8
-    sodium_mg: 626
+    sodium_mg: 54
     availableCarb_g: 55.4
   glycemic:
     gi: 61
@@ -173,7 +163,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: D
-    points: 18
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -184,13 +174,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.3
+    nrf: -0.3
     nr: 16.7
-    lim: 21
+    lim: 17
     penalties:
       satFat: 4.2
       freeSugar: 12.5
-      sodium: 4.4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "pecans"
@@ -202,7 +192,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 96
+    manganese: 95
     copper: 52
     vitE: 28
     zinc: 22
@@ -259,7 +249,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200 °C.
-2. Pastry: bring the water, salt and 5 tbsp olive oil to a simmer in a saucepan. Tip in the 150 g rice flour and the xanthan gum and beat hard with a wooden spoon. Turn the heat down and keep beating until the dough pulls away from the sides of the pan in one smooth mass. Leave to cool to room temperature.
+2. Pastry: bring the water and 5 tbsp olive oil to a simmer in a saucepan. Tip in the 150 g rice flour and the xanthan gum and beat hard with a wooden spoon. Turn the heat down and keep beating until the dough pulls away from the sides of the pan in one smooth mass. Leave to cool to room temperature.
 3. Beat in one egg until fully absorbed, then add the second only if the dough still feels stiff.
 4. Knead the dough on a surface dusted with extra rice flour until smooth and shiny, wrap it and chill (overnight is fine).
 5. Roll the pastry out between two sheets of baking paper to about 5 mm thick, lay it in an oiled loose-bottomed fluted pie tin, press it in and trim the edges.

@@ -100,16 +100,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch fine salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 74.8
     fiber_g: 11.8
     sugar_g: 5.7
-    sodium_mg: 411
+    sodium_mg: 373
     availableCarb_g: 62.9
   glycemic:
     gi: 50
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
+    nrf: 33
     nr: 40.9
-    lim: 8.2
+    lim: 7.9
     penalties:
       satFat: 4.7
       freeSugar: 0.3
-      sodium: 3.2
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
@@ -238,11 +228,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put a large pot of generously salted water on to boil for the pasta. Remove the damaged outer leaves of the savoy cabbage, quarter the head, cut out the thick core, then slice the leaves into thin, bite-sized strips.
+1. Put a large pot of water on to boil for the pasta. Remove the damaged outer leaves of the savoy cabbage, quarter the head, cut out the thick core, then slice the leaves into thin, bite-sized strips.
 2. Peel the garlic and slice it finely. Wash the lemon well, finely grate the yellow zest, then squeeze out the juice. Finely grate the Parmesan.
-3. Heat 1 tablespoon of the olive oil in a large frying pan over medium heat. Add the breadcrumbs and a little of the sliced garlic. Stirring constantly, toast for 3–4 minutes until golden brown and fragrant. Take off the heat, stir in half of the lemon zest and a pinch of salt, then tip into a small bowl to cool.
-4. Drop the rigatoni into the boiling salted water and cook for 1 minute less than the packet says, so it stays firmly al dente. Before draining, scoop out 150–200 ml of the starchy cooking water.
-5. While the pasta cooks, heat the rest of the olive oil in the emptied frying pan. Add the remaining garlic and the chilli flakes and fry for half a minute until fragrant (take care not to burn them). Add the shredded cabbage, season with salt and pepper and fry over high heat for 4–5 minutes, until it wilts a little and the edges turn golden.
+3. Heat 1 tablespoon of the olive oil in a large frying pan over medium heat. Add the breadcrumbs and a little of the sliced garlic. Stirring constantly, toast for 3–4 minutes until golden brown and fragrant. Take off the heat, stir in half of the lemon zest, then tip into a small bowl to cool.
+4. Drop the rigatoni into the boiling water and cook for 1 minute less than the packet says, so it stays firmly al dente. Before draining, scoop out 150–200 ml of the starchy cooking water.
+5. While the pasta cooks, heat the rest of the olive oil in the emptied frying pan. Add the remaining garlic and the chilli flakes and fry for half a minute until fragrant (take care not to burn them). Add the shredded cabbage, season with pepper and fry over high heat for 4–5 minutes, until it wilts a little and the edges turn golden.
 6. Tip the hot drained rigatoni straight onto the fried cabbage in the pan. Add about 100 ml of the pasta water, squeeze in a little fresh lemon juice, sprinkle with three quarters of the grated Parmesan and keep stirring and shaking for 1–2 minutes over the heat until a silky, creamy sauce coats the pasta tubes. Add a little more cooking water if needed.
 7. Spoon the hot, silky cabbage rigatoni into deep plates. Scatter generously with the crisp garlic and lemon crumbs, sprinkle with the remaining Parmesan and drizzle with a few drops of good extra virgin olive oil. Serve immediately.
 8. Do not cook the cabbage until soft: it is best when the stems stay crunchy and the leaf tips catch a little colour in the hot pan.

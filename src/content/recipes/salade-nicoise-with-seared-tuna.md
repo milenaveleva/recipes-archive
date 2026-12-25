@@ -148,15 +148,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -176,7 +167,7 @@ nutrition:
     carbs_g: 48.3
     fiber_g: 9.6
     sugar_g: 12.3
-    sodium_mg: 824
+    sodium_mg: 747
     availableCarb_g: 39
   glycemic:
     gi: 40
@@ -200,13 +191,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.8
+    nrf: 63.2
     nr: 72.3
-    lim: 9.5
+    lim: 9.1
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 4.2
+      sodium: 3.8
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
@@ -294,7 +285,7 @@ createdAt: "2026-12-22"
 1. Scrub the potatoes well, boil them in their skins until tender, then leave to cool. Once cool, cut them into 2 cm thick slices.
 2. Hard-boil the eggs, cool them in cold water and peel them.
 3. Halve the green beans and cook them for 4 minutes in 1 litre of boiling water with 1 tablespoon of honey. Transfer them straight away to iced water to keep their bright colour, then drain.
-4. Season the tuna steak on all sides with salt and pepper. Heat 2 tablespoons of olive oil in a frying pan over a high heat and sear the tuna quickly on every side (about 10 seconds per side) until golden. The fish should stay raw inside. Pat it dry on kitchen paper, then cut into 0.5 cm slices.
+4. Season the tuna steak on all sides with pepper. Heat 2 tablespoons of olive oil in a frying pan over a high heat and sear the tuna quickly on every side (about 10 seconds per side) until golden. The fish should stay raw inside. Pat it dry on kitchen paper, then cut into 0.5 cm slices.
 5. Halve the cherry tomatoes. Core the pepper and cut it into 2 cm cubes. Halve the cucumber lengthways and cut into 0.5 cm slices. Slice the onion into thin rings. Cut the eggs into wedges.
 6. For the dressing, whisk the crushed garlic, mustard, red wine vinegar and the remaining 3 tablespoons of olive oil in a small bowl.
 7. Put the prepared vegetables (potatoes, green beans, tomatoes, pepper, cucumber, onion, olives, capers) in a large bowl, drizzle with the dressing and toss gently. Top with the tuna slices, egg wedges and anchovy fillets. Serve fresh.

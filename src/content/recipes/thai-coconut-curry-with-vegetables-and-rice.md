@@ -206,16 +206,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 800 ml water
     group: Pantry staples
     quantity: 800
@@ -237,7 +227,7 @@ nutrition:
     carbs_g: 78.9
     fiber_g: 6.7
     sugar_g: 7.5
-    sodium_mg: 707
+    sodium_mg: 669
     availableCarb_g: 71.9
   glycemic:
     gi: 63
@@ -259,15 +249,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
+    score: 5
+    band: moderate
+    nrf: 32
     nr: 44.2
-    lim: 12.5
+    lim: 12.2
     penalties:
       satFat: 7.7
       freeSugar: 0.2
-      sodium: 4.6
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -350,8 +340,8 @@ createdAt: "2026-12-22"
 
 1. First make the curry paste: peel the ginger and the garlic and deseed the chillies. Put the ginger, garlic and chillies in a tall container, add the rest of the paste ingredients (lemon zest and juice, oil) and blend until smooth with a stick blender.
 2. Cut the tofu into cubes of about 2x2 cm. Peel the onion and slice it thinly. Cut the cabbage and the red pepper into thin strips.
-3. Put the rice on: rinse it at least three times under running water, then put it in a saucepan. Pour in 800 ml of water, salt it and bring to the boil. Turn the heat down, cover and simmer for 35-40 minutes. When it is ready, take it off the heat and leave it covered for another 5-10 minutes, then fluff it up with a fork.
-4. While the rice cooks, make the curry: heat the canola oil in a frying pan over medium heat. Add the tofu and the onion and fry for 3-4 minutes. Add the cabbage, the pepper, the curry paste, salt and pepper, and fry for another 4-5 minutes. Pour in the coconut milk and the vegetable broth, add the lime zest and juice, stir and bring to the boil. Then turn the heat down and simmer for 14-15 minutes until the vegetables are tender.
+3. Put the rice on: rinse it at least three times under running water, then put it in a saucepan. Pour in 800 ml of water and bring to the boil. Turn the heat down, cover and simmer for 35-40 minutes. When it is ready, take it off the heat and leave it covered for another 5-10 minutes, then fluff it up with a fork.
+4. While the rice cooks, make the curry: heat the canola oil in a frying pan over medium heat. Add the tofu and the onion and fry for 3-4 minutes. Add the cabbage, the pepper, the curry paste and pepper, and fry for another 4-5 minutes. Pour in the coconut milk and the vegetable broth, add the lime zest and juice, stir and bring to the boil. Then turn the heat down and simmer for 14-15 minutes until the vegetables are tender.
 5. Meanwhile chop the spring onions finely and the cilantro roughly. Set a little aside for serving.
-6. At the end of the cooking time, mix the soy sauce with the cornstarch in a small bowl. Pour it into the pan, stir and cook for another 1-2 minutes until the sauce thickens. Take off the heat, stir in the spring onions and the cilantro, taste and add more salt if needed.
+6. At the end of the cooking time, mix the soy sauce with the cornstarch in a small bowl. Pour it into the pan, stir and cook for another 1-2 minutes until the sauce thickens. Take off the heat, stir in the spring onions and the cilantro.
 7. Divide the curry into 4 portions and serve with the rice. Sprinkle with the reserved spring onions, cilantro and chilli flakes.

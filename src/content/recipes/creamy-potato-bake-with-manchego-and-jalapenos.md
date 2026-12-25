@@ -62,13 +62,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: medium
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -151,7 +144,7 @@ nutrition:
     carbs_g: 30.3
     fiber_g: 3.7
     sugar_g: 3.2
-    sodium_mg: 339
+    sodium_mg: 275
     availableCarb_g: 26.6
   glycemic:
     gi: 75
@@ -162,8 +155,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -175,13 +168,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
+    nrf: 37.5
     nr: 49.2
-    lim: 12.8
+    lim: 11.7
     penalties:
       satFat: 6.9
       freeSugar: 0
-      sodium: 5.8
+      sodium: 4.7
     coverage: 0.93
     energySources:
       - name: "potatoes"
@@ -254,7 +247,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 170 °C and brush a large baking dish with the olive oil.
-2. In a large bowl, mix the oat milk, cream, mustard, garlic-infused oil, pepper, spring onion greens, paprika, oregano, jalapeños and the first 50 g of Manchego. Taste before adding salt, as the cheese and jalapeños are already salty.
+2. In a large bowl, mix the oat milk, cream, mustard, garlic-infused oil, pepper, spring onion greens, paprika, oregano, jalapeños and the first 50 g of Manchego.
 3. Add the potato slices and turn them until every slice is coated.
 4. Pack the potatoes into the dish, pressing the top layer flat so it sits almost under the cream. Cover with baking paper, then foil, sealing the edges.
 5. Bake for 1 hour 20 minutes, then uncover and scatter the remaining Manchego over the top.

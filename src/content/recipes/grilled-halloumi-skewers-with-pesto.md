@@ -71,16 +71,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 11.5
     fiber_g: 2.9
     sugar_g: 7.5
-    sodium_mg: 1689
+    sodium_mg: 1613
     availableCarb_g: 8.6
   glycemic:
     gi: 10
@@ -113,7 +103,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.1
+    nrf: 17.7
     nr: 48.2
-    lim: 31.1
+    lim: 30.6
     penalties:
       satFat: 19.3
       freeSugar: 0.1
-      sodium: 11.6
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -205,7 +195,7 @@ createdAt: "2026-12-22"
 1. If you are using wooden skewers, soak them in cold water for 10–15 minutes so they don't burn on the grill.
 2. Cut the halloumi and the zucchini into roughly equal 2–3 cm cubes. Leave the cherry tomatoes whole.
 3. Thread the cheese cubes, zucchini pieces and cherry tomatoes alternately onto the skewers.
-4. Mix the basil pesto with the olive oil, fresh lemon juice, a pinch of salt and freshly ground black pepper.
+4. Mix the basil pesto with the olive oil, fresh lemon juice and a pinch of freshly ground black pepper.
 5. Heat a grill pan or outdoor grill to medium-high. Brush the skewers thinly with the pesto mixture.
 6. Grill the skewers for 2–3 minutes on each side until the cheese is golden and the vegetables have softened slightly.
 7. Serve hot, drizzled with the rest of the pesto dressing and garnished with lemon wedges.

@@ -75,15 +75,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 35 g pumpkin seeds
     quantity: 35
     unit: g
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 23.7
     fiber_g: 3
     sugar_g: 10.9
-    sodium_mg: 99
+    sodium_mg: 3
     availableCarb_g: 20.7
   glycemic:
     gi: 58
@@ -122,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -132,15 +123,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
-    nr: 33.9
-    lim: 14.1
+    score: 3
+    band: low
+    nrf: 21.8
+    nr: 33.8
+    lim: 12
     penalties:
       satFat: 4.3
       freeSugar: 7.6
-      sodium: 2.1
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -186,7 +177,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
@@ -206,7 +196,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 175 °C and line a 23 cm square baking tin with baking paper, leaving some overhang.
 2. Whisk the peanut butter, honey and vanilla together in a mixing bowl.
-3. Add the oats, flaxseed, hemp seeds, cinnamon and salt and stir hard with a fork until every oat is coated; if it seems dry, knead it with your hands. Fold in the pumpkin seeds and cranberries.
+3. Add the oats, flaxseed, hemp seeds and cinnamon and stir hard with a fork until every oat is coated; if it seems dry, knead it with your hands. Fold in the pumpkin seeds and cranberries.
 4. With damp hands, press the mixture firmly and evenly into the tin, rinsing your hands whenever it starts to stick.
 5. Bake for 30 minutes, until golden at the edges. Cool in the tin for 10 minutes, lift out by the paper and cut into 12 bars, then let them cool completely before eating, as they are soft while warm.
 6. For a peanut and ginger version, swap the pumpkin seeds and cranberries for 35 g chopped salted peanuts and 40 g diced crystallised ginger.

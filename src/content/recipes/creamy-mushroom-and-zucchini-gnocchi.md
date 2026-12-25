@@ -92,16 +92,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 103.9
     fiber_g: 7.9
     sugar_g: 13.3
-    sodium_mg: 1126
+    sodium_mg: 1050
     availableCarb_g: 96
   glycemic:
     gi: 56
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19
+    nrf: 19.4
     nr: 29.5
-    lim: 10.5
+    lim: 10.1
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 5.1
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -248,8 +238,8 @@ createdAt: "2026-12-22"
 1. Wash the zucchini and slice it into thin rounds or half-moons. Clean and slice the mushrooms. Peel and crush the garlic.
 2. Heat the olive oil in a large frying pan over a medium heat. Add the sliced mushrooms and fry for 4–5 minutes, until golden brown.
 3. Add the zucchini and the crushed garlic and cook for another 3–4 minutes, until the zucchini softens slightly but is still crisp.
-4. Meanwhile bring a large pot of salted water to the boil. Add the gnocchi and cook for 2–3 minutes, until they float to the surface. Drain, keeping back half a cup of the cooking water.
-5. Pour the cooking cream over the mushrooms and zucchini. Season with salt and pepper and stir in the grated parmesan. Let the sauce heat through and thicken slightly.
+4. Meanwhile bring a large pot of water to the boil. Add the gnocchi and cook for 2–3 minutes, until they float to the surface. Drain, keeping back half a cup of the cooking water.
+5. Pour the cooking cream over the mushrooms and zucchini. Season with pepper and stir in the grated parmesan. Let the sauce heat through and thicken slightly.
 6. Toss the cooked gnocchi in the creamy sauce. If needed, add 1–2 tablespoons of the reserved cooking water for a silky texture.
 7. Serve straight away, with a little more parmesan and garnished with fresh basil leaves.
 8. For a richer flavour, add a pinch of nutmeg or a few drops of fresh lemon juice to the creamy sauce.

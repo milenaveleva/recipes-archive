@@ -100,16 +100,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Sauce and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Sauce and seasoning
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 25.1
     fiber_g: 3.2
     sugar_g: 17.1
-    sodium_mg: 261
+    sodium_mg: 223
     availableCarb_g: 21.2
   glycemic:
     gi: 29
@@ -164,13 +154,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.4
+    nrf: 37
     nr: 47.2
-    lim: 10.8
+    lim: 10.2
     penalties:
       satFat: 2.7
       freeSugar: 4.3
-      sodium: 3.8
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "hake fillets"
@@ -239,7 +229,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the hake fillets and pat them thoroughly dry with kitchen paper. Season both sides with the salt and black pepper. Slice the onion into fine half-moons and crush and chop the garlic. Wash and core the apples and cut them into thin wedges (leave the skin on for colour and texture).
+1. Rinse the hake fillets and pat them thoroughly dry with kitchen paper. Season both sides with the black pepper. Slice the onion into fine half-moons and crush and chop the garlic. Wash and core the apples and cut them into thin wedges (leave the skin on for colour and texture).
 2. Heat 2 tbsp olive oil in a large frying pan or cast-iron casserole over medium heat. Sear the seasoned hake for 2 minutes on each side to a light golden crust, then carefully lift onto a plate and set aside.
 3. Add the remaining 1 tbsp olive oil to the same pan. Add the onion and cook over low-medium heat for 4–5 minutes until translucent and sweet. Add the apple wedges and garlic and fry together for another 2 minutes to release the apple's aroma.
 4. Sprinkle the flour over the apples and onion and stir quickly for 1 minute so it toasts slightly without browning.

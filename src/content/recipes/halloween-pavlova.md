@@ -113,16 +113,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: medium
     cooking: raw
-  - raw: 2 pinches salt
-    group: Cream and salted honey sauce
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 472
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 59.5
     fiber_g: 1.7
     sugar_g: 57
-    sodium_mg: 135
+    sodium_mg: 59
     availableCarb_g: 57.8
   glycemic:
     gi: 59
@@ -145,7 +135,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -12.7
+    nrf: -12
     nr: 15.7
-    lim: 28.4
+    lim: 27.7
     penalties:
       satFat: 3.8
       freeSugar: 23.4
-      sodium: 1.2
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "honey"
@@ -222,12 +212,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Start whisking the room-temperature egg whites with a pinch of salt in a clean, grease-free bowl. When foamy, add 165 g honey gradually, a spoonful at a time, and whisk to a stiff, glossy meringue.
+1. Start whisking the room-temperature egg whites in a clean, grease-free bowl. When foamy, add 165 g honey gradually, a spoonful at a time, and whisk to a stiff, glossy meringue.
 2. Draw two circles about 15 cm across on a baking tray lined with baking paper and spread most of the meringue over them. Put the rest of the meringue into a piping bag and pipe small teardrop-shaped meringue ghosts onto the tray.
 3. Dry in an oven preheated to 100 °C for 2–2½ hours with the oven door propped slightly open with a wooden spoon. When the time is up, turn off the oven and leave the meringues to cool completely inside.
 4. Melt the dark chocolate over steam or in the microwave. With a toothpick or a thin brush, draw cheerful ghost faces (eyes and mouths) on the cooled little meringues.
 5. In a heavy-based pan, heat 100 g honey with 25 ml water over a medium heat. Simmer without stirring for 3–4 minutes, until it darkens slightly to a light amber.
-6. Take it off the heat, carefully stir in the olive oil, then pour in the 50 ml cream and the pinch of salt. Return to the heat for half a minute until it becomes a silky sauce, then leave to cool to room temperature.
+6. Take it off the heat, carefully stir in the olive oil, then pour in the 50 ml cream. Return to the heat for half a minute until it becomes a silky sauce, then leave to cool to room temperature.
 7. Whip the cold whipping cream (175 ml) with the vanilla paste to a stiff, airy cream.
 8. Assemble just before serving: put the first meringue disc on a plate, spread with half of the vanilla cream, sprinkle with half of the roughly chopped pecans and drizzle with the salted honey sauce. Put the second disc on top, cover with the remaining cream, pecans and sauce, and finally decorate the top with the little meringue ghosts.
 9. The secret of a perfectly firm meringue is a clean, completely grease-free bowl and room-temperature egg whites. Always add the honey gradually, a spoonful at a time.

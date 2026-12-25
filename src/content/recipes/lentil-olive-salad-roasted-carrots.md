@@ -74,16 +74,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    group: Roasted carrots
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 200 g black lentils, dry
     group: Lentil salad
     quantity: 200
@@ -195,7 +185,7 @@ nutrition:
     carbs_g: 81.4
     fiber_g: 16.4
     sugar_g: 22.3
-    sodium_mg: 1045
+    sodium_mg: 664
     availableCarb_g: 65
   glycemic:
     gi: 40
@@ -207,25 +197,25 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 46.6
-    nr: 58.1
-    lim: 11.4
+    nrf: 49.2
+    nr: 58
+    lim: 8.8
     penalties:
       satFat: 2.6
       freeSugar: 1.8
-      sodium: 7
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "black lentils"
@@ -248,7 +238,7 @@ nutrition:
     vitB6: 33
     riboflavin: 32
     zinc: 31
-    magnesium: 30
+    magnesium: 29
     phosphorus: 29
     pantothenicAcid: 26
     potassium: 23
@@ -304,7 +294,7 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Heat the oven to 190°C. Toss the carrots and shallot with the olive oil, honey, smoked paprika, cumin and salt and spread in a single layer on a lined tray.
+1. Heat the oven to 190°C. Toss the carrots and shallot with the olive oil, honey, smoked paprika and cumin and spread in a single layer on a lined tray.
 2. Roast for 25–30 minutes, turning once, until tender and lightly caramelised. Let cool slightly.
 3. Meanwhile put the lentils and water in a saucepan, bring to a gentle simmer and cook uncovered for 18–22 minutes, until just tender. Drain off any remaining liquid.
 4. Whisk the red wine vinegar with the mustard and toss it through the lentils while they are still warm.

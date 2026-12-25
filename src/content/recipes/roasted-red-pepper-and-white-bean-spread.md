@@ -79,15 +79,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -107,7 +98,7 @@ nutrition:
     carbs_g: 9.2
     fiber_g: 2
     sugar_g: 2.8
-    sodium_mg: 15
+    sodium_mg: 0
     availableCarb_g: 6.7
   glycemic:
     gi: 26
@@ -124,20 +115,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 10
     band: excellent
-    nrf: 168.2
-    nr: 172.2
-    lim: 3.9
+    nrf: 169.3
+    nr: 172.1
+    lim: 2.8
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 1.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "white beans"
@@ -209,6 +200,6 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 250 °C and line a baking tray with baking paper.
 3. Clean the peppers, remove the seeds and cut them into quarters. Lay them on the tray skin side up, drizzle with a little of the olive oil and roast at 245–250 °C for 15–20 minutes, until the skins start to brown or blacken. Put them straight into a lidded container and leave them for at least 30 minutes, so the skins slip off easily.
 4. Meanwhile, peel the garlic.
-5. Peel the cooled peppers and put them into a blender. Add the cooked beans, the rest of the olive oil, the basil, garlic, vinegar and lemon juice. Blend until creamy, then season with salt and pepper.
+5. Peel the cooled peppers and put them into a blender. Add the cooked beans, the rest of the olive oil, the basil, garlic, vinegar and lemon juice. Blend until creamy, then season with pepper.
 6. Keep the spread in the fridge in a tightly closed container. It keeps for 3–4 days.
 7. Serve on fresh bread or toast, garnished with fresh basil, finely chopped chilli or spring onion.

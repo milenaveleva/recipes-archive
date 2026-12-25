@@ -92,14 +92,6 @@ ingredients:
     fdcId: 83120354
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Dressing
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Dressing
     item: black pepper
@@ -118,7 +110,7 @@ nutrition:
     carbs_g: 1.7
     fiber_g: 0.4
     sugar_g: 1.2
-    sodium_mg: 108
+    sodium_mg: 76
     availableCarb_g: 1.2
   glycemic:
     gi: 21
@@ -130,25 +122,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.2
+    nrf: 40
     nr: 72.1
-    lim: 36.9
+    lim: 32.1
     penalties:
       satFat: 20.3
       freeSugar: 0.2
-      sodium: 16.5
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "blue cheese"
@@ -205,6 +197,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak 12 wooden skewers in water for a few hours (or overnight) so they do not splinter.
-2. For the dressing, squeeze the grated cucumber to get rid of excess water, then mix it with the yoghurt, lemon juice, dill, salt and pepper. Crumble in the extra blue cheese if using.
+2. For the dressing, squeeze the grated cucumber to get rid of excess water, then mix it with the yoghurt, lemon juice, dill and pepper. Crumble in the extra blue cheese if using.
 3. Thread each skewer with a lettuce wedge and two tomato halves and finish with a cube of cheese.
 4. Arrange on a platter and drizzle a little dressing over each skewer.

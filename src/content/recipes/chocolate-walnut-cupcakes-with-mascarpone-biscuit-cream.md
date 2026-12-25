@@ -136,16 +136,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 180 ml water
     quantity: 180
     unit: ml
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 27.8
     fiber_g: 3.8
     sugar_g: 14.1
-    sodium_mg: 78
+    sodium_mg: 67
     availableCarb_g: 23.9
   glycemic:
     gi: 60
@@ -178,7 +168,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -189,13 +179,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.7
+    nrf: 6.9
     nr: 26.5
-    lim: 19.8
+    lim: 19.7
     penalties:
       satFat: 11
       freeSugar: 7.7
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "oat biscuits"
@@ -266,7 +256,7 @@ createdAt: "2026-12-22"
 1. Chop the walnuts (not too finely) and toast them lightly in a dry frying pan.
 2. Put paper cases into 15 muffin moulds about 5 cm across. Put a whole biscuit in the bottom of each (15 in total).
 3. In a small saucepan, heat 180 ml water with the olive oil. Add the cocoa and mix well.
-4. Sift the flour with the baking powder, baking soda and salt, then stir in the toasted walnuts.
+4. Sift the flour with the baking powder and baking soda, then stir in the toasted walnuts.
 5. Whisk the eggs with the honey on the highest speed of a stand mixer until thick. Turn the speed down to the lowest and add the walnut flour, the cocoa mixture and the yogurt alternately, a spoonful at a time. Fill the cases almost to the top and bake for 15–20 minutes in an oven preheated to 180 °C. Check with a skewer that they are done. Leave the cupcakes to cool completely before decorating.
 6. The mascarpone and cream must both be well chilled. Put them in a bowl with the honey and whisk into a smooth cream. Start on low speed, then increase the speed after a minute and whisk for about 1.5 minutes until almost ready. Then turn the speed down again and finish whisking so the cream is firm enough without being overwhipped. Crush or finely chop the remaining 6 biscuits and gently fold them into the cream. Fill a piping bag fitted with a wide nozzle and pipe the cream onto the cupcakes. Chill for at least an hour before serving.
 7. Use a wide nozzle so the biscuit pieces do not get stuck.

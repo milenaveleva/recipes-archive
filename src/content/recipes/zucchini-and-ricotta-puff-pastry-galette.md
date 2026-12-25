@@ -90,15 +90,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -118,7 +109,7 @@ nutrition:
     carbs_g: 30.3
     fiber_g: 4.8
     sugar_g: 3
-    sodium_mg: 364
+    sodium_mg: 325
     availableCarb_g: 25.5
   glycemic:
     gi: 42
@@ -142,13 +133,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.5
+    nrf: 12.8
     nr: 30.6
-    lim: 18.1
+    lim: 17.8
     penalties:
       satFat: 15.2
       freeSugar: 0
-      sodium: 3
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -227,7 +218,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (conventional). Line a baking tray with baking paper and unroll the puff pastry onto it.
-2. Mix the ricotta with the crushed garlic, half the grated Parmesan, a pinch of salt, black pepper and a little olive oil.
+2. Mix the ricotta with the crushed garlic, half the grated Parmesan, a pinch of black pepper and a little olive oil.
 3. Spread the ricotta over the pastry, leaving a 2–3 cm border.
 4. Slice the zucchini very thinly and halve the cherry tomatoes. Arrange them neatly on the ricotta.
 5. Fold the edges of the pastry over the filling and brush the border with the beaten egg. Sprinkle with the remaining Parmesan and drizzle with the remaining olive oil.

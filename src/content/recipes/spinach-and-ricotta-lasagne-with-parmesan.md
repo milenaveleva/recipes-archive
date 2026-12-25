@@ -145,13 +145,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: salt to taste
-    group: Pantry staples
-    item: salt to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 813
@@ -162,7 +155,7 @@ nutrition:
     carbs_g: 95.3
     fiber_g: 11.5
     sugar_g: 11.2
-    sodium_mg: 847
+    sodium_mg: 656
     availableCarb_g: 83.8
   glycemic:
     gi: 52
@@ -186,13 +179,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.6
+    nrf: 38.6
     nr: 49.3
-    lim: 11.7
+    lim: 10.7
     penalties:
       satFat: 7.2
       freeSugar: 0
-      sodium: 4.5
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
@@ -280,11 +273,11 @@ createdAt: "2026-12-22"
 
 1. Heat the sunflower oil in a frying pan and sweat the finely chopped onion until translucent.
 2. Add the crushed garlic and fry briefly until fragrant.
-3. Add the baby spinach and let it wilt. Season with salt and pepper, then take off the heat and let it cool.
-4. In a bowl, mix the ricotta, the egg, a third of the Parmesan and the spinach mixture. Season with nutmeg, salt and pepper.
+3. Add the baby spinach and let it wilt. Season with pepper, then take off the heat and let it cool.
+4. In a bowl, mix the ricotta, the egg, a third of the Parmesan and the spinach mixture. Season with nutmeg and pepper.
 5. **Béchamel:** Heat the olive oil in a saucepan, sprinkle in the flour and cook a pale roux, stirring constantly.
 6. Gradually pour in the oat milk and cook, stirring all the time, into a thick, smooth béchamel.
-7. Season with salt, pepper and a pinch of nutmeg. Finally stir in the chopped fresh basil.
+7. Season with pepper and a pinch of nutmeg. Finally stir in the chopped fresh basil.
 8. Brush an ovenproof dish with a little olive oil.
 9. Spread a little béchamel over the bottom, then lay a layer of lasagne sheets on top.
 10. Spread some of the spinach and ricotta filling over the sheets, pour over some béchamel, then continue layering with lasagne sheets.

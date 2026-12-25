@@ -106,13 +106,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste (optional)
     item: black pepper, to taste
     note: optional
@@ -130,7 +123,7 @@ nutrition:
     carbs_g: 88
     fiber_g: 18.6
     sugar_g: 62.4
-    sodium_mg: 416
+    sodium_mg: 35
     availableCarb_g: 69.4
   glycemic:
     gi: 38
@@ -147,20 +140,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 9
     band: excellent
-    nrf: 88.6
+    nrf: 91.5
     nr: 97.1
-    lim: 8.5
+    lim: 5.6
     penalties:
       satFat: 4.2
       freeSugar: 1.1
-      sodium: 3.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "avocado"

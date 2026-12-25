@@ -116,16 +116,6 @@ ingredients:
     fdcId: 83110866
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 773
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 84.1
     fiber_g: 12.6
     sugar_g: 6.8
-    sodium_mg: 765
+    sodium_mg: 688
     availableCarb_g: 71.6
   glycemic:
     gi: 61
@@ -160,13 +150,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.7
+    nrf: 31.1
     nr: 43.8
-    lim: 13.1
+    lim: 12.7
     penalties:
       satFat: 8.7
       freeSugar: 0.1
-      sodium: 4.3
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -248,5 +238,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cook the brown basmati rice from dry according to the packet instructions. Cut the tempeh into small cubes, chop the onion finely, mince the garlic and grate the ginger. Heat the oil in a frying pan, add the onion and cook for about 2 minutes until soft. Then add the garlic and ginger and fry briefly, about 30 seconds. Stir in the curry paste and the peanut butter and fry a little until fragrant. Pour in the coconut milk and the vegetable broth, stir, and let it simmer gently.
-2. Add the tempeh cubes and cook for about 10 minutes until the sauce thickens. Finally, add the baby spinach (or green beans) and the lime juice and cook for another 2 minutes. Taste and season with salt as needed. Serve with the brown basmati rice.
+2. Add the tempeh cubes and cook for about 10 minutes until the sauce thickens. Finally, add the baby spinach (or green beans) and the lime juice and cook for another 2 minutes. Serve with the brown basmati rice.
 3. For a crispier texture, fry the tempeh separately in a little oil before serving.

@@ -56,16 +56,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.8
     cooking: microwaved
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: microwaved
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 2.5
     fiber_g: 0.6
     sugar_g: 0.9
-    sodium_mg: 534
+    sodium_mg: 382
     availableCarb_g: 1.9
   glycemic:
     gi: 10
@@ -115,26 +105,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 17.7
+    nrf: 19.7
     nr: 41.2
-    lim: 23.5
+    lim: 21.4
     penalties:
       satFat: 16.3
       freeSugar: 0
-      sodium: 7.2
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -205,7 +195,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Grease a microwave-safe mug with the olive oil so the egg does not stick.
-2. Crack the eggs into the mug, add the sour cream, a pinch of salt, freshly ground black pepper and the paprika, then whisk well with a fork until even.
+2. Crack the eggs into the mug, add the sour cream, a pinch of freshly ground black pepper and the paprika, then whisk well with a fork until even.
 3. Stir half of the grated cheese into the egg mixture and sprinkle the other half on top.
 4. Microwave on medium-high (700–800 W) for about 60 seconds. Stop, stir gently, then cook for another 30–45 seconds until the egg is softly set and the cheese has melted on top.
 5. Take out the mug, sprinkle with the finely sliced spring onion and serve warm with fresh toast.

@@ -64,15 +64,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -92,7 +83,7 @@ nutrition:
     carbs_g: 26
     fiber_g: 5.9
     sugar_g: 2.9
-    sodium_mg: 893
+    sodium_mg: 740
     availableCarb_g: 20.1
   glycemic:
     gi: 44
@@ -103,8 +94,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -116,13 +107,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.2
+    nrf: 31.5
     nr: 49.8
-    lim: 19.6
+    lim: 18.3
     penalties:
       satFat: 11.6
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat tortilla"
@@ -198,8 +189,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Clean the zucchini and grate it coarsely into a bowl. Salt it and leave it for 5–8 minutes to release its juice, then squeeze out the excess water thoroughly.
-2. Meanwhile, wash the spinach and set it aside. In a small bowl, beat the eggs with a little salt and pepper.
+1. Clean the zucchini and grate it coarsely into a bowl. Leave it for 5–8 minutes to release its juice, then squeeze out the excess water thoroughly.
+2. Meanwhile, wash the spinach and set it aside. In a small bowl, beat the eggs with a little pepper.
 3. Heat the oil in a medium frying pan (at least 20 cm across) over a medium heat. Add the squeezed zucchini and the spinach and cook for 2–3 minutes, until the zucchini has lost all its moisture and the spinach has wilted.
 4. Pour in the beaten eggs and spread them evenly over the pan. Lay the tortilla on top and press it down gently so the egg sticks to it. Cook for 1–2 minutes until the egg sets, then flip the tortilla in one confident movement so the egg side faces up.
 5. Sprinkle the grated cheese over one half and fold the tortilla in half. Cook for another 1–2 minutes on each side, until golden and crisp and the cheese has melted inside.

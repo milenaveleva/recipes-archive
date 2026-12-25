@@ -72,15 +72,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -109,7 +100,7 @@ nutrition:
     carbs_g: 20.3
     fiber_g: 7.4
     sugar_g: 11
-    sodium_mg: 1687
+    sodium_mg: 1115
     availableCarb_g: 12.8
   glycemic:
     gi: 16
@@ -120,8 +111,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -131,15 +122,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 2
-    band: poor
-    nrf: 15.6
-    nr: 50.7
-    lim: 35.1
+    score: 3
+    band: low
+    nrf: 22.9
+    nr: 50.6
+    lim: 27.8
     penalties:
       satFat: 13.6
       freeSugar: 0
-      sodium: 21.5
+      sodium: 14.2
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -221,9 +212,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Wash the aubergines, cut into 2–3 cm cubes and toss with 2 tablespoons of olive oil and a little salt and pepper. Spread on a lined baking tray and roast for 20 minutes until soft and golden.
+1. Preheat the oven to 200 °C. Wash the aubergines, cut into 2–3 cm cubes and toss with 2 tablespoons of olive oil and a little pepper. Spread on a lined baking tray and roast for 20 minutes until soft and golden.
 2. Meanwhile, heat the remaining 2 tablespoons of olive oil in a frying pan. Add the finely chopped onion and cook for about 5 minutes until translucent. Stir in the crushed garlic and the dried oregano and fry for 1 more minute until fragrant.
-3. Pour the chopped tomatoes over the onion. Season with salt and freshly ground pepper and simmer over low heat for 8–10 minutes until slightly thickened.
+3. Pour the chopped tomatoes over the onion. Season with freshly ground pepper and simmer over low heat for 8–10 minutes until slightly thickened.
 4. Spoon the tomato sauce into a medium baking dish and gently stir in the roasted aubergine. Crumble or slice the feta thickly over the top and sprinkle with an extra pinch of oregano.
 5. Return the dish to the 200 °C oven for 15–20 minutes until the sauce bubbles and the edges of the feta melt and brown lightly.
 6. Take out of the oven, sprinkle with freshly chopped parsley and serve hot with crusty whole-grain sourdough or pita.

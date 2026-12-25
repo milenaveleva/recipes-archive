@@ -91,16 +91,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Flavouring and baking
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 6 g honey
     group: To serve
     quantity: 6
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 51.7
     fiber_g: 5
     sugar_g: 22.8
-    sodium_mg: 104
+    sodium_mg: 79
     availableCarb_g: 45.7
   glycemic:
     gi: 67
@@ -137,19 +127,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 19.6
+    nrf: 19.9
     nr: 30.6
-    lim: 11
+    lim: 10.7
     penalties:
       satFat: 3
       freeSugar: 6.7
-      sodium: 1.4
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -226,7 +216,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Grease a 20 × 30 cm baking dish or pie tin well with 1 tbsp of the olive oil (keep the rest for the batter).
 2. Wash the plums thoroughly, pat them dry, halve or quarter them and remove the stones. Toss them with the ground cinnamon and a tablespoon of the measured honey.
-3. In a mixing bowl, whisk the eggs with the rest of the honey, the vanilla extract and a pinch of salt until frothy.
+3. In a mixing bowl, whisk the eggs with the rest of the honey and the vanilla extract until frothy.
 4. Add the remaining olive oil, then add the whole-wheat flour and the oat milk alternately, a little at a time, to get a smooth, lump-free, runny pancake-like batter.
 5. Arrange the prepared plums cut side up in the greased dish, then carefully pour the runny batter over them.
 6. Bake in the preheated oven for 40–45 minutes, until the pie has set and the top is an appetising golden brown.

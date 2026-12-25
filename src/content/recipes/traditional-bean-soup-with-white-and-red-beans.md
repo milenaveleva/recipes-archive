@@ -129,15 +129,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 349
@@ -148,7 +139,7 @@ nutrition:
     carbs_g: 61.1
     fiber_g: 14.9
     sugar_g: 5.3
-    sodium_mg: 1413
+    sodium_mg: 840
     availableCarb_g: 46.2
   glycemic:
     gi: 37
@@ -159,26 +150,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.9
+    score: 7
+    band: high
+    nrf: 52
     nr: 64.1
-    lim: 19.2
+    lim: 12
     penalties:
       satFat: 1.2
       freeSugar: 0.4
-      sodium: 17.6
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "red kidney beans"
@@ -194,7 +185,7 @@ nutrition:
     copper: 60
     vitK: 38
     folate: 36
-    iron: 32
+    iron: 31
     thiamin: 30
     magnesium: 27
     zinc: 25
@@ -260,7 +251,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the beans thoroughly, then soak the two kinds separately in plenty of water for at least 6 hours, ideally overnight. Then cook each kind in its own pot in lightly salted water until almost tender. Drain and set aside.
+1. Rinse the beans thoroughly, then soak the two kinds separately in plenty of water for at least 6 hours, ideally overnight. Then cook each kind in its own pot in water until almost tender. Drain and set aside.
 2. Peel and finely chop the onion and crush the garlic. In a pot, heat the olive oil over a medium heat and cook the onion, stirring often, until golden. Add the tomato paste, the sweet and hot paprika and the crushed garlic, then sprinkle over the flour. Lower the heat and toast for 1 minute.
-3. Pour in the vegetable stock, raise the heat and add the bay leaves. Add the par-cooked beans, season with salt and pepper, and simmer uncovered over a low heat for another 20 minutes until the flavours come together.
-4. At the end, taste and add more salt if needed. Sprinkle with freshly chopped parsley to serve.
+3. Pour in the vegetable stock, raise the heat and add the bay leaves. Add the par-cooked beans, season with pepper, and simmer uncovered over a low heat for another 20 minutes until the flavours come together.
+4. Sprinkle with freshly chopped parsley to serve.

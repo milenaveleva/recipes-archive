@@ -76,16 +76,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Seasonings
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Seasonings
     quantity: 1
@@ -106,7 +96,7 @@ nutrition:
     carbs_g: 22.6
     fiber_g: 7.9
     sugar_g: 6.6
-    sodium_mg: 1475
+    sodium_mg: 1399
     availableCarb_g: 14.7
   glycemic:
     gi: 14
@@ -130,13 +120,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
+    nrf: 23.9
     nr: 53.9
-    lim: 30.8
+    lim: 30
     penalties:
       satFat: 15.4
       freeSugar: 0
-      sodium: 15.3
+      sodium: 14.5
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -220,7 +210,7 @@ createdAt: "2026-12-22"
 
 1. Clean the mushrooms and cut them into quarters. Wash the zucchini and cut it into half-moons. Halve the cherry tomatoes and crush the garlic.
 2. Heat the olive oil in a large frying pan over medium heat. Add the crushed garlic and the mushrooms and fry for 4–5 minutes until golden brown.
-3. Add the zucchini and the halved cherry tomatoes. Season with oregano, a pinch of salt and freshly ground black pepper. Fry for another 3–4 minutes until the vegetables soften slightly but stay crisp.
+3. Add the zucchini and the halved cherry tomatoes. Season with oregano and a pinch of freshly ground black pepper. Fry for another 3–4 minutes until the vegetables soften slightly but stay crisp.
 4. Take the pan off the heat, crumble the feta over the warm vegetables and serve straight away, on its own or with fresh bread.
 5. Serve with crusty whole-grain sourdough or pita bread for dipping.
 6. Don't wash the mushrooms in water before frying; just wipe them with kitchen paper so they brown nicely.

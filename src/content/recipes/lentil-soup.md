@@ -81,14 +81,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    group: Ingredients
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 232
@@ -99,7 +91,7 @@ nutrition:
     carbs_g: 37.2
     fiber_g: 5.9
     sugar_g: 3.6
-    sodium_mg: 1120
+    sodium_mg: 834
     availableCarb_g: 31.2
   glycemic:
     gi: 30
@@ -111,7 +103,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -121,15 +113,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 17.9
-    nr: 40.8
-    lim: 22.8
+    score: 3
+    band: low
+    nrf: 23.2
+    nr: 40.7
+    lim: 17.5
     penalties:
       satFat: 1.4
       freeSugar: 0.5
-      sodium: 21
+      sodium: 15.6
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -201,9 +193,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the lentils and put them in a pot. Cover with 1 litre of cold water and leave to soak for at least 2 hours. Add a level tablespoon of salt and cook the lentils over medium heat until tender. Then drain them through a sieve.
+1. Rinse the lentils and put them in a pot. Cover with 1 litre of cold water and leave to soak for at least 2 hours. Cook the lentils over medium heat until tender. Then drain them through a sieve.
 2. Finely chop the onion. Slice the garlic thinly. Heat the stock. Finely chop the parsley.
 3. Warm the olive oil in a saucepan over medium heat, add the chopped onion and cook until translucent. Add the garlic and fry for another minute. Add two thirds of the cooked lentils, mix well, pour in 900 ml of the hot stock and simmer over low heat for 5 minutes.
-4. Blend the remaining lentils with the remaining stock using a stick blender, add to the soup, mix well and cook for another 5 minutes. Season with salt and pepper. Sprinkle with the chopped parsley before serving.
+4. Blend the remaining lentils with the remaining stock using a stick blender, add to the soup, mix well and cook for another 5 minutes. Season with pepper. Sprinkle with the chopped parsley before serving.
 5. Don't let the garlic brown too much when frying, or it turns bitter.
 6. The blended lentils thicken the soup, so no roux is needed and the soup is naturally gluten-free. You will need a stick blender.

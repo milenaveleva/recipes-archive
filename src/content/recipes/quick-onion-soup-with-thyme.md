@@ -100,14 +100,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    group: Ingredients
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 20 g spring onions
     group: To serve
     quantity: 20
@@ -136,7 +128,7 @@ nutrition:
     carbs_g: 31.3
     fiber_g: 4.4
     sugar_g: 10.6
-    sodium_mg: 1051
+    sodium_mg: 860
     availableCarb_g: 26.9
   glycemic:
     gi: 47
@@ -147,8 +139,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 59
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -160,13 +152,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
+    nrf: 16.7
     nr: 40.9
-    lim: 27.9
+    lim: 24.2
     penalties:
       satFat: 3
       freeSugar: 4.2
-      sodium: 20.7
+      sodium: 16.9
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
@@ -235,7 +227,7 @@ createdAt: "2026-12-22"
 
 1. Peel the onions, halve them and slice them into thin strips. Heat 1 tablespoon of olive oil in a large saucepan over medium heat. When the oil is hot, add the onions and cook until golden brown (about 6–8 minutes).
 2. When the onions have browned, add the second tablespoon of olive oil, the Dijon mustard, dried thyme, honey and white wine vinegar. Cook over medium heat for another 2–3 minutes.
-3. Pour in the 900 ml vegetable stock and season with salt and pepper to taste. Cover and simmer over low heat for 13–15 minutes.
+3. Pour in the 900 ml vegetable stock and season with pepper to taste. Cover and simmer over low heat for 13–15 minutes.
 4. Divide the soup between 4 bowls and serve hot.
 5. Sprinkle with finely chopped spring onions and serve with toasted sourdough bread.
 6. For a richer flavour, sprinkle a little grated cheese on the toast before it goes into the oven.

@@ -52,16 +52,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp extra virgin olive oil, for greasing the pan
     group: Batter
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 81.2
     fiber_g: 12.6
     sugar_g: 28.4
-    sodium_mg: 113
+    sodium_mg: 75
     availableCarb_g: 64.9
   glycemic:
     gi: 59
@@ -164,13 +154,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
+    nrf: 23.3
     nr: 28.8
-    lim: 5.8
+    lim: 5.5
     penalties:
       satFat: 2.7
       freeSugar: 2.2
-      sodium: 0.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -251,7 +241,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a mixing bowl, whisk the eggs with the honey and the pinch of salt. Add half of the milk and all the flour and whisk until smooth and lump-free. Pour in the rest of the milk to make a thin, runny batter. Let it rest for 15–20 minutes at room temperature.
+1. In a mixing bowl, whisk the eggs with the honey. Add half of the milk and all the flour and whisk until smooth and lump-free. Pour in the rest of the milk to make a thin, runny batter. Let it rest for 15–20 minutes at room temperature.
 2. Lightly grease a frying pan with olive oil and heat it over medium heat. Pour in a small ladle of batter, swirl it round to spread it, and cook both sides until golden. Stack the thin crêpes on a plate and keep them warm.
 3. Peel and core the pears, cut them into small cubes and drizzle with the freshly squeezed lemon juice so they keep their colour and fresh flavour.
 4. Heat the olive oil in a frying pan, add the diced pear and the ground cinnamon, and cook over medium heat for 6–8 minutes until the pear is tender and lightly caramelised but still holds its shape. Roughly chop the walnuts, toast them in a dry frying pan for 2 minutes until fragrant, then stir them into the pear.

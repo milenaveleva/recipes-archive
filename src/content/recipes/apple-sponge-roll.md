@@ -88,16 +88,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Sponge and serving
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 12 g honey
     group: Sponge and serving
     quantity: 12
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 32.3
     fiber_g: 3.7
     sugar_g: 21.2
-    sodium_mg: 57
+    sodium_mg: 38
     availableCarb_g: 27.9
   glycemic:
     gi: 52
@@ -140,13 +130,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15
+    nrf: 15.5
     nr: 31
-    lim: 16
+    lim: 15.6
     penalties:
       satFat: 3
       freeSugar: 11.7
-      sodium: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "apples"
@@ -212,7 +202,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C (top and bottom heat). Line a large baking tray with baking paper and brush it thinly with the olive oil so the cake comes away easily after baking.
 2. Peel and core the apples and grate them coarsely. Gently squeeze out the excess juice by hand, then mix with the ground cinnamon and the freshly squeezed lemon juice.
 3. Spread the seasoned grated apple evenly over the oiled paper, pressing it down gently with a spatula into a compact layer.
-4. Separate the eggs. Beat the yolks with half of the honey and the vanilla extract until pale and fluffy. Whisk the whites with the pinch of salt to soft peaks, then gradually add the remaining honey and whisk to a stiff, glossy meringue.
+4. Separate the eggs. Beat the yolks with half of the honey and the vanilla extract until pale and fluffy. Whisk the whites to soft peaks, then gradually add the remaining honey and whisk to a stiff, glossy meringue.
 5. Fold a third of the meringue into the yolk mixture to loosen it, then gently fold in the rest of the meringue and the sifted whole-wheat flour, taking care not to knock out the air.
 6. Pour the airy sponge batter over the cinnamon apple layer on the tray and smooth it out evenly to the edges.
 7. Bake in the preheated oven at 180 °C for 18–20 minutes, until the sponge is golden, springy and cooked through.

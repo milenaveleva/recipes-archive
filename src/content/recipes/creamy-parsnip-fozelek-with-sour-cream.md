@@ -81,15 +81,6 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -127,7 +118,7 @@ nutrition:
     carbs_g: 40.9
     fiber_g: 10.4
     sugar_g: 13.8
-    sodium_mg: 1051
+    sodium_mg: 469
     availableCarb_g: 28.9
   glycemic:
     gi: 49
@@ -138,26 +129,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.4
-    nr: 63.4
-    lim: 21
+    score: 7
+    band: high
+    nrf: 52.7
+    nr: 63.3
+    lim: 10.7
     penalties:
       satFat: 2
       freeSugar: 0.3
-      sodium: 18.7
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "parsnips"
@@ -236,7 +227,7 @@ createdAt: "2026-11-14"
 
 1. Peel the parsnips and cut them into roughly equal 1.5-2 cm cubes or rounds. Chop the onion finely and crush the garlic.
 2. In a medium saucepan, warm the olive oil, add the finely chopped onion and sweat over low heat until translucent, 3-4 minutes. Add the crushed garlic and fry for another half minute until fragrant.
-3. Add the prepared parsnips to the pot and toss in the olive-oil base for 2 minutes. Pour in the warm vegetable broth, add the bay leaves, then season with salt and pepper to taste.
+3. Add the prepared parsnips to the pot and toss in the olive-oil base for 2 minutes. Pour in the warm vegetable broth, add the bay leaves, then season with pepper to taste.
 4. Cook covered over medium heat for about 12-15 minutes until the parsnips are completely tender but not yet falling apart. Take out 2-3 ladlefuls of vegetables together with the liquid, blend until completely smooth, then pour back into the pot for natural creaminess.
 5. In a small bowl, stir the plant-based sour cream with the flour and a few tablespoons of warm cooking liquid until smooth, to temper it. Slowly pour the mixture into the stew, stirring continuously, then simmer for 2-3 minutes until nicely thickened.
 6. Turn off the heat, remove the bay leaves and drizzle in the fresh lemon juice, which perfectly counterbalances the natural sweetness of the parsnips. Sprinkle with finely chopped fresh parsley and serve warm on its own, with crispy croutons or with a fried egg.

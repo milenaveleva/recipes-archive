@@ -64,14 +64,6 @@ ingredients:
     fdcId: 172688
     matchConfidence: medium
     cooking: baked
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -90,7 +82,7 @@ nutrition:
     carbs_g: 33.7
     fiber_g: 7.2
     sugar_g: 4.9
-    sodium_mg: 693
+    sodium_mg: 312
     availableCarb_g: 26.5
   glycemic:
     gi: 57
@@ -102,25 +94,25 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39
+    nrf: 42.5
     nr: 50.8
-    lim: 11.9
+    lim: 8.4
     penalties:
       satFat: 4.5
       freeSugar: 1
-      sodium: 6.4
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "tofu"
@@ -197,6 +189,6 @@ createdAt: "2026-12-22"
 
 1. Preparation: crumble the tofu into small pieces with your fingers.
 2. Frying: heat the oil in a frying pan, add the tofu and cook for 3–4 minutes.
-3. Seasoning: stir in the oat milk, the nutritional yeast and the turmeric, then season with salt and pepper.
+3. Seasoning: stir in the oat milk, the nutritional yeast and the turmeric, then season with pepper.
 4. Finishing: cook for a further 2–3 minutes, until creamy.
 5. Serving: toast the bread slices and top them with the hot tofu scramble.

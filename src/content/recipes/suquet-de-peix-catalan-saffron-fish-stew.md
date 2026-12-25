@@ -138,16 +138,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Basics
     quantity: 1
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 34.2
     fiber_g: 6
     sugar_g: 6.3
-    sodium_mg: 1180
+    sodium_mg: 608
     availableCarb_g: 28.2
   glycemic:
     gi: 46
@@ -179,26 +169,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 63.1
-    lim: 15.6
+    nrf: 53.7
+    nr: 63
+    lim: 9.3
     penalties:
       satFat: 2.4
       freeSugar: 0.2
-      sodium: 13
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "cod fillets"
@@ -274,10 +264,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the cod into 4–5 cm pieces and season lightly with salt and pepper. Peel the potatoes and slice them into 5 mm rounds. Finely chop the onion and 2 cloves of garlic.
+1. Cut the cod into 4–5 cm pieces and season lightly with pepper. Peel the potatoes and slice them into 5 mm rounds. Finely chop the onion and 2 cloves of garlic.
 2. Toast the almonds in a dry frying pan until golden, then set aside for the picada.
 3. Heat the extra virgin olive oil in a large, deep frying pan. Add the onion and cook over medium heat for 5 minutes. Stir in the remaining 2 cloves of garlic, crushed, and the smoked paprika, fry for half a minute, then add the chopped tomatoes.
-4. Pour in the 100 ml of vegetable broth and the lemon juice and boil for 2 minutes. Add the potato slices and the saffron and pour in the hot vegetable broth. Season with salt and pepper, then cover and simmer over low heat for 15 minutes, until the potatoes are almost tender.
+4. Pour in the 100 ml of vegetable broth and the lemon juice and boil for 2 minutes. Add the potato slices and the saffron and pour in the hot vegetable broth. Season with pepper, then cover and simmer over low heat for 15 minutes, until the potatoes are almost tender.
 5. Make the picada: in a mortar or small food processor, grind the toasted almonds finely with the fresh parsley and 2–3 tablespoons of hot broth from the pan.
 6. Nestle the pieces of cod among the potatoes. Stir the almond and parsley picada into the sauce, then gently swirl the pan so the sauce thickens.
 7. Cover and simmer over low heat for another 6–8 minutes, until the cod is tender and flaky. Serve hot, sprinkled with fresh parsley, with crusty whole-wheat bread.

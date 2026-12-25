@@ -92,15 +92,6 @@ ingredients:
     fdcId: 169134
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 585
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 22.1
     fiber_g: 1.1
     sugar_g: 20.2
-    sodium_mg: 1455
+    sodium_mg: 1379
     availableCarb_g: 21
   glycemic:
     gi: 42
@@ -123,7 +114,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: E
-    points: 27
+    points: 26
     category: general
     version: "2023"
     coverage: 1
@@ -135,13 +126,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4
+    nrf: -3.4
     nr: 32.7
-    lim: 36.7
+    lim: 36.2
     penalties:
       satFat: 20
       freeSugar: 6
-      sodium: 10.8
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -214,7 +205,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the halloumi into fries about 1 cm thick. Pat them thoroughly dry with kitchen paper.
-2. In a bowl, mix the olive oil, crushed garlic, both lots of honey, the rice vinegar, half of the chilli flakes and a pinch of salt.
+2. In a bowl, mix the olive oil, crushed garlic, both lots of honey, the rice vinegar and half of the chilli flakes.
 3. Heat a non-stick pan over a medium-high heat. Fry the halloumi fries dry or in very little oil until golden and crisp on all sides (about 1–2 minutes per side).
 4. Transfer the fries to a serving dish and drizzle with the honey chilli glaze.
 5. Scatter with fresh mint, pomegranate seeds and the remaining chilli flakes. Serve warm.

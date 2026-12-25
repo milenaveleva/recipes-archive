@@ -42,15 +42,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 3 tsp kosher salt
-    quantity: 3
-    unit: tsp
-    item: kosher salt
-    grams: 18.3
-    milliliters: 14.78676
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 39
@@ -61,7 +52,7 @@ nutrition:
     carbs_g: 8.7
     fiber_g: 0.6
     sugar_g: 5.7
-    sodium_mg: 892
+    sodium_mg: 19
     availableCarb_g: 8.1
   glycemic:
     gi: 44
@@ -72,25 +63,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: E
-    points: 20
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: -43.4
-    nr: 78.1
-    lim: 121.4
+    score: 7
+    band: high
+    nrf: 53
+    nr: 77.5
+    lim: 24.5
     penalties:
       satFat: 0.1
       freeSugar: 22.2
-      sodium: 99.1
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "honey"
@@ -146,6 +137,6 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Slice the carrots into thin rounds and pack them into a clean 350–500 ml jar or other non-reactive container.
-2. Bring the vinegar, honey and salt to the boil in a small pan, then lower the heat and stir until the salt has dissolved.
+2. Bring the vinegar and honey to the boil in a small pan, then lower the heat and stir until the honey has dissolved.
 3. Pour the hot brine over the carrots so they are completely covered.
 4. Leave to cool to room temperature, about 30 minutes, then serve or keep in the fridge.

@@ -121,13 +121,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown rice, dry, to serve (optional)
     quantity: 320
     unit: g
@@ -177,17 +170,6 @@ ingredients:
     fdcId: 91006087
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp sea salt (optional)
-    group: Dumplings
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 60 ml water
     group: Dumplings
     quantity: 60
@@ -209,7 +191,7 @@ nutrition:
     carbs_g: 124.7
     fiber_g: 13.5
     sugar_g: 8.1
-    sodium_mg: 1473
+    sodium_mg: 1091
     availableCarb_g: 111.2
   glycemic:
     gi: 58
@@ -221,25 +203,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 38.5
-    lim: 15.1
+    nrf: 25.8
+    nr: 38.4
+    lim: 12.7
     penalties:
       satFat: 5.6
       freeSugar: 0.2
-      sodium: 9.3
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "brown rice, dry, to serve"
@@ -325,9 +307,9 @@ updatedAt: "2026-12-22"
 1. Soak the kidney beans overnight and drain.
 2. Put the beans and broth in a large pot, boil hard for 10 minutes, then simmer uncovered for about 1 hour until soft.
 3. Add the coconut milk, onion, carrot, potato if using, garlic, thyme, allspice, paprika, bay leaf and the whole scotch bonnet, and simmer for 10 minutes.
-4. Meanwhile, whisk the rice flour, potato starch, tapioca, almond flour and salt, if using, in a bowl, then stir in the water to a smooth, non-sticky dough. Pinch off small pieces and roll them into thin, finger-length dumplings.
+4. Meanwhile, whisk the rice flour, potato starch, tapioca and almond flour, if using, in a bowl, then stir in the water to a smooth, non-sticky dough. Pinch off small pieces and roll them into thin, finger-length dumplings.
 5. Drop the dumplings into the stew and simmer for 20–30 minutes until they are cooked through and the sauce has thickened.
-6. Fish out the pepper and bay leaf and season with salt, if using.
+6. Fish out the pepper and bay leaf.
 7. Rinse the brown rice and simmer it in plenty of water for 30–35 minutes until tender, drain, and serve the stew over it.
 8. ¼–½ tsp cayenne can replace the scotch bonnet.
 9. Millet, quinoa or cauliflower rice also go well with the stew.

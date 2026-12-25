@@ -112,16 +112,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Flavouring and baking
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 6 g honey
     group: To serve
     quantity: 6
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 54
     fiber_g: 5.8
     sugar_g: 23.3
-    sodium_mg: 105
+    sodium_mg: 80
     availableCarb_g: 47.6
   glycemic:
     gi: 61
@@ -164,13 +154,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.6
+    nrf: 19
     nr: 29.6
-    lim: 11
+    lim: 10.6
     penalties:
       satFat: 2.9
       freeSugar: 6.7
-      sodium: 1.4
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -248,7 +238,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Grease a 20 × 30 cm baking dish or ceramic pie dish well with the tablespoon of olive oil.
 2. Wash, peel and core the apples and cut them into thin wedges. Drizzle with the juice of half the lemon, grate over the zest, then toss with the ground cinnamon and a tablespoon of the measured honey.
-3. In a mixing bowl, whisk the 4 whole eggs with the rest of the honey, the vanilla extract and a pinch of salt until frothy.
+3. In a mixing bowl, whisk the 4 whole eggs with the rest of the honey and the vanilla extract until frothy.
 4. Drizzle the other tablespoon of olive oil into the egg mixture. Add the flour and the oat milk alternately, a little at a time, until you have a smooth, lump-free, runny pancake-like batter.
 5. Arrange the cinnamon-lemon apple wedges evenly in the greased dish, then carefully and evenly pour the runny batter over them.
 6. Bake in the preheated oven at 180 °C for 40–45 minutes, until the centre has set and the top is an appetising golden brown.

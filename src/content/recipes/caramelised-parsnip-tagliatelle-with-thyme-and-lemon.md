@@ -90,15 +90,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -118,7 +109,7 @@ nutrition:
     carbs_g: 79.6
     fiber_g: 13.5
     sugar_g: 9.6
-    sodium_mg: 744
+    sodium_mg: 171
     availableCarb_g: 65.1
   glycemic:
     gi: 50
@@ -129,26 +120,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
+    nrf: 29.8
     nr: 34.9
-    lim: 9.3
+    lim: 5.1
     penalties:
       satFat: 3.8
       freeSugar: 0
-      sodium: 5.5
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -160,7 +151,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 130
+    manganese: 129
     selenium: 119
     copper: 70
     niacin: 41
@@ -232,9 +223,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the parsnips, quarter them lengthways and cut into thin slices or half-moons. Crush or finely chop the garlic. Toast the walnuts in a dry pan for 2–3 minutes until fragrant, then chop roughly.
-2. Bring a large pan of salted water to the boil and cook the tagliatelle al dente according to the packet. Before draining, scoop out about 150 ml of the starchy cooking water.
+2. Bring a large pan of water to the boil and cook the tagliatelle al dente according to the packet. Before draining, scoop out about 150 ml of the starchy cooking water.
 3. In a wide frying pan, heat the 2 tablespoons of olive oil and half of the remaining olive oil. Add the parsnip and the picked thyme leaves. Fry over medium heat for 8–10 minutes, until the parsnip is golden and sweetly caramelised, crisp outside and soft inside.
-4. Add the garlic and fry for 1 more minute, taking care it does not burn. Season with the salt and freshly ground black pepper.
+4. Add the garlic and fry for 1 more minute, taking care it does not burn. Season with the freshly ground black pepper.
 5. Add the drained hot tagliatelle to the pan with the rest of the olive oil, the grated lemon zest and a little lemon juice. Pour in some of the reserved cooking water, sprinkle with most of the Parmesan and toss vigorously for 1–2 minutes, until a silky, glossy emulsion coats the pasta.
 6. Serve straight away, topped with the crunchy toasted walnuts, extra Parmesan and a few fresh thyme leaves.
 7. Fry the parsnip rather than stewing it, so it develops a caramelised crust; its natural sweetness pairs beautifully with the salty Parmesan and fresh lemon.

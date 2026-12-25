@@ -138,16 +138,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Seasoning and serving
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 300
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 12.3
     fiber_g: 3.3
     sugar_g: 6.7
-    sodium_mg: 1255
+    sodium_mg: 683
     availableCarb_g: 9
   glycemic:
     gi: 23
@@ -169,8 +159,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 34
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -180,15 +170,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 3
-    band: low
-    nrf: 25.1
+    score: 5
+    band: moderate
+    nrf: 33.3
     nr: 61.6
-    lim: 36.6
+    lim: 28.3
     penalties:
       satFat: 16
       freeSugar: 2.3
-      sodium: 18.2
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -272,7 +262,7 @@ createdAt: "2026-12-22"
 3. In a deep saucepan, combine the vegetable stock and coconut milk. Add the bruised lemongrass, the ginger slices, the crushed garlic and half of the sliced chilli. Bring to the boil over medium heat.
 4. When the soup boils, turn the heat down and simmer for 8–10 minutes so the aromatics infuse the coconut base.
 5. Stir in the soy sauce and honey. Add the sliced mushrooms and the tofu cubes and cook over low heat for another 5–6 minutes, until the mushrooms soften and the tofu takes on the spicy flavours.
-6. Turn off the heat, squeeze in the fresh lime juice and season with salt to taste. (Add the lime juice at the end so it keeps its fresh aroma and does not turn bitter.)
+6. Turn off the heat, squeeze in the fresh lime juice. (Add the lime juice at the end so it keeps its fresh aroma and does not turn bitter.)
 7. Ladle the hot, fragrant soup into deep bowls, making sure each portion gets creamy broth, tofu cubes and mushroom slices. Leave the woody lemongrass and ginger pieces in the pot or the bowl: they are only there for flavour.
 8. Sprinkle with freshly chopped coriander leaves, the reserved spring onion greens and the remaining chilli. Serve with fresh lime wedges on the side.
 9. For crispier tofu, fry the cubes in a little oil until golden before cooking and place them on top of the soup only when serving.

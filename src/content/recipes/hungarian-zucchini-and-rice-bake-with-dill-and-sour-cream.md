@@ -109,16 +109,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning and basics
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 42.6
     fiber_g: 5.7
     sugar_g: 7.6
-    sodium_mg: 933
+    sodium_mg: 361
     availableCarb_g: 37
   glycemic:
     gi: 55
@@ -150,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.6
+    nrf: 39.9
     nr: 54.1
-    lim: 19.6
+    lim: 14.2
     penalties:
       satFat: 10.8
       freeSugar: 0
-      sodium: 8.8
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -190,8 +180,8 @@ nutrition:
     zinc: 32
     selenium: 32
     vitE: 30
-    calcium: 28
     magnesium: 28
+    calcium: 27
     thiamin: 24
     niacin: 23
     folate: 22
@@ -252,10 +242,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the rice in twice its volume of lightly salted water until tender, then set aside covered to rest.
-2. Wash the zucchini, trim the ends and slice into rounds about half a centimetre thick. Salt lightly and leave for 10 minutes, then blot off the excess liquid with kitchen paper.
-3. Heat the sunflower oil in a frying pan, add the finely chopped onion and cook until translucent. Add the crushed garlic and the sweet paprika, then toss with the cooked rice and season with salt and pepper to taste.
-4. Mix the sour cream with the whole egg, the finely chopped fresh dill and a pinch of salt.
+1. Cook the rice in twice its volume of water until tender, then set aside covered to rest.
+2. Wash the zucchini, trim the ends and slice into rounds about half a centimetre thick. Leave for 10 minutes, then blot off the excess liquid with kitchen paper.
+3. Heat the sunflower oil in a frying pan, add the finely chopped onion and cook until translucent. Add the crushed garlic and the sweet paprika, then toss with the cooked rice and season with pepper to taste.
+4. Mix the sour cream with the whole egg and the finely chopped fresh dill.
 5. Lightly oil a medium baking tray or dish. Lay half of the zucchini slices on the bottom, spread the seasoned onion rice evenly over them, then cover with the remaining zucchini.
 6. Pour the dill and sour cream topping evenly over the layers, then sprinkle with the grated Trappista cheese.
 7. Bake in an oven preheated to 180 °C for 30–35 minutes, until the zucchini is tender and the cheese on top is nicely golden. Leave to rest for 10 minutes before serving so it slices neatly.

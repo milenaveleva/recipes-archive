@@ -91,14 +91,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -117,7 +109,7 @@ nutrition:
     carbs_g: 7.5
     fiber_g: 2.5
     sugar_g: 1.7
-    sodium_mg: 790
+    sodium_mg: 408
     availableCarb_g: 5
   glycemic:
     gi: 16
@@ -128,26 +120,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
+    nrf: 28
     nr: 36.8
-    lim: 11.2
+    lim: 8.8
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 5.1
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -227,11 +219,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First make a brine with 3 litres of water and 200 g of salt.
-2. Put the cleaned fish, scored lengthwise along their lateral line on both sides, into the brine for 2 hours.
-3. Take them out of the brine and pat them dry.
-4. Heat the olive oil in a non-stick pan and fry the fish until golden on both sides, turning them only once and not moving or poking them in between.
-5. Once browned, take them out and put them in a hot oven on a tray for 5 minutes. Add the second batch of olive oil to the pan and let it warm until fragrant, then add the capers, the garlic, a little lemon juice, pepper and the freshly chopped herbs. You can also grate in a little lemon zest at the end.
-6. For looks, you can also sear the lemons served with the fish in a griddle pan or on the grill.
-7. If you have a non-stick roasting tin, the fish can be cooked in the oven: heat the tin in a very hot oven, add the oil and the fish, roast at 220-250°C, and after about 5 minutes, once lightly browned, turn them and add the remaining oil and the other ingredients.
-8. Brining does fish a lot of good, and is worth using in other recipes too. Any salad, vegetables (even grilled) or potatoes go well on the side.
+1. Score the cleaned fish lengthwise along their lateral line on both sides.
+2. Pat them dry.
+3. Heat the olive oil in a non-stick pan and fry the fish until golden on both sides, turning them only once and not moving or poking them in between.
+4. Once browned, take them out and put them in a hot oven on a tray for 5 minutes. Add the second batch of olive oil to the pan and let it warm until fragrant, then add the capers, the garlic, a little lemon juice, pepper and the freshly chopped herbs. You can also grate in a little lemon zest at the end.
+5. For looks, you can also sear the lemons served with the fish in a griddle pan or on the grill.
+6. If you have a non-stick roasting tin, the fish can be cooked in the oven: heat the tin in a very hot oven, add the oil and the fish, roast at 220-250°C, and after about 5 minutes, once lightly browned, turn them and add the remaining oil and the other ingredients.
+7. Brining does fish a lot of good, and is worth using in other recipes too. Any salad, vegetables (even grilled) or potatoes go well on the side.

@@ -101,16 +101,6 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 79.3
     fiber_g: 11.1
     sugar_g: 8.6
-    sodium_mg: 2147
+    sodium_mg: 2071
     availableCarb_g: 68.3
   glycemic:
     gi: 67
@@ -148,20 +138,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 2
     band: poor
-    nrf: 18.9
+    nrf: 19.3
     nr: 40.8
-    lim: 21.9
+    lim: 21.5
     penalties:
       satFat: 9.1
       freeSugar: 1.2
-      sodium: 11.6
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
@@ -247,9 +237,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the stale bread into small cubes of about 1 cm. Whisk the eggs into the lukewarm oat milk with a pinch of salt and pepper and pour over the bread. Leave for 5–10 minutes so the bread softens and soaks up the liquid.
+1. Cut the stale bread into small cubes of about 1 cm. Whisk the eggs into the lukewarm oat milk with a pinch of pepper and pour over the bread. Leave for 5–10 minutes so the bread softens and soaks up the liquid.
 2. Add the crumbled sheep curd cheese, the crushed garlic, two-thirds of the finely chopped dill and the flour. Knead together well: the mixture should be soft but easy to shape (if it is too soft, add a little more flour).
-3. Bring a large pan of lightly salted water to the boil. With wet hands, shape walnut- to ping-pong-ball-sized dumplings. Cook them in gently simmering water for about 6–8 minutes; once they float, cook for 2 more minutes, then lift them out with a slotted spoon.
+3. Bring a large pan of water to the boil. With wet hands, shape walnut- to ping-pong-ball-sized dumplings. Cook them in gently simmering water for about 6–8 minutes; once they float, cook for 2 more minutes, then lift them out with a slotted spoon.
 4. Heat the olive oil in a wide frying pan over medium heat and toss the drained dumplings in it until lightly golden.
 5. Divide the warm dumplings between deep plates. Spoon plenty of cool plant-based sour cream over the top and scatter with the remaining dill. Season with freshly ground black pepper and serve straight away.
 6. Any stale bread or rolls work here, including whole-grain sourdough.

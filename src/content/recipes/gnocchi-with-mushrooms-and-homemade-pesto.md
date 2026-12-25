@@ -100,16 +100,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 55.6
     fiber_g: 5.3
     sugar_g: 6.5
-    sodium_mg: 504
+    sodium_mg: 466
     availableCarb_g: 50.3
   glycemic:
     gi: 54
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
+    nrf: 22.4
     nr: 31
-    lim: 8.9
+    lim: 8.6
     penalties:
       satFat: 5.1
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -245,10 +235,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the mushrooms, trim the ends of the stalks and slice the caps.
-2. Heat about 1 tablespoon of the olive oil in a frying pan and fry the mushroom slices. Season with salt and pepper to taste.
-3. Make the pesto: put the washed leaves (spinach or rocket), the walnuts, almonds, the remaining olive oil (5 tablespoons), the garlic, the lime juice and grated zest, a little salt and most of the coarsely grated cheese (keep a little back for serving) in a food processor or blender.
+2. Heat about 1 tablespoon of the olive oil in a frying pan and fry the mushroom slices. Season with pepper to taste.
+3. Make the pesto: put the washed leaves (spinach or rocket), the walnuts, almonds, the remaining olive oil (5 tablespoons), the garlic, the lime juice and grated zest and most of the coarsely grated cheese (keep a little back for serving) in a food processor or blender.
 4. Blend the pesto ingredients. It does not need to be completely smooth; it is nicer with a little texture.
-5. Cook the gnocchi in lightly salted water according to the packet instructions (usually until they rise to the surface).
+5. Cook the gnocchi in water according to the packet instructions (usually until they rise to the surface).
 6. Drain the cooked gnocchi and immediately toss with the fried mushrooms in the pan.
 7. Divide between plates and stir in the fresh homemade pesto.
 8. Garnish with fresh leaves, herbs or the reserved grated cheese.

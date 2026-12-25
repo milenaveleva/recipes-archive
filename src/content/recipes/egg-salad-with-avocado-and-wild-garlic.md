@@ -101,15 +101,6 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 185
@@ -120,7 +111,7 @@ nutrition:
     carbs_g: 17.5
     fiber_g: 2.4
     sugar_g: 0.6
-    sodium_mg: 234
+    sodium_mg: 215
     availableCarb_g: 15
   glycemic:
     gi: 65
@@ -143,13 +134,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.2
+    nrf: 26.7
     nr: 38.7
-    lim: 12.5
+    lim: 12
     penalties:
       satFat: 6.9
       freeSugar: 0.1
-      sodium: 5.5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -228,7 +219,7 @@ createdAt: "2026-12-22"
 3. Peel and stone the avocado and dice it too. Drizzle it straight away with the lemon juice so it does not brown.
 4. Gently mix the egg with the avocado.
 5. Add the mustard, the coconut milk and the finely chopped wild garlic, setting a few leaves aside for serving.
-6. Mix well, then season to taste with salt and white pepper.
-7. In a small bowl, mix the olive oil with a pinch of salt and the remaining chopped wild garlic.
+6. Mix well, then season to taste with white pepper.
+7. In a small bowl, mix the olive oil with the remaining chopped wild garlic.
 8. Toast the baguette until crisp, drizzle with the flavoured olive oil and serve with the fresh egg salad, garnished with pea shoots.
 9. When wild garlic is out of season, use chives and a little garlic instead.

@@ -148,16 +148,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dressing and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1/2 tsp ground black pepper
     group: Dressing and spices
     quantity: 0.5
@@ -178,7 +168,7 @@ nutrition:
     carbs_g: 52.9
     fiber_g: 19.2
     sugar_g: 14.5
-    sodium_mg: 1369
+    sodium_mg: 797
     availableCarb_g: 33.7
   glycemic:
     gi: 47
@@ -190,25 +180,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
+    nrf: 38.8
     nr: 52.3
-    lim: 17.9
+    lim: 13.5
     penalties:
       satFat: 7.4
       freeSugar: 0.1
-      sodium: 10.3
+      sodium: 6
     coverage: 1
     energySources:
       - name: "beluga lentils"
@@ -291,10 +281,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C and line a baking tray with baking paper. Peel the beetroot, cut it into even cubes of about 1.5 cm and toss with 2 tablespoons of the olive oil, the dried thyme, half of the ground cumin, the salt and some freshly ground black pepper. Spread out on the tray and roast for 25–30 minutes until golden and tender.
+1. Preheat the oven to 200 °C and line a baking tray with baking paper. Peel the beetroot, cut it into even cubes of about 1.5 cm and toss with 2 tablespoons of the olive oil, the dried thyme, half of the ground cumin and the some freshly ground black pepper. Spread out on the tray and roast for 25–30 minutes until golden and tender.
 2. While the beetroot roasts, rinse the beluga lentils well in cold water in a sieve. Put them in a small saucepan with twice their volume of water and the rest of the ground cumin, bring to the boil, then simmer gently, covered, for 20 minutes until tender but still pleasantly firm. Drain and leave to cool to room temperature.
 3. Toast the walnuts with the sesame seeds in a dry frying pan for 2–3 minutes until fragrant, then chop the walnuts roughly. Halve the pomegranate and take out the crunchy seeds. Slice the red onion into wafer-thin half-moons and finely chop the fresh mint and parsley.
-4. In a small bowl, whisk the freshly squeezed lemon juice with the remaining 2 tablespoons of olive oil and a pinch of salt and black pepper until you have a silky emulsion.
+4. In a small bowl, whisk the freshly squeezed lemon juice with the remaining 2 tablespoons of olive oil and a pinch of black pepper until you have a silky emulsion.
 5. In a large salad bowl, combine the warm beluga lentils, the baby spinach, half of the thinly sliced red onion and the chopped mint and parsley. Drizzle with the lemon dressing and toss gently.
 6. Pile the salad onto plates, spread the spiced roasted beetroot over it, crumble the creamy feta on top and finally sprinkle with the toasted walnut and sesame mix and the ruby pomegranate seeds. Serve straight away, warm or at room temperature.
 7. Beluga lentils are perfect for salads because they hold their shape while cooking and keep their firm texture and elegant caviar-like look.

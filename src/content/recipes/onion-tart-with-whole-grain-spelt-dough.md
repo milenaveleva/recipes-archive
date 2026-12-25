@@ -73,16 +73,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -114,7 +104,7 @@ nutrition:
     carbs_g: 47.3
     fiber_g: 6.4
     sugar_g: 3.9
-    sodium_mg: 96
+    sodium_mg: 58
     availableCarb_g: 40.9
   glycemic:
     gi: 53
@@ -138,13 +128,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
+    nrf: 33.5
     nr: 36.4
-    lim: 3.5
+    lim: 2.9
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -204,7 +194,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the onions and cut them into thin slices. In a large frying pan, heat the 2 tbsp olive oil over medium heat, then add the onions and the thyme. Turn the heat down and cook gently for 9-10 minutes, stirring now and then.
-2. Meanwhile, preheat the oven to 180-185 °C and line a baking tray (about 30 x 40 cm) with baking paper. In a large bowl, mix 30 g Greek yogurt, 200 g spelt flour, the 130 ml water, the baking powder, salt and pepper. Knead into an elastic, non-sticky dough.
+2. Meanwhile, preheat the oven to 180-185 °C and line a baking tray (about 30 x 40 cm) with baking paper. In a large bowl, mix 30 g Greek yogurt, 200 g spelt flour, the 130 ml water, the baking powder and pepper. Knead into an elastic, non-sticky dough.
 3. When the onion mixture is ready, turn off the heat. Dust a work surface with the remaining 20 g flour, roll the dough out to about 1 cm thick and lay it on the tray. Spread the dough with the remaining 70 g yogurt and scatter the onion mixture evenly over it. Bake for 30-35 minutes at 180-185 °C.
 4. Take it out of the oven, cut into 4 portions and serve warm.
 5. Before spreading the yogurt on the dough, you can stir in 2 crushed garlic cloves and some fresh thyme for a more intense flavour.

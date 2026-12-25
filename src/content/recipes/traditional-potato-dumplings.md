@@ -57,16 +57,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 352
@@ -77,7 +67,7 @@ nutrition:
     carbs_g: 60.3
     fiber_g: 7.9
     sugar_g: 1.6
-    sodium_mg: 416
+    sodium_mg: 35
     availableCarb_g: 52.4
   glycemic:
     gi: 73
@@ -89,24 +79,24 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.9
-    nr: 43
-    lim: 7.1
+    nrf: 40.6
+    nr: 42.9
+    lim: 2.4
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 5.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -177,9 +167,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of well-salted water to the boil for the dumplings.
-2. In another pot, boil the potatoes in their skins until half-cooked. Once cool, peel them and grate them finely onto a board or into a large bowl. Add the starch, the flour, the eggs and 1 teaspoon of salt, and knead everything as quickly as possible into a soft but firm dough.
-3. On a floured surface, shape the dough into round dumplings about 5 cm across and put them straight into the boiling salted water. Cook for 6–7 minutes. Lift the cooked dumplings out with a slotted spoon into a dish with the olive oil and turn them in it so they do not dry out.
+1. Bring a large pot of water to the boil for the dumplings.
+2. In another pot, boil the potatoes in their skins until half-cooked. Once cool, peel them and grate them finely onto a board or into a large bowl. Add the starch, the flour and the eggs, and knead everything as quickly as possible into a soft but firm dough.
+3. On a floured surface, shape the dough into round dumplings about 5 cm across and put them straight into the boiling water. Cook for 6–7 minutes. Lift the cooked dumplings out with a slotted spoon into a dish with the olive oil and turn them in it so they do not dry out.
 4. The dough should be neither too stiff nor too soft: add the flour gradually to get the right consistency. Potato dough tends to soften, so work quickly.
 5. Cold dumplings can be reheated over steam, and they also freeze well.
 6. Let the potatoes cool completely before making the dough, and do not overcook them.

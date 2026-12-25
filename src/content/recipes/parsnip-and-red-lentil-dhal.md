@@ -129,16 +129,6 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -178,7 +168,7 @@ nutrition:
     carbs_g: 133.1
     fiber_g: 17.3
     sugar_g: 13.1
-    sodium_mg: 1200
+    sodium_mg: 628
     availableCarb_g: 115.2
   glycemic:
     gi: 51
@@ -190,7 +180,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -200,15 +190,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 29.8
+    score: 5
+    band: moderate
+    nrf: 33
     nr: 40.9
-    lim: 11.1
+    lim: 7.9
     penalties:
       satFat: 4.3
       freeSugar: 0.1
-      sodium: 6.7
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -292,9 +282,9 @@ createdAt: "2026-12-22"
 
 1. Peel the parsnips and onion and cut them into small cubes. Peel the ginger and garlic and grate them finely. Rinse the red lentils well under cold running water in a fine sieve.
 2. Heat the olive oil in a deep pot over medium heat. Add the chopped onion and cook until translucent, about 4–5 minutes. Stir in the grated ginger, the crushed garlic, the turmeric, the cumin and the garam masala, and fry for half a minute, stirring constantly, until fragrant.
-3. Stir in the diced parsnip and the rinsed lentils. Add the chopped tomatoes and the hot vegetable stock. Season with salt to taste, bring to the boil, then turn the heat down low and simmer, covered and stirring occasionally, for about 20 minutes, until the parsnip and lentils are completely tender.
-4. Pour in the thick coconut milk and cook for another 5 minutes over low heat, until the sauce is silky and creamy. Taste, and adjust the salt or add a little fresh lime juice if needed.
-5. While the dhal cooks, steam the basmati rice, covered, in twice its volume of lightly salted water until done, then fluff the grains with a fork.
+3. Stir in the diced parsnip and the rinsed lentils. Add the chopped tomatoes and the hot vegetable stock. Bring to the boil, then turn the heat down low and simmer, covered and stirring occasionally, for about 20 minutes, until the parsnip and lentils are completely tender.
+4. Pour in the thick coconut milk and cook for another 5 minutes over low heat, until the sauce is silky and creamy. Taste, and adjust add a little fresh lime juice if needed.
+5. While the dhal cooks, steam the basmati rice, covered, in twice its volume of water until done, then fluff the grains with a fork.
 6. Spoon the hot, fragrant parsnip dhal into deep bowls next to the steaming rice. Scatter generously with roughly chopped fresh coriander and serve with fresh lime wedges.
 7. The natural sweetness of parsnip pairs wonderfully with the spicy Indian seasoning and creamy coconut milk. For an even silkier texture, blend a third of the dhal with a stick blender before serving.
 8. Great for meal prep: the flavours deepen by the next day. It keeps for 3–4 days in an airtight box in the fridge; loosen it with a little water or stock when reheating.

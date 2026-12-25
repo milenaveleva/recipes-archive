@@ -97,16 +97,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 673
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 57.1
     fiber_g: 9.1
     sugar_g: 8.7
-    sodium_mg: 1338
+    sodium_mg: 1262
     availableCarb_g: 48
   glycemic:
     gi: 59
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.5
+    nrf: 25
     nr: 47
-    lim: 22.5
+    lim: 22
     penalties:
       satFat: 12.6
       freeSugar: 1.2
-      sodium: 8.6
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "slices whole-wheat sandwich bread"
@@ -225,7 +215,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the contact grill to medium-high.
-2. Drain the tuna and put it in a medium bowl. Mix in the cream cheese, Dijon mustard, grated Edam, thawed spinach and sweetcorn. Season with salt and pepper and mix well. Wash the tomato and cut it into thin slices.
+2. Drain the tuna and put it in a medium bowl. Mix in the cream cheese, Dijon mustard, grated Edam, thawed spinach and sweetcorn. Season with pepper and mix well. Wash the tomato and cut it into thin slices.
 3. Divide the tuna cream between 4 slices of bread. Place 1-2 tomato slices on each, then cover with the remaining 4 slices of bread.
 4. Put the sandwiches in the grill and toast for 2-3 minutes until the bread is crisp and the cheese has melted. Serve immediately.
 5. If you do not have a contact grill, you can make them in a frying pan: toast both sides golden in a little olive oil, pressing the sandwiches down with a heavy lid.

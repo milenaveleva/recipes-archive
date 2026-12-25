@@ -128,17 +128,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 2 pinches salt (for cooking and the dressing)
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    note: for cooking and the dressing
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 336
@@ -149,7 +138,7 @@ nutrition:
     carbs_g: 20.7
     fiber_g: 5.2
     sugar_g: 4.2
-    sodium_mg: 448
+    sodium_mg: 372
     availableCarb_g: 15.7
   glycemic:
     gi: 48
@@ -166,20 +155,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 49.9
+    nrf: 50.8
     nr: 60.9
-    lim: 11
+    lim: 10.1
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 5.8
+      sodium: 4.8
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
@@ -261,9 +250,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the potatoes on to boil first: wash them well under running water (do not peel), put them in a small saucepan, cover with water and bring to the boil. Meanwhile quarter the tomatoes and cut the Little Gem lettuce into smaller pieces. When the water boils, salt it, turn the heat down to medium, cover and cook the potatoes for 14-15 minutes.
+1. Put the potatoes on to boil first: wash them well under running water (do not peel), put them in a small saucepan, cover with water and bring to the boil. Meanwhile quarter the tomatoes and cut the Little Gem lettuce into smaller pieces. When the water boils, turn the heat down to medium, cover and cook the potatoes for 14-15 minutes.
 2. While the potatoes cook, prepare the eggs: put them in a small saucepan, cover with water, bring to the boil and cook for 7-8 minutes over medium-high heat. Cool them straight away in cold water.
 3. About 2 minutes before the potatoes are done, add the green beans to the pan. When both are cooked, drain and cool them under running water. Then cut each potato in half.
-4. Make the dressing: peel the garlic and press it into a large bowl. Add the red wine vinegar, the Dijon mustard, the olive oil, the salt and the pepper, and whisk thoroughly with a hand whisk.
+4. Make the dressing: peel the garlic and press it into a large bowl. Add the red wine vinegar, the Dijon mustard, the olive oil and the pepper, and whisk thoroughly with a hand whisk.
 5. Add the halved potatoes, the green beans and the black olives to the dressing. Drain the tuna and add it to the bowl. Finally add the tomatoes and the Little Gem lettuce, and toss everything gently.
 6. Quarter the cooled eggs. Divide the salad into 4 portions, top each with 3 egg quarters and serve.

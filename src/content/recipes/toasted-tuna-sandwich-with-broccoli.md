@@ -89,16 +89,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: grilled
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
 nutrition:
   perServing:
     energyKcal: 383
@@ -109,7 +99,7 @@ nutrition:
     carbs_g: 32.2
     fiber_g: 5
     sugar_g: 3.6
-    sodium_mg: 820
+    sodium_mg: 743
     availableCarb_g: 27.1
   glycemic:
     gi: 56
@@ -133,13 +123,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.4
+    nrf: 35.2
     nr: 52.3
-    lim: 17.9
+    lim: 17.1
     penalties:
       satFat: 7.3
       freeSugar: 1.4
-      sodium: 9.3
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
@@ -213,7 +203,7 @@ createdAt: "2026-12-22"
 
 1. First make the tuna spread. Finely grate the Edam and put it in a large bowl.
 2. Wash the broccoli and spring onion, chop them finely and add them to the cheese.
-3. Add the drained tuna, the olive oil, the plant-based sour cream, salt and pepper, and mix everything together thoroughly.
+3. Add the drained tuna, the olive oil, the plant-based sour cream and pepper, and mix everything together thoroughly.
 4. Preheat a contact grill. Assemble the sandwiches: spread the tuna mixture evenly over two slices of bread, then cover with the other two slices.
 5. Put the sandwiches in the preheated grill and toast for 3-6 minutes, until golden brown and crisp.
 6. Serve the sandwiches straight away, with fresh vegetables if you like.

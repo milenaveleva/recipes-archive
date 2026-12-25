@@ -42,13 +42,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 4 g parsley, fresh, chopped, to serve
     quantity: 4
     unit: g
@@ -209,14 +202,6 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    group: Cheese sauce
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 633
@@ -227,7 +212,7 @@ nutrition:
     carbs_g: 137.5
     fiber_g: 19.1
     sugar_g: 13
-    sodium_mg: 839
+    sodium_mg: 458
     availableCarb_g: 118.3
   glycemic:
     gi: 68
@@ -238,26 +223,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 7
     band: high
-    nrf: 57.9
+    nrf: 60.5
     nr: 64.5
-    lim: 6.6
+    lim: 4
     penalties:
       satFat: 0.3
       freeSugar: 0.5
-      sodium: 5.8
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -341,8 +326,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Make or reheat 1½ cups of bean chili: cook the soaked kidney beans until tender, soften the onion and garlic in a little water, stir in the tomato paste, then simmer with the crushed tomatoes, beans, cumin and paprika for 20–30 minutes until thick.
-2. Heat the oven to 220°C (425°F) and line a large tray with baking paper. Toss the fries with the paprika, oregano and salt.
+2. Heat the oven to 220°C (425°F) and line a large tray with baking paper. Toss the fries with the paprika and oregano.
 3. Spread the fries out in a single layer and bake for 30–35 minutes, turning once, until crisp and browned.
-4. For the sauce, whisk the almond milk, arrowroot, onion powder, garlic powder, paprika, turmeric, lemon juice, coconut aminos and salt in a small pan. Bring to a boil, then simmer, stirring, for 1–2 minutes until thick. Thin with a little more almond milk if you like.
+4. For the sauce, whisk the almond milk, arrowroot, onion powder, garlic powder, paprika, turmeric, lemon juice and coconut aminos in a small pan. Bring to a boil, then simmer, stirring, for 1–2 minutes until thick. Thin with a little more almond milk if you like.
 5. Pile the fries on a platter, spoon over the chili, drizzle with the sauce and scatter with parsley.
 6. Any leftover bean chili works for the topping.

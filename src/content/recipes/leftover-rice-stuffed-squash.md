@@ -100,16 +100,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 57.3
     fiber_g: 14.5
     sugar_g: 14.7
-    sodium_mg: 824
+    sodium_mg: 252
     availableCarb_g: 42.7
   glycemic:
     gi: 39
@@ -142,25 +132,25 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 50.9
-    nr: 68.7
-    lim: 17.7
+    nrf: 56.7
+    nr: 68.6
+    lim: 11.9
     penalties:
       satFat: 9.3
       freeSugar: 0
-      sodium: 8.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "Hokkaido squashes"
@@ -177,7 +167,7 @@ nutrition:
     manganese: 48
     vitC: 42
     vitB6: 37
-    copper: 34
+    copper: 33
     potassium: 31
     riboflavin: 30
     phosphorus: 30
@@ -244,13 +234,13 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in plenty of boiling salted water until tender; drain.
-2. Preheat the oven to 200 °C. Wash the squashes, halve them lengthwise and scoop out the seeds with a spoon. Place the halves cut side up on a tray lined with baking paper, sprinkle lightly with a pinch of salt and bake for 20 minutes, until slightly softened.
+1. Cook the brown rice in plenty of boiling water until tender; drain.
+2. Preheat the oven to 200 °C. Wash the squashes, halve them lengthwise and scoop out the seeds with a spoon. Place the halves cut side up on a tray lined with baking paper and bake for 20 minutes, until slightly softened.
 3. When the squash is pre-baked, carefully scoop out a little of the flesh with a spoon to deepen the hollow (leave a rim of about 1.5 cm along the skin) and cut the scooped flesh into small cubes.
 4. Heat the olive oil in a pan, add the finely chopped onion and 2 cloves of crushed garlic and cook over medium heat until translucent, 3–4 minutes.
-5. Add the diced squash flesh to the onion base and fry for 3–4 minutes. Sprinkle with the sweet paprika, salt and freshly ground black pepper, then stir in the leftover cooked rice from the fridge.
+5. Add the diced squash flesh to the onion base and fry for 3–4 minutes. Sprinkle with the sweet paprika and freshly ground black pepper, then stir in the leftover cooked rice from the fridge.
 6. Take the pan off the heat and fold in half of the plant-based sour cream (about 75 g), the finely chopped parsley and half of the grated Trappista cheese.
 7. Spoon the rich, spiced rice filling into the hollows of the pre-baked squash halves, slightly heaped on top.
-8. Mix the remaining sour cream with 1 clove of crushed garlic and a pinch of salt, spoon it over the filling and sprinkle generously with the rest of the grated cheese.
+8. Mix the remaining sour cream with 1 clove of crushed garlic, spoon it over the filling and sprinkle generously with the rest of the grated cheese.
 9. Return the tray to the 200 °C oven for 15 minutes, until the cheese is melted, golden and crisp on top. Serve hot, garnished with fresh parsley.
 10. With Hokkaido squash the skin becomes completely edible after baking, so it needs no peeling. With butternut squash, scoop the soft flesh out of the skin as you eat.

@@ -111,16 +111,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Spices and fat
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 12.7
     fiber_g: 3.6
     sugar_g: 4.5
-    sodium_mg: 681
+    sodium_mg: 643
     availableCarb_g: 9.1
   glycemic:
     gi: 29
@@ -165,13 +155,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.2
+    nrf: 22.9
     nr: 40.8
-    lim: 18.6
+    lim: 17.9
     penalties:
       satFat: 5.6
       freeSugar: 0.5
-      sodium: 12.6
+      sodium: 11.9
     coverage: 0.84
     energySources:
       - name: "extra virgin olive oil"
@@ -252,7 +242,7 @@ createdAt: "2026-12-22"
 2. In a heavy-based pan, heat most of the olive oil. Add the chopped shallots and cook over medium heat until translucent, 3–4 minutes, then stir in the crushed garlic for another minute.
 3. Add the sliced mushrooms and the fresh thyme sprigs. Fry over a higher heat for 6–8 minutes, until the mushrooms collapse and turn a lovely golden brown, releasing their deep, earthy aroma.
 4. Pour the broth and lemon juice over the fried mushrooms and boil for 2–3 minutes, dissolving the tasty browned bits stuck to the bottom of the pan.
-5. Pour in the hot vegetable stock, season with salt and pepper to taste, then simmer gently over low heat for 15 minutes so the flavours blend.
+5. Pour in the hot vegetable stock, season with pepper to taste, then simmer gently over low heat for 15 minutes so the flavours blend.
 6. Take the thyme sprigs out of the soup. Blend the soup with a stick blender until completely silky and velvety. Pour in the cream, bring briefly to the boil once more and adjust the seasoning if needed.
 7. In a small frying pan, heat the remaining olive oil, then fry the reserved mushroom slices for 2–3 minutes until crisp and golden.
 8. Ladle the hot, silky velouté into deep plates, garnish with the fried mushroom slices, a few drops of olive oil and fresh thyme leaves. Serve warm with a crusty baguette.

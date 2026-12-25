@@ -90,16 +90,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Seasoning and oil
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Seasoning and oil
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 92
     fiber_g: 15.6
     sugar_g: 22.7
-    sodium_mg: 1247
+    sodium_mg: 1170
     availableCarb_g: 76.3
   glycemic:
     gi: 50
@@ -141,7 +131,7 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.1
+    nrf: 31.4
     nr: 47.5
-    lim: 16.4
+    lim: 16
     penalties:
       satFat: 10.8
       freeSugar: 0.1
-      sodium: 5.5
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -243,11 +233,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring plenty of salted water to the boil and cook the orzo until al dente according to the packet (about 8–10 minutes). Drain, rinse with cold water and drain well.
+1. Bring water to the boil and cook the orzo until al dente according to the packet (about 8–10 minutes). Drain, rinse with cold water and drain well.
 2. While the pasta cooks, cut the sun-dried tomatoes into thin strips, halve the cherry tomatoes and crush or finely chop the garlic.
 3. Slice the halloumi about 1 cm thick. Heat a little olive oil in a frying pan and fry the slices over a medium-high heat for 2–3 minutes per side, until golden and crisp.
 4. In a large salad bowl, combine the cooled orzo, sun-dried tomatoes, cherry tomatoes, baby spinach and garlic.
-5. Dress the salad with the remaining olive oil and the freshly squeezed lemon juice. Season with a pinch of salt and freshly ground black pepper and toss gently.
+5. Dress the salad with the remaining olive oil and the freshly squeezed lemon juice. Season with a pinch of freshly ground black pepper and toss gently.
 6. Serve in deep plates, topped with the warm halloumi and sprinkled with the roughly chopped pistachios.
 7. Fry the halloumi just before serving so it stays warm and juicy.
 8. The salad can be made ahead and chilled; add the halloumi and pistachios just before serving.

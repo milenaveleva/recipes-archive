@@ -110,16 +110,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Pantry and spices
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 67.1
     fiber_g: 8.9
     sugar_g: 5.7
-    sodium_mg: 2191
+    sodium_mg: 1046
     availableCarb_g: 58.2
   glycemic:
     gi: 40
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 27.8
+    score: 5
+    band: moderate
+    nrf: 32.7
     nr: 43.7
-    lim: 15.9
+    lim: 10.9
     penalties:
       satFat: 6.2
       freeSugar: 0.2
-      sodium: 9.5
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -189,7 +179,7 @@ nutrition:
     niacin: 114
     vitE: 85
     vitB6: 75
-    copper: 71
+    copper: 70
     vitD: 66
     phosphorus: 66
     pantothenicAcid: 58
@@ -254,7 +244,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the salmon fillet dry with kitchen paper, cut it into 2–3 cm cubes and season with salt and pepper.
+1. Pat the salmon fillet dry with kitchen paper, cut it into 2–3 cm cubes and season with pepper.
 2. In a deep pan, heat 1 tbsp olive oil. Sear the salmon cubes over medium-high heat for 3–4 minutes until golden on all sides, then lift them onto a plate and set aside.
 3. Add another 1 tbsp olive oil to the same pan, add the finely chopped garlic and fry for about 30 seconds until fragrant.
 4. Add the dry orzo and stir for 1 minute so it takes on the oil and garlic. Pour in the vegetable broth and the cooking cream.

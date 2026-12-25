@@ -128,15 +128,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 2 pinches salt
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch freshly ground black pepper
     quantity: 1
     unit: pinch
@@ -156,7 +147,7 @@ nutrition:
     carbs_g: 15.6
     fiber_g: 5.6
     sugar_g: 7.4
-    sodium_mg: 574
+    sodium_mg: 498
     availableCarb_g: 7.8
   glycemic:
     gi: 14
@@ -179,13 +170,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.6
+    nrf: 50.1
     nr: 59.9
-    lim: 10.3
+    lim: 9.7
     penalties:
       satFat: 5.8
       freeSugar: 0.1
-      sodium: 4.5
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -261,10 +252,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the octopus well under cold water. If it is not pre-cooked, put it in a large pot of salted water with the bay leaves, peppercorns and garlic cloves. Bring to the boil, then simmer over low heat until tender, about 45–60 minutes; it is ready when a fork slides in easily. Let it cool in the cooking water so it stays juicy. (Skip this step if you bought pre-cooked octopus.)
-2. Break the cauliflower into florets (set a few aside for garnish) and boil them in salted water until tender, about 10–15 minutes. Drain, add 2.75 tbsp of olive oil and the cooking cream, and blend with a stick blender until silky. Season with salt and a little nutmeg.
-3. For the pea oil, boil the peas in salted water for 2 minutes, then plunge them straight into iced water to keep their bright green colour. Blend with 100 ml of the olive oil, then pass through a fine sieve if you want it extra smooth. Season with salt.
-4. Heat a little of the remaining olive oil in a frying pan and fry the reserved cauliflower florets until golden. In the same pan, fry the Padrón peppers for about 5 minutes, until their skins start to blister. Season with salt and pepper.
-5. Cut the octopus into smaller pieces or leave the tentacles whole. Brush with the rest of the olive oil, season with salt and pepper and drizzle with lemon juice. Sear on a hot grill or in a pan for 2–3 minutes per side, until nicely charred.
+1. Rinse the octopus well under cold water. If it is not pre-cooked, put it in a large pot of water with the bay leaves, peppercorns and garlic cloves. Bring to the boil, then simmer over low heat until tender, about 45–60 minutes; it is ready when a fork slides in easily. Let it cool in the cooking water so it stays juicy. (Skip this step if you bought pre-cooked octopus.)
+2. Break the cauliflower into florets (set a few aside for garnish) and boil them in water until tender, about 10–15 minutes. Drain, add 2.75 tbsp of olive oil and the cooking cream, and blend with a stick blender until silky. Season with a little nutmeg.
+3. For the pea oil, boil the peas in water for 2 minutes, then plunge them straight into iced water to keep their bright green colour. Blend with 100 ml of the olive oil, then pass through a fine sieve if you want it extra smooth.
+4. Heat a little of the remaining olive oil in a frying pan and fry the reserved cauliflower florets until golden. In the same pan, fry the Padrón peppers for about 5 minutes, until their skins start to blister. Season with pepper.
+5. Cut the octopus into smaller pieces or leave the tentacles whole. Brush with the rest of the olive oil, season with pepper and drizzle with lemon juice. Sear on a hot grill or in a pan for 2–3 minutes per side, until nicely charred.
 6. To serve, spread a portion of cauliflower purée on each plate and lay the grilled octopus on top. Garnish with the peppers and cauliflower florets, drizzle with the pea oil, scatter over the pea shoots and serve with lemon wedges.
 7. Folk wisdom says a cork in the octopus cooking water makes it even more tender.

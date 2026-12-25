@@ -60,14 +60,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste
-    group: Main ingredients
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Main ingredients
     item: black pepper
@@ -96,7 +88,7 @@ nutrition:
     carbs_g: 36.1
     fiber_g: 10.8
     sugar_g: 21.9
-    sodium_mg: 222
+    sodium_mg: 31
     availableCarb_g: 23.2
   glycemic:
     gi: 36
@@ -113,20 +105,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 140.7
-    nr: 147.6
-    lim: 6.9
+    nrf: 144.4
+    nr: 147.5
+    lim: 3.2
     penalties:
       satFat: 2.1
       freeSugar: 0.5
-      sodium: 4.3
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "nectarines"
@@ -205,5 +197,5 @@ createdAt: "2026-11-26"
 ## Method
 
 1. Put the arugula, romaine, nectarines and thyme in a large bowl.
-2. Add the lemon juice, salt and pepper and toss gently.
+2. Add the lemon juice and pepper and toss gently.
 3. Pile onto a platter or plates, scatter over the pistachios and serve right away.

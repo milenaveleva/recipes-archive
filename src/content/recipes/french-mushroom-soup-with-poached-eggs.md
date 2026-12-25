@@ -150,16 +150,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1½ tsp ground black pepper
     group: Seasoning and fat
     quantity: 1.5
@@ -180,7 +170,7 @@ nutrition:
     carbs_g: 44.7
     fiber_g: 4.7
     sugar_g: 6.1
-    sodium_mg: 1552
+    sodium_mg: 979
     availableCarb_g: 40
   glycemic:
     gi: 59
@@ -191,26 +181,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 70
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 2
-    band: poor
-    nrf: 17.6
+    score: 3
+    band: low
+    nrf: 23.6
     nr: 38.5
-    lim: 20.9
+    lim: 14.9
     penalties:
       satFat: 4.2
       freeSugar: 0.3
-      sodium: 16.4
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -292,10 +282,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the mushrooms well; halve the small ones and cut the larger ones into thick slices. Finely chop the shallots and garlic and get the fresh herbs (thyme, tarragon) ready.
-2. In a heavy-based saucepan, heat the 1½ tbsp olive oil with half of the remaining olive oil. Add the chopped shallots with a pinch of salt and cook gently for 4–5 minutes until translucent and lightly caramelised.
+2. In a heavy-based saucepan, heat the 1½ tbsp olive oil with half of the remaining olive oil. Add the chopped shallots and cook gently for 4–5 minutes until translucent and lightly caramelised.
 3. Add the chopped garlic, the thyme leaves and two thirds of the mushrooms. Fry over higher heat for 6–8 minutes, until the mushrooms release their juices and a golden-brown layer forms on the bottom of the pan.
 4. Pour in the 150 ml vegetable broth and the lemon juice and loosen the browned bits from the bottom with a wooden spoon. Let it bubble briskly for 2–3 minutes until reduced and slightly syrupy.
-5. Add the hot vegetable broth and season with salt and freshly ground black pepper. Simmer gently, half covered, for 15 minutes.
+5. Add the hot vegetable broth and season with freshly ground black pepper. Simmer gently, half covered, for 15 minutes.
 6. Blend the soup smooth with a stick blender or leave it rustic and chunky, then stir in the plant-based cream and half of the finely chopped tarragon. Keep warm over the lowest heat.
 7. In a separate frying pan, brown the remaining third of the mushrooms in the rest of the olive oil, for serving.
 8. Bring a pan of water to the boil for the eggs, add the vinegar, then lower the heat to a gentle simmer (about 80–85 °C). Stir a gentle whirlpool into the water with a wooden spoon and slide in the eggs one at a time from a small bowl. Poach for 3 minutes, until the whites are set but the yolks are still runny. Lift out with a slotted spoon onto kitchen paper.

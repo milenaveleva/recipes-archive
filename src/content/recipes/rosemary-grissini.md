@@ -50,15 +50,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: 1.5 tsp salt
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 350 ml cold water
     quantity: 350
     unit: ml
@@ -79,7 +70,7 @@ nutrition:
     carbs_g: 45
     fiber_g: 6.9
     sugar_g: 0.3
-    sodium_mg: 432
+    sodium_mg: 3
     availableCarb_g: 38.1
   glycemic:
     gi: 70
@@ -90,25 +81,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 9
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.1
+    nrf: 27.8
     nr: 30.5
-    lim: 8.4
+    lim: 2.6
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 5.8
+      sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -160,7 +151,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
@@ -177,7 +167,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In the bowl of a food processor, mix 350 ml cold water, the flour, the oil and the crumbled yeast. Knead for 3 minutes on a low speed, then for another 3 minutes on a higher speed.
-2. Add the salt and knead on a high speed for 2 more minutes. Finally, sprinkle in the chopped rosemary and mix for another minute.
+2. Knead on a high speed for 2 more minutes. Finally, sprinkle in the chopped rosemary and mix for another minute.
 3. Turn the dough out onto a floured surface, cover with a clean tea towel and leave to rise for 30–45 minutes until doubled in size.
 4. Roll the risen dough out about 0.5 cm thick, then cut it into 0.5 cm wide strips. Place them on baking trays lined with baking paper and leave to rise for another 30 minutes.
 5. Preheat the oven to 180 °C. When it is hot, spray water on the walls of the oven to create steam, then put the trays in straight away. Bake for 2 minutes, then lower the temperature to 160 °C and bake for about 25 minutes until golden brown.

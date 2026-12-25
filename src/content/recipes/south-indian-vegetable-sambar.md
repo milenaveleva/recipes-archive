@@ -146,16 +146,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -186,7 +176,7 @@ nutrition:
     carbs_g: 120.2
     fiber_g: 16.5
     sugar_g: 11.9
-    sodium_mg: 797
+    sodium_mg: 225
     availableCarb_g: 103.6
   glycemic:
     gi: 52
@@ -198,25 +188,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 6
     band: moderate
-    nrf: 41.4
+    nrf: 45.2
     nr: 48.1
-    lim: 6.6
+    lim: 2.9
     penalties:
       satFat: 1.3
       freeSugar: 0.1
-      sodium: 5.2
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -298,13 +288,13 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the red lentils thoroughly in cold water and drain. Cook the brown basmati rice in twice its volume of lightly salted water until tender, then leave covered to rest.
+1. Rinse the red lentils thoroughly in cold water and drain. Cook the brown basmati rice in twice its volume of water until tender, then leave covered to rest.
 2. Cut the aubergine and carrots into small cubes. Finely chop the onion and grate the garlic and ginger.
 3. Heat the olive oil in a deep saucepan. Add the chopped onion, garlic and ginger and fry over medium heat for 2–3 minutes until fragrant.
 4. Sprinkle in the spices: the curry powder, ground cumin, turmeric and a pinch of chilli flakes. Fry for 30 seconds so the spices release their aroma.
-5. Stir in the diced carrot and aubergine, then add the chopped tomatoes, the rinsed lentils and the salt. Pour in about 600 ml of water.
+5. Stir in the diced carrot and aubergine, then add the chopped tomatoes and the rinsed lentils. Pour in about 600 ml of water.
 6. Bring to the boil, then cover and simmer over low heat for about 20–25 minutes, until the lentils and vegetables are completely tender and the stew has thickened to a creamy consistency.
-7. Take off the heat and stir in the fresh lemon juice, which gives sambar its traditional pleasantly tangy South Indian flavour. Add more salt if needed.
+7. Take off the heat and stir in the fresh lemon juice, which gives sambar its traditional pleasantly tangy South Indian flavour.
 8. Serve warm with the basmati rice, generously sprinkled with fresh chopped coriander.
 9. Sambar is traditionally made with tamarind, which fresh lemon juice replaces perfectly for the characteristic mildly sour flavour.
 10. It can be enriched with other seasonal vegetables too: zucchini, squash or green beans all go beautifully in this hearty Indian one-pot dish.

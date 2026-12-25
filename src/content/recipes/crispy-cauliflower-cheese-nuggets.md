@@ -61,16 +61,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 486
@@ -81,7 +71,7 @@ nutrition:
     carbs_g: 38.2
     fiber_g: 7.1
     sugar_g: 4.3
-    sodium_mg: 799
+    sodium_mg: 723
     availableCarb_g: 28.6
   glycemic:
     gi: 44
@@ -92,8 +82,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -103,15 +93,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
+    nrf: 40
     nr: 61
-    lim: 21.7
+    lim: 21
     penalties:
       satFat: 14.5
       freeSugar: 0
-      sodium: 7.2
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "edam"
@@ -194,7 +184,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. First wash the cauliflower, break it into florets and put it in a large pan. Cover with water and bring to the boil. Then turn down the heat and cook the cauliflower for 15-20 minutes, until tender. Meanwhile, finely grate the edam. When the cauliflower is cooked, drain it and leave it to cool and dry out a little (this takes about 2 hours, so it is worth preparing the cauliflower even a day ahead).
-2. Put the dried cauliflower in a bowl, crack in the egg and mash until smooth. Then mix in the cornmeal crumbs, the grated edam, the oregano and salt to taste. Put the bowl in the fridge and start preheating the oven to 200°C.
+2. Put the dried cauliflower in a bowl, crack in the egg and mash until smooth. Then mix in the cornmeal crumbs, the grated edam, the oregano. Put the bowl in the fridge and start preheating the oven to 200°C.
 3. Once the oven is hot, line a baking tray with baking paper and take the cauliflower mixture out of the fridge. Shape it into discs or any shapes you like on the tray, about 0.5-1 cm thick. Bake the nuggets at 190-200°C for 15-20 minutes, until golden brown.
 4. Let the cauliflower cheese nuggets cool a little, then serve.
 5. Serve with a fresh dip, such as garlicky plant-based sour cream or tomato sauce!

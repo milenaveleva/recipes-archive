@@ -100,16 +100,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 40.7
     fiber_g: 15.1
     sugar_g: 16.5
-    sodium_mg: 2540
+    sodium_mg: 1395
     availableCarb_g: 25.6
   glycemic:
     gi: 26
@@ -141,26 +131,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.4
-    nr: 52.8
-    lim: 27.3
+    nrf: 31.1
+    nr: 52.7
+    lim: 21.7
     penalties:
       satFat: 14.6
       freeSugar: 0.1
-      sodium: 12.6
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -180,7 +170,7 @@ nutrition:
     zinc: 58
     selenium: 57
     thiamin: 54
-    manganese: 53
+    manganese: 52
     riboflavin: 45
     vitB6: 42
     vitA: 40
@@ -245,10 +235,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a pan of lightly salted water to the boil and add the frozen peas. Cook for just 2–3 minutes so they stay crisp and bright green, then drain immediately and rinse in iced water.
+1. Bring a pan of water to the boil and add the frozen peas. Cook for just 2–3 minutes so they stay crisp and bright green, then drain immediately and rinse in iced water.
 2. Slice the red onion thinly and finely chop the mint and parsley. Toast the pistachios in a dry frying pan for 1–2 minutes until fragrant, then chop roughly.
 3. Cut the halloumi into slices about 1 cm thick. Heat a grill pan with a little of the olive oil and cook the cheese slices for 2–3 minutes on each side until they have a golden crust.
-4. In a small bowl, whisk the rest of the olive oil with the lemon juice, cumin, salt and freshly ground black pepper.
+4. In a small bowl, whisk the rest of the olive oil with the lemon juice, cumin and freshly ground black pepper.
 5. In a large salad bowl, toss the blanched peas with the red onion, mint and parsley. Pour over the lemon and cumin dressing and toss well. To serve, lay the warm grilled halloumi on top and scatter with the toasted pistachios.
 6. Rinsing the peas in iced water is essential to keep their bright green colour and pleasant crunch.
 7. For a more intense Middle Eastern flavour, sprinkle the finished salad with a little sumac or pomegranate seeds.

@@ -61,15 +61,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: boiled
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 306
@@ -80,7 +71,7 @@ nutrition:
     carbs_g: 59.1
     fiber_g: 3.3
     sugar_g: 1.7
-    sodium_mg: 134
+    sodium_mg: 96
     availableCarb_g: 55.9
   glycemic:
     gi: 78
@@ -103,13 +94,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.7
+    nrf: 22.2
     nr: 24.6
-    lim: 2.9
+    lim: 2.3
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "millet"
@@ -173,7 +164,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring the almond milk and water to the boil in a medium saucepan. Whisk in the millet and salt, lower the heat to medium and partly cover.
+1. Bring the almond milk and water to the boil in a medium saucepan. Whisk in the millet, lower the heat to medium and partly cover.
 2. Cook for 15 minutes, stirring now and then; turn the heat down a notch if it boils too hard, but keep it bubbling.
 3. Uncover, whisk in the vanilla and cinnamon and simmer for another 5–7 minutes, until most of the liquid has gone and the grains still have a little bite.
 4. Divide between four bowls and add your toppings, such as fresh fruit and chopped nuts or seeds.

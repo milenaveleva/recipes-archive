@@ -134,16 +134,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 2 pinches salt
-    group: Mash
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 222
@@ -154,7 +144,7 @@ nutrition:
     carbs_g: 28.6
     fiber_g: 5.2
     sugar_g: 5.1
-    sodium_mg: 244
+    sodium_mg: 91
     availableCarb_g: 22
   glycemic:
     gi: 72
@@ -165,26 +155,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 62.8
-    nr: 72.2
-    lim: 9.4
+    nrf: 65.7
+    nr: 72.1
+    lim: 6.4
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 4.8
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -267,8 +257,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and line a small baking dish with baking paper.
-2. Break the cauliflower into florets, put them in the dish, drizzle with the olive oil and sprinkle with the paprika, rosemary and a pinch each of salt and pepper. Toss well, then roast for 35–40 minutes. Halfway through, pour 100 ml water into the dish so the cauliflower softens and does not dry out.
-3. Meanwhile, peel the potatoes, cut them into small cubes and boil in salted water until tender, about 15–20 minutes.
+2. Break the cauliflower into florets, put them in the dish, drizzle with the olive oil and sprinkle with the paprika, rosemary and a pinch of pepper. Toss well, then roast for 35–40 minutes. Halfway through, pour 100 ml water into the dish so the cauliflower softens and does not dry out.
+3. Meanwhile, peel the potatoes, cut them into small cubes and boil in water until tender, about 15–20 minutes.
 4. In a small pan, bring the oat milk to the boil with the crushed garlic and simmer over low heat for about 10 minutes. Take it off the heat and stir in the olive oil.
 5. Drain the cooked potatoes, mash them, then beat in the garlic milk and grated parmesan until creamy. Finally, fold in the finely chopped fresh mint.
 6. Serve the roasted cauliflower with the minty garlic mash.

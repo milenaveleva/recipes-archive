@@ -106,15 +106,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 414
@@ -125,7 +116,7 @@ nutrition:
     carbs_g: 65.5
     fiber_g: 8.1
     sugar_g: 5.7
-    sodium_mg: 159
+    sodium_mg: 128
     availableCarb_g: 57.4
   glycemic:
     gi: 49
@@ -149,13 +140,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.5
+    nrf: 24.8
     nr: 32
-    lim: 7.5
+    lim: 7.2
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -232,8 +223,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of salted water to the boil. Add the pasta and cook over medium heat for 15–16 minutes, then drain.
-2. Meanwhile, heat the rapeseed oil in a small saucepan over medium heat. Add the chopped onion and cook for 3–4 minutes. Pour in the oat milk and add the grated gouda, the cream cheese, the nutmeg, salt and pepper. Cook for 3–4 minutes over medium heat until the cheese melts and the sauce thickens, then take off the heat.
+1. Bring a large pot of water to the boil. Add the pasta and cook over medium heat for 15–16 minutes, then drain.
+2. Meanwhile, heat the rapeseed oil in a small saucepan over medium heat. Add the chopped onion and cook for 3–4 minutes. Pour in the oat milk and add the grated gouda, the cream cheese, the nutmeg and pepper. Cook for 3–4 minutes over medium heat until the cheese melts and the sauce thickens, then take off the heat.
 3. Dice the zucchini small and chop the chives finely. Stir both into the cheese sauce.
 4. Preheat the oven to 205–210 °C. Have ready an ovenproof dish of at least 25 × 30 cm.
 5. Mix the cheese sauce with the cooked pasta. Pour into the ovenproof dish and bake at 205–210 °C for 20–25 minutes, until golden and bubbling on top. Divide into portions to serve.

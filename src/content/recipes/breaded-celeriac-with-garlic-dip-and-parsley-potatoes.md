@@ -112,16 +112,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.2
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Basics
     quantity: 1
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 92.4
     fiber_g: 13.7
     sugar_g: 7.9
-    sodium_mg: 1106
+    sodium_mg: 534
     availableCarb_g: 74.3
   glycemic:
     gi: 64
@@ -154,7 +144,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -166,13 +156,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
-    nr: 52.6
-    lim: 10.7
+    nrf: 45.6
+    nr: 52.5
+    lim: 6.9
     penalties:
       satFat: 2.8
       freeSugar: 0.6
-      sodium: 7.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -254,12 +244,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the celeriac thoroughly, then cut it into slices about 1–1.5 cm thick.
-2. Par-cook the celeriac slices in boiling, lightly salted water for 6–8 minutes, until just tender but still holding their shape. Drain them and leave them on kitchen paper to cool and dry completely.
-3. For the side, peel the potatoes, dice them and cook them in salted water until tender, about 15–20 minutes. Finely chop the fresh parsley.
-4. Set up the classic breading station: put the flour in one deep plate, beat the eggs with a pinch of salt and pepper in a second, and pour the breadcrumbs into a third.
-5. Lightly salt the cooled celeriac slices on both sides, then coat them first in the flour, then in the beaten egg, and finally evenly in the breadcrumbs.
+2. Par-cook the celeriac slices in boiling water for 6–8 minutes, until just tender but still holding their shape. Drain them and leave them on kitchen paper to cool and dry completely.
+3. For the side, peel the potatoes, dice them and cook them in water until tender, about 15–20 minutes. Finely chop the fresh parsley.
+4. Set up the classic breading station: put the flour in one deep plate, beat the eggs with a pinch of pepper in a second, and pour the breadcrumbs into a third.
+5. Coat them first in the flour, then in the beaten egg, and finally evenly in the breadcrumbs.
 6. Heat plenty of sunflower oil in a frying pan over medium heat (about 170 °C). Add the breaded celeriac slices and fry them until golden on both sides, about 3–4 minutes per side. Lift them onto kitchen paper to drain off the excess oil.
-7. For the dip, mix the plant-based sour cream with the crushed garlic and a pinch of salt and freshly ground black pepper to taste. Chill until serving so the flavours come together.
+7. For the dip, mix the plant-based sour cream with the crushed garlic and a pinch of freshly ground black pepper to taste. Chill until serving so the flavours come together.
 8. Add the olive oil and the chopped parsley to the hot drained potatoes and toss gently.
 9. Serve the hot, crisp breaded celeriac with the parsley potatoes and the cold garlic dip.
 10. For an even more special texture, mix a little panko or grated hard cheese into the breadcrumbs.

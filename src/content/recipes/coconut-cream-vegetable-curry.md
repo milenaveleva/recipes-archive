@@ -166,16 +166,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tsp salt (or more to taste)
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    note: or more to taste
-    grams: 9.1
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 259
@@ -186,7 +176,7 @@ nutrition:
     carbs_g: 29.7
     fiber_g: 5.5
     sugar_g: 9.6
-    sodium_mg: 809
+    sodium_mg: 230
     availableCarb_g: 23.8
   glycemic:
     gi: 41
@@ -197,26 +187,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 67
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.4
-    nr: 81
-    lim: 35.5
+    score: 7
+    band: high
+    nrf: 55.1
+    nr: 80.9
+    lim: 25.8
     penalties:
       satFat: 20.4
       freeSugar: 1.6
-      sodium: 13.6
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
@@ -300,6 +290,6 @@ createdAt: "2026-11-14"
 1. A creamy, filling, genuinely comforting dish, this curry can become a family favourite in no time. The soft-cooked vegetables and legumes make it a hit with kids too, while the creamy, spiced coconut sauce coats everything silkily. Gluten-free, dairy-free, egg-free and vegan. Allow an overnight soak for the chickpeas.
 2. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 3. Heat the oil in a large pot over medium heat, add the onion and sauté for 2–3 minutes. Add the garlic and ginger and cook for 1 more minute, then sprinkle in the curry powder and toast for 1–2 minutes until fragrant.
-4. Add the sweet potato, broccoli, carrots, bell pepper and cooked chickpeas. Pour in the coconut milk, add the curry paste and salt, stir well, bring to a boil, then cook over moderate heat for about 10 minutes until the vegetables are tender.
+4. Add the sweet potato, broccoli, carrots, bell pepper and cooked chickpeas. Pour in the coconut milk, add the curry paste, stir well, bring to a boil, then cook over moderate heat for about 10 minutes until the vegetables are tender.
 5. Meanwhile, stir the cornstarch with 2 tablespoons of water until smooth and add it to the curry to thicken. Then stir in the honey, lime juice and spinach and cook until the leaves wilt. Serve hot with cooked brown rice or whole-wheat thin noodles, fresh cilantro, lime and, if you like, hot sauce.
 6. Source: Mentes Anyu expressz szakácskönyve. Photo: Gábor Nemes.

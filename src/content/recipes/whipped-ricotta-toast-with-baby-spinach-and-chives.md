@@ -78,15 +78,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 240
@@ -97,7 +88,7 @@ nutrition:
     carbs_g: 18.3
     fiber_g: 2
     sugar_g: 2
-    sodium_mg: 255
+    sodium_mg: 217
     availableCarb_g: 16.3
   glycemic:
     gi: 52
@@ -120,13 +111,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.2
+    nrf: 22.8
     nr: 39
-    lim: 16.9
+    lim: 16.2
     penalties:
       satFat: 11.3
       freeSugar: 0.9
-      sodium: 4.6
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "ricotta cheese"
@@ -201,5 +192,5 @@ createdAt: "2026-11-14"
 
 1. Preheat the oven to 200-205 °C. Prepare a baking tray and line it with baking paper.
 2. Place the slices of toast bread on the tray and bake in the preheated oven for 6-7 minutes. Halfway through, turn the slices so both sides toast evenly.
-3. While the bread toasts, make the cream. In a tall container put the baby spinach, chives, ricotta, plain yoghurt and olive oil. Season with salt and pepper, then blend with a hand blender until completely smooth and fluffy.
+3. While the bread toasts, make the cream. In a tall container put the baby spinach, chives, ricotta, plain yoghurt and olive oil. Season with pepper, then blend with a hand blender until completely smooth and fluffy.
 4. Take the toasted slices out of the oven. Spread them generously with the ricotta cream and serve immediately. Garnish with fresh sprouts or radishes if you like.

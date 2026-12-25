@@ -62,16 +62,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 300 g plain yogurt
     group: Batter
     quantity: 300
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 96.4
     fiber_g: 10.5
     sugar_g: 35.2
-    sodium_mg: 207
+    sodium_mg: 169
     availableCarb_g: 83.9
   glycemic:
     gi: 57
@@ -179,13 +169,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.6
+    nrf: 17.9
     nr: 29.9
-    lim: 12.2
+    lim: 12
     penalties:
       satFat: 3.7
       freeSugar: 7
-      sodium: 1.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -266,7 +256,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 180 °C (top and bottom heat). Line a medium baking tin (about 20 × 30 cm) with baking paper.
 2. Wash, peel and core the pears, then cut them into thin slices or small cubes. Sprinkle with the cinnamon and toss.
-3. In a bowl, mix the dry ingredients: the cornmeal, flour, baking powder, a pinch of salt and the finely grated zest of the washed lemon.
+3. In a bowl, mix the dry ingredients: the cornmeal, flour, baking powder and the finely grated zest of the washed lemon.
 4. In another bowl, whisk the eggs with the yogurt, honey, vanilla and olive oil. Pour the wet mixture into the dry ingredients and stir into a thick, smooth batter. Leave for 10 minutes so the cornmeal swells a little.
 5. Pour the batter into the prepared tin and smooth it out. Scatter the cinnamon pears over the top, then spoon dollops of the plant-based sour cream over it.
 6. Bake for 30–35 minutes until the edges are golden brown and the middle is set (check with a skewer).

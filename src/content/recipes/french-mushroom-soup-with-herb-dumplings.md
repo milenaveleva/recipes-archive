@@ -91,16 +91,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Soup
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Soup
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 25.2
     fiber_g: 3.7
     sugar_g: 4.6
-    sodium_mg: 1362
+    sodium_mg: 790
     availableCarb_g: 21.5
   glycemic:
     gi: 53
@@ -169,8 +159,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 57
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -180,15 +170,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 2
-    band: poor
-    nrf: 13.4
-    nr: 40.2
-    lim: 26.8
+    score: 3
+    band: low
+    nrf: 22.4
+    nr: 40.1
+    lim: 17.7
     penalties:
       satFat: 4.8
       freeSugar: 0.5
-      sodium: 21.6
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -208,8 +198,8 @@ nutrition:
     pantothenicAcid: 37
     niacin: 30
     thiamin: 20
-    zinc: 20
     phosphorus: 19
+    zinc: 19
     vitE: 16
     vitB6: 16
     potassium: 15
@@ -270,9 +260,9 @@ createdAt: "2026-12-22"
 
 1. Clean the mushrooms and cut them into even wedges or thick slices. Finely chop the shallots and garlic, and finely chop the parsley too.
 2. Heat the tablespoon of olive oil in a saucepan. Add the shallots and cook over medium heat for 2–3 minutes until translucent. Add the crushed garlic and thyme sprigs and fry for 1 minute until fragrant.
-3. Add the mushrooms, season with salt and pepper and fry over higher heat for 5–6 minutes until golden, so they keep their meaty texture.
+3. Add the mushrooms, season with pepper and fry over higher heat for 5–6 minutes until golden, so they keep their meaty texture.
 4. Pour in the 100 ml broth and the lemon juice, scraping up the tasty bits from the bottom of the pan, and boil for 2 minutes. Then add the hot vegetable broth and simmer gently for 10 minutes.
-5. While the soup simmers, make the dumpling dough: in a bowl, beat the 3¼ tablespoons of olive oil with the egg, a pinch of salt and half the chopped parsley until smooth. Gradually work in the flour until you have a silky, soft dumpling dough.
+5. While the soup simmers, make the dumpling dough: in a bowl, beat the 3¼ tablespoons of olive oil with the egg and half the chopped parsley until smooth. Gradually work in the flour until you have a silky, soft dumpling dough.
 6. Using two teaspoons, drop neat little dumplings into the simmering soup. Cook them covered over low heat for 5–6 minutes, until they are light and float to the surface.
 7. Take the soup off the heat, remove the woody thyme stems and stir in the remaining parsley. Serve piping hot in deep bowls.
 8. For the lightest dumplings, beat the fat and egg together well and don't overmix the dough once the flour is in.

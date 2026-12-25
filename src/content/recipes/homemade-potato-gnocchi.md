@@ -54,16 +54,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 419
@@ -74,7 +64,7 @@ nutrition:
     carbs_g: 83.9
     fiber_g: 11.2
     sugar_g: 2.3
-    sodium_mg: 606
+    sodium_mg: 34
     availableCarb_g: 72.7
   glycemic:
     gi: 74
@@ -85,25 +75,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 41.3
+    score: 7
+    band: high
+    nrf: 47.2
     nr: 48.4
-    lim: 7.1
+    lim: 1.2
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 6.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -157,7 +147,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -171,10 +160,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes and cut them into smaller pieces so they cook faster. Put them in salted water and boil until tender (about 15-20 minutes). Drain and let them cool a little.
-2. Mash or press the cooked potatoes until smooth and free of lumps. Add the flour, the egg, the salt and a pinch of nutmeg to taste. Knead by hand into a smooth dough. The dough should be soft but not sticky; if it is too sticky, add a little more flour, carefully, so the gnocchi do not become too firm.
+1. Peel the potatoes and cut them into smaller pieces so they cook faster. Put them in water and boil until tender (about 15-20 minutes). Drain and let them cool a little.
+2. Mash or press the cooked potatoes until smooth and free of lumps. Add the flour, the egg and a pinch of nutmeg to taste. Knead by hand into a smooth dough. The dough should be soft but not sticky; if it is too sticky, add a little more flour, carefully, so the gnocchi do not become too firm.
 3. Divide the dough into several parts. Roll each into a rope about 1.5 cm thick and cut the ropes into small pieces about 2 cm long: these are the gnocchi. For the traditional look, press each piece gently with a fork to give it ridges, which help the sauce cling.
-4. Bring a large pot of salted water to the boil. Add the gnocchi in batches so they do not stick together. As soon as they float to the surface (after about 2-3 minutes) they are done. Lift them out with a slotted spoon and let them drain.
+4. Bring a large pot of water to the boil. Add the gnocchi in batches so they do not stick together. As soon as they float to the surface (after about 2-3 minutes) they are done. Lift them out with a slotted spoon and let them drain.
 5. Serve the gnocchi straight away with your favourite sauce, such as tomato sauce, a creamy sauce or pesto. For a crisper version, pan-fry them in a little olive oil with sage.
 6. Use a floury, high-starch potato for the best texture.
 7. Gnocchi are best when the dough is made while the potatoes are still warm.

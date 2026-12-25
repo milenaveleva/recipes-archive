@@ -103,16 +103,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -152,7 +142,7 @@ nutrition:
     carbs_g: 47.1
     fiber_g: 5
     sugar_g: 3.6
-    sodium_mg: 1595
+    sodium_mg: 1022
     availableCarb_g: 42.1
   glycemic:
     gi: 66
@@ -164,25 +154,25 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 2
     band: poor
-    nrf: 10.1
-    nr: 31.3
-    lim: 21.2
+    nrf: 15.8
+    nr: 31.2
+    lim: 15.4
     penalties:
       satFat: 4.9
       freeSugar: 0.3
-      sodium: 16
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -258,10 +248,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Cut the tops off the garlic heads so the cloves are slightly exposed. Drizzle the garlic and the halved shallots with 1 tablespoon of the olive oil, sprinkle with a little salt, wrap in foil and roast for 40–45 minutes, until soft and golden.
+1. Preheat the oven to 200 °C. Cut the tops off the garlic heads so the cloves are slightly exposed. Drizzle the garlic and the halved shallots with 1 tablespoon of the olive oil, wrap in foil and roast for 40–45 minutes, until soft and golden.
 2. In a heavy-based saucepan, heat the remaining olive oil. Squeeze the roasted garlic cloves out of their skins into the pan and add the roasted shallots.
 3. Pour in the 100 ml broth and the lemon juice and boil over medium heat for 2–3 minutes. Add the vegetable broth and the thyme sprigs.
-4. Bring to the boil, then simmer gently for 10–15 minutes so the flavours come together. Remove the thyme sprigs, add the whipping cream, then blend the soup with a stick blender until completely silky and smooth. Season with salt and freshly ground black pepper.
+4. Bring to the boil, then simmer gently for 10–15 minutes so the flavours come together. Remove the thyme sprigs, add the whipping cream, then blend the soup with a stick blender until completely silky and smooth. Season with freshly ground black pepper.
 5. Cut the baguette into diagonal slices, sprinkle with the grated parmesan and bake at 200 °C for 5–7 minutes until golden and crisp.
 6. Ladle the hot, silky garlic soup into bowls, add a few drops of olive oil, sprinkle with fresh thyme leaves and serve with the crisp parmesan baguette.
 7. As it roasts, garlic loses its sharpness and turns pleasantly sweet and nutty, so the soup is remarkably mild and rounded.

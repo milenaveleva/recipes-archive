@@ -100,16 +100,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 73.2
     fiber_g: 9.9
     sugar_g: 6.8
-    sodium_mg: 1941
+    sodium_mg: 796
     availableCarb_g: 63.3
   glycemic:
     gi: 52
@@ -162,26 +152,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
-    band: low
-    nrf: 25.3
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 41.8
-    lim: 16.6
+    lim: 8.9
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 13
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -197,7 +187,7 @@ nutrition:
     selenium: 85
     niacin: 74
     manganese: 64
-    copper: 57
+    copper: 56
     vitC: 52
     vitB12: 51
     phosphorus: 36
@@ -261,9 +251,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the bulgur in a heatproof bowl with a pinch of salt and pour over twice its volume of boiling water. Cover with a plate and leave for 15 minutes until completely soft, then fluff with a fork and let it cool to room temperature.
+1. Put the bulgur in a heatproof bowl and pour over twice its volume of boiling water. Cover with a plate and leave for 15 minutes until completely soft, then fluff with a fork and let it cool to room temperature.
 2. Meanwhile halve or quarter the cherry tomatoes, slice the red onion into thin half-moons, slice the olives and finely chop the parsley.
-3. In a small bowl, mix the olive oil with the lemon juice and finely grated zest, the drained capers, and salt and freshly ground black pepper to taste.
+3. In a small bowl, mix the olive oil with the lemon juice and finely grated zest, the drained capers, and freshly ground black pepper to taste.
 4. In a large bowl, toss the cooled bulgur with the vegetables, parsley and rocket. Pour over the lemon and olive oil dressing and mix well.
 5. Finally, set the drained tuna on top of the salad or fold it in loosely so the pieces stay whole. Serve straight away, though it is even better after resting chilled.
 6. It works well for meal prep: in a sealed box in the fridge it keeps fresh for 2 days.

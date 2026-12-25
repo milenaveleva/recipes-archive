@@ -45,16 +45,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tbsp sunflower oil
     group: Ingredients
     quantity: 1
@@ -75,7 +65,7 @@ nutrition:
     carbs_g: 58.9
     fiber_g: 4.8
     sugar_g: 7.9
-    sodium_mg: 767
+    sodium_mg: 195
     availableCarb_g: 54.1
   glycemic:
     gi: 62
@@ -86,25 +76,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 28
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 14.5
-    nr: 27.4
-    lim: 12.9
+    score: 3
+    band: low
+    nrf: 21.5
+    nr: 27.3
+    lim: 5.9
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 9.5
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-grain polenta"
@@ -175,7 +165,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Salt the milk in a pot and bring it to the boil, then sprinkle in the polenta in a thin stream, stirring constantly.
+1. Bring the milk to the boil in a pot, then sprinkle in the polenta in a thin stream, stirring constantly.
 2. Cook over medium heat for 5–8 minutes until thick and coming away from the sides of the pot, then stir in the finely grated parmesan.
 3. Spread the hot polenta in an even layer about 1.5–2 cm thick on a tray lined with baking paper and leave until completely cool and set.
 4. Cut the set polenta into sticks of even thickness.

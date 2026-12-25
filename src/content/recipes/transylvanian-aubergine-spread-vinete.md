@@ -42,16 +42,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Spread
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Spread
     quantity: 1
@@ -88,7 +78,7 @@ nutrition:
     carbs_g: 36.7
     fiber_g: 11.1
     sugar_g: 13.3
-    sodium_mg: 229
+    sodium_mg: 191
     availableCarb_g: 25.3
   glycemic:
     gi: 47
@@ -110,15 +100,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.3
+    score: 7
+    band: high
+    nrf: 46.8
     nr: 53.2
-    lim: 6.8
+    lim: 6.4
     penalties:
       satFat: 3.5
       freeSugar: 0.8
-      sodium: 2.6
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -192,7 +182,7 @@ createdAt: "2026-12-22"
 2. Let the roasted aubergines cool a little, then halve them and scoop out the soft flesh with a spoon. Put it in a sieve and leave the bitter juice to drain for about 15–20 minutes.
 3. Chop the drained aubergine flesh finely with a knife or a wooden aubergine chopper.
 4. Dice the onion very finely and mix it into the aubergine, then add the sunflower oil gradually in a thin stream, stirring constantly, until the texture is creamy.
-5. Season with a pinch of salt and freshly ground black pepper. Chill for at least 30 minutes so the flavours come together.
+5. Season with a pinch of freshly ground black pepper. Chill for at least 30 minutes so the flavours come together.
 6. Serve with fresh sourdough bread and ripe tomatoes cut into wedges.
 7. Traditionally the aubergine flesh is worked with a wooden spoon or a wooden aubergine chopper, which keeps its pale colour and natural flavour.
 8. Vinete tastes even silkier the next day, so it is ideal to make ahead for summer barbecues or cool dinners.

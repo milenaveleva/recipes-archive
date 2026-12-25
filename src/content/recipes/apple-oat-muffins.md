@@ -66,15 +66,6 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 244 g applesauce, unsweetened
     quantity: 244
     unit: g
@@ -138,7 +129,7 @@ nutrition:
     carbs_g: 30.1
     fiber_g: 3.3
     sugar_g: 14.2
-    sodium_mg: 181
+    sodium_mg: 85
     availableCarb_g: 26.7
   glycemic:
     gi: 63
@@ -150,7 +141,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 9
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -161,13 +152,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.7
+    nrf: 16.5
     nr: 31.3
-    lim: 16.6
+    lim: 14.7
     penalties:
       satFat: 2.8
       freeSugar: 10.3
-      sodium: 3.5
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "avocado oil"
@@ -231,7 +222,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200 °C and line a 12-hole muffin tin with paper cases.
-2. Whisk the flour, oats, flaxseed, cinnamon, baking powder, baking soda and salt in a large bowl.
+2. Whisk the flour, oats, flaxseed, cinnamon, baking powder and baking soda in a large bowl.
 3. In a second bowl, stir together the applesauce, oil, honey, vinegar and vanilla.
 4. Pour the wet mixture into the dry one and stir only until no dry flour shows, then fold in the diced apple.
 5. Divide the batter between the cases, about a third of a cup each.

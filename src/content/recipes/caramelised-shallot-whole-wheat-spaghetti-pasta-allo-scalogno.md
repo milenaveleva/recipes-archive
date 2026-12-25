@@ -83,16 +83,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ¾ tsp fine salt
-    group: Pantry basics
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¾ tsp ground black pepper
     group: Pantry basics
     quantity: 0.75
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 79.1
     fiber_g: 11.4
     sugar_g: 11.5
-    sodium_mg: 757
+    sodium_mg: 281
     availableCarb_g: 67.7
   glycemic:
     gi: 54
@@ -144,25 +134,25 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 4
     band: low
-    nrf: 28.1
-    nr: 38.7
-    lim: 10.6
+    nrf: 31.8
+    nr: 38.6
+    lim: 6.9
     penalties:
       satFat: 4.5
       freeSugar: 0.2
-      sodium: 5.9
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -175,7 +165,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 124
-    manganese: 124
+    manganese: 123
     vitK: 63
     copper: 60
     vitB6: 35
@@ -243,10 +233,10 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation and caramelising the shallots:** Peel the shallots and cut them into fine, thin rounds. Crush or finely chop the garlic cloves. Chop the fresh parsley finely.
-2. In a deeper, heavy-bottomed pan over medium heat, heat the extra virgin olive oil and half of the additional olive oil. Add the sliced shallots and a pinch of fine salt.
+2. In a deeper, heavy-bottomed pan over medium heat, heat the extra virgin olive oil and half of the additional olive oil. Add the sliced shallots.
 3. Reduce the heat and, stirring regularly, slowly fry the onions for about 12-15 minutes until they are a beautiful deep golden brown, soft and sweetly caramelised.
 4. **Making the sauce and tossing:** Add the crushed garlic, tomato paste and chilli flakes to the pan. Fry, stirring constantly, for 2-3 minutes until the tomato paste turns a deep rusty brown and caramelises.
-5. Meanwhile, bring plenty of salted water to a boil in a large pot and cook the spaghetti until al dente. Before draining the pasta, scoop out and set aside about 150-200 ml of the starchy cooking water.
+5. Meanwhile, bring water to a boil in a large pot and cook the spaghetti until al dente. Before draining the pasta, scoop out and set aside about 150-200 ml of the starchy cooking water.
 6. Pour about 100 ml of the pasta water onto the tomato and shallot base and stir into a smooth, glossy sauce. Add the remaining olive oil and toss in the cooked spaghetti.
 7. Sprinkle with half of the grated Parmesan and emulsify the pasta with vigorous stirring so the sauce coats the strands perfectly. Add a little more cooking water if needed.
 8. Serve immediately hot, sprinkled with the remaining freshly grated Parmesan and the chopped parsley.

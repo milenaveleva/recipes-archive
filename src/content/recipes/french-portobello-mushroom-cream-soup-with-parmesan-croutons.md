@@ -102,16 +102,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp salt
-    group: For frying and seasoning
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 41.7
     fiber_g: 4.8
     sugar_g: 6.2
-    sodium_mg: 1305
+    sodium_mg: 1019
     availableCarb_g: 36.9
   glycemic:
     gi: 60
@@ -162,26 +152,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 34.1
-    lim: 19.8
+    nrf: 17.4
+    nr: 34
+    lim: 16.6
     penalties:
       satFat: 4.9
       freeSugar: 0.3
-      sodium: 14.6
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -261,8 +251,8 @@ createdAt: "2026-12-22"
 2. In a heavy-based saucepan, heat half of the olive oil. Add the chopped mushrooms and fry over high heat for 5–7 minutes until a golden-brown crust forms.
 3. Lower the heat to medium, add the shallots and garlic and cook for another 2–3 minutes until the shallots are translucent and fragrant.
 4. Pour in the 100 ml broth and the lemon juice and scrape up the caramelised bits from the bottom of the pan with a wooden spoon. Boil for 2 minutes until the liquid reduces by half.
-5. Pour in the vegetable broth, add the thyme sprigs and season with salt and pepper. Bring to the boil, then cover and simmer gently for 15 minutes so the flavours meld.
-6. Fish out the woody thyme stalks. Pour the cream into the soup, then blend with a stick blender until completely velvety and creamy. Taste and season with a little more salt and freshly ground black pepper if needed.
+5. Pour in the vegetable broth, add the thyme sprigs and season with pepper. Bring to the boil, then cover and simmer gently for 15 minutes so the flavours meld.
+6. Fish out the woody thyme stalks. Pour the cream into the soup, then blend with a stick blender until completely velvety and creamy. Taste and season with a little more freshly ground black pepper if needed.
 7. Slice the baguette. Heat the remaining olive oil in a frying pan and toast the baguette slices golden on both sides, sprinkling them with the grated Parmesan at the end so it melts on.
 8. In the same pan, quickly sear the reserved portobello slices until crisp.
 9. Ladle the hot, silky velouté into bowls, top with the seared portobello and a few fresh thyme leaves, and serve with the warm Parmesan baguette.

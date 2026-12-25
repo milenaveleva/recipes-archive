@@ -138,15 +138,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 433
@@ -157,7 +148,7 @@ nutrition:
     carbs_g: 38.4
     fiber_g: 6.8
     sugar_g: 4.2
-    sodium_mg: 1223
+    sodium_mg: 1184
     availableCarb_g: 31.3
   glycemic:
     gi: 30
@@ -181,13 +172,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.6
+    nrf: 29
     nr: 51.3
-    lim: 22.7
+    lim: 22.3
     penalties:
       satFat: 10.2
       freeSugar: 0.2
-      sodium: 12.3
+      sodium: 11.9
     coverage: 1
     energySources:
       - name: "black beluga lentils"
@@ -263,7 +254,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First cook the lentils. Rinse them under cold water, put them in a large pan and pour over the vegetable stock. Add the dried thyme, garlic granules and a little salt and bring to the boil. Lower the heat and simmer the lentils for 23–25 minutes, until tender but still firm.
+1. First cook the lentils. Rinse them under cold water, put them in a large pan and pour over the vegetable stock. Add the dried thyme and garlic granules and bring to the boil. Lower the heat and simmer the lentils for 23–25 minutes, until tender but still firm.
 2. Meanwhile prepare the vegetables: cut the pepper into thin strips, slice the radishes into thin rounds, and peel and finely chop the onion.
-3. When the lentils are cooked, drain them, rinse with cold water and put them in a large salad bowl. Add the chopped pepper, radishes and onion. Stir in the red wine vinegar, lemon juice, Dijon mustard, salt and pepper and toss well. Finally crumble over the Balkan cheese, add the rocket and the olive oil and toss gently once more.
+3. When the lentils are cooked, drain them, rinse with cold water and put them in a large salad bowl. Add the chopped pepper, radishes and onion. Stir in the red wine vinegar, lemon juice, Dijon mustard and pepper and toss well. Finally crumble over the Balkan cheese, add the rocket and the olive oil and toss gently once more.
 4. Serve straight away, or even better, chill for 30 minutes first so the flavours meld.

@@ -33,16 +33,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp sea salt, divided
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: divided
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 avocado, diced
     quantity: 1
     item: avocado
@@ -134,16 +124,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: pinch of sea salt
-    group: Garlic cashew aioli (optional)
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 30 ml water
     group: Garlic cashew aioli (optional)
     quantity: 30
@@ -165,7 +145,7 @@ nutrition:
     carbs_g: 115.7
     fiber_g: 17.7
     sugar_g: 12.4
-    sodium_mg: 694
+    sodium_mg: 46
     availableCarb_g: 98
   glycemic:
     gi: 67
@@ -177,25 +157,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 7
     band: high
-    nrf: 50.5
+    nrf: 54.2
     nr: 57.9
-    lim: 7.4
+    lim: 3.6
     penalties:
       satFat: 3.1
       freeSugar: 0.2
-      sodium: 4.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -277,10 +257,10 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 190 °C. Peel the potatoes, slice them into rounds 6–12 mm thick and toss with the olive oil and half the salt.
+1. Heat the oven to 190 °C. Peel the potatoes, slice them into rounds 6–12 mm thick and toss with the olive oil.
 2. Lay the slices on a parchment-lined tray without overlapping and bake for 20 minutes, then turn them and bake for 10 minutes more.
 3. Meanwhile mix the avocado, tomato, onion, cilantro and jalapeño in a bowl with the lime juice.
-4. For the sauce, blend the cashews, olive oil, garlic, lemon juice and salt with the water until smooth, adding a little more water for a thinner drizzle.
-5. Pile the potatoes on a platter, spoon the salsa over, drizzle with the cashew sauce and finish with the remaining salt.
+4. For the sauce, blend the cashews, olive oil, garlic and lemon juice with the water until smooth, adding a little more water for a thinner drizzle.
+5. Pile the potatoes on a platter, spoon the salsa over, drizzle with the cashew sauce.
 6. The sauce quantities make a small batch for this dish; scale them up fourfold for a jar to use on other meals.
 7. Peeled, sliced potatoes keep for up to three days in the fridge under cold water; change the water daily.

@@ -102,16 +102,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 8.8
     fiber_g: 2.7
     sugar_g: 2.7
-    sodium_mg: 328
+    sodium_mg: 290
     availableCarb_g: 6.1
   glycemic:
     gi: 29
@@ -149,20 +139,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 48.4
+    nrf: 49.1
     nr: 58.2
-    lim: 9.8
+    lim: 9.1
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 6.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "cod fillet"
@@ -232,7 +222,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the cod fillets, pat them dry with kitchen paper, then season both sides with salt and pepper. Slice the garlic cloves thinly and finely chop the fresh parsley.
+1. Rinse the cod fillets, pat them dry with kitchen paper, then season both sides with pepper. Slice the garlic cloves thinly and finely chop the fresh parsley.
 2. Heat the extra virgin olive oil in a wide frying pan over medium heat. Add the sliced garlic and fry for 1–2 minutes until fragrant, taking care that it does not brown.
 3. Sprinkle the flour into the pan and stir constantly for half a minute to make a light roux base. Pour in the broth and let it boil for 1 minute.
 4. Pour in the vegetable stock and stir the sauce until smooth. Add three quarters of the chopped parsley and the frozen peas. Bring gently to the boil so the sauce thickens silkily.

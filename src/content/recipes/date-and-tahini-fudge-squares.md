@@ -1,6 +1,6 @@
 ---
 title: Date and Tahini Fudge Squares
-description: A no-bake fudge of blended dates, tahini, vanilla and cinnamon, set in the freezer, cut into squares and finished with a few flakes of sea salt.
+description: A no-bake fudge of blended dates, tahini, vanilla and cinnamon, set in the freezer, and cut into squares.
 imageUrl: https://www.medicalmedium.com/blog-images-optimised/caramel-fudge-recipe.jpg
 imageAlt: Date and Tahini Fudge Squares
 source:
@@ -51,16 +51,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: pinch of sea salt flakes, to finish
-    quantity: 1
-    unit: pinch
-    item: sea salt flakes
-    note: to finish
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 82
@@ -71,7 +61,7 @@ nutrition:
     carbs_g: 17.4
     fiber_g: 1.9
     sugar_g: 14.6
-    sodium_mg: 13
+    sodium_mg: 3
     availableCarb_g: 15.6
   glycemic:
     gi: 49
@@ -94,13 +84,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.7
+    nrf: 14.2
     nr: 24.8
-    lim: 11
+    lim: 10.5
     penalties:
       satFat: 1.5
       freeSugar: 8.8
-      sodium: 0.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "Medjool dates"
@@ -139,7 +129,6 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -157,4 +146,4 @@ updatedAt: "2026-12-22"
 
 1. Process the dates, tahini, vanilla and cinnamon in a food processor until they come together into one smooth ball.
 2. Line a 20 cm square tin with baking paper and press the mixture in evenly. Cover and freeze for at least 2 hours, or overnight.
-3. Cut into squares, sprinkle with a little sea salt and serve cold. Keep leftovers in the freezer.
+3. Cut into squares and serve cold. Keep leftovers in the freezer.

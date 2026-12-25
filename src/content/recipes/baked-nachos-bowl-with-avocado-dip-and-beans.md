@@ -102,12 +102,6 @@ ingredients:
     fdcId: 170080
     matchConfidence: medium
     cooking: raw
-  - raw: salt to taste
-    item: salt to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper to taste
     item: black pepper to taste
     grams: 0.3
@@ -124,7 +118,7 @@ nutrition:
     carbs_g: 61.9
     fiber_g: 15.3
     sugar_g: 4.4
-    sodium_mg: 1498
+    sodium_mg: 1403
     availableCarb_g: 46.4
   glycemic:
     gi: 55
@@ -148,13 +142,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.6
+    nrf: 20.3
     nr: 42.1
-    lim: 22.5
+    lim: 21.9
     penalties:
       satFat: 11.1
       freeSugar: 0.5
-      sodium: 10.9
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -237,6 +231,6 @@ createdAt: "2026-12-22"
 1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 180–185 °C. Line a baking tray (about 30 × 40 cm) with baking paper. Cut the tortillas into squares of about 4 × 4 cm.
 3. Spread the tortilla pieces over the tray. Bake for 8–9 minutes, until crisp, stirring halfway so they brown evenly.
-4. While the tortillas bake, make the dip: peel and stone the avocado, cut it into small cubes and put it in a bowl. Crumble in the white cheese, add the sour cream, lime juice, salt and pepper and mix well. Roughly chop the coriander and set aside.
+4. While the tortillas bake, make the dip: peel and stone the avocado, cut it into small cubes and put it in a bowl. Crumble in the white cheese, add the sour cream, lime juice and pepper and mix well. Roughly chop the coriander and set aside.
 5. Divide the baked tortilla pieces between plates. Grate the cheddar over the still-warm chips, spoon on the avocado dip and scatter with the sweetcorn, the cooked rinsed beans, the jalapeños and the fresh coriander. Serve straight away.
 6. For an even creamier texture, mash the avocado with the cheese and sour cream with a fork.

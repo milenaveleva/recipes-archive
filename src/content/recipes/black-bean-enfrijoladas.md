@@ -52,16 +52,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Spiced black bean sauce
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 2 tbsp sunflower oil
     group: Spiced black bean sauce
     quantity: 2
@@ -154,7 +144,7 @@ nutrition:
     carbs_g: 48.6
     fiber_g: 10.5
     sugar_g: 3.8
-    sodium_mg: 1072
+    sodium_mg: 499
     availableCarb_g: 38.1
   glycemic:
     gi: 43
@@ -165,26 +155,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 50
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
-    nr: 43.7
-    lim: 17.8
+    nrf: 31.7
+    nr: 43.6
+    lim: 12
     penalties:
       satFat: 6.8
       freeSugar: 0.1
-      sodium: 10.9
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "corn tortillas"
@@ -270,7 +260,7 @@ createdAt: "2026-12-22"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat 1 tablespoon of the sunflower oil in a deep frying pan. Add the finely chopped onion and crushed garlic and cook over medium heat for 3 minutes until translucent.
-3. Add the drained black beans, ground cumin and salt. Pour in about 250–300 ml of water, bring to the boil and cook for 5 minutes.
+3. Add the drained black beans and ground cumin. Pour in about 250–300 ml of water, bring to the boil and cook for 5 minutes.
 4. Pour the bean mixture into a blender (or use a stick blender) and blend into a completely smooth, silky, creamy sauce. Pour it back into the pan and keep warm over low heat.
 5. Heat the remaining tablespoon of oil in a separate frying pan. Fry the corn tortillas one at a time for 10–15 seconds on each side, just enough to soften them and make them pliable, without letting them crisp.
 6. Dip the warm, softened tortillas straight into the hot black bean sauce so it coats them generously on all sides. Sprinkle the inside with a little crumbled cheese, fold them in half or into quarters and arrange them side by side on serving plates. Spoon over extra hot bean sauce.

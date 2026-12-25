@@ -77,15 +77,6 @@ ingredients:
     fdcId: 171244
     matchConfidence: high
     cooking: baked
-  - raw: 1¾ tsp salt
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 702
@@ -96,7 +87,7 @@ nutrition:
     carbs_g: 101.5
     fiber_g: 14.4
     sugar_g: 5.1
-    sodium_mg: 1381
+    sodium_mg: 427
     availableCarb_g: 87.1
   glycemic:
     gi: 66
@@ -107,26 +98,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 28.3
-    nr: 40.7
-    lim: 12.3
+    score: 5
+    band: moderate
+    nrf: 34.2
+    nr: 40.6
+    lim: 6.4
     penalties:
       satFat: 3.8
       freeSugar: 0
-      sodium: 8.6
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -207,7 +198,7 @@ createdAt: "2026-11-14"
 1. Preheat the oven to 180 °C.
 2. Wash the wild garlic and chop it finely.
 3. In a bowl, mix the skyr, cottage cheese, one egg and the chopped wild garlic.
-4. Add the flour, baking powder and salt, then knead into a dough.
+4. Add the flour and baking powder, then knead into a dough.
 5. Cut out small scones from the dough and place them on a baking tray lined with baking paper.
 6. Brush the tops with the other beaten egg and sprinkle with the grated cheese.
 7. Bake until golden brown, about 20-25 minutes.

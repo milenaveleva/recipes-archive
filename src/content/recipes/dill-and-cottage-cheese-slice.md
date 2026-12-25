@@ -65,15 +65,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tsp baking powder
     quantity: 2
     unit: tsp
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 50.7
     fiber_g: 7.1
     sugar_g: 4.7
-    sodium_mg: 875
+    sodium_mg: 303
     availableCarb_g: 43.5
   glycemic:
     gi: 59
@@ -105,24 +96,24 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.4
+    score: 3
+    band: low
+    nrf: 22.2
     nr: 33.5
-    lim: 15.1
+    lim: 11.3
     penalties:
       satFat: 9.3
       freeSugar: 0
-      sodium: 5.9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -180,7 +171,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -196,7 +186,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C (top and bottom heat) and line a 20 × 30 cm baking tin with baking paper.
-2. For the pastry, rub the whole-wheat flour with the baking powder, half of the salt and the olive oil, then add 1 egg and 2 tablespoons of the sour cream. Knead into a smooth dough, then roll it out and press it into the base of the prepared tin.
-3. In a bowl, mix the quark with the rest of the sour cream, the other egg, the remaining salt and the finely chopped dill until you have a soft, creamy filling.
+2. For the pastry, rub the whole-wheat flour with the baking powder and the olive oil, then add 1 egg and 2 tablespoons of the sour cream. Knead into a smooth dough, then roll it out and press it into the base of the prepared tin.
+3. In a bowl, mix the quark with the rest of the sour cream, the other egg and the finely chopped dill until you have a soft, creamy filling.
 4. Spread the dill and quark filling evenly over the pastry, put it into the preheated oven and bake for 25–30 minutes until the top is golden. Let it cool until lukewarm, then slice and serve.
 5. The slice is best lukewarm, but also excellent cold for breakfast or a mid-morning snack. Sprinkle the top with a little grated cheese before baking if you like.

@@ -101,16 +101,6 @@ ingredients:
     fdcId: 82012123
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Creamy mushroom sauce
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Creamy mushroom sauce
     quantity: 0.5
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 85.5
     fiber_g: 14.9
     sugar_g: 4.8
-    sodium_mg: 1601
+    sodium_mg: 437
     availableCarb_g: 70.6
   glycemic:
     gi: 46
@@ -152,26 +142,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 4
-    band: low
-    nrf: 27.1
+    score: 5
+    band: moderate
+    nrf: 33.5
     nr: 41.6
-    lim: 14.5
+    lim: 8.1
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 8.9
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -260,8 +250,8 @@ createdAt: "2026-11-14"
 3. After resting, divide the dough into two parts. On a lightly floured surface, roll it thin with a rolling pin or pasta machine (about 1–1.5 mm thick). Dust lightly with flour, roll it up loosely and cut with a sharp knife into strips 8–10 mm wide. Shake out the ribbons into little nests.
 4. **Creamy mushroom sauce and serving:** In a larger pan, heat the olive oil over medium heat. Add the cleaned mushrooms, cut into wedges or slices, and sauté over high heat for 5–6 minutes until golden brown.
 5. Add the thinly sliced garlic and the thyme leaves picked from the stems to the mushrooms. Sauté for another half minute until fragrant, then pour in the vegetable broth with a squeeze of lemon juice. Boil for 2 minutes until slightly reduced.
-6. Reduce the heat, pour in the plant-based cooking cream and season with salt and pepper to taste. Simmer on low heat for 3–4 minutes until the sauce thickens slightly.
-7. Meanwhile, bring generously salted water to a boil in a large pot. Drop in the fresh homemade tagliatelle and cook for exactly 1–2 minutes. Drain, reserving a little of the cooking water.
+6. Reduce the heat, pour in the plant-based cooking cream and season with pepper to taste. Simmer on low heat for 3–4 minutes until the sauce thickens slightly.
+7. Meanwhile, bring water to a boil in a large pot. Drop in the fresh homemade tagliatelle and cook for exactly 1–2 minutes. Drain, reserving a little of the cooking water.
 8. Lift the hot pasta straight into the pan with the mushroom sauce and toss with 40 g grated Grana Padano (if needed, add 2–3 tablespoons of cooking water for a silky emulsion). Serve immediately, sprinkled with the remaining grated cheese and finely chopped fresh parsley.
 9. The cooking water from homemade pasta is rich in starch: if the sauce becomes too thick when tossing, a few tablespoons of pasta water will make it perfectly creamy and silky.
 10. A mix of cremini, portobello, shiitake or oyster mushrooms gives the deepest, most aromatic umami flavour as the wild mushrooms.

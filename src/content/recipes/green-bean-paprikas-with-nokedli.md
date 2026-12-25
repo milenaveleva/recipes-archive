@@ -127,16 +127,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tsp salt
-    group: Spices and fat
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 79.4
     fiber_g: 15.5
     sugar_g: 10.3
-    sodium_mg: 1215
+    sodium_mg: 71
     availableCarb_g: 63.9
   glycemic:
     gi: 57
@@ -179,25 +169,25 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 46.9
+    nrf: 56.1
     nr: 59
-    lim: 12.2
+    lim: 2.9
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 9.8
+      sodium: 0.6
     coverage: 0.96
     energySources:
       - name: "whole-wheat flour"
@@ -211,7 +201,7 @@ nutrition:
   micronutrients:
     manganese: 150
     vitK: 107
-    copper: 66
+    copper: 65
     vitC: 57
     selenium: 52
     vitE: 42
@@ -279,10 +269,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Trim both ends of the green beans, cut them into 3-4 cm pieces and wash them well. Finely chop the onion and garlic, and dice the pepper and tomato.
-2. Heat the sunflower oil in a pan, add the chopped onion with a pinch of salt and soften it over medium heat until translucent. Add the garlic, pepper and tomato and fry for 2-3 minutes.
-3. Take the pan off the heat, stir in the sweet paprika, then add the prepared green beans. Pour in enough water (about 300-400 ml) to half cover the vegetables. Season with the remaining salt and the black pepper, cover and braise over low heat for about 20 minutes until tender but still crisp.
+2. Heat the sunflower oil in a pan, add the chopped onion and soften it over medium heat until translucent. Add the garlic, pepper and tomato and fry for 2-3 minutes.
+3. Take the pan off the heat, stir in the sweet paprika, then add the prepared green beans. Pour in enough water (about 300-400 ml) to half cover the vegetables. Season with the black pepper, cover and braise over low heat for about 20 minutes until tender but still crisp.
 4. Stir the plant-based sour cream smooth with part of the flour (about 20 g, a level tablespoon) and a little of the warm cooking liquid to temper it. Pour this thickener into the tender beans, stir well and boil for 2-3 minutes until the sauce thickens to a silky consistency.
-5. Bring a large pot of lightly salted water to the boil. For the dough, beat the eggs with a pinch of salt and about 150-180 ml water, then add the remaining 300 g flour. Mix quickly into a dumpling batter (it does not need to be smooth, just loosely combined).
+5. Bring a large pot of water to the boil. For the dough, beat the eggs with about 150-180 ml water, then add the remaining 300 g flour. Mix quickly into a dumpling batter (it does not need to be smooth, just loosely combined).
 6. Press the batter through a nokedli maker into the rapidly boiling water. Once the dumplings rise to the surface, cook for another 1-2 minutes, then drain and rinse with a little lukewarm water.
 7. Pile the hot nokedli into deep plates, spoon plenty of the silky paprika green beans over them and finish with freshly chopped parsley.
 8. For a more colourful plate, make the stew with a mix of green and yellow wax beans.

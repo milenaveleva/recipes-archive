@@ -92,16 +92,6 @@ ingredients:
     matchConfidence: medium
     cooking: grilled
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
   - raw: 1 pinch freshly ground black pepper
     group: Pantry staples
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 11.3
     fiber_g: 2.6
     sugar_g: 6.3
-    sodium_mg: 34
+    sodium_mg: 9
     availableCarb_g: 8.3
   glycemic:
     gi: 19
@@ -134,7 +124,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -146,13 +136,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.2
+    nrf: 82.8
     nr: 88.8
-    lim: 6.6
+    lim: 5.9
     penalties:
       satFat: 5.6
       freeSugar: 0.1
-      sodium: 0.9
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -221,7 +211,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. **Preparation:** Cut the cleaned vegetables into roughly equal pieces so they cook evenly, then thread them onto metal skewers or kebab sticks.
-2. Mix the olive oil with the lemon juice, crushed garlic, finely chopped fresh herbs (thyme, oregano, basil, or parsley as you like), salt and freshly ground pepper.
+2. Mix the olive oil with the lemon juice, crushed garlic, finely chopped fresh herbs (thyme, oregano, basil, or parsley as you like) and freshly ground pepper.
 3. **Grilling:** Brush the skewers generously with the marinade, then grill over medium heat for about 15 minutes until done.
 4. Turn the skewers constantly while grilling and keep brushing them with the remaining marinade so they stay juicy.
 5. If you use wooden sticks, soak them in cold water for at least 30 minutes before grilling so they do not catch fire.

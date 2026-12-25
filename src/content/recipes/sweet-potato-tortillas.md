@@ -52,15 +52,6 @@ ingredients:
     fdcId: 174288
     matchConfidence: medium
     cooking: fried
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tbsp warm water, if needed
     quantity: 0.5
     unit: tbsp
@@ -82,7 +73,7 @@ nutrition:
     carbs_g: 61.3
     fiber_g: 4.9
     sugar_g: 4.2
-    sodium_mg: 318
+    sodium_mg: 32
     availableCarb_g: 56.4
   glycemic:
     gi: 63
@@ -93,25 +84,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 22
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 29.5
+    score: 5
+    band: moderate
+    nrf: 34.2
     nr: 35
-    lim: 5.5
+    lim: 0.8
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 5.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -185,7 +176,7 @@ updatedAt: "2026-12-22"
 
 1. Steam the diced sweet potato, covered, for 10–15 minutes until tender, then let it cool.
 2. Purée it in a food processor and measure out 1 cup; keep the rest for another meal.
-3. Put the purée in a large bowl with the cassava flour, arrowroot, chickpea flour and salt and work it with a potato masher until crumbly. Then knead by hand for 3–5 minutes into a smooth dough, adding water a spoonful at a time only if it is dry, or a little more cassava flour if it feels sticky.
+3. Put the purée in a large bowl with the cassava flour, arrowroot and chickpea flour and work it with a potato masher until crumbly. Then knead by hand for 3–5 minutes into a smooth dough, adding water a spoonful at a time only if it is dry, or a little more cassava flour if it feels sticky.
 4. Divide the dough into 4. Roll one piece at a time between two sheets of parchment to about 3 mm thick, keeping the rest covered. Peel off the top sheet and cut around an 18 cm lid to make a neat round.
 5. Heat a non-stick pan over medium-high heat, turn the tortilla into it and peel the parchment off straight away. Cook for 3–4 minutes a side until golden, then repeat with the rest.
 6. Store the tortillas at room temperature in an airtight container.

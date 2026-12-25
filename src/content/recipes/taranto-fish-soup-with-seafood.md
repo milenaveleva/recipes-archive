@@ -116,16 +116,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -146,7 +136,7 @@ nutrition:
     carbs_g: 13.3
     fiber_g: 2.1
     sugar_g: 8.5
-    sodium_mg: 541
+    sodium_mg: 465
     availableCarb_g: 11.2
   glycemic:
     gi: 10
@@ -163,20 +153,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 55.8
-    nr: 65.4
-    lim: 9.5
+    nrf: 56.5
+    nr: 65.3
+    lim: 8.9
     penalties:
       satFat: 3.4
       freeSugar: 1.7
-      sodium: 4.4
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "white sea fish fillet"

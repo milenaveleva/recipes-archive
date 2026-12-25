@@ -107,16 +107,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Side
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 550
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 43.4
     fiber_g: 5.5
     sugar_g: 2.8
-    sodium_mg: 340
+    sodium_mg: 264
     availableCarb_g: 37.9
   glycemic:
     gi: 63
@@ -139,7 +129,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -151,13 +141,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
+    nrf: 44
     nr: 50.5
-    lim: 7.1
+    lim: 6.5
     penalties:
       satFat: 4.1
       freeSugar: 0.3
-      sodium: 2.7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -177,7 +167,7 @@ nutrition:
     potassium: 30
     manganese: 29
     magnesium: 26
-    iron: 21
+    iron: 20
     niacin: 18
     thiamin: 17
     phosphorus: 15
@@ -232,7 +222,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 220 °C (top and bottom heat).
-2. Wash the potatoes and cut each into six wedges. Bring a pan of water to the boil, carefully add the potatoes and cook for 5 minutes. Drain, let them steam dry and spread them out on a baking tray lined with baking paper. Drizzle with the tablespoon of olive oil, salt lightly and roast for 25 minutes, turning halfway. If they are not browning enough, switch the oven to grill for the last 3 minutes.
+2. Wash the potatoes and cut each into six wedges. Bring a pan of water to the boil, carefully add the potatoes and cook for 5 minutes. Drain, let them steam dry and spread them out on a baking tray lined with baking paper. Drizzle with the tablespoon of olive oil and roast for 25 minutes, turning halfway. If they are not browning enough, switch the oven to grill for the last 3 minutes.
 3. For the herb crust, mix the grated cheese, the breadcrumbs, the 2 tablespoons of olive oil and the herbs, chopped as finely as possible.
-4. Pat the fish fillets dry with kitchen paper, then season with salt and pepper. Place them on a baking tray lined with baking paper, pile the herb mixture on top and press it on firmly.
+4. Pat the fish fillets dry with kitchen paper, then season with pepper. Place them on a baking tray lined with baking paper, pile the herb mixture on top and press it on firmly.
 5. Bake the fish in the oven at 200 °C for 12 minutes. Serve with the roast potatoes and fresh lemon.

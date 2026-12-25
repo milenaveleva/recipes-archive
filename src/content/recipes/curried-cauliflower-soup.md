@@ -277,5 +277,5 @@ createdAt: "2026-11-29"
 1. Heat the sesame oil in a large pot and cook the onion and garlic over medium heat for about 3 minutes.
 2. Add the cauliflower, sprinkle with the curry powder, thyme, pepper, ground ginger and garlic powder and cook for 1 minute, stirring.
 3. Pour in enough water to cover the cauliflower by a couple of centimetres and simmer for 15–20 minutes, until the florets are soft.
-4. Blend until smooth with a stick blender, stir in the coconut milk and bring back to the boil. Season with the vinegar and salt.
+4. Blend until smooth with a stick blender, stir in the coconut milk and bring back to the boil. Season with the vinegar.
 5. Ladle into bowls and top each with nutritional yeast, a teaspoon of coconut milk and the pumpkin seeds.

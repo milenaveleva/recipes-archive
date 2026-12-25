@@ -69,16 +69,6 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 215
@@ -89,7 +79,7 @@ nutrition:
     carbs_g: 29.1
     fiber_g: 3.7
     sugar_g: 9.2
-    sodium_mg: 25
+    sodium_mg: 6
     availableCarb_g: 25.3
   glycemic:
     gi: 57
@@ -112,13 +102,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
+    nrf: 16.6
     nr: 31
-    lim: 14.9
+    lim: 14.5
     penalties:
       satFat: 7
       freeSugar: 7.4
-      sodium: 0.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -176,7 +166,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and line a small cake tin with baking paper.
-2. In a bowl mix all the ingredients: the oats, soy milk, chopped dark chocolate, vanilla extract, honey, peanut butter and a pinch of salt. Stir until evenly combined.
+2. In a bowl mix all the ingredients: the oats, soy milk, chopped dark chocolate, vanilla extract, honey and peanut butter. Stir until evenly combined.
 3. Spread the mixture in the prepared tin and bake for 35 minutes.
 4. Let it cool completely in the tin before slicing. Serve at room temperature, topped with fresh fruit or a little plant-based whipped cream.
 5. It is even better drizzled with a little melted dark chocolate before serving.

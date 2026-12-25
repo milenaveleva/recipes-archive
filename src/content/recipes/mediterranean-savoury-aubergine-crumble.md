@@ -97,15 +97,6 @@ ingredients:
     fdcId: 170591
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -125,7 +116,7 @@ nutrition:
     carbs_g: 35.2
     fiber_g: 9.6
     sugar_g: 9.3
-    sodium_mg: 729
+    sodium_mg: 157
     availableCarb_g: 25.4
   glycemic:
     gi: 53
@@ -136,26 +127,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 60
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 4
     band: low
-    nrf: 26.6
+    nrf: 31.7
     nr: 39.2
-    lim: 12.7
+    lim: 7.5
     penalties:
       satFat: 6.1
       freeSugar: 0
-      sodium: 6.6
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -237,8 +228,8 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 190 °C (180 °C fan). Wash and dry the aubergines and cut them into roughly 2 cm cubes. Finely chop the red onion and garlic and halve the cherry tomatoes.
 2. Heat 3 tablespoons of olive oil in a large frying pan. Add the aubergine and red onion and fry over medium heat for 7–8 minutes, until the aubergine softens slightly and turns golden.
-3. Stir in the garlic, the halved cherry tomatoes and the dried oregano. Season with ½ teaspoon salt and ½ teaspoon pepper and cook for 3–4 minutes more, until the tomatoes release their juices. Spoon the vegetables into a medium baking dish.
-4. Make the savoury crumble: in a bowl, combine the whole-wheat flour, the finely grated Parmesan, the remaining salt and pepper and the 3½ tablespoons of olive oil. Rub it together quickly with your fingertips into rustic crumbs, then mix in the pine nuts.
+3. Stir in the garlic, the halved cherry tomatoes and the dried oregano. Season with ½ teaspoon pepper and cook for 3–4 minutes more, until the tomatoes release their juices. Spoon the vegetables into a medium baking dish.
+4. Make the savoury crumble: in a bowl, combine the whole-wheat flour, the finely grated Parmesan and the pepper and the 3½ tablespoons of olive oil. Rub it together quickly with your fingertips into rustic crumbs, then mix in the pine nuts.
 5. Scatter the crumble evenly over the vegetables and drizzle the top with the remaining tablespoon of olive oil.
 6. Bake in the preheated oven for 25–30 minutes, until the crumble is golden and crisp and the vegetables are bubbling underneath. Let it rest for 5–10 minutes and serve with a fresh green salad.
 7. Roughly chopped almonds or walnuts can replace the pine nuts in the crumble for an equally crunchy topping.

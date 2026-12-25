@@ -218,7 +218,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the rice thoroughly in cold water, then cook it from dry in twice its volume of lightly salted water until tender and fluffy. Cover and keep warm.
+1. Rinse the rice thoroughly in cold water, then cook it from dry in twice its volume of water until tender and fluffy. Cover and keep warm.
 2. Pat the cod fillets dry with kitchen paper and cut into two equal portions. Slice the red chilli into very thin strips, cut the lime into wedges and finely chop the coriander.
 3. Heat 1 tablespoon of the sunflower oil in a frying pan over medium heat. Add the cod fillets and fry for 2–3 minutes on each side until nicely golden but still juicy inside. Carefully lift the fish onto a plate.
 4. Add the remaining tablespoon of oil to the same pan, add the red curry paste and fry for 1 minute, stirring constantly, until it gives off an intense, spicy aroma.

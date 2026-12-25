@@ -74,16 +74,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp salt
-    group: Dressing
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper
     group: Dressing
     quantity: 0.5
@@ -178,7 +168,7 @@ nutrition:
     carbs_g: 22.9
     fiber_g: 9.7
     sugar_g: 11.2
-    sodium_mg: 172
+    sodium_mg: 77
     availableCarb_g: 12.2
   glycemic:
     gi: 43
@@ -189,26 +179,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 50
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 8
     band: high
-    nrf: 76.6
+    nrf: 78
     nr: 91.5
-    lim: 14.9
+    lim: 13.5
     penalties:
       satFat: 11.3
       freeSugar: 1
-      sodium: 2.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"

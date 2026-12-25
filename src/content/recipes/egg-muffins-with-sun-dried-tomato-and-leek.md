@@ -75,15 +75,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 12.7
     fiber_g: 2.7
     sugar_g: 8.5
-    sodium_mg: 244
+    sodium_mg: 218
     availableCarb_g: 10
   glycemic:
     gi: 49
@@ -126,13 +117,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.2
+    nrf: 59.6
     nr: 71.5
-    lim: 12.4
+    lim: 11.9
     penalties:
       satFat: 7.8
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "eggs"
@@ -206,6 +197,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C (top and bottom heat). Trim the leek and slice it into rings. Fry two-thirds of it in 1 tbsp olive oil until golden; set the rest aside. Drain the sun-dried tomatoes well (blot off the excess oil with kitchen paper) and cut them into strips.
-2. Crack all the eggs into a bowl and add the fried and raw leek, paprika, nutmeg and sun-dried tomatoes. Season with salt and pepper, going easy on the salt as the tomatoes can be salty. Finally stir in the chopped parsley.
+2. Crack all the eggs into a bowl and add the fried and raw leek, paprika, nutmeg and sun-dried tomatoes. Season with pepper. Finally stir in the chopped parsley.
 3. Line a muffin tin with 12 paper cases (or brush it with oil), divide the mixture among them and bake for 25–30 minutes. Serve warm or cold.
 4. To make them more filling, stir a little grated cheese into the mixture.

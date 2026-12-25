@@ -96,16 +96,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: ½ tsp salt
-    group: Pantry
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 72.9
     fiber_g: 6.1
     sugar_g: 8.2
-    sodium_mg: 582
+    sodium_mg: 10
     availableCarb_g: 65.5
   glycemic:
     gi: 59
@@ -137,26 +127,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.5
+    nrf: 70.9
     nr: 72.8
-    lim: 7.3
+    lim: 1.9
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 5.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
@@ -233,7 +223,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a small pot or kettle, bring 200 ml water to the boil.
-2. Put the couscous in a small bowl, mix it with a little salt, then pour the hot water over it. Cover the bowl (for example with a small plate) and leave the couscous to swell.
+2. Put the couscous in a small bowl, mix it, then pour the hot water over it. Cover the bowl (for example with a small plate) and leave the couscous to swell.
 3. Meanwhile, wash the pepper and cut it into strips, peel the onion and slice it thinly, and peel and crush the garlic. Heat the 2 tbsp oil in a frying pan over medium heat, then add the pepper, onion and garlic. Sauté for 4-5 minutes.
-4. Add the swollen couscous, the ground chili, the paprika, salt and pepper to the pan, then fry everything for another 4-5 minutes over medium heat.
+4. Add the swollen couscous, the ground chili, the paprika and pepper to the pan, then fry everything for another 4-5 minutes over medium heat.
 5. Take the pan off the heat, divide the dish between two bowls and serve warm.

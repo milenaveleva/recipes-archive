@@ -69,16 +69,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 110
@@ -89,7 +79,7 @@ nutrition:
     carbs_g: 8.6
     fiber_g: 1.3
     sugar_g: 2.4
-    sodium_mg: 14
+    sodium_mg: 2
     availableCarb_g: 7.3
   glycemic:
     gi: 55
@@ -112,13 +102,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
+    nrf: 33.2
     nr: 40.8
-    lim: 8.2
+    lim: 7.7
     penalties:
       satFat: 3.9
       freeSugar: 3.7
-      sodium: 0.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -160,7 +150,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

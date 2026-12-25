@@ -91,15 +91,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 472
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 30.6
     fiber_g: 5.6
     sugar_g: 7.8
-    sodium_mg: 569
+    sodium_mg: 493
     availableCarb_g: 25
   glycemic:
     gi: 57
@@ -134,13 +125,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.2
+    nrf: 29.9
     nr: 42.5
-    lim: 13.3
+    lim: 12.5
     penalties:
       satFat: 7.2
       freeSugar: 0.8
-      sodium: 5.2
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -220,6 +211,6 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Finely chop the red onion and tear the basil leaves into smaller pieces.
-2. Cut out the centres of the tomatoes and dice the flesh into roughly 0.5 cm pieces. Put them in a bowl, add the onion, salt, pepper, basil, vinegar and olive oil, and mix well.
+2. Cut out the centres of the tomatoes and dice the flesh into roughly 0.5 cm pieces. Put them in a bowl, add the onion, pepper, basil, vinegar and olive oil, and mix well.
 3. Toast both sides of the bread slices in a pan over medium heat until golden brown. While still warm, rub them with the garlic, then pile the tomato mixture on top and garnish with Parmesan shavings.
 4. For the best result, use ripe, juicy tomatoes and good-quality whole-wheat sourdough bread.

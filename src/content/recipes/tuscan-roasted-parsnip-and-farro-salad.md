@@ -93,16 +93,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 80
     fiber_g: 11.8
     sugar_g: 14.8
-    sodium_mg: 1050
+    sodium_mg: 468
     availableCarb_g: 67.2
   glycemic:
     gi: 60
@@ -135,25 +125,25 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.7
-    nr: 36.2
-    lim: 12.4
+    nrf: 27.7
+    nr: 36.1
+    lim: 8.4
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 7.2
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "farro"
@@ -232,10 +222,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and roasting:** Preheat the oven to 200 °C. Peel the parsnips and cut them into roughly 1.5 cm cubes. On a baking tray, toss them with 2 tablespoons of extra virgin olive oil, the finely crushed garlic and a pinch of salt and pepper. Spread evenly and roast for 20-25 minutes until golden brown, fragrant and caramelised.
-2. Rinse the spelt (farro) thoroughly under cold running water, then cook in plenty of lightly salted hot water until al dente (about 20-25 minutes). When cooked, drain well and let it cool to room temperature.
+1. **Preparation and roasting:** Preheat the oven to 200 °C. Peel the parsnips and cut them into roughly 1.5 cm cubes. On a baking tray, toss them with 2 tablespoons of extra virgin olive oil, the finely crushed garlic and a pinch of pepper. Spread evenly and roast for 20-25 minutes until golden brown, fragrant and caramelised.
+2. Rinse the spelt (farro) thoroughly under cold running water, then cook in plenty of hot water until al dente (about 20-25 minutes). When cooked, drain well and let it cool to room temperature.
 3. **Toasting and assembly:** In a dry frying pan over low or medium heat, toast the pine nuts to golden brown in 2-3 minutes, stirring constantly, then immediately tip them into a bowl so they don't burn.
 4. In a large mixing bowl, toss the cooled spelt with the sweet roasted parsnips and the fresh, crisp rocket.
-5. In a small bowl mix the remaining 2 tablespoons of extra virgin olive oil with the balsamic vinegar, the fine salt and freshly ground black pepper. Pour it over the salad, toss thoroughly, and finally sprinkle with the toasted pine nuts and thinly shaved aged pecorino.
+5. In a small bowl mix the remaining 2 tablespoons of extra virgin olive oil with the balsamic vinegar and the freshly ground black pepper. Pour it over the salad, toss thoroughly, and finally sprinkle with the toasted pine nuts and thinly shaved aged pecorino.
 6. You can add a few sprigs of fresh rosemary or thyme to the tray with the parsnips while roasting, which gives the roasted vegetables an even deeper Tuscan aroma.
 7. This salad is perfect lukewarm or cold, and the flavours meld even better by the next day, so it is ideal as a make-ahead office lunch.

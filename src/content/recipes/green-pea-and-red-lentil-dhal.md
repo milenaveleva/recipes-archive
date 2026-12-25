@@ -130,16 +130,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -181,7 +171,7 @@ nutrition:
     carbs_g: 120.9
     fiber_g: 15.8
     sugar_g: 10.8
-    sodium_mg: 777
+    sodium_mg: 204
     availableCarb_g: 105.1
   glycemic:
     gi: 52
@@ -192,26 +182,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 34.1
+    nrf: 37.6
     nr: 43.4
-    lim: 9.3
+    lim: 5.8
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 4.7
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -224,7 +214,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 149
-    copper: 137
+    copper: 136
     iron: 62
     thiamin: 56
     niacin: 54
@@ -295,8 +285,8 @@ createdAt: "2026-12-22"
 1. Finely chop the onion and grate the garlic and fresh ginger. Rinse the red lentils thoroughly in a sieve under cold water until the water runs clear.
 2. Heat the olive oil in a deep frying pan or pot over medium heat. Add the chopped onion and cook for 3–4 minutes until translucent. Stir in the grated garlic and ginger and fry for another minute until fragrant.
 3. Sprinkle the garam masala, ground cumin and turmeric over the onion and stir constantly for half a minute so the spices release their aroma into the oil without burning.
-4. Add the rinsed lentils, the chopped tomatoes with their juice, the coconut milk and about 250 ml of water. Season with the salt. Bring to the boil, then turn the heat down low and simmer, covered, for 15 minutes until the lentils are soft and thickened, stirring two or three times.
-5. Meanwhile, cook the brown basmati rice in a separate pan in twice its volume of lightly salted water until tender, then let it rest covered.
+4. Add the rinsed lentils, the chopped tomatoes with their juice, the coconut milk and about 250 ml of water. Bring to the boil, then turn the heat down low and simmer, covered, for 15 minutes until the lentils are soft and thickened, stirring two or three times.
+5. Meanwhile, cook the brown basmati rice in a separate pan in twice its volume of water until tender, then let it rest covered.
 6. When the lentils are almost completely creamy, stir in the frozen peas. Cook for another 3–4 minutes, just until the peas are heated through but keep their bright green colour and bite. If it gets too thick, add a little more water.
 7. Take off the heat and stir in the lime juice. Spoon the creamy dhal into bowls alongside the steaming rice and scatter generously with freshly chopped coriander.
 8. Add the peas right at the end so they stay pleasantly firm and keep their emerald colour.

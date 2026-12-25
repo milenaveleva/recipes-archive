@@ -114,16 +114,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 420
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 69.9
     fiber_g: 9.6
     sugar_g: 8.3
-    sodium_mg: 421
+    sodium_mg: 383
     availableCarb_g: 59.8
   glycemic:
     gi: 45
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.6
+    nrf: 47
     nr: 53.3
-    lim: 6.6
+    lim: 6.2
     penalties:
       satFat: 2.2
       freeSugar: 0.1
-      sodium: 4.4
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -240,9 +230,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Bring a large pot of salted water to the boil for the pasta. Cook the penne according to the packet instructions, then drain.
+1. Bring a large pot of water to the boil for the pasta. Cook the penne according to the packet instructions, then drain.
 2. Meanwhile, heat the olive oil in a large frying pan over medium heat. When the oil is hot, add the finely chopped onion and the whole garlic cloves. Fry over medium heat for 4-5 minutes, stirring occasionally.
 3. Cut the bell pepper into large pieces of about 2 × 2 cm. Add to the pan and fry for a further 5-6 minutes. Then pour in the vegetable broth and add the chopped tomatoes and the oregano. Simmer over medium heat for 12-13 minutes, until the pepper is completely soft.
-4. Take the pan off the heat, add the fresh basil, then blend everything with a stick blender into a smooth, creamy sauce. Season with salt and pepper to taste.
+4. Take the pan off the heat, add the fresh basil, then blend everything with a stick blender into a smooth, creamy sauce. Season with pepper to taste.
 5. Add the cooked penne to the smooth sauce, toss thoroughly, then divide into portions and serve.
 6. When serving, garnish the plates with fresh basil leaves and drizzle with a little high-quality extra virgin olive oil. You can also sprinkle grated Parmesan over the top.

@@ -119,16 +119,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 90.3
     fiber_g: 10.6
     sugar_g: 11.8
-    sodium_mg: 773
+    sodium_mg: 200
     availableCarb_g: 79.6
   glycemic:
     gi: 58
@@ -171,7 +161,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -181,15 +171,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
+    score: 5
+    band: moderate
+    nrf: 32.1
     nr: 38.4
-    lim: 10.9
+    lim: 6.3
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 6.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -271,12 +261,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Wash the eggplant, cut it into 2 cm cubes and salt lightly. Finely chop the onion and grate the garlic and fresh ginger. Drain and rinse the chickpeas.
+2. Wash the eggplant, cut it into 2 cm cubes. Finely chop the onion and grate the garlic and fresh ginger. Drain and rinse the chickpeas.
 3. Heat half of the oil (1 tbsp) in a deep pan and fry the eggplant cubes over medium-high heat for 6–8 minutes until golden and tender. Lift them into a bowl and set aside.
 4. Add the remaining oil (1 tbsp) to the same pan. Add the onion and soften for 3–4 minutes until translucent. Stir in the garlic, ginger, garam masala, cumin and turmeric and fry over low heat for 1 minute until fragrant.
-5. Pour in the chopped tomatoes and the coconut milk, season with salt and bring to the boil. Add the chickpeas and the fried eggplant.
+5. Pour in the chopped tomatoes and the coconut milk and bring to the boil. Add the chickpeas and the fried eggplant.
 6. Cover and simmer gently over low heat for 12–15 minutes, until the flavours come together and the sauce thickens to a silky consistency.
-7. Cook the brown basmati rice in twice its volume of lightly salted water for 25–30 minutes, then leave it to rest covered.
+7. Cook the brown basmati rice in twice its volume of water for 25–30 minutes, then leave it to rest covered.
 8. Serve the hot eggplant and chickpea curry with the rice, scattered generously with chopped fresh coriander.
 9. For an even creamier texture, stir in a little plain coconut yogurt and a few drops of fresh lime juice at the end.
 10. Pat the eggplant dry with kitchen paper before frying: it browns faster and soaks up less oil.

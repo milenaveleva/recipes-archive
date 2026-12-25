@@ -219,16 +219,6 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 770
@@ -239,7 +229,7 @@ nutrition:
     carbs_g: 81.8
     fiber_g: 7.1
     sugar_g: 57
-    sodium_mg: 507
+    sodium_mg: 316
     availableCarb_g: 74.6
   glycemic:
     gi: 58
@@ -251,7 +241,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -262,13 +252,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.3
+    nrf: 5.3
     nr: 30.3
-    lim: 26
+    lim: 25
     penalties:
       satFat: 9.8
       freeSugar: 13.4
-      sodium: 2.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "honey"
@@ -346,7 +336,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C (top and bottom heat).
-2. Mix the dry ingredients (flour, baking powder, baking soda, salt, cocoa). With a hand whisk or mixer, work in 400 g of the honey, the eggs, the oil, the buttermilk and the coffee.
+2. Mix the dry ingredients (flour, baking powder, baking soda, cocoa). With a hand whisk or mixer, work in 400 g of the honey, the eggs, the oil, the buttermilk and the coffee.
 3. Pour the batter into two 20 cm round cake tins lined with baking paper.
 4. Bake for about 40–45 minutes (check with a skewer). Leave to cool in the tins, then cool completely on a rack.
 5. Dissolve the agar in 300 ml of the plant cream in a saucepan with the ground coffee and the 20 g honey, and boil for one minute. Take off the heat and pour over 260 g of chopped dark chocolate. Emulsify with a stick blender, add the remaining 350 ml of cold plant cream, then cover with cling film and chill for at least 12 hours.

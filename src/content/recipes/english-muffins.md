@@ -80,15 +80,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
-  - raw: 1.5 tsp salt
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 260
@@ -99,7 +90,7 @@ nutrition:
     carbs_g: 42.9
     fiber_g: 5.8
     sugar_g: 2.3
-    sodium_mg: 398
+    sodium_mg: 16
     availableCarb_g: 37.1
   glycemic:
     gi: 70
@@ -110,25 +101,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.9
+    nrf: 31.2
     nr: 33.5
-    lim: 8.6
+    lim: 2.3
     penalties:
       satFat: 1.5
       freeSugar: 0.5
-      sodium: 6.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -199,7 +190,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, mix 200 ml of the lukewarm milk with the honey and the crumbled yeast, then add the rest of the milk and the olive oil.
-2. Sift the flour and salt into the bowl of a food processor, mix, then make a well in the centre. Pour in the yeast mixture and knead with the dough hook on a medium speed for about 10 minutes until smooth and elastic. Cover with a clean tea towel and leave to rise in a warm place for 60 minutes, or until doubled in size.
+2. Sift the flour into the bowl of a food processor, mix, then make a well in the centre. Pour in the yeast mixture and knead with the dough hook on a medium speed for about 10 minutes until smooth and elastic. Cover with a clean tea towel and leave to rise in a warm place for 60 minutes, or until doubled in size.
 3. Dust the work surface with flour and turn out the risen dough. Roll it out 1.5 cm thick and cut out 9 rounds with a floured cutter.
 4. Dust a baking tray generously with flour.
 5. Sprinkle the dough rounds with rice flour and place them on the prepared tray. Cover and leave to rise for another 30 minutes in a warm place.

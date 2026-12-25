@@ -179,16 +179,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tbsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tbsp
-    item: salt
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 627
@@ -199,7 +189,7 @@ nutrition:
     carbs_g: 79.9
     fiber_g: 8.8
     sugar_g: 16.7
-    sodium_mg: 1729
+    sodium_mg: 12
     availableCarb_g: 70.1
   glycemic:
     gi: 62
@@ -210,25 +200,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: E
-    points: 20
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 10
+    score: 3
+    band: low
+    nrf: 21.8
     nr: 27.8
-    lim: 17.8
+    lim: 5.9
     penalties:
       satFat: 5.8
       freeSugar: 0.1
-      sodium: 12
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "couscous"
@@ -310,7 +300,7 @@ createdAt: "2026-12-22"
 2. Toast the sliced almonds the same way, for 8 minutes in the oven, then let them cool.
 3. Heat a frying pan over medium heat and dry-toast the desiccated coconut, stirring constantly, until light golden. Set aside to cool.
 4. Put the couscous in a large bowl.
-5. Bring 600 ml water to the boil with the star anise, cinnamon stick and 1 tablespoon of salt. As soon as it boils, pour it over the couscous. Add 2 tablespoons of olive oil, mix well, then cover with a lid or plate. Let it stand until the couscous has absorbed all the water and is tender. Remove and discard the star anise and cinnamon.
-6. Halve the pomegranate and tap out the seeds with a spoon, removing the white membranes. Chop the apricots finely and the pistachios roughly. Mix the pine nuts, pistachios, almonds, dried fruit, toasted coconut, chopped herbs, pomegranate seeds, lemon zest and lemon juice into the couscous. Finally toss with the remaining olive oil, season with salt and pepper and mix well.
+5. Bring 600 ml water to the boil with the star anise and cinnamon stick. As soon as it boils, pour it over the couscous. Add 2 tablespoons of olive oil, mix well, then cover with a lid or plate. Let it stand until the couscous has absorbed all the water and is tender. Remove and discard the star anise and cinnamon.
+6. Halve the pomegranate and tap out the seeds with a spoon, removing the white membranes. Chop the apricots finely and the pistachios roughly. Mix the pine nuts, pistachios, almonds, dried fruit, toasted coconut, chopped herbs, pomegranate seeds, lemon zest and lemon juice into the couscous. Finally toss with the remaining olive oil, season with pepper and mix well.
 7. Grate only the yellow part of the lemon; the white pith is bitter.
 8. Dried cranberries can be used in place of the raisins.

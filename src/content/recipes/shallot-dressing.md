@@ -1,6 +1,6 @@
 ---
 title: Shallot Dressing
-description: "A fresh, silky salad dressing: finely chopped shallots blended with red wine vinegar, honey and salt, then emulsified with olive oil."
+description: "A fresh, silky salad dressing: finely chopped shallots blended with red wine vinegar and honey, then emulsified with olive oil."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11575_1776980111440_shallot-dressing_5de13753.jpg
 source:
   name: kifli.hu
@@ -59,16 +59,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1¼ tsp salt
-    group: Pantry staples
-    quantity: 1.25
-    unit: tsp
-    item: salt
-    grams: 7.5
-    milliliters: 6.161149999999999
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 227
@@ -79,7 +69,7 @@ nutrition:
     carbs_g: 11.6
     fiber_g: 0.7
     sugar_g: 9.8
-    sodium_mg: 719
+    sodium_mg: 4
     availableCarb_g: 10.9
   glycemic:
     gi: 63
@@ -90,26 +80,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: E
-    points: 24
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.4
-    band: mildly-pro-inflammatory
+    score: 0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 1
     band: poor
-    nrf: -13.3
-    nr: 13.9
-    lim: 27.1
+    nrf: 0.3
+    nr: 13.8
+    lim: 13.5
     penalties:
       satFat: 6.2
       freeSugar: 7.2
-      sodium: 13.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -166,7 +156,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Chop the shallots very finely. Put two thirds of them into a tall, narrow container.
-2. Add the vinegar, 100 ml water, the honey and the salt, and blend lightly with a stick blender.
+2. Add the vinegar, 100 ml water and the honey, and blend lightly with a stick blender.
 3. Slowly pour in the olive oil while blending continuously until a thick emulsion forms.
 4. Finally, stir in the remaining chopped shallots. Chill in the fridge before serving.
 5. Use a good extra virgin olive oil for a richer flavour.

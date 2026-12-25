@@ -215,11 +215,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pan of salted water to the boil.
-2. Pesto: chop the basil leaves very finely and mix them in a bowl with the pumpkin seeds, both oils, a pinch of salt and some black pepper. Grate in half the pecorino.
+1. Bring a large pan of water to the boil.
+2. Pesto: chop the basil leaves very finely and mix them in a bowl with the pumpkin seeds, both oils and a pinch of some black pepper. Grate in half the pecorino.
 3. Cut the cherry tomatoes in half, add them to the bowl and squeeze them with your hands so their juices run into the pesto.
 4. Boil the green beans for about 4 minutes until just tender, lift them out with a slotted spoon and cut into short lengths.
 5. Drop the gnocchi into the same water and cook for 2–3 minutes, until they rise to the surface. Scoop out a cup of the cooking water, then drain.
 6. Return the gnocchi to the warm pan with the pesto and beans and stir over a low heat, adding splashes of cooking water, until glossy and hot.
-7. Toss the rocket with the lemon juice and a little salt and pepper.
+7. Toss the rocket with the lemon juice and a little pepper.
 8. Share the gnocchi between two plates, pile the rocket on top and finish with the rest of the pecorino.

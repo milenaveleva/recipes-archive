@@ -99,16 +99,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Marinade
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Marinade
     quantity: 1
@@ -175,7 +165,7 @@ nutrition:
     carbs_g: 87.4
     fiber_g: 6.8
     sugar_g: 14.3
-    sodium_mg: 1672
+    sodium_mg: 1596
     availableCarb_g: 80.6
   glycemic:
     gi: 60
@@ -199,13 +189,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28
+    nrf: 28.3
     nr: 40.6
-    lim: 12.6
+    lim: 12.3
     penalties:
       satFat: 2.7
       freeSugar: 2
-      sodium: 7.9
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -285,11 +275,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 200 °C. Rinse the brown jasmine rice well in cold water, then cook it covered in twice its volume of lightly salted water over low heat until tender, about 25–30 minutes.
-2. Make the marinade: peel off the tough outer layers of the lemongrass and chop the tender inner part very finely. Grate or crush the peeled shallots, garlic and ginger. In a small bowl, mix the lemongrass, shallot, garlic and ginger with the fish sauce, honey, 1 tablespoon of the sunflower oil and a pinch each of salt and pepper.
+1. Heat the oven to 200 °C. Rinse the brown jasmine rice well in cold water, then cook it covered in twice its volume of water over low heat until tender, about 25–30 minutes.
+2. Make the marinade: peel off the tough outer layers of the lemongrass and chop the tender inner part very finely. Grate or crush the peeled shallots, garlic and ginger. In a small bowl, mix the lemongrass, shallot, garlic and ginger with the fish sauce, honey, 1 tablespoon of the sunflower oil and a pinch of pepper.
 3. Rinse the cod fillets and pat them thoroughly dry with kitchen paper. Cut into even portions and coat both sides with the lemongrass marinade. Leave in the fridge for 10 minutes.
 4. Lay out two large sheets of foil or baking paper. Place the marinated cod in the middle with all the remaining marinade. Fold the edges into a loose, tightly sealed parcel so the steam and juices stay inside. Put on a tray and bake for about 14 minutes until the fish is cooked through and flaky.
-5. While the fish bakes, make the Vietnamese spring onion oil (mỡ hành): slice the spring onions finely. Heat the remaining 2 tablespoons of sunflower oil in a small pan, then pour it straight over the spring onions and mix with a pinch of salt.
+5. While the fish bakes, make the Vietnamese spring onion oil (mỡ hành): slice the spring onions finely. Heat the remaining 2 tablespoons of sunflower oil in a small pan, then pour it straight over the spring onions and mix.
 6. Toast the peanuts in a dry frying pan over low heat until fragrant and crunchy, then chop roughly.
 7. Open the hot parcels carefully to let the fragrant steam escape. Lift out the cod and spoon over the lemongrass juices from the parcel.
 8. Top the fish with the spring onion oil, plenty of toasted peanuts, coriander leaves and thinly sliced red chilli. Serve with the steaming rice and lime wedges for squeezing.

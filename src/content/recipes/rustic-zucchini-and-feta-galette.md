@@ -42,16 +42,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3 tbsp ice-cold water
     group: Pastry
     quantity: 3
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 49.4
     fiber_g: 7.2
     sugar_g: 1.7
-    sodium_mg: 795
+    sodium_mg: 757
     availableCarb_g: 42.1
   glycemic:
     gi: 65
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
+    nrf: 15.5
     nr: 29.9
-    lim: 14.7
+    lim: 14.4
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 5.3
+      sodium: 5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -252,15 +242,14 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rub the olive oil quickly into the flour and a pinch of salt.
+1. Rub the olive oil quickly into the flour.
 2. Add half the beaten egg and 2–3 tbsp ice-cold water and knead quickly into a smooth dough.
 3. Wrap in cling film and rest in the fridge for 30 minutes.
-4. Meanwhile, slice the zucchini thinly, salt lightly and leave for 10 minutes, then pat dry with kitchen paper.
+4. Meanwhile, slice the zucchini thinly and pat dry with kitchen paper.
 5. Mix the ricotta with the crushed garlic, a little black pepper and half the picked thyme.
 6. Roll the chilled dough out on baking paper into a circle about 30 cm across.
 7. Spread the garlic ricotta over the dough, leaving a 4 cm border. Layer the zucchini on top and scatter over the crumbled feta.
 8. Fold the edges of the pastry over the filling and brush the border with the remaining beaten egg.
 9. Drizzle the zucchini with the olive oil, sprinkle with the remaining thyme and bake in an oven preheated to 200 °C for 30–35 minutes, until the pastry is golden and crisp.
 10. Leave to cool for 10 minutes before slicing. Serve warm or lukewarm.
-11. Salting and draining the zucchini first keeps the pastry crisp while it bakes.
-12. Sprinkle with a little fresh basil or toasted pine nuts before serving.
+11. Sprinkle with a little fresh basil or toasted pine nuts before serving.

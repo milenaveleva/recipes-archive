@@ -97,13 +97,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     proxyOk: true
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -121,7 +114,7 @@ nutrition:
     carbs_g: 16.8
     fiber_g: 5
     sugar_g: 5.5
-    sodium_mg: 577
+    sodium_mg: 291
     availableCarb_g: 11.5
   glycemic:
     gi: 21
@@ -133,7 +126,7 @@ nutrition:
     measuredGiPct: 42
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -145,13 +138,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.6
+    nrf: 63.2
     nr: 73.6
-    lim: 13
+    lim: 10.4
     penalties:
       satFat: 7.7
       freeSugar: 0
-      sodium: 5.3
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -234,9 +227,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Blanch the green vegetables in hot salted water, then refresh them in ice water.
+1. Blanch the green vegetables in hot water, then refresh them in ice water.
 2. Steam the kohlrabi in a little olive oil.
-3. For the olive-oil sauce, slice a spring onion into rings, cook it gently in olive oil, then pour in the broth and season with salt, pepper and a few drops of lemon.
+3. For the olive-oil sauce, slice a spring onion into rings, cook it gently in olive oil, then pour in the broth and season with pepper and a few drops of lemon.
 4. The cauliflower can be steamed or boiled for a few minutes.
 5. Serve the cooked vegetables with the olive-oil sauce and soft-boiled eggs.
 6. Any vegetable can be used for the stew. It is an excellent side dish for fish or even grilled cheese.

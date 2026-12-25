@@ -56,16 +56,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 375
@@ -76,7 +66,7 @@ nutrition:
     carbs_g: 31.6
     fiber_g: 4.8
     sugar_g: 6.6
-    sodium_mg: 1610
+    sodium_mg: 466
     availableCarb_g: 26.6
   glycemic:
     gi: 60
@@ -87,25 +77,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: D
-    points: 16
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 1.6
-    nr: 37.4
-    lim: 35.8
+    nrf: 14.7
+    nr: 37.3
+    lim: 22.6
     penalties:
       satFat: 16
       freeSugar: 1.2
-      sodium: 18.7
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "cream cheese"

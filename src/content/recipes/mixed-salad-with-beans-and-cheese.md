@@ -144,16 +144,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 1024
@@ -164,7 +154,7 @@ nutrition:
     carbs_g: 114.5
     fiber_g: 16.6
     sugar_g: 65.6
-    sodium_mg: 897
+    sodium_mg: 745
     availableCarb_g: 97.9
   glycemic:
     gi: 55
@@ -188,13 +178,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
+    nrf: 23.6
     nr: 43
-    lim: 20.1
+    lim: 19.4
     penalties:
       satFat: 8.2
       freeSugar: 8
-      sodium: 3.8
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -274,7 +264,7 @@ createdAt: "2026-12-22"
 1. Soak the kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer for 50–60 minutes until tender. Drain, rinse and let them cool.
 2. **Making the dressing:** Put all the dressing ingredients into a small bowl and whisk thoroughly until smooth.
 3. **Assembling the salad:** Cut the cheddar into roughly 1 cm cubes. Cut the smoked Edam into thin strips, about 3 mm. Chop the sun-dried tomatoes roughly.
-4. In a large bowl, toss the mixed leaves with the olive oil, then season with salt and pepper.
+4. In a large bowl, toss the mixed leaves with the olive oil, then season with pepper.
 5. In another bowl, mix the diced cheddar, the tomatoes, the cooked kidney beans, the finely chopped coriander, the sweetcorn and the grated ginger.
 6. To serve, arrange the leaves on a plate, scatter the smoked Edam strips over them, then pile the bean and cheese mixture on top. Finally drizzle with the prepared dressing.
 7. Use a hand whisk to mix the dressing ingredients thoroughly.

@@ -118,13 +118,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -142,7 +135,7 @@ nutrition:
     carbs_g: 35.3
     fiber_g: 5.3
     sugar_g: 5.3
-    sodium_mg: 830
+    sodium_mg: 258
     availableCarb_g: 30
   glycemic:
     gi: 57
@@ -154,25 +147,25 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.9
-    nr: 49.1
-    lim: 11.2
+    nrf: 42.7
+    nr: 49
+    lim: 6.4
     penalties:
       satFat: 4.1
       freeSugar: 0.1
-      sodium: 7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "sea bass fillets"
@@ -255,9 +248,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Cut the potatoes into larger pieces, put in a pot with plenty of salted water and bring to the boil. Cook until tender, then drain.
+1. Cut the potatoes into larger pieces, put in a pot with water and bring to the boil. Cook until tender, then drain.
 2. Pat the fish fillets dry and remove any bones if necessary. Heat a pan and add a little oil. Place the fillets skin side down in the hot oil and fry for about 4 minutes.
-3. Meanwhile finely chop the shallot and garlic, and halve the tomatoes. Add the shallot and garlic to the fish, season with salt and pepper and fry for another minute. Finally add the cherry tomatoes and warm them through quickly for a minute.
+3. Meanwhile finely chop the shallot and garlic, and halve the tomatoes. Add the shallot and garlic to the fish, season with pepper and fry for another minute. Finally add the cherry tomatoes and warm them through quickly for a minute.
 4. Pour in the vegetable broth with a squeeze of lemon juice and boil hard for a few minutes until a thick sauce forms. By now the fish should be cooked through but still juicy.
 5. Finally add the olive oil, chopped basil and lemon juice and stir into a silky sauce.
-6. Toss the cooked potatoes with olive oil, the red onion cut into half-moons and the finely chopped parsley. Salt lightly and toss together. Serve the sea bass with the potato salad.
+6. Toss the cooked potatoes with olive oil, the red onion cut into half-moons and the finely chopped parsley. Toss together. Serve the sea bass with the potato salad.

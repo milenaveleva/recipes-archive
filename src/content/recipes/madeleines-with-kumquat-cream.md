@@ -89,16 +89,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Madeleines
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 9 kumquats, sliced
     group: Kumquat syrup
     quantity: 9
@@ -216,7 +206,7 @@ nutrition:
     carbs_g: 24.4
     fiber_g: 1.8
     sugar_g: 15.4
-    sodium_mg: 46
+    sodium_mg: 36
     availableCarb_g: 22.6
   glycemic:
     gi: 60
@@ -239,13 +229,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.1
+    nrf: 1.3
     nr: 24.7
-    lim: 23.6
+    lim: 23.4
     penalties:
       satFat: 8.3
       freeSugar: 14.4
-      sodium: 1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -307,7 +297,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk 2 eggs with the 108 g honey, the vanilla extract and the grated zest of 1 mandarin until foamy. With a hand whisk mix in the 4½ tbsp olive oil and the sunflower oil. Fold in the flour, mixed with the baking powder and salt, in three batches. Cover with cling film so it touches the surface of the batter and chill for at least 8 hours.
+1. Whisk 2 eggs with the 108 g honey, the vanilla extract and the grated zest of 1 mandarin until foamy. With a hand whisk mix in the 4½ tbsp olive oil and the sunflower oil. Fold in the flour, mixed with the baking powder, in three batches. Cover with cling film so it touches the surface of the batter and chill for at least 8 hours.
 2. Preheat the oven to 220 °C. Spoon the batter into a piping bag and fill the madeleine moulds about two-thirds full. Lower the temperature to 190 °C and bake until golden brown (about 12 minutes). Leave in the moulds for a few minutes, then cool completely on a rack.
 3. Simmer the sliced kumquats, the sliced mandarin, the 180 g honey and the water together for about 20–25 minutes. Strain the citrus and keep the syrup. Purée 80 g of the cooked citrus with 80 g of the syrup using a stick blender. Set the remaining kumquat slices aside for decoration.
 4. In a bowl mix the cornstarch, 38 g honey and 1 egg until smooth. Bring the oat milk to the boil with 50 g of the cooled syrup. Pour half the hot liquid into the cornstarch mixture, stir, then pour it all back into the pan and cook until thick (2–3 minutes). Take off the heat and blend in the 1 tbsp olive oil and the citrus purée with a stick blender.

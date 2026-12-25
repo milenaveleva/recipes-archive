@@ -96,15 +96,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -134,7 +125,7 @@ nutrition:
     carbs_g: 25.4
     fiber_g: 6.3
     sugar_g: 13
-    sodium_mg: 1449
+    sodium_mg: 285
     availableCarb_g: 18.1
   glycemic:
     gi: 13
@@ -146,25 +137,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 8
-    band: high
-    nrf: 82.3
+    score: 9
+    band: excellent
+    nrf: 92.2
     nr: 98
-    lim: 15.7
+    lim: 5.7
     penalties:
       satFat: 3.3
       freeSugar: 0
-      sodium: 12.4
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "fresh tuna steak"
@@ -248,9 +239,9 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation:** Wash and seed the kápia and green peppers, then cut them into thin lengthwise strips. Peel the onion and slice it into half-moons, and finely chop the garlic cloves.
-2. Take the fresh tuna steaks out of the fridge 15 minutes before cooking so they come to room temperature. Pat off excess moisture thoroughly with paper towels, then season both sides lightly with salt and pepper.
-3. **Making the Basque piperade:** In a deeper pan, heat 2 tablespoons of extra virgin olive oil over medium heat. Add the sliced onion, kápia pepper and green pepper, and with a pinch of salt cook slowly over low heat for about 10-12 minutes until the peppers soften and take on a sweet aroma.
-4. Stir in the finely chopped garlic and smoked paprika, and cook for half a minute until the aroma rises. Add the canned chopped tomatoes and the white wine vinegar, bring to a boil, then cook on low heat for another 8-10 minutes until the ragù becomes thick and juicy. Taste and, if needed, season with salt and freshly ground black pepper.
+2. Take the fresh tuna steaks out of the fridge 15 minutes before cooking so they come to room temperature. Pat off excess moisture thoroughly with paper towels, then season both sides lightly with pepper.
+3. **Making the Basque piperade:** In a deeper pan, heat 2 tablespoons of extra virgin olive oil over medium heat. Add the sliced onion, kápia pepper and green pepper, and cook slowly over low heat for about 10-12 minutes until the peppers soften and take on a sweet aroma.
+4. Stir in the finely chopped garlic and smoked paprika, and cook for half a minute until the aroma rises. Add the canned chopped tomatoes and the white wine vinegar, bring to a boil, then cook on low heat for another 8-10 minutes until the ragù becomes thick and juicy. Taste and, if needed, season with freshly ground black pepper.
 5. **Searing the tuna steak and serving:** Heat a heavy-bottomed pan (preferably cast iron) until smoking with the remaining 1 tablespoon of extra virgin olive oil. Place the seasoned tuna steaks in it and sear for just 1.5-2 minutes per side so the crust is nicely browned and the centre stays pleasantly pink and juicy.
 6. Divide the hot, silky piperade vegetable ragù between the bottoms of two plates. Lay the freshly seared tuna steaks on the vegetable bed, sprinkle with freshly chopped parsley and serve immediately, hot.
 7. Tuna steak is tastiest and juiciest when the inside stays pink (medium-rare). Take care not to overcook it, or the fish can easily dry out.

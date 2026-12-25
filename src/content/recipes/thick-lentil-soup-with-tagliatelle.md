@@ -77,16 +77,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 504
@@ -97,7 +87,7 @@ nutrition:
     carbs_g: 85
     fiber_g: 12.8
     sugar_g: 2.9
-    sodium_mg: 82
+    sodium_mg: 6
     availableCarb_g: 72.2
   glycemic:
     gi: 40
@@ -109,7 +99,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -121,13 +111,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32
+    nrf: 32.6
     nr: 34
-    lim: 2
+    lim: 1.3
     penalties:
       satFat: 1.3
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "lentils"
@@ -203,6 +193,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the lentils, rinsed in cold water, in a medium pan (no need to soak them first). Cover generously with cold water, then add the 2 bay leaves and the whole garlic cloves. Season with salt and pepper to taste.
+1. Put the lentils, rinsed in cold water, in a medium pan (no need to soak them first). Cover generously with cold water, then add the 2 bay leaves and the whole garlic cloves. Season with pepper to taste.
 2. Cook the lentils for about 30 minutes, depending on the variety, until tender. At the end add the tagliatelle and cook briefly until the pasta is done too. Finally drizzle with a little extra virgin olive oil. You can add a few more drops of oil on top in the bowl.
 3. Freshly grated Parmesan makes it even richer.

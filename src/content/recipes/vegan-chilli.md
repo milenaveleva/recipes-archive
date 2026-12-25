@@ -282,7 +282,7 @@ createdAt: "2026-11-29"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Soak the kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-3. Heat the oven to 200 °C (180 °C fan). Toss the sweet potato chunks in a roasting tin with 1½ tbsp of the oil, 1 tsp each of the smoked paprika and cumin, and a little salt and pepper. Roast for about 25 minutes, until tender.
+3. Heat the oven to 200 °C (180 °C fan). Toss the sweet potato chunks in a roasting tin with 1½ tbsp of the oil, 1 tsp each of the smoked paprika and cumin, and a little pepper. Roast for about 25 minutes, until tender.
 4. Warm the remaining oil in a large pan over medium heat and cook the onion, carrot and celery for 8–10 minutes, until soft. Add the garlic for a minute, then stir in the rest of the paprika and cumin, the chilli powder, oregano and tomato purée and cook for 1 minute more.
 5. Add the red pepper, chopped tomatoes and 200 ml water, bring to the boil and simmer for 20 minutes.
 6. Stir in the beans and simmer for 10 minutes, then fold in the roasted sweet potato and season to taste.

@@ -60,16 +60,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -107,7 +97,7 @@ nutrition:
     carbs_g: 64.4
     fiber_g: 15.3
     sugar_g: 8.6
-    sodium_mg: 521
+    sodium_mg: 444
     availableCarb_g: 49.1
   glycemic:
     gi: 48
@@ -119,25 +109,25 @@ nutrition:
     measuredGiPct: 52
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
+    nrf: 33.7
     nr: 43.9
-    lim: 10.8
+    lim: 10.2
     penalties:
       satFat: 5.8
       freeSugar: 0.5
-      sodium: 4.5
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -218,7 +208,7 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Drain the chickpeas and mash them roughly together with the avocado using a fork.
-3. Add the plain yogurt, the sweetcorn and the squeezed lemon juice, season with salt and pepper and mix well.
+3. Add the plain yogurt, the sweetcorn and the squeezed lemon juice, season with pepper and mix well.
 4. Lay the tortillas on a board and spread them evenly with the chickpea and avocado mixture.
 5. Arrange the washed, dried spinach leaves on top and roll up tightly into wraps.
 6. Cut the wraps in half diagonally before serving.

@@ -91,15 +91,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 76
     fiber_g: 12
     sugar_g: 7
-    sodium_mg: 870
+    sodium_mg: 288
     availableCarb_g: 64
   glycemic:
     gi: 46
@@ -130,26 +121,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
-    band: low
-    nrf: 28.6
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 42
-    lim: 13.4
+    lim: 9.1
     penalties:
       satFat: 6.8
       freeSugar: 0.1
-      sodium: 6.5
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -230,9 +221,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and cooking the pasta:** Bring plenty of water to the boil in a large pot, then salt it generously with the fine salt. Cook the dry penne al dente according to the package instructions. Before draining, scoop out and set aside about 150-200 ml of the starchy cooking water; it will be key to the silky sauce.
+1. **Preparation and cooking the pasta:** Bring plenty of water to the boil in a large pot. Cook the dry penne al dente according to the package instructions. Before draining, scoop out and set aside about 150-200 ml of the starchy cooking water; it will be key to the silky sauce.
 2. Peel the garlic and chop finely or grate it. Wash the organic lemon thoroughly, finely grate the yellow zest, then squeeze the juice of half of it. Pick the fresh mint leaves from the stems and chop finely.
-3. **Making the sauce and assembly:** In a deep frying pan, heat the extra virgin olive oil over medium heat. Add the chopped garlic and gently fry for half a minute until fragrant (take care it doesn't turn too dark). Add the frozen peas and cook for 3-4 minutes until the peas thaw and soften but keep their bright green colour. Season with a pinch of salt and freshly ground black pepper.
+3. **Making the sauce and assembly:** In a deep frying pan, heat the extra virgin olive oil over medium heat. Add the chopped garlic and gently fry for half a minute until fragrant (take care it doesn't turn too dark). Add the frozen peas and cook for 3-4 minutes until the peas thaw and soften but keep their bright green colour. Season with a pinch of freshly ground black pepper.
 4. Lower the heat, then add the ricotta and 100 ml of the reserved pasta water to the pan. Stir thoroughly with a wooden spoon until the ricotta and cooking water form a creamy, velvety emulsion around the peas. If it seems thick, add a little more cooking water.
 5. Stir the grated lemon zest, the lemon juice and half of the freshly grated Parmesan into the sauce. Finally fold in the cooked hot penne and the chopped fresh mint. Toss thoroughly for 1 minute over low heat so the pasta is coated in every groove with the fresh, creamy sauce.
 6. Serve the penne immediately, hot, in deep plates. Sprinkle the remaining grated Parmesan on top with a few drops of extra virgin olive oil and garnish with little fresh mint leaves.

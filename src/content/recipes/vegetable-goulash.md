@@ -130,13 +130,6 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 8 g parsley, fresh, finely chopped, to serve
     quantity: 8
     unit: g
@@ -156,7 +149,7 @@ nutrition:
     carbs_g: 23.7
     fiber_g: 8.6
     sugar_g: 10.9
-    sodium_mg: 520
+    sodium_mg: 393
     availableCarb_g: 14.6
   glycemic:
     gi: 31
@@ -178,15 +171,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 140.4
+    nrf: 145.1
     nr: 171.9
-    lim: 31.5
+    lim: 26.8
     penalties:
       satFat: 7
       freeSugar: 5.3
-      sodium: 19.3
+      sodium: 14.6
     coverage: 0.71
     energySources:
       - name: "gold potatoes"
@@ -266,7 +259,7 @@ updatedAt: "2026-12-22"
 1. Heat a large non-stick pot over medium-high heat and cook the onion and mushrooms for 5–8 minutes, stirring now and then, until soft and browned. Add a splash of water if they stick.
 2. Add the bell pepper and garlic and cook for 2–3 minutes until the pepper starts to soften.
 3. Add the broth, tomatoes, potatoes, carrot, paprika, onion powder, honey and bay leaves. Bring to the boil, then simmer for 30–40 minutes, stirring occasionally, until the vegetables are soft and the sauce has thickened.
-4. Take off the heat, remove the bay leaves, stir in the coconut milk and season with salt.
+4. Take off the heat, remove the bay leaves, stir in the coconut milk.
 5. Scatter with parsley and serve.
 6. Serve over mashed potatoes, millet or whole-grain pasta.
 7. 2 tbsp sweet paprika plus 1 tbsp smoked paprika can replace the Hungarian paprika.

@@ -100,16 +100,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: Dressing and spices
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and spices
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 69.5
     fiber_g: 12.1
     sugar_g: 10.3
-    sodium_mg: 797
+    sodium_mg: 225
     availableCarb_g: 57.4
   glycemic:
     gi: 45
@@ -170,25 +160,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36
+    nrf: 41.3
     nr: 46.8
-    lim: 10.8
+    lim: 5.5
     penalties:
       satFat: 2.5
       freeSugar: 0.9
-      sodium: 7.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat pittas"
@@ -276,7 +266,7 @@ createdAt: "2026-12-22"
 2. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 3. Rinse and drain the white beans and chickpeas in a sieve. In a mixing bowl, gently crush a third of them with a fork or potato masher for a pleasantly juicy texture, leaving the rest whole.
 4. Halve the cherry tomatoes, dice the cucumber and slice the red onion finely and thinly. Chop the fresh parsley and mint.
-5. In a small bowl, whisk the crushed garlic, freshly squeezed lemon juice, extra virgin olive oil, ground cumin, salt and freshly ground black pepper into a silky dressing.
+5. In a small bowl, whisk the crushed garlic, freshly squeezed lemon juice, extra virgin olive oil, ground cumin and freshly ground black pepper into a silky dressing.
 6. Add the chopped vegetables and herbs to the beans and chickpeas, then pour over the spiced lemon dressing. Toss thoroughly so the flavours reach every bite.
 7. Lightly toast the pittas in a dry frying pan or toaster. Serve the hearty salad in deep bowls with the warm, crisp pitta on the side.
 8. For a creamier salad, drizzle a tablespoon of silky tahini over the top when serving, or crumble over a little salty feta.

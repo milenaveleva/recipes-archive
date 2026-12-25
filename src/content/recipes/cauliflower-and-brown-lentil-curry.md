@@ -139,16 +139,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -187,7 +177,7 @@ nutrition:
     carbs_g: 121.5
     fiber_g: 16.4
     sugar_g: 11.9
-    sodium_mg: 801
+    sodium_mg: 228
     availableCarb_g: 103.3
   glycemic:
     gi: 51
@@ -198,8 +188,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -211,13 +201,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
+    nrf: 44.8
     nr: 52.5
-    lim: 11
+    lim: 7.7
     penalties:
       satFat: 6.3
       freeSugar: 0
-      sodium: 4.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -301,11 +291,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the brown basmati rice well in cold water, then cook it covered in twice its volume of lightly salted water over low heat for 30–35 minutes until tender. Take off the heat and leave covered to rest.
+1. Rinse the brown basmati rice well in cold water, then cook it covered in twice its volume of water over low heat for 30–35 minutes until tender. Take off the heat and leave covered to rest.
 2. Rinse the brown lentils in a sieve under cold water. Break the cauliflower into small florets. Finely dice the onion and finely grate the garlic and fresh ginger.
 3. Heat the olive oil in a large pot or deep pan. Add the onion and cook over medium heat for 4–5 minutes until translucent. Add the garlic and ginger and fry for another minute until fragrant.
 4. Sprinkle in the curry powder, cumin and turmeric and fry for 30 seconds, stirring constantly, so the spices bloom in the warm oil.
-5. Add the lentils and cauliflower florets, then pour in the chopped tomatoes, two-thirds of the coconut milk and 150 ml water. Season with the salt, stir well and bring to the boil.
+5. Add the lentils and cauliflower florets, then pour in the chopped tomatoes, two-thirds of the coconut milk and 150 ml water. Stir well and bring to the boil.
 6. Lower the heat, cover and simmer for about 25 minutes, until the lentils and cauliflower are tender but the cauliflower still holds its shape. Pour in the remaining coconut milk and simmer for 2 more minutes for a silky, creamy sauce.
 7. Turn off the heat and stir in the baby spinach, which wilts in the residual heat within a minute. Squeeze in the lime juice and stir gently.
 8. Divide the rice between plates, spoon the creamy cauliflower and lentil curry over it and scatter generously with fresh coriander.

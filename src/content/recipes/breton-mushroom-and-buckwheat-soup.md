@@ -102,16 +102,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 38.4
     fiber_g: 7.2
     sugar_g: 4.8
-    sodium_mg: 1496
+    sodium_mg: 914
     availableCarb_g: 31.1
   glycemic:
     gi: 56
@@ -153,8 +143,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -164,15 +154,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 2
-    band: poor
-    nrf: 18.5
-    nr: 44.9
-    lim: 26.4
+    score: 4
+    band: low
+    nrf: 27.2
+    nr: 44.8
+    lim: 17.6
     penalties:
       satFat: 3.5
       freeSugar: 0.4
-      sodium: 22.4
+      sodium: 13.7
     coverage: 1
     energySources:
       - name: "buckwheat groats"
@@ -258,7 +248,7 @@ createdAt: "2026-11-14"
 4. In the same pan, put the olive oil and half of the additional olive oil (15 g). Add the chopped shallots and cook until translucent, 3-4 minutes over low-medium heat.
 5. Add the sliced brown mushrooms and the remaining olive oil (15 g) to the shallots. Raise the heat slightly and fry briskly for 6-8 minutes until the mushrooms turn a nice caramelised golden brown. Stir in the finely chopped garlic and fresh thyme and fry for another minute.
 6. Pour the vegetable broth with a squeeze of lemon juice over the vegetables, loosen the flavourful browned bits from the bottom of the pan with a wooden spoon, and boil for 2 minutes until slightly reduced.
-7. Add the toasted buckwheat to the mushrooms, pour in the hot vegetable broth, and season with salt and freshly ground black pepper. Bring to the boil, then simmer covered over very low heat for 20-25 minutes until the buckwheat is tender but still holds its pleasant bite.
-8. **Serving:** Turn off the heat, taste the soup and adjust the seasoning with a little more salt or pepper if needed. Ladle into deep bowls, sprinkle generously with fresh chopped parsley, and serve with a crusty French baguette.
+7. Add the toasted buckwheat to the mushrooms, pour in the hot vegetable broth, and season with freshly ground black pepper. Bring to the boil, then simmer covered over very low heat for 20-25 minutes until the buckwheat is tender but still holds its pleasant bite.
+8. **Serving:** Turn off the heat, taste the soup and adjust the seasoning with pepper if needed. Ladle into deep bowls, sprinkle generously with fresh chopped parsley, and serve with a crusty French baguette.
 9. Dry-toasting the buckwheat is the secret of Breton cooking: it not only intensifies the grain's natural nutty aroma but also keeps the groats from overcooking and falling apart in the soup.
 10. For an even richer autumn experience, drizzle a few drops of extra virgin olive oil and freshly ground pepper over the hot mushroom soup when serving.

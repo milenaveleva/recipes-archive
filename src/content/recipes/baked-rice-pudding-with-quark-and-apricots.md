@@ -129,16 +129,6 @@ ingredients:
     fdcId: 173475
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 924
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 118.9
     fiber_g: 4.5
     sugar_g: 59.4
-    sodium_mg: 226
+    sodium_mg: 187
     availableCarb_g: 114.4
   glycemic:
     gi: 64
@@ -172,13 +162,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.7
+    nrf: 8.9
     nr: 23.6
-    lim: 14.8
+    lim: 14.7
     penalties:
       satFat: 7
       freeSugar: 6.8
-      sodium: 1.1
+      sodium: 0.9
     coverage: 0.75
     energySources:
       - name: "short-grain brown rice"
@@ -256,7 +246,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the rice well, then cook it in the oat milk with a pinch of salt and a little of the honey until soft and creamy, adding a splash of water if it gets too thick. Leave it to cool completely.
+1. Wash the rice well, then cook it in the oat milk with a little of the honey until soft and creamy, adding a splash of water if it gets too thick. Leave it to cool completely.
 2. Separate the eggs. Whisk the yolks with the olive oil and the rest of the honey (keeping the 2 tbsp for serving) until pale. Add the quark, vanilla, grated lemon zest and raisins.
 3. Fold the quark mixture into the cooled rice. Beat the egg whites to stiff peaks and fold them gently into the rice mixture.
 4. Brush a baking dish with olive oil and sprinkle it with the breadcrumbs. Pour in half of the mixture, smooth it out and lay the drained apricot halves on top. Cover with the rest of the mixture.

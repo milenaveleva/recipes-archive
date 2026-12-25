@@ -60,16 +60,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 5 g parsley, fresh, to garnish
     quantity: 5
     unit: g
@@ -89,7 +79,7 @@ nutrition:
     carbs_g: 62.8
     fiber_g: 8.2
     sugar_g: 3
-    sodium_mg: 403
+    sodium_mg: 22
     availableCarb_g: 54.6
   glycemic:
     gi: 77
@@ -100,26 +90,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 53.6
+    nrf: 59.5
     nr: 60.1
-    lim: 6.5
+    lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 6.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -201,6 +191,6 @@ updatedAt: "2026-12-22"
 1. Heat the oven to 200°C (400°F) and line a baking sheet with baking paper.
 2. Peel away the papery outer layers of the garlic bulbs, set them on the sheet and roast for 30–40 minutes until soft when squeezed.
 3. Steam the potatoes in a covered basket over boiling water for 15–25 minutes until tender, then let them cool completely.
-4. Mash the potatoes with the garlic powder, onion powder, rosemary and salt until smooth.
+4. Mash the potatoes with the garlic powder, onion powder and rosemary until smooth.
 5. Roll a portion into a ball, press it into a hot waffle iron and cook for 10–15 minutes until crisp. Repeat with the rest.
 6. Cut the waffles into sticks about 2.5 cm wide, spread or scatter with the roasted garlic, dust with a little onion powder and sprinkle with chopped parsley.

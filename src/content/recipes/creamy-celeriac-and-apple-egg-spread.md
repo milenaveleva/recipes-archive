@@ -72,16 +72,6 @@ ingredients:
     fdcId: 82011013
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 11.8
     fiber_g: 1.9
     sugar_g: 5
-    sodium_mg: 238
+    sodium_mg: 212
     availableCarb_g: 8.3
   glycemic:
     gi: 20
@@ -114,7 +104,7 @@ nutrition:
     measuredGiPct: 32
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
+    nrf: 12.6
     nr: 37.5
-    lim: 25.4
+    lim: 24.8
     penalties:
       satFat: 19.7
       freeSugar: 0.1
-      sodium: 5.7
+      sodium: 5
     coverage: 1
     energySources:
       - name: "cream cheese"
@@ -197,6 +187,6 @@ createdAt: "2026-12-22"
 
 1. Put the eggs in a small pot, cover them with water and bring to the boil. Then lower the heat and hard-boil the eggs in 8-10 minutes.
 2. Meanwhile, clean and peel the celeriac and grate it finely. Wash the apple and grate it coarsely with the skin on. When the eggs are cooked, cool, peel and grate them coarsely too.
-3. In a medium bowl, mix the grated celeriac, apple and egg with the cream cheese, Dijon mustard and lemon juice. Work it together well, then season with salt and pepper to taste.
+3. In a medium bowl, mix the grated celeriac, apple and egg with the cream cheese, Dijon mustard and lemon juice. Work it together well, then season with pepper to taste.
 4. Serve the spread with fresh sourdough or whole-grain pastries. Kept in an airtight container in the fridge, it lasts 3-4 days.
 5. Garnish with finely chopped chives and freshly ground pepper before serving for an even stronger flavour.

@@ -84,15 +84,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 254
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 22.3
     fiber_g: 1.9
     sugar_g: 18.5
-    sodium_mg: 977
+    sodium_mg: 939
     availableCarb_g: 20
   glycemic:
     gi: 50
@@ -125,15 +116,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 4
-    band: low
-    nrf: 31.6
+    score: 5
+    band: moderate
+    nrf: 32.3
     nr: 63.9
-    lim: 32.3
+    lim: 31.6
     penalties:
       satFat: 15.5
       freeSugar: 0.1
-      sodium: 16.7
+      sodium: 16.1
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -202,6 +193,6 @@ createdAt: "2026-12-22"
 
 1. Cut both melons into cubes. Peel the cucumber, halve it lengthways, scrape out the seeds and slice it. Put everything in a large bowl.
 2. Cut the feta into cubes too and add it to the melon and cucumber.
-3. Add the olive oil, lemon juice, salt, pepper and the finely chopped mint. Toss gently and chill well before serving.
+3. Add the olive oil, lemon juice, pepper and the finely chopped mint. Toss gently and chill well before serving.
 4. Assemble the salad just before serving so the melon doesn't release too much juice.
 5. A drizzle of balsamic glaze makes it even more special.

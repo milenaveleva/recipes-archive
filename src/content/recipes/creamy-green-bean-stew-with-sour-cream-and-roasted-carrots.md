@@ -91,15 +91,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp sweet paprika
     quantity: 1
     unit: tsp
@@ -154,7 +145,7 @@ nutrition:
     carbs_g: 27.8
     fiber_g: 7.6
     sugar_g: 10.2
-    sodium_mg: 1008
+    sodium_mg: 427
     availableCarb_g: 20.2
   glycemic:
     gi: 35
@@ -165,26 +156,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 48
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 8
     band: high
-    nrf: 73.6
-    nr: 96.3
-    lim: 22.7
+    nrf: 84.7
+    nr: 96.2
+    lim: 11.5
     penalties:
       satFat: 3.1
       freeSugar: 0.2
-      sodium: 19.3
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -265,9 +256,9 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation and roasting the vegetables:** Prepare the vegetables: peel the carrots and slice them thinly into rounds, cut the onion into fine dice, and crush or finely chop the garlic. Trim the ends of the green beans and cut them into 3-4 cm pieces (if using frozen beans, let them thaw slightly).
-2. In a frying pan, heat 10 ml of sunflower oil and half of the extra virgin olive oil. Add the carrot rounds, sprinkle with a pinch of salt and fry over medium heat for 8-10 minutes until nicely golden, slightly caramelised. Set aside for serving.
+2. In a frying pan, heat 10 ml of sunflower oil and half of the extra virgin olive oil. Add the carrot rounds and fry over medium heat for 8-10 minutes until nicely golden, slightly caramelised. Set aside for serving.
 3. **Making the stew:** In a larger pot, heat the remaining 10 ml of oil and the rest of the extra virgin olive oil. Add the finely chopped onion and fry until translucent, about 4-5 minutes. Stir in the crushed garlic, then after half a minute take it off the heat and sprinkle with the sweet paprika.
-4. Add the chopped green beans to the pot, toss thoroughly in the paprika base, then pour in the vegetable broth. Add the bay leaves and season with salt and ground black pepper. Bring to the boil, then cook covered over medium heat for 12-15 minutes until the green beans are just tender but still crunchy.
+4. Add the chopped green beans to the pot, toss thoroughly in the paprika base, then pour in the vegetable broth. Add the bay leaves and season with ground black pepper. Bring to the boil, then cook covered over medium heat for 12-15 minutes until the green beans are just tender but still crunchy.
 5. Meanwhile, make the thickener: stir the plant-based sour cream with the flour and a few tablespoons of the warm cooking liquid (tempering) until completely smooth. Slowly drizzle it into the green beans, stirring constantly. Bring back to the boil and cook over low heat for 2-3 minutes until the stew thickens nicely. At the end, season with the apple cider vinegar for a pleasant tang, then turn off the heat.
 6. **Serving:** Ladle the hot, creamy green bean stew into deep plates. Pile the golden pan-roasted, sweet carrot rounds on top and sprinkle generously with freshly chopped dill. Serve with fresh whole-wheat sourdough bread!
 7. Don't steam the carrots, fry them until golden: the natural sugars released during frying make a wonderful contrast to the creamy, slightly tangy stew.

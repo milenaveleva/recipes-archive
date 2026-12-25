@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp salt
-    group: Dough
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 350 ml lukewarm water
     group: Dough
     quantity: 350
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 113.1
     fiber_g: 18.5
     sugar_g: 9.6
-    sodium_mg: 2251
+    sodium_mg: 1107
     availableCarb_g: 94.6
   glycemic:
     gi: 64
@@ -150,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 9
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.4
+    nrf: 28.3
     nr: 40.2
-    lim: 17.8
+    lim: 12
     penalties:
       satFat: 5.8
       freeSugar: 0.5
-      sodium: 11.6
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -244,9 +234,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the honey and yeast into the lukewarm water in a bowl and leave for 5 minutes until it starts to foam. In a large mixing bowl combine the whole-wheat flour and salt, then add the yeasty water and 2 tablespoons of the olive oil.
+1. Stir the honey and yeast into the lukewarm water in a bowl and leave for 5 minutes until it starts to foam. In a large mixing bowl combine the whole-wheat flour, then add the yeasty water and 2 tablespoons of the olive oil.
 2. Knead into a soft, elastic, slightly sticky dough for about 8–10 minutes by hand or in a stand mixer. Shape it into a ball, brush it thinly with olive oil, cover and leave to rise in a warm place for at least 1.5–2 hours, until doubled in size.
-3. Slice the onions into thin half-moons. Heat 2 tablespoons of the olive oil in a frying pan, add the onion with a pinch of salt and sweat slowly over low to medium heat for 12–15 minutes, until completely soft, sweet and translucent.
+3. Slice the onions into thin half-moons. Heat 2 tablespoons of the olive oil in a frying pan, add the onion and sweat slowly over low to medium heat for 12–15 minutes, until completely soft, sweet and translucent.
 4. Pour in the tomatoes, sprinkle with the dried oregano and freshly ground black pepper. Simmer gently for 10 minutes until you have a thick, aromatic ragù, then take it off the heat and leave it to cool completely.
 5. Grease a deep baking tray (about 30 × 40 cm) generously with the remaining olive oil. Turn the risen dough into the tray and, with oiled fingertips, gently press it out evenly into the corners to give a thick, airy base. Leave it to rest in the tray for another 25–30 minutes.
 6. Preheat the oven to 220 °C (top and bottom heat). Cut half of the pecorino into small 0.5 cm cubes and finely grate the other half. Press the pecorino cubes into the surface of the risen dough.

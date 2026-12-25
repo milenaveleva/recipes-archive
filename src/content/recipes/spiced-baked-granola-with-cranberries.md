@@ -107,16 +107,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 554
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 78.8
     fiber_g: 10.2
     sugar_g: 33.1
-    sodium_mg: 460
+    sodium_mg: 2
     availableCarb_g: 68.5
   glycemic:
     gi: 58
@@ -139,25 +129,25 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: C
-    points: 10
+    points: 7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 4
     band: low
-    nrf: 26.6
-    nr: 39.8
-    lim: 13.2
+    nrf: 30.1
+    nr: 39.7
+    lim: 9.6
     penalties:
       satFat: 2.3
       freeSugar: 7.3
-      sodium: 3.6
+      sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -228,7 +218,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 160 °C. Lightly grease a baking tray with a little of the oil.
-2. In a large bowl, mix all the dry ingredients: the oats, almonds, seeds, salt and spices (ginger and cinnamon). Set the dried cranberries aside; they go in only at the end.
+2. In a large bowl, mix all the dry ingredients: the oats, almonds, seeds and spices (ginger and cinnamon). Set the dried cranberries aside; they go in only at the end.
 3. Add the apple purée, all the honey and the remaining oil. Mix everything thoroughly with a large spoon until the wet ingredients coat the dry ones everywhere. Pressing the mixture against the side of the bowl helps it come together.
 4. Spread the sticky mixture evenly on the tray. Bake for 30–35 minutes in total (at 150 °C with a fan oven). From halfway through, stir the granola every 5 minutes so it browns evenly.
 5. When the granola is golden and no longer sticky, take out a little and let it cool. If it turns crisp as it cools, it is done. Watch it closely: perfect and burnt are only moments apart.

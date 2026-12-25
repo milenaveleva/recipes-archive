@@ -87,15 +87,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -115,7 +106,7 @@ nutrition:
     carbs_g: 34.6
     fiber_g: 4
     sugar_g: 4.9
-    sodium_mg: 450
+    sodium_mg: 399
     availableCarb_g: 30.6
   glycemic:
     gi: 57
@@ -127,7 +118,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -136,15 +127,15 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
+    score: 7
+    band: high
+    nrf: 47.1
     nr: 59.8
-    lim: 13.4
+    lim: 12.7
     penalties:
       satFat: 6.6
       freeSugar: 1.2
-      sodium: 5.6
+      sodium: 5
     coverage: 1
     energySources:
       - name: "whole-wheat rolls"
@@ -217,6 +208,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Bring 2 litres of water to the boil with the vinegar in a saucepan. When it boils, lower the heat so it only just simmers. Crack one egg into a small bowl. Stir the water with a spoon to make a gentle whirlpool and carefully slide the egg into the centre. Cook for exactly 4 minutes, then lift it out with a slotted spoon into a bowl of cold water. Repeat with the remaining eggs.
-2. Halve the rolls and toast them cut side down in a dry frying pan. Set aside, then put the baby spinach into the same pan. Add 1 tablespoon of water and wilt for about 3 minutes. Season with salt and freshly ground pepper.
-3. For the sauce, pour the cream into a small saucepan, add the grated Emmental and warm over a low heat until the cheese has melted completely. Season with salt, pepper and a little freshly grated nutmeg.
+2. Halve the rolls and toast them cut side down in a dry frying pan. Set aside, then put the baby spinach into the same pan. Add 1 tablespoon of water and wilt for about 3 minutes. Season with freshly ground pepper.
+3. For the sauce, pour the cream into a small saucepan, add the grated Emmental and warm over a low heat until the cheese has melted completely. Season with pepper and a little freshly grated nutmeg.
 4. To assemble, pile the wilted spinach onto the bottom halves of the rolls, top each with a poached egg, drizzle with the creamy cheese sauce and cover with the roll tops. Serve immediately.

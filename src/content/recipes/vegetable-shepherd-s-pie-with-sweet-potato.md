@@ -182,16 +182,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 357
@@ -202,7 +192,7 @@ nutrition:
     carbs_g: 64.6
     fiber_g: 10.9
     sugar_g: 11.6
-    sodium_mg: 540
+    sodium_mg: 158
     availableCarb_g: 53.7
   glycemic:
     gi: 47
@@ -214,25 +204,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 54.9
+    nrf: 59.5
     nr: 64.1
-    lim: 9.2
+    lim: 4.6
     penalties:
       satFat: 0.9
       freeSugar: 1.7
-      sodium: 6.6
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "red kidney beans"
@@ -320,9 +310,9 @@ createdAt: "2026-12-22"
 2. Simmer the lentils in plenty of water until tender, about 20–30 minutes; drain.
 3. First peel the potatoes and the sweet potato, cut them into cubes and put them in a large pan. Cover with water and bring to the boil. Meanwhile, peel the onion and the garlic; chop the onion finely and crush the garlic. When the water boils, turn down the heat and cook the potatoes until tender, about 15-20 minutes.
 4. Meanwhile, clean the mushrooms and chop them into small pieces (about the size of a bean). Drain the kidney beans and the lentils, then rinse them with cold water.
-5. When the potatoes are tender, drain them, add the oat milk and the salt, then mash into a smooth, creamy purée.
-6. Heat 2 tablespoons of oil in a large frying pan, add the onion and soften for 2-3 minutes. Add the mushrooms and a little salt, then fry for another 4-5 minutes. Then stir in the garlic, paprika, honey and tomato paste and fry for another 1-2 minutes. Turn down the heat, add the chopped tomatoes, 100 ml water, the beans and the lentils. Simmer everything for 5-10 minutes, until the sauce thickens.
+5. When the potatoes are tender, drain them, add the oat milk, then mash into a smooth, creamy purée.
+6. Heat 2 tablespoons of oil in a large frying pan, add the onion and soften for 2-3 minutes. Add the mushrooms, then fry for another 4-5 minutes. Then stir in the garlic, paprika, honey and tomato paste and fry for another 1-2 minutes. Turn down the heat, add the chopped tomatoes, 100 ml water, the beans and the lentils. Simmer everything for 5-10 minutes, until the sauce thickens.
 7. Meanwhile, preheat the oven to 210°C and get a small baking dish (about 10 × 20 cm) ready. Finely chop the parsley.
-8. Take the vegetable mixture off the heat, stir in the parsley, then season with lemon juice, salt and pepper. Pour the mixture into the baking dish and spread the mash evenly over it. Draw lines across the top of the mash with a fork. Bake at 200-210°C for 35-40 minutes, until the top is golden brown.
+8. Take the vegetable mixture off the heat, stir in the parsley, then season with lemon juice and pepper. Pour the mixture into the baking dish and spread the mash evenly over it. Draw lines across the top of the mash with a fork. Bake at 200-210°C for 35-40 minutes, until the top is golden brown.
 9. Take the shepherd's pie out of the oven, let it rest for a few minutes, then serve hot.
 10. You can sprinkle a little grated cheese over the mash before baking for extra crispness.

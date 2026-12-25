@@ -100,16 +100,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Soup
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Soup
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 43.3
     fiber_g: 4.7
     sugar_g: 5.4
-    sodium_mg: 1657
+    sodium_mg: 1085
     availableCarb_g: 38.7
   glycemic:
     gi: 59
@@ -160,25 +150,25 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 2
     band: poor
-    nrf: 9.7
-    nr: 32.1
-    lim: 22.4
+    nrf: 15
+    nr: 32
+    lim: 17.1
     penalties:
       satFat: 6.7
       freeSugar: 0.2
-      sodium: 15.5
+      sodium: 10.2
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -205,7 +195,7 @@ nutrition:
     potassium: 19
     magnesium: 18
     vitB12: 16
-    calcium: 14
+    calcium: 13
     vitA: 11
     iron: 10
   processing:
@@ -264,7 +254,7 @@ createdAt: "2026-12-22"
 2. Heat half of the olive oil in a deep pot. Add the shallots and garlic and cook over medium heat for 2–3 minutes until translucent.
 3. Add the sliced mushrooms and the thyme leaves and fry over higher heat for 6–8 minutes until the mushrooms are well browned.
 4. Pour in 100 ml of the vegetable stock and the lemon juice and let it bubble for 2 minutes, scraping up the browned bits from the bottom of the pot.
-5. Pour in the rest of the warm stock and season with salt and pepper (remember the blue cheese is salty too). Cover and simmer gently for 15 minutes.
+5. Pour in the rest of the warm stock and season with pepper. Cover and simmer gently for 15 minutes.
 6. Take the soup off the heat, add the plant-based cooking cream and 60 g of the crumbled blue cheese (keep the remaining 20 g for serving). Blend with a powerful stick blender until completely smooth and velvety.
 7. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly. In the same pan, fry the reserved mushroom slices in the remaining olive oil until golden. Slice and toast the baguette.
 8. Ladle the hot soup into deep bowls and top with the fried mushrooms, the remaining crumbled blue cheese and the toasted walnuts. Serve with the warm, crisp baguette slices.

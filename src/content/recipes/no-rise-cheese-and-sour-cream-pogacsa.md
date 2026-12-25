@@ -93,16 +93,6 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp salt
-    group: Pantry staples
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 151
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 12.1
     fiber_g: 1.9
     sugar_g: 0.2
-    sodium_mg: 249
+    sodium_mg: 66
     availableCarb_g: 10.2
   glycemic:
     gi: 68
@@ -124,25 +114,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: D
-    points: 15
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 13.7
+    nrf: 18.9
     nr: 29.6
-    lim: 15.9
+    lim: 10.7
     penalties:
       satFat: 8.7
       freeSugar: 0
-      sodium: 7.2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -185,7 +175,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -200,7 +189,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Mix the plant-based sour cream with the honey and the crumbled yeast.
-2. Add the salt to the flour, mix well, then add the olive oil and rub it in.
+2. Add the olive oil to the flour and rub it in.
 3. When the oil is evenly distributed through the flour, add the grated cheeses and the yeasty sour cream and work into a dough.
 4. On a floured board, roll it out 1-1.5 cm thick, brush with the beaten egg yolk, sprinkle with grated cheese to taste, cut out scones of any size and arrange them on a baking-paper-lined tray.
 5. Bake in an oven preheated to 180°C for 20-25 minutes.

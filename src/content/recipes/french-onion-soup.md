@@ -94,14 +94,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Main ingredients
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 4 slices whole-grain gluten-free bread, toasted
     group: Topping
     quantity: 4
@@ -171,16 +163,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp sea salt
-    group: Topping
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ cup water
     group: Topping
     quantity: 0.5
@@ -202,7 +184,7 @@ nutrition:
     carbs_g: 39.9
     fiber_g: 3.8
     sugar_g: 14.6
-    sodium_mg: 1501
+    sodium_mg: 1119
     availableCarb_g: 36
   glycemic:
     gi: 53
@@ -214,7 +196,7 @@ nutrition:
     measuredGiPct: 13
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -224,15 +206,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 2.9
-    nr: 32.8
-    lim: 29.8
+    nrf: 8.9
+    nr: 32.7
+    lim: 23.8
     penalties:
       satFat: 2.9
       freeSugar: 3.4
-      sodium: 23.6
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -245,7 +227,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 56
-    manganese: 29
+    manganese: 28
     magnesium: 18
     thiamin: 14
     phosphorus: 14
@@ -307,7 +289,7 @@ createdAt: "2026-11-26"
 1. Put the onions in a large pot with a couple of tablespoons of water and cook over medium-high heat for 25 to 35 minutes, stirring often and adding a splash of water when they catch, until deep brown.
 2. Add the garlic, thyme, coconut aminos, broth and bay leaf and simmer for 5 minutes.
 3. Stir the arrowroot into the 3 tbsp water, add it to the pot and simmer for 5 minutes more until slightly thickened. Season to taste and remove the bay leaf.
-4. For the topping, drain the cashews and blend them with the arrowroot, onion powder, garlic powder, lemon juice, paprika, salt and ½ cup water until completely smooth.
+4. For the topping, drain the cashews and blend them with the arrowroot, onion powder, garlic powder, lemon juice, paprika and ½ cup water until completely smooth.
 5. Whisk the cashew mixture in a small saucepan over medium-high heat until thick, then take it off the heat.
 6. Ladle the soup into ovenproof bowls, lay a slice of toast spread with a few spoonfuls of cashew cheese on each and broil for 2 to 3 minutes until browned. Serve at once.
 7. Water can stand in for the broth.

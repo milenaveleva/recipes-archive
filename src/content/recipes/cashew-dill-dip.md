@@ -59,15 +59,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -85,7 +76,7 @@ nutrition:
     carbs_g: 6.5
     fiber_g: 0.8
     sugar_g: 1.3
-    sodium_mg: 290
+    sodium_mg: 4
     availableCarb_g: 5.8
   glycemic:
     gi: 23
@@ -96,26 +87,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: E
-    points: 26
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 2
-    band: poor
-    nrf: 18.3
+    score: 4
+    band: low
+    nrf: 29.2
     nr: 36.3
-    lim: 18
+    lim: 7
     penalties:
       satFat: 6.9
       freeSugar: 0
-      sodium: 11.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "raw cashews"

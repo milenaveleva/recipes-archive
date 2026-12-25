@@ -105,16 +105,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 450
@@ -125,7 +115,7 @@ nutrition:
     carbs_g: 19.3
     fiber_g: 7.9
     sugar_g: 10.4
-    sodium_mg: 1116
+    sodium_mg: 1039
     availableCarb_g: 11.3
   glycemic:
     gi: 26
@@ -146,15 +136,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.9
+    nrf: 39.6
     nr: 62.9
-    lim: 24.1
+    lim: 23.3
     penalties:
       satFat: 12
       freeSugar: 1.3
-      sodium: 10.8
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -234,4 +224,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the vegetables and fruit thoroughly, then dry them. Slice the radishes thinly, and quarter the strawberries and cherry tomatoes. Halve the avocado, remove the stone and skin, and dice it. Dice or crumble the feta into small pieces. Chop the pecans coarsely.
-2. Put the salad leaves, the prepared vegetables, the fruit and most of the cheese in a large bowl. In a small bowl, whisk the olive oil, red wine vinegar, honey and salt until smooth. Drizzle the dressing over the salad, toss gently, then serve in bowls topped with the remaining cheese and the pecans.
+2. Put the salad leaves, the prepared vegetables, the fruit and most of the cheese in a large bowl. In a small bowl, whisk the olive oil, red wine vinegar and honey until smooth. Drizzle the dressing over the salad, toss gently, then serve in bowls topped with the remaining cheese and the pecans.

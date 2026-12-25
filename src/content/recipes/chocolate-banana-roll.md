@@ -99,16 +99,6 @@ ingredients:
     fdcId: 173944
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 274
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 22.1
     fiber_g: 1.9
     sugar_g: 13.1
-    sodium_mg: 158
+    sodium_mg: 143
     availableCarb_g: 20.2
   glycemic:
     gi: 47
@@ -142,13 +132,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.2
+    nrf: 4.4
     nr: 28.3
-    lim: 24.1
+    lim: 23.8
     penalties:
       satFat: 16.8
       freeSugar: 4.8
-      sodium: 2.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "cream cheese"
@@ -217,7 +207,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C. Line a baking tray with baking parchment.
-2. Separate the eggs. In a large bowl, whisk the egg whites with a pinch of salt to stiff peaks. In another bowl, beat the egg yolks with the honey until pale, then add the grated lemon zest. Sift the spelt flour and the cocoa powder over the yolks, then gently fold in the beaten egg whites.
+2. Separate the eggs. In a large bowl, whisk the egg whites to stiff peaks. In another bowl, beat the egg yolks with the honey until pale, then add the grated lemon zest. Sift the spelt flour and the cocoa powder over the yolks, then gently fold in the beaten egg whites.
 3. Spread the batter evenly on the lined tray and bake for 10–12 minutes. Leave to cool completely.
 4. Meanwhile, make the filling: mix the quark, the cream cheese and the honey, then beat until smooth.
 5. Spread the filling over the cooled sponge. Lay the peeled bananas lengthways along the edge where you start rolling, then carefully roll up the sponge. Chill for at least 2 hours.

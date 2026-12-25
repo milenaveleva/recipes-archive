@@ -111,16 +111,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 30.7
     fiber_g: 8.6
     sugar_g: 16.7
-    sodium_mg: 844
+    sodium_mg: 272
     availableCarb_g: 21.3
   glycemic:
     gi: 17
@@ -163,25 +153,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 9
     band: excellent
-    nrf: 102.7
+    nrf: 110.8
     nr: 120.2
-    lim: 17.5
+    lim: 9.4
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 12
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -267,9 +257,9 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C (180 °C fan). Wash the vegetables. Core the red and green peppers and cut them into cubes of about 2 cm. Cut the aubergine and courgette into cubes of a similar size. Peel and finely chop the onions, and crush or grate the garlic.
 2. Heat 2 tablespoons olive oil in a deep frying pan. Add the chopped onions and cook over medium heat for 4–5 minutes until translucent and soft. Stir in the crushed garlic, smoked paprika and cumin and fry for half a minute until fragrant.
-3. Add the diced aubergine, peppers and courgette to the onion base. Drizzle with the remaining olive oil and season with salt and freshly ground black pepper. Toss and fry over brisk heat for about 6–8 minutes until lightly browned, then add the chopped tomatoes and let it bubble for 3 minutes.
+3. Add the diced aubergine, peppers and courgette to the onion base. Drizzle with the remaining olive oil and season with freshly ground black pepper. Toss and fry over brisk heat for about 6–8 minutes until lightly browned, then add the chopped tomatoes and let it bubble for 3 minutes.
 4. Tip the vegetable ragout into a large ceramic baking dish or tin and spread it out evenly. Bake in the preheated oven for 20 minutes, so the vegetables soften and the tomato sauce thickens and caramelises slightly.
-5. Carefully take the dish out of the oven. With the back of a spoon, make 4 small hollows in the hot vegetables. Crack a fresh egg into each and season the yolks lightly with salt and pepper.
+5. Carefully take the dish out of the oven. With the back of a spoon, make 4 small hollows in the hot vegetables. Crack a fresh egg into each and season the yolks lightly with pepper.
 6. Return to the oven for another 8–10 minutes, until the whites are just set and opaque but the yolks are still runny and creamy. Sprinkle generously with finely chopped parsley and serve warm with crusty whole-grain bread.
 7. The secret of pisto is good olive oil and well-caramelised vegetables; Spanish smoked paprika (pimentón de la Vera) gives it its deep, inimitable aroma.
 8. Watch the end of the baking time: the eggs are best when the whites are just set and the yolks still run into the vegetables like a sauce.

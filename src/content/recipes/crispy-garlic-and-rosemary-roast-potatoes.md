@@ -63,16 +63,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tsp salt
-    group: Seasoning and fat
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: Seasoning and fat
     quantity: 0.5
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 46
     fiber_g: 6.1
     sugar_g: 2.2
-    sodium_mg: 877
+    sodium_mg: 18
     availableCarb_g: 39.9
   glycemic:
     gi: 78
@@ -124,26 +114,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.2
-    nr: 49.1
-    lim: 14.8
+    nrf: 45.7
+    nr: 49
+    lim: 3.3
     penalties:
       satFat: 3
       freeSugar: 0
-      sodium: 11.8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -221,7 +211,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C (top and bottom heat). Wash and peel the potatoes, then cut them into wedges or cubes of about 3–4 cm. Soak them in cold water for 10 minutes to draw out the excess starch, then dry them completely with a clean tea towel.
 2. Peel the garlic cloves and lightly crush them with the flat of a knife (no need to chop them; this way they do not burn while roasting, only add a wonderful aroma).
-3. In a large bowl, toss the dry potato wedges with the olive oil, the crushed garlic, caraway seeds, sweet paprika, salt, freshly ground black pepper and the rosemary sprigs, so that every piece is evenly coated.
+3. In a large bowl, toss the dry potato wedges with the olive oil, the crushed garlic, caraway seeds, sweet paprika, freshly ground black pepper and the rosemary sprigs, so that every piece is evenly coated.
 4. Spread the seasoned potatoes in a single layer on a large baking tray lined with baking paper, making sure the pieces do not overlap. Roast in the preheated oven for about 40–45 minutes. Halfway through (after about 20–25 minutes), turn the potatoes with a spatula so that they brown and crisp evenly on all sides.
 5. When the potatoes are crisp and golden outside and creamy-soft inside, take them out of the oven. Sprinkle with freshly chopped parsley and serve hot on their own with pickles, or as a side dish.
 6. The secret of perfectly crisp roast potatoes is thorough drying: wet potatoes steam in the tray instead of forming a crisp crust.

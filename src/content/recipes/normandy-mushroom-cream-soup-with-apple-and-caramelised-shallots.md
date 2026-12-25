@@ -93,16 +93,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and fats
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1/2 tsp ground black pepper
     group: Seasoning and fats
     quantity: 0.5
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 59
     fiber_g: 5.9
     sugar_g: 16.2
-    sodium_mg: 1253
+    sodium_mg: 680
     availableCarb_g: 53.1
   glycemic:
     gi: 59
@@ -143,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
     score: 2
     band: poor
-    nrf: 14.8
-    nr: 32.9
-    lim: 18
+    nrf: 20.1
+    nr: 32.8
+    lim: 12.7
     penalties:
       satFat: 3
       freeSugar: 3.3
-      sodium: 11.7
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -242,8 +232,8 @@ createdAt: "2026-12-22"
 
 1. Clean the cremini mushrooms and slice them thinly. Peel the shallots and slice them into rings; crush or finely chop the garlic.
 2. In a saucepan, heat 2½ tbsp of the olive oil. Add the shallots and cook over medium heat for 5–7 minutes until nicely golden and caramelised. Set a small handful of the shallots aside for serving.
-3. Add the sliced mushrooms, the garlic and the picked thyme leaves to the shallots left in the pan. Fry over higher heat for 6–8 minutes, until the mushrooms release their liquid, it evaporates and they start to brown. Season with salt and freshly ground black pepper.
+3. Add the sliced mushrooms, the garlic and the picked thyme leaves to the shallots left in the pan. Fry over higher heat for 6–8 minutes, until the mushrooms release their liquid, it evaporates and they start to brown. Season with freshly ground black pepper.
 4. Pour in the apple juice and boil briskly for 3–4 minutes until it reduces and its aroma concentrates. Add the vegetable stock, bring to the boil, then cover and simmer gently for 15 minutes.
-5. Take the pan off the heat, add the plant cream and the remaining ½ tbsp olive oil, and blend with a stick blender until silky and smooth. Taste and adjust the seasoning with salt and pepper.
+5. Take the pan off the heat, add the plant cream and the remaining ½ tbsp olive oil, and blend with a stick blender until silky and smooth. Taste and adjust the seasoning with pepper.
 6. Slice the baguette on the diagonal, drizzle with 1 tbsp olive oil and toast in a pan or the oven until crisp and golden. Ladle the hot soup into deep bowls, scatter with the reserved caramelised shallots and fresh thyme, and serve with the crisp baguette.
 7. For a deeper fruity, caramel flavour, reduce the apple juice well before adding the cream.

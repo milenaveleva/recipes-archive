@@ -99,16 +99,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Spiced dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Spiced dressing
     quantity: 1
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 38.3
     fiber_g: 14
     sugar_g: 8.2
-    sodium_mg: 1277
+    sodium_mg: 705
     availableCarb_g: 24.3
   glycemic:
     gi: 36
@@ -167,26 +157,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.2
+    nrf: 30
     nr: 44.3
-    lim: 19.1
+    lim: 14.2
     penalties:
       satFat: 8.2
       freeSugar: 0.1
-      sodium: 10.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "borlotti beans"
@@ -272,7 +262,7 @@ createdAt: "2026-12-22"
 
 1. Soak the borlotti beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the beans well under cold water in a sieve and leave to drain completely. Halve or quarter the cherry tomatoes and slice the red onion finely or into thin half-moons. Finely chop the fresh coriander and mint.
-3. In a small bowl, whisk the dressing: the olive oil, freshly squeezed lemon juice, crushed garlic, ground cumin, salt and freshly ground black pepper, until you have a smooth emulsion.
+3. In a small bowl, whisk the dressing: the olive oil, freshly squeezed lemon juice, crushed garlic, ground cumin and freshly ground black pepper, until you have a smooth emulsion.
 4. Heat a dry frying pan over medium heat, add the walnuts and toast for 2–3 minutes until fragrant and golden. Take off the heat, leave to cool a little, then chop roughly.
 5. In a large bowl, toss the drained beans with the tomatoes, red onion and fresh herbs. Pour over the spiced lemon dressing and mix gently. Leave at room temperature for 5–10 minutes so the flavours come together.
 6. Spoon the salad into a serving bowl or onto plates. Crumble the feta on top and scatter with the toasted walnuts and the pomegranate seeds. Drizzle with a few more drops of olive oil if you like and serve with warm whole-wheat pita.

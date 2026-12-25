@@ -109,16 +109,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 661
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 71.2
     fiber_g: 10.3
     sugar_g: 9.7
-    sodium_mg: 184
+    sodium_mg: 145
     availableCarb_g: 60.9
   glycemic:
     gi: 45
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
+    nrf: 22.3
     nr: 35.7
-    lim: 13.7
+    lim: 13.4
     penalties:
       satFat: 12.5
       freeSugar: 0
-      sodium: 1.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -241,9 +231,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Bring water to the boil in a large pot for the pasta. Salt it generously (about 1 tablespoon of salt per 3 litres of water) and keep it boiling while we make the base of the sauce.
+1. Bring water to the boil in a large pot for the pasta. Keep it boiling while we make the base of the sauce.
 2. Peel the onion and cut it into thin half-moons. Chop the garlic finely.
-3. In a deeper frying pan, heat all the olive oil. Add the onion, salt lightly and sweat over medium heat until golden. At the end add the garlic too and fry for another minute, taking care that it does not burn.
+3. In a deeper frying pan, heat all the olive oil. Add the onion and sweat over medium heat until golden. At the end add the garlic too and fry for another minute, taking care that it does not burn.
 4. Add the spaghetti to the boiling water and cook it until al dente, according to the packet.
 5. Throw the whole cherry tomatoes into the pan. Leave them to cook for a few minutes, stirring occasionally, until the skins burst slightly and the tomatoes collapse but do not fall apart completely. Then take the pan off the heat.
 6. Transfer the cooked pasta straight from the cooking water to the tomato base. Add about 150 ml of the pasta cooking water and the mascarpone. Toss thoroughly with tongs or a wooden spoon until the mascarpone melts and, with the cooking water and the tomato juices, forms a silky, creamy sauce. If it seems too thick, add a little more cooking water.

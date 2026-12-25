@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Seasonings and basics
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Seasonings and basics
     quantity: 1
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 44.7
     fiber_g: 4.9
     sugar_g: 1.7
-    sodium_mg: 566
+    sodium_mg: 489
     availableCarb_g: 39.8
   glycemic:
     gi: 62
@@ -123,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -134,15 +124,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
+    nrf: 26.7
     nr: 35.9
-    lim: 9.8
+    lim: 9.2
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
@@ -218,8 +208,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and plant-based sour cream base:** Mix the room-temperature plant-based sour cream thoroughly in a bowl with the finely chopped fresh dill, a pinch of fine salt and freshly ground black pepper. Spread the creamy base evenly on the bottom of two deeper breakfast plates.
+1. **Preparation and plant-based sour cream base:** Mix the room-temperature plant-based sour cream thoroughly in a bowl with the finely chopped fresh dill and a pinch of freshly ground black pepper. Spread the creamy base evenly on the bottom of two deeper breakfast plates.
 2. In a small frying pan over low heat, warm the olive oil, stir in the sweet paprika, then take off the heat so the paprika doesn't burn and stays pleasantly aromatic.
-3. **Poaching the eggs and serving:** Bring water to the boil in a pot, then reduce to a simmer. Add the 10% vinegar and a pinch of salt. Crack the eggs one by one into a small bowl, create a whirlpool in the simmering water with a spoon and slide the egg into the centre. Cook gently for 3-3.5 minutes until the white sets but the yolk stays runny, then lift out carefully with a slotted spoon and drain.
+3. **Poaching the eggs and serving:** Bring water to the boil in a pot, then reduce to a simmer. Add the 10% vinegar. Crack the eggs one by one into a small bowl, create a whirlpool in the simmering water with a spoon and slide the egg into the centre. Cook gently for 3-3.5 minutes until the white sets but the yolk stays runny, then lift out carefully with a slotted spoon and drain.
 4. Place the warm poached eggs (2 per serving) on the chilled or room-temperature dill plant-based sour cream. Drizzle with the golden paprika oil and serve immediately with slices of freshly toasted crisp sourdough bread.
 5. Take the plant-based sour cream out of the fridge half an hour earlier so it is at room temperature, giving a pleasantly gentle temperature contrast with the warm eggs.

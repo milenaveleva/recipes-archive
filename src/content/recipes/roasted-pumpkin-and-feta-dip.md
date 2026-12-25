@@ -61,16 +61,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Dip
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Dip
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 39.4
     fiber_g: 4.3
     sugar_g: 13.3
-    sodium_mg: 1145
+    sodium_mg: 1107
     availableCarb_g: 35.1
   glycemic:
     gi: 63
@@ -131,7 +121,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -141,15 +131,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.4
+    score: 7
+    band: high
+    nrf: 46.8
     nr: 71.2
-    lim: 24.8
+    lim: 24.4
     penalties:
       satFat: 10.5
       freeSugar: 2.7
-      sodium: 11.5
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "feta"
@@ -232,8 +222,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Cut the pumpkin into large pieces (vacuum-packed diced pumpkin saves time), drizzle with the olive oil, season with salt and pepper, and add the garlic cloves and the thyme sprigs.
+1. Preheat the oven to 200 °C. Cut the pumpkin into large pieces (vacuum-packed diced pumpkin saves time), drizzle with the olive oil, season with pepper, and add the garlic cloves and the thyme sprigs.
 2. Roast the pumpkin for about 30–40 minutes, until completely soft and lightly caramelised. Remove the thyme sprigs and squeeze the roasted garlic out of its skins.
-3. Put the roasted pumpkin and garlic in a bowl, add the crumbled feta and blend with a stick blender until creamy. Adjust the seasoning with salt and pepper if needed.
+3. Put the roasted pumpkin and garlic in a bowl, add the crumbled feta and blend with a stick blender until creamy. Adjust the seasoning with pepper if needed.
 4. Toast the walnuts in a dry frying pan, then chop them roughly. Toast the bread slices.
 5. Serve the pumpkin dip with the toasted bread, scattered with the walnuts and drizzled with a little honey.

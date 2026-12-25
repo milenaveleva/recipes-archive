@@ -123,16 +123,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and searing
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and searing
     quantity: 1
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 31.8
     fiber_g: 7.9
     sugar_g: 21
-    sodium_mg: 407
+    sodium_mg: 331
     availableCarb_g: 23.9
   glycemic:
     gi: 37
@@ -165,7 +155,7 @@ nutrition:
     measuredGiPct: 40
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.7
+    nrf: 54.2
     nr: 61.9
-    lim: 8.2
+    lim: 7.6
     penalties:
       satFat: 4.2
       freeSugar: 1
-      sodium: 3
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -269,8 +259,8 @@ createdAt: "2026-12-22"
 
 1. Start with the salad. Peel the grapefruit, orange and lime, removing all the bitter white pith, then slice them. Cut some of the slices into smaller pieces; if the centre of the citrus is tough, cut it out too. Keep only the soft flesh.
 2. Put the rocket, the citrus, the red onion cut into half-moons and the finely chopped mint into a bowl.
-3. Make the dressing: mix the olive oil with the soy sauce, the honey, the lime juice (squeezed from the sliced lime), a pinch of salt and the crushed garlic clove. Pour the dressing over the salad, toss gently and set aside.
-4. Pat the tuna steaks dry with kitchen paper, drizzle with a little olive oil, season generously with salt and ground black pepper and rub the seasoning in well. Spread the sesame seeds evenly on a plate and press both sides of the fish into them.
+3. Make the dressing: mix the olive oil with the soy sauce, the honey, the lime juice (squeezed from the sliced lime) and the crushed garlic clove. Pour the dressing over the salad, toss gently and set aside.
+4. Pat the tuna steaks dry with kitchen paper, drizzle with a little olive oil, season generously with ground black pepper and rub the seasoning in well. Spread the sesame seeds evenly on a plate and press both sides of the fish into them.
 5. Sear the steaks quickly on a very hot grill or frying pan for 1½–2 minutes on each side so the centre stays juicy and pink (medium-rare).
 6. Slice the seared tuna across the grain into strips and arrange on top of the fresh citrus salad.
 7. Don't overcook the tuna: 1½–2 minutes on each side is just enough to toast the sesame while the centre stays juicy and pink.

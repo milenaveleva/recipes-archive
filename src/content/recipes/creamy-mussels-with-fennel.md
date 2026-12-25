@@ -83,16 +83,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 257
@@ -103,7 +93,7 @@ nutrition:
     carbs_g: 9.9
     fiber_g: 2.1
     sugar_g: 3.3
-    sodium_mg: 254
+    sodium_mg: 216
     availableCarb_g: 7.8
   glycemic:
     gi: 10
@@ -125,15 +115,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.2
+    score: 7
+    band: high
+    nrf: 46.8
     nr: 55.5
-    lim: 9.3
+    lim: 8.7
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 4.3
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -215,7 +205,7 @@ createdAt: "2026-12-22"
 
 1. **Preparation:** Put the mussels into a bowl of cold water and clean each one thoroughly. Discard any that are open and do not close when tapped.
 2. Peel and finely chop the onion. Trim the fennel, halve it, then slice it into thin strips. Chop the parsley roughly.
-3. **Cooking:** Heat the olive oil in a saucepan over high heat, then sweat the onion and fennel in it until translucent. Season with salt, add the mussels and cover.
+3. **Cooking:** Heat the olive oil in a saucepan over high heat, then sweat the onion and fennel in it until translucent. Add the mussels and cover.
 4. After a minute and a half, pour in the plant-based cooking cream and 200 ml water. Cover again and cook for another 3.5 minutes.
 5. Take off the heat and stir in the chopped parsley. Serve immediately, for example with crusty whole-grain bread.
 6. Eat only the mussels that opened during cooking!

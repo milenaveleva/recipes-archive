@@ -103,16 +103,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 240 g whole-wheat couscous, dry
     group: To serve
     quantity: 240
@@ -163,7 +153,7 @@ nutrition:
     carbs_g: 105.5
     fiber_g: 16.5
     sugar_g: 22.9
-    sodium_mg: 322
+    sodium_mg: 272
     availableCarb_g: 86.7
   glycemic:
     gi: 42
@@ -187,13 +177,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.1
+    nrf: 44.5
     nr: 47.9
-    lim: 3.7
+    lim: 3.3
     penalties:
       satFat: 1.1
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat couscous"
@@ -273,6 +263,6 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat the olive oil in a frying pan over medium heat.
 3. Add the finely chopped onion and cook for about 2 minutes. Meanwhile, cut the oyster and chestnut mushrooms into smaller pieces. When the onion has softened, add the mushrooms to the pan and fry for another 3–4 minutes.
-4. Drain the chickpeas, then add them to the mushrooms together with the chopped tomatoes, chopped dried apricots and cumin. Season with salt and pepper to taste. Turn down the heat, cover the pan and simmer for 8–10 minutes until the flavours meld.
+4. Drain the chickpeas, then add them to the mushrooms together with the chopped tomatoes, chopped dried apricots and cumin. Season with pepper to taste. Turn down the heat, cover the pan and simmer for 8–10 minutes until the flavours meld.
 5. Meanwhile, put the couscous in a bowl, pour over 300 ml boiling water, cover and leave for 5–10 minutes until swollen, then fluff with a fork.
 6. Serve the ragout on the couscous, garnished with fresh coriander and a lime wedge.

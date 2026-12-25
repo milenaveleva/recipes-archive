@@ -81,15 +81,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 21.6
     fiber_g: 6.6
     sugar_g: 10
-    sodium_mg: 565
+    sodium_mg: 527
     availableCarb_g: 14.9
   glycemic:
     gi: 13
@@ -131,7 +122,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +134,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33
+    nrf: 33.5
     nr: 55.7
-    lim: 22.8
+    lim: 22.3
     penalties:
       satFat: 15.4
       freeSugar: 0
-      sodium: 7.4
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "ricotta cheese"
@@ -232,9 +223,9 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation and roasting the eggplant:** Preheat the oven to 200 °C. Wash the eggplants, cut off the ends, then slice them lengthwise into slices about half a centimetre thick.
-2. Place the eggplant slices on a baking tray lined with baking paper, brush them thinly with olive oil (about 15 ml), then sprinkle with a little salt and pepper. Bake in the oven for 15 minutes until soft and easy to roll, then let cool slightly.
-3. **The sauce and ricotta filling:** In a small bowl, mix the ricotta with half of the grated Parmesan (20 g), one crushed garlic clove, half of the finely chopped fresh basil, and a pinch of salt and pepper.
-4. Pour the canned chopped tomatoes into the bottom of a baking dish, stir in the remaining crushed garlic, the dried oregano, 15 ml olive oil, a pinch of salt and pepper, and spread evenly in the dish.
+2. Place the eggplant slices on a baking tray lined with baking paper, brush them thinly with olive oil (about 15 ml), then sprinkle with a little pepper. Bake in the oven for 15 minutes until soft and easy to roll, then let cool slightly.
+3. **The sauce and ricotta filling:** In a small bowl, mix the ricotta with half of the grated Parmesan (20 g), one crushed garlic clove, half of the finely chopped fresh basil, and a pinch of pepper.
+4. Pour the canned chopped tomatoes into the bottom of a baking dish, stir in the remaining crushed garlic, the dried oregano, 15 ml olive oil and a pinch of pepper, and spread evenly in the dish.
 5. **Filling, rolling and baking:** Spoon a tablespoon of the ricotta filling onto the wider end of each baked eggplant slice, then roll them up tightly and place the rolls on top of the tomato sauce, seam side down.
 6. Sprinkle the tops of the rolls with the remaining Parmesan and torn mozzarella.
 7. Put the baking dish into the 190 °C oven and bake for 20-25 minutes until the sauce is bubbling and the cheese has melted and turned golden brown on top.

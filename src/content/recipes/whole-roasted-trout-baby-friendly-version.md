@@ -60,13 +60,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -84,7 +77,7 @@ nutrition:
     carbs_g: 1.1
     fiber_g: 0.2
     sugar_g: 0.3
-    sodium_mg: 214
+    sodium_mg: 24
     availableCarb_g: 1
   glycemic:
     gi: 20
@@ -96,25 +89,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 6
     band: moderate
-    nrf: 39.7
-    nr: 51.8
-    lim: 12.1
+    nrf: 46.3
+    nr: 51.7
+    lim: 5.4
     penalties:
       satFat: 4.2
       freeSugar: 0.4
-      sodium: 7.5
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole trout"
@@ -184,6 +177,6 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Check the cleaned trout carefully and scrape off any scales you find, then rinse it and pat off the excess water with a kitchen towel.
-2. Crush or very finely chop the garlic and mix it thoroughly with the salt, a little pepper and the oil. Rub this seasoned oil over the trout inside and out, then place a few slices of unwaxed citrus and the herb inside the fish.
+2. Crush or very finely chop the garlic and mix it thoroughly with the a little pepper and the oil. Rub this seasoned oil over the trout inside and out, then place a few slices of unwaxed citrus and the herb inside the fish.
 3. Place the fish on a baking tray lined with baking paper and roast at 185 °C (365 °F) for about 20 minutes until cooked through.
 4. Children under 1 year can safely eat this fish, but be very careful with the bones. For a baby, serve it with soft steamed vegetables, either pureed or in pieces; adults can have it with roasted or steamed vegetables.

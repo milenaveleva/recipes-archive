@@ -88,16 +88,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 41.7
     fiber_g: 9.9
     sugar_g: 13.2
-    sodium_mg: 1453
+    sodium_mg: 881
     availableCarb_g: 30.3
   glycemic:
     gi: 27
@@ -140,7 +130,7 @@ nutrition:
     measuredGiPct: 51
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -152,13 +142,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 90.2
+    nrf: 96.6
     nr: 115.8
-    lim: 25.7
+    lim: 19.2
     penalties:
       satFat: 9.2
       freeSugar: 0
-      sodium: 16.4
+      sodium: 10
     coverage: 1
     energySources:
       - name: "white beans"
@@ -183,7 +173,7 @@ nutrition:
     zinc: 26
     phosphorus: 25
     pantothenicAcid: 24
-    iron: 24
+    iron: 23
     potassium: 23
     niacin: 21
     magnesium: 21
@@ -247,8 +237,8 @@ createdAt: "2026-12-22"
 2. Preheat the oven to 200 °C (180 °C fan). Wash the peppers and halve them lengthways; you can leave the stalks on for a nicer look, but carefully remove the seeds and ribs.
 3. Finely chop the red onion and garlic. Tip the beans into a sieve, rinse well under cold water and drain.
 4. Heat 2 tablespoons of olive oil in a frying pan over medium heat. Add the onion and cook for 3–4 minutes until translucent. Stir in the garlic and dried oregano and fry for another half minute until fragrant.
-5. Add the rinsed beans and the chopped tomatoes. Season with salt and pepper and simmer gently for 8–10 minutes, until the tomato sauce thickens and the beans take on the flavours.
-6. Place the pepper halves cut side up in a baking dish or tray lined with baking paper. Drizzle with the remaining tablespoon of olive oil and lightly salt the insides.
+5. Add the rinsed beans and the chopped tomatoes. Season with pepper and simmer gently for 8–10 minutes, until the tomato sauce thickens and the beans take on the flavours.
+6. Place the pepper halves cut side up in a baking dish or tray lined with baking paper. Drizzle with the remaining tablespoon of olive oil.
 7. Spoon the thick tomato and bean ragout evenly into the peppers and crumble the feta over the top.
 8. Bake in the preheated oven for 25–30 minutes, until the peppers are tender, their edges lightly charred and the feta golden on top.
 9. Take out of the oven, let them cool for a few minutes, then scatter with freshly chopped parsley. Serve on their own or with crusty whole-wheat sourdough bread.

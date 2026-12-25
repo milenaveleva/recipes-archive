@@ -82,16 +82,6 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 153
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 24.1
     fiber_g: 0.1
     sugar_g: 21.3
-    sodium_mg: 57
+    sodium_mg: 38
     availableCarb_g: 23.9
   glycemic:
     gi: 59
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.2
+    nrf: -9.7
     nr: 20.4
-    lim: 30.6
+    lim: 30
     penalties:
       satFat: 2.1
       freeSugar: 26.8
-      sodium: 1.6
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "honey"
@@ -192,7 +182,7 @@ createdAt: "2026-12-22"
 
 1. Stir the instant coffee into the honey until dissolved.
 2. Draw a 22 cm circle on a sheet of baking paper and lay it drawing side down on a baking tray. Preheat the oven to 180 °C.
-3. Add a pinch of salt to the egg whites and whisk to stiff peaks. Whisking constantly on high speed, add the coffee honey a spoonful at a time (work each spoonful in well), then mix in the starch and the vinegar.
+3. Whisk the egg whites to stiff peaks. Whisking constantly on high speed, add the coffee honey a spoonful at a time (work each spoonful in well), then mix in the starch and the vinegar.
 4. Pile the meringue into the circle on the baking paper. Put the tray on the bottom shelf of the oven and immediately lower the temperature to 150 °C. Bake for 1 hour. The pavlova should be crisp outside and soft inside. Turn the oven off and leave the pavlova to cool completely with the door closed. The surface may crack as it cools; this is completely normal.
 5. Whip the cream. Top the cooled meringue with the whipped cream, dust with cocoa and decorate with fruit if you like. Serve straight away so the meringue does not soften from the cream.
 6. Pomegranate seeds go beautifully with it and add freshness to this light cake.

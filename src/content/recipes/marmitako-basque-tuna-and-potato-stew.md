@@ -125,16 +125,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -165,7 +155,7 @@ nutrition:
     carbs_g: 41.8
     fiber_g: 6.5
     sugar_g: 9.4
-    sodium_mg: 1138
+    sodium_mg: 566
     availableCarb_g: 34.7
   glycemic:
     gi: 48
@@ -177,25 +167,25 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 8
-    band: high
-    nrf: 82.2
+    score: 9
+    band: excellent
+    nrf: 87.6
     nr: 96.7
-    lim: 14.6
+    lim: 9.1
     penalties:
       satFat: 3.5
       freeSugar: 0.2
-      sodium: 10.9
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "fresh bluefin tuna"
@@ -222,7 +212,7 @@ nutrition:
     vitD: 32
     vitE: 31
     magnesium: 28
-    potassium: 28
+    potassium: 27
     manganese: 24
     iron: 22
     choline: 21
@@ -279,10 +269,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Prepare the vegetables. Finely chop the onion and garlic and cut the kápia and green peppers into strips. Do not cut the peeled potatoes: score them halfway with a knife and snap them into rustic chunks, so the released starch thickens the sauce silkily.
-2. Heat the extra virgin olive oil in a deep, heavy-based pan over medium heat. Add the chopped onion, both kinds of pepper and a pinch of salt. Cook slowly for 8–10 minutes, until the vegetables are soft and sweet.
+2. Heat the extra virgin olive oil in a deep, heavy-based pan over medium heat. Add the chopped onion and both kinds of pepper. Cook slowly for 8–10 minutes, until the vegetables are soft and sweet.
 3. Stir in the crushed garlic and smoked paprika and fry for half a minute, taking care that the paprika does not burn. Add the chopped tomatoes, then pour in the 100 ml of vegetable broth and the lemon juice and boil for 2 minutes.
-4. Add the potato chunks to the pan, then pour in enough hot vegetable broth to just cover them. Season with salt and pepper to taste, then cover and simmer for about 20 minutes, until the potatoes are very tender.
-5. Cut the fresh tuna into cubes of about 3 cm and season lightly with salt and pepper. When the potatoes are tender, take the pan off the heat and gently stir in the tuna. Cover the pan and leave it in the hot stew for 4–5 minutes: the residual heat cooks the fish until perfectly juicy and tender without drying it out.
+4. Add the potato chunks to the pan, then pour in enough hot vegetable broth to just cover them. Season with pepper to taste, then cover and simmer for about 20 minutes, until the potatoes are very tender.
+5. Cut the fresh tuna into cubes of about 3 cm and season lightly with pepper. When the potatoes are tender, take the pan off the heat and gently stir in the tuna. Cover the pan and leave it in the hot stew for 4–5 minutes: the residual heat cooks the fish until perfectly juicy and tender without drying it out.
 6. Sprinkle generously with chopped fresh parsley before serving. Serve with crusty whole-wheat bread for mopping up the rich, spiced sauce.
 7. The secret of marmitako is snapping the potatoes (chascar): breaking the chunks off with a twist of the blade instead of cutting them cleanly lets the starch act as a natural thickener.
 8. Never boil the tuna for long: in the steam of the covered pan it stays tender in a few minutes.

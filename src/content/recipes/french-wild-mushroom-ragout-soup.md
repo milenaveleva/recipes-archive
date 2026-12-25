@@ -132,16 +132,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -172,7 +162,7 @@ nutrition:
     carbs_g: 19.9
     fiber_g: 2.8
     sugar_g: 6.1
-    sodium_mg: 1259
+    sodium_mg: 687
     availableCarb_g: 16.8
   glycemic:
     gi: 44
@@ -183,8 +173,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 14
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -194,15 +184,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 2
-    band: poor
-    nrf: 16.1
-    nr: 42
-    lim: 25.9
+    score: 3
+    band: low
+    nrf: 25.3
+    nr: 41.9
+    lim: 16.6
     penalties:
       satFat: 4.9
       freeSugar: 0.5
-      sodium: 20.6
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -284,8 +274,8 @@ createdAt: "2026-12-22"
 1. Soak the dried mushrooms in about 150 ml lukewarm water for 10–15 minutes, then strain (keep the soaking liquid!). Clean the cremini mushrooms and cut them into thick slices. Finely chop the shallots and garlic.
 2. In a large pan, heat most of the olive oil. Add the sliced fresh mushrooms and the squeezed-out wild mushrooms and fry over a high heat for 6–8 minutes until nicely golden brown.
 3. Add the rest of the olive oil, the chopped shallots and garlic to the mushrooms. Cook over medium heat for 2–3 minutes until the shallots soften and smell fragrant. Sprinkle with the flour and cook for another minute, stirring.
-4. Pour in the 150 ml broth and the lemon juice and let it bubble for 2 minutes. Then pour in the warm vegetable stock and the strained mushroom soaking liquid. Add the fresh thyme sprigs and season with salt and freshly ground black pepper.
+4. Pour in the 150 ml broth and the lemon juice and let it bubble for 2 minutes. Then pour in the warm vegetable stock and the strained mushroom soaking liquid. Add the fresh thyme sprigs and season with freshly ground black pepper.
 5. Bring the soup to the boil, then simmer, covered, over low heat for 15 minutes so the flavours blend.
-6. Take the thyme sprigs out of the soup. Pour in the cooking cream and boil for another 2 minutes, until silky and creamy. Taste and add salt and pepper if needed.
+6. Take the thyme sprigs out of the soup. Pour in the cooking cream and boil for another 2 minutes, until silky and creamy. Taste and add pepper if needed.
 7. Ladle the hot mushroom ragout soup into bowls, sprinkle generously with fresh chopped parsley and serve with a crusty French baguette.
 8. The mushroom soaking liquid is a concentrated umami bomb: never pour it away, because it gives the soup its deep, rich flavour.

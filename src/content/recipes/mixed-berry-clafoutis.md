@@ -83,16 +83,6 @@ ingredients:
     fdcId: 9000167
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 159
@@ -103,7 +93,7 @@ nutrition:
     carbs_g: 22.6
     fiber_g: 2
     sugar_g: 10.2
-    sodium_mg: 76
+    sodium_mg: 51
     availableCarb_g: 20.6
   glycemic:
     gi: 61
@@ -126,13 +116,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16
+    nrf: 16.7
     nr: 30.6
-    lim: 14.6
+    lim: 13.9
     penalties:
       satFat: 3.9
       freeSugar: 8.6
-      sodium: 2.1
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -195,7 +185,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a medium bowl, mix the spelt flour, olive oil, honey, oat milk, eggs, lemon zest and a pinch of salt. The batter should be smooth, like pancake batter. Rest the batter in the fridge for about 30-45 minutes.
+1. In a medium bowl, mix the spelt flour, olive oil, honey, oat milk, eggs and lemon zest. The batter should be smooth, like pancake batter. Rest the batter in the fridge for about 30-45 minutes.
 2. About 10 minutes before taking the batter out of the fridge, preheat the oven to 180 °C and prepare 6 small ramekins of about 150 ml.
 3. When the resting time is up, take the batter out of the fridge. Divide the berries evenly between the ramekins, then pour the batter over them. Put the filled ramekins in the preheated oven and bake at 170-180 °C for 30-35 minutes.
 4. Take the clafoutis out of the oven and serve warm.

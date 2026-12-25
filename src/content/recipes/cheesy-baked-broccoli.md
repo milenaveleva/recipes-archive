@@ -68,15 +68,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -96,7 +87,7 @@ nutrition:
     carbs_g: 16.9
     fiber_g: 5.2
     sugar_g: 4.6
-    sodium_mg: 814
+    sodium_mg: 737
     availableCarb_g: 10.8
   glycemic:
     gi: 19
@@ -107,8 +98,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 22
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -120,13 +111,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.3
+    nrf: 82.4
     nr: 109.8
-    lim: 28.4
+    lim: 27.4
     penalties:
       satFat: 17
       freeSugar: 0
-      sodium: 11.4
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "blue cheese"
@@ -207,8 +198,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a small pan of salted water to the boil. Meanwhile, wash the broccoli and break it into small florets.
+1. Bring a small pan of water to the boil. Meanwhile, wash the broccoli and break it into small florets.
 2. As soon as the water boils, add the florets and cook over high heat for 7–8 minutes.
-3. Meanwhile, preheat the oven to 220–225 °C and have a small ovenproof dish ready. In a larger bowl, mix the grated blue cheese, the Parmesan, the egg yolk, the oat milk, the nutmeg, the salt and the pepper.
+3. Meanwhile, preheat the oven to 220–225 °C and have a small ovenproof dish ready. In a larger bowl, mix the grated blue cheese, the Parmesan, the egg yolk, the oat milk, the nutmeg and the pepper.
 4. When the broccoli is cooked, drain it and put it in the ovenproof dish. Pour the cheese mixture over it, then bake in the preheated oven at 220–225 °C for 12–13 minutes.
 5. Take the dish out of the oven, divide the baked broccoli into 2 portions and serve.

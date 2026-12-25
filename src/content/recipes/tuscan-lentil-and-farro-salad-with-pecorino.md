@@ -109,16 +109,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry and spices
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 122.7
     fiber_g: 18.2
     sugar_g: 19.2
-    sodium_mg: 886
+    sodium_mg: 810
     availableCarb_g: 104.5
   glycemic:
     gi: 50
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
+    nrf: 33.7
     nr: 42.2
-    lim: 8.8
+    lim: 8.5
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "farro"
@@ -181,7 +171,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 212
+    manganese: 211
     copper: 134
     vitC: 76
     thiamin: 67
@@ -252,12 +242,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the farro and the brown lentils well under cold running water.
-2. Bring a pot of lightly salted water to the boil, add the farro and lentils and cook over medium heat for about 25 minutes until tender but still pleasantly al dente. Drain and leave to cool until lukewarm.
+2. Bring a pot of water to the boil, add the farro and lentils and cook over medium heat for about 25 minutes until tender but still pleasantly al dente. Drain and leave to cool until lukewarm.
 3. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until golden, then tip them into a small bowl so they do not keep browning.
-4. In a small bowl, mix the olive oil with the freshly squeezed lemon juice and grated zest, the crushed garlic and a pinch each of salt and freshly ground black pepper.
+4. In a small bowl, mix the olive oil with the freshly squeezed lemon juice and grated zest, the crushed garlic and a pinch of freshly ground black pepper.
 5. Cut the drained sun-dried tomatoes into thin strips and shave the pecorino into thin slices with a vegetable peeler.
 6. In a large mixing bowl, toss the lukewarm farro and lentils with the sun-dried tomato strips and the fresh rocket.
 7. Drizzle with the lemon-garlic dressing and toss well so it coats everything evenly.
 8. Divide the salad between deep plates, scatter with the toasted pine nuts and top with the freshly shaved pecorino.
-9. Cook the lentils and farro together in boiling salted water: their cooking times are the same (about 20–25 minutes), so both keep a perfect texture.
+9. Cook the lentils and farro together in boiling water: their cooking times are the same (about 20–25 minutes), so both keep a perfect texture.
 10. This hearty salad is good lukewarm or cold. If you make it ahead, add the rocket and cheese just before eating so the leaves stay crisp.

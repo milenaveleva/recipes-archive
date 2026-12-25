@@ -120,16 +120,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 365
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 59.2
     fiber_g: 8.9
     sugar_g: 17
-    sodium_mg: 161
+    sodium_mg: 149
     availableCarb_g: 49.3
   glycemic:
     gi: 60
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28
+    nrf: 28.1
     nr: 34.1
-    lim: 6.1
+    lim: 6
     penalties:
       satFat: 2.3
       freeSugar: 1.9
-      sodium: 1.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -244,6 +234,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Grate the apples on the large holes of a grater, squeeze out the juice, then mix the apples with the honey and the cinnamon.
-2. Mix the flour with the salt and the baking powder, then add the olive oil, the eggs, the plant-based sour cream and the vanilla extract. Knead the dough thoroughly, then divide it in two.
+2. Mix the flour with the baking powder, then add the olive oil, the eggs, the plant-based sour cream and the vanilla extract. Knead the dough thoroughly, then divide it in two.
 3. Roll one half out on a floured board to 3-4 mm thick and press it into the baking tray. Heap the cinnamon apples on top, sprinkled with the breadcrumbs, then roll out the other half and cover the filling with it. Press the edges together and trim off the excess dough.
 4. Prick the top with a fork, brush it with plant-based sour cream and bake in an oven preheated to 170°C (fan) for 25-30 minutes. Baking times vary between ovens, so test with a skewer. When it comes out of the oven, brush it with 2-3 tablespoons of oat milk.

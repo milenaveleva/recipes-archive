@@ -74,16 +74,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tbsp water
     quantity: 1
     unit: tbsp
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 10.5
     fiber_g: 3.1
     sugar_g: 6.4
-    sodium_mg: 306
+    sodium_mg: 153
     availableCarb_g: 7.4
   glycemic:
     gi: 14
@@ -115,26 +105,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
+    nrf: 43.9
     nr: 54
-    lim: 12.1
+    lim: 10.1
     penalties:
       satFat: 8.1
       freeSugar: 0
-      sodium: 4
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -215,7 +205,7 @@ createdAt: "2026-12-22"
 
 1. Quarter the cherry tomatoes, put them in a bowl and press them lightly with a fork so they release their juice. Finely chop the garlic and 6 of the basil leaves.
 2. Heat all the olive oil in a frying pan over medium heat. Add the garlic and fry until golden. Stir in the chopped basil, then add the tomatoes and fry for 1 minute.
-3. Season with a pinch of salt and pepper, add 1 tbsp water and mix well.
-4. Crack the eggs onto the tomato base, season with salt and pepper and cover the pan. Cook for about 3 minutes, or until the whites have set.
+3. Season with a pinch of pepper, add 1 tbsp water and mix well.
+4. Crack the eggs onto the tomato base, season with pepper and cover the pan. Cook for about 3 minutes, or until the whites have set.
 5. Slide onto a plate and garnish with the remaining fresh basil. Serve with fresh bread or toast.
 6. For a richer flavour, sprinkle a little grated parmesan or crumbled feta over the top when serving.

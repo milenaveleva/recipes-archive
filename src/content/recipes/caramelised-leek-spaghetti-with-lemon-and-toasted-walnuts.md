@@ -92,16 +92,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 74
     fiber_g: 9.9
     sugar_g: 6
-    sodium_mg: 769
+    sodium_mg: 197
     availableCarb_g: 64
   glycemic:
     gi: 53
@@ -133,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -144,15 +134,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23
+    nrf: 27
     nr: 32.8
-    lim: 9.8
+    lim: 5.8
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 5.4
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -235,8 +225,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the leeks well, including between the layers, trim off the root end and the drier green parts and slice into thin 3–4 mm rounds. Peel the garlic and slice it thinly. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly.
-2. Warm all of the olive oil in a deep frying pan. Add the leeks and a pinch of salt and cook over medium-low heat, stirring often, for 12–15 minutes until completely soft, collapsed and caramelised golden brown. Stir in the sliced garlic for the last 2 minutes.
-3. Meanwhile bring plenty of water to the boil in a large pot with the rest of the salt and cook the spaghetti al dente (1 minute less than the packet time). Before draining, scoop out 150 ml of the starchy cooking water.
+2. Warm all of the olive oil in a deep frying pan. Add the leeks and cook over medium-low heat, stirring often, for 12–15 minutes until completely soft, collapsed and caramelised golden brown. Stir in the sliced garlic for the last 2 minutes.
+3. Meanwhile bring plenty of water to the boil in a large pot and cook the spaghetti al dente (1 minute less than the packet time). Before draining, scoop out 150 ml of the starchy cooking water.
 4. Tip the hot drained spaghetti straight into the pan of caramelised leeks. Add about 100 ml of the reserved cooking water and toss over medium heat for 1 minute, stirring constantly, until the silky sauce coats the strands.
 5. Take the pan off the heat. Stir in three quarters of the freshly grated Parmesan, the finely grated lemon zest and the lemon juice. Season with freshly ground black pepper, then scatter with the toasted walnuts and the remaining Parmesan. Serve hot.
 6. Always cook the leeks over medium-low heat: slow caramelisation brings out their honey-sweet aroma, a lovely contrast to the lemon and Parmesan.

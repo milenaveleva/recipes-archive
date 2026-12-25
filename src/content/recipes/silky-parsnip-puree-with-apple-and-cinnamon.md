@@ -64,16 +64,6 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 200 ml water
     quantity: 200
     unit: ml
@@ -94,7 +84,7 @@ nutrition:
     carbs_g: 33.3
     fiber_g: 6.8
     sugar_g: 19.2
-    sodium_mg: 61
+    sodium_mg: 23
     availableCarb_g: 25.2
   glycemic:
     gi: 48
@@ -118,13 +108,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.5
-    nr: 25.5
-    lim: 9
+    nrf: 16.9
+    nr: 25.4
+    lim: 8.5
     penalties:
       satFat: 5.2
       freeSugar: 3.1
-      sodium: 0.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -193,7 +183,7 @@ createdAt: "2026-12-22"
 1. Peel the parsnips and cut them into roughly 1 cm cubes. Peel and core the apple and cut it into 1.5 cm cubes. Finely chop the onion.
 2. Heat 2 tbsp olive oil in a saucepan over medium heat, add the onion and cook until translucent. Add the apple, the honey and the cinnamon sticks and let them caramelise lightly, stirring often. Finally add the parsnips and cook for another 2 minutes.
 3. Pour in 200 ml water, cover and bring to the boil. Turn the heat down low and simmer for about 30 minutes, until all the vegetables are soft.
-4. Take the pan off the heat and remove the cinnamon sticks. Add the remaining olive oil and blend everything with a stick blender until silky smooth. Season with a pinch of salt and stir well.
+4. Take the pan off the heat and remove the cinnamon sticks. Add the remaining olive oil and blend everything with a stick blender until silky smooth. Stir well.
 5. If you use a sweeter apple, you can reduce the honey.
 6. Add the last of the olive oil only at the end, off the heat, and do not boil the purée again; this keeps it creamy and glossy.
 7. For an even finer texture, press the purée through a fine sieve.

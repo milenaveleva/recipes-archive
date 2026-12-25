@@ -149,16 +149,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 369
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 44.9
     fiber_g: 4.5
     sugar_g: 23
-    sodium_mg: 54
+    sodium_mg: 41
     availableCarb_g: 39
   glycemic:
     gi: 57
@@ -192,13 +182,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
+    nrf: 10.5
     nr: 25.2
-    lim: 14.8
+    lim: 14.7
     penalties:
       satFat: 6.4
       freeSugar: 7.8
-      sodium: 0.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -260,7 +250,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rub the flour, 100 g honey, the salt, the olive oil and the lemon zest together until crumbly. Add 3 tbsp ice-cold water and quickly knead into a firm dough. Wrap in cling film and chill for an hour.
+1. Rub the flour, 100 g honey, the olive oil and the lemon zest together until crumbly. Add 3 tbsp ice-cold water and quickly knead into a firm dough. Wrap in cling film and chill for an hour.
 2. Prepare a 26 cm cake tin and grease its sides with olive oil. Roll the dough out between two sheets of baking paper to about 3 mm thick. Cut out a circle with the base of the tin, and from the rest cut a 3–4 cm high rim. Line the tin.
 3. Prick the base with a fork and return it to the fridge. Preheat the oven to 185 °C.
 4. Whisk the egg whites to stiff peaks. Mix the yolks with the quark, the remaining 100 g honey, the 10 g honey, the custard powder and the plant cream. Fold in the whipped whites with a spatula.

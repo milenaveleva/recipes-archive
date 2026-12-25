@@ -43,16 +43,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: 1/2 tsp sea salt (optional), divided
-    quantity: 0.5
-    unit: tsp
-    item: sea salt (optional)
-    note: divided
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 350 g Brussels sprouts, thinly sliced
     quantity: 350
     unit: g
@@ -147,17 +137,6 @@ ingredients:
     fdcId: 84005972
     matchConfidence: medium
     cooking: raw
-  - raw: 1/2 tsp sea salt (optional)
-    group: Honey-mustard dressing
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tbsp water, if needed
     group: Honey-mustard dressing
     quantity: 1
@@ -180,7 +159,7 @@ nutrition:
     carbs_g: 68.1
     fiber_g: 8.9
     sugar_g: 29.4
-    sodium_mg: 585
+    sodium_mg: 12
     availableCarb_g: 58.9
   glycemic:
     gi: 52
@@ -192,24 +171,24 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 93.2
+    nrf: 101
     nr: 113.1
-    lim: 19.9
+    lim: 12.1
     penalties:
       satFat: 0.7
       freeSugar: 11.2
-      sodium: 8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -293,9 +272,9 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line two baking trays with parchment.
-2. Toss the pumpkin with the honey, rosemary and a little of the salt, spread it on one tray and roast for 25–30 minutes, turning once, until soft and caramelised.
-3. Toss the Brussels sprouts with the lemon juice and a pinch of salt, spread them on the second tray and roast for 15–20 minutes, stirring halfway, until tender and crisp at the edges.
+2. Toss the pumpkin with the honey and rosemary, spread it on one tray and roast for 25–30 minutes, turning once, until soft and caramelised.
+3. Toss the Brussels sprouts with the lemon juice, spread them on the second tray and roast for 15–20 minutes, stirring halfway, until tender and crisp at the edges.
 4. Meanwhile rinse the quinoa, put it in a saucepan with the water and bring to the boil. Cover, turn the heat to low and cook for about 15 minutes until the water is absorbed. Leave covered off the heat for 5 minutes, then fluff with a fork.
-5. Whisk the honey, lemon juice, mustard powder and salt for the dressing, thinning with a spoonful of water if needed.
+5. Whisk the honey, lemon juice and mustard powder for the dressing, thinning with a spoonful of water if needed.
 6. Combine the quinoa, roasted vegetables, parsley, arugula and apple in a large bowl, pour over the dressing and toss gently. Serve warm.
 7. Butternut or kabocha squash can replace the pumpkin.

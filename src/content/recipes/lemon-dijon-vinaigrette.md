@@ -50,15 +50,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -76,7 +67,7 @@ nutrition:
     carbs_g: 4.4
     fiber_g: 0.4
     sugar_g: 3.4
-    sodium_mg: 459
+    sodium_mg: 173
     availableCarb_g: 4
   glycemic:
     gi: 49
@@ -87,26 +78,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: E
-    points: 24
+    grade: D
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 1
     band: poor
-    nrf: -5
-    nr: 20.1
-    lim: 25
+    nrf: 3.6
+    nr: 20
+    lim: 16.5
     penalties:
       satFat: 6.7
       freeSugar: 4.5
-      sodium: 13.8
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -160,5 +151,5 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the olive oil, lemon juice, mustard, honey, salt and pepper in a jar, close it and shake hard until creamy (or whisk it in a bowl).
+1. Put the olive oil, lemon juice, mustard, honey and pepper in a jar, close it and shake hard until creamy (or whisk it in a bowl).
 2. It keeps in the fridge for up to a week; shake again before using.

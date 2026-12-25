@@ -72,16 +72,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tbsp
-    item: salt
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp ground black pepper
     group: Ingredients
     quantity: 0.5
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 56.5
     fiber_g: 6.2
     sugar_g: 11.9
-    sodium_mg: 1821
+    sodium_mg: 104
     availableCarb_g: 50.3
   glycemic:
     gi: 46
@@ -113,26 +103,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 9
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 50.8
-    nr: 78.2
-    lim: 27.4
+    nrf: 74.7
+    nr: 78
+    lim: 3.3
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 25.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -210,7 +200,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the sweet potatoes and cut them into wedges. Toss them with the olive oil in a bowl. Mix the spices (garlic granules, smoked paprika, salt, pepper) and sprinkle them over the wedges. Toss thoroughly (by hand) so the spice mix coats every wedge, then spread them out on a tray lined with baking paper.
+1. Wash the sweet potatoes and cut them into wedges. Toss them with the olive oil in a bowl. Mix the spices (garlic granules, smoked paprika, pepper) and sprinkle them over the wedges. Toss thoroughly (by hand) so the spice mix coats every wedge, then spread them out on a tray lined with baking paper.
 2. Bake the wedges at 200 °C until golden (about 15–20 minutes). Then turn them and bake the other side for the same time.
 3. Serve as a side dish or on their own with the dip of your choice; the garlicky sour cream dip goes especially well.
-4. For the dip, mix the plant-based sour cream with the crushed garlic and season with salt and pepper to taste.
+4. For the dip, mix the plant-based sour cream with the crushed garlic and season with pepper to taste.

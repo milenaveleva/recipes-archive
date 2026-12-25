@@ -57,15 +57,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 240 g canned artichoke hearts, drained and chopped
     quantity: 240
     unit: g
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 6.9
     fiber_g: 2.6
     sugar_g: 1.8
-    sodium_mg: 1073
+    sodium_mg: 787
     availableCarb_g: 4.2
   glycemic:
     gi: 27
@@ -121,8 +112,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -133,13 +124,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
+    nrf: 19.1
     nr: 56.7
-    lim: 46.4
+    lim: 37.6
     penalties:
       satFat: 13.3
       freeSugar: 0
-      sodium: 33.1
+      sodium: 24.3
     coverage: 0.88
     energySources:
       - name: "medium-firm tofu"
@@ -198,7 +189,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and have ready a baking dish of 1.5–2 litres, such as a 23 cm square tin or a loaf tin.
-2. Drain the tofu without pressing it. Blend it with the yogurt, hot sauce, garlic-infused oil, salt and the finely sliced spring onion greens, starting on a low speed and working up to medium, for about 2 minutes until completely smooth. If the blender stalls, add a tablespoon or two of water.
+2. Drain the tofu without pressing it. Blend it with the yogurt, hot sauce, garlic-infused oil and the finely sliced spring onion greens, starting on a low speed and working up to medium, for about 2 minutes until completely smooth. If the blender stalls, add a tablespoon or two of water.
 3. Scrape the mixture into the dish, stir in the artichokes and celery, scatter the vegan cheese over the top and bake for 25–30 minutes, until bubbling and lightly set round the edges.
 4. Finish with the remaining sliced spring onion greens and serve.
 5. Serve with carrot and celery sticks or whole-grain crackers for dipping.

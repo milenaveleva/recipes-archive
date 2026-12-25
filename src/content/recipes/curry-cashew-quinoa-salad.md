@@ -344,8 +344,8 @@ createdAt: "2026-11-29"
 
 1. Rinse the quinoa, put it in a pot with twice its volume of water and bring to the boil. Cover, turn the heat to low and cook for 15 minutes, then take off the heat, fluff with a fork, cover again and leave to steam for 5–10 minutes.
 2. While the quinoa cooks, prepare the vegetables and herbs.
-3. Stir the peas, olive oil, ginger, curry powder, turmeric, garlic powder, a pinch of salt and black pepper into the warm quinoa.
+3. Stir the peas, olive oil, ginger, curry powder, turmeric, garlic powder and a pinch of black pepper into the warm quinoa.
 4. Fold in the bell pepper, carrot, kohlrabi, red onion, wood ear mushrooms, dried cherries, cilantro, parsley and lime juice, then gently stir through the avocado.
-5. Toast the cashews in a dry frying pan over medium heat for 4–6 minutes, stirring often, until golden and fragrant. Off the heat, stir in the honey, cayenne and a pinch of salt for 30 seconds, until coated, then spread on a plate to cool.
+5. Toast the cashews in a dry frying pan over medium heat for 4–6 minutes, stirring often, until golden and fragrant. Off the heat, stir in the honey and cayenne for 30 seconds, until coated, then spread on a plate to cool.
 6. Scatter the cashews over the salad just before serving so they stay crunchy.
 7. Dried cranberries work in place of the cherries.

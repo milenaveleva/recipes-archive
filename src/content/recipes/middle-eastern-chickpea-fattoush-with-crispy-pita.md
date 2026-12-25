@@ -144,16 +144,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -191,7 +181,7 @@ nutrition:
     carbs_g: 101.9
     fiber_g: 21.2
     sugar_g: 28.5
-    sodium_mg: 2358
+    sodium_mg: 1214
     availableCarb_g: 80.6
   glycemic:
     gi: 46
@@ -203,25 +193,25 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
+    nrf: 46.1
     nr: 59.3
-    lim: 18.9
+    lim: 13.2
     penalties:
       satFat: 6.7
       freeSugar: 0.6
-      sodium: 11.6
+      sodium: 6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -249,7 +239,7 @@ nutrition:
     zinc: 46
     vitE: 41
     magnesium: 39
-    potassium: 39
+    potassium: 38
     vitB12: 35
     calcium: 34
     niacin: 29
@@ -307,10 +297,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Preheat the oven to 200 °C. Cut or tear the pitas into bite-sized triangles, toss them with 1 tablespoon of the olive oil and a pinch of salt and pepper, then spread them on a baking tray lined with baking paper. Bake for 8–10 minutes until golden and crisp.
-3. Rinse and drain the chickpeas thoroughly, then pat them dry with kitchen paper. Heat 1 tablespoon of the olive oil in a frying pan, add the chickpeas and sprinkle with the ground cumin, smoked paprika and a little salt. Fry over medium heat for 6–8 minutes until pleasantly crisp and fragrant.
+2. Preheat the oven to 200 °C. Cut or tear the pitas into bite-sized triangles, toss them with 1 tablespoon of the olive oil and a pinch of pepper, then spread them on a baking tray lined with baking paper. Bake for 8–10 minutes until golden and crisp.
+3. Rinse and drain the chickpeas thoroughly, then pat them dry with kitchen paper. Heat 1 tablespoon of the olive oil in a frying pan, add the chickpeas and sprinkle with the ground cumin and smoked paprika. Fry over medium heat for 6–8 minutes until pleasantly crisp and fragrant.
 4. Wash and dry the romaine lettuce and cut it into strips. Halve and slice the cucumber, halve the cherry tomatoes, slice the radishes thinly and cut the red onion into thin half-moons. Roughly chop the parsley and mint leaves.
-5. In a small bowl, mix the remaining olive oil, the freshly squeezed lemon juice, crushed garlic, salt and freshly ground black pepper into a silky dressing.
+5. In a small bowl, mix the remaining olive oil, the freshly squeezed lemon juice, crushed garlic and freshly ground black pepper into a silky dressing.
 6. In a large salad bowl, mix the romaine, cucumber, tomatoes, radishes, red onion and fresh herbs. Drizzle with the dressing and toss gently.
 7. Scatter the slightly cooled spiced crispy chickpeas and the baked pita chips on top. Crumble over the feta and garnish with fresh pomegranate seeds. Serve straight away, so the pita chips and chickpeas stay crisp.
 8. The salad is best when the pita and spiced chickpeas are mixed with the fresh vegetables right before serving, so they stay as crisp as possible.

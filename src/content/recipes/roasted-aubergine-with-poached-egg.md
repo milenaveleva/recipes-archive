@@ -84,16 +84,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 285
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 16.1
     fiber_g: 6.9
     sugar_g: 10
-    sodium_mg: 560
+    sodium_mg: 83
     availableCarb_g: 9.1
   glycemic:
     gi: 13
@@ -116,24 +106,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.6
+    score: 7
+    band: high
+    nrf: 51.9
     nr: 59.7
-    lim: 15.1
+    lim: 7.8
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 8.5
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -218,8 +208,8 @@ createdAt: "2026-12-22"
 2. Halve the aubergines lengthways and carefully score the flesh in a criss-cross pattern. Heat the olive oil in a non-stick frying pan over medium heat and fry the aubergines cut side down until golden. Then place them cut side up on a baking tray and roast in the oven for 30 minutes.
 3. Let the aubergines cool a little, then scrape the roasted flesh onto a chopping board with a spoon and chop it finely. Put it in a bowl. You should have about 300 g of flesh after roasting.
 4. Bring a pan of water to the boil. Score a cross in the base of each tomato, drop them into the boiling water (no more than 2 at a time) and blanch for 15–20 seconds. Transfer them straight to a bowl of iced water to cool. Peel them, halve them, scoop out the seeds (you will not need them) and cut the flesh into 0.5 cm dice.
-5. Add the diced tomato, the parsley, the salt and a pinch of freshly ground pepper to the aubergine flesh. Mix well. (If you have garlic confit, you can add it now.)
+5. Add the diced tomato, the parsley and a pinch of freshly ground pepper to the aubergine flesh. Mix well. (If you have garlic confit, you can add it now.)
 6. Bring a small pan of water to the boil. Line a small bowl with cling film, pour in 1 teaspoon of sunflower oil and carefully crack in an egg, keeping the yolk whole. Gather the edges of the film so no air is left around the egg and tie it with kitchen string. Prepare the other eggs the same way.
 7. Put the wrapped eggs into the boiling water, turn the heat down low and cook for 5 minutes. Lift them onto a plate and carefully remove the film.
-8. To serve, pile the aubergine mixture on the plates, top with a poached egg, season lightly with salt and pepper and sprinkle with fresh chives.
+8. To serve, pile the aubergine mixture on the plates, top with a poached egg, season lightly with pepper and sprinkle with fresh chives.
 9. Serve with fresh whole-wheat bread, new potatoes or on its own.

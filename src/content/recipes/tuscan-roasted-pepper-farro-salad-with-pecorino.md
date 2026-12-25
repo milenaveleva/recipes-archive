@@ -90,16 +90,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 69.1
     fiber_g: 7.9
     sugar_g: 12.4
-    sodium_mg: 1019
+    sodium_mg: 447
     availableCarb_g: 60.1
   glycemic:
     gi: 58
@@ -131,8 +121,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.2
+    nrf: 54.5
     nr: 63.7
-    lim: 13.5
+    lim: 9.2
     penalties:
       satFat: 5.7
       freeSugar: 0
-      sodium: 7.8
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "farro"
@@ -231,10 +221,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Wash the kapia peppers, halve them, remove the seeds and membranes, then cut lengthwise into finger-thick strips.
-2. Spread the pepper strips on a lined baking tray, drizzle with 1 tbsp olive oil, season lightly with salt and pepper and roast for 20–25 minutes, until soft and caramelised at the edges.
-3. While the peppers roast, cook the farro in plenty of lightly salted boiling water until al dente (about 20–25 minutes), then drain and let it cool slightly.
+2. Spread the pepper strips on a lined baking tray, drizzle with 1 tbsp olive oil, season lightly with pepper and roast for 20–25 minutes, until soft and caramelised at the edges.
+3. While the peppers roast, cook the farro in plenty of boiling water until al dente (about 20–25 minutes), then drain and let it cool slightly.
 4. Toast the pine nuts in a dry pan over low heat for 2–3 minutes until golden, taking care they do not burn. Set aside to cool.
-5. In a small bowl mix the remaining 3 tbsp olive oil with the balsamic vinegar, finely grated garlic, sea salt and freshly ground black pepper.
+5. In a small bowl mix the remaining 3 tbsp olive oil with the balsamic vinegar, finely grated garlic and freshly ground black pepper.
 6. In a large salad bowl toss the warm farro with the roasted peppers and the dressing. Fold in the washed, drained rocket, then scatter with the toasted pine nuts and thin shavings of pecorino. Serve straight away.
 7. Cover the roasted peppers for a few minutes after taking them out of the oven; the steam loosens the skins so they peel off easily.
 8. The salad is best warm but keeps well as a cold packed lunch the next day.

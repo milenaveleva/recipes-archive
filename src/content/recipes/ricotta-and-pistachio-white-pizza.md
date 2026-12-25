@@ -42,16 +42,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pizza dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 150 ml lukewarm water
     group: Pizza dough
     quantity: 150
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 102.7
     fiber_g: 15.3
     sugar_g: 3.8
-    sodium_mg: 1761
+    sodium_mg: 617
     availableCarb_g: 87.4
   glycemic:
     gi: 63
@@ -141,25 +131,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.9
+    score: 3
+    band: low
+    nrf: 23.6
     nr: 36.5
-    lim: 17.7
+    lim: 12.9
     penalties:
       satFat: 10
       freeSugar: 0.3
-      sodium: 7.4
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -171,7 +161,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 198
+    manganese: 197
     selenium: 78
     phosphorus: 71
     copper: 69
@@ -220,7 +210,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -234,11 +223,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a mixing bowl, mix the flour with the salt. In a small bowl, dissolve the dried yeast and honey in the lukewarm water and leave for 3–5 minutes.
+1. In a mixing bowl, mix the flour. In a small bowl, dissolve the dried yeast and honey in the lukewarm water and leave for 3–5 minutes.
 2. Pour the yeast water and half of the olive oil into the flour, then knead by hand or in a mixer into a smooth, elastic, non-sticky dough (about 8–10 minutes).
 3. Shape the dough into a neat ball, brush it thinly with the remaining olive oil, cover with a clean tea towel and leave to rise in a warm place for 45–60 minutes, until doubled.
 4. Preheat the oven as hot as it goes (230–250 °C top and bottom heat, or pizza setting). If you have a pizza stone or steel, preheat it in the oven too.
-5. In a small bowl, mix the creamy ricotta with a pinch of salt and half of the grated Parmesan. Chop the pistachios roughly, or crush them lightly in a mortar.
+5. In a small bowl, mix the creamy ricotta with half of the grated Parmesan. Chop the pistachios roughly, or crush them lightly in a mortar.
 6. Gently press out the risen dough on a floured surface, then stretch or roll it into a round pizza base about 30 cm across, leaving the rim slightly thicker.
 7. Lay the base on a baking tray lined with baking paper. Spread the ricotta evenly over it, then scatter with the torn mozzarella and half of the crushed pistachios.
 8. Bake in the hot oven for 10–12 minutes, until golden, with a crisp rim and bubbling cheese.

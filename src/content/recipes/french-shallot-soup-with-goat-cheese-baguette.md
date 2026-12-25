@@ -84,16 +84,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Spices and pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 56.9
     fiber_g: 7
     sugar_g: 12.5
-    sodium_mg: 1113
+    sodium_mg: 1074
     availableCarb_g: 50
   glycemic:
     gi: 66
@@ -165,7 +155,7 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
+    nrf: 12.3
     nr: 29.8
-    lim: 17.8
+    lim: 17.5
     penalties:
       satFat: 8
       freeSugar: 0.5
-      sodium: 9.3
+      sodium: 9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -259,7 +249,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the shallots and slice them into thin half-rings.
-2. In a heavy-based pan, heat the olive oil over medium heat, then add the sliced shallots, a pinch of salt and the honey.
+2. In a heavy-based pan, heat the olive oil over medium heat, then add the sliced shallots and the honey.
 3. Cook the shallots over low to medium heat, stirring often, for about 25–30 minutes, until they are a deep golden brown, caramelised and silky sweet.
 4. Sprinkle the flour over the caramelised shallots and cook for 1–2 minutes, stirring constantly.
 5. Pour in the broth and scrape up the tasty browned bits from the bottom of the pan with a wooden spoon. Boil for 2 minutes.

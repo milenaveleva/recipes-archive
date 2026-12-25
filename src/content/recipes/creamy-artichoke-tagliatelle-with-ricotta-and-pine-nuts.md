@@ -99,16 +99,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 73.5
     fiber_g: 11.3
     sugar_g: 4.3
-    sodium_mg: 1775
+    sodium_mg: 631
     availableCarb_g: 62.1
   glycemic:
     gi: 45
@@ -141,25 +131,25 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 2
-    band: poor
-    nrf: 17.7
-    nr: 35
-    lim: 17.3
+    score: 3
+    band: low
+    nrf: 24
+    nr: 34.9
+    lim: 11
     penalties:
       satFat: 7.5
       freeSugar: 0
-      sodium: 9.8
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -243,9 +233,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Toast the pine nuts in a dry pan over medium heat for 2–3 minutes until golden and fragrant, then tip them into a small bowl to cool. Crush or finely chop the garlic, halve or quarter the well-drained artichoke hearts and finely grate the lemon zest.
-2. Bring a large pot of lightly salted water to the boil. Cook the tagliatelle al dente according to the packet. Before draining, scoop out 100–150 ml of the starchy pasta water.
+2. Bring a large pot of water to the boil. Cook the tagliatelle al dente according to the packet. Before draining, scoop out 100–150 ml of the starchy pasta water.
 3. Heat the olive oil in a deep frying pan. Add the artichokes, garlic and thyme leaves and fry for 3–4 minutes, until the artichokes colour lightly and smell fragrant.
-4. Take the pan off the direct heat and add the ricotta, lemon zest, 1 tsp lemon juice, half of the Parmesan and a ladle (about 100 ml) of hot pasta water. Stir into a smooth, creamy sauce and season with salt and freshly ground black pepper.
+4. Take the pan off the direct heat and add the ricotta, lemon zest, 1 tsp lemon juice, half of the Parmesan and a ladle (about 100 ml) of hot pasta water. Stir into a smooth, creamy sauce and season with freshly ground black pepper.
 5. Toss the hot drained tagliatelle into the artichoke sauce over medium heat for 1 minute, until every strand is coated. Loosen with a little more pasta water if needed.
 6. Serve warm in deep plates, sprinkled with the remaining Parmesan and the toasted pine nuts.
 7. Starchy pasta water and soft ricotta together give a true Italian creaminess without cream.

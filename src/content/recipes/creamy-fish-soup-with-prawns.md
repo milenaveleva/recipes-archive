@@ -168,13 +168,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 249
@@ -185,7 +178,7 @@ nutrition:
     carbs_g: 12
     fiber_g: 1.9
     sugar_g: 6.6
-    sodium_mg: 1129
+    sodium_mg: 843
     availableCarb_g: 10.1
   glycemic:
     gi: 16
@@ -197,7 +190,7 @@ nutrition:
     measuredGiPct: 21
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -207,15 +200,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.7
-    nr: 69
-    lim: 25.3
+    score: 7
+    band: high
+    nrf: 48.7
+    nr: 68.9
+    lim: 20.3
     penalties:
       satFat: 3.8
       freeSugar: 1.7
-      sodium: 19.7
+      sodium: 14.7
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -234,9 +227,9 @@ nutrition:
     magnesium: 13
     potassium: 13
     manganese: 12
-    iron: 11
     vitC: 10
     vitB6: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 64.8
     ultraProcessedPct: 30.5
@@ -289,5 +282,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat most of the olive oil in a large pan, add the finely chopped onion and cook until translucent. Add the crushed garlic, the sliced carrots and the chopped celery and fry briefly together. Sprinkle with the paprika, stir, then pour in the 100 ml vegetable broth and the 1 tbsp lemon juice and let it bubble for a few minutes.
-2. Pour in the 900 ml vegetable broth, add the bay leaf and the thyme and simmer for about 10 minutes, until the vegetables are tender. Add the diced cod and cook for a further 5–7 minutes. Remove the bay leaf and the thyme sprigs, then blend the soup with a stick blender until silky. Stir in the plant-based cream and the lemon juice, season with salt and pepper and finally stir in the chopped dill.
-3. Sear the prawns quickly in the remaining olive oil, sprinkle them with a few drops of lemon juice, season with salt and pepper and, if you like, a pinch of chilli flakes. Serve the soup topped with the seared prawns; fresh herb croutons go well alongside.
+2. Pour in the 900 ml vegetable broth, add the bay leaf and the thyme and simmer for about 10 minutes, until the vegetables are tender. Add the diced cod and cook for a further 5–7 minutes. Remove the bay leaf and the thyme sprigs, then blend the soup with a stick blender until silky. Stir in the plant-based cream and the lemon juice, season with pepper and finally stir in the chopped dill.
+3. Sear the prawns quickly in the remaining olive oil, sprinkle them with a few drops of lemon juice, season with pepper and, if you like, a pinch of chilli flakes. Serve the soup topped with the seared prawns; fresh herb croutons go well alongside.

@@ -43,14 +43,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
-  - raw: salt, to taste
-    group: Flour mix
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     group: Flour mix
     item: black pepper
@@ -170,7 +162,7 @@ nutrition:
     carbs_g: 118.9
     fiber_g: 13.8
     sugar_g: 4.3
-    sodium_mg: 588
+    sodium_mg: 398
     availableCarb_g: 105
   glycemic:
     gi: 66
@@ -194,13 +186,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.3
+    nrf: 27.1
     nr: 33.8
-    lim: 7.5
+    lim: 6.6
     penalties:
       satFat: 4.4
       freeSugar: 0.4
-      sodium: 2.7
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -281,7 +273,7 @@ createdAt: "2026-12-22"
 1. Cook the rice in plenty of boiling water until tender, drain and keep covered.
 2. Whisk the rice flour, water, stock powder and 1 tbsp lemongrass into a smooth batter.
 3. In a separate bowl, mix the ginger, garlic replacer, remaining lemongrass and spring onion greens into the rice bran oil.
-4. Season the cornstarch with salt and pepper in a shallow dish. Coat each tempeh slice in it, dip it in the batter so it is well covered, then press it into the panko.
+4. Season the cornstarch with pepper in a shallow dish. Coat each tempeh slice in it, dip it in the batter so it is well covered, then press it into the panko.
 5. Heat the lemongrass oil in a frying pan and fry the tempeh in batches, turning, until golden and crisp on all sides.
 6. Serve on the rice, scattered with extra spring onion greens, with a sweet chilli sauce for dipping if you like.
 7. Firm tofu can be crumbed and fried the same way.

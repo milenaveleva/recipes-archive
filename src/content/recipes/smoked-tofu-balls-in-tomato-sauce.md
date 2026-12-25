@@ -99,16 +99,6 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 23.8
     fiber_g: 5.1
     sugar_g: 9.6
-    sodium_mg: 617
+    sodium_mg: 579
     availableCarb_g: 18.7
   glycemic:
     gi: 32
@@ -152,13 +142,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61
+    nrf: 61.5
     nr: 73.6
-    lim: 12.7
+    lim: 12.2
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 7.6
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "smoked tofu"
@@ -237,10 +227,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Finely grate the smoked tofu and carrots into a large bowl.
-2. Add the eggs, oats, salt and pepper and work everything into a mixture. If it is not sticky enough, add another egg.
+2. Add the eggs, oats and pepper and work everything into a mixture. If it is not sticky enough, add another egg.
 3. Leave the mixture to rest for about 10 minutes, then shape it into balls about 4 cm across.
 4. Heat the olive oil in a frying pan and fry the balls over medium heat for about 2 minutes on each side, until golden.
 5. Add the tomato paste and chopped tomatoes and let the sauce cook over medium heat for about 5 minutes.
-6. Season with salt, pepper and chilli powder to taste.
+6. Season with pepper and chilli powder to taste.
 7. Garnish with sliced leek and serve warm.
 8. Serve with steamed brown jasmine rice.

@@ -261,6 +261,6 @@ updatedAt: "2026-12-22"
 1. Set a steamer basket over a few centimetres of boiling water, add the broccoli, cover and steam for 5–8 minutes until bright green and just tender. Take it off the heat.
 2. Whisk every sauce ingredient together in a small saucepan, then cook over medium-high heat, stirring often, until it thickens.
 3. Add the broccoli to the pan, turn it through the sauce, take it off the heat and serve right away.
-4. Use a tomato paste made from tomatoes alone, with no salt or citric acid.
+4. Use a tomato paste made from tomatoes alone, with no citric acid.
 5. Hot peppers vary a lot in heat, so add the chili to taste.
 6. Potato starch thickens the sauce just as well as arrowroot.

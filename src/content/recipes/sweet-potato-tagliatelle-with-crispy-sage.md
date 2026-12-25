@@ -72,16 +72,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 101.6
     fiber_g: 11.5
     sugar_g: 11.5
-    sodium_mg: 899
+    sodium_mg: 327
     availableCarb_g: 90.1
   glycemic:
     gi: 48
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
-    nr: 45.6
-    lim: 9.9
+    nrf: 39.4
+    nr: 45.5
+    lim: 6.1
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 5.9
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -179,7 +169,7 @@ nutrition:
     riboflavin: 23
     vitE: 22
     calcium: 20
-    iron: 19
+    iron: 18
     potassium: 17
     folate: 15
     vitK: 13
@@ -235,12 +225,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel the sweet potatoes, cut them into cubes of about 2 cm, then toss them on a tray lined with baking paper with 1 tablespoon of the 2 tablespoons of olive oil and a pinch of salt and pepper.
+1. Preheat the oven to 200 °C. Peel the sweet potatoes, cut them into cubes of about 2 cm, then toss them on a tray lined with baking paper with 1 tablespoon of the 2 tablespoons of olive oil and a pinch of pepper.
 2. Roast for 20–25 minutes until completely tender and slightly caramelised at the edges.
-3. Cook the tagliatelle al dente in plenty of boiling salted water according to the packet. Before draining, set aside a mugful (about 150–200 ml) of the starchy cooking water.
+3. Cook the tagliatelle al dente in plenty of boiling water according to the packet. Before draining, set aside a mugful (about 150–200 ml) of the starchy cooking water.
 4. Mash half of the roasted sweet potato with a fork or in a food processor with a little hot pasta water until creamy. Keep the other half whole for serving.
 5. In a wide frying pan, warm the 2¾ tablespoons of olive oil with the remaining 1 tablespoon of olive oil over medium heat. Add the fresh sage leaves and fry for 1–2 minutes until crisp and fragrant. Lift out half of the sage leaves for garnish.
-6. Add the crushed garlic to the oil left in the pan and fry for half a minute, then stir in the sweet potato purée, a pinch of ground nutmeg and the remaining salt and pepper. Add enough pasta water to make a silky, creamy sauce.
+6. Add the crushed garlic to the oil left in the pan and fry for half a minute, then stir in the sweet potato purée, a pinch of ground nutmeg and the pepper. Add enough pasta water to make a silky, creamy sauce.
 7. Toss the hot drained tagliatelle and the remaining sweet potato cubes in the sauce. Sprinkle with the freshly grated Parmesan and mix well so the sauce coats the pasta beautifully.
 8. Serve immediately while hot, sprinkled with the crisp fried sage leaves and extra Parmesan.
 9. The starchy pasta water is key to Italian sauces: it makes the emulsion of oil and sweet potato purée truly silky and clingy.

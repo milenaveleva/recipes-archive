@@ -106,16 +106,6 @@ ingredients:
     fdcId: 174091
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 739
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 87
     fiber_g: 9.5
     sugar_g: 27.6
-    sodium_mg: 2119
+    sodium_mg: 2043
     availableCarb_g: 77.5
   glycemic:
     gi: 51
@@ -150,13 +140,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
+    nrf: 36.3
     nr: 58.8
-    lim: 22.9
+    lim: 22.5
     penalties:
       satFat: 6.2
       freeSugar: 4.3
-      sodium: 12.5
+      sodium: 12
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -241,5 +231,5 @@ createdAt: "2026-12-22"
 
 1. Clean the prawns: remove the heads and shells, but you can leave the tails on for a nicer look. Cut along the back with a small knife and remove the dark vein. Rinse well and keep in the fridge.
 2. Heat the oven to 230 °C. Finely chop the shallots and thinly slice the garlic. Deseed the chilli and cut it into strips (use less if you do not like it too hot).
-3. Heat the olive oil in a frying pan and soften the shallots until translucent. Add the garlic, fry for a minute, then stir in the chilli and the chopped tomatoes. Drizzle in the honey, season with salt and pepper and simmer over low heat for 5 minutes.
-4. Meanwhile dice the feta and chop the parsley. Season the prawns with salt and pepper, then stir them into the tomato sauce with the parsley and feta. Pour into an ovenproof dish and bake for 20 minutes. Put the baguette in the oven for the last few minutes so it crisps up. Serve hot with the baguette.
+3. Heat the olive oil in a frying pan and soften the shallots until translucent. Add the garlic, fry for a minute, then stir in the chilli and the chopped tomatoes. Drizzle in the honey, season with pepper and simmer over low heat for 5 minutes.
+4. Meanwhile dice the feta and chop the parsley. Season the prawns with pepper, then stir them into the tomato sauce with the parsley and feta. Pour into an ovenproof dish and bake for 20 minutes. Put the baguette in the oven for the last few minutes so it crisps up. Serve hot with the baguette.

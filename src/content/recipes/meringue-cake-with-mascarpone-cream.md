@@ -86,16 +86,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 491
@@ -106,7 +96,7 @@ nutrition:
     carbs_g: 39.6
     fiber_g: 3.7
     sugar_g: 32.5
-    sodium_mg: 85
+    sodium_mg: 66
     availableCarb_g: 35.8
   glycemic:
     gi: 54
@@ -129,13 +119,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.2
+    nrf: -1
     nr: 26.9
-    lim: 28.1
+    lim: 27.9
     penalties:
       satFat: 15
       freeSugar: 12.3
-      sodium: 0.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -203,7 +193,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Toast the hazelnuts lightly in a dry frying pan, then rub off their brown skins (for example with a tea towel). Once cool, grind them finely.
-2. Whisk the egg whites with the pinch of salt to stiff peaks, gradually adding the honey. Gently fold the potato starch and the ground hazelnuts into the meringue with a spatula.
+2. Whisk the egg whites to stiff peaks, gradually adding the honey. Gently fold the potato starch and the ground hazelnuts into the meringue with a spatula.
 3. Line two large baking trays with baking parchment. Draw two circles of about 20 cm diameter on each (four in all). Divide the meringue into four and spread it over the circles. It does not matter if they are not perfect; that makes the result rustic and interesting. Important: do not let the meringue stand, bake it straight away!
 4. Bake/dry the layers in an oven preheated to 140°C (no fan) for about 50 minutes.
 5. Melt 130 g of the dark chocolate over a pan of simmering water and spread it over all four baked layers. Chill until the chocolate sets. Meanwhile make the cream.

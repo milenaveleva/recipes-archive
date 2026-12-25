@@ -113,16 +113,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 242
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 6.3
     fiber_g: 1.6
     sugar_g: 3.3
-    sodium_mg: 579
+    sodium_mg: 7
     availableCarb_g: 4.7
   glycemic:
     gi: 20
@@ -144,26 +134,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 6
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 2
-    band: poor
-    nrf: 11.8
-    nr: 29.4
-    lim: 17.6
+    score: 3
+    band: low
+    nrf: 22
+    nr: 29.3
+    lim: 7.3
     penalties:
       satFat: 7.1
       freeSugar: 0.1
-      sodium: 10.4
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -231,5 +221,5 @@ createdAt: "2026-12-22"
 1. Chop the red onion very finely. Peel the garlic, halve it, remove the green germ, then grate it finely or press it through a garlic press. Chop the chilli finely as well.
 2. Quarter the tomatoes and remove the firm core together with the seeds. Cut the tomato flesh into small cubes.
 3. In a bowl, mix the onion with the vinegar, lemon juice and garlic. Add the diced tomato, the finely chopped herbs (parsley, basil, thyme) and the olive oil.
-4. Add salt and the chopped chilli to taste, then mix everything well. Let the flavours meld for a little while before serving.
+4. Add the chopped chilli to taste, then mix everything well. Let the flavours meld for a little while before serving.
 5. For the best result, use ripe, fleshy tomatoes. For an even more intense flavour, let it rest in the fridge for 30 minutes before serving.

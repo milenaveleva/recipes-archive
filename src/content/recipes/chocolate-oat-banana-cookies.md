@@ -91,15 +91,6 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 83
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 13.2
     fiber_g: 1.6
     sugar_g: 5.9
-    sodium_mg: 43
+    sodium_mg: 30
     availableCarb_g: 11.5
   glycemic:
     gi: 54
@@ -133,13 +124,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11
+    nrf: 11.6
     nr: 30.8
-    lim: 19.8
+    lim: 19.2
     penalties:
       satFat: 7.7
       freeSugar: 9.8
-      sodium: 2.3
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -201,7 +192,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 175–180 °C and line a baking tray with baking paper.
-2. In a large bowl, mash the peeled banana with a fork. Chop the dark chocolate into small pieces and add it to the banana. Add the oats, egg, honey, cinnamon, baking soda, vanilla extract, cornstarch and a pinch of salt and mix everything well.
+2. In a large bowl, mash the peeled banana with a fork. Chop the dark chocolate into small pieces and add it to the banana. Add the oats, egg, honey, cinnamon, baking soda, vanilla extract and cornstarch and mix everything well.
 3. With a spoon, shape the mixture into discs about 5 cm across on the tray; it makes about 12 cookies. Bake in the preheated oven for 20–22 minutes.
 4. Take the tray out of the oven and let the cookies cool on it for at least 30 minutes before serving.
 5. The cookies are still soft when they come out of the oven; they firm up as they cool.

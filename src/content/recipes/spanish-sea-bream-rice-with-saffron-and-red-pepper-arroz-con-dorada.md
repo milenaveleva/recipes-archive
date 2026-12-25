@@ -126,15 +126,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: medium
     cooking: raw
-  - raw: ¾ tsp fine salt
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¾ tsp ground black pepper
     quantity: 0.75
     unit: tsp
@@ -154,7 +145,7 @@ nutrition:
     carbs_g: 73.2
     fiber_g: 5.4
     sugar_g: 6.8
-    sodium_mg: 1344
+    sodium_mg: 868
     availableCarb_g: 67.5
   glycemic:
     gi: 63
@@ -166,7 +157,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -178,13 +169,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
+    nrf: 36.9
     nr: 47.3
-    lim: 14.1
+    lim: 10.4
     penalties:
       satFat: 3.3
       freeSugar: 0.3
-      sodium: 10.6
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -264,7 +255,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation:** Rinse the sea bream fillet, then pat it thoroughly dry with paper towels. Cut into bite-sized pieces of about 3–4 cm, then season lightly with salt and pepper. Cut the red onion and kápia pepper into small cubes, crush the garlic and chop the parsley finely. Heat the vegetable broth to boiling in a small saucepan, add the saffron, and keep it warm over low heat so the golden colour and rich aroma infuse fully.
+1. **Preparation:** Rinse the sea bream fillet, then pat it thoroughly dry with paper towels. Cut into bite-sized pieces of about 3–4 cm, then season lightly with pepper. Cut the red onion and kápia pepper into small cubes, crush the garlic and chop the parsley finely. Heat the vegetable broth to boiling in a small saucepan, add the saffron, and keep it warm over low heat so the golden colour and rich aroma infuse fully.
 2. **Cooking and serving:** In a wide, flat frying pan or paella pan, heat the extra virgin olive oil over medium heat. Place the sea bream pieces in it skin side down, fry for one and a half minutes, then turn and cook for another minute so they just turn white. Lift onto a plate and set aside. Into the same pan, add the diced red onion and kápia pepper. Sweat over medium heat for 5 minutes until softened. Add the crushed garlic, the chopped tomatoes and the smoked paprika. Fry, stirring, for 2–3 minutes until you have a fragrant, thick sofrito base. Sprinkle the brown arborio rice into the pan and mix it thoroughly with the vegetable base for 1 minute, until the grains become slightly glassy. Pour in the vegetable broth with a squeeze of lemon juice and boil for 2 minutes until slightly reduced. Pour the hot saffron broth over the rice, stir it in evenly, then bring to the boil. Then reduce the heat to medium-low and cook uncovered for about 35-40 minutes (brown arborio needs longer and more liquid than white rice; add a little more hot broth if it dries out). Shake the pan carefully from time to time but do not stir, so the rice softens to a silky, perfect texture. For the last 3 minutes, place the pre-seared sea bream pieces on top of the rice so they warm through and steam to meltingly soft in the rising steam. Take off the heat, sprinkle with fresh parsley, squeeze over a little fresh lemon juice and let rest for 3 minutes before serving. Serve with fresh lemon wedges.
 3. Sea bream is a very delicate, tender fish, so it is important to place it on the rice only at the very end of cooking so that it does not fall apart and stays wonderfully juicy.
 4. If you like the crispy, caramelised rice crust that forms on the bottom of a paella (socarrat), raise the heat for the last minute until you hear a gentle crackling.

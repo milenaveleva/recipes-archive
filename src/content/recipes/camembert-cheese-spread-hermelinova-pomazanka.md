@@ -75,13 +75,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 233
@@ -92,7 +85,7 @@ nutrition:
     carbs_g: 3
     fiber_g: 0.3
     sugar_g: 2.3
-    sodium_mg: 403
+    sodium_mg: 365
     availableCarb_g: 2.7
   glycemic:
     gi: 12
@@ -104,7 +97,7 @@ nutrition:
     measuredGiPct: 26
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -116,13 +109,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.3
-    nr: 42.8
-    lim: 30.5
+    nrf: 13
+    nr: 42.7
+    lim: 29.8
     penalties:
       satFat: 23
       freeSugar: 0
-      sodium: 7.5
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "Camembert"
@@ -193,4 +186,4 @@ createdAt: "2026-12-22"
 1. Grate the Camembert on the coarse side of a grater into a bowl.
 2. Peel the hard-boiled egg, grate it on the coarse side of the grater as well and add it to the cheese.
 3. Peel and finely chop the onion and add it to the bowl too.
-4. Add the remaining ingredients (Greek yogurt, yogurt, mustard), season with salt and pepper and mix thoroughly. Chill in the fridge for 10 minutes before serving so the flavours come together.
+4. Add the remaining ingredients (Greek yogurt, yogurt, mustard), season with pepper and mix thoroughly. Chill in the fridge for 10 minutes before serving so the flavours come together.

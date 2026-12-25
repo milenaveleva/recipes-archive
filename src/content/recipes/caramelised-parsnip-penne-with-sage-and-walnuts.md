@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Pantry
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 76.2
     fiber_g: 12.8
     sugar_g: 8.2
-    sodium_mg: 740
+    sodium_mg: 167
     availableCarb_g: 62.6
   glycemic:
     gi: 50
@@ -143,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.1
+    nrf: 27.1
     nr: 32.4
-    lim: 9.4
+    lim: 5.3
     penalties:
       satFat: 4.1
       freeSugar: 0
-      sodium: 5.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -245,9 +235,9 @@ createdAt: "2026-12-22"
 
 1. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, then tip onto a plate and chop roughly.
 2. Peel the parsnips, quarter them lengthways and cut them into thin (3–4 mm) slices or half-moons. Crush the garlic and pick the sage leaves from their stems.
-3. In a wide, deep frying pan, heat the 2 tablespoons of olive oil and half of the remaining olive oil. Add the parsnip, season lightly with salt and pepper and cook over medium heat for 8–10 minutes, until the edges are beautifully caramelised and tender.
+3. In a wide, deep frying pan, heat the 2 tablespoons of olive oil and half of the remaining olive oil. Add the parsnip, season lightly with pepper and cook over medium heat for 8–10 minutes, until the edges are beautifully caramelised and tender.
 4. Add the sage leaves and crushed garlic and cook together for 1–2 minutes more, until the sage is crisp and wonderfully fragrant.
-5. Meanwhile, cook the penne in plenty of salted boiling water for 1 minute less than the packet says, until firmly al dente. Before draining, scoop out a mug (about 200 ml) of the starchy cooking water.
+5. Meanwhile, cook the penne in boiling water for 1 minute less than the packet says, until firmly al dente. Before draining, scoop out a mug (about 200 ml) of the starchy cooking water.
 6. Tip the drained hot pasta straight into the parsnip and sage pan. Add the rest of the olive oil and about 100–150 ml hot cooking water.
 7. Toss vigorously over medium heat for 1–2 minutes (mantecatura) until the starchy water and oil emulsify into a creamy, glossy sauce on the pasta.
 8. Turn off the heat and stir in half the grated Parmesan and the lemon zest. Serve on warm plates, topped with the toasted walnuts, the remaining Parmesan and freshly ground black pepper to taste.

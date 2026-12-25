@@ -101,16 +101,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 70.3
     fiber_g: 6.5
     sugar_g: 14.2
-    sodium_mg: 784
+    sodium_mg: 746
     availableCarb_g: 62.1
   glycemic:
     gi: 54
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10
+    nrf: 10.2
     nr: 22.3
-    lim: 12.3
+    lim: 12.1
     penalties:
       satFat: 6.3
       freeSugar: 0.6
-      sodium: 5.4
+      sodium: 5.2
     coverage: 0.93
     energySources:
       - name: "cornmeal or polenta"
@@ -238,12 +228,12 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Making and chilling the polenta:** Bring the vegetable broth to the boil in a saucepan with a pinch of salt. Pour in the cornmeal in a thin stream, stirring constantly, then cook over moderate heat, stirring continuously, for 10-12 minutes until thick.
+1. **Making and chilling the polenta:** Bring the vegetable broth to the boil in a saucepan. Pour in the cornmeal in a thin stream, stirring constantly, then cook over moderate heat, stirring continuously, for 10-12 minutes until thick.
 2. Pour the hot polenta into a small baking tray or dish lined with baking paper to a thickness of about 2 cm, smooth the top and leave to cool completely and set (about 30 minutes). Once firm, cut into bite-sized cubes.
 3. **Frying and baking:** Heat 2 tablespoons of olive oil in a large pan over medium-high heat. Add the polenta cubes and fry, turning, until all sides are golden brown and crisp, about 6-8 minutes, then lift onto a plate.
 4. Wash, core and cut the pears into wedges. In the same pan fry the pear slices in 1 tablespoon of olive oil for 2-3 minutes per side until nicely caramelised but not too soft.
 5. Lightly toast the walnuts in a dry pan over medium heat for 2 minutes, then chop coarsely.
-6. **Dressing and assembly:** Make the dressing: in a small bowl mix the remaining 1 tablespoon of extra virgin olive oil, the balsamic vinegar, the honey, a pinch of salt and the freshly ground black pepper.
+6. **Dressing and assembly:** Make the dressing: in a small bowl mix the remaining 1 tablespoon of extra virgin olive oil, the balsamic vinegar, the honey and a pinch of the freshly ground black pepper.
 7. In a large bowl toss the washed arugula with half of the dressing. Divide among salad plates, pile on the crisp warm polenta cubes and the caramelised pear. Crumble the creamy gorgonzola over the top, sprinkle with the fragrant toasted walnuts and drizzle with the remaining dressing. Serve immediately!
 8. The polenta can be cooked the night before and left to set in the fridge, so the salad can be assembled in 15 minutes for lunch or dinner.
 9. Instead of gorgonzola, milder camembert or goat cheese also goes very well with the sweet pear and crunchy walnuts.

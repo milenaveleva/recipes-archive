@@ -89,13 +89,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste (optional)
     item: black pepper, to taste
     note: optional
@@ -113,7 +106,7 @@ nutrition:
     carbs_g: 36.5
     fiber_g: 7.2
     sugar_g: 24.8
-    sodium_mg: 222
+    sodium_mg: 32
     availableCarb_g: 29.3
   glycemic:
     gi: 32
@@ -135,15 +128,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 138.6
+    nrf: 143.8
     nr: 157.3
-    lim: 18.8
+    lim: 13.5
     penalties:
       satFat: 0.7
       freeSugar: 11.9
-      sodium: 6.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "heirloom tomatoes"
@@ -224,4 +217,4 @@ updatedAt: "2026-12-22"
 
 1. Whisk the lemon juice, honey, sumac, if using, and garlic in a large bowl.
 2. Add the tomatoes, cucumber, onion and parsley and toss gently.
-3. Season with salt and pepper, if using, and serve straight away.
+3. Season with pepper, if using, and serve straight away.

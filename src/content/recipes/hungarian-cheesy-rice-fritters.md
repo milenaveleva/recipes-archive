@@ -102,16 +102,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 47.5
     fiber_g: 4.8
     sugar_g: 3.6
-    sodium_mg: 1094
+    sodium_mg: 522
     availableCarb_g: 42.7
   glycemic:
     gi: 64
@@ -153,7 +143,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 7
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -163,15 +153,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 2
-    band: poor
-    nrf: 18.3
+    score: 3
+    band: low
+    nrf: 23.3
     nr: 38.5
-    lim: 20.2
+    lim: 15.3
     penalties:
       satFat: 10.2
       freeSugar: 0.6
-      sodium: 9.4
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -253,13 +243,13 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in plenty of boiling salted water until tender; drain.
+1. Cook the brown rice in plenty of boiling water until tender; drain.
 2. Finely chop the onion and soften it in 1 tablespoon of the oil until translucent. Crush 2 of the garlic cloves and finely chop the parsley.
 3. In a large mixing bowl, combine the cold leftover cooked rice, the grated trappista cheese, the softened onion, the crushed garlic and half of the parsley.
-4. Add the eggs, sweet paprika, salt and pepper and half of the breadcrumbs, then knead the mixture thoroughly. If needed, add a little more breadcrumbs to get a mixture you can shape.
+4. Add the eggs, sweet paprika and pepper and half of the breadcrumbs, then knead the mixture thoroughly. If needed, add a little more breadcrumbs to get a mixture you can shape.
 5. Shape the mixture into slightly flattened patties or balls, then roll them in the remaining breadcrumbs for a crisp crust.
 6. Heat a finger-deep layer of sunflower oil in a frying pan over medium heat and fry the rice fritters for 3–4 minutes on each side until golden brown and crisp. Lift them onto kitchen paper to drain off the excess oil.
-7. Stir the third crushed garlic clove, the rest of the chopped parsley and a pinch of salt into the sour cream.
+7. Stir the third crushed garlic clove, the rest of the chopped parsley into the sour cream.
 8. Serve the hot, crisp, cheesy rice fritters straight away with the cold garlic and parsley sour cream and a fresh seasonal salad.
 9. If you use cold cooked rice straight from the fridge, the fritters are much easier to shape and hold together well during frying.
 10. You can also bake the fritters in the oven or an air fryer at 190 °C for 18–20 minutes, sprayed with a little oil.

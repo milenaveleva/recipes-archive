@@ -63,16 +63,6 @@ ingredients:
     fdcId: 174288
     matchConfidence: medium
     cooking: fried
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¼ tsp freshly ground black pepper (optional)
     quantity: 0.25
     unit: tsp
@@ -93,7 +83,7 @@ nutrition:
     carbs_g: 45.7
     fiber_g: 6.8
     sugar_g: 5.3
-    sodium_mg: 220
+    sodium_mg: 29
     availableCarb_g: 38.9
   glycemic:
     gi: 63
@@ -105,25 +95,25 @@ nutrition:
     measuredGiPct: 59
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.3
+    score: 7
+    band: high
+    nrf: 48.5
     nr: 50
-    lim: 4.7
+    lim: 1.6
     penalties:
       satFat: 1.1
       freeSugar: 0
-      sodium: 3.7
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -194,7 +184,7 @@ updatedAt: "2026-12-22"
 
 1. Heat a medium non-stick frying pan over medium-high heat and spread 1 tsp of the oil over the base.
 2. Fry the onion for 3–5 minutes until lightly golden. Add the potato slices and 240 ml of the water, bring to a simmer, cover and cook for 20–25 minutes, stirring now and then, until the potatoes are tender.
-3. Whisk the rest of the water into the chickpea flour until smooth, then season with salt and pepper and fold in the potato and onion.
+3. Whisk the rest of the water into the chickpea flour until smooth, then season with pepper and fold in the potato and onion.
 4. Wipe the pan clean, add the remaining oil and heat it over medium-high heat. Pour in the batter and cook for about 5 minutes, until the base and edges are browned.
 5. Turn the tortilla out onto a plate, slide it back into the pan uncooked side down and cook for 5 minutes more.
 6. Check the centre is set, then slide the tortilla onto a board, cut into wedges and serve warm.

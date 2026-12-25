@@ -1,6 +1,6 @@
 ---
 title: Caraway and Salt Puff Pastry Twists
-description: "Crisp whole-wheat puff pastry twists sandwiched with coarse salt and whole caraway seeds: a quick savoury snack."
+description: "Crisp whole-wheat puff pastry twists sandwiched with whole caraway seeds: a quick savoury snack."
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12444_1777214330783_puff-pastry-twists-with-caraway-and-salt_9bd0a8b6.jpg
 source:
   name: kifli.hu
@@ -39,16 +39,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp coarse salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: coarse salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tsp caraway seeds
     group: Pantry staples
     quantity: 2
@@ -69,7 +59,7 @@ nutrition:
     carbs_g: 14.6
     fiber_g: 1
     sugar_g: 0.1
-    sodium_mg: 290
+    sodium_mg: 4
     availableCarb_g: 13.7
   glycemic:
     gi: 60
@@ -81,24 +71,24 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5
-    nr: 24.6
-    lim: 19.6
+    nrf: 12.1
+    nr: 24.5
+    lim: 12.4
     penalties:
       satFat: 12.3
       freeSugar: 0
-      sodium: 7.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -139,7 +129,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -156,5 +145,5 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C.
 2. Divide the puff pastry in two and roll each half out on a floured surface to about 2 mm thick. Brush both sheets well with the beaten egg yolks.
-3. Sprinkle one sheet evenly with the coarse salt and the caraway seeds. Cover with the other sheet, brushed side down, and press them together gently.
+3. Sprinkle one sheet evenly with the caraway seeds. Cover with the other sheet, brushed side down, and press them together gently.
 4. Cut the pastry into strips about 1 cm wide and twist them into spirals. Lay the twists on a baking tray lined with baking paper and bake in the preheated oven for 15–20 minutes, until golden brown and crisp.

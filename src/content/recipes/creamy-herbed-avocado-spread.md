@@ -83,16 +83,6 @@ ingredients:
     fdcId: 171304
     matchConfidence: medium
     cooking: raw
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp ground black pepper
     group: Pantry staples
     quantity: 0.5
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 3.8
     fiber_g: 0.4
     sugar_g: 1.3
-    sodium_mg: 139
+    sodium_mg: 12
     availableCarb_g: 3.4
   glycemic:
     gi: 25
@@ -125,25 +115,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 0.28
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 2
     band: poor
-    nrf: 11.3
+    nrf: 14.6
     nr: 24.1
-    lim: 12.8
+    lim: 9.5
     penalties:
       satFat: 8.9
       freeSugar: 0.3
-      sodium: 3.6
+      sodium: 0.3
     coverage: 0.28
     energySources:
       - name: "ripe avocado flesh"
@@ -205,5 +195,5 @@ createdAt: "2026-12-22"
 
 1. Halve the avocados, remove the stones and scoop the flesh into a tall container. Add the Greek yogurt and blend with a stick blender until completely smooth and creamy.
 2. Peel the red onion, dice it very finely and add it to the avocado mixture. Peel the garlic and press it into the bowl. Add the lemon juice and the finely chopped fresh herbs (basil and parsley).
-3. Mix everything well and season with salt and freshly ground black pepper to taste. Serve with fresh toast or vegetable sticks.
+3. Mix everything well and season with freshly ground black pepper to taste. Serve with fresh toast or vegetable sticks.
 4. If you like it spicy, add a little chopped chilli or cayenne pepper.

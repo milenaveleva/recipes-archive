@@ -117,15 +117,6 @@ ingredients:
     fdcId: 171331
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp paprika
     quantity: 0.5
     unit: tsp
@@ -154,7 +145,7 @@ nutrition:
     carbs_g: 72
     fiber_g: 17.9
     sugar_g: 49
-    sodium_mg: 734
+    sodium_mg: 161
     availableCarb_g: 54
   glycemic:
     gi: 44
@@ -171,20 +162,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 140.7
+    nrf: 147.3
     nr: 150.9
-    lim: 10.2
+    lim: 3.5
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 8.5
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "dry-packed sun-dried tomatoes"

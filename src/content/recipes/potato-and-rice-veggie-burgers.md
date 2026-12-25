@@ -225,7 +225,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in plenty of boiling salted water until tender; drain.
+1. Cook the brown rice in plenty of boiling water until tender; drain.
 2. Steam the peeled potatoes until very soft, mash them and let them cool (the fridge speeds this up). Let the rice cool too.
 3. Squeeze the grated carrot and zucchini to remove excess liquid.
 4. Put the cooled potato and rice in a bowl with the breadcrumbs, carrot, zucchini, parmesan, parsley, coriander, ginger, egg and soy sauce and mix well.

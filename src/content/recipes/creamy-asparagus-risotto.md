@@ -115,16 +115,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 778
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 64.3
     fiber_g: 3.6
     sugar_g: 2.2
-    sodium_mg: 396
+    sodium_mg: 358
     availableCarb_g: 60.7
   glycemic:
     gi: 69
@@ -159,13 +149,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.6
+    nrf: 13.8
     nr: 22.1
-    lim: 8.5
+    lim: 8.3
     penalties:
       satFat: 6.3
       freeSugar: 0
-      sodium: 2.2
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -238,8 +228,8 @@ createdAt: "2026-12-22"
 2. Cut the 4 cm tips off the cleaned asparagus and set them aside. Trim 2 cm from the bottom and discard it. Slice the rest of the asparagus into 0.5 cm rounds.
 3. Heat 3 tablespoons of olive oil in a pan over medium heat. Add the shallot and sweat until translucent, stirring now and then. Make sure it does not brown.
 4. Add the rice and toast it for 2 minutes, stirring often. Then pour in the vegetable broth and lemon juice and let it evaporate completely, stirring constantly.
-5. Lower the heat, add the sliced asparagus, season lightly with salt and pour in about 100 ml hot water (or just enough to cover the rice). Let the water almost completely evaporate, stirring often.
+5. Lower the heat, add the sliced asparagus and pour in about 100 ml hot water (or just enough to cover the rice). Let the water almost completely evaporate, stirring often.
 6. When the water has nearly gone, add another ladleful, again just enough to cover the rice. Continue like this until the rice is al dente (soft outside, with a slight bite in the middle). Brown risotto rice takes about 35–40 minutes. Stir very often!
-7. When half of the last addition of water has evaporated and the rice has the right texture, take it off the heat. Stir in the Parmesan, then the cold olive oil a little at a time, and finally 3 tablespoons of the remaining olive oil. If it is too thick, loosen it with a little hot water until creamy. Season with salt and pepper and let it rest for 1 minute.
-8. Halve the asparagus tips lengthwise. Heat the last 2 tablespoons of olive oil in a frying pan over high heat, add the asparagus tips and sear for 1.5 minutes, stirring constantly. Season with a pinch of salt and pepper, then place them on top of each portion of risotto.
+7. When half of the last addition of water has evaporated and the rice has the right texture, take it off the heat. Stir in the Parmesan, then the cold olive oil a little at a time, and finally 3 tablespoons of the remaining olive oil. If it is too thick, loosen it with a little hot water until creamy. Season with pepper and let it rest for 1 minute.
+8. Halve the asparagus tips lengthwise. Heat the last 2 tablespoons of olive oil in a frying pan over high heat, add the asparagus tips and sear for 1.5 minutes, stirring constantly. Season with a pinch of pepper, then place them on top of each portion of risotto.
 9. The secret of a real Italian risotto is constant stirring and adding the liquid gradually, so the rice releases its starch and forms a creamy emulsion with the oil and cheese. Use vegetable broth in place of water for a deeper flavour.

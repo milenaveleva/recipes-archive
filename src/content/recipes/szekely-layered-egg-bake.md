@@ -111,16 +111,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: For frying and seasoning
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 48.2
     fiber_g: 5.9
     sugar_g: 8.3
-    sodium_mg: 1260
+    sodium_mg: 688
     availableCarb_g: 42.4
   glycemic:
     gi: 52
@@ -162,7 +152,7 @@ nutrition:
     measuredGiPct: 16
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -172,15 +162,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.9
+    nrf: 26.6
     nr: 41.5
-    lim: 18.7
+    lim: 14.9
     penalties:
       satFat: 9.8
       freeSugar: 0.6
-      sodium: 8.3
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
@@ -201,7 +191,7 @@ nutrition:
     calcium: 35
     choline: 34
     zinc: 28
-    manganese: 27
+    manganese: 26
     vitA: 24
     pantothenicAcid: 24
     iron: 24
@@ -263,7 +253,7 @@ createdAt: "2026-12-22"
 1. Put 4 of the 6 eggs into cold water, bring to the boil and cook for 9 minutes until hard. Rinse in cold water, peel and slice into rounds with an egg slicer.
 2. Peel the onions, slice them into thin rings and toss them gently in the flour. Heat the sunflower oil in a frying pan and fry the floured onion rings until golden and crisp, then set the pan aside with the onion oil.
 3. Preheat the oven to 180 °C (top and bottom heat). Grease a medium ovenproof ceramic or glass dish well with the olive oil. Cut the rolls into slices about 1 cm thick and pour the oat milk into a shallow dish.
-4. In a bowl, whisk the remaining 2 raw eggs with the sour cream, salt, freshly ground black pepper and sweet paprika until smooth and silky.
+4. In a bowl, whisk the remaining 2 raw eggs with the sour cream, freshly ground black pepper and sweet paprika until smooth and silky.
 5. Dip half the roll slices briefly into the oat milk (just to moisten, not to fall apart), then into the spiced sour cream mixture, and lay them snugly in the bottom of the greased dish.
 6. Arrange half the sliced boiled eggs and half the golden fried onions evenly on the bread base, then sprinkle with a little grated cheese.
 7. Repeat the layers with the remaining dipped rolls, eggs and onions. Pour the remaining thick sour cream mixture evenly over the top and drizzle with the reserved onion oil.

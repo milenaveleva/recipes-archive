@@ -89,16 +89,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 578
@@ -109,7 +99,7 @@ nutrition:
     carbs_g: 21.5
     fiber_g: 4.5
     sugar_g: 12.3
-    sodium_mg: 165
+    sodium_mg: 12
     availableCarb_g: 15.4
   glycemic:
     gi: 17
@@ -133,13 +123,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.1
+    nrf: 70.2
     nr: 76.9
-    lim: 7.8
+    lim: 6.7
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 1.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -213,6 +203,6 @@ createdAt: "2026-12-22"
 
 1. Cut the bell pepper, onion and tomato into small, even dice, and crush or finely chop the garlic. Put all the vegetables in a large salad bowl.
 2. In a small bowl, whisk the olive oil and red wine vinegar until combined. Pour the dressing over the vegetables and toss well.
-3. Add the fresh oregano, then season with salt and freshly ground black pepper to taste.
+3. Add the fresh oregano, then season with freshly ground black pepper to taste.
 4. Toss the salad well once more so the flavours come together, then serve straight away or let it rest briefly.
 5. The salad is even better if you leave it in the fridge for 15-30 minutes before serving, so the vegetables take on the flavour of the dressing.

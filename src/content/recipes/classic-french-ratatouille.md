@@ -96,15 +96,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.6
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -124,7 +115,7 @@ nutrition:
     carbs_g: 19.9
     fiber_g: 6.1
     sugar_g: 12
-    sodium_mg: 53
+    sodium_mg: 15
     availableCarb_g: 13.4
   glycemic:
     gi: 17
@@ -148,13 +139,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.1
+    nrf: 82.6
     nr: 88.6
-    lim: 6.5
+    lim: 6
     penalties:
       satFat: 5.7
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -236,4 +227,4 @@ createdAt: "2026-12-22"
 4. Add the peppers, cover and cook over a low heat for 5 minutes. Then add the tomatoes, stir, and cook covered for another 5 minutes. Finally add the garlic and thyme and cook, covered, for 5 more minutes.
 5. Remove the lid, turn up the heat and cook off the excess liquid, then take the pan off the heat.
 6. Heat 4 tablespoons of oil in a frying pan and fry the courgette for 5 minutes until golden. Tip it into a sieve to let the excess oil drain.
-7. Add another 4 tablespoons of oil to the frying pan and fry the aubergine for 5 minutes until golden. Drain this too, then stir the courgette and aubergine into the other vegetables in the pan. Season with salt and pepper and serve warm.
+7. Add another 4 tablespoons of oil to the frying pan and fry the aubergine for 5 minutes until golden. Drain this too, then stir the courgette and aubergine into the other vegetables in the pan. Season with pepper and serve warm.

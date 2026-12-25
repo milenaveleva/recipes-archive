@@ -103,16 +103,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 596
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 91
     fiber_g: 13.5
     sugar_g: 13.7
-    sodium_mg: 1442
+    sodium_mg: 278
     availableCarb_g: 75.3
   glycemic:
     gi: 48
@@ -134,26 +124,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 8
-    band: high
-    nrf: 82.2
+    score: 9
+    band: excellent
+    nrf: 90.6
     nr: 101.9
-    lim: 19.7
+    lim: 11.2
     penalties:
       satFat: 9
       freeSugar: 0.2
-      sodium: 10.5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -166,7 +156,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 314
-    manganese: 162
+    manganese: 161
     selenium: 133
     vitB6: 68
     copper: 68
@@ -241,9 +231,9 @@ createdAt: "2026-11-22"
 3. Immediately put the roasted peppers in a bowl and cover tightly with cling film so the steam cannot escape; this makes the skins easier to remove.
 4. After 5-10 minutes, take the peppers out and remove the seeds and skins.
 5. Squeeze the cloves out of the roasted garlic and blend them smooth together with the peeled peppers.
-6. **Sauce and pasta:** Cook the spaghetti in plenty of salted water according to the packet instructions. Make sure it stays "al dente" (firm to the bite), because it will cook further in the sauce.
+6. **Sauce and pasta:** Cook the spaghetti in water according to the packet instructions. Make sure it stays "al dente" (firm to the bite), because it will cook further in the sauce.
 7. Pour the blended pepper sauce into a wider pot or frying pan and start heating it.
-8. Add the salt and the leaves of the fresh thyme and oregano to taste.
+8. Add the leaves of the fresh thyme and oregano to taste.
 9. Stir in the mascarpone until it has melted completely into the sauce. Finally, season with freshly ground black pepper.
 10. Drain the cooked pasta, add it to the sauce and heat them together for half a minute.
 11. **Crunchy topping and serving:** In a food processor, grind the Parmesan with the breadcrumbs and a little thyme. If the crumbs are not crunchy enough, toast them briefly in a dry frying pan, then let them cool.

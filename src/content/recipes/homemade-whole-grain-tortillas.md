@@ -64,16 +64,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 100 ml water
     group: Pantry staples
     quantity: 100
@@ -95,7 +85,7 @@ nutrition:
     carbs_g: 35.5
     fiber_g: 4.4
     sugar_g: 0.4
-    sodium_mg: 84
+    sodium_mg: 46
     availableCarb_g: 31.2
   glycemic:
     gi: 59
@@ -106,8 +96,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -118,13 +108,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.9
+    nrf: 25.4
     nr: 29.3
-    lim: 4.4
+    lim: 3.9
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 1.3
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole spelt flour"
@@ -165,7 +155,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -180,7 +169,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Weigh 150 g of the spelt flour, the cornmeal and the baking powder into a large bowl and mix well. Add the solid olive oil, the sunflower oil, 100 ml of water and a pinch of salt. Knead by hand into an elastic but firm dough. Dust the work surface with the remaining 15 g of spelt flour, turn the dough out onto it and knead thoroughly once more. Return it to the bowl and leave to rest for 15 minutes.
+1. Weigh 150 g of the spelt flour, the cornmeal and the baking powder into a large bowl and mix well. Add the solid olive oil, the sunflower oil and 100 ml of water. Knead by hand into an elastic but firm dough. Dust the work surface with the remaining 15 g of spelt flour, turn the dough out onto it and knead thoroughly once more. Return it to the bowl and leave to rest for 15 minutes.
 2. Divide the dough into 4 equal parts. Shape each into a ball, then roll it out with a rolling pin into a round flatbread about 4 mm thick. Heat a non-stick frying pan dry over medium heat. Cook each tortilla for 1-2 minutes per side; it is ready when the dough starts to puff up and small brown spots appear. Take the flatbreads out and cover them straight away with a clean tea towel.
 3. Leave the tortillas under the tea towel for at least 10 minutes so the steam softens them. Then fill them with your favourite toppings.
 4. The tortillas stay softest when wrapped in a tea towel straight after cooking, so they keep softening in their own steam.

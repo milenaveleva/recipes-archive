@@ -125,16 +125,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1/2 tsp fine salt
-    group: Creamy tartar sauce
-    quantity: 0.5
-    unit: tsp
-    item: fine salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1/2 tsp ground black pepper
     group: Creamy tartar sauce
     quantity: 0.5
@@ -165,7 +155,7 @@ nutrition:
     carbs_g: 42.9
     fiber_g: 9.4
     sugar_g: 16.1
-    sodium_mg: 643
+    sodium_mg: 357
     availableCarb_g: 32
   glycemic:
     gi: 49
@@ -182,20 +172,20 @@ nutrition:
     version: "2023"
     coverage: 0.94
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 9
     band: excellent
-    nrf: 103.4
+    nrf: 108.6
     nr: 118.1
-    lim: 14.7
+    lim: 9.5
     penalties:
       satFat: 2.6
       freeSugar: 0.4
-      sodium: 11.7
+      sodium: 6.5
     coverage: 0.94
     energySources:
       - name: "carrots"
@@ -277,7 +267,7 @@ createdAt: "2026-12-22"
 
 1. Cut the cooled boiled carrots, parsley root, celeriac and boiled potatoes left over from a pot of soup into small, even cubes (about half a centimetre). If you have no cooked potatoes or peas, simmer them for a few minutes first.
 2. Dice the gherkins and the peeled apple to the same size as the cooked vegetables. Put all the diced vegetables, the apple and the drained peas into a large mixing bowl.
-3. In a small bowl, stir the Greek yogurt with the sour cream, mustard, honey and a few drops of fresh lemon juice until smooth. Season with salt and freshly ground black pepper to taste.
+3. In a small bowl, stir the Greek yogurt with the sour cream, mustard, honey and a few drops of fresh lemon juice until smooth. Season with freshly ground black pepper to taste.
 4. Pour the silky tartar sauce over the diced vegetables and fold gently with a spatula so the vegetables do not break up but every piece is coated in the creamy sauce.
 5. Sprinkle with finely chopped fresh parsley. Chill for at least 30 minutes before eating so the flavours meld. Serve as a light dish on its own with whole-grain toast, or as a side.
 6. Stored in an airtight container in the fridge it keeps well for 2–3 days, and tastes even better the next day.

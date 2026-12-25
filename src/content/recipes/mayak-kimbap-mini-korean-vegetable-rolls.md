@@ -79,16 +79,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Mini kimbap rolls
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 30 g low-sodium soy sauce
     group: Spicy dipping sauce and serving
     quantity: 30
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 35.2
     fiber_g: 2.8
     sugar_g: 2.5
-    sodium_mg: 444
+    sodium_mg: 406
     availableCarb_g: 32.4
   glycemic:
     gi: 66
@@ -170,8 +160,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -182,13 +172,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
+    nrf: 35.6
     nr: 46.9
-    lim: 12
+    lim: 11.2
     penalties:
       satFat: 2.2
       freeSugar: 0.6
-      sodium: 9.3
+      sodium: 8.5
     coverage: 0.46
     energySources:
       - name: "short-grain brown rice"
@@ -250,9 +240,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the rice according to the packet instructions. While it is still warm, stir in 1 teaspoon of the sesame oil and a pinch of salt, then leave to cool to room temperature.
-2. Meanwhile, bring a pan of water to the boil and get a bowl of iced water ready. Blanch the spinach leaves in the boiling water for 30–60 seconds, then drain and plunge straight into the iced water. Squeeze out the water thoroughly, put in a small bowl, salt lightly and set aside.
-3. Cut the cucumber and the peeled carrot into thin matchsticks (julienne). Heat the olive oil in a frying pan, add the carrot, salt lightly and stir-fry for about 2 minutes, just until slightly softened but still crunchy.
+1. Cook the rice according to the packet instructions. While it is still warm, stir in 1 teaspoon of the sesame oil, then leave to cool to room temperature.
+2. Meanwhile, bring a pan of water to the boil and get a bowl of iced water ready. Blanch the spinach leaves in the boiling water for 30–60 seconds, then drain and plunge straight into the iced water. Squeeze out the water thoroughly, put in a small bowl and set aside.
+3. Cut the cucumber and the peeled carrot into thin matchsticks (julienne). Heat the olive oil in a frying pan, add the carrot and stir-fry for about 2 minutes, just until slightly softened but still crunchy.
 4. Cut each of the 2 nori sheets into 4 equal rectangles (8 pieces in all). Lay one piece shiny side down on a board, short edge towards you. Spread about 2 tablespoons of seasoned rice over the lower part, leaving a 1 cm strip free at the top.
 5. Lay cucumber and carrot sticks and a few blanched spinach leaves on the rice. Roll up tightly with your fingers, working from the bottom up. Make the remaining 7 mini rolls the same way.
 6. For the dip, mix the soy sauce with 30 g water, the Dijon mustard, the pinch of chilli flakes, the honey and 1 teaspoon of the sesame seeds. Brush the tops of the finished mini rolls thinly with sesame oil, sprinkle with sesame seeds and serve with the mustard dip.

@@ -242,4 +242,4 @@ updatedAt: "2026-12-22"
 3. Strain and sip the broth warm, or leave the vegetables in and eat it as a chunky soup.
 4. Blend the vegetables into the broth for a smooth purée; vent the blender lid so the steam can escape.
 5. The broth freezes well, including in ice-cube trays for small portions.
-6. A pinch of salt and a spoonful of coconut milk in each bowl makes it richer.
+6. A spoonful of coconut milk in each bowl makes it richer.

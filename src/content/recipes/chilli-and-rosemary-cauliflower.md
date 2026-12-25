@@ -93,16 +93,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 121
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 12.3
     fiber_g: 4.8
     sugar_g: 5.5
-    sodium_mg: 59
+    sodium_mg: 20
     availableCarb_g: 4.6
   glycemic:
     gi: 25
@@ -130,20 +120,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 9
     band: excellent
-    nrf: 128.4
+    nrf: 129.7
     nr: 142.1
-    lim: 13.8
+    lim: 12.4
     penalties:
       satFat: 11.2
       freeSugar: 0.4
-      sodium: 2.1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "cauliflower"
@@ -224,5 +214,4 @@ createdAt: "2026-12-22"
 4. Stir in the crushed garlic for the last minute.
 5. Add the tomato paste, chilli and rosemary and fry for another 2 minutes over medium heat.
 6. Pour in the coconut milk and let it simmer together for another 5 minutes.
-7. Season with salt to taste.
-8. Serve on its own, or as a side with brown rice or whole-wheat pasta. Garnish with a few leaves of fresh parsley.
+7. Serve on its own, or as a side with brown rice or whole-wheat pasta. Garnish with a few leaves of fresh parsley.

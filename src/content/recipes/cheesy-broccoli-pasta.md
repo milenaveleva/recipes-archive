@@ -110,15 +110,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -138,7 +129,7 @@ nutrition:
     carbs_g: 73.1
     fiber_g: 10.2
     sugar_g: 7.5
-    sodium_mg: 1227
+    sodium_mg: 646
     availableCarb_g: 62.6
   glycemic:
     gi: 47
@@ -149,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 4
-    band: low
-    nrf: 31.6
+    score: 5
+    band: moderate
+    nrf: 35.6
     nr: 47.5
-    lim: 15.9
+    lim: 11.9
     penalties:
       satFat: 7.3
       freeSugar: 0.1
-      sodium: 8.4
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -184,7 +175,7 @@ nutrition:
     manganese: 125
     vitK: 66
     vitC: 63
-    copper: 61
+    copper: 60
     phosphorus: 42
     zinc: 41
     vitE: 39
@@ -256,4 +247,4 @@ createdAt: "2026-11-22"
 1. Grate the cheddar on the large holes of a grater. Cut the red onion into small cubes, and trim the broccoli and break it into small florets.
 2. Crush the garlic and sweat it together with the chopped onion in the olive oil in a larger pot until translucent. Pour in the broth, the plant-based cooking cream, the oat milk and the lemon juice.
 3. Add the broccoli florets and the dry pasta to the pot. Stir and cook for about 10–15 minutes, stirring from time to time, until the pasta is tender and the sauce has thickened.
-4. When the pasta is ready, add the salt, pepper, grated cheddar and nutmeg. Stir until the cheese has melted completely and the pasta turns creamy. Serve warm.
+4. When the pasta is ready, add the pepper, grated cheddar and nutmeg. Stir until the cheese has melted completely and the pasta turns creamy. Serve warm.

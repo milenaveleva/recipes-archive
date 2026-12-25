@@ -91,16 +91,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.3
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and frying
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¾ tsp ground black pepper
     group: Seasoning and frying
     quantity: 0.75
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 43.4
     fiber_g: 8.8
     sugar_g: 12
-    sodium_mg: 1195
+    sodium_mg: 623
     availableCarb_g: 34.7
   glycemic:
     gi: 60
@@ -161,7 +151,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -171,15 +161,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 4
-    band: low
-    nrf: 27
+    score: 5
+    band: moderate
+    nrf: 32.1
     nr: 48.7
-    lim: 21.7
+    lim: 16.6
     penalties:
       satFat: 10.4
       freeSugar: 0.6
-      sodium: 10.7
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -210,7 +200,7 @@ nutrition:
     vitB6: 19
     niacin: 18
     choline: 17
-    potassium: 17
+    potassium: 16
     vitA: 14
   processing:
     minimallyProcessedPct: 44.3
@@ -264,10 +254,10 @@ createdAt: "2026-12-22"
 
 1. Peel the beetroot and grate it on the fine or medium side of a grater, then gently squeeze out the excess juice in a clean tea towel or sieve.
 2. Finely dice the onion, coarsely grate the cheese and finely chop the fresh parsley.
-3. In a large bowl, mix the grated beetroot with the chopped onion, grated cheese and parsley. Add the eggs, flour and breadcrumbs, then season with the salt, pepper and ground caraway. Knead together well until you have a juicy mixture that holds its shape.
+3. In a large bowl, mix the grated beetroot with the chopped onion, grated cheese and parsley. Add the eggs, flour and breadcrumbs, then season with the pepper and ground caraway. Knead together well until you have a juicy mixture that holds its shape.
 4. Shape the mixture into palm-sized patties. If needed, coat them lightly in a little more breadcrumbs for extra crunch.
 5. Heat the sunflower oil in a frying pan over medium heat. Add the beetroot patties and fry for 4–5 minutes per side until beautifully golden brown and crisp. Lift onto kitchen paper to drain off the excess oil. (Alternatively, bake them on a lined tray in a 200 °C oven for 25 minutes, turning halfway.)
-6. For the dip, crush or finely grate the garlic cloves, then stir them into the cool plant-based sour cream. Season with a pinch of salt and pepper to taste.
+6. For the dip, crush or finely grate the garlic cloves, then stir them into the cool plant-based sour cream. Season with a pinch of pepper to taste.
 7. Serve the hot, crisp beetroot patties straight away with the cold garlic dip, garnished with fresh parsley. A fresh mixed salad or mashed potatoes go well alongside.
 8. To get ahead, mix the beetroot mixture the evening before and keep it in the fridge; the flavours meld even more.
 9. The patties can also be baked in the oven or an air fryer at 190–200 °C for 20–25 minutes, so they need less fat.

@@ -66,13 +66,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 380
@@ -83,7 +76,7 @@ nutrition:
     carbs_g: 63
     fiber_g: 5.7
     sugar_g: 21.8
-    sodium_mg: 244
+    sodium_mg: 92
     availableCarb_g: 57.3
   glycemic:
     gi: 68
@@ -106,13 +99,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.1
+    nrf: 13.8
     nr: 23.5
-    lim: 11.4
+    lim: 9.7
     penalties:
       satFat: 2.1
       freeSugar: 6.5
-      sodium: 2.8
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat semolina"
@@ -182,7 +175,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pour the oat milk into a saucepan, add a pinch of salt and the semolina, and bring to the boil over low heat, stirring constantly.
+1. Pour the oat milk into a saucepan, add the semolina, and bring to the boil over low heat, stirring constantly.
 2. Once it boils, cook for 2 more minutes, still stirring, then pour the semolina pudding onto a plate.
 3. Drizzle the olive oil over the top, then drizzle with honey and sprinkle with ground cinnamon.
 4. Stir the pudding the whole time so it doesn't go lumpy. You can also sprinkle it with cocoa powder or serve it with stewed fruit.

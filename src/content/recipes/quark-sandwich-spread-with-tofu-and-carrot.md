@@ -76,16 +76,6 @@ ingredients:
     fdcId: 172688
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 269
@@ -96,7 +86,7 @@ nutrition:
     carbs_g: 24.4
     fiber_g: 5.3
     sugar_g: 7.8
-    sodium_mg: 301
+    sodium_mg: 225
     availableCarb_g: 19.1
   glycemic:
     gi: 48
@@ -113,20 +103,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 60.1
+    nrf: 61.3
     nr: 75
-    lim: 14.9
+    lim: 13.7
     penalties:
       satFat: 9.2
       freeSugar: 0.8
-      sodium: 4.9
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "quark"
@@ -201,6 +191,6 @@ createdAt: "2026-12-22"
 
 1. Prepare the ingredients: coarsely grate the marinated tofu and finely grate the carrot.
 2. Heat the rapeseed oil in a frying pan, add the grated tofu, the carrot and the curry powder. Fry for about 3 minutes until fragrant.
-3. Leave the mixture to cool slightly, then mix it with the quark. Season to taste with salt and pepper.
+3. Leave the mixture to cool slightly, then mix it with the quark. Season to taste with pepper.
 4. Serve with fresh whole-grain bread.
 5. The spread keeps for 2–3 days in the fridge. Sprinkle with fresh chives or parsley before serving for a fresher flavour.

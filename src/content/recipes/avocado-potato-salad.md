@@ -84,16 +84,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 349
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 52.4
     fiber_g: 9.5
     sugar_g: 4
-    sodium_mg: 64
+    sodium_mg: 26
     availableCarb_g: 42.8
   glycemic:
     gi: 72
@@ -128,13 +118,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.4
+    nrf: 50.8
     nr: 54.9
-    lim: 4.5
+    lim: 4
     penalties:
       satFat: 3.5
       freeSugar: 0.2
-      sodium: 0.8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "all-purpose potatoes"
@@ -207,9 +197,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins in salted water (about 22–25 minutes), then drain and leave to cool completely. They can be cooked up to 12 hours ahead.
+1. Boil the potatoes in their skins in water (about 22–25 minutes), then drain and leave to cool completely. They can be cooked up to 12 hours ahead.
 2. Peel the cooled potatoes, halve them and slice them about 1 cm thick.
 3. Peel and stone the avocados. Finely chop the red onion and parsley.
-4. In a large bowl, purée the avocado with the lemon juice, plant-based sour cream, salt and pepper using a stick blender until smooth.
+4. In a large bowl, purée the avocado with the lemon juice, plant-based sour cream and pepper using a stick blender until smooth.
 5. Add the potato slices, red onion, parsley and black sesame to the purée. Fold together gently but thoroughly.
 6. Serve the salad straight away.

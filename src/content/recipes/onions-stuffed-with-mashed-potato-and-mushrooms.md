@@ -79,15 +79,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp poultry seasoning
     quantity: 1
     unit: tsp
@@ -115,7 +106,7 @@ nutrition:
     carbs_g: 76.8
     fiber_g: 11.2
     sugar_g: 11.6
-    sodium_mg: 604
+    sodium_mg: 32
     availableCarb_g: 65.6
   glycemic:
     gi: 60
@@ -127,25 +118,25 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 7
     band: high
-    nrf: 50.4
+    nrf: 56.7
     nr: 58
-    lim: 7.6
+    lim: 1.3
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 6.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -162,7 +153,7 @@ nutrition:
     vitC: 63
     pantothenicAcid: 58
     riboflavin: 53
-    manganese: 52
+    manganese: 51
     niacin: 50
     potassium: 43
     thiamin: 33
@@ -231,6 +222,6 @@ updatedAt: "2026-12-22"
 1. Heat the oven to 180°C (350°F). Slice the top quarter off each onion and trim the root end flat so it stands up, leaving the skin on. Stand them in a large baking dish with about 2–3 cm of water and bake for 45–60 minutes until soft and fragrant.
 2. Let the onions cool, peel them and scoop out the centres with a fork, leaving two outer layers as a cup. Keep the scooped-out onion.
 3. Steam the potatoes in a covered wide pan with about 2–3 cm of boiling water for 15–20 minutes until tender, stirring now and then and topping up the water if it runs low. Process with 1 tsp oil and the rosemary until smooth.
-4. Cook the mushrooms and garlic in the remaining oil until tender and juicy, adding a splash of water if they stick. Set 1 cup aside, then process the rest with the salt, poultry seasoning and 2 cups of the scooped-out onion until roughly chopped together.
+4. Cook the mushrooms and garlic in the remaining oil until tender and juicy, adding a splash of water if they stick. Set 1 cup aside, then process the rest with the poultry seasoning and 2 cups of the scooped-out onion until roughly chopped together.
 5. Fill the onion cups with alternating layers of mushroom mixture and mashed potato. Top with the reserved mushrooms and the pine nuts and serve.
 6. The leftover onion centres keep in the fridge for a few days for soups and sauces.

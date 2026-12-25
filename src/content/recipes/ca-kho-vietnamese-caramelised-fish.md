@@ -103,16 +103,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 300 ml hot water
     group: Pantry staples
     quantity: 300
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 76.1
     fiber_g: 3.8
     sugar_g: 11.8
-    sodium_mg: 2019
+    sodium_mg: 1981
     availableCarb_g: 72.3
   glycemic:
     gi: 68
@@ -146,7 +136,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.3
+    nrf: 11.7
     nr: 36.2
-    lim: 24.9
+    lim: 24.5
     penalties:
       satFat: 0.7
       freeSugar: 4
-      sodium: 20.2
+      sodium: 19.8
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -234,9 +224,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the fish in cold water and pat dry with kitchen paper. Season both sides with salt and pepper. Peel, halve and finely chop the shallots. Peel and slice the ginger. Cook the rice according to the packet.
+1. Rinse the fish in cold water and pat dry with kitchen paper. Season both sides with pepper. Peel, halve and finely chop the shallots. Peel and slice the ginger. Cook the rice according to the packet.
 2. In a large frying pan or shallow saucepan, heat the honey until it melts (about 3–5 minutes). Let it caramelise slowly to golden brown, taking care it does not burn.
 3. Put the fish in the pan and add the shallots, ginger (or galangal), kaffir lime leaves and chilli. Pour in the fish sauce, then add hot water and cover. Simmer over low heat for about 30–40 minutes, until the liquid has reduced to a creamy sauce.
 4. Sprinkle with fresh dill or coriander.
-5. Season with salt to taste and serve with the jasmine rice.
+5. Serve with the jasmine rice.
 6. The sauce is perfect when it turns almost syrupy around the fish.

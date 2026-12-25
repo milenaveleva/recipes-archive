@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning and basics
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 71.2
     fiber_g: 9.5
     sugar_g: 7.4
-    sodium_mg: 1601
+    sodium_mg: 456
     availableCarb_g: 61.7
   glycemic:
     gi: 60
@@ -149,8 +139,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -162,13 +152,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
+    nrf: 39.1
     nr: 45.9
-    lim: 12.6
+    lim: 6.8
     penalties:
       satFat: 3.9
       freeSugar: 0.6
-      sodium: 8.1
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "gilthead sea bream (about 400 g each)"
@@ -185,7 +175,7 @@ nutrition:
     niacin: 121
     vitB6: 102
     vitC: 76
-    manganese: 68
+    manganese: 67
     phosphorus: 61
     potassium: 50
     copper: 50
@@ -250,8 +240,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C. Peel the potatoes and slice them thinly, about 3–4 mm. Peel the onion and slice it into thin half-moons.
-2. Grease a baking tin with 2 tablespoons of olive oil and arrange the potato and onion slices in it. Season with salt and pepper and pour the broth over them. Put in the oven for 15–20 minutes to soften.
-3. While the potato base bakes, prepare the fish: rinse the sea bream and pat dry with kitchen paper. Make 2–3 deep diagonal cuts down to the bone on both sides. Season the outside and the cavity with salt and pepper, then tuck halved thin lemon slices into the cuts.
+2. Grease a baking tin with 2 tablespoons of olive oil and arrange the potato and onion slices in it. Season with pepper and pour the broth over them. Put in the oven for 15–20 minutes to soften.
+3. While the potato base bakes, prepare the fish: rinse the sea bream and pat dry with kitchen paper. Make 2–3 deep diagonal cuts down to the bone on both sides. Season the outside and the cavity with pepper, then tuck halved thin lemon slices into the cuts.
 4. Make the Madrid-style crumb: in a small bowl, mix the breadcrumbs with the finely crushed garlic, the finely chopped parsley, the juice of the remaining lemon and 2 tablespoons of olive oil.
 5. Take the tin out of the oven and lay the prepared fish on the softened potatoes. Spread the garlic and parsley crumb evenly over the fish, pressing it on gently for a crisp crust.
 6. Return to the oven at 200 °C for another 15–20 minutes, until the fish flakes easily and the crumb crust is golden and crisp. Serve at once, piping hot, with the juicy potatoes from the tin.

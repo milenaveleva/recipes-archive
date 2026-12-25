@@ -65,16 +65,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Roasted squash
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Roasted squash
     quantity: 1
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 45.3
     fiber_g: 6.7
     sugar_g: 15.6
-    sodium_mg: 512
+    sodium_mg: 474
     availableCarb_g: 38.6
   glycemic:
     gi: 53
@@ -130,20 +120,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 9
     band: excellent
-    nrf: 88.1
+    nrf: 88.6
     nr: 106
-    lim: 17.8
+    lim: 17.4
     penalties:
       satFat: 7.4
       freeSugar: 4.6
-      sodium: 5.9
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "butternut squash"
@@ -225,11 +215,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 220 °C. Peel the squash with a vegetable peeler, halve it lengthways and scoop out the seeds with a spoon.
-2. Place both halves cut side down in a baking tray or ovenproof dish, brush with 1 tablespoon of the olive oil and season both sides with salt and freshly ground pepper.
+2. Place both halves cut side down in a baking tray or ovenproof dish, brush with 1 tablespoon of the olive oil and season both sides with freshly ground pepper.
 3. Roast for 15–20 minutes, so the squash softens slightly but still holds its shape.
 4. Meanwhile, mix the remaining 2 tablespoons of olive oil with the honey and a pinch of chilli flakes in a small bowl.
 5. Take the squash out of the oven and let it cool for a few minutes. Place each half between two chopsticks or wooden spoons and cut it into thin slices with a sharp knife (the chopsticks stop you cutting all the way through, so the slices stay attached).
-6. Return the squash to the dish, sprinkle with the fresh thyme leaves, drizzle with half of the honey and chilli glaze, then season again with salt and pepper to taste.
+6. Return the squash to the dish, sprinkle with the fresh thyme leaves, drizzle with half of the honey and chilli glaze, then season again with pepper to taste.
 7. Return to the oven and roast for another 45–60 minutes, until meltingly soft and caramelised. Halfway through, brush with the remaining honey glaze and baste with the juices from the bottom of the dish (for an even better result, brush it once more 10 minutes before the end).
 8. Sprinkle the hot roasted squash with crumbled feta and roughly chopped walnuts. Serve warm as a light vegetarian main course or as a side dish.
 9. The two chopsticks ensure an even cutting depth without accidentally cutting the squash in half. Honey and salty feta make a wonderful contrast to the sweet, creamy squash.

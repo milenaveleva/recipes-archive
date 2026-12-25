@@ -109,16 +109,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 large pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 5.9
     fiber_g: 1.5
     sugar_g: 1.6
-    sodium_mg: 620
+    sodium_mg: 163
     availableCarb_g: 4.3
   glycemic:
     gi: 22
@@ -149,8 +139,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 16
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -160,15 +150,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 4
-    band: low
-    nrf: 28
-    nr: 61.5
-    lim: 33.4
+    score: 6
+    band: moderate
+    nrf: 45.7
+    nr: 61.4
+    lim: 15.6
     penalties:
       satFat: 9.3
       freeSugar: 0
-      sodium: 24.1
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "grated cheese"
@@ -240,7 +230,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the mushroom caps and finely chop the stems.
-2. Peel and finely chop the onion and garlic, and soften them in the oils with the salt.
+2. Peel and finely chop the onion and garlic, and soften them in the oils.
 3. Add the chopped mushroom stems and the finely grated carrot and cook on until tender.
 4. Season with the nutmeg, pepper and fresh parsley, then after a few minutes take off the heat and leave to cool.
 5. When no longer hot, mix in the whole egg and spoon the filling into the mushroom caps. Sprinkle with grated cheese and bake in an oven preheated to 180 °C for 20 minutes, or at least until the cheese has browned a little on top.

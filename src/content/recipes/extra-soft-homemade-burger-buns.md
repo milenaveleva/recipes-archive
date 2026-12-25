@@ -66,15 +66,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1⅓ tsp salt
-    quantity: 1.333
-    unit: tsp
-    item: salt
-    grams: 8
-    milliliters: 6.570250359999999
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 egg yolk, at room temperature
     quantity: 1
     item: egg yolk
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 36.8
     fiber_g: 5
     sugar_g: 3.8
-    sodium_mg: 404
+    sodium_mg: 23
     availableCarb_g: 31.8
   glycemic:
     gi: 69
@@ -122,25 +113,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 31.2
-    lim: 11.7
+    score: 3
+    band: low
+    nrf: 25.9
+    nr: 31.1
+    lim: 5.2
     penalties:
       satFat: 2.8
       freeSugar: 2
-      sodium: 6.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -214,7 +205,7 @@ createdAt: "2026-12-22"
 
 1. Crumble the yeast into a bowl, add 10 g of the honey and mash with a fork until the yeast dissolves into a paste. Add 10 g of the flour, stir, then pour in 125 ml of lukewarm oat milk. Leave it in a draught-free place for 10 minutes until a thick starter forms, which shows the yeast is active.
 2. Weigh 20 g of flour into a small saucepan and add the remaining 100 ml of oat milk. Whisk until smooth, then heat over medium heat. The mixture starts to thicken before it boils, so stir constantly. First a rough paste, then a thick mass (the tangzhong) forms. Take it off the heat at once and scrape it onto a plate to cool before adding it to the dough.
-3. Weigh the remaining 330 g of flour, the remaining 15 g of honey and the salt into a bowl and stir briefly. Add the egg yolk, the risen starter and the cooled tangzhong. Knead with a stand mixer on low speed. At first the dough will be rough and wet, but once it comes together, increase the speed to medium. After about 10 minutes of kneading, the dough comes away from the sides of the bowl and becomes smooth and elastic.
+3. Weigh the remaining 330 g of flour and the remaining 15 g of honey into a bowl and stir briefly. Add the egg yolk, the risen starter and the cooled tangzhong. Knead with a stand mixer on low speed. At first the dough will be rough and wet, but once it comes together, increase the speed to medium. After about 10 minutes of kneading, the dough comes away from the sides of the bowl and becomes smooth and elastic.
 4. Add the olive oil to the smooth dough a little at a time, only adding more once the previous amount has been fully absorbed, and keep kneading.
 5. Put the kneaded, still slightly sticky dough into a bowl brushed with the sunflower oil, cover with a damp tea towel and leave it to rise in a quiet place for an hour, until doubled.
 6. Knock back the risen dough to release the air, then turn it out onto a lightly floured surface. Divide it into 8 equal pieces.

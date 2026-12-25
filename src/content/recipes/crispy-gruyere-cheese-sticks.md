@@ -67,16 +67,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 174
@@ -87,7 +77,7 @@ nutrition:
     carbs_g: 14.8
     fiber_g: 2.3
     sugar_g: 0.3
-    sodium_mg: 143
+    sodium_mg: 51
     availableCarb_g: 12.5
   glycemic:
     gi: 70
@@ -98,25 +88,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.3
-    nr: 28.8
-    lim: 10.4
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 28.7
+    lim: 8.2
     penalties:
       satFat: 6.9
       freeSugar: 0
-      sodium: 3.6
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -182,8 +172,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the oat milk and olive oil together in a small pan, then leave to cool until lukewarm. Finely grate the Gruyère.
-2. Sift the flour into a bowl and add the yeast, one egg, the salt, the grated cheese and the oat milk mixture. Knead into a firm, elastic dough. Cover with a tea towel and leave to rise in a warm place for one hour.
+2. Sift the flour into a bowl and add the yeast, one egg, the grated cheese and the oat milk mixture. Knead into a firm, elastic dough. Cover with a tea towel and leave to rise in a warm place for one hour.
 3. Divide the risen dough into two equal parts and shape each into a log about 3 cm thick. Cut each log into 25 equal pieces.
 4. Roll each piece into a stick about 10 cm long and place on a baking tray lined with baking paper. Brush the tops with the second egg, beaten. Sprinkle with poppy seeds, sesame seeds or caraway if you like. Leave to rise on the tray for another 30 minutes.
 5. Bake in a preheated 175 °C fan oven for about 20 minutes until golden brown. Leave to cool on the tray.
-6. Sprinkle the sticks with coarse salt before baking for extra crunch.

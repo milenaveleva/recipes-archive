@@ -100,16 +100,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 71.5
     fiber_g: 8.5
     sugar_g: 5.9
-    sodium_mg: 399
+    sodium_mg: 323
     availableCarb_g: 62.9
   glycemic:
     gi: 54
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.3
+    nrf: 27.8
     nr: 35.2
-    lim: 7.8
+    lim: 7.3
     penalties:
       satFat: 5.4
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -244,11 +234,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the bulgur, then bring it to the boil in twice its volume of lightly salted water. Turn the heat down, cover and simmer for 12–15 minutes until the grains have absorbed the water and are pleasantly tender. Fluff with a fork and let it cool to lukewarm.
+1. Rinse the bulgur, then bring it to the boil in twice its volume of water. Turn the heat down, cover and simmer for 12–15 minutes until the grains have absorbed the water and are pleasantly tender. Fluff with a fork and let it cool to lukewarm.
 2. Toast the pine nuts in a dry frying pan over low heat, stirring constantly, for about 2 minutes until golden, then tip them straight onto a small plate so they don't burn.
 3. Clean the mushrooms and cut them into thick slices or quarters. Heat 1 tablespoon of the olive oil in the frying pan, add the mushrooms and fry over high heat for 4–5 minutes until nicely browned.
-4. Add the finely chopped or crushed garlic and the thyme, toss for 1 more minute to release the aromas, then season with salt and pepper. Take off the heat.
-5. In a small bowl, whisk the remaining olive oil with the balsamic vinegar, a little salt and freshly ground black pepper.
+4. Add the finely chopped or crushed garlic and the thyme, toss for 1 more minute to release the aromas, then season with pepper. Take off the heat.
+5. In a small bowl, whisk the remaining olive oil with the balsamic vinegar and a little freshly ground black pepper.
 6. In a large salad bowl, toss the warm bulgur with the thyme mushrooms, the fresh rocket and the dressing.
 7. Divide the salad between plates and scatter with the toasted pine nuts and freshly shaved parmesan. Eat warm or at room temperature as a filling autumn main course.
 8. For an even richer salad, add a few halved cherry tomatoes or some sun-dried tomatoes.

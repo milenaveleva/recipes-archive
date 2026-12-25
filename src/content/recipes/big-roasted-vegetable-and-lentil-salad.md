@@ -291,7 +291,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Rinse the lentils and simmer them in plenty of water for 20–25 minutes until tender but holding their shape. Drain and cool.
-2. Heat the oven to 200 °C. Toss the sweet potatoes with 1 tsp of the oil, salt and pepper on one side of a lined tray, and the cauliflower with the other 1 tsp on the other side. Roast the cauliflower for 25 minutes and the sweet potatoes for 35 minutes.
+2. Heat the oven to 200 °C. Toss the sweet potatoes with 1 tsp of the oil and pepper on one side of a lined tray, and the cauliflower with the other 1 tsp on the other side. Roast the cauliflower for 25 minutes and the sweet potatoes for 35 minutes.
 3. Boil the broccoli and green beans for 2 minutes, cool them in cold water and drain well.
 4. Whisk the mustard, olive oil, balsamic vinegar and lemon juice together.
-5. Combine the roasted and blanched vegetables, arugula, cashews, pistachios, feta, lentils and dill in a large bowl, pour over the dressing and toss. Season with salt and pepper.
+5. Combine the roasted and blanched vegetables, arugula, cashews, pistachios, feta, lentils and dill in a large bowl, pour over the dressing and toss. Season with pepper.

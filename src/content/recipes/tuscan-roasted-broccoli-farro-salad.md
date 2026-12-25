@@ -93,15 +93,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 102
     fiber_g: 19.2
     sugar_g: 26.3
-    sodium_mg: 1706
+    sodium_mg: 543
     availableCarb_g: 82
   glycemic:
     gi: 57
@@ -132,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 58.2
+    nrf: 63.7
     nr: 71.6
-    lim: 13.4
+    lim: 7.9
     penalties:
       satFat: 5.3
       freeSugar: 0.1
-      sodium: 8.1
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "farro"
@@ -235,10 +226,10 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation and roasting:** Preheat the oven to 200 °C and line a baking tray with baking paper. Break the broccoli into small, bite-sized florets, wash them and dry thoroughly with a clean kitchen towel.
-2. Place the broccoli florets on the tray, toss with 2 tablespoons of extra virgin olive oil, a little salt and freshly ground black pepper. Roast in the oven for 18-20 minutes until the edges are golden brown and caramelised crisp.
+2. Place the broccoli florets on the tray, toss with 2 tablespoons of extra virgin olive oil and a little freshly ground black pepper. Roast in the oven for 18-20 minutes until the edges are golden brown and caramelised crisp.
 3. Meanwhile, toast the sliced almonds in a dry pan over medium heat for 2-3 minutes until golden brown, taking care not to burn them, then set aside to cool.
-4. **Cooking the grain and making the dressing:** Rinse the farro under cold water, then put it into plenty of lightly salted boiling water. Cook over medium heat for about 20-25 minutes until pleasantly chewy (al dente). Drain thoroughly and let it cool to room temperature.
-5. In a small bowl, mix the remaining 2 tablespoons of extra virgin olive oil, the freshly squeezed juice and finely grated zest of the organic lemon, the finely crushed garlic, and a pinch of salt and ground black pepper.
+4. **Cooking the grain and making the dressing:** Rinse the farro under cold water, then put it into plenty of boiling water. Cook over medium heat for about 20-25 minutes until pleasantly chewy (al dente). Drain thoroughly and let it cool to room temperature.
+5. In a small bowl, mix the remaining 2 tablespoons of extra virgin olive oil, the freshly squeezed juice and finely grated zest of the organic lemon, the finely crushed garlic, and a pinch of ground black pepper.
 6. **Assembly and serving:** In a spacious mixing bowl, toss the lukewarm or room-temperature cooked farro with the roasted broccoli florets, the sun-dried tomatoes cut into strips and the fresh rocket.
 7. Drizzle with the lemon-garlic dressing and toss gently so the flavours coat every grain. Divide between two deep plates and top with the toasted sliced almonds and shaved Parmesan. Eat immediately, while fresh!
 8. The farro can be cooked ahead and keeps in the fridge for 2-3 days, so this salad is a perfect choice for meal-prep lunches or office lunch boxes.

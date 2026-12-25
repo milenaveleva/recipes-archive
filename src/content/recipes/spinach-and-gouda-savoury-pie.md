@@ -210,7 +210,7 @@ createdAt: "2026-11-14"
 1. **Preparation:** Grate the Gouda finely. Peel and finely chop the onion. Thaw the frozen spinach and squeeze out the excess water thoroughly.
 2. Preheat the oven to 170 °C. Prepare a pie dish about 25 cm in diameter and line it with baking paper.
 3. **Assembly and baking:** On a lightly floured surface, roll out the puff pastry to about 2-3 mm thick. Place the pastry in the dish so that the sides reach at least 2 cm high and the corners hang over the rim.
-4. Make the filling: in a bowl, mix the plant-based sour cream, cream cheese and 2 eggs. Add the grated Gouda, chopped onion, nutmeg and spinach. Press in the garlic and mix thoroughly. Season with salt and pepper to taste.
+4. Make the filling: in a bowl, mix the plant-based sour cream, cream cheese and 2 eggs. Add the grated Gouda, chopped onion, nutmeg and spinach. Press in the garlic and mix thoroughly. Season with pepper to taste.
 5. Pour the mixture into the pastry-lined dish, then fold the overhanging pastry edges back over the filling.
 6. In a small bowl, beat 1 egg with a tablespoon of water and brush it over the pastry edges.
 7. Bake for 48-52 minutes at 170-175 °C, until the pastry is golden brown.

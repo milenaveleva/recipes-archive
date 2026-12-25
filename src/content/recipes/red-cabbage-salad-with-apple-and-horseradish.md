@@ -61,16 +61,6 @@ ingredients:
     fdcId: 170187
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -91,7 +81,7 @@ nutrition:
     carbs_g: 20
     fiber_g: 5.4
     sugar_g: 11.3
-    sodium_mg: 614
+    sodium_mg: 42
     availableCarb_g: 14.3
   glycemic:
     gi: 27
@@ -103,25 +93,25 @@ nutrition:
     measuredGiPct: 34
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 97.5
-    nr: 117
-    lim: 19.5
+    nrf: 112.8
+    nr: 116.9
+    lim: 4.1
     penalties:
       satFat: 3
       freeSugar: 0
-      sodium: 16.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -194,5 +184,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut or slice the red cabbage into very thin strips. Peel the apple and cut it into thin batons. Peel the horseradish and grate it finely.
-2. Put all the ingredients in a large bowl. Drizzle with the white wine vinegar and olive oil, then season with salt and freshly ground pepper. Add the chopped walnuts.
+2. Put all the ingredients in a large bowl. Drizzle with the white wine vinegar and olive oil, then season with freshly ground pepper. Add the chopped walnuts.
 3. Mix thoroughly, then chill for 15 minutes so the flavours come together.

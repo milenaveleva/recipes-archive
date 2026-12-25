@@ -73,16 +73,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Ingredients and spices
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Ingredients and spices
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 63.8
     fiber_g: 9.2
     sugar_g: 3
-    sodium_mg: 846
+    sodium_mg: 265
     availableCarb_g: 54.6
   glycemic:
     gi: 49
@@ -132,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.1
+    nrf: 39.9
     nr: 46.7
-    lim: 11.6
+    lim: 6.8
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -232,10 +222,10 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation and cooking the pasta:** Bring plenty of water to the boil in a large pot, then salt it generously with the fine salt. Add the dry spaghetti and cook for 1–2 minutes less than the packet says, so it stays perfectly al dente (firm to the bite). Before draining, scoop out and set aside about 150–200 ml of the starchy pasta water.
+1. **Preparation and cooking the pasta:** Bring plenty of water to the boil in a large pot. Add the dry spaghetti and cook for 1–2 minutes less than the packet says, so it stays perfectly al dente (firm to the bite). Before draining, scoop out and set aside about 150–200 ml of the starchy pasta water.
 2. Toast the pine nuts in a dry frying pan without any fat over medium heat until golden, about 2–3 minutes, shaking continuously so they do not burn. Take them out into a small bowl and set aside.
 3. **Spinach base and tossing:** In the same roomy pan, heat the extra virgin olive oil. Add the thinly sliced fresh garlic and the pinch of chilli flakes. Fry over low-medium heat for 1 minute until the garlic becomes fragrant, but take care it does not turn brown, because then it becomes bitter.
-4. Throw in the washed, drained fresh spinach in several batches. Wilt over higher heat for 1–2 minutes, until it has just collapsed but is still a nice bright green. Season with a little salt and freshly ground black pepper.
+4. Throw in the washed, drained fresh spinach in several batches. Wilt over higher heat for 1–2 minutes, until it has just collapsed but is still a nice bright green. Season with a little freshly ground black pepper.
 5. Pour the drained hot spaghetti straight onto the spinach in the pan. Add 1 ladle of the reserved pasta water and sprinkle over half of the grated Parmesan. Toss and shake vigorously over high heat for 1 minute so that a silky, creamy emulsion coats the strands.
 6. **Serving:** Turn off the heat. To taste, drip over a few drops of fresh organic lemon juice and grate on a hint of lemon zest for freshness. Divide the pasta among deep plates and sprinkle with the crisp toasted pine nuts and the remaining grated Parmesan. Serve immediately, piping hot.
 7. The pasta water is essential for the perfect sauce: the starch cooked out of the pasta and the olive oil form a creamy emulsion with the grated cheese, even without cream.

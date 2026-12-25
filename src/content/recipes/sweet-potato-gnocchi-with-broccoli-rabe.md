@@ -225,12 +225,12 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. For the sauce, steam the cauliflower over boiling water for 4–5 minutes until soft. Blend it with the water and lemon juice until completely smooth, season with salt and pepper and set aside.
+1. For the sauce, steam the cauliflower over boiling water for 4–5 minutes until soft. Blend it with the water and lemon juice until completely smooth, season with pepper and set aside.
 2. Steam the broccoli rabe for 4–5 minutes until tender, plunge it into iced water to stop the cooking, drain and set aside.
 3. Heat the oven to 200°C (400°F). Prick the sweet potatoes, bake them on a lined sheet for 40–50 minutes until soft, then let them cool.
 4. Halve the potatoes, scoop the flesh into a food processor and purée (or mash by hand). Measure out 1½ cups of purée and keep any extra for another dish.
 5. Dust a clean worktop with some of the potato flour, spread the purée over it and sift the remaining flour on top. Work the flour in gently just until the dough stops sticking, without overworking. Shape it into a ball, cut into four, roll each piece into a rope about 1 cm thick and cut it into 2–3 cm pieces.
-6. Boil the gnocchi in a large pot of salted water for about 3 minutes, until they float, then drain.
+6. Boil the gnocchi in a large pot of water for about 3 minutes, until they float, then drain.
 7. Warm the avocado oil in a non-stick frying pan over medium-high heat and fry the sage for a couple of minutes. Add the gnocchi and garlic and cook for 5–10 minutes until golden and crisp, then add the broccoli rabe for the last 2 minutes and season.
 8. Spoon about ⅓ cup of the cauliflower sauce into each bowl, pile the gnocchi on top and serve.
 9. Broccoli florets work in place of broccoli rabe.

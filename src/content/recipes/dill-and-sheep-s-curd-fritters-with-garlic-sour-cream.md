@@ -71,16 +71,6 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Curd fritters
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Curd fritters
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 11.3
     fiber_g: 1.7
     sugar_g: 2.7
-    sodium_mg: 558
+    sodium_mg: 520
     availableCarb_g: 9.6
   glycemic:
     gi: 35
@@ -140,8 +130,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 64
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
+    nrf: 12.6
     nr: 36.4
-    lim: 24.3
+    lim: 23.7
     penalties:
       satFat: 15.8
       freeSugar: 0
-      sodium: 8.5
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "quark"
@@ -171,8 +161,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 24
     riboflavin: 23
+    manganese: 23
     selenium: 19
     vitK: 18
     calcium: 15
@@ -230,9 +220,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mash the quark and the sheep's curd with a fork. Add the beaten egg, the whole-wheat flour, a pinch of salt (go carefully, as the sheep's curd is already salty) and freshly ground black pepper.
+1. In a large bowl, mash the quark and the sheep's curd with a fork. Add the beaten egg, the whole-wheat flour and freshly ground black pepper.
 2. Finely chop the fresh dill and spring onions and fold them into the curd mixture. Mix thoroughly until even, then chill for 10–15 minutes so the flavours blend and the flour binds the moisture.
-3. In a small bowl, stir the plant-based sour cream with a crushed garlic clove and a pinch of salt. Chill until serving so it mellows nicely.
+3. In a small bowl, stir the plant-based sour cream with a crushed garlic clove. Chill until serving so it mellows nicely.
 4. With lightly floured hands, shape the mixture into about 6–8 flat, palm-sized fritters.
 5. Heat the olive oil in a large frying pan over medium heat. Add the fritters and fry for 3–4 minutes on each side until golden and crisp.
 6. Serve the hot, crisp fritters with the cool garlic sour cream and scatter with fresh dill or spring onion rings.

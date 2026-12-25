@@ -78,13 +78,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 g nori, shredded (optional)
     quantity: 1
     unit: g
@@ -104,7 +97,7 @@ nutrition:
     carbs_g: 41
     fiber_g: 9.1
     sugar_g: 7.3
-    sodium_mg: 247
+    sodium_mg: 56
     availableCarb_g: 31.6
   glycemic:
     gi: 36
@@ -116,7 +109,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -7
+    points: -8
     category: general
     version: "2023"
     coverage: 1
@@ -128,13 +121,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
+    nrf: 37.2
     nr: 40.8
-    lim: 6.2
+    lim: 3.6
     penalties:
       satFat: 2.5
       freeSugar: 0.3
-      sodium: 3.4
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -210,4 +203,4 @@ updatedAt: "2026-12-22"
 
 1. Soak the chickpeas overnight, drain, then simmer in fresh water for about 1 hour until tender. Drain and cool.
 2. Mash the chickpeas in a bowl until almost smooth.
-3. Stir in the red onion, celery, mustard, tahini, lemon juice, dill, salt and nori. Serve straight away or chill until needed.
+3. Stir in the red onion, celery, mustard, tahini, lemon juice, dill and nori. Serve straight away or chill until needed.

@@ -62,16 +62,6 @@ ingredients:
     fdcId: 9000175
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 155
@@ -82,7 +72,7 @@ nutrition:
     carbs_g: 19.6
     fiber_g: 3
     sugar_g: 6.8
-    sodium_mg: 10
+    sodium_mg: 1
     availableCarb_g: 16.7
   glycemic:
     gi: 55
@@ -105,13 +95,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
+    nrf: 22.3
     nr: 28.3
-    lim: 6.3
+    lim: 6
     penalties:
       satFat: 4.1
       freeSugar: 1.9
-      sodium: 0.3
+      sodium: 0
     coverage: 0.95
     energySources:
       - name: "rolled oats"
@@ -149,7 +139,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -164,7 +153,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the oats, olive oil, pitted dates, cocoa powder and a pinch of salt in a food processor or blender and process to an even mixture.
+1. Put the oats, olive oil, pitted dates and cocoa powder in a food processor or blender and process to an even mixture.
 2. Shape the mixture into 16 small balls with your palms.
 3. Crush the freeze-dried raspberries finely and roll the balls in them. Chopped pistachios or walnuts also work for coating.
 4. Store the finished balls in an airtight container in a cool place. They keep for up to 2 weeks.

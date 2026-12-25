@@ -49,16 +49,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Dough and pear filling
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 50 g honey
     group: Dough and pear filling
     quantity: 50
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 133.7
     fiber_g: 17.9
     sugar_g: 34.1
-    sodium_mg: 330
+    sodium_mg: 292
     availableCarb_g: 112.9
   glycemic:
     gi: 66
@@ -140,13 +130,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.8
+    nrf: 27
     nr: 35.5
-    lim: 8.6
+    lim: 8.4
     penalties:
       satFat: 2.1
       freeSugar: 4.7
-      sodium: 1.8
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -223,12 +213,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins in lightly salted water until tender, peel them while still warm and press them through a potato ricer. Leave to cool completely.
+1. Boil the potatoes in their skins in water until tender, peel them while still warm and press them through a potato ricer. Leave to cool completely.
 2. Peel and core the pears and cut them into small wedges or cubes. Toss the pear pieces with the honey and the cinnamon.
-3. Add the flour, the whole egg and a pinch of salt to the cooled riced potatoes and quickly knead into a smooth, elastic dough. If it is sticky, add a little more flour, but do not overwork it so the potato dough stays soft.
+3. Add the flour and the whole egg to the cooled riced potatoes and quickly knead into a smooth, elastic dough. If it is sticky, add a little more flour, but do not overwork it so the potato dough stays soft.
 4. On a floured board, roll the dough out to about 5 mm thick and cut it into equal squares with a sharp knife.
 5. Put a portion of the cinnamon pears in the middle of each square. Bring the corners together over the fruit and roll into neat, firm dumplings between floured palms, sealing the joins well.
-6. Bring a large pot of lightly salted water to the boil. Lower the dumplings in carefully. Once they float, reduce the heat and simmer for another 4–5 minutes.
+6. Bring a large pot of water to the boil. Lower the dumplings in carefully. Once they float, reduce the heat and simmer for another 4–5 minutes.
 7. Heat the olive oil in a frying pan, add the breadcrumbs and toast, stirring constantly, until golden and fragrant.
 8. Lift the hot dumplings out with a slotted spoon, drain them well and roll them straight away in the warm toasted breadcrumbs so they are coated all over.
 9. Serve warm, drizzled with honey.

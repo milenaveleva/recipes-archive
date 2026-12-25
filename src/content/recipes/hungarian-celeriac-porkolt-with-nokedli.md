@@ -126,16 +126,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¾ tsp ground black pepper
     group: Pantry and spices
     quantity: 0.75
@@ -175,7 +165,7 @@ nutrition:
     carbs_g: 103.9
     fiber_g: 18.7
     sugar_g: 9.6
-    sodium_mg: 823
+    sodium_mg: 250
     availableCarb_g: 80.8
   glycemic:
     gi: 57
@@ -187,25 +177,25 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 0.91
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 7
     band: high
-    nrf: 54.3
+    nrf: 58.3
     nr: 62
-    lim: 7.7
+    lim: 3.7
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 5.7
+      sodium: 1.7
     coverage: 0.91
     energySources:
       - name: "whole-wheat flour"
@@ -290,11 +280,11 @@ createdAt: "2026-12-22"
 1. Peel the celeriac and cut it into even cubes of about 1.5 cm. Finely chop the onions and garlic, and dice the wax peppers and tomatoes.
 2. Heat the sunflower oil in a deep saucepan, add the finely chopped onion and fry over medium heat until golden.
 3. Add the wax peppers, tomatoes and garlic. Sauté together for a few minutes until the vegetables release their juices and form a thick, fragrant base.
-4. Take the pan off the heat, sprinkle in the sweet paprika, ground caraway, salt and black pepper, and stir quickly into the base.
+4. Take the pan off the heat, sprinkle in the sweet paprika, ground caraway and black pepper, and stir quickly into the base.
 5. Add the diced celeriac, toss it well in the paprika base, then pour in about 250–300 ml water, enough to half cover it.
 6. Cover and simmer over medium heat for about 20–25 minutes, until the celeriac cubes are butter-soft and the sauce has thickened nicely.
-7. For the nokedli, mix the whole-wheat flour with the eggs, a pinch of salt and about 150–200 ml water into a smooth, lump-free dumpling batter (do not overwork it).
-8. Drop the batter through a nokedli maker into a large pot of boiling salted water. Once the dumplings rise to the surface, cook them for 1–2 more minutes, then drain.
+7. For the nokedli, mix the whole-wheat flour with the eggs and about 150–200 ml water into a smooth, lump-free dumpling batter (do not overwork it).
+8. Drop the batter through a nokedli maker into a large pot of boiling water. Once the dumplings rise to the surface, cook them for 1–2 more minutes, then drain.
 9. Serve the hot celeriac pörkölt with the fresh nokedli, topped with a spoonful of cool plant-based sour cream and sprinkled with freshly chopped parsley.
 10. Celeriac has a pleasantly sweet, nutty flavour, and slow cooking lets it take on the full spiciness of the Hungarian pörkölt base beautifully.
 11. Mix the nokedli batter only just before cooking so it stays light and springy.

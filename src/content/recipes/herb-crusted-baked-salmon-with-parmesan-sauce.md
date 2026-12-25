@@ -132,16 +132,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -162,7 +152,7 @@ nutrition:
     carbs_g: 17.3
     fiber_g: 5.3
     sugar_g: 7.7
-    sodium_mg: 486
+    sodium_mg: 409
     availableCarb_g: 12
   glycemic:
     gi: 14
@@ -184,15 +174,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
+    nrf: 39.8
     nr: 50.5
-    lim: 11.2
+    lim: 10.7
     penalties:
       satFat: 8
       freeSugar: 0.1
-      sodium: 3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -277,9 +267,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the Parmesan sauce, mix the plant-based sour cream with the Greek yogurt. Add the chopped parsley, 2 tsp lemon juice and 10 g grated Parmesan. Season with salt and pepper and chill so the flavours come together.
-2. Heat the oven to 180 °C (top and bottom heat). Finely chop the sage leaves and the leaves of 3 thyme sprigs. Mix with 1 tbsp olive oil, 1 crushed garlic clove, the lemon zest and 20 g Parmesan. Rinse the salmon fillets, drizzle with 2 tbsp lemon juice, season with salt and pepper and spread the herb and cheese mixture over the top. Bake for 10–12 minutes, until the salmon is still juicy and pink inside.
-3. Meanwhile blanch the green beans. Set out a bowl of cold water with ice cubes. Bring a pan of water to the boil with 1 tbsp salt. Trim the beans and cook them in the boiling water for 3 minutes, then lift them out with a slotted spoon straight into the iced water so they keep their bright colour and crunch. When completely cool, pat dry with kitchen paper.
-4. Heat 1 tbsp olive oil in a frying pan and fry 2 sliced garlic cloves and 2 thyme sprigs until golden. Add the dried beans, season with salt and pepper, fry together for about 2 minutes and set aside.
+1. For the Parmesan sauce, mix the plant-based sour cream with the Greek yogurt. Add the chopped parsley, 2 tsp lemon juice and 10 g grated Parmesan. Season with pepper and chill so the flavours come together.
+2. Heat the oven to 180 °C (top and bottom heat). Finely chop the sage leaves and the leaves of 3 thyme sprigs. Mix with 1 tbsp olive oil, 1 crushed garlic clove, the lemon zest and 20 g Parmesan. Rinse the salmon fillets, drizzle with 2 tbsp lemon juice, season with pepper and spread the herb and cheese mixture over the top. Bake for 10–12 minutes, until the salmon is still juicy and pink inside.
+3. Meanwhile blanch the green beans. Set out a bowl of cold water with ice cubes. Bring a pan of water to the boil. Trim the beans and cook them in the boiling water for 3 minutes, then lift them out with a slotted spoon straight into the iced water so they keep their bright colour and crunch. When completely cool, pat dry with kitchen paper.
+4. Heat 1 tbsp olive oil in a frying pan and fry 2 sliced garlic cloves and 2 thyme sprigs until golden. Add the dried beans, season with pepper, fry together for about 2 minutes and set aside.
 5. In the same pan fry the cherry tomatoes (you can leave them on the vine), turning them, until their skins start to split.
 6. To serve, put the baked salmon on plates with the green beans and roasted tomatoes, with the chilled Parmesan sauce alongside.

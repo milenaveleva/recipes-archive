@@ -107,14 +107,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 394
@@ -125,7 +117,7 @@ nutrition:
     carbs_g: 9.7
     fiber_g: 2.5
     sugar_g: 4.8
-    sodium_mg: 588
+    sodium_mg: 397
     availableCarb_g: 7.1
   glycemic:
     gi: 10
@@ -137,7 +129,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -149,13 +141,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29
+    nrf: 31.1
     nr: 41.4
-    lim: 12.3
+    lim: 10.2
     penalties:
       satFat: 5.7
       freeSugar: 0.2
-      sodium: 6.5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -227,9 +219,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Make the dressing first. Squeeze the lemon, season the juice with salt and pepper, add the olive oil and shake it together in a jar. It keeps in the fridge for days.
+1. Make the dressing first. Squeeze the lemon, season the juice with pepper, add the olive oil and shake it together in a jar. It keeps in the fridge for days.
 2. If using green beans, blanch them in boiling water and refresh them in iced water.
-3. If you like, boil eggs for 6 minutes, cool them in cold water, peel them, cut them into wedges and season with salt and pepper.
+3. If you like, boil eggs for 6 minutes, cool them in cold water, peel them, cut them into wedges and season with pepper.
 4. Slice the vegetables and separate the lettuces into leaves.
 5. Drain the tuna and season it with a few drops of lemon juice if you like.
 6. Serve in a deep salad bowl.

@@ -71,16 +71,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Yeast dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 500 g quark (túró)
     group: Quark filling and to serve
     quantity: 500
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 121.4
     fiber_g: 14.2
     sugar_g: 24.1
-    sodium_mg: 703
+    sodium_mg: 130
     availableCarb_g: 107.2
   glycemic:
     gi: 66
@@ -149,25 +139,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.2
+    nrf: 18.8
     nr: 29.2
-    lim: 13
+    lim: 10.4
     penalties:
       satFat: 6.3
       freeSugar: 3.5
-      sodium: 3.2
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -248,7 +238,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the milk in a small saucepan until lukewarm. Add about 11 g of the honey, crumble in the yeast and leave in a warm place for 8–10 minutes, until a nice foam forms on top.
-2. Sift the whole-wheat flour into a large mixing bowl and mix in the salt and another 11 g of the honey. Make a well in the centre, pour in the frothy yeast milk, crack in 1 whole egg and finally add the olive oil.
+2. Sift the whole-wheat flour into a large mixing bowl and mix in the another 11 g of the honey. Make a well in the centre, pour in the frothy yeast milk, crack in 1 whole egg and finally add the olive oil.
 3. Knead the dough thoroughly by hand or with a stand mixer for about 8–10 minutes, until glossy, elastic and coming away cleanly from the sides of the bowl.
 4. Leave the dough to rise in a lightly floured bowl, covered with a tea towel, in a warm, draught-free place until doubled, about 45–50 minutes.
 5. Meanwhile make the filling: mash the quark with a fork in a bowl. Mix in the remaining 38 g of honey, the vanilla extract, the semolina (it absorbs the excess moisture) and the finely grated zest of the washed lemon. Separate the second egg, work the yolk into the quark mixture and set the white aside.

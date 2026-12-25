@@ -1,6 +1,6 @@
 ---
 title: Classic Greek Tzatziki
-description: Thick Greek yogurt with salted, squeezed cucumber, garlic, dill, mint and lemon juice.
+description: Thick Greek yogurt with squeezed cucumber, garlic, dill, mint and lemon juice.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12196_1777045565213_greek-tzatziki-dip-with-fresh-herbs_d6835607.jpg
 source:
   name: kifli.hu
@@ -70,16 +70,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 50
@@ -90,7 +80,7 @@ nutrition:
     carbs_g: 4.6
     fiber_g: 0.6
     sugar_g: 2.8
-    sodium_mg: 55
+    sodium_mg: 17
     availableCarb_g: 4
   glycemic:
     gi: 14
@@ -114,13 +104,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.5
+    nrf: 58.8
     nr: 70
-    lim: 14.5
+    lim: 11.2
     penalties:
       satFat: 9.4
       freeSugar: 0.4
-      sodium: 4.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "full-fat Greek yogurt"
@@ -181,8 +171,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Grate the cucumber finely into a bowl. Salt it well and leave it for 8-10 minutes until the salt draws out the excess juice.
+1. Grate the cucumber finely into a bowl.
 2. Meanwhile chop the mint and the dill finely. Peel the garlic and crush it in a garlic press. Put the herbs and the garlic in a medium mixing bowl.
 3. When the time is up, squeeze the cucumber out thoroughly by hand or in a clean tea towel and add it to the herb and garlic mixture.
-4. Add the Greek yogurt and the lemon juice and mix everything well. Taste, and add a little more salt or lemon juice if needed.
+4. Add the Greek yogurt and the lemon juice and mix everything well. Taste, and add lemon juice if needed.
 5. Chill the tzatziki for at least half an hour before serving so the flavours come together. Serve fresh.

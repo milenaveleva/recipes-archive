@@ -77,15 +77,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tbsp salt
-    quantity: 1
-    unit: tbsp
-    item: salt
-    grams: 18.3
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -105,7 +96,7 @@ nutrition:
     carbs_g: 75.8
     fiber_g: 10.4
     sugar_g: 5.4
-    sodium_mg: 1936
+    sodium_mg: 191
     availableCarb_g: 65.3
   glycemic:
     gi: 50
@@ -116,26 +107,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 7
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.9
-    nr: 52.1
-    lim: 19.3
+    nrf: 46.1
+    nr: 52
+    lim: 5.9
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 14.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -165,7 +156,7 @@ nutrition:
     folate: 18
     riboflavin: 16
     vitK: 13
-    potassium: 13
+    potassium: 12
   processing:
     minimallyProcessedPct: 83
     ultraProcessedPct: 6.7
@@ -215,9 +206,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation and cooking the squash:** Peel the squash, remove the seeds and cut the flesh into small cubes of about 1 cm. Crush the garlic cloves finely. In a deep frying pan, heat the 30 ml of extra virgin olive oil and 1 tablespoon of the additional olive oil. Add the squash cubes and the crushed garlic, season with salt and pepper, then fry over medium heat for 3-4 minutes.
+1. **Preparation and cooking the squash:** Peel the squash, remove the seeds and cut the flesh into small cubes of about 1 cm. Crush the garlic cloves finely. In a deep frying pan, heat the 30 ml of extra virgin olive oil and 1 tablespoon of the additional olive oil. Add the squash cubes and the crushed garlic, season with pepper, then fry over medium heat for 3-4 minutes.
 2. Pour in about 1 dl of water (or later some of the pasta cooking water), cover and cook over low heat for 10-12 minutes until the squash is completely soft. When it is soft, add the plant-based cooking cream and work it with a stick blender or potato masher into a creamy, silky sauce.
-3. **Crisping the sage, cooking the pasta and serving:** Meanwhile, bring plenty of water to the boil in a large pot, salt it and cook the spaghetti al dente (1-2 minutes less than the packet time). Before draining, set aside 1.5 dl of starchy cooking water.
+3. **Crisping the sage, cooking the pasta and serving:** Meanwhile, bring plenty of water to the boil in a large pot and cook the spaghetti al dente (1-2 minutes less than the packet time). Before draining, set aside 1.5 dl of starchy cooking water.
 4. In a smaller frying pan, heat the remaining 1 tablespoon of olive oil. Throw in the fresh sage leaves and fry them over medium heat for 1-2 minutes until crisp and lightly hazelnut brown. Take the crisp leaves out onto a plate and pour the remaining fragrant sage oil into the squash sauce.
 5. Toss the drained hot spaghetti straight into the squash sauce. Sprinkle with the finely grated Parmesan and gradually add as much of the reserved pasta cooking water as needed to make the sauce glossy, silky and creamy. Serve immediately in deep plates, topped with the crisp sage leaves and extra Parmesan.
 6. Cut the squash into small 1 cm cubes, so that under a lid in a frying pan it becomes butter-soft in just 10-12 minutes, with no need for lengthy roasting in the oven.

@@ -93,16 +93,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 293
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 35.5
     fiber_g: 10.6
     sugar_g: 2.5
-    sodium_mg: 233
+    sodium_mg: 202
     availableCarb_g: 25
   glycemic:
     gi: 40
@@ -137,13 +127,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.9
+    nrf: 40.4
     nr: 55.9
-    lim: 16
+    lim: 15.5
     penalties:
       satFat: 6.7
       freeSugar: 5.8
-      sodium: 3.4
+      sodium: 3
     coverage: 0.12
     energySources:
       - name: "extra virgin olive oil"
@@ -219,4 +209,4 @@ createdAt: "2026-12-22"
 5. Pour the tomato pulp into the pan, add the water and half the torn basil.
 6. Cut the baguette into slices about 4 mm thick, lay them on top of the tomato base and cover the pan.
 7. Simmer over medium heat for about 20 minutes so the flavours come together.
-8. Finally stir in the vegan parmesan and the rest of the basil, and season with salt and honey to taste. Serve hot.
+8. Finally stir in the vegan parmesan and the rest of the basil, and season with honey to taste. Serve hot.

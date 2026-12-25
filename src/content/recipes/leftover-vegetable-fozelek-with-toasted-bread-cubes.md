@@ -102,16 +102,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fats
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Spices and fats
     quantity: 0.5
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 53.3
     fiber_g: 13.1
     sugar_g: 12.7
-    sodium_mg: 1415
+    sodium_mg: 843
     availableCarb_g: 37.7
   glycemic:
     gi: 49
@@ -162,8 +152,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 61
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -175,13 +165,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50
+    nrf: 56.4
     nr: 69.8
-    lim: 19.8
+    lim: 13.4
     penalties:
       satFat: 2.7
       freeSugar: 1.2
-      sodium: 15.9
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
@@ -262,10 +252,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the stale bread into cubes of about 1.5 cm. Finely chop the onion and garlic. Wash and trim the leftover vegetables from the fridge (for example carrot, parsley root, broccoli, celery, kohlrabi) and cut them into even, bite-sized pieces.
-2. Heat the sunflower oil in a heavy-based saucepan, add the chopped onion with a pinch of salt and cook until translucent, 4–5 minutes. Stir in the garlic and fry for another half minute until fragrant.
-3. Add the prepared vegetables and stir over medium heat for 2–3 minutes. Pour in the vegetable broth and season with salt and freshly ground black pepper. Bring to the boil, then cover and simmer gently for about 15–20 minutes, until the vegetables are tender but still hold their shape.
+2. Heat the sunflower oil in a heavy-based saucepan, add the chopped onion and cook until translucent, 4–5 minutes. Stir in the garlic and fry for another half minute until fragrant.
+3. Add the prepared vegetables and stir over medium heat for 2–3 minutes. Pour in the vegetable broth and season with freshly ground black pepper. Bring to the boil, then cover and simmer gently for about 15–20 minutes, until the vegetables are tender but still hold their shape.
 4. In a small bowl, stir the sour cream with the whole-wheat flour and a few tablespoons of cold water until smooth. Temper it with a ladle of the hot liquid from the pan, mix well, then pour it into the stew in a thin stream while stirring constantly. Bring back to the boil and simmer gently for another 2–3 minutes, until the főzelék is velvety and thick.
-5. While the stew thickens, heat the olive oil in a frying pan. Add the bread cubes, season lightly with salt and pepper and toast over medium heat, shaking the pan often, for 4–5 minutes until evenly golden and crisp.
+5. While the stew thickens, heat the olive oil in a frying pan. Add the bread cubes, season lightly with pepper and toast over medium heat, shaking the pan often, for 4–5 minutes until evenly golden and crisp.
 6. Ladle the hot stew into deep plates. Pile the freshly toasted bread cubes on top and sprinkle generously with chopped fresh parsley. Serve immediately.
 7. Cooked vegetables left over from a soup work too: add them in the last 5 minutes, before thickening.
 8. Toss the bread cubes with a clove of garlic or a pinch of smoked paprika in the pan for extra character.

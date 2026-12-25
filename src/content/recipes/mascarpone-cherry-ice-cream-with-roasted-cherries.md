@@ -81,16 +81,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 1 pinch sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 297
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 28.4
     fiber_g: 1.1
     sugar_g: 25.8
-    sodium_mg: 45
+    sodium_mg: 23
     availableCarb_g: 26.5
   glycemic:
     gi: 53
@@ -124,13 +114,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.7
+    nrf: -6.4
     nr: 22.5
-    lim: 29.3
+    lim: 29
     penalties:
       satFat: 16.8
       freeSugar: 11.8
-      sodium: 0.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "mascarpone"
@@ -189,7 +179,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the cherries, halve them, remove the stones and stalks. Mix them with the honey and the starch, then roast them in an ovenproof dish in an oven preheated to 200 °C for 40 minutes. Leave the roasted cherries to cool completely, ideally overnight in the fridge.
-2. Mix the mascarpone thoroughly with the cream, the honey, the salt and the scraped vanilla seeds. Chill this mixture well in the fridge too (overnight if you can).
+2. Mix the mascarpone thoroughly with the cream, the honey and the scraped vanilla seeds. Chill this mixture well in the fridge too (overnight if you can).
 3. The next day, pour the mixture into an ice-cream maker and churn according to the machine's instructions. When the ice cream is almost ready, add the cold roasted cherries and mix only briefly so the fruit stays in pieces. Transfer to a lidded container and keep in the freezer. Leave to soften for 15 minutes before serving.
 4. Without an ice-cream maker: put the chilled mixture into the freezer in a bowl and stir it well or whisk it every 30 minutes until it reaches the texture you want. Fold in the roasted cherries at the end.
 5. Stir the juice from the roasted cherries into the ice cream as well for a more intense flavour and a pretty marbled colour.

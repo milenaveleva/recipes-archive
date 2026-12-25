@@ -94,16 +94,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Seasoning and fats
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Seasoning and fats
     quantity: 1
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 66.2
     fiber_g: 11.3
     sugar_g: 3
-    sodium_mg: 796
+    sodium_mg: 224
     availableCarb_g: 54.8
   glycemic:
     gi: 48
@@ -155,26 +145,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
-    nr: 37.4
-    lim: 11.5
+    nrf: 30.7
+    nr: 37.3
+    lim: 6.6
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 6.8
+      sodium: 1.9
     coverage: 0.76
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -257,8 +247,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of generously salted water to the boil for the tagliatelle. Clean the wild mushrooms with a soft brush or kitchen paper (do not soak them, or they absorb water), then cut the larger ones into thick slices and leave the smaller ones whole. Thinly slice the garlic, finely chop the parsley and strip the thyme leaves from the sprigs.
-2. In a large, heavy frying pan heat the 2 tablespoons of olive oil with half of the remaining olive oil over medium-high heat. When the pan is hot, add the mushrooms in a single layer. Fry for 4–5 minutes without shaking, until a nice golden crust forms. Then season with salt and freshly ground black pepper and turn them over.
+1. Bring a large pot of water to the boil for the tagliatelle. Clean the wild mushrooms with a soft brush or kitchen paper (do not soak them, or they absorb water), then cut the larger ones into thick slices and leave the smaller ones whole. Thinly slice the garlic, finely chop the parsley and strip the thyme leaves from the sprigs.
+2. In a large, heavy frying pan heat the 2 tablespoons of olive oil with half of the remaining olive oil over medium-high heat. When the pan is hot, add the mushrooms in a single layer. Fry for 4–5 minutes without shaking, until a nice golden crust forms. Then season with freshly ground black pepper and turn them over.
 3. Add the sliced garlic and fresh thyme to the mushrooms. Fry for 1 more minute, until the garlic is fragrant, taking care it does not burn. Pour in the stock and lemon juice and let it bubble almost completely away in 1–2 minutes, lifting the browned bits from the bottom of the pan.
 4. Meanwhile drop the tagliatelle into the rapidly boiling water and cook until al dente (1 minute less than the time on the packet). Before draining, scoop out and set aside 150–200 ml of the starchy cooking water.
 5. Put the drained hot tagliatelle straight into the mushroom pan. Add the remaining olive oil, half of the grated Parmesan and about 100 ml of the reserved cooking water. Over medium heat, shake and toss the pasta quickly for 1–2 minutes, until the oil, starchy water and Parmesan form a silky, creamy emulsion on the strands.

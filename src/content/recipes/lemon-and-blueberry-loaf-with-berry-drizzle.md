@@ -101,16 +101,6 @@ ingredients:
     fdcId: 169698
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Cake
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the tin
     group: Cake
     quantity: 0.5
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 60.9
     fiber_g: 3.9
     sugar_g: 38
-    sodium_mg: 133
+    sodium_mg: 120
     availableCarb_g: 57
   glycemic:
     gi: 62
@@ -189,7 +179,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -200,13 +190,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.4
+    nrf: 4.6
     nr: 28.4
-    lim: 23.9
+    lim: 23.8
     penalties:
       satFat: 2
       freeSugar: 20.2
-      sodium: 1.7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "honey"
@@ -276,7 +266,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 175 °C (top and bottom heat). Grease a loaf tin with olive oil and dust it with flour.
 2. Beat the egg yolks with the honey and vanilla extract until pale and light.
-3. In another bowl, mix the flour with the baking powder and salt.
+3. In another bowl, mix the flour with the baking powder.
 4. Stir the cream and the grated lemon zest into the egg mixture.
 5. Then add the flour mixture and the lemon juice alternately, in several portions, and mix well.
 6. Whisk the egg whites to stiff peaks and fold them carefully into the batter with a spatula.

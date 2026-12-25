@@ -63,15 +63,6 @@ ingredients:
     fdcId: 84006136
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 280
@@ -82,7 +73,7 @@ nutrition:
     carbs_g: 30.3
     fiber_g: 3.7
     sugar_g: 13.3
-    sodium_mg: 17
+    sodium_mg: 5
     availableCarb_g: 26.6
   glycemic:
     gi: 56
@@ -105,13 +96,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.8
+    nrf: 22
     nr: 32.5
-    lim: 10.7
+    lim: 10.5
     penalties:
       satFat: 5
       freeSugar: 5.4
-      sodium: 0.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
@@ -175,7 +166,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Line a 20 × 20 cm tin with baking paper.
-2. In a bowl, mix the peanut butter with the runny honey and a pinch of salt until smooth.
+2. In a bowl, mix the peanut butter with the runny honey until smooth.
 3. Roughly chop the dried cranberries and almonds, then add them to the peanut butter mixture with the oats and pumpkin seeds.
 4. Mix everything thoroughly into a sticky, crumbly mass, then tip it into the tin. Spread it evenly and press down firmly with the base of a glass to make a compact, smooth layer.
 5. Chill for at least 2 hours to set, then cut into 12 even bars with a sharp knife.

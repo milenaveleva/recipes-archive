@@ -107,15 +107,6 @@ ingredients:
     fdcId: 9000175
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 611
@@ -126,7 +117,7 @@ nutrition:
     carbs_g: 63.4
     fiber_g: 7.4
     sugar_g: 17.9
-    sodium_mg: 118
+    sodium_mg: 80
     availableCarb_g: 56
   glycemic:
     gi: 65
@@ -149,13 +140,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.2
+    nrf: 9.5
     nr: 29.6
-    lim: 20.4
+    lim: 20.1
     penalties:
       satFat: 14.7
       freeSugar: 4.8
-      sodium: 0.8
+      sodium: 0.6
     coverage: 0.99
     energySources:
       - name: "whole-wheat flour"
@@ -213,7 +204,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -226,10 +216,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Sift the flour into a bowl with a pinch of salt. Add the eggs, beetroot juice and oil.
+1. Sift the flour into a bowl. Add the eggs, beetroot juice and oil.
 2. Knead into a smooth, elastic dough. If it is too sticky, add a little more flour. Wrap it in cling film and rest it in the fridge for 30 minutes.
 3. Roll the rested dough out thinly (about 1–2 mm) and cut out hearts.
-4. Cook the hearts in lightly salted water with a drop of oil. Once they float to the surface, cook them for another 1–2 minutes, then drain.
+4. Cook the hearts in water with a drop of oil. Once they float to the surface, cook them for another 1–2 minutes, then drain.
 5. In a bowl, beat the mascarpone with the honey, rose water and lemon zest until smooth.
 6. Serve the cooked pasta hearts with the cream, decorated with edible flowers and crushed freeze-dried raspberries.
 7. The more beetroot juice you add, the deeper the pink of the dough.

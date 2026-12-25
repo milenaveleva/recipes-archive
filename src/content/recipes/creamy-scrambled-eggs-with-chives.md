@@ -50,16 +50,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 359
@@ -70,7 +60,7 @@ nutrition:
     carbs_g: 1.8
     fiber_g: 0.3
     sugar_g: 1
-    sodium_mg: 599
+    sodium_mg: 217
     availableCarb_g: 1.5
   glycemic:
     gi: 10
@@ -82,24 +72,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 21.3
+    nrf: 25.9
     nr: 38
-    lim: 16.7
+    lim: 12.1
     penalties:
       satFat: 9.5
       freeSugar: 0
-      sodium: 7.2
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -176,4 +166,4 @@ createdAt: "2026-12-22"
 
 1. Crack the eggs into a bowl, pour in the cream and beat lightly with a fork.
 2. Heat a frying pan over low heat, pour in the egg mixture and keep scraping it up from the bottom with a spatula. After about 3 minutes, when the eggs start to set, add the olive oil while stirring constantly.
-3. After another minute and a half, take the pan off the heat. Season with salt to taste, stir, and finally sprinkle with the finely chopped fresh chives.
+3. After another minute and a half, take the pan off the heat. Stir, and finally sprinkle with the finely chopped fresh chives.

@@ -101,13 +101,6 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 264
@@ -118,7 +111,7 @@ nutrition:
     carbs_g: 38
     fiber_g: 4.5
     sugar_g: 9.7
-    sodium_mg: 688
+    sodium_mg: 402
     availableCarb_g: 33.4
   glycemic:
     gi: 42
@@ -129,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
+    nrf: 37
     nr: 59.3
-    lim: 27
+    lim: 22.3
     penalties:
       satFat: 15.5
       freeSugar: 0.2
-      sodium: 11.3
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"

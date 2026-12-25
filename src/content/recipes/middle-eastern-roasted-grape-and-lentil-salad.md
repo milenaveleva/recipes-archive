@@ -115,16 +115,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Fresh herbs and dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ½ tsp ground black pepper
     group: Fresh herbs and dressing
     quantity: 0.5
@@ -145,7 +135,7 @@ nutrition:
     carbs_g: 60
     fiber_g: 10
     sugar_g: 14.7
-    sodium_mg: 1167
+    sodium_mg: 586
     availableCarb_g: 50
   glycemic:
     gi: 38
@@ -157,25 +147,25 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 4
     band: low
-    nrf: 27.2
+    nrf: 31.5
     nr: 42.1
-    lim: 14.9
+    lim: 10.6
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 8.7
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -189,7 +179,7 @@ nutrition:
   micronutrients:
     vitK: 222
     copper: 76
-    manganese: 76
+    manganese: 75
     folate: 56
     thiamin: 41
     riboflavin: 37
@@ -259,10 +249,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and roasting:** Preheat the oven to 200 °C (400 °F). Wash the grapes, drain them and toss with 1 tablespoon of extra virgin olive oil, a pinch of salt and freshly ground black pepper. Spread on a baking tray lined with baking paper and roast for 15–20 minutes until the grapes are soft, burst and beautifully caramelised.
-2. Rinse the lentils thoroughly, then put them in a pot with three times their volume of lightly salted water. Bring to a boil, then simmer on low heat for 20–25 minutes until tender but still pleasantly firm (al dente). Drain and let cool to room temperature.
+1. **Preparation and roasting:** Preheat the oven to 200 °C (400 °F). Wash the grapes, drain them and toss with 1 tablespoon of extra virgin olive oil and a pinch of freshly ground black pepper. Spread on a baking tray lined with baking paper and roast for 15–20 minutes until the grapes are soft, burst and beautifully caramelised.
+2. Rinse the lentils thoroughly, then put them in a pot with three times their volume of water. Bring to a boil, then simmer on low heat for 20–25 minutes until tender but still pleasantly firm (al dente). Drain and let cool to room temperature.
 3. Meanwhile, sauté the thinly sliced red onion in a pan with 1 tablespoon of olive oil over medium heat for 8–10 minutes until golden and sweet. Toast the walnuts in a dry pan for 3 minutes until fragrant, then chop them roughly.
-4. **Assembly and serving:** Make the dressing: in a small bowl, mix the remaining 2 tablespoons of extra virgin olive oil, the freshly squeezed lemon juice, ground cumin, salt and black pepper.
+4. **Assembly and serving:** Make the dressing: in a small bowl, mix the remaining 2 tablespoons of extra virgin olive oil, the freshly squeezed lemon juice, ground cumin and black pepper.
 5. In a large salad bowl, combine the cooked lentils, caramelised red onion, washed fresh baby spinach, and the finely chopped parsley and mint. Pour over the spiced lemon-olive oil dressing and fold gently.
 6. Pile the hot oven-caramelised grapes on top of the salad, crumble the creamy feta over it and sprinkle with the crisp-toasted walnuts. Serve lukewarm.
 7. For the grapes, choose seedless red or black grapes, as the darker skin gives deeper, caramel flavours when roasted.

@@ -90,16 +90,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Braising and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Braising and seasoning
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 71.6
     fiber_g: 26
     sugar_g: 14
-    sodium_mg: 1539
+    sodium_mg: 1462
     availableCarb_g: 45.5
   glycemic:
     gi: 33
@@ -174,13 +164,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47
+    nrf: 47.4
     nr: 65.4
-    lim: 18.4
+    lim: 18
     penalties:
       satFat: 9.4
       freeSugar: 0.2
-      sodium: 8.9
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "borlotti beans"
@@ -269,7 +259,7 @@ createdAt: "2026-12-22"
 2. Peel the carrots and slice them thinly. Wash and halve the cherry tomatoes. Slice the red onion into very thin half-moons and finely chop the garlic.
 3. Rinse and drain the parsley well, then chop it finely. Squeeze the lemon.
 4. Heat 20 ml of olive oil in a deep frying pan. Add the sliced carrots and the garlic and cook over medium heat for 3–4 minutes, until the carrots soften slightly.
-5. Add the rinsed and drained beans, the ground cumin, salt and freshly ground black pepper. Pour in about 100 ml of water, cover and simmer over low heat for 5–7 minutes so the flavours come together. Then uncover, let the excess liquid evaporate and leave the spiced beans to cool to room temperature.
+5. Add the rinsed and drained beans, the ground cumin and freshly ground black pepper. Pour in about 100 ml of water, cover and simmer over low heat for 5–7 minutes so the flavours come together. Then uncover, let the excess liquid evaporate and leave the spiced beans to cool to room temperature.
 6. In a large salad bowl, toss the cooled beans with the halved cherry tomatoes, the sliced red onion and three quarters of the chopped parsley.
 7. Drizzle with the freshly squeezed lemon juice and the remaining 20 ml of olive oil and mix gently.
 8. To serve, crumble the feta over the top and sprinkle with the remaining parsley. Serve lukewarm or cool, on its own or with whole-wheat pita.

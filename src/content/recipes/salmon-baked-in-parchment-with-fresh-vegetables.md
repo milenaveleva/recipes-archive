@@ -94,15 +94,6 @@ ingredients:
     fdcId: 168384
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 629
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 30.3
     fiber_g: 9
     sugar_g: 8.2
-    sodium_mg: 1351
+    sodium_mg: 188
     availableCarb_g: 21.3
   glycemic:
     gi: 28
@@ -124,25 +115,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.5
-    nr: 59.2
-    lim: 15.7
+    score: 7
+    band: high
+    nrf: 51.4
+    nr: 59.1
+    lim: 7.7
     penalties:
       satFat: 6.4
       freeSugar: 0
-      sodium: 9.3
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -173,7 +164,7 @@ nutrition:
     manganese: 33
     magnesium: 31
     choline: 28
-    zinc: 19
+    zinc: 18
     iron: 15
   processing:
     minimallyProcessedPct: 100
@@ -227,8 +218,8 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Spread out a sheet of baking paper in front of you.
-2. Cut the sweet potato and carrot into thin slices and slice the spring onion lengthways into strips. Pile these vegetables and the peas, in their pods, onto one half of the baking paper. Drizzle thinly with olive oil and salt lightly.
-3. Salt both sides of the salmon fillets and place them on top of the vegetables.
+2. Cut the sweet potato and carrot into thin slices and slice the spring onion lengthways into strips. Pile these vegetables and the peas, in their pods, onto one half of the baking paper. Drizzle thinly with olive oil.
+3. Place them on top of the vegetables.
 4. Fold the other half of the baking paper over the vegetables and fish and fold the edges over all the way round, so you end up with a half-moon parcel.
 5. Bake in an oven preheated to 200 °C for 20-25 minutes until done.
 6. Serve the fish and vegetables with fresh salad.

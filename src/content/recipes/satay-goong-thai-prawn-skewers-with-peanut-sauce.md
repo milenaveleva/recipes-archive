@@ -283,7 +283,7 @@ createdAt: "2026-12-22"
 
 1. If you are using wooden skewers, soak them in cold water for at least 20 minutes so they do not burn. Rinse and drain the prawns. Finely grate the garlic and fresh ginger.
 2. In a bowl, mix 100 ml of the coconut milk with 1 tablespoon of curry paste, the soy sauce and the grated garlic and ginger. Toss the prawns in the marinade and leave them in the fridge for 15–20 minutes.
-3. Cook the brown jasmine rice in twice its volume of lightly salted water until tender, about 25–30 minutes, then keep warm under a lid. Slice the cucumber into thin rounds.
+3. Cook the brown jasmine rice in twice its volume of water until tender, about 25–30 minutes, then keep warm under a lid. Slice the cucumber into thin rounds.
 4. For the peanut sauce, warm the remaining 100 ml of coconut milk with the remaining tablespoon of curry paste in a small pan over low heat. Stir in the peanut butter and the honey.
 5. Stir constantly for 2–3 minutes until the sauce is smooth and thick. Take off the heat and season with the juice of half the lime.
 6. Thread the marinated prawns onto the soaked skewers, 3–4 per skewer. Heat the sunflower oil in a grill pan or frying pan over high heat.

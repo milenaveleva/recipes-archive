@@ -113,15 +113,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 963
@@ -132,7 +123,7 @@ nutrition:
     carbs_g: 96.3
     fiber_g: 17.6
     sugar_g: 25.7
-    sodium_mg: 1459
+    sodium_mg: 1383
     availableCarb_g: 78.7
   glycemic:
     gi: 45
@@ -144,7 +135,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +147,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.3
+    nrf: 51.6
     nr: 67.7
-    lim: 16.4
+    lim: 16.1
     penalties:
       satFat: 8.6
       freeSugar: 1.2
-      sodium: 6.6
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
@@ -242,5 +233,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the carrots thoroughly. If they are thick, halve them lengthways. In a bowl, mix half the pesto with most of the olive oil and coat the carrots with it. Cook them in an air fryer at 160 °C for 30 minutes. Alternatively, roast them on a lined baking tray in an oven preheated to 180 °C for about 40 minutes, until tender.
-2. Meanwhile, mix the Greek yogurt with the honey, salt, pepper and garlic granules.
+2. Meanwhile, mix the Greek yogurt with the honey, pepper and garlic granules.
 3. To serve, spread the seasoned yogurt over the plates. Pile the roasted carrots on top and scatter with the chopped olives, the chopped parsley and the remaining pesto. Place the burrata on top with the roughly chopped almonds. Drizzle with the rest of the olive oil and serve with toasted pita.

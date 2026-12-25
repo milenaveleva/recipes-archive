@@ -112,15 +112,6 @@ ingredients:
     fdcId: 171186
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -146,7 +137,7 @@ nutrition:
     carbs_g: 59.6
     fiber_g: 10.6
     sugar_g: 13.7
-    sodium_mg: 855
+    sodium_mg: 473
     availableCarb_g: 46.8
   glycemic:
     gi: 62
@@ -157,8 +148,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -168,15 +159,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.6
-    nr: 61
-    lim: 15.4
+    score: 7
+    band: high
+    nrf: 49.2
+    nr: 60.9
+    lim: 11.7
     penalties:
       satFat: 4.2
       freeSugar: 3
-      sodium: 8.2
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -260,8 +251,8 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Preheat the oven to 235 °C and line a baking tray with baking paper. Break the cauliflower into small florets and set aside.
-2. In a bowl, mix the flour with the paprika, garlic powder and a pinch of salt. Add water and stir into a smooth, thick batter. Add the cauliflower florets and toss so they are coated all over.
+2. In a bowl, mix the flour with the paprika and garlic powder. Add water and stir into a smooth, thick batter. Add the cauliflower florets and toss so they are coated all over.
 3. Spread the battered cauliflower on the tray with a little space between the pieces. Bake in the preheated oven for 25 minutes, turning halfway through so they crisp evenly.
 4. Meanwhile, make the buffalo sauce: warm the olive oil with the honey, then stir in the sriracha.
 5. When the cauliflower is baked, brush it with the buffalo sauce on all sides and return it to the oven for another 10 minutes, taking care that it doesn't burn.
-6. Finally, make the yogurt dip: mix the yogurt with the pressed garlic, the lime juice, the finely chopped parsley, and salt to taste.
+6. Finally, make the yogurt dip: mix the yogurt with the pressed garlic, the lime juice, the finely chopped parsley.

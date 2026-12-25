@@ -90,15 +90,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1.2 l water
     quantity: 1.2
     unit: l
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 66.8
     fiber_g: 4.8
     sugar_g: 2.6
-    sodium_mg: 325
+    sodium_mg: 287
     availableCarb_g: 61.6
   glycemic:
     gi: 68
@@ -131,7 +122,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +134,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.6
+    nrf: 15.8
     nr: 23.3
-    lim: 7.8
+    lim: 7.6
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -224,8 +215,8 @@ createdAt: "2026-12-22"
 2. Finely chop the shallot. Cut part of the cleaned mushrooms (about 200 g) into 1 cm cubes for the risotto and slice the rest for the garnish.
 3. Heat 3 tablespoons of olive oil in a pan over a medium heat. Add the shallot and cook until translucent (do not let it brown). Add the rice and toast it for 2 minutes, stirring constantly, until the edges of the grains turn translucent.
 4. Pour in the broth and let it evaporate completely, stirring constantly.
-5. Add the diced mushrooms, season with salt and pour in enough hot water (or stock) to just cover the rice. Stir often and let the rice absorb the liquid.
+5. Add the diced mushrooms and pour in enough hot water (or stock) to just cover the rice. Stir often and let the rice absorb the liquid.
 6. When the liquid has almost gone, add another ladleful, and repeat until the rice is al dente (soft outside, still slightly firm in the centre). Brown rice takes about 35–40 minutes.
-7. When half of the last addition of liquid has been absorbed, take the pan off the heat. Stir in the Parmesan, then add the 5½ tbsp olive oil a little at a time and stir until creamy. Finally add the remaining olive oil. If it is too thick, loosen it with a little hot water. Season with salt and pepper to taste. Leave to rest for 1 minute.
-8. Heat a little olive oil in a frying pan over a high heat and fry the reserved mushroom slices for 2 minutes, stirring constantly, until golden. Season with salt and pepper.
+7. When half of the last addition of liquid has been absorbed, take the pan off the heat. Stir in the Parmesan, then add the 5½ tbsp olive oil a little at a time and stir until creamy. Finally add the remaining olive oil. If it is too thick, loosen it with a little hot water. Season with pepper to taste. Leave to rest for 1 minute.
+8. Heat a little olive oil in a frying pan over a high heat and fry the reserved mushroom slices for 2 minutes, stirring constantly, until golden. Season with pepper.
 9. Serve the creamy risotto in deep plates, with the fried mushroom slices piled on top. Garnish with fresh herbs if you like.

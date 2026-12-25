@@ -1,6 +1,6 @@
 ---
 title: Chaga Date Latte
-description: A frothy hot drink of chaga powder blended with Medjool dates, almond milk and a pinch of salt, finished with an optional swirl of date caramel.
+description: A frothy hot drink of chaga powder blended with Medjool dates and almond milk, finished with an optional swirl of date caramel.
 imageUrl: https://www.medicalmedium.com/blog-images-optimised/salted-caramel-date-chaga-latte.jpg
 imageAlt: Chaga Date Latte
 source:
@@ -42,16 +42,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ cup almond milk, unsweetened
     quantity: 0.5
     unit: cup
@@ -103,7 +93,7 @@ nutrition:
     carbs_g: 51.5
     fiber_g: 5.1
     sugar_g: 45
-    sodium_mg: 340
+    sodium_mg: 54
     availableCarb_g: 46.4
   glycemic:
     gi: 50
@@ -120,19 +110,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.1
+    nrf: 16.1
     nr: 28.2
-    lim: 18.1
+    lim: 12.1
     penalties:
       satFat: 0.1
       freeSugar: 10.8
-      sodium: 7.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "Medjool dates"
@@ -175,7 +165,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -189,5 +178,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. For the date sauce, blend the dates, warm water and vanilla until smooth, scraping down the sides as needed.
-2. Blend the chaga powder, hot water, dates, salt and almond milk for about 30 seconds until creamy and foamy.
+2. Blend the chaga powder, hot water, dates and almond milk for about 30 seconds until creamy and foamy.
 3. Pour into cups, drizzle with the date sauce and serve hot.

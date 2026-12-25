@@ -262,7 +262,7 @@ updatedAt: "2026-12-22"
 
 1. Cook the shallots in a large non-stick pan over medium-high heat for 5–8 minutes until soft and browned. Add the garlic and curry paste and stir for 1–2 minutes until fragrant.
 2. Pour in the broth and coconut milk, add the honey, lemongrass, lime leaves and vegetables, and stir. Simmer for 10–15 minutes until the vegetables are tender.
-3. Stir in the coconut aminos, if using, and the lime juice, then taste and add more lime or a pinch of salt as you like. Lift out the lemongrass.
+3. Stir in the coconut aminos, if using, and the lime juice, then taste and add more lime as you like. Lift out the lemongrass.
 4. Meanwhile, steam the cauliflower rice for 5 minutes until just tender.
 5. Serve the curry over the cauliflower rice, scattered with Thai basil.
 6. Bell pepper, carrot, broccoli or cauliflower can replace some of the zucchini.

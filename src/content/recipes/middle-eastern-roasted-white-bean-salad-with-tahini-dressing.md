@@ -148,16 +148,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: Spices and pantry
     quantity: 0.5
@@ -178,7 +168,7 @@ nutrition:
     carbs_g: 50.6
     fiber_g: 13
     sugar_g: 10.8
-    sodium_mg: 2107
+    sodium_mg: 962
     availableCarb_g: 37.6
   glycemic:
     gi: 26
@@ -189,26 +179,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 49
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 4
-    band: low
-    nrf: 28.6
+    score: 5
+    band: moderate
+    nrf: 34.5
     nr: 47.9
-    lim: 19.4
+    lim: 13.4
     penalties:
       satFat: 8.2
       freeSugar: 0.1
-      sodium: 11
+      sodium: 5
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
@@ -231,7 +221,7 @@ nutrition:
     zinc: 48
     folate: 46
     magnesium: 44
-    iron: 40
+    iron: 39
     calcium: 38
     vitB12: 35
     vitB6: 34
@@ -294,9 +284,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Preheat the oven to 200 °C (180 °C fan). Rinse the beans in cold water, then dry them thoroughly with kitchen paper: this is the secret of a crisp texture. On a baking tray, toss the beans with 2 tablespoons of the olive oil, the cumin, half a teaspoon of the salt and some freshly ground black pepper. Roast for 20–25 minutes until golden and crisp on the outside.
+2. Preheat the oven to 200 °C (180 °C fan). Rinse the beans in cold water, then dry them thoroughly with kitchen paper: this is the secret of a crisp texture. On a baking tray, toss the beans with 2 tablespoons of the olive oil, the cumin and some freshly ground black pepper. Roast for 20–25 minutes until golden and crisp on the outside.
 3. Meanwhile, toast the flaked almonds in a dry frying pan over medium heat for 2–3 minutes until golden, taking care not to burn them, then tip them into a small bowl to cool.
-4. For the dressing, stir the tahini until smooth with the freshly squeezed lemon juice, the crushed garlic, the remaining olive oil and a pinch of salt and pepper. Add 2–3 tablespoons of cold water until you have a silky, easily pourable texture.
+4. For the dressing, stir the tahini until smooth with the freshly squeezed lemon juice, the crushed garlic, the remaining olive oil and a pinch of pepper. Add 2–3 tablespoons of cold water until you have a silky, easily pourable texture.
 5. Halve or quarter the cherry tomatoes, cut the cucumber into half-moons or small cubes and slice the red onion into thin strips. Finely chop the fresh parsley and mint.
 6. In a large bowl, toss together the fresh vegetables and herbs. Pile the still-warm crisp spiced beans from the oven on top.
 7. Crumble over the creamy feta, sprinkle with the toasted almonds, then drizzle generously with the lemon-tahini dressing. Serve straight away, while still warm.

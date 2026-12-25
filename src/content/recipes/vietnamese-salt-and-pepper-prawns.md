@@ -1,6 +1,6 @@
 ---
 title: Vietnamese Salt and Pepper Prawns
-description: Crisp starch-coated prawns tossed in a hot wok with garlic, red chilli, spring onion and a salt, pepper and honey seasoning, served with jasmine rice, cucumber and lime.
+description: Crisp starch-coated prawns tossed in a hot wok with garlic, red chilli, spring onion and a pepper and honey seasoning, served with jasmine rice, cucumber and lime.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_13991_1790039165757_vietnamese-salt-and-pepper-shrimp_cba2ec7e.jpg
 source:
   name: kifli.hu
@@ -70,16 +70,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Salt and pepper prawns
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp honey
     group: Salt and pepper prawns
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 89.1
     fiber_g: 5.3
     sugar_g: 10
-    sodium_mg: 1318
+    sodium_mg: 173
     availableCarb_g: 83.7
   glycemic:
     gi: 62
@@ -149,26 +139,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22
+    nrf: 30
     nr: 35.6
-    lim: 13.6
+    lim: 5.6
     penalties:
       satFat: 2.5
       freeSugar: 2
-      sodium: 9.2
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -249,11 +239,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash and peel the prawns, then pat them thoroughly dry with kitchen paper (this is the secret of perfect crispness). In a bowl, toss the prawns with the cornstarch, a pinch of the salt and a little of the black pepper so they are thinly coated.
-2. Cook the brown jasmine rice in twice its volume of lightly salted water for 30–35 minutes until tender, then keep warm under a lid. Finely chop the garlic and the deseeded red chilli and thinly slice the spring onions. In a small bowl, mix the seasoning: the rest of the salt and black pepper with the honey. Slice the cucumber into fresh rounds and cut the lime into wedges.
+1. Wash and peel the prawns, then pat them thoroughly dry with kitchen paper (this is the secret of perfect crispness). In a bowl, toss the prawns with the cornstarch and a little of the black pepper so they are thinly coated.
+2. Cook the brown jasmine rice in twice its volume of water for 30–35 minutes until tender, then keep warm under a lid. Finely chop the garlic and the deseeded red chilli and thinly slice the spring onions. In a small bowl, mix the seasoning: the black pepper with the honey. Slice the cucumber into fresh rounds and cut the lime into wedges.
 3. Heat the sunflower oil in a wok or deep frying pan over high heat. When the oil is hot, carefully add the coated prawns in a single layer and fry for 1½–2 minutes on each side until golden and crisp. Lift out onto a plate lined with kitchen paper to drain.
 4. Pour the excess oil out of the pan, leaving just a thin layer (about 1 tablespoon). Add the chopped garlic, red chilli and the white parts of the spring onions to the hot pan and stir-fry quickly for 30 seconds until intensely fragrant.
-5. Return the crispy prawns to the pan with the spring onion greens. Sprinkle evenly with the salt, pepper and honey seasoning and toss vigorously in the hot wok for 30–40 seconds so the seasoning and aromatics coat every prawn.
-6. Serve the hot, fragrant salt and pepper prawns straight away with steaming jasmine rice, fresh cucumber slices and lime wedges. Squeeze the lime over the prawns just before eating.
+5. Return the crispy prawns to the pan with the spring onion greens. Sprinkle evenly with the pepper and honey seasoning and toss vigorously in the hot wok for 30–40 seconds so the seasoning and aromatics coat every prawn.
+6. Serve the hot, fragrant pepper prawns straight away with steaming jasmine rice, fresh cucumber slices and lime wedges. Squeeze the lime over the prawns just before eating.
 7. Drying the prawns is essential: moisture turns to steam in the pan and stops a crisp crust from forming. Always pat them well with kitchen paper before coating.
-8. For the traditional Vietnamese 'Muối Tiêu Chanh' dip, mix salt, black pepper and freshly squeezed lime juice in a small bowl: the citrusy, salty combination is the perfect partner for the crisp prawns.
+8. For the traditional Vietnamese 'Muối Tiêu Chanh' dip, mix black pepper and freshly squeezed lime juice in a small bowl: the citrusy, peppery combination is the perfect partner for the crisp prawns.

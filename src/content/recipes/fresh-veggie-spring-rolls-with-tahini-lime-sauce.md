@@ -321,4 +321,4 @@ updatedAt: "2026-12-22"
 2. Fill a wide shallow dish with warm water. Dip one rice paper at a time for about 30 seconds, until it is soft and bendy but not falling apart, then lay it flat on the work surface.
 3. Arrange a little of each filling across the third of the paper nearest you. Fold in the sides, then roll away from you, keeping it tight; the paper seals itself.
 4. Repeat with the rest of the papers and filling. Serve the rolls whole or halved, scattered with sesame seeds if using, with the sauce alongside.
-5. If you leave out the coconut aminos, season the sauce with a pinch of sea salt.
+5. If you leave out the coconut aminos.

@@ -135,14 +135,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -161,7 +153,7 @@ nutrition:
     carbs_g: 53.1
     fiber_g: 8.2
     sugar_g: 7.3
-    sodium_mg: 970
+    sodium_mg: 779
     availableCarb_g: 44.9
   glycemic:
     gi: 40
@@ -173,7 +165,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -185,13 +177,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
+    nrf: 46.4
     nr: 57.1
-    lim: 12.6
+    lim: 10.7
     penalties:
       satFat: 2.1
       freeSugar: 0.9
-      sodium: 9.6
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"

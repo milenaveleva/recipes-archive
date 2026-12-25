@@ -109,16 +109,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Vinaigrette
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Vinaigrette
     item: black pepper
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 80.9
     fiber_g: 11.8
     sugar_g: 15.5
-    sodium_mg: 482
+    sodium_mg: 196
     availableCarb_g: 69.1
   glycemic:
     gi: 49
@@ -149,7 +139,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -161,13 +151,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
-    nr: 44.5
-    lim: 7
+    nrf: 39.4
+    nr: 44.4
+    lim: 5.1
     penalties:
       satFat: 2.7
       freeSugar: 1
-      sodium: 3.3
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -252,8 +242,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Simmer the lentils in plenty of water until tender, about 20–30 minutes; drain.
-2. Rinse the quinoa, put it in a pan with twice its volume of water and a pinch of salt, bring to the boil, then cover and simmer for 12–15 minutes until the water is absorbed. Spread it out on a plate to cool.
-3. Shake the olive oil, lemon juice, mustard, honey, salt and pepper together in a jar to make the vinaigrette.
+2. Rinse the quinoa, put it in a pan with twice its volume of water, bring to the boil, then cover and simmer for 12–15 minutes until the water is absorbed. Spread it out on a plate to cool.
+3. Shake the olive oil, lemon juice, mustard, honey and pepper together in a jar to make the vinaigrette.
 4. Put the kale in a large bowl with about 2 tablespoons of the vinaigrette and rub it with your hands for a minute or two until it softens and darkens.
 5. Add the cooled quinoa, the lentils, walnuts, dates and chilli flakes and mix.
 6. Pour over the remaining vinaigrette and toss just before serving; if you are making it ahead, dress it 10–15 minutes before it goes to the table.

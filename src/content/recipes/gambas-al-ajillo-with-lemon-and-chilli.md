@@ -211,7 +211,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Pat the shrimp dry with a paper towel, then season with sea salt. Let stand for at least 5–10 minutes.
+1. Pat the shrimp dry with a paper towel. Let stand for at least 5–10 minutes.
 2. Scatter the chopped garlic, chilli flakes and the parsley stalks, cut into small crunchy rings, into the cold oil. Turn the heat to medium and warm until the garlic starts to "dance". It must not brown, as it would turn bitter.
 3. Add the shrimp to the spiced oil. Cook over medium heat, stirring or shaking frequently, until they turn a bright reddish-pink; this takes about 2–3 minutes.
 4. Take the oil off the heat, squeeze in the lemon juice and stir well.

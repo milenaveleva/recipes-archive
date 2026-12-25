@@ -130,16 +130,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch fine salt
-    group: Tahini dressing
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Tahini dressing
     quantity: 1
@@ -171,7 +161,7 @@ nutrition:
     carbs_g: 51.4
     fiber_g: 10.6
     sugar_g: 6.8
-    sodium_mg: 839
+    sodium_mg: 801
     availableCarb_g: 40.8
   glycemic:
     gi: 66
@@ -182,8 +172,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.58
@@ -195,13 +185,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.4
+    nrf: 24.7
     nr: 38.2
-    lim: 13.7
+    lim: 13.5
     penalties:
       satFat: 7.3
       freeSugar: 0.2
-      sodium: 6.3
+      sodium: 6
     coverage: 0.58
     energySources:
       - name: "fresh shelled borlotti beans"
@@ -285,9 +275,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the fresh shelled beans in lightly salted boiling water until tender but still with a pleasant bite (about 12–15 minutes), then drain and leave to cool until lukewarm.
+1. Cook the fresh shelled beans in boiling water until tender but still with a pleasant bite (about 12–15 minutes), then drain and leave to cool until lukewarm.
 2. Slice the red onion into thin half-moons. Pick the crunchy seeds out of the pomegranate. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant and golden, then chop coarsely once cool. Chop the parsley and mint leaves finely.
-3. In a small bowl, stir together the tahini, the freshly squeezed lemon juice, the crushed garlic, the ground cumin, salt and pepper until smooth. Drizzle in the olive oil and 2–3 tablespoons cold water until you have a velvety, creamy dressing.
+3. In a small bowl, stir together the tahini, the freshly squeezed lemon juice, the crushed garlic, the ground cumin and pepper until smooth. Drizzle in the olive oil and 2–3 tablespoons cold water until you have a velvety, creamy dressing.
 4. In a large salad bowl, toss the cooked beans with the sliced onion and half of the fresh herbs. Pour over the silky tahini dressing and fold gently so the sauce coats every bean.
 5. Leave the salad to rest at room temperature for 10 minutes so the tender beans soak up the lemony, spiced flavours.
 6. Before serving, scatter over the crumbled feta, the toasted walnuts, the ruby pomegranate seeds and the remaining fresh herbs. Serve as a hearty main with warm whole-wheat pitta.

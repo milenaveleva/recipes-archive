@@ -50,16 +50,6 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp sea salt (optional)
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3 tbsp paprika
     quantity: 3
     unit: tbsp
@@ -79,7 +69,7 @@ nutrition:
     carbs_g: 86.3
     fiber_g: 13.5
     sugar_g: 5.2
-    sodium_mg: 1179
+    sodium_mg: 34
     availableCarb_g: 72.8
   glycemic:
     gi: 77
@@ -90,26 +80,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 8
     band: high
-    nrf: 68.1
-    nr: 81.9
-    lim: 13.8
+    nrf: 80.9
+    nr: 81.8
+    lim: 0.8
     penalties:
       satFat: 0.4
       freeSugar: 0
-      sodium: 13.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -122,7 +112,7 @@ nutrition:
     vitB6: 92
     vitC: 84
     copper: 62
-    potassium: 43
+    potassium: 42
     niacin: 36
     manganese: 36
     iron: 32
@@ -182,7 +172,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 180°C (350°F) and line a large baking sheet with baking paper.
 2. Steam the potatoes for 15–20 minutes until tender, then leave to cool for 10 minutes.
-3. Mash the potatoes until smooth with the jalapeño, garlic powder, onion powder and salt, if using.
+3. Mash the potatoes until smooth with the jalapeño, garlic powder and onion powder, if using.
 4. Shape tablespoons of the mash into balls, roll each in paprika and set them on the sheet.
 5. Bake for 15–20 minutes until they hold their shape, and serve hot.
 6. ½ tsp chipotle powder can replace the fresh jalapeño.

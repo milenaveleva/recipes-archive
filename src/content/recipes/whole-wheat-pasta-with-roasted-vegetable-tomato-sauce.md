@@ -120,15 +120,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 520
@@ -139,7 +130,7 @@ nutrition:
     carbs_g: 80
     fiber_g: 12.7
     sugar_g: 14
-    sodium_mg: 97
+    sodium_mg: 59
     availableCarb_g: 66.6
   glycemic:
     gi: 44
@@ -163,13 +154,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 74.1
+    nrf: 74.4
     nr: 77.3
-    lim: 3.2
+    lim: 2.9
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -249,7 +240,7 @@ createdAt: "2026-11-22"
 ## Method
 
 1. Preheat the oven to 195–200 °C and prepare a roughly 25 cm × 30 cm baking tray.
-2. Peel the onion and chop it roughly. Wash the zucchini, pepper and tomatoes, then cut them into larger cubes. Peel the carrots and slice them into thin rounds. Put all the cut vegetables in the tray. Add the peeled garlic cloves, the dried basil, 3 tablespoons of olive oil, salt and pepper. Toss thoroughly, then bake in the oven for 35–40 minutes.
-3. Meanwhile, bring water to the boil in a large pot for the pasta. When it boils, add salt and cook the whole-wheat pasta in it for the time stated on the packet (about 13–14 minutes). Before draining, set aside 100 ml of the cooking water.
+2. Peel the onion and chop it roughly. Wash the zucchini, pepper and tomatoes, then cut them into larger cubes. Peel the carrots and slice them into thin rounds. Put all the cut vegetables in the tray. Add the peeled garlic cloves, the dried basil, 3 tablespoons of olive oil and pepper. Toss thoroughly, then bake in the oven for 35–40 minutes.
+3. Meanwhile, bring water to the boil in a large pot for the pasta. When it boils and cook the whole-wheat pasta in it for the time stated on the packet (about 13–14 minutes). Before draining, set aside 100 ml of the cooking water.
 4. When the vegetables are roasted, take the tray out of the oven. Pour in the plant-based cooking cream and the reserved 100 ml of cooking water. Blend everything with a stick blender until creamy and smooth, then fold in the cooked pasta.
 5. Serve the pasta on plates, garnished with fresh basil leaves.

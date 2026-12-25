@@ -106,17 +106,6 @@ ingredients:
     fdcId: 9000109
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    group: Smoky eggplant
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 small eggplant, quartered and thinly sliced
     group: Smoky eggplant
     quantity: 1
@@ -207,7 +196,7 @@ nutrition:
     carbs_g: 99.3
     fiber_g: 9.7
     sugar_g: 12.2
-    sodium_mg: 184
+    sodium_mg: 41
     availableCarb_g: 89.5
   glycemic:
     gi: 53
@@ -224,20 +213,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
+    nrf: 34.2
     nr: 36.7
-    lim: 3.8
+    lim: 2.5
     penalties:
       satFat: 0.1
       freeSugar: 2
-      sodium: 1.7
+      sodium: 0.4
     coverage: 0.6
     energySources:
       - name: "brown rice elbow pasta"
@@ -255,10 +244,10 @@ nutrition:
     manganese: 25
     thiamin: 19
     vitA: 17
-    potassium: 17
     vitK: 16
     niacin: 16
     iron: 16
+    potassium: 16
     folate: 14
     magnesium: 13
     riboflavin: 11
@@ -317,7 +306,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 120°C (250°F) and line a large baking sheet with parchment.
-2. Stir the honey, lemon juice, tomato paste, garlic powder, paprika, onion powder, chipotle and salt together. Lay the eggplant slices on the sheet and brush both sides with the mixture.
+2. Stir the honey, lemon juice, tomato paste, garlic powder, paprika, onion powder and chipotle together. Lay the eggplant slices on the sheet and brush both sides with the mixture.
 3. Bake for 40–60 minutes, turning halfway, until crisp and a little charred at the edges. Cool, then chop into small pieces.
 4. Meanwhile, steam the potatoes and carrot over boiling water, covered, for 10–15 minutes until tender.
 5. Blend the potatoes and carrot with the onion powder, garlic, smoked paprika and lemon juice, adding the almond milk gradually until the sauce is smooth and pourable.

@@ -224,6 +224,6 @@ createdAt: "2026-12-22"
 1. Start by boiling the eggs, as the rest of the recipe comes together very quickly. Lower the eggs into boiling water and take them out after exactly 6 minutes so the yolks stay creamy. Cook the soba noodles according to the packet.
 2. Meanwhile heat the oil in a frying pan and lightly fry the sliced garlic, the finely chopped chilli and the grated ginger. Add the soy sauce, then the enoki mushrooms and the pak choi separated into leaves.
 3. Trim the enoki at the base before it goes into the pan, keeping the strands together. Fry the mushrooms and pak choi for only 1–2 minutes, then take them out of the pan. Turn the heat to the minimum, add the cooked soba noodles and toss.
-4. Return the pak choi to the noodles and mix. Divide the noodles between bowls and pour over the vegetable broth, heated separately. Season with salt if you like.
+4. Return the pak choi to the noodles and mix. Divide the noodles between bowls and pour over the vegetable broth, heated separately.
 5. Top the soup with the halved eggs and the enoki mushrooms. Garnish with fresh herbs or chilli flakes if you like.
 6. Soba noodles are made from buckwheat, which gives the soup a distinctive nutty flavour. Take care not to overcook them.

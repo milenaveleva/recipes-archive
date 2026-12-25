@@ -91,16 +91,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1/2 tsp black pepper
     group: Dressing and seasoning
     quantity: 0.5
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 70.7
     fiber_g: 10
     sugar_g: 9.2
-    sodium_mg: 998
+    sodium_mg: 426
     availableCarb_g: 59.6
   glycemic:
     gi: 47
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.7
+    score: 7
+    band: high
+    nrf: 49.5
     nr: 60
-    lim: 14.3
+    lim: 10.5
     penalties:
       satFat: 7.6
       freeSugar: 0
-      sodium: 6.7
+      sodium: 2.8
     coverage: 0.95
     energySources:
       - name: "whole-wheat orzo"
@@ -199,7 +189,7 @@ nutrition:
     thiamin: 27
     folate: 27
     pantothenicAcid: 24
-    calcium: 20
+    calcium: 19
     iron: 19
     potassium: 10
   processing:
@@ -254,8 +244,8 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C. Wash the peppers, halve them and remove the seeds and stems. Lay them cut side down on a baking tray lined with baking paper, drizzle with 1 tbsp of the olive oil and roast for 25–30 minutes, until the skins blister and blacken slightly.
 2. Put the roasted peppers in a bowl and cover with foil for 10 minutes so they soften in the steam, then peel off the skins and cut the flesh into thin strips or bite-sized pieces.
-3. Bring a large pot of lightly salted water to the boil. Add the orzo and cook until al dente, as the packet says (about 8–10 minutes). Drain, rinse under cold water so it doesn't stick together and cools completely, then drain thoroughly.
-4. In a small bowl, whisk the remaining 3 tbsp olive oil with the balsamic vinegar, crushed garlic, salt and freshly ground black pepper until you have a smooth emulsion.
+3. Bring a large pot of water to the boil. Add the orzo and cook until al dente, as the packet says (about 8–10 minutes). Drain, rinse under cold water so it doesn't stick together and cools completely, then drain thoroughly.
+4. In a small bowl, whisk the remaining 3 tbsp olive oil with the balsamic vinegar, crushed garlic and freshly ground black pepper until you have a smooth emulsion.
 5. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until fragrant and golden, taking care not to burn them.
 6. In a large mixing bowl, combine the cooled orzo, the roasted pepper strips, the drained olives, the mozzarella torn into bite-sized pieces and the rocket. Pour over the balsamic dressing and toss gently.
 7. Just before serving, scatter the toasted pine nuts over the salad and tear plenty of fresh basil leaves on top. Eat it straight away at room temperature, or chill for 30 minutes so the flavours come together even more.

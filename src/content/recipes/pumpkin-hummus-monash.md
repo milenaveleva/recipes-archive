@@ -68,15 +68,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 174
@@ -87,7 +78,7 @@ nutrition:
     carbs_g: 26.3
     fiber_g: 4.7
     sugar_g: 8.8
-    sodium_mg: 389
+    sodium_mg: 8
     availableCarb_g: 21.5
   glycemic:
     gi: 49
@@ -99,24 +90,24 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -2
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 77.5
-    nr: 90.8
-    lim: 13.3
+    score: 9
+    band: excellent
+    nrf: 87
+    nr: 90.7
+    lim: 3.7
     penalties:
       satFat: 3.5
       freeSugar: 0.1
-      sodium: 9.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "kabocha squash"
@@ -131,8 +122,8 @@ nutrition:
     vitC: 46
     vitE: 35
     vitA: 25
-    copper: 13
-    potassium: 11
+    copper: 12
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -178,8 +169,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the pumpkin in a saucepan with 2 tablespoons of water and a little of the salt, cover and cook over a medium heat for 15–20 minutes, stirring now and then and adding a splash more water if it starts to catch, until very soft. Let it cool.
-2. Blend the pumpkin with the tahini, oil, cumin and the rest of the salt until smooth; a fork or whisk will do if the pumpkin is soft enough.
+1. Put the pumpkin in a saucepan with 2 tablespoons of water, cover and cook over a medium heat for 15–20 minutes, stirring now and then and adding a splash more water if it starts to catch, until very soft. Let it cool.
+2. Blend the pumpkin with the tahini, oil and cumin until smooth; a fork or whisk will do if the pumpkin is soft enough.
 3. Spoon into a bowl, stir in the yogurt and lemon juice and adjust the seasoning.
 4. Toasted sunflower or pumpkin seeds on top add crunch.
 5. Serve with carrot and cucumber sticks, or spread it in sandwiches.

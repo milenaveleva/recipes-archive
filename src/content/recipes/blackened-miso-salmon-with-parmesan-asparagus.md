@@ -314,7 +314,7 @@ createdAt: "2026-11-29"
 
 1. Rinse the black rice and simmer it in plenty of water for 30–35 minutes, until tender, then drain.
 2. Whisk the soy sauce, honey, miso, olive oil, garlic and lime juice. Pour three quarters into a shallow dish, lay the salmon in it skin side up and marinate for 15–20 minutes.
-3. Heat the oven to 200°C and line a baking tray. Toss the asparagus with the olive oil, salt and pepper, spread it out, squeeze over the lime juice and sprinkle with most of the Parmesan.
+3. Heat the oven to 200°C and line a baking tray. Toss the asparagus with the olive oil and pepper, spread it out, squeeze over the lime juice and sprinkle with most of the Parmesan.
 4. Bake the asparagus for 8–10 minutes, until tender with crisp edges, then top with the rest of the Parmesan.
 5. Switch the oven to grill. Put the salmon skin side down on a lined tray and grill for 8–10 minutes, until cooked through and charred on top. Brush with the reserved marinade.
 6. Serve the salmon and asparagus with the black rice, spinach and sliced avocado, scattered with the pumpkin and sesame seeds and drizzled with olive oil.

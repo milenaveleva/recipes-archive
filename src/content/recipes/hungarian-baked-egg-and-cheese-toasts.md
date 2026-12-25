@@ -97,16 +97,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Spices and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Spices and seasoning
     quantity: 1
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 41.2
     fiber_g: 7.5
     sugar_g: 6.1
-    sodium_mg: 1064
+    sodium_mg: 988
     availableCarb_g: 33.7
   glycemic:
     gi: 55
@@ -151,13 +141,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.1
+    nrf: 30.6
     nr: 51.9
-    lim: 21.8
+    lim: 21.3
     penalties:
       satFat: 14.1
       freeSugar: 0.9
-      sodium: 6.8
+      sodium: 6.3
     coverage: 0.85
     energySources:
       - name: "slices whole-wheat bread"
@@ -236,7 +226,7 @@ createdAt: "2026-12-22"
 1. Boil the eggs in boiling water for 9 minutes until hard, then cool them straight away in cold water and peel.
 2. Grate the boiled eggs into a bowl on the coarse side of a grater, or mash them well with a fork.
 3. Add the olive oil, the sour cream and the mustard to the eggs.
-4. Sprinkle in the paprika, the finely chopped spring onion, salt and freshly ground black pepper, and mix into a smooth, creamy spread.
+4. Sprinkle in the paprika, the finely chopped spring onion and freshly ground black pepper, and mix into a smooth, creamy spread.
 5. Preheat the oven to 200 °C. Lay the bread slices on a baking tray lined with baking paper.
 6. Spread the slices thickly and evenly with the seasoned egg spread.
 7. Sprinkle the tops generously with the grated trappista cheese.

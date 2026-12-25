@@ -60,17 +60,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 2 tsp fine salt
-    group: Pantry and spices
-    quantity: 2
-    unit: tsp
-    item: fine salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.5
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -119,7 +108,7 @@ nutrition:
     carbs_g: 75.8
     fiber_g: 12.5
     sugar_g: 6
-    sodium_mg: 909
+    sodium_mg: 337
     availableCarb_g: 63.1
   glycemic:
     gi: 50
@@ -130,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
+    nrf: 36.7
     nr: 43.9
-    lim: 11.8
+    lim: 7.2
     penalties:
       satFat: 4.2
       freeSugar: 0.3
-      sodium: 7.3
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -229,10 +218,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat 1 tablespoon of the olive oil in a small frying pan. Add the breadcrumbs, a pinch of salt and a little of the chilli flakes, then toast over medium heat, stirring constantly, for 2–3 minutes until golden and crisp. Take off the heat and tip into a small bowl to cool.
+1. Heat 1 tablespoon of the olive oil in a small frying pan. Add the breadcrumbs and a little of the chilli flakes, then toast over medium heat, stirring constantly, for 2–3 minutes until golden and crisp. Take off the heat and tip into a small bowl to cool.
 2. Remove the damaged outer leaves of the savoy cabbage, quarter the head, cut out the thick core, then slice the leaves into thin strips. Slice the garlic cloves thinly. Wash the organic lemon under hot water and grate off the yellow zest.
-3. Bring plenty of water to the boil in a large pot. When it is rolling, salt it generously, add the penne and cook for 1 minute less than the packet says (al dente). Before draining, scoop out and set aside 150 ml of the starchy cooking water.
-4. While the pasta cooks, heat the remaining 3 tablespoons of olive oil in a deep, wide frying pan. Add the sliced garlic and the rest of the chilli flakes and fry for half a minute until fragrant. Add the shredded cabbage, season with salt and pepper and fry over a lively heat for 4–5 minutes until slightly browned and wilted but still crunchy.
+3. Bring plenty of water to the boil in a large pot. When it is rolling, add the penne and cook for 1 minute less than the packet says (al dente). Before draining, scoop out and set aside 150 ml of the starchy cooking water.
+4. While the pasta cooks, heat the remaining 3 tablespoons of olive oil in a deep, wide frying pan. Add the sliced garlic and the rest of the chilli flakes and fry for half a minute until fragrant. Add the shredded cabbage, season with pepper and fry over a lively heat for 4–5 minutes until slightly browned and wilted but still crunchy.
 5. Pour about a ladleful of the reserved hot pasta water over the cabbage and cook for another 1–2 minutes, until the water has evaporated and the cabbage is silky and tender. Add the hot drained penne, the grated lemon zest and the freshly grated Parmesan. Toss well over high heat for 1 minute so the emulsion coats the pasta.
 6. Spoon the hot cabbage penne into deep plates and sprinkle generously with the crisp spiced crumbs and freshly ground black pepper. Serve immediately!
 7. The starchy pasta water is key: mixed with the Parmesan and olive oil it forms a silky emulsion that makes the sauce cling to the pasta and full of flavour.

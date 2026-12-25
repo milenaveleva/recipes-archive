@@ -87,16 +87,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Seasoning and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¾ tsp ground black pepper
     group: Seasoning and pantry
     quantity: 0.75
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 21.2
     fiber_g: 3.8
     sugar_g: 9.3
-    sodium_mg: 838
+    sodium_mg: 266
     availableCarb_g: 15.6
   glycemic:
     gi: 14
@@ -148,26 +138,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 138.3
+    nrf: 146.8
     nr: 163.5
-    lim: 25.2
+    lim: 16.7
     penalties:
       satFat: 12.7
       freeSugar: 0
-      sodium: 12.5
+      sodium: 4
     coverage: 1
     energySources:
       - name: "ricotta"
@@ -252,7 +242,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 190 °C (180 °C fan). Wash the peppers, halve them lengthways and carefully remove the seeds and white ribs, keeping the stalks intact.
 2. Heat 1 tablespoon of the olive oil in a frying pan, add the finely crushed garlic and the washed spinach and cook for 1–2 minutes until just wilted. Take off the heat, leave to cool, squeeze out the liquid well and chop roughly.
-3. In a bowl mix the ricotta, the egg, three quarters of the Parmesan, the squeezed spinach, the salt, freshly ground black pepper and the nutmeg.
+3. In a bowl mix the ricotta, the egg, three quarters of the Parmesan, the squeezed spinach, the freshly ground black pepper and the nutmeg.
 4. Brush a baking dish thinly with a little of the remaining olive oil. Arrange the pepper halves in it cut side up and fill them evenly with the ricotta and spinach mixture.
 5. Halve the cherry tomatoes and press them lightly into the surface of the filling. Sprinkle the peppers with the rest of the Parmesan.
 6. Bake for about 25–30 minutes until the peppers are tender and the cheesy tops are golden.

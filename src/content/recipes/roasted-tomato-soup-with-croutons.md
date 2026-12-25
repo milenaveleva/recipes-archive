@@ -89,14 +89,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    group: Ingredients
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ground black pepper, to taste
     group: Ingredients
     item: ground black pepper
@@ -126,7 +118,7 @@ nutrition:
     carbs_g: 35
     fiber_g: 4.3
     sugar_g: 10.4
-    sodium_mg: 908
+    sodium_mg: 622
     availableCarb_g: 30.7
   glycemic:
     gi: 65
@@ -138,25 +130,25 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.6
+    nrf: 27.8
     nr: 43.3
-    lim: 19.7
+    lim: 15.5
     penalties:
       satFat: 4
       freeSugar: 2.3
-      sodium: 13.4
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -230,7 +222,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel the onion and cut it into wedges. Place them on a baking tray lined with baking paper together with the peeled garlic cloves. Drizzle with olive oil (keep a little back for serving) and sprinkle with the dried oregano, salt and pepper. Roast for about 25–30 minutes, until the edges of the onion are slightly caramelised.
+1. Preheat the oven to 200 °C. Peel the onion and cut it into wedges. Place them on a baking tray lined with baking paper together with the peeled garlic cloves. Drizzle with olive oil (keep a little back for serving) and sprinkle with the dried oregano and pepper. Roast for about 25–30 minutes, until the edges of the onion are slightly caramelised.
 2. Tip the roasted vegetables with their juices into a deep saucepan. Add the fresh basil leaves (keep a few for serving), the tomato paste and half of the broth. Blend with a stick blender until completely smooth and silky.
-3. Add the remaining broth until the soup has the consistency you like, then bring it to the boil. Taste and, if needed, adjust the seasoning with salt, pepper or a little honey to balance the acidity.
+3. Add the remaining broth until the soup has the consistency you like, then bring it to the boil. Taste and, if needed, adjust the seasoning with pepper or a little honey to balance the acidity.
 4. Ladle the hot soup into deep bowls. Drizzle with olive oil, scatter with fresh basil leaves and, just before eating, pile a generous heap of crisp croutons in the middle. Serve with whole-grain sourdough bread.

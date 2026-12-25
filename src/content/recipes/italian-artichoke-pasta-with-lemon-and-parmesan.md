@@ -82,16 +82,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Spices and basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Spices and basics
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 65.1
     fiber_g: 10
     sugar_g: 3.5
-    sodium_mg: 995
+    sodium_mg: 413
     availableCarb_g: 55
   glycemic:
     gi: 48
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24
+    nrf: 29.2
     nr: 37.6
-    lim: 13.6
+    lim: 8.4
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 8.9
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -233,8 +223,8 @@ createdAt: "2026-11-22"
 
 1. **Preparation and frying:** Drain the artichokes and cut them into quarters. Finely grate the zest of the organic lemon and squeeze out its juice. Finely chop the parsley and the fresh garlic.
 2. In a large frying pan, heat 3 tablespoons of extra virgin olive oil over medium heat. Add the garlic and the pinch of chilli flakes, then fry for 1 minute until fragrant.
-3. Add the artichokes to the pan, season with salt and black pepper, then fry for 5-6 minutes, until a nice golden-brown crust forms on them.
-4. **Cooking the pasta and assembly:** Meanwhile, bring plenty of salted water to the boil in a large pot and cook the penne until al dente. Before draining, set aside 1 ladleful of the cooking water.
+3. Add the artichokes to the pan, season with black pepper, then fry for 5-6 minutes, until a nice golden-brown crust forms on them.
+4. **Cooking the pasta and assembly:** Meanwhile, bring water to the boil in a large pot and cook the penne until al dente. Before draining, set aside 1 ladleful of the cooking water.
 5. Pour the drained penne into the pan with the browned artichokes. Add the lemon juice, the grated lemon zest, the remaining 1 tablespoon of olive oil and half of the reserved cooking water.
 6. Over high heat, shake and toss for 1-2 minutes so that a silky emulsion coats the penne. Turn off the heat and fold in the fresh parsley and half of the Parmesan.
 7. Serve immediately in deep plates, sprinkling the remaining grated Parmesan on top.

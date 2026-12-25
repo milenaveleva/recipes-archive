@@ -116,16 +116,6 @@ ingredients:
     fdcId: 169412
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 864
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 87.2
     fiber_g: 19
     sugar_g: 12.1
-    sodium_mg: 709
+    sodium_mg: 633
     availableCarb_g: 68.2
   glycemic:
     gi: 41
@@ -148,7 +138,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -159,13 +149,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.5
+    nrf: 51.9
     nr: 59.2
-    lim: 7.6
+    lim: 7.3
     penalties:
       satFat: 4
       freeSugar: 0.1
-      sodium: 3.6
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "white quinoa"
@@ -246,7 +236,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Soak the quinoa in cold water for 10 minutes, then drain. Add it to 320 ml lightly salted boiling water and cook over low heat for 15 minutes. Turn off the heat and leave covered for another 15 minutes until completely tender.
+1. Soak the quinoa in cold water for 10 minutes, then drain. Add it to 320 ml boiling water and cook over low heat for 15 minutes. Turn off the heat and leave covered for another 15 minutes until completely tender.
 2. Cut the smoked tofu into cubes, spread on a tray lined with baking paper and bake in an oven preheated to 200 °C for 20 minutes, turning the cubes halfway so they brown evenly.
 3. Prepare the vegetables: slice the red cabbage into thin strips, slice the cucumber and quarter the cherry tomatoes. Halve the avocado, remove the stone, scoop out the flesh with a spoon and slice it. Cut the lime into wedges.
 4. To serve, put the quinoa and mixed salad leaves at the bottom of the bowls. Arrange the vegetables, baked tofu and hummus on top. Finally drizzle with olive oil, sprinkle with black sesame seeds and serve with lime wedges.

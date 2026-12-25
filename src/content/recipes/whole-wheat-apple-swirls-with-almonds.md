@@ -136,16 +136,6 @@ ingredients:
     fdcId: 170567
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 209
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 35
     fiber_g: 4.3
     sugar_g: 14.2
-    sodium_mg: 32
+    sodium_mg: 19
     availableCarb_g: 30.3
   glycemic:
     gi: 60
@@ -179,13 +169,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
+    nrf: 22.3
     nr: 30.8
-    lim: 8.8
+    lim: 8.5
     penalties:
       satFat: 2.2
       freeSugar: 5.9
-      sodium: 0.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -258,7 +248,7 @@ createdAt: "2026-12-22"
 
 1. Peel and core the apples and cut them into small dice. Add just enough water to cover, bring to the boil, then lower the heat and cook for a few minutes until the apple is soft but not falling apart. Drain the apple, measure out 250 ml of the cooking water and pour it back over the apple. Stir the cornstarch into a little cold water, add it to the apple and cook until thick. Finally stir in the honey, raisins, cardamom and cinnamon and leave to cool completely.
 2. Weigh the flour into a bowl and make a well in the middle. Pour in the lukewarm oat milk, crumble in the yeast and add a teaspoon of the honey. With a fork, gently stir a little flour into the milk to make a thin starter. Leave it in a warm place to rise for about 15-20 minutes.
-3. Add the remaining honey, one of the eggs and a pinch of salt and start kneading. When the ingredients have come together, work in the olive oil. Knead for at least 2 more minutes until the dough is elastic. Cover with a tea towel and leave to rise in a warm place for about 45 minutes until doubled. (Keep the second egg for brushing.)
+3. Add the remaining honey and one of the eggs and start kneading. When the ingredients have come together, work in the olive oil. Knead for at least 2 more minutes until the dough is elastic. Cover with a tea towel and leave to rise in a warm place for about 45 minutes until doubled. (Keep the second egg for brushing.)
 4. Turn the risen dough out onto a floured surface, shape it into a ball, then roll it out into a rectangle of about 20 x 30 cm. Spread the cooled apple filling evenly over it, leaving a strip free along one long edge so the filling does not run out when rolling. Roll it up carefully, then chill for 15 minutes so it slices more neatly.
 5. Cut the roll into 12 equal pieces. Place the swirls in oiled and floured muffin cups and leave to rise for another 15-20 minutes. Brush the tops with the beaten reserved egg and sprinkle with the sliced almonds. Bake in an oven preheated to 180 °C for about 25 minutes until golden brown.
 6. For an even juicier result, grate a little lemon zest into the filling.

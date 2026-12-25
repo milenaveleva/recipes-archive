@@ -68,16 +68,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 246
@@ -88,7 +78,7 @@ nutrition:
     carbs_g: 21.2
     fiber_g: 7.4
     sugar_g: 8.6
-    sodium_mg: 490
+    sodium_mg: 13
     availableCarb_g: 13.8
   glycemic:
     gi: 38
@@ -100,24 +90,24 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -2
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 38.8
-    nr: 53.6
-    lim: 14.8
+    score: 7
+    band: high
+    nrf: 47.2
+    nr: 53.5
+    lim: 6.4
     penalties:
       satFat: 4.4
       freeSugar: 1.7
-      sodium: 8.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "frozen green peas"
@@ -188,7 +178,7 @@ createdAt: "2026-12-22"
 
 1. Bring 1 litre of water to the boil in a saucepan with 5 g of the honey. Add the frozen peas, wait until the water boils again, then cook for exactly 2 minutes.
 2. Drain the peas, reserving 80 ml of the cooking water. Pour the reserved water into a blender.
-3. Add the cooked peas, the remaining honey, the tahini, olive oil, lemon juice and salt. Blend for 2 minutes until completely silky and creamy.
+3. Add the cooked peas, the remaining honey, the tahini, olive oil and lemon juice. Blend for 2 minutes until completely silky and creamy.
 4. For an even finer result, press the purée through a fine sieve. To serve, garnish with a few whole peas and a few drops of olive oil.
 5. You will need a powerful blender for a perfectly smooth texture.
 6. To serve it as a dip, offer toasted whole-wheat pita or fresh vegetable sticks alongside.

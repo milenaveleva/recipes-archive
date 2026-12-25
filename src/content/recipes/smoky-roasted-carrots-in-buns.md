@@ -95,17 +95,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    group: Carrots
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 120 ml water
     group: Carrots
     quantity: 120
@@ -185,7 +174,7 @@ nutrition:
     carbs_g: 46.9
     fiber_g: 4.5
     sugar_g: 11.9
-    sodium_mg: 635
+    sodium_mg: 540
     availableCarb_g: 42.5
   glycemic:
     gi: 58
@@ -197,7 +186,7 @@ nutrition:
     measuredGiPct: 15
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -209,13 +198,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42
+    nrf: 43.7
     nr: 57.5
-    lim: 15.5
+    lim: 13.8
     penalties:
       satFat: 1
       freeSugar: 3.2
-      sodium: 11.3
+      sodium: 9.6
     coverage: 0.63
     energySources:
       - name: "gluten-free hot-dog buns"
@@ -283,7 +272,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Lay the carrots in a small baking dish.
-2. Whisk the coconut aminos, honey, garlic powder, onion powder, smoked paprika, mustard, lemon juice, salt and water together and pour over the carrots. Cover and leave to marinate for at least 30 minutes.
+2. Whisk the coconut aminos, honey, garlic powder, onion powder, smoked paprika, mustard, lemon juice and water together and pour over the carrots. Cover and leave to marinate for at least 30 minutes.
 3. Heat the oven to 215°C (420°F). Roast the covered dish for 30 minutes, then uncover and roast for 20 minutes more until the carrots are just tender.
 4. Tuck each carrot into a bun, add the toppings and serve straight away.
 5. Vegetable broth can replace the water in the marinade.

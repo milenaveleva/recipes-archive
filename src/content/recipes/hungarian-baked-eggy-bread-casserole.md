@@ -102,16 +102,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.8
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and baking
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning and baking
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 38.9
     fiber_g: 5.3
     sugar_g: 5.8
-    sodium_mg: 1307
+    sodium_mg: 734
     availableCarb_g: 33.6
   glycemic:
     gi: 63
@@ -143,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
-    nrf: 17.3
+    score: 3
+    band: low
+    nrf: 22.5
     nr: 41.7
-    lim: 24.4
+    lim: 19.2
     penalties:
       satFat: 11.3
       freeSugar: 1.2
-      sodium: 11.9
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "whole-grain sourdough bread"
@@ -248,7 +238,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat) and grease a medium ovenproof dish with the olive oil.
 2. Cut the 300 g of day-old sourdough bread into slices about 1.5–2 cm thick or into bite-sized cubes. Slice the 2 spring onions, green parts included. Grate the 150 g of trappista cheese.
-3. In a large bowl, whisk 4 eggs with 200 ml milk, 150 g sour cream, 2 crushed garlic cloves, 1 tsp sweet paprika, 1 tsp salt and a pinch of ground black pepper until you have an even, creamy custard.
+3. In a large bowl, whisk 4 eggs with 200 ml milk, 150 g sour cream, 2 crushed garlic cloves, 1 tsp sweet paprika and a pinch of ground black pepper until you have an even, creamy custard.
 4. Turn the bread pieces thoroughly in the egg and sour cream custard so they soak up the liquid well, then layer half of them in the greased dish.
 5. Sprinkle over half of the chopped spring onion and a third of the grated trappista cheese. Lay the rest of the soaked bread on top, then pour over all the seasoned egg custard left in the bowl.
 6. Scatter the rest of the spring onion over the top, then sprinkle evenly with the remaining grated cheese.

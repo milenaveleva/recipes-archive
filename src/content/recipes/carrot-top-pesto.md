@@ -67,16 +67,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 355
@@ -87,7 +77,7 @@ nutrition:
     carbs_g: 3.3
     fiber_g: 1.4
     sugar_g: 0.6
-    sodium_mg: 259
+    sodium_mg: 221
     availableCarb_g: 1.9
   glycemic:
     gi: 19
@@ -99,25 +89,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 20
+    points: 19
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 2
     band: poor
-    nrf: 19
+    nrf: 19.5
     nr: 30.9
-    lim: 11.9
+    lim: 11.5
     penalties:
       satFat: 8.8
       freeSugar: 0
-      sodium: 3.2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -191,5 +181,5 @@ createdAt: "2026-12-22"
 1. Wash the greens (carrot tops or parsley) thoroughly, dry them and remove the thicker stalks. Roughly chop the leaves.
 2. Toast the walnuts or pine nuts briefly in a dry frying pan for a more intense flavour if you like. Peel the garlic.
 3. Put all the ingredients (greens, nuts, garlic, parmesan) in a food processor or mortar. Gradually add the olive oil and work to the texture you like.
-4. Season the finished pesto with salt and pepper. If it is too thick, add a little more oil. Serve with pasta or fresh whole-wheat baguette.
+4. Season the finished pesto with pepper. If it is too thick, add a little more oil. Serve with pasta or fresh whole-wheat baguette.
 5. Store the pesto in the fridge in a sealed jar, covered with a layer of oil on top; it stays fresh for longer.

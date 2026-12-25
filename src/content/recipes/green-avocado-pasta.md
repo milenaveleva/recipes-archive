@@ -101,15 +101,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 511
@@ -120,7 +111,7 @@ nutrition:
     carbs_g: 74.3
     fiber_g: 12.2
     sugar_g: 7.3
-    sodium_mg: 435
+    sodium_mg: 384
     availableCarb_g: 62
   glycemic:
     gi: 50
@@ -143,13 +134,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
+    nrf: 40.6
     nr: 49.2
-    lim: 9.1
+    lim: 8.6
     penalties:
       satFat: 5.3
       freeSugar: 0.1
-      sodium: 3.7
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -232,8 +223,8 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Put salted water on to boil in a large pot for the pasta. When the water is at a rolling boil, add the whole-wheat penne and cook according to the packet instructions until al dente.
+1. Put water on to boil in a large pot for the pasta. When the water is at a rolling boil, add the whole-wheat penne and cook according to the packet instructions until al dente.
 2. While the pasta cooks, make the sauce. Cut the avocado in half, remove the stone and spoon the flesh into a food processor. Add the peas, baby spinach, parsley, lemon juice, finely grated Parmesan, chilli flakes and oat milk.
-3. Blend everything until completely smooth and creamy. Season the sauce with salt and pepper to taste. Important: do not heat the sauce, as the avocado and cheese can change its colour and texture.
+3. Blend everything until completely smooth and creamy. Season the sauce with pepper to taste. Important: do not heat the sauce, as the avocado and cheese can change its colour and texture.
 4. Drain the cooked pasta and let it cool for about 10 minutes. Then toss it with the avocado sauce in a large bowl. Divide among three plates and serve immediately. Stored in an airtight container in the fridge, the sauce keeps for up to 2 days.
 5. Do not cook or heat the sauce, as the avocado can turn bitter and the Parmesan can clump. The warm pasta will warm the sauce enough for serving.

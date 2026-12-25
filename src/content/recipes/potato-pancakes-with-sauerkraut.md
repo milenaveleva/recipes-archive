@@ -84,16 +84,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 107
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 11.9
     fiber_g: 2.3
     sugar_g: 0.9
-    sodium_mg: 220
+    sodium_mg: 207
     availableCarb_g: 9.5
   glycemic:
     gi: 72
@@ -128,13 +118,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
+    nrf: 35.2
     nr: 47.9
-    lim: 13.3
+    lim: 12.7
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 8.9
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"

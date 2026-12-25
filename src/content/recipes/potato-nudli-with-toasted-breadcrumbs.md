@@ -68,16 +68,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 468
@@ -88,7 +78,7 @@ nutrition:
     carbs_g: 76.6
     fiber_g: 10.2
     sugar_g: 3.3
-    sodium_mg: 590
+    sodium_mg: 209
     availableCarb_g: 66.3
   glycemic:
     gi: 73
@@ -99,8 +89,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -111,13 +101,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.9
+    nrf: 37.4
     nr: 42.1
-    lim: 8.2
+    lim: 4.6
     penalties:
       satFat: 2.1
       freeSugar: 0.6
-      sodium: 5.5
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -135,13 +125,13 @@ nutrition:
     vitB6: 40
     thiamin: 36
     niacin: 34
-    magnesium: 30
+    magnesium: 29
     phosphorus: 28
     vitC: 27
     zinc: 25
     iron: 23
     pantothenicAcid: 21
-    potassium: 20
+    potassium: 19
     riboflavin: 18
     vitE: 17
     choline: 15
@@ -189,9 +179,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of plenty of well-salted water to the boil.
-2. Boil the potatoes in their skins until half-tender. When cool, peel them and grate them finely onto a pastry board or into a large bowl. Add the starch, the flour, the eggs and a teaspoon of salt. Quickly knead into a soft but elastic dough.
+1. Bring a large pot of plenty of water to the boil.
+2. Boil the potatoes in their skins until half-tender. When cool, peel them and grate them finely onto a pastry board or into a large bowl. Add the starch, the flour and the eggs. Quickly knead into a soft but elastic dough.
 3. On a floured surface, roll the dough into ropes about 2 cm thick, then cut these into pieces 6–8 cm long (nudli).
-4. Put the nudli into the boiling salted water and cook for 6–7 minutes, until they rise to the surface. Lift them out with a slotted spoon into a baking tin in which you have warmed a little olive oil. Toss them in it so they do not stick together.
+4. Put the nudli into the boiling water and cook for 6–7 minutes, until they rise to the surface. Lift them out with a slotted spoon into a baking tin in which you have warmed a little olive oil. Toss them in it so they do not stick together.
 5. Heat a frying pan over medium heat, add the breadcrumbs and toast them until golden brown, stirring constantly. Tip the toasted crumbs into a bowl.
 6. Before serving, fry the nudli in a little olive oil in a frying pan until golden, then, while still hot, roll them well in the toasted breadcrumbs. Serve with honey or jam.

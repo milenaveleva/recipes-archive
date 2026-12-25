@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 42.4
     fiber_g: 6.4
     sugar_g: 6.2
-    sodium_mg: 1658
+    sodium_mg: 1086
     availableCarb_g: 36
   glycemic:
     gi: 62
@@ -160,7 +150,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -170,15 +160,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 20.9
+    nrf: 28
     nr: 47.1
-    lim: 26.2
+    lim: 19.1
     penalties:
       satFat: 3.5
       freeSugar: 1.9
-      sodium: 20.8
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "stale whole-grain sourdough bread"
@@ -261,9 +251,9 @@ createdAt: "2026-12-22"
 
 1. Cut or tear half the stale sourdough (about 150 g) into small pieces and set the other half aside for crisp croutons. Finely chop the onion and garlic.
 2. Heat 1 tablespoon of the olive oil in a medium pot, add the chopped onion and soften for 3–4 minutes until translucent. Sprinkle in the whole-wheat flour and the ground caraway and fry for 1–2 minutes, stirring constantly, until fragrant. Take off the heat and stir in the sweet paprika and crushed garlic.
-3. Gradually pour in the vegetable stock, whisking so no lumps form. Return to the heat, bring to the boil, then add the 150 g bread pieces. Season with salt and pepper and simmer gently for about 10–12 minutes until the bread is completely soft and silkily thickens the soup. Blend smooth and creamy with a stick blender.
+3. Gradually pour in the vegetable stock, whisking so no lumps form. Return to the heat, bring to the boil, then add the 150 g bread pieces. Season with pepper and simmer gently for about 10–12 minutes until the bread is completely soft and silkily thickens the soup. Blend smooth and creamy with a stick blender.
 4. In a small bowl, whisk the plant-based sour cream smooth with the beaten eggs and a ladle of the warm soup to temper it, then pour it in a thin stream into the hot but no longer boiling soup, stirring constantly. Heat through for 1–2 minutes without letting it boil, so the egg gives the soup a soft, creamy silkiness.
-5. Heat the remaining tablespoon of olive oil in a frying pan. Cut the reserved 150 g bread into cubes, add to the pan and toss over medium heat for about 4–5 minutes until golden and extra crisp. Sprinkle with a touch of salt at the end.
+5. Heat the remaining tablespoon of olive oil in a frying pan. Cut the reserved 150 g bread into cubes, add to the pan and toss over medium heat for about 4–5 minutes until golden and extra crisp.
 6. Ladle the hot, silky caraway bread soup into deep bowls. Top with the freshly toasted croutons, sprinkle generously with finely chopped fresh parsley and, if you like, serve with a little extra plant-based sour cream.
 7. The staler and more substantial the bread (a good-quality sourdough, for example), the fuller the flavour and the better the texture of the soup base.
 8. To make the soup more filling, serve it with a poached egg set in the middle of each bowl.

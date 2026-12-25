@@ -76,13 +76,6 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: freshly ground black pepper, to taste
     item: freshly ground black pepper
     note: to taste
@@ -109,7 +102,7 @@ nutrition:
     carbs_g: 33
     fiber_g: 6.7
     sugar_g: 8
-    sodium_mg: 760
+    sodium_mg: 633
     availableCarb_g: 26.4
   glycemic:
     gi: 58
@@ -121,7 +114,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -133,13 +126,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 81.1
+    nrf: 84.8
     nr: 104.1
-    lim: 23
+    lim: 19.3
     penalties:
       satFat: 0.5
       freeSugar: 0.6
-      sodium: 21.9
+      sodium: 18.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -216,5 +209,5 @@ updatedAt: "2026-12-22"
 1. Cook the onion and carrots in a large non-stick pot over medium heat for 5–7 minutes until the onion is soft and translucent, adding a splash of water if they stick.
 2. Add the potatoes and cabbage and stir, then pour in the broth and add the bay leaf. Bring to a boil, lower the heat, cover and simmer for 20–25 minutes until the vegetables are tender.
 3. Add the peas and simmer for 5–10 minutes more.
-4. Remove the bay leaf, season with salt and pepper and stir in the dill. Serve hot.
+4. Remove the bay leaf, season with pepper and stir in the dill. Serve hot.
 5. Chopped green beans can replace the peas, and parsley or chives the dill.

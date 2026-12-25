@@ -93,16 +93,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 10.5
     fiber_g: 2.1
     sugar_g: 3.2
-    sodium_mg: 452
+    sodium_mg: 414
     availableCarb_g: 8.4
   glycemic:
     gi: 33
@@ -135,25 +125,25 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 31.6
+    score: 5
+    band: moderate
+    nrf: 32.3
     nr: 50.6
-    lim: 18.9
+    lim: 18.2
     penalties:
       satFat: 10.5
       freeSugar: 0
-      sodium: 8.4
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -222,8 +212,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Grate the zucchini finely, put it in a sieve, salt it and leave for 10-15 minutes so the salt draws out the excess moisture. Meanwhile peel and finely chop the onions and chop the dill and parsley. When the zucchini has released its juice, squeeze out the water thoroughly.
-2. Put the squeezed zucchini, the chopped onion, the dill and the parsley in a large bowl. Add the oats, the eggs, the salt and the pepper, then crumble in the cheese. Mix everything together well.
+1. Grate the zucchini finely and put it in a sieve. Meanwhile peel and finely chop the onions and chop the dill and parsley. Squeeze the water out of the zucchini thoroughly.
+2. Put the squeezed zucchini, the chopped onion, the dill and the parsley in a large bowl. Add the oats, the eggs and the pepper, then crumble in the cheese. Mix everything together well.
 3. Heat a tablespoon of oil in a large non-stick frying pan. Spoon the mixture into the pan to form fritters about 1 cm thick. Fry over moderate heat for 4-5 minutes per side until golden brown. Take out the cooked fritters, add more oil and fry the next batch. Drain the fritters on paper towels to absorb the excess fat.
 4. Serve the fritters straight away while warm, with garlic yogurt.
 5. The fritters are even better with a few drops of lemon juice, or with Greek yogurt flavoured with fresh mint.

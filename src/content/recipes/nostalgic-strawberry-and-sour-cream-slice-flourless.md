@@ -99,16 +99,6 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 223
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 18.4
     fiber_g: 3.6
     sugar_g: 12.8
-    sodium_mg: 199
+    sodium_mg: 186
     availableCarb_g: 14.8
   glycemic:
     gi: 47
@@ -142,13 +132,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
+    nrf: 20.7
     nr: 51.1
-    lim: 30.6
+    lim: 30.4
     penalties:
       satFat: 19.3
       freeSugar: 7.5
-      sodium: 3.9
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "desiccated coconut"
@@ -216,7 +206,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Separate the eggs and whisk the whites to stiff peaks.
-2. Add the salt, about two thirds of the honey, the vanilla and the baking powder to the yolks and whisk by hand until pale and frothy. Mix in the desiccated coconut, then gently fold in the stiff egg whites in several batches.
+2. Add the about two thirds of the honey, the vanilla and the baking powder to the yolks and whisk by hand until pale and frothy. Mix in the desiccated coconut, then gently fold in the stiff egg whites in several batches.
 3. Pour into a baking-paper-lined tray and bake in an oven preheated to 180°C for about 20 minutes.
 4. Baking time varies between ovens and with the size of the tray, so check with a skewer.
 5. Add the remaining honey, the lemon zest and juice, the blueberries and the chopped strawberries to the plant-based sour cream, fold together well and spread it over the sponge (or cut the sponge in half horizontally and fill it).

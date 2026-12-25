@@ -61,16 +61,6 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: microwaved
-  - raw: ¾ tsp salt
-    group: Pantry staples
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 112
@@ -81,7 +71,7 @@ nutrition:
     carbs_g: 10.1
     fiber_g: 2.3
     sugar_g: 2.9
-    sodium_mg: 130
+    sodium_mg: 3
     availableCarb_g: 7.8
   glycemic:
     gi: 54
@@ -93,24 +83,24 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 15
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -0.8
+    nrf: 4.1
     nr: 24.8
-    lim: 25.6
+    lim: 20.6
     penalties:
       satFat: 19.7
       freeSugar: 0.9
-      sodium: 5.1
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "desiccated coconut"

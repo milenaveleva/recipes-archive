@@ -72,16 +72,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Pantry and spices
     quantity: 0.5
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 92.9
     fiber_g: 17.1
     sugar_g: 19.1
-    sodium_mg: 2000
+    sodium_mg: 855
     availableCarb_g: 75.7
   glycemic:
     gi: 60
@@ -143,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 57.8
+    nrf: 65.5
     nr: 75.5
-    lim: 17.7
+    lim: 10
     penalties:
       satFat: 2.5
       freeSugar: 1.7
-      sodium: 13.4
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "stale whole-wheat sourdough bread"
@@ -246,7 +236,7 @@ createdAt: "2026-12-22"
 
 1. Cut the stale sourdough bread into bite-sized cubes of about 2 × 2 cm. Clean the leftover mixed vegetables (carrot, celeriac, kohlrabi) and cut them into thin batons or cubes so they brown evenly. Finely dice the onion, crush the garlic cloves and chop the fresh parsley.
 2. Heat half of the olive oil in a large heavy-bottomed frying pan. Add the bread cubes and fry over medium heat, turning, for 5–6 minutes until golden and crisp on all sides. Lift the toasted bread cubes out into a bowl.
-3. Add the remaining olive oil to the same pan. Add the diced onion and the chopped mixed vegetables. Season with salt and pepper and fry over high heat, shaking the pan often, for 8–10 minutes, until the edges of the vegetables are nicely browned and caramelised but the insides are still pleasantly crunchy.
+3. Add the remaining olive oil to the same pan. Add the diced onion and the chopped mixed vegetables. Season with pepper and fry over high heat, shaking the pan often, for 8–10 minutes, until the edges of the vegetables are nicely browned and caramelised but the insides are still pleasantly crunchy.
 4. Take the pan off the heat, sprinkle with the sweet paprika and add the crushed garlic. Stir quickly so the paprika does not burn, then add 2–3 tablespoons water to make a rich, glossy coating on the fried vegetables.
 5. Return the toasted bread cubes to the pan and mix well with the spiced vegetable base so the bread takes on the Hungarian flavours and juices while staying crisp outside.
 6. Spoon the bread ragout into deep plates, sprinkle generously with fresh parsley and serve with cold, creamy sour cream. Serve straight away, hot and fresh.

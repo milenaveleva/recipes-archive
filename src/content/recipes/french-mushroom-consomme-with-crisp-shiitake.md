@@ -126,16 +126,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 5.7
     fiber_g: 1.2
     sugar_g: 3
-    sodium_mg: 1338
+    sodium_mg: 766
     availableCarb_g: 4.5
   glycemic:
     gi: 22
@@ -178,7 +168,7 @@ nutrition:
     measuredGiPct: 5
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -190,13 +180,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.9
-    nr: 38.4
-    lim: 57.3
+    nrf: 2.3
+    nr: 38.3
+    lim: 36
     penalties:
       satFat: 6.3
       freeSugar: 1.1
-      sodium: 49.9
+      sodium: 28.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -262,9 +252,9 @@ createdAt: "2026-12-22"
 1. Clean the cremini and shiitake mushrooms. Roughly chop the cremini and half of the shiitake for the consommé base; thinly slice the remaining nicest shiitake caps, which will go into the bowls when serving. Finely dice the shallots and the peeled carrot.
 2. In a large pan heat the 1⅓ tbsp of olive oil with half of the other 1½ tbsp. Add the diced shallots, the carrot and the roughly chopped mushrooms and fry over medium heat for 8–10 minutes until the vegetables and mushrooms are deep golden brown and intensely fragrant.
 3. Pour in the 100 ml vegetable broth and the lemon juice and scrape up the browned bits from the bottom of the pan with a wooden spoon. Boil for 2 minutes.
-4. Add the vegetable stock, the thyme sprigs, the salt and freshly ground black pepper. Bring to the boil, then turn the heat to the lowest setting and simmer gently, covered, for 35–40 minutes so the aromas fully infuse.
+4. Add the vegetable stock, the thyme sprigs and the freshly ground black pepper. Bring to the boil, then turn the heat to the lowest setting and simmer gently, covered, for 35–40 minutes so the aromas fully infuse.
 5. Strain the rich stock first through a fine sieve, then, in the classic French way, line a sieve with a clean cloth (or several layers of muslin) and let the stock drip through slowly without pressing. Discard the vegetables and thyme. You will have a golden, crystal-clear consommé.
-6. Heat the rest of the olive oil in a frying pan, add the reserved sliced shiitake and fry briskly for 3–4 minutes until golden and crisp. Season lightly with salt.
+6. Heat the rest of the olive oil in a frying pan, add the reserved sliced shiitake and fry briskly for 3–4 minutes until golden and crisp.
 7. Place the hot shiitake slices in the centre of warmed soup plates, ladle the steaming consommé around them and finish with finely chopped fresh parsley.
 8. Patience is the secret of a clear consommé: never press the cooked vegetables through the cloth; let the stock drip through on its own so it stays completely transparent.
 9. For an even deeper woodland note, add a few drops of truffle oil to each bowl when serving.

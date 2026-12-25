@@ -43,16 +43,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Quark dumplings
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Quark dumplings
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 37.3
     fiber_g: 5.4
     sugar_g: 6.1
-    sodium_mg: 817
+    sodium_mg: 245
     availableCarb_g: 31.9
   glycemic:
     gi: 54
@@ -141,24 +131,24 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.2
-    nr: 36.2
-    lim: 18
+    score: 3
+    band: low
+    nrf: 23
+    nr: 36.1
+    lim: 13.1
     penalties:
       satFat: 10.6
       freeSugar: 0.4
-      sodium: 6.9
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "quark"
@@ -234,10 +224,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Mash the quark thoroughly in a bowl with a fork so it is creamy but still slightly lumpy.
-2. Mix in the semolina, the beaten eggs, 1 teaspoon of salt and a pinch of freshly ground black pepper. Work the mixture together well, then cover and rest it in the fridge for at least 20 minutes so the semolina can swell.
+2. Mix in the semolina, the beaten eggs and a pinch of freshly ground black pepper. Work the mixture together well, then cover and rest it in the fridge for at least 20 minutes so the semolina can swell.
 3. Heat the olive oil in a frying pan, add the breadcrumbs and toast over medium heat, stirring constantly, until golden. Off the heat, stir in the sweet paprika for a lovely colour and aroma.
-4. In a small bowl, mix the sour cream with the finely chopped fresh dill and a pinch of salt. Thinly slice the spring onions for serving.
-5. Bring a large pan of water to the boil, add a level teaspoon of salt, then turn the heat down to a gentle simmer.
+4. In a small bowl, mix the sour cream with the finely chopped fresh dill. Thinly slice the spring onions for serving.
+5. Bring a large pan of water to the boil, then turn the heat down to a gentle simmer.
 6. With wet hands, shape the rested mixture into walnut-sized dumplings and lower them carefully into the simmering water. Once they float to the surface, cook them for another 3–4 minutes over low heat.
 7. Lift the cooked dumplings out with a slotted spoon, drain them well, and roll them in the toasted paprika breadcrumbs.
 8. Pile the warm dumplings onto plates, spoon the cool dill sour cream generously over them, and scatter with the fresh spring onion.

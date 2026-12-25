@@ -167,16 +167,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the tin
     quantity: 0.5
     unit: tbsp
@@ -198,7 +188,7 @@ nutrition:
     carbs_g: 48.8
     fiber_g: 6.8
     sugar_g: 25.4
-    sodium_mg: 172
+    sodium_mg: 159
     availableCarb_g: 42
   glycemic:
     gi: 59
@@ -209,8 +199,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -221,13 +211,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.2
+    nrf: 14.3
     nr: 31.7
-    lim: 17.5
+    lim: 17.4
     penalties:
       satFat: 9.2
       freeSugar: 7.1
-      sodium: 1.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -287,7 +277,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -303,7 +292,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Line the bases of two 25–26 cm cake tins with baking paper, grease the sides with olive oil and dust with cocoa.
-2. Sift the flour with the cocoa, baking soda, baking powder and salt.
+2. Sift the flour with the cocoa, baking soda and baking powder.
 3. Beat the olive oil with the honey, then add the eggs one at a time. Finally add the sour cream and the dry ingredients alternately, mixing constantly. Divide the thick batter between the two tins and smooth it evenly. Bake in an oven preheated to 180 °C for 30 minutes. Leave to cool in the tins, then turn out the sponges.
 4. Melt the dark chocolate over a pan of simmering water, stir until smooth and leave to cool slightly.
 5. Beat 200 g of the mascarpone with the hazelnut butter and the 60 g honey into a smooth cream, then work in the melted chocolate a spoonful at a time. Chill the cream briefly.

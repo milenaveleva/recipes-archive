@@ -144,16 +144,6 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 597
@@ -164,7 +154,7 @@ nutrition:
     carbs_g: 77.7
     fiber_g: 21
     sugar_g: 11.5
-    sodium_mg: 529
+    sodium_mg: 453
     availableCarb_g: 56.7
   glycemic:
     gi: 46
@@ -188,13 +178,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.5
+    nrf: 52
     nr: 61
-    lim: 9.5
+    lim: 8.9
     penalties:
       satFat: 5
       freeSugar: 0.7
-      sodium: 3.9
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -218,8 +208,8 @@ nutrition:
     phosphorus: 39
     vitA: 37
     riboflavin: 36
-    potassium: 36
     iron: 35
+    potassium: 35
     vitC: 33
     vitK: 31
     pantothenicAcid: 31
@@ -282,7 +272,7 @@ createdAt: "2026-12-22"
 1. Soak the kidney beans in plenty of cold water overnight. Drain, cover with fresh water, boil hard for 10 minutes, then simmer for 60-90 minutes until tender. Drain.
 2. Prepare the vegetables. Finely chop the onion and garlic and cut the carrot into small dice.
 3. Heat the oil in a frying pan and cook the onion over medium heat until translucent, then add the carrot and garlic. Fry for a few minutes.
-4. Stir in the tomato paste and the spices (paprika, oregano, chilli, salt). Add the cooked beans and partly crush them with a wooden spoon. Let everything heat through well.
-5. Halve the avocado, remove the stone and skin, then mash it with a fork. Add the lemon juice and season with a little salt.
+4. Stir in the tomato paste and the spices. Add the cooked beans and partly crush them with a wooden spoon. Let everything heat through well.
+5. Halve the avocado, remove the stone and skin, then mash it with a fork. Add the lemon juice.
 6. Pile salad leaves onto the tortillas, then add the bean mixture, the avocado cream and the sliced tomato. Roll up the burritos carefully, then toast them on both sides in a dry frying pan.
 7. When serving, offer plant-based sour cream or fresh coriander alongside for extra flavour.

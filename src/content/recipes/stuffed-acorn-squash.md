@@ -58,15 +58,6 @@ ingredients:
     fdcId: 9000120
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¼ tsp black pepper
     quantity: 0.25
     unit: tsp
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 50.4
     fiber_g: 5.7
     sugar_g: 22.5
-    sodium_mg: 295
+    sodium_mg: 8
     availableCarb_g: 44.7
   glycemic:
     gi: 40
@@ -126,25 +117,25 @@ nutrition:
     measuredGiPct: 26
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 4
-    band: low
-    nrf: 29.8
+    score: 5
+    band: moderate
+    nrf: 34.1
     nr: 43.9
-    lim: 14.2
+    lim: 9.8
     penalties:
       satFat: 1.7
       freeSugar: 8
-      sodium: 4.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -223,7 +214,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F). Pour about 1 cm of water into a baking dish, set the squash halves in it cut side down and bake for 25–30 minutes until they give when pressed.
 2. Meanwhile, soften the onion and garlic in the oil in a pan over medium-high heat for about 5 minutes until translucent.
-3. Add the cranberries, salt and pepper and cook over medium heat, stirring now and then, until the cranberries plump up.
+3. Add the cranberries and pepper and cook over medium heat, stirring now and then, until the cranberries plump up.
 4. Stir in the walnuts and honey and keep stirring until the nuts turn golden. Take off the heat.
 5. Drain any water from the dish, turn the squash cut side up and fill the hollows with the cranberry mixture.
 6. Brush the rims of the squash with the remaining honey and return to the oven for 3–5 minutes until lightly caramelised.

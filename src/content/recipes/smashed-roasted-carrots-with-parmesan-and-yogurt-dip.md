@@ -70,13 +70,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -94,7 +87,7 @@ nutrition:
     carbs_g: 21.8
     fiber_g: 5.3
     sugar_g: 11.2
-    sodium_mg: 825
+    sodium_mg: 444
     availableCarb_g: 16.4
   glycemic:
     gi: 28
@@ -105,26 +98,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 8
-    band: high
-    nrf: 82.7
-    nr: 105
-    lim: 22.3
+    score: 9
+    band: excellent
+    nrf: 88.1
+    nr: 104.9
+    lim: 16.8
     penalties:
       satFat: 10.5
       freeSugar: 0
-      sodium: 11.8
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "Parmesan or Grana Padano cheese"
@@ -206,8 +199,8 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Peel the carrots and cut them into slices about 1 cm thick on the diagonal. Put them in a pot, cover with water and boil until soft, about 20 minutes. Let them cool a little; meanwhile preheat the oven to 220 °C and line a baking tray with baking paper.
-2. Put the oil, salt and pepper on the tray, add the carrots and toss thoroughly so the seasoned oil coats every slice.
+2. Put the oil and pepper on the tray, add the carrots and toss thoroughly so the seasoned oil coats every slice.
 3. Using a glass or a small flat-bottomed bowl, flatten each piece of carrot into a thin disc; the thinner they are, the crispier they will be.
 4. Sprinkle each flattened piece generously with grated cheese and bake in the preheated oven for 20 minutes, or until the carrots are perfectly crisp.
-5. Meanwhile make the dip. Mix the yogurt with the crushed garlic, add the finely chopped parsley and a pinch of salt, and stir well.
+5. Meanwhile make the dip. Mix the yogurt with the crushed garlic, add the finely chopped parsley, and stir well.
 6. Let the crispy roasted carrots cool on the tray for a few minutes, then serve with the yogurt dip.

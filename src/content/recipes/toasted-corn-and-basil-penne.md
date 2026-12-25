@@ -73,16 +73,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Cooking and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Cooking and seasoning
     quantity: 1
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 72.6
     fiber_g: 9.4
     sugar_g: 6
-    sodium_mg: 926
+    sodium_mg: 354
     availableCarb_g: 63.1
   glycemic:
     gi: 50
@@ -124,26 +114,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 2
-    band: poor
-    nrf: 18.4
-    nr: 30.6
-    lim: 12.2
+    score: 3
+    band: low
+    nrf: 23.1
+    nr: 30.5
+    lim: 7.4
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 7.7
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -220,9 +210,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil. Salt it well, add the penne and cook it 1 minute less than the packet says so it stays al dente. Before draining, scoop out and reserve about 150–200 ml of the starchy cooking water.
+1. Bring a large pot of water to the boil. Add the penne and cook it 1 minute less than the packet says so it stays al dente. Before draining, scoop out and reserve about 150–200 ml of the starchy cooking water.
 2. While the pasta cooks, heat 3 tablespoons of the olive oil in a large, deep frying pan over medium-high heat. Add the well-drained corn and fry for 4–5 minutes without stirring, until the kernels are golden and lightly caramelised in places.
-3. Lower the heat to medium. Add the finely crushed garlic and the chilli flakes and fry for another minute, stirring constantly so the garlic does not burn. Season with a little salt and freshly ground black pepper.
+3. Lower the heat to medium. Add the finely crushed garlic and the chilli flakes and fry for another minute, stirring constantly so the garlic does not burn. Season with a little freshly ground black pepper.
 4. Add the drained penne straight to the pan with the corn. Add the remaining olive oil and about 100 ml of the reserved hot cooking water. Toss vigorously over high heat for 1 minute, until the oil and starchy water form a glossy, silky emulsion.
 5. Take the pan off the heat. Stir in two thirds of the freshly grated Parmesan and the hand-torn basil leaves. Add a little more cooking water if needed for a creamy texture.
 6. Serve immediately in deep plates, topped with the remaining Parmesan, a few drops of olive oil and fresh basil leaves.

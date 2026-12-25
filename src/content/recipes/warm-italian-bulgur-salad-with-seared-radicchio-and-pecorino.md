@@ -82,16 +82,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 72.7
     fiber_g: 8.9
     sugar_g: 8.1
-    sodium_mg: 765
+    sodium_mg: 689
     availableCarb_g: 63.8
   glycemic:
     gi: 57
@@ -136,13 +126,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.5
+    nrf: 13.9
     nr: 24.5
-    lim: 10.9
+    lim: 10.5
     penalties:
       satFat: 6.5
       freeSugar: 0.7
-      sodium: 3.8
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -222,10 +212,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the bulgur in twice its volume of hot, lightly salted water or broth for about 12–15 minutes until tender. Leave it covered for a few minutes to steam, then fluff with a fork and let it cool until warm.
+1. Cook the bulgur in twice its volume of hot water or broth for about 12–15 minutes until tender. Leave it covered for a few minutes to steam, then fluff with a fork and let it cool until warm.
 2. Toast the walnuts in a dry pan over low heat for 2–3 minutes until fragrant, then chop roughly.
-3. Wash the radicchio, pat dry and cut it into wedges or thick strips. Heat 1 tbsp olive oil in a pan, add the radicchio, season with salt and pepper and sear over high heat for 2–3 minutes, so it caramelises slightly but keeps its crunch.
-4. In a small bowl whisk the remaining 3 tbsp olive oil with the balsamic vinegar, honey, a pinch of salt and freshly ground black pepper.
+3. Wash the radicchio, pat dry and cut it into wedges or thick strips. Heat 1 tbsp olive oil in a pan, add the radicchio, season with pepper and sear over high heat for 2–3 minutes, so it caramelises slightly but keeps its crunch.
+4. In a small bowl whisk the remaining 3 tbsp olive oil with the balsamic vinegar, honey and a pinch of freshly ground black pepper.
 5. In a large salad bowl toss the warm bulgur with the seared radicchio and toasted walnuts, drizzle with the honey-balsamic dressing and shave the pecorino thinly over the top. Serve warm.
 6. Searing and the sweet honey-balsamic dressing balance the gentle bitterness of the radicchio.
 7. Make it ahead: the salad is also excellent cold the next day as a packed lunch.

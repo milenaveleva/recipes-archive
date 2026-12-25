@@ -108,16 +108,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Seasoning
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 73.8
     fiber_g: 13.4
     sugar_g: 17.3
-    sodium_mg: 1094
+    sodium_mg: 522
     availableCarb_g: 59.7
   glycemic:
     gi: 30
@@ -160,25 +150,25 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.2
+    score: 7
+    band: high
+    nrf: 47.8
     nr: 54.3
-    lim: 12.1
+    lim: 6.4
     penalties:
       satFat: 1.1
       freeSugar: 0.2
-      sodium: 10.9
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -258,8 +248,8 @@ createdAt: "2026-12-22"
 
 1. Finely chop the onion and garlic. Shred or slice the red cabbage into thin strips. Core the apples and cut them into small cubes. Rinse the lentils well in cold water and drain.
 2. Heat the sunflower oil in a wide saucepan or deep frying pan. Add the chopped onion and cook over medium heat for about 4–5 minutes until translucent. Add the crushed garlic and the caraway and fry for 1 minute until fragrant.
-3. Add the shredded red cabbage, sprinkle with half of the salt and cook over a brisker heat for 5–6 minutes until it collapses and turns a vivid colour.
+3. Add the shredded red cabbage and cook over a brisker heat for 5–6 minutes until it collapses and turns a vivid colour.
 4. Stir in the lentils and bay leaves, then pour in the hot vegetable broth. Bring to the boil, cover and simmer over low heat for about 20 minutes, until the lentils are half cooked.
-5. Add the diced apple, the apple cider vinegar, the freshly ground black pepper and the rest of the salt. Cover and cook for another 10–12 minutes until everything is tender, creamy and saucy. Top up with a little hot broth or water if it gets too dry.
+5. Add the diced apple, the apple cider vinegar and the freshly ground black pepper. Cover and cook for another 10–12 minutes until everything is tender, creamy and saucy. Top up with a little hot broth or water if it gets too dry.
 6. Remove the bay leaves before serving. Ladle the hot ragout into deep plates and top each with a generous spoonful of cool plant-based sour cream. It is best with fresh whole-grain sourdough bread.
 7. It tastes even better the next day, once the apple, cabbage and spiced lentils have melded in the fridge.

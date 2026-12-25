@@ -113,16 +113,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 213
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 34.7
     fiber_g: 7.9
     sugar_g: 12.1
-    sodium_mg: 311
+    sodium_mg: 25
     availableCarb_g: 26.3
   glycemic:
     gi: 39
@@ -145,25 +135,25 @@ nutrition:
     measuredGiPct: 25
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 9
     band: excellent
-    nrf: 95.9
+    nrf: 101.7
     nr: 111.4
-    lim: 15.6
+    lim: 9.7
     penalties:
       satFat: 2.8
       freeSugar: 6.4
-      sodium: 6.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "black beans"

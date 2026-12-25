@@ -59,16 +59,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Crust
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 450 g Hokkaido pumpkin, prepared
     group: Filling
     quantity: 450
@@ -146,7 +136,7 @@ nutrition:
     carbs_g: 28.5
     fiber_g: 3.8
     sugar_g: 10.5
-    sodium_mg: 53
+    sodium_mg: 41
     availableCarb_g: 24.7
   glycemic:
     gi: 55
@@ -170,13 +160,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
+    nrf: 20.6
     nr: 34.9
-    lim: 14.5
+    lim: 14.3
     penalties:
       satFat: 8.4
       freeSugar: 5.1
-      sodium: 0.9
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "quark"
@@ -245,7 +235,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Make the crust: mix the oats, the flour, the peanut butter, 25 g honey and the salt. Gradually add the oat milk until the dough comes together (it should feel like puff pastry dough). Knead by hand, then rest in the fridge for at least 30 minutes.
+1. Make the crust: mix the oats, the flour, the peanut butter and 25 g honey. Gradually add the oat milk until the dough comes together (it should feel like puff pastry dough). Knead by hand, then rest in the fridge for at least 30 minutes.
 2. Meanwhile prepare the pumpkin: cut it into slices about 1 cm thick, lay them on a baking tray lined with baking paper and roast at 180 °C for 20 minutes. Leave to cool, then remove the skin.
 3. For the filling, mix the quark, the eggs, the remaining 70 g honey, the cinnamon, the grated ginger and the nutmeg. Blend smooth with a stick blender, then add the roasted pumpkin and blend again until creamy.
 4. Take the dough out of the fridge and press it into a pie dish. It should be about 0.5 cm thick with no holes. Form a rim about 3 cm high.

@@ -87,16 +87,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 23.9
     fiber_g: 7.1
     sugar_g: 12.1
-    sodium_mg: 601
+    sodium_mg: 29
     availableCarb_g: 16.8
   glycemic:
     gi: 19
@@ -159,25 +149,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 9
     band: excellent
-    nrf: 124.2
-    nr: 141.3
-    lim: 17.1
+    nrf: 137.7
+    nr: 141.2
+    lim: 3.5
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 14.3
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -196,7 +186,7 @@ nutrition:
     riboflavin: 35
     vitE: 33
     folate: 25
-    potassium: 24
+    potassium: 23
     vitA: 19
     vitK: 19
     magnesium: 19
@@ -259,7 +249,7 @@ createdAt: "2026-12-22"
 1. Finely chop the onions and garlic, and cut the wax peppers and tomatoes into small cubes.
 2. Heat the sunflower oil in a deep pan, add the chopped onion and cook over medium heat until translucent.
 3. Add the diced pepper and tomato, then the garlic. Fry together for a few minutes until the vegetables release their juices and form a thick base.
-4. Take the pan off the heat, sprinkle in the sweet paprika, ground caraway, salt and ground black pepper, and stir quickly.
+4. Take the pan off the heat, sprinkle in the sweet paprika, ground caraway and ground black pepper, and stir quickly.
 5. Add the freshly shredded squash and half of the chopped dill. Toss thoroughly with the paprika base, then return the pan to the heat.
 6. As the squash releases plenty of liquid, add only a little water (about 50–100 ml). Cover and cook over medium heat for 15–20 minutes until crisp-tender.
 7. When the squash is tender and has turned into a juicy stew, stir in the rest of the dill and take it off the heat.

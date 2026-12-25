@@ -175,14 +175,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Curry
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 12 g Thai basil, fresh, to serve
     group: Curry
     quantity: 12
@@ -333,7 +325,7 @@ nutrition:
     carbs_g: 104.2
     fiber_g: 9.8
     sugar_g: 19.5
-    sodium_mg: 550
+    sodium_mg: 455
     availableCarb_g: 93.4
   glycemic:
     gi: 64
@@ -345,7 +337,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -357,13 +349,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.7
+    nrf: 38.4
     nr: 50.5
-    lim: 12.8
+    lim: 12.1
     penalties:
       satFat: 7
       freeSugar: 1.9
-      sodium: 3.9
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -454,7 +446,7 @@ updatedAt: "2026-12-22"
 2. Rinse the brown rice and simmer it in plenty of water for 30–35 minutes until tender, then drain.
 3. Meanwhile, cook the shallots in a large dry frying pan over medium-high heat for 5–8 minutes until soft and browned. Add the garlic and about 3 tbsp of the curry paste and stir for 1–2 minutes until fragrant.
 4. Add the cauliflower, pepper, sweet potato, broth, coconut milk, peanut butter, spices and honey, stir well and simmer for 10–15 minutes until the vegetables are tender.
-5. Stir in the coconut aminos, lime juice and salt, if using; taste and add more lime if it needs brightening.
+5. Stir in the coconut aminos and lime juice, if using; taste and add more lime if it needs brightening.
 6. Serve over the rice, scattered with Thai basil and chopped peanuts.
 7. Millet, quinoa or cauliflower rice can replace the brown rice.
 8. A ready-made red curry paste with a clean ingredient list saves time.

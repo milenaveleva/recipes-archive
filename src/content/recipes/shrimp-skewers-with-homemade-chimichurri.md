@@ -81,15 +81,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -124,7 +115,7 @@ nutrition:
     carbs_g: 10.4
     fiber_g: 1.5
     sugar_g: 6.5
-    sodium_mg: 1452
+    sodium_mg: 308
     availableCarb_g: 8.9
   glycemic:
     gi: 16
@@ -135,26 +126,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 6
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.7
+    nrf: 31.3
     nr: 41.7
-    lim: 18.1
+    lim: 10.4
     penalties:
       satFat: 6.5
       freeSugar: 1.9
-      sodium: 9.7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -227,7 +218,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Make the chimichurri: chop the parsley, coriander, garlic and the deseeded red chilli very finely.
-2. In a bowl, mix the chopped herbs, garlic and chilli with the olive oil, red wine vinegar, dried oregano, salt and freshly ground black pepper.
+2. In a bowl, mix the chopped herbs, garlic and chilli with the olive oil, red wine vinegar, dried oregano and freshly ground black pepper.
 3. Thread the cleaned shrimp onto skewers soaked in water beforehand. Drizzle the skewers with half of the chimichurri and leave for 10–15 minutes.
 4. Heat a frying pan or garden grill to medium-high.
 5. Cook the skewers for 2–3 minutes on each side, until nicely pink and lightly charred.

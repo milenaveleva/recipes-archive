@@ -56,13 +56,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: freshly ground black pepper, to taste
     item: freshly ground black pepper
     note: to taste
@@ -80,7 +73,7 @@ nutrition:
     carbs_g: 1.4
     fiber_g: 0.1
     sugar_g: 0.9
-    sodium_mg: 308
+    sodium_mg: 244
     availableCarb_g: 1.2
   glycemic:
     gi: 10
@@ -92,25 +85,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: 0.3
+    nrf: 3.3
     nr: 38.3
-    lim: 38
+    lim: 34.9
     penalties:
       satFat: 22.9
       freeSugar: 0.2
-      sodium: 14.9
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "blue cheese"
@@ -168,5 +161,5 @@ createdAt: "2026-11-14"
 
 1. In a large bowl, mash the blue cheese with a fork until creamy.
 2. Stir in the lemon juice, plant-based sour cream, Greek yogurt and vinegar. You should get a creamy dip.
-3. Season with salt and pepper, and that is it, ready!
+3. Season with pepper, and that is it, ready!
 4. You can serve this dip with practically anything: roast meats and fish, raw vegetable sticks, and it is also great with chips and tortillas. Make it a bit thicker and you can spread it on a sandwich; make it a bit thinner and use it as a salad dressing.

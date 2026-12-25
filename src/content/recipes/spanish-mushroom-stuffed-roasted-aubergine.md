@@ -79,16 +79,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 23.3
     fiber_g: 7
     sugar_g: 8.7
-    sodium_mg: 907
+    sodium_mg: 335
     availableCarb_g: 16.1
   glycemic:
     gi: 36
@@ -150,25 +140,25 @@ nutrition:
     measuredGiPct: 35
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 4
-    band: low
-    nrf: 29.1
-    nr: 51.7
-    lim: 22.6
+    score: 5
+    band: moderate
+    nrf: 38
+    nr: 51.6
+    lim: 13.7
     penalties:
       satFat: 8
       freeSugar: 0.4
-      sodium: 14.2
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -247,11 +237,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C (180 °C fan) and line a baking tray with baking paper. Wash the aubergines, trim the stems and halve them lengthwise. Score the cut faces in a criss-cross pattern with a sharp knife, without cutting through the skin. Salt lightly, drizzle with about 1½ tbsp olive oil and roast cut side up for 20–25 minutes, until the flesh is soft.
+1. Preheat the oven to 200 °C (180 °C fan) and line a baking tray with baking paper. Wash the aubergines, trim the stems and halve them lengthwise. Score the cut faces in a criss-cross pattern with a sharp knife, without cutting through the skin. Drizzle with about 1½ tbsp olive oil and roast cut side up for 20–25 minutes, until the flesh is soft.
 2. While the aubergines roast, clean the mushrooms and cut them into small dice, finely dice the onion, and peel and crush the garlic.
 3. Heat 1½ tbsp olive oil in a large frying pan over medium heat. Add the onion and cook for 3–4 minutes until translucent. Add the garlic and the diced mushrooms and fry over high heat for 5–6 minutes, until the mushrooms have given off their moisture and turned golden.
 4. Take the aubergines out of the oven. With a spoon, carefully scoop out the hot, soft flesh, leaving a rim of about ½ cm and a sturdy skin. Roughly chop the scooped flesh on a board and stir it into the mushrooms.
-5. Season the filling with the thyme, smoked paprika, salt and freshly ground black pepper. Mix well and cook for another 1–2 minutes so the flavours meld, then spoon the filling back into the aubergine shells.
+5. Season the filling with the thyme, smoked paprika and freshly ground black pepper. Mix well and cook for another 1–2 minutes so the flavours meld, then spoon the filling back into the aubergine shells.
 6. In a small bowl, mix the Parmesan, the breadcrumbs and the remaining ½ tbsp olive oil. Sprinkle evenly over the filled aubergines.
 7. Return the tray to the 200 °C oven and bake for another 12–15 minutes, until the Parmesan crumb is crisp and golden. Scatter with chopped parsley and serve warm with fresh bread or a green salad.
 8. The earthy flavour of cremini mushrooms pairs perfectly with the soft aubergine and smoked paprika; wild mushrooms or portobello can be mixed in too.

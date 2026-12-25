@@ -59,15 +59,6 @@ ingredients:
     fdcId: 9000139
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 306
@@ -78,7 +69,7 @@ nutrition:
     carbs_g: 1.3
     fiber_g: 0.3
     sugar_g: 0.1
-    sodium_mg: 410
+    sodium_mg: 372
     availableCarb_g: 1
   glycemic:
     gi: 23
@@ -90,7 +81,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 24
+    points: 23
     category: general
     version: "2023"
     coverage: 1
@@ -102,13 +93,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.2
+    nrf: 10.8
     nr: 27.8
-    lim: 17.6
+    lim: 17
     penalties:
       satFat: 11.8
       freeSugar: 0
-      sodium: 5.8
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"

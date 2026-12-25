@@ -56,14 +56,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    group: Roast vegetables
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     group: Roast vegetables
     item: black pepper
@@ -137,16 +129,6 @@ ingredients:
     grams: 8
     milliliters: 14.7868
     fdcId: 169698
-    matchConfidence: medium
-    cooking: fried
-  - raw: ¼ tsp salt
-    group: Sticky tofu
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: ¾ tsp paprika
@@ -282,7 +264,7 @@ nutrition:
     carbs_g: 123.2
     fiber_g: 14.2
     sugar_g: 31.1
-    sodium_mg: 606
+    sodium_mg: 129
     availableCarb_g: 108.3
   glycemic:
     gi: 61
@@ -294,25 +276,25 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 46.9
-    nr: 56.8
-    lim: 9.8
+    nrf: 49.4
+    nr: 56.7
+    lim: 7.3
     penalties:
       satFat: 2.3
       freeSugar: 4.3
-      sodium: 3.2
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -396,11 +378,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in plenty of boiling salted water until tender; drain.
+1. Cook the brown rice in plenty of boiling water until tender; drain.
 2. Heat the oven to 180 °C fan and line a roasting tin with baking paper.
-3. Peel the parsnip, carrot and sweet potato and cut into bite-sized chunks. Toss with the olive oil, salt and pepper, spread in the tin and roast for about 20 minutes, turning once, until tender and golden.
+3. Peel the parsnip, carrot and sweet potato and cut into bite-sized chunks. Toss with the olive oil and pepper, spread in the tin and roast for about 20 minutes, turning once, until tender and golden.
 4. Meanwhile, whisk the tahini, garlic-infused oil, lemon juice, honey and a grind of pepper in a small jar to make the dressing.
-5. Pat the tofu dry with a clean tea towel, tear it into bite-sized pieces and toss with the cornflour and salt.
+5. Pat the tofu dry with a clean tea towel, tear it into bite-sized pieces and toss with the cornflour.
 6. Stir the paprika, cumin, coriander, chilli, lemon juice, both measures of honey and the water together for the glaze.
 7. Heat the garlic-infused oil in a large non-stick frying pan over a medium-high heat and fry the tofu until golden all over. Pour in the glaze and keep turning for 1–2 minutes, until the tofu is sticky and coated.
 8. Warm the rice and divide it between two bowls. Add the roasted vegetables and spinach, pile the tofu on top, scatter with spring onion greens and spoon over the dressing.

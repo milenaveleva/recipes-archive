@@ -120,16 +120,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 2 tbsp honey, for the cooking water
     group: Cooking water
     quantity: 2
@@ -161,18 +151,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt, for the cooking water
-    group: Cooking water
-    quantity: 1
-    unit: tsp
-    item: salt
-    note: for the cooking water
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.05
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 406
@@ -183,7 +161,7 @@ nutrition:
     carbs_g: 31.5
     fiber_g: 6.1
     sugar_g: 21.6
-    sodium_mg: 79
+    sodium_mg: 12
     availableCarb_g: 25.4
   glycemic:
     gi: 46
@@ -206,13 +184,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
+    nrf: 36.8
     nr: 44.6
-    lim: 8.5
+    lim: 7.8
     penalties:
       satFat: 4.3
       freeSugar: 3.4
-      sodium: 0.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -293,8 +271,8 @@ createdAt: "2026-12-22"
 2. Spread the hazelnuts, walnuts and almonds in a single layer on a baking tray and toast them in the preheated oven for 6 minutes. Tip them into a bowl and let them cool.
 3. Wash and dry the tomatoes and asparagus. Cut off the woody bottom of the asparagus and remove the scale-like leaves with a small knife. Cut the spears diagonally into 3 cm pieces, leaving the tips whole.
 4. Prepare a large bowl with 3 litres of iced water.
-5. In a saucepan, bring water to the boil with the honey, 1 teaspoon of salt, the thyme and the lemon slices. Add the asparagus pieces to the boiling water. Cook for 4 minutes, then transfer them immediately into the iced water to cool. Drain the cooled asparagus in a colander.
+5. In a saucepan, bring water to the boil with the honey, the thyme and the lemon slices. Add the asparagus pieces to the boiling water. Cook for 4 minutes, then transfer them immediately into the iced water to cool. Drain the cooled asparagus in a colander.
 6. Halve the cherry tomatoes. Cut out the hard core of the larger tomatoes, cut them into quarters, then halve the quarters too.
-7. In a bowl, mix the cooled nuts with the raisins, dried cranberries, olive oil, lemon juice and honey. Add the cut tomatoes and the asparagus. Season with a pinch of salt and toss gently.
+7. In a bowl, mix the cooled nuts with the raisins, dried cranberries, olive oil, lemon juice and honey. Add the cut tomatoes and the asparagus. Toss gently.
 8. Scatter with torn fresh basil leaves before serving.
-9. Only a little of the cooking water's honey and salt stays on the asparagus; about 5 % is counted.
+9. Only a little of the cooking water's honey stays on the asparagus; about 5 % is counted.

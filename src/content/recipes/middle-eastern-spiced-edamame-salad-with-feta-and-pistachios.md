@@ -123,16 +123,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 50.8
     fiber_g: 19
     sugar_g: 23
-    sodium_mg: 1493
+    sodium_mg: 1417
     availableCarb_g: 31.7
   glycemic:
     gi: 24
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
+    nrf: 36.8
     nr: 53.1
-    lim: 16.6
+    lim: 16.3
     penalties:
       satFat: 9.4
       freeSugar: 0.1
-      sodium: 7.1
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "frozen shelled edamame"
@@ -269,10 +259,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring lightly salted water to the boil in a pot, add the frozen edamame and cook for 3–4 minutes, until bright green and still pleasantly crunchy. Drain, rinse with cold water to stop the cooking, then drain thoroughly.
+1. Bring water to the boil in a pot, add the frozen edamame and cook for 3–4 minutes, until bright green and still pleasantly crunchy. Drain, rinse with cold water to stop the cooking, then drain thoroughly.
 2. Toast the shelled pistachios in a dry pan over low heat for 2–3 minutes until fragrant, then take them off the heat and chop roughly.
 3. Dice the cucumber small and cut the red onion finely or into thin half-moons. Break open the pomegranate and remove the seeds. Finely chop the fresh mint and parsley.
-4. Make the dressing: in a small bowl, mix the olive oil, the freshly squeezed lemon juice, the crushed garlic, the ground cumin, the salt and freshly ground black pepper.
+4. Make the dressing: in a small bowl, mix the olive oil, the freshly squeezed lemon juice, the crushed garlic, the ground cumin and the freshly ground black pepper.
 5. In a large bowl, toss the drained edamame, cucumber, red onion, pomegranate seeds and fresh herbs with the dressing.
 6. Divide the salad between deep plates or a bowl. Crumble the salty feta over the top, sprinkle with the toasted pistachios and serve at once with fresh flatbread or on its own as a filling main.
 7. If you buy edamame in the pod, simply squeeze the beans out after cooking. For a richer flavour, add 1 tsp pomegranate molasses or tahini to the dressing.

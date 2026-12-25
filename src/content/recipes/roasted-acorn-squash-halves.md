@@ -32,13 +32,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -56,7 +49,7 @@ nutrition:
     carbs_g: 20.4
     fiber_g: 3
     sugar_g: 1.9
-    sodium_mg: 101
+    sodium_mg: 6
     availableCarb_g: 17.4
   glycemic:
     gi: 15
@@ -73,20 +66,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 8
     band: high
-    nrf: 71.8
+    nrf: 75.6
     nr: 78.2
-    lim: 6.4
+    lim: 2.6
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 4.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "acorn squash (about 450 g each)"
@@ -147,6 +140,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200 °C and line a rimmed baking tray with baking paper.
-2. Halve the squash and scoop out the seeds. Rub the cut halves with the oil, season generously with salt and pepper and lay them cut side down on the tray.
+2. Halve the squash and scoop out the seeds. Rub the cut halves with the oil, season generously with pepper and lay them cut side down on the tray.
 3. Roast for 35–40 minutes until a knife slides in easily but the flesh still holds its shape.
 4. Serve filled with your choice of stuffing, or scoop out the flesh to mash or use in other dishes.

@@ -79,16 +79,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: For the feta dip
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp dried oregano
     group: To serve
     quantity: 1
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 41.3
     fiber_g: 5.1
     sugar_g: 7.6
-    sodium_mg: 1178
+    sodium_mg: 1140
     availableCarb_g: 35.3
   glycemic:
     gi: 49
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
+    nrf: 41.2
     nr: 63.4
-    lim: 22.5
+    lim: 22.2
     penalties:
       satFat: 10.9
       freeSugar: 0.8
-      sodium: 10.9
+      sodium: 10.5
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
@@ -230,7 +220,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 220 °C or switch on the grill. Wash the peppers and the chilli (halved and deseeded) and place them on a baking tray lined with baking paper.
 2. Roast the peppers for about 15–20 minutes, until the skins blacken and blister. Take them out, put them in a bowl, cover tightly with foil for 10 minutes, then peel them and remove the stems and seeds.
 3. Put the roasted pepper flesh, the garlic, the cubed feta, the Greek yogurt, the red wine vinegar and 2 tbsp of the olive oil in a food processor or blender.
-4. Blend until creamy, leaving a few small pieces of cheese and pepper for a rustic texture if you like. Taste and season with a pinch of salt if needed.
+4. Blend until creamy, leaving a few small pieces of cheese and pepper for a rustic texture if you like.
 5. Spoon the dip into a bowl, drizzle with the remaining olive oil and sprinkle with dried oregano. Serve with freshly toasted warm pita.
 6. For a smokier flavour, roast the peppers over an open flame or on a barbecue.
 7. Kept in a well-sealed container in the fridge, the dip stays fresh for 3–4 days. Take it out 15 minutes before serving so the flavours come through at room temperature.

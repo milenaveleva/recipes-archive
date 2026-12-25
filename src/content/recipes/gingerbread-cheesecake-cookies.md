@@ -128,16 +128,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Cookie dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tbsp ground cinnamon
     group: Coating
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 56.9
     fiber_g: 4.4
     sugar_g: 32.1
-    sodium_mg: 365
+    sodium_mg: 334
     availableCarb_g: 52.4
   glycemic:
     gi: 63
@@ -169,8 +159,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -182,13 +172,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.8
+    nrf: -5.5
     nr: 19.6
-    lim: 25.4
+    lim: 25.1
     penalties:
       satFat: 6.8
       freeSugar: 14.8
-      sodium: 3.8
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -240,7 +230,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -259,7 +248,7 @@ createdAt: "2026-12-22"
 
 1. Make the filling: put the cream cheese, 50 g honey and the vanilla in a bowl and beat with a mixer on the highest speed for 2–4 minutes. Spoon the cream into 5 equal mounds on a tray lined with baking paper and freeze until completely firm.
 2. Make the dough: in the bowl of a stand mixer, beat the olive oil with 80 g honey until light. Add the egg yolk and the 60 g honey and mix well.
-3. Mix the flour with the baking soda, cloves, ginger, nutmeg and salt. Add to the honey mixture and run the mixer for just a few seconds, until it comes together. Do not overmix the dough; chill it for 30 minutes if it is too soft to shape.
+3. Mix the flour with the baking soda, cloves, ginger and nutmeg. Add to the honey mixture and run the mixer for just a few seconds, until it comes together. Do not overmix the dough; chill it for 30 minutes if it is too soft to shape.
 4. Take a heaped tablespoon of dough in your palm and flatten it. Place a frozen cream-cheese mound in the centre and wrap the dough around it so that no cream shows. Roll the balls in the ground cinnamon, then return them to the freezer.
 5. On baking day, preheat the oven to 180 °C. Place the frozen cookie balls on a baking tray lined with baking paper, leaving enough space between them.
 6. Bake the cookies for 12–14 minutes. Leave them on the tray to cool completely so they firm up.

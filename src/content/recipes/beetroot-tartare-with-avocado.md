@@ -130,15 +130,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 2 pinches salt
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 330
@@ -149,7 +140,7 @@ nutrition:
     carbs_g: 27.3
     fiber_g: 6.5
     sugar_g: 8.8
-    sodium_mg: 659
+    sodium_mg: 583
     availableCarb_g: 20.7
   glycemic:
     gi: 67
@@ -173,13 +164,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21
+    nrf: 22
     nr: 35.6
-    lim: 14.6
+    lim: 13.6
     penalties:
       satFat: 5.1
       freeSugar: 0.8
-      sodium: 8.7
+      sodium: 7.7
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -259,7 +250,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wrap each beetroot individually in foil with a pinch of salt, 1 tablespoon of olive oil, an allspice berry and a piece of bay leaf. Roast at 200 °C for about 1½ hours until completely tender (check with a fork).
+1. Wrap each beetroot individually in foil with 1 tablespoon of olive oil, an allspice berry and a piece of bay leaf. Roast at 200 °C for about 1½ hours until completely tender (check with a fork).
 2. Peel the roasted beetroot and cut into small dice, or pulse in a food processor to a minced texture (take care not to make a purée).
-3. Add the chopped capers, the finely chopped shallot, 3 tablespoons of olive oil, the nutritional yeast, a pinch of salt, the Dijon mustard, horseradish, Tabasco, the avocado mashed with a fork and the wholegrain mustard. Mix well, then chill for at least 1½ hours so the flavours come together.
+3. Add the chopped capers, the finely chopped shallot, 3 tablespoons of olive oil, the nutritional yeast, the Dijon mustard, horseradish, Tabasco, the avocado mashed with a fork and the wholegrain mustard. Mix well, then chill for at least 1½ hours so the flavours come together.
 4. Drizzle the bread slices with the remaining tablespoon of olive oil, rub them with garlic and toast in the oven until golden. Serve the cold beetroot tartare with the warm toast.

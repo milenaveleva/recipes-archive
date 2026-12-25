@@ -23,15 +23,6 @@ ingredients:
     fdcId: 170026
     matchConfidence: medium
     cooking: steamed
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: steamed
   - raw: 8 radishes, very thinly sliced
     quantity: 8
     item: radishes
@@ -127,7 +118,7 @@ nutrition:
     carbs_g: 40.8
     fiber_g: 7.4
     sugar_g: 4.3
-    sodium_mg: 603
+    sodium_mg: 30
     availableCarb_g: 33.3
   glycemic:
     gi: 67
@@ -138,26 +129,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 49.4
-    nr: 62.3
-    lim: 12.8
+    nrf: 59.2
+    nr: 62.2
+    lim: 3
     penalties:
       satFat: 2.2
       freeSugar: 0.3
-      sodium: 10.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "small new potatoes"
@@ -238,5 +229,5 @@ updatedAt: "2026-12-22"
 
 1. Set a steamer basket over about 5 cm of water in a medium pot. Steam the potatoes, covered, for 30–40 minutes until soft, then drain and let them cool.
 2. In a large bowl, combine the potatoes, radishes, peas and dill.
-3. Blend the tahini, water, lemon juice, dill and chives with a little salt and pepper until smooth.
+3. Blend the tahini, water, lemon juice, dill and chives with a little pepper until smooth.
 4. Pour the dressing over the salad and toss well.

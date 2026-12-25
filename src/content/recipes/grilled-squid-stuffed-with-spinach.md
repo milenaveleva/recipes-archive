@@ -80,15 +80,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 278
@@ -99,7 +90,7 @@ nutrition:
     carbs_g: 15.5
     fiber_g: 2.9
     sugar_g: 3.6
-    sodium_mg: 159
+    sodium_mg: 121
     availableCarb_g: 12.6
   glycemic:
     gi: 29
@@ -123,13 +114,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.4
+    nrf: 76
     nr: 81.5
-    lim: 6.1
+    lim: 5.6
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "squid tubes"
@@ -211,7 +202,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Finely chop the shallots and slice the garlic. Heat 2 tbsp olive oil in a frying pan and sweat the shallots until translucent, then add the garlic and fry until fragrant.
-2. Add the baby spinach and the whole rosemary sprigs and season with salt and pepper. Cook until the spinach wilts, then take off the heat and leave to cool.
+2. Add the baby spinach and the whole rosemary sprigs and season with pepper. Cook until the spinach wilts, then take off the heat and leave to cool.
 3. Wash and drain the squid tubes, then drizzle with the remaining olive oil and half the lime juice, and season with pepper.
 4. Remove the rosemary sprigs from the spinach mixture, then stuff the squid with it. Close the openings with a skewer or toothpick.
 5. Cook the squid on a hot grill or in a frying pan for 3–4 minutes per side, until nicely coloured and cooked through. Serve drizzled with the remaining lime juice.

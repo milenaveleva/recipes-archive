@@ -102,16 +102,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Seasoning and dressing
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning and dressing
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 51.8
     fiber_g: 8.7
     sugar_g: 22.5
-    sodium_mg: 1043
+    sodium_mg: 967
     availableCarb_g: 43
   glycemic:
     gi: 46
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.9
+    nrf: 18.4
     nr: 35.8
-    lim: 17.8
+    lim: 17.3
     penalties:
       satFat: 8.4
       freeSugar: 2.7
-      sodium: 6.7
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -248,9 +238,9 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 200 °C. Rinse the chickpeas well and pat completely dry with kitchen paper so they roast perfectly crisp.
-3. Toss the chickpeas with half the olive oil, the cumin, salt and freshly ground black pepper. Spread out on a lined baking tray and roast for 15–18 minutes until golden and crisp.
+3. Toss the chickpeas with half the olive oil, the cumin and freshly ground black pepper. Spread out on a lined baking tray and roast for 15–18 minutes until golden and crisp.
 4. For the last 5 minutes of roasting, put the walnuts in a corner of the tray to toast, then chop roughly.
-5. Make the dressing: in a small bowl, whisk the remaining olive oil with the freshly squeezed lemon juice, the honey and a pinch of salt and pepper.
+5. Make the dressing: in a small bowl, whisk the remaining olive oil with the freshly squeezed lemon juice, the honey and a pinch of pepper.
 6. Cut the figs into wedges or quarters.
 7. In a large bowl, toss the washed baby spinach with half the dressing, then arrange on plates. Pile on the warm spiced chickpeas and the fig wedges, crumble over the salty feta and scatter with the toasted walnuts. Drizzle with the remaining dressing and serve straight away.
 8. For deeper flavour, add the figs to the oven next to the chickpeas for the last 4–5 minutes so they caramelise lightly.

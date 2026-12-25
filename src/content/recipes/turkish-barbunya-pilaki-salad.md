@@ -96,16 +96,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Seasoning and braising
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Seasoning and braising
     quantity: 1
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 40.9
     fiber_g: 14.8
     sugar_g: 6.7
-    sodium_mg: 608
+    sodium_mg: 36
     availableCarb_g: 26.1
   glycemic:
     gi: 38
@@ -149,25 +139,25 @@ nutrition:
     measuredGiPct: 12
   nutriScore:
     grade: A
-    points: -6
+    points: -9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 49
-    nr: 60.7
-    lim: 11.7
+    nrf: 56.1
+    nr: 60.6
+    lim: 4.5
     penalties:
       satFat: 3.3
       freeSugar: 0.7
-      sodium: 7.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "borlotti beans"
@@ -249,6 +239,6 @@ createdAt: "2026-12-22"
 3. Peel the carrots and cut them into rounds about half a centimetre thick. Finely dice the onion; peel the garlic cloves and slice them thinly.
 4. Heat half of the olive oil (about 2 tbsp) in a deep pan. Add the chopped onion and the sliced carrots and cook over medium heat for 5–6 minutes, until the onion is translucent and the carrot slightly softened.
 5. Add the sliced garlic and the tomato paste and fry for another 1–2 minutes, until the paste loses its raw acidity and smells fragrant. Add the honey, which balances the acidity and brings out the sweetness of the carrots.
-6. Fold in the drained beans and season with the salt and freshly ground black pepper. Pour in about 150–200 ml water, cover, and simmer gently over low heat for 15 minutes, until the vegetables are completely tender and the sauce coats the beans in a thick, glossy layer.
+6. Fold in the drained beans and season with the freshly ground black pepper. Pour in about 150–200 ml water, cover, and simmer gently over low heat for 15 minutes, until the vegetables are completely tender and the sauce coats the beans in a thick, glossy layer.
 7. Take off the heat and let the dish cool completely to room temperature (traditional Turkish pilaki is best cold or lukewarm). Before serving, squeeze over the lemon juice, drizzle with the remaining olive oil and scatter generously with finely chopped parsley. Serve with fresh flatbread or pita.
 8. Barbunya pilaki is a classic of the olive-oil dishes (zeytinyağlılar) and is even better the next day after resting in the fridge, as the beans soak up the sweet, silky vegetable sauce.

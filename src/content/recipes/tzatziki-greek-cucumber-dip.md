@@ -73,16 +73,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 303
@@ -93,7 +83,7 @@ nutrition:
     carbs_g: 10.6
     fiber_g: 0.9
     sugar_g: 6.8
-    sodium_mg: 1184
+    sodium_mg: 40
     availableCarb_g: 9.6
   glycemic:
     gi: 14
@@ -104,26 +94,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 5
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 2.1
-    nr: 27.9
-    lim: 25.8
+    nrf: 18.4
+    nr: 27.8
+    lim: 9.4
     penalties:
       satFat: 8.7
       freeSugar: 0.1
-      sodium: 17
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -195,7 +185,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Halve the garlic lengthwise, remove the green germ, then chop the clove finely.
-2. Trim the ends of the cucumber, then halve it lengthwise. Scrape out the seeds with a spoon and grate the cucumber coarsely. Put it in a sieve set over a bowl and salt it well. Mix and let it stand for 10 minutes so the cucumber releases its juice.
+2. Trim the ends of the cucumber, then halve it lengthwise. Scrape out the seeds with a spoon and grate the cucumber coarsely. Put it in a sieve set over a bowl. Mix and let it stand for 10 minutes so the cucumber releases its juice.
 3. Squeeze the drained cucumber firmly, then mix it in a bowl with the Greek yogurt, garlic, chopped dill, lemon juice and olive oil. Chill for at least 2 hours before serving so the flavours meld. Stir once more just before serving.
 4. For the best result, use real, thick Greek yogurt with a higher fat content.
 5. When serving, drizzle with a little more olive oil and garnish with fresh dill or olives.

@@ -119,16 +119,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and base
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 113.5
     fiber_g: 12.7
     sugar_g: 11.2
-    sodium_mg: 779
+    sodium_mg: 207
     availableCarb_g: 100.8
   glycemic:
     gi: 61
@@ -181,25 +171,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.5
+    nrf: 40.5
     nr: 43.2
-    lim: 6.7
+    lim: 2.7
     penalties:
       satFat: 1.2
       freeSugar: 0
-      sodium: 5.5
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -286,9 +276,9 @@ createdAt: "2026-12-22"
 3. Wash the basmati rice several times in cold water until the water runs clear, then set it aside to drain.
 4. Heat the oil in a deep frying pan or saucepan over medium heat. Add the chopped onion and fry for 4–5 minutes until translucent and lightly golden.
 5. Add the grated ginger and crushed garlic and fry for another minute until fragrant. Sprinkle in the garam masala, ground cumin and turmeric and fry, stirring constantly, for about 30 seconds.
-6. Pour the chopped tomatoes into the spice base, add the potato cubes, salt to taste and about 200 ml of water. Cover, bring to the boil, then lower the heat and simmer for 15 minutes until the potatoes are half-cooked.
+6. Pour the chopped tomatoes into the spice base, add the potato cubes and about 200 ml of water. Cover, bring to the boil, then lower the heat and simmer for 15 minutes until the potatoes are half-cooked.
 7. Add the drained chickpeas to the potato ragout. Cover and cook for another 10–12 minutes, until the potatoes are completely soft and the sauce is thick and creamy.
-8. Meanwhile, cook the basmati rice in twice its volume of lightly salted water over low heat until tender, then turn off the heat and leave it covered for 5 minutes.
+8. Meanwhile, cook the basmati rice in twice its volume of water over low heat until tender, then turn off the heat and leave it covered for 5 minutes.
 9. Turn off the heat under the curry. Season with freshly squeezed lime juice, sprinkle with finely chopped fresh coriander and serve with the steaming basmati rice.
 10. For an even silkier sauce, mash 2–3 tablespoons of the chickpeas and potatoes with a fork in the sauce at the end of cooking: the curry thickens naturally.
 11. Leftover curry keeps in the fridge for 3–4 days, and the Indian spices taste even more harmonious the next day.

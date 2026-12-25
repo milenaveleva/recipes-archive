@@ -80,15 +80,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 1¾ tsp salt
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 175
@@ -99,7 +90,7 @@ nutrition:
     carbs_g: 31.8
     fiber_g: 4.6
     sugar_g: 1.3
-    sodium_mg: 320
+    sodium_mg: 2
     availableCarb_g: 27.2
   glycemic:
     gi: 70
@@ -110,25 +101,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 7
+    grade: A
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 25.1
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 34.6
-    lim: 9.6
+    lim: 1.7
     penalties:
       satFat: 1
       freeSugar: 0.6
-      sodium: 7.9
+      sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -173,7 +164,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -186,7 +176,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pour 370 ml ice-cold water into the bowl of a stand mixer, then add the flour and the balsamic glaze. Mix on a low speed for 3 minutes. Add the crumbled yeast and knead on the highest speed for 7 minutes; the dough should be sticky and wet. Finally add the salt and the olive oil and knead on the highest speed for another 3 minutes.
+1. Pour 370 ml ice-cold water into the bowl of a stand mixer, then add the flour and the balsamic glaze. Mix on a low speed for 3 minutes. Add the crumbled yeast and knead on the highest speed for 7 minutes; the dough should be sticky and wet. Finally add the olive oil and knead on the highest speed for another 3 minutes.
 2. The dough will still be sticky but should come away from the side of the bowl. Place it in an oiled bowl, dust lightly with flour, cover with cling film and leave to rise in a warm place for 2 hours. It may triple in volume.
 3. Dust the work surface with flour and tip the risen dough onto it. Gently stretch it into a 5 cm thick rectangle, then cut it into 3 equal strips with a floured dough scraper or knife.
 4. With floured hands, twist both ends of each strip and place them on a baking tray lined with baking paper. Dust lightly with flour, cover with a clean tea towel and leave to rise for another 30 minutes.

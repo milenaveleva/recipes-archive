@@ -113,16 +113,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 78.8
     fiber_g: 11.8
     sugar_g: 9.9
-    sodium_mg: 882
+    sodium_mg: 310
     availableCarb_g: 67
   glycemic:
     gi: 46
@@ -154,26 +144,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 47.7
-    nr: 59.8
-    lim: 12
+    nrf: 51.7
+    nr: 59.7
+    lim: 8
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 6.2
+      sodium: 2.2
     coverage: 0.98
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -255,10 +245,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C (180 °C fan). Peel the carrots and cut them into fairly thin rounds. Spread them on a baking tray lined with baking paper together with the peeled garlic cloves. Drizzle with 2 tablespoons of the olive oil and sprinkle with the thyme leaves, salt and freshly ground black pepper. Roast for 25–30 minutes until the carrots are completely tender and the edges lightly caramelised.
-2. Meanwhile, bring a large pot of water to the boil for the pasta. When it is at a rolling boil, salt it and add the tagliatelle. Cook for 1 minute less than the packet says so it stays al dente. Before draining, scoop out at least 200–250 ml of the starchy cooking water, then drain the pasta.
+1. Preheat the oven to 200 °C (180 °C fan). Peel the carrots and cut them into fairly thin rounds. Spread them on a baking tray lined with baking paper together with the peeled garlic cloves. Drizzle with 2 tablespoons of the olive oil and sprinkle with the thyme leaves and freshly ground black pepper. Roast for 25–30 minutes until the carrots are completely tender and the edges lightly caramelised.
+2. Meanwhile, bring a large pot of water to the boil for the pasta. When it is at a rolling boil and add the tagliatelle. Cook for 1 minute less than the packet says so it stays al dente. Before draining, scoop out at least 200–250 ml of the starchy cooking water, then drain the pasta.
 3. Toast the flaked almonds in a dry frying pan over medium heat for 2–3 minutes until fragrant and golden, taking care not to burn them. Take off the heat and set aside in a small bowl to cool.
-4. Put the soft roasted carrots and the sweet roasted garlic into a food processor or blender. Add the ricotta, half the grated Parmesan, the finely grated zest of the lemon and 1 teaspoon of freshly squeezed lemon juice. Pour in 150 ml of the hot pasta water and ½ tablespoon of the olive oil, then blend into a completely silky, creamy sauce. Taste and add a pinch more salt and pepper if needed.
+4. Put the soft roasted carrots and the sweet roasted garlic into a food processor or blender. Add the ricotta, half the grated Parmesan, the finely grated zest of the lemon and 1 teaspoon of freshly squeezed lemon juice. Pour in 150 ml of the hot pasta water and ½ tablespoon of the olive oil, then blend into a completely silky, creamy sauce. Taste and add a pinch more pepper if needed.
 5. Pour the velvety carrot sauce into a wide frying pan and warm it through over low heat. Toss in the hot drained tagliatelle. If it is too thick, add a little more of the reserved pasta water so the sauce coats the ribbons in a glossy, loose layer.
 6. Divide the pasta between deep plates. Sprinkle with the remaining Parmesan and the crisp toasted almonds, garnish with a few fresh thyme leaves and finish with a few drops of the remaining olive oil. Serve immediately, piping hot.
 7. Roasting the carrots is the key step: the natural sugars released as they caramelise give the sauce a deep, complex flavour, balanced perfectly by the mild ricotta and the freshness of the lemon zest.

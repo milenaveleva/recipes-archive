@@ -52,17 +52,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Chickpea crumbs
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp paprika
     group: Onion rings
     quantity: 1
@@ -71,16 +60,6 @@ ingredients:
     grams: 2.3
     milliliters: 4.92892
     fdcId: 171329
-    matchConfidence: medium
-    cooking: baked
-  - raw: 1 tsp sea salt
-    group: Onion rings
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp ground black pepper
@@ -203,14 +182,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: sea salt, to taste
-    group: Green beans
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     group: Green beans
     item: black pepper
@@ -229,7 +200,7 @@ nutrition:
     carbs_g: 65.1
     fiber_g: 14.8
     sugar_g: 16.9
-    sodium_mg: 1244
+    sodium_mg: 290
     availableCarb_g: 50.3
   glycemic:
     gi: 29
@@ -240,26 +211,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 70
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
-    score: 5
-    band: moderate
-    nrf: 39.4
-    nr: 53.6
-    lim: 14.1
+    score: 7
+    band: high
+    nrf: 47.5
+    nr: 53.5
+    lim: 6
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 10.6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -344,11 +315,11 @@ updatedAt: "2026-12-22"
 1. Soak the chickpeas overnight and drain well.
 2. Heat the oven to 180°C (350°F) and line a large baking sheet with baking paper.
 3. Pulse the soaked chickpeas in a food processor to a coarse, crumbly texture, stopping before they turn to paste. Spread them on the sheet and roast for 15–25 minutes until dry to the touch.
-4. Return them to the processor with the garlic powder, thyme, ½ tsp paprika and salt, if using, and pulse to fine crumbs. Roast again for 10–15 minutes, watching closely, until fully dry. Cool completely.
-5. Raise the oven to 205°C (400°F) and line a fresh baking sheet. Process about 1 cup of the chickpea crumbs with 1 tsp paprika, 1 tsp salt and the pepper until fine, and tip into a shallow bowl.
+4. Return them to the processor with the garlic powder, thyme and ½ tsp paprika, if using, and pulse to fine crumbs. Roast again for 10–15 minutes, watching closely, until fully dry. Cool completely.
+5. Raise the oven to 205°C (400°F) and line a fresh baking sheet. Process about 1 cup of the chickpea crumbs with 1 tsp paprika and the pepper until fine, and tip into a shallow bowl.
 6. Whisk the ground flaxseed into the almond milk and leave for 5 minutes to thicken.
 7. Dip each onion ring in the flax mixture, then in the crumbs, and lay on the sheet. Bake for 20–25 minutes until golden and crisp.
-8. Blend the cashews with the vegetable broth, thyme, lemon juice and a pinch of salt and pepper until very smooth.
+8. Blend the cashews with the vegetable broth, thyme, lemon juice and a pinch of pepper until very smooth.
 9. Steam the green beans for 2 minutes and set aside.
 10. Warm the oil in a large frying pan and cook the diced onion for 6–8 minutes until translucent. Add the garlic for 2 minutes, then stir in the green beans and the cashew cream.
 11. Spoon into a baking dish of about 28 × 18 cm, top with the onion rings and bake for 5–10 minutes until hot and crisp on top. Serve warm.

@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp black pepper
     group: Pantry staples
     quantity: 0.5
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 37.1
     fiber_g: 4.1
     sugar_g: 5.9
-    sodium_mg: 685
+    sodium_mg: 227
     availableCarb_g: 33
   glycemic:
     gi: 58
@@ -131,25 +121,25 @@ nutrition:
     measuredGiPct: 35
   nutriScore:
     grade: C
-    points: 7
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
-    band: low
-    nrf: 29.1
+    score: 5
+    band: moderate
+    nrf: 36.4
     nr: 43.2
-    lim: 14.2
+    lim: 6.8
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 11
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-grain corn flour"

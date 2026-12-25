@@ -59,15 +59,6 @@ ingredients:
     milliliters: 14.7868
     excludeFromNutrition: true
     cooking: raw
-  - raw: ½ tsp kosher salt
-    quantity: 0.5
-    unit: tsp
-    item: kosher salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¼ tsp Aleppo chili flakes (optional)
     quantity: 0.25
     unit: tsp
@@ -88,7 +79,7 @@ nutrition:
     carbs_g: 8.7
     fiber_g: 5
     sugar_g: 0.3
-    sodium_mg: 1163
+    sodium_mg: 18
     availableCarb_g: 3.7
   glycemic:
     gi: 49
@@ -99,26 +90,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 23
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 7
-    band: high
-    nrf: 61.9
-    nr: 112.4
-    lim: 50.5
+    score: 9
+    band: excellent
+    nrf: 106.6
+    nr: 112.1
+    lim: 5.5
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 45.7
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "toasted sesame seeds"
@@ -132,8 +123,8 @@ nutrition:
   micronutrients:
     iron: 52
     vitK: 43
-    manganese: 30
     copper: 29
+    manganese: 29
     magnesium: 19
     calcium: 12
     zinc: 12
@@ -167,7 +158,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
@@ -187,5 +177,5 @@ createdAt: "2026-11-29"
 
 1. If using whole cumin and coriander seeds, toast them in a dry pan until fragrant, then grind them.
 2. Crush the dried thyme between your fingers or in a mortar.
-3. Mix the thyme, cumin, coriander, sesame seeds, sumac, salt and chili flakes together.
+3. Mix the thyme, cumin, coriander, sesame seeds, sumac and chili flakes together.
 4. Store in a sealed jar away from light and use within a few months.

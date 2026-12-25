@@ -119,16 +119,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 266
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 25.1
     fiber_g: 8.1
     sugar_g: 4.8
-    sodium_mg: 237
+    sodium_mg: 199
     availableCarb_g: 17
   glycemic:
     gi: 46
@@ -156,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 53.7
+    nrf: 54.3
     nr: 63.8
-    lim: 10.2
+    lim: 9.5
     penalties:
       satFat: 5.8
       freeSugar: 0.4
-      sodium: 3.9
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -249,5 +239,5 @@ createdAt: "2026-12-22"
 
 1. First wash the cabbage and cucumber thoroughly, then cut both into very small cubes. Put the chopped vegetables in a large bowl.
 2. Make the dressing: peel the garlic and put it in a blender. Add the nutritional yeast, olive oil, fresh basil and baby spinach and blend until completely smooth.
-3. Season the green sauce with freshly squeezed lemon juice, salt and pepper, then pour it over the cabbage and cucumber. Toss well so the dressing coats all the vegetables. Divide into 4 portions and serve immediately.
-4. Preheat the oven to 200–205 °C and line a baking tray with baking parchment. Cut the whole-wheat tortillas into small triangles, place them on the tray, drizzle with a little olive oil and sprinkle with salt. Bake for 6–7 minutes until golden and crisp.
+3. Season the green sauce with freshly squeezed lemon juice and pepper, then pour it over the cabbage and cucumber. Toss well so the dressing coats all the vegetables. Divide into 4 portions and serve immediately.
+4. Preheat the oven to 200–205 °C and line a baking tray with baking parchment. Cut the whole-wheat tortillas into small triangles, place them on the tray, drizzle with a little olive oil. Bake for 6–7 minutes until golden and crisp.

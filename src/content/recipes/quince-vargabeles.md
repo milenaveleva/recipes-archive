@@ -114,15 +114,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 477
@@ -133,7 +124,7 @@ nutrition:
     carbs_g: 60.7
     fiber_g: 7.5
     sugar_g: 25.8
-    sodium_mg: 214
+    sodium_mg: 188
     availableCarb_g: 53.2
   glycemic:
     gi: 53
@@ -156,13 +147,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15
+    nrf: 15.2
     nr: 30.1
-    lim: 15.1
+    lim: 14.9
     penalties:
       satFat: 7
       freeSugar: 6.1
-      sodium: 1.9
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "quark"
@@ -236,7 +227,7 @@ createdAt: "2026-12-22"
 
 1. Wash the quinces well, rubbing off the fuzzy coating, quarter them and remove the cores. Cut into small dice or grate coarsely.
 2. Heat 1 tbsp of the olive oil in a frying pan, add the quince, 22 g of the honey, the cinnamon and the finely grated zest and freshly squeezed juice of the lemon. Cook over medium heat for 8–10 minutes until tender and the excess liquid has evaporated, then set aside to cool.
-3. Bring a pan of water to the boil with a pinch of salt. Cook the vermicelli for just 2–3 minutes so it stays al dente. Drain and stir in ½ tbsp of the olive oil so the strands don't stick together.
+3. Bring a pan of water to the boil. Cook the vermicelli for just 2–3 minutes so it stays al dente. Drain and stir in ½ tbsp of the olive oil so the strands don't stick together.
 4. Separate the eggs. Beat the yolks with the remaining 68 g honey and the vanilla extract until pale.
 5. Add the pressed quark and the sour cream and mix until creamy. Fold in the cooled vermicelli.
 6. Whisk the egg whites to stiff peaks and fold them gently into the quark and vermicelli mixture so the foam does not collapse.

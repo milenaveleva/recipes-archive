@@ -91,16 +91,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 327
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 43.8
     fiber_g: 1.7
     sugar_g: 10
-    sodium_mg: 40
+    sodium_mg: 14
     availableCarb_g: 42.1
   glycemic:
     gi: 64
@@ -134,13 +124,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.5
+    nrf: 16.8
     nr: 25.5
-    lim: 9
+    lim: 8.6
     penalties:
       satFat: 2.6
       freeSugar: 5.9
-      sodium: 0.5
+      sodium: 0.2
     coverage: 0.97
     energySources:
       - name: "brown rice flour"
@@ -206,6 +196,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C. Lightly oil a small cake tin about 20 cm across, or a loaf tin.
-2. In a large bowl mix the brown rice flour, the honey, the vanilla and a pinch of salt. Pour in the soy milk, the oil and the hot water. Stir everything thoroughly until smooth.
+2. In a large bowl mix the brown rice flour, the honey and the vanilla. Pour in the soy milk, the oil and the hot water. Stir everything thoroughly until smooth.
 3. Pour the batter into the prepared tin, scatter the flaked almonds on top and bake for 40–45 minutes until golden. Check with a skewer: if a toothpick comes out clean, the cake is done.
 4. Serve with fresh berries or a scoop of vegan vanilla ice cream for a fuller treat.

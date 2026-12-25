@@ -75,17 +75,6 @@ ingredients:
     fdcId: 9000109
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp sea salt (optional)
-    group: Taco potatoes
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 150 g potato, peeled and diced
     group: Nacho cheese sauce
     quantity: 150
@@ -257,7 +246,7 @@ nutrition:
     carbs_g: 163.1
     fiber_g: 16.8
     sugar_g: 14.2
-    sodium_mg: 1264
+    sodium_mg: 120
     availableCarb_g: 146.3
   glycemic:
     gi: 69
@@ -269,25 +258,25 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
+    score: 7
+    band: high
+    nrf: 53.2
     nr: 54.5
-    lim: 8
+    lim: 1.3
     penalties:
       satFat: 0.5
       freeSugar: 0.1
-      sodium: 7.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "red potatoes"
@@ -299,8 +288,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 150
-    copper: 122
+    manganese: 149
+    copper: 121
     vitB6: 95
     vitC: 88
     niacin: 78
@@ -311,7 +300,7 @@ nutrition:
     pantothenicAcid: 47
     vitK: 46
     iron: 39
-    zinc: 38
+    zinc: 37
     folate: 35
     selenium: 32
     vitA: 28
@@ -373,7 +362,7 @@ updatedAt: "2026-12-22"
 
 1. Rinse the rice, then simmer it in about twice its volume of water, covered, for 40–45 minutes until tender. Rest it off the heat for 10 minutes.
 2. Heat the oven to 200°C (400°F) and line a large baking tray with parchment.
-3. Steam the potato cubes for 10–15 minutes, until nearly tender. Tip them into a bowl, add the cumin, garlic powder, oregano, smoked paprika, chipotle and salt and toss to coat.
+3. Steam the potato cubes for 10–15 minutes, until nearly tender. Tip them into a bowl, add the cumin, garlic powder, oregano, smoked paprika and chipotle and toss to coat.
 4. Spread the potatoes on the tray and bake for 20–25 minutes, stirring once, until crisp and browned.
 5. For the sauce, steam the diced potato and carrot for 10–12 minutes until soft, then blend with the lime juice, onion powder, garlic powder and paprika until smooth.
 6. For the salsa, stir the tomatoes, red onion, lime juice, garlic, serrano, cilantro and cumin together in a bowl.

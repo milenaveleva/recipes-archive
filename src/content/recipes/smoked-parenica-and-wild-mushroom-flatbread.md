@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: For the flatbread and topping
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     group: For the flatbread and topping
     quantity: 2
@@ -160,7 +150,7 @@ nutrition:
     carbs_g: 82.2
     fiber_g: 14.4
     sugar_g: 3.1
-    sodium_mg: 876
+    sodium_mg: 304
     availableCarb_g: 67.8
   glycemic:
     gi: 65
@@ -171,26 +161,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 4
-    band: low
-    nrf: 28.4
+    score: 5
+    band: moderate
+    nrf: 32.2
     nr: 41.2
-    lim: 12.8
+    lim: 8.9
     penalties:
       satFat: 6.7
       freeSugar: 0.2
-      sodium: 5.9
+      sodium: 2
     coverage: 0.82
     energySources:
       - name: "whole-wheat flour"
@@ -273,10 +263,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a mixing bowl, combine the whole-wheat flour, yeast, honey and salt. Add 240 ml of lukewarm water and most of the olive oil (20 ml), and knead into a smooth, elastic dough in about 8–10 minutes.
+1. In a mixing bowl, combine the whole-wheat flour, yeast and honey. Add 240 ml of lukewarm water and most of the olive oil (20 ml), and knead into a smooth, elastic dough in about 8–10 minutes.
 2. Shape the dough into a ball, brush the top thinly with the remaining olive oil and cover with a clean tea towel. Leave in a warm place for 45–50 minutes, until doubled in size.
-3. Clean the wild mushrooms and cut them into thick slices. Heat the teaspoon of olive oil in a pan and sear the mushrooms over high heat for 4–5 minutes, until golden brown. Season with a little salt, black pepper and the picked thyme leaves, then take off the heat.
-4. In a small bowl, mix the sour cream with the crushed garlic and a pinch of salt. Slice the red onion into thin half-moons or rings and tear the smoked parenica into long strips.
+3. Clean the wild mushrooms and cut them into thick slices. Heat the teaspoon of olive oil in a pan and sear the mushrooms over high heat for 4–5 minutes, until golden brown. Season with a little black pepper and the picked thyme leaves, then take off the heat.
+4. In a small bowl, mix the sour cream with the crushed garlic. Slice the red onion into thin half-moons or rings and tear the smoked parenica into long strips.
 5. Preheat the oven to 230 °C (210 °C fan) and line a large baking tray with baking paper.
 6. Turn the risen dough onto the tray and press and stretch it by hand into a rustic rectangle about 1–1.5 cm thick, with a slight rim around the edge.
 7. Spread the dough with the garlic sour cream. Scatter the seared mushrooms and the onion evenly on top, then cover generously with the strips of smoked parenica.

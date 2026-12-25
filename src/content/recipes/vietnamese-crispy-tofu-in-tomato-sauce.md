@@ -242,7 +242,7 @@ createdAt: "2026-12-22"
 
 1. Press the tofu well with kitchen paper to remove as much moisture as possible, then cut it into 2 cm cubes. Toss them in the cornstarch so every side is thinly coated: this is what gives them an irresistibly crisp crust.
 2. Dice the tomatoes and finely chop the garlic. Slice the spring onions, keeping the white and pale green parts separate from the dark green tops (the greens go in at the end). In a small bowl, mix the soy sauce with the honey, the black pepper and 50 ml warm water.
-3. Rinse the rice in cold water, then cook it covered in twice its volume of lightly salted water over low heat until tender, about 25–30 minutes for brown rice.
+3. Rinse the rice in cold water, then cook it covered in twice its volume of water over low heat until tender, about 25–30 minutes for brown rice.
 4. Heat the sunflower oil in a wok or deep frying pan over high heat. Add the coated tofu in a single layer and fry for 5–6 minutes until golden and crisp on all sides. Lift out onto kitchen paper to drain.
 5. In the little oil left in the hot wok, fry the garlic and the white parts of the spring onion over high heat for 30 seconds until fragrant. Add the diced tomatoes and cook for 3–4 minutes, pressing them with a wooden spoon, until you have a thick, juicy tomato sauce.
 6. Pour in the soy and honey mixture and boil for 1 minute, then toss in the crisp tofu and the chopped spring onion greens. Toss over high heat for 1 more minute so the rich tomato glaze coats every piece.

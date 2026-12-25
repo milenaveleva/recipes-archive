@@ -92,15 +92,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -120,7 +111,7 @@ nutrition:
     carbs_g: 73.8
     fiber_g: 7.4
     sugar_g: 9.1
-    sodium_mg: 634
+    sodium_mg: 596
     availableCarb_g: 66.4
   glycemic:
     gi: 56
@@ -144,13 +135,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.3
+    nrf: 61.6
     nr: 72.5
-    lim: 11.2
+    lim: 10.8
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "gnocchi"
@@ -231,7 +222,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation and roasting:** Preheat the oven to 190 °C and prepare a baking tray.
-2. Cut the top off the garlic head so the cloves are exposed. Peel the squash, remove the seeds and cut it into small cubes. Spread the squash on the tray, place the garlic alongside, season with salt and pepper and drizzle with a little olive oil. Roast in the preheated oven for about 25 minutes until the squash and garlic are soft.
+2. Cut the top off the garlic head so the cloves are exposed. Peel the squash, remove the seeds and cut it into small cubes. Spread the squash on the tray, place the garlic alongside, season with pepper and drizzle with a little olive oil. Roast in the preheated oven for about 25 minutes until the squash and garlic are soft.
 3. Squeeze the creamy cloves out of the roasted garlic and put them in a blender together with the roasted squash. Add the thyme leaves, cream and broth. Blend into a smooth, thick sauce. If it seems too thick, add a little more broth.
 4. Put the raw gnocchi in a baking dish, pour over the squash sauce, mix well and level it out. Sprinkle the top with grated mozzarella and finely grated Parmesan. Bake in the hot oven for another 25 minutes until the gnocchi is completely tender and the cheese is golden brown on top.
 5. For an even creamier result, add a little more plant-based cooking cream.

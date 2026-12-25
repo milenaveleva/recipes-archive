@@ -110,16 +110,6 @@ ingredients:
     fdcId: 88143836
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 846
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 21.4
     fiber_g: 4.6
     sugar_g: 10.4
-    sodium_mg: 383
+    sodium_mg: 306
     availableCarb_g: 16.8
   glycemic:
     gi: 36
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.2
+    nrf: 27.6
     nr: 36.4
-    lim: 9.2
+    lim: 8.8
     penalties:
       satFat: 7
       freeSugar: 0.2
-      sodium: 2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -244,5 +234,5 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Squeeze the juice of one lime and mix it with the panko, the grated parmesan, two tablespoons of olive oil and two tablespoons of roughly chopped pistachios. Sprinkle the salmon fillets with the juice of half of the other lime (set the rest aside for serving), then season with salt and pepper. Press the pistachio mixture firmly onto the top of the salmon, then bake in an oven preheated to 180°C for 25-30 minutes, depending on the thickness of the fillet. The inside of the salmon should stay slightly pink and juicy.
-2. While the fish bakes, make the salad: put the mixed leaves in a bowl, add the chopped figs, and sprinkle with the remaining pistachios and the finely chopped chilli. Drizzle with a little olive oil and season lightly with salt. Serve with the baked salmon, and squeeze over some more fresh lime juice on the plate. Tip: once you break through the crisp crust, it is worth seasoning the fish with a little more salt and pepper.
+1. Squeeze the juice of one lime and mix it with the panko, the grated parmesan, two tablespoons of olive oil and two tablespoons of roughly chopped pistachios. Sprinkle the salmon fillets with the juice of half of the other lime (set the rest aside for serving), then season with pepper. Press the pistachio mixture firmly onto the top of the salmon, then bake in an oven preheated to 180°C for 25-30 minutes, depending on the thickness of the fillet. The inside of the salmon should stay slightly pink and juicy.
+2. While the fish bakes, make the salad: put the mixed leaves in a bowl, add the chopped figs, and sprinkle with the remaining pistachios and the finely chopped chilli. Drizzle with a little olive oil. Serve with the baked salmon, and squeeze over some more fresh lime juice on the plate. Tip: once you break through the crisp crust, it is worth seasoning the fish with a little more pepper.

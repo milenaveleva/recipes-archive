@@ -91,16 +91,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¾ tsp ground black pepper
     group: Dressing and seasoning
     quantity: 0.75
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 75.9
     fiber_g: 9.7
     sugar_g: 16.3
-    sodium_mg: 710
+    sodium_mg: 138
     availableCarb_g: 65.2
   glycemic:
     gi: 52
@@ -132,8 +122,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16
+    nrf: 20.1
     nr: 28.5
-    lim: 12.5
+    lim: 8.4
     penalties:
       satFat: 6
       freeSugar: 1.4
-      sodium: 5.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -229,10 +219,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of lightly salted water to the boil. Add the orzo and cook according to the packet instructions, about 8–9 minutes, until nicely al dente. Drain, rinse in lukewarm water and toss with 1 tablespoon of the olive oil so it does not stick together.
+1. Bring a large pot of water to the boil. Add the orzo and cook according to the packet instructions, about 8–9 minutes, until nicely al dente. Drain, rinse in lukewarm water and toss with 1 tablespoon of the olive oil so it does not stick together.
 2. Toast the roughly chopped walnuts in a dry frying pan over medium heat for 2–3 minutes until they smell nutty, then set aside on a plate to cool.
 3. Wash the plums, halve and stone them, then cut into quarters or thick wedges. Heat 1 tablespoon of the olive oil in the same frying pan, drizzle in the honey and 1 tablespoon of the balsamic vinegar. Add the plum wedges cut side down and cook over high heat for 3–4 minutes until the edges caramelise beautifully but the fruit still holds its shape.
-4. In a large mixing bowl, whisk the remaining olive oil and balsamic vinegar with a pinch of salt and freshly ground black pepper into a smooth dressing. Toss in the still-warm orzo and the fresh, crisp rocket.
+4. In a large mixing bowl, whisk the remaining olive oil and balsamic vinegar with a pinch of freshly ground black pepper into a smooth dressing. Toss in the still-warm orzo and the fresh, crisp rocket.
 5. Divide the orzo salad between plates. Top with the honey-balsamic caramelised plums, crumble over the soft goat cheese and scatter with the toasted walnuts. Drizzle with the spiced balsamic juices left in the pan and serve straight away.
 6. Choose ripe but still firm plums, which caramelise nicely with the honey and balsamic vinegar without falling apart.
 7. The goat cheese softens creamily on the warm pasta, and the sweet acidity of the balsamic vinegar brings out the flavour of the autumn plums.

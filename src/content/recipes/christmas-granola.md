@@ -73,16 +73,6 @@ ingredients:
     matchConfidence: high
     cooking: baked
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 404
@@ -93,7 +83,7 @@ nutrition:
     carbs_g: 48.5
     fiber_g: 6.9
     sugar_g: 13.8
-    sodium_mg: 40
+    sodium_mg: 2
     availableCarb_g: 41.6
   glycemic:
     gi: 58
@@ -116,13 +106,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
+    nrf: 24.4
     nr: 33.5
-    lim: 9.5
+    lim: 9.1
     penalties:
       satFat: 3
       freeSugar: 6.1
-      sodium: 0.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -167,7 +157,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -181,7 +170,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Roughly chop the hazelnuts and almonds, then mix them in a bowl with the oats, the gingerbread spice mix and a pinch of salt.
+1. Roughly chop the hazelnuts and almonds, then mix them in a bowl with the oats, the gingerbread spice mix.
 2. Mix the olive oil with the honey (warm it gently if the olive oil is solid). Pour the liquid over the dry ingredients and work everything together well; your hands do this best.
 3. When the mixture starts to clump and stick, spread it on a baking tray lined with baking paper. Bake at 170 °C for about 15 minutes, stirring at least once so it browns evenly.
 4. Leave to cool completely, then store in an airtight jar or box.

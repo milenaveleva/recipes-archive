@@ -124,29 +124,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt, for the dumpling dough
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    note: for the dumpling dough
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
-  - raw: 1 1/2 tsp salt, for the sauce and the cooking water
-    group: Pantry and spices
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    note: for the sauce and the cooking water
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.5
-    cooking: boiled
   - raw: 2 tsp ground black pepper
     group: Pantry and spices
     quantity: 2
@@ -201,7 +178,7 @@ nutrition:
     carbs_g: 80.5
     fiber_g: 18.8
     sugar_g: 8.6
-    sodium_mg: 1073
+    sodium_mg: 72
     availableCarb_g: 61.6
   glycemic:
     gi: 60
@@ -213,25 +190,25 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 0.95
   inflammation:
-    score: -1.5
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 74.4
+    nrf: 82
     nr: 85.2
-    lim: 10.9
+    lim: 3.2
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 8.2
+      sodium: 0.5
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
@@ -259,7 +236,7 @@ nutrition:
     riboflavin: 31
     folate: 29
     vitA: 27
-    potassium: 27
+    potassium: 26
     pantothenicAcid: 25
     choline: 21
     calcium: 10
@@ -317,13 +294,13 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the Brussels sprouts: remove the damaged outer leaves, trim the stems and halve the larger ones. Finely chop the onion and garlic. Dice the wax pepper and the tomato into 1 cm pieces.
-2. Put a large pot of lightly salted water on to boil for the dumplings.
+2. Put a large pot of water on to boil for the dumplings.
 3. In a saucepan, heat the sunflower oil, add the chopped onion and cook over medium heat for 4–5 minutes until translucent. Add the diced pepper and the garlic, fry for 2 more minutes, then stir in the tomato.
-4. Take the pan off the heat, sprinkle in the paprika and the ground caraway and stir quickly so the paprika does not turn bitter. Add about 150–200 ml water, return to the heat and season with salt and pepper to taste.
+4. Take the pan off the heat, sprinkle in the paprika and the ground caraway and stir quickly so the paprika does not turn bitter. Add about 150–200 ml water, return to the heat and season with pepper to taste.
 5. Add the Brussels sprouts, stir well into the paprika base, then cover and braise over medium heat for 12–15 minutes until the sprouts are tender but still have a bite in the centre.
 6. For the thickener, whisk the sour cream smooth with 20 g of the flour and a little water. Stir in a spoonful of the hot paprika sauce to temper it, then pour it into the pan while stirring constantly. Simmer for 2–3 minutes until the sauce is silky and creamy.
-7. For the dumpling dough, mix the remaining 300 g flour with the 2 eggs, 1 tsp salt and gradually enough water (about 180–200 ml) to make a soft but not runny dough. Mix only until it comes together; do not overwork it.
-8. Press the dough through a dumpling maker into the boiling salted water. When the dumplings rise to the surface, cook them 1–2 minutes more, then lift them out with a slotted spoon into a bowl. Drizzle the olive oil over them and toss so they do not stick together.
+7. For the dumpling dough, mix the remaining 300 g flour with the 2 eggs and gradually enough water (about 180–200 ml) to make a soft but not runny dough. Mix only until it comes together; do not overwork it.
+8. Press the dough through a dumpling maker into the boiling water. When the dumplings rise to the surface, cook them 1–2 minutes more, then lift them out with a slotted spoon into a bowl. Drizzle the olive oil over them and toss so they do not stick together.
 9. To serve, put a generous portion of dumplings on each plate, spoon over the hot, creamy Brussels sprout paprikash and scatter generously with freshly chopped parsley.
 10. Do not overcook the sprouts, so they keep their bright green colour and fresh, nutty crunch.
 11. Tempering is the key to the thickener: always add a few spoonfuls of hot sauce to the sour cream mixture first, so it stays smooth and lump-free.

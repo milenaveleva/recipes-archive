@@ -71,16 +71,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 800 g peaches
     group: Filling and spices
     quantity: 800
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 62.3
     fiber_g: 6.4
     sugar_g: 26.2
-    sodium_mg: 90
+    sodium_mg: 71
     availableCarb_g: 55.6
   glycemic:
     gi: 66
@@ -170,13 +160,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.5
+    nrf: 14.6
     nr: 26.2
-    lim: 11.7
+    lim: 11.6
     penalties:
       satFat: 3.4
       freeSugar: 7.5
-      sodium: 0.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -231,7 +221,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -248,7 +237,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rub the whole-wheat flour, baking powder and pinch of salt together with the chilled olive oil and the honey with quick movements until the mixture looks like fine sand.
+1. Rub the whole-wheat flour and baking powder together with the chilled olive oil and the honey with quick movements until the mixture looks like fine sand.
 2. Add 1 egg yolk (keep the white for brushing) and the plant-based sour cream, then quickly knead into a smooth dough. Divide the dough into two pieces, two thirds and one third, wrap them in film and chill for 30 minutes.
 3. Wash, stone and thinly slice the peaches. Toss them in a bowl with the honey, vanilla, ground cinnamon and cornstarch, which binds the juice released during baking.
 4. Roll the larger piece of dough (two thirds) out on a floured surface to about 4–5 mm thick and line a 26 cm pie tin with it, leaving a rim. Prick the base with a fork, then spread the cinnamon peach filling evenly over it.

@@ -69,16 +69,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: Dressing and spices
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and spices
     quantity: 1
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 22
     fiber_g: 7.3
     sugar_g: 12.2
-    sodium_mg: 1273
+    sodium_mg: 701
     availableCarb_g: 13.7
   glycemic:
     gi: 26
@@ -138,8 +128,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 0.98
@@ -149,15 +139,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 60.1
+    nrf: 67.3
     nr: 87.1
-    lim: 27
+    lim: 19.8
     penalties:
       satFat: 10.9
       freeSugar: 0
-      sodium: 16
+      sodium: 8.8
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -242,7 +232,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C. Wash the aubergines and prick them in several places with a fork. Wash the peppers; peel and halve the red onions.
 2. Lay the whole vegetables and the unpeeled garlic cloves on a baking tray lined with baking paper. Drizzle with a little of the olive oil and roast for about 40–45 minutes, until the skins of the peppers and aubergines are charred and the vegetables are completely soft.
 3. Put the roasted peppers in a bowl and cover for 10 minutes so the skins slip off easily. Peel the peppers and aubergines, then tear or cut them into long, thin strips. Squeeze the roasted garlic out of its skins and mash it with a fork.
-4. Arrange the roasted vegetable strips on a platter. Mix the roasted garlic with the remaining extra virgin olive oil, the red wine vinegar, salt and freshly ground pepper, and drizzle it over the vegetables.
+4. Arrange the roasted vegetable strips on a platter. Mix the roasted garlic with the remaining extra virgin olive oil, the red wine vinegar and freshly ground pepper, and drizzle it over the vegetables.
 5. Toast the flaked almonds in a dry frying pan until golden. Crumble the feta over the vegetables, sprinkle with the toasted almonds and finely chopped fresh parsley, and serve lukewarm with crusty bread.
 6. Traditional Catalan escalivada tastes even deeper when the vegetables are roasted over charcoal or on a grill.
 7. Covered in the fridge it keeps for 3–4 days, and the flavours meld even better by the next day.

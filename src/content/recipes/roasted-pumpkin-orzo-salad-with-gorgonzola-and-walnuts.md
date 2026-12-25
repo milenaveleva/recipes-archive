@@ -110,16 +110,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 76.2
     fiber_g: 10.1
     sugar_g: 12.1
-    sodium_mg: 812
+    sodium_mg: 239
     availableCarb_g: 66.1
   glycemic:
     gi: 51
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 4
-    band: low
-    nrf: 30.8
+    score: 5
+    band: moderate
+    nrf: 34.6
     nr: 43.6
-    lim: 12.8
+    lim: 9
     penalties:
       satFat: 6.1
       freeSugar: 1.3
-      sodium: 5.4
+      sodium: 1.6
     coverage: 0.93
     energySources:
       - name: "whole-wheat orzo"
@@ -252,10 +242,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel the pumpkin and cut it into 1.5 cm cubes; cut the red onion into thin wedges. Spread them on a baking tray lined with baking paper, drizzle with 1½ tablespoons of the olive oil and sprinkle with the thyme, salt and freshly ground black pepper. Roast for about 20–25 minutes, until the pumpkin is tender and lightly caramelised.
+1. Preheat the oven to 200 °C. Peel the pumpkin and cut it into 1.5 cm cubes; cut the red onion into thin wedges. Spread them on a baking tray lined with baking paper, drizzle with 1½ tablespoons of the olive oil and sprinkle with the thyme and freshly ground black pepper. Roast for about 20–25 minutes, until the pumpkin is tender and lightly caramelised.
 2. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant and crunchy, then set aside to cool and chop roughly.
-3. Cook the orzo from dry in plenty of boiling salted water for the time on the packet (about 8–9 minutes) until al dente. Drain, rinse with lukewarm water and toss with 2 teaspoons of the olive oil so it does not stick.
-4. Make the dressing in a small bowl: whisk the remaining 1½ tablespoons of olive oil with the balsamic vinegar, honey and a pinch of salt and pepper until smooth.
+3. Cook the orzo from dry in plenty of boiling water for the time on the packet (about 8–9 minutes) until al dente. Drain, rinse with lukewarm water and toss with 2 teaspoons of the olive oil so it does not stick.
+4. Make the dressing in a small bowl: whisk the remaining 1½ tablespoons of olive oil with the balsamic vinegar, honey and a pinch of pepper until smooth.
 5. In a large salad bowl, combine the warm orzo, the roasted pumpkin and onion and the fresh spinach leaves. Drizzle with the honey-balsamic dressing and toss gently so the spinach wilts slightly from the warmth.
 6. To serve, crumble the creamy gorgonzola over the salad and sprinkle with the toasted walnuts. Serve lukewarm or at room temperature as a main course.
 7. For a milder flavour, use goat's cheese or feta instead of gorgonzola.

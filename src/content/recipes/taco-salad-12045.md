@@ -137,16 +137,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch freshly ground black pepper
     group: Ingredients
     quantity: 1
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 43
     fiber_g: 11.3
     sugar_g: 8.6
-    sodium_mg: 615
+    sodium_mg: 576
     availableCarb_g: 31.8
   glycemic:
     gi: 41
@@ -201,13 +191,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.1
+    nrf: 51.5
     nr: 66.1
-    lim: 15
+    lim: 14.6
     penalties:
       satFat: 8.6
       freeSugar: 0.1
-      sodium: 6.3
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "grated cheddar"
@@ -291,8 +281,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the plant-based sour cream with the crushed garlic, half the lime juice and half the finely chopped coriander. Add chopped pickled jalapeño (4-6 slices to taste), then season with salt and pepper. Chill in the fridge.
-2. Cut the cherry tomatoes into small pieces. Add the finely chopped red onion, drizzle with a little olive oil, sprinkle with the remaining coriander, then season with salt and pepper.
-3. Halve the avocados, remove the stones and dice the flesh. Drizzle with the other half of the lime juice and season with salt and pepper.
-4. Cut the tortillas into small triangles. Salt one half, drizzle with olive oil and sprinkle with a little chilli. Drizzle the other half with oil too, salt, and sprinkle with grated cheddar. Bake in a 180 °C oven for about 10 minutes until golden and crisp.
+1. Mix the plant-based sour cream with the crushed garlic, half the lime juice and half the finely chopped coriander. Add chopped pickled jalapeño (4-6 slices to taste), then season with pepper. Chill in the fridge.
+2. Cut the cherry tomatoes into small pieces. Add the finely chopped red onion, drizzle with a little olive oil, sprinkle with the remaining coriander, then season with pepper.
+3. Halve the avocados, remove the stones and dice the flesh. Drizzle with the other half of the lime juice and season with pepper.
+4. Cut the tortillas into small triangles. Drizzle with olive oil and sprinkle with a little chilli. Drizzle the other half with oil too, and sprinkle with grated cheddar. Bake in a 180 °C oven for about 10 minutes until golden and crisp.
 5. Divide the salad leaves among the plates. Pile on the tomato salad, the seasoned avocado, the sweetcorn, the remaining cheddar and the spiced cream, and finish with the crisp homemade tortilla chips. Enjoy!

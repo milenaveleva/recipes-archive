@@ -74,15 +74,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -131,7 +122,7 @@ nutrition:
     carbs_g: 42.9
     fiber_g: 8
     sugar_g: 9.5
-    sodium_mg: 919
+    sodium_mg: 337
     availableCarb_g: 34.6
   glycemic:
     gi: 41
@@ -142,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 8
     band: high
-    nrf: 75.2
-    nr: 91.9
-    lim: 16.6
+    nrf: 84.5
+    nr: 91.8
+    lim: 7.3
     penalties:
       satFat: 1.8
       freeSugar: 0.1
-      sodium: 14.7
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -242,15 +233,15 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation:** Rinse the pearl barley thoroughly under cold water in a sieve, then boil in lightly salted hot water for 20-25 minutes until half-tender, then drain well.
+1. **Preparation:** Rinse the pearl barley thoroughly under cold water in a sieve, then boil in hot water for 20-25 minutes until half-tender, then drain well.
 2. Peel the kohlrabi, cut off the tops (these will be the lids) and carefully hollow out the insides with a melon baller or spoon, leaving walls about 1 cm thick. Cut the scooped-out kohlrabi flesh into small cubes and set aside.
 3. Clean the cremini mushrooms and cut them into fine small pieces. Finely dice the onion and 2 cloves of garlic.
 4. **Making the ragout and stuffing:** Heat the sunflower oil in a deeper frying pan. Add the chopped onion and fry until translucent, 3-4 minutes.
-5. Add the crushed garlic, chopped cremini and the hollowed-out kohlrabi pieces. Fry over higher heat until the mushrooms release their juice and the moisture evaporates (about 6-8 minutes). Season with salt, ground black pepper, finely chopped fresh thyme and half of the chopped parsley.
+5. Add the crushed garlic, chopped cremini and the hollowed-out kohlrabi pieces. Fry over higher heat until the mushrooms release their juice and the moisture evaporates (about 6-8 minutes). Season with ground black pepper, finely chopped fresh thyme and half of the chopped parsley.
 6. Mix the mushroom base from the pan with the drained barley. Taste and adjust the seasoning if necessary.
 7. Spoon the warm mushroom and barley filling into the hollowed kohlrabi, pressing down lightly. Put the cut-off lids back on top.
 8. **Braising and serving:** Stand the stuffed kohlrabi side by side in a pot or baking dish in which they fit comfortably. Pour the warm vegetable broth around them (if any filling or kohlrabi pieces are left over, add them to the broth too).
 9. Cover the pot and braise gently over medium heat for about 30-35 minutes until the kohlrabi is completely tender and easily pierced with a fork.
-10. For serving, crush the remaining 1 clove of garlic into the fresh plant-based sour cream with a pinch of salt. Place the tender braised stuffed kohlrabi on plates, drizzle with the silky garlicky plant-based sour cream and sprinkle with the remaining fresh parsley. Serve warm!
+10. For serving, crush the remaining 1 clove of garlic into the fresh plant-based sour cream. Place the tender braised stuffed kohlrabi on plates, drizzle with the silky garlicky plant-based sour cream and sprinkle with the remaining fresh parsley. Serve warm!
 11. Don't throw away the tender young kohlrabi leaves: finely chopped, they can be mixed straight into the mushroom filling, making the dish even more aromatic and zero-waste.
 12. If you want a thicker sauce, after removing the kohlrabi you can quickly simmer a sauce from the braising liquid and 1-2 tablespoons of the garlicky plant-based sour cream.

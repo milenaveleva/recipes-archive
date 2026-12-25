@@ -91,13 +91,6 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: raw
-  - raw: salt to taste
-    group: Pantry staples
-    item: salt to taste
-    grams: 1.5
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: freshly ground black pepper to taste
     group: Pantry staples
     item: freshly ground black pepper to taste
@@ -126,7 +119,7 @@ nutrition:
     carbs_g: 31.1
     fiber_g: 3.9
     sugar_g: 3.2
-    sodium_mg: 198
+    sodium_mg: 55
     availableCarb_g: 27.2
   glycemic:
     gi: 69
@@ -138,7 +131,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -148,15 +141,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.8
+    nrf: 26.6
     nr: 32.1
-    lim: 7.3
+    lim: 5.5
     penalties:
       satFat: 4.6
       freeSugar: 0.2
-      sodium: 2.5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -229,8 +222,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the onion and chop it roughly. Peel the potatoes and cut them into 1 × 2 cm cubes. Peel the garlic and crush it with the flat of a knife. Finely slice the green part of the spring onion.
-2. Heat the 2 tbsp olive oil in a saucepan over medium heat. Add the onion and sweat it until translucent, stirring often. Add the potatoes and garlic and stir. Season with salt and pepper, add half of the rosemary needles and fry for 5 minutes, stirring often.
+2. Heat the 2 tbsp olive oil in a saucepan over medium heat. Add the onion and sweat it until translucent, stirring often. Add the potatoes and garlic and stir. Season with pepper, add half of the rosemary needles and fry for 5 minutes, stirring often.
 3. Pour in 1 litre of boiling water and cook uncovered over medium heat for 15 minutes. Add the plant-based cream, stir and cook for 1 more minute.
-4. Take off the heat, add 3 tbsp of the remaining olive oil and blend smooth with a stick blender. Season with salt to taste.
-5. **Croutons:** Cut the roll into 0.5 cm cubes. Warm the last 1 tbsp olive oil with the rest of the rosemary in a frying pan over medium heat. Add the bread cubes and fry until golden. Season with salt and pepper and let cool. Serve the soup topped with the croutons and spring onion.
+4. Take off the heat, add 3 tbsp of the remaining olive oil and blend smooth with a stick blender.
+5. **Croutons:** Cut the roll into 0.5 cm cubes. Warm the last 1 tbsp olive oil with the rest of the rosemary in a frying pan over medium heat. Add the bread cubes and fry until golden. Season with pepper and let cool. Serve the soup topped with the croutons and spring onion.
 6. For an even silkier texture, blend the soup in a blender and pass it through a sieve.

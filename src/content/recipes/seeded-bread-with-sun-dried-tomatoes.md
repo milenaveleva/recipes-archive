@@ -107,16 +107,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 200
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 9.4
     fiber_g: 5.7
     sugar_g: 2.7
-    sodium_mg: 23
+    sodium_mg: 8
     availableCarb_g: 3.7
   glycemic:
     gi: 34
@@ -150,13 +140,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.1
+    nrf: 63.4
     nr: 68.1
-    lim: 5
+    lim: 4.6
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "sunflower seeds"

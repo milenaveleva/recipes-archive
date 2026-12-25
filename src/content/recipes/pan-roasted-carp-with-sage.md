@@ -79,16 +79,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 150 ml water
     quantity: 150
     unit: ml
@@ -109,7 +99,7 @@ nutrition:
     carbs_g: 6
     fiber_g: 0.9
     sugar_g: 0.3
-    sodium_mg: 206
+    sodium_mg: 168
     availableCarb_g: 5
   glycemic:
     gi: 45
@@ -121,7 +111,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -132,13 +122,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29
+    nrf: 29.4
     nr: 36.4
-    lim: 7.4
+    lim: 7
     penalties:
       satFat: 5.3
       freeSugar: 0.1
-      sodium: 2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "skin-on carp fillets"
@@ -210,10 +200,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C.
-2. Season the carp fillets with salt and pepper on all sides, then turn them in the flour. Gently tap off the excess.
+2. Season the carp fillets with pepper on all sides, then turn them in the flour. Gently tap off the excess.
 3. Heat 3 tablespoons of the olive oil in a non-stick frying pan over medium heat. Lay the fish in skin side down and fry for 1.5 minutes. Turn the heat down, flip the fish and fry the other side for half a minute. Take it out of the pan, put it on a baking tray skin side up and bake in the preheated oven for 7 minutes.
 4. Reheat the pan you fried the fish in, with the fat left in it, over a higher heat. Add the sage leaves and pour in the broth and lemon juice. Boil until the liquid has evaporated and only the fat remains in the pan. Then pour in 150 ml water, boil for 1 minute and take off the heat.
-5. Whisk the remaining olive oil into the sauce. Season with salt to taste. Spoon this glossy sauce over the carp to serve.
+5. Whisk the remaining olive oil into the sauce. Spoon this glossy sauce over the carp to serve.
 6. Use smaller sage leaves: they are younger and more intense. If you only have large leaves, chop them roughly.
 7. If you like a sharper taste, add a few more drops of lemon juice to the fish when serving.
 8. Crusty whole-wheat bread, boiled potatoes or roasted vegetables go well on the side.

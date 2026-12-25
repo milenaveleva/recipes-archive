@@ -76,15 +76,6 @@ ingredients:
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¼ tsp chili powder
     quantity: 0.25
     unit: tsp
@@ -178,7 +169,7 @@ nutrition:
     carbs_g: 10.9
     fiber_g: 3.6
     sugar_g: 4.5
-    sodium_mg: 607
+    sodium_mg: 34
     availableCarb_g: 7.3
   glycemic:
     gi: 24
@@ -190,25 +181,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 30.2
+    score: 5
+    band: moderate
+    nrf: 36.2
     nr: 49.7
-    lim: 19.5
+    lim: 13.4
     penalties:
       satFat: 13.1
       freeSugar: 0
-      sodium: 6.5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "paneer"
@@ -288,7 +279,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Blend the tomatoes, ginger, green chillies, peanuts, cinnamon and cardamom to a smooth paste.
-2. Heat the oil in a pan and add the cumin seeds. When they start to darken, pour in the paste, add the salt and cook over a low-medium heat for 3–5 minutes, stirring, until the oil begins to separate from the sauce. Add a spoonful of water if it catches.
+2. Heat the oil in a pan and add the cumin seeds. When they start to darken, pour in the paste and cook over a low-medium heat for 3–5 minutes, stirring, until the oil begins to separate from the sauce. Add a spoonful of water if it catches.
 3. Stir in the turmeric, chili powder, garam masala and fenugreek leaves and cook for about a minute, then add the cream if using.
 4. Pour in the water, mix well and simmer for 3–4 minutes.
 5. Add the paneer, cover and cook over a low-medium heat for 4–5 minutes.

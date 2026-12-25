@@ -104,13 +104,6 @@ ingredients:
     fdcId: 170005
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -128,7 +121,7 @@ nutrition:
     carbs_g: 68.6
     fiber_g: 9.5
     sugar_g: 7.8
-    sodium_mg: 564
+    sodium_mg: 374
     availableCarb_g: 59.1
   glycemic:
     gi: 50
@@ -152,13 +145,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
+    nrf: 30.8
     nr: 39
-    lim: 9.6
+    lim: 8.2
     penalties:
       satFat: 5
       freeSugar: 0.4
-      sodium: 4.2
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -172,7 +165,7 @@ nutrition:
   micronutrients:
     selenium: 123
     manganese: 116
-    copper: 64
+    copper: 63
     vitK: 46
     vitE: 45
     niacin: 37
@@ -231,9 +224,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the pasta in a large pan of salted boiling water until al dente, then drain.
+1. Cook the pasta in a large pan of boiling water until al dente, then drain.
 2. Meanwhile, warm the garlic-infused oil in a large frying pan over a medium heat, add the tomato paste and fry it for 1–2 minutes until it darkens.
 3. Stir in the cream and stock and let it bubble for 2 minutes, then add the chilli flakes and the teaspoon of olive oil and stir for another minute.
 4. If the sauce looks too thick, loosen it with a couple of spoonfuls of water. Stir in the parmesan, then add the pasta and toss until every piece is coated.
-5. Serve straight away with basil, spring onion greens, salt and pepper on top.
+5. Serve straight away with basil, spring onion greens and pepper on top.
 6. Use less chilli if you prefer a milder sauce.

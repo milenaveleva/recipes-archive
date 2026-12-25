@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dressing and roasting
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Dressing and roasting
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 80.4
     fiber_g: 10.3
     sugar_g: 9.8
-    sodium_mg: 980
+    sodium_mg: 408
     availableCarb_g: 67.3
   glycemic:
     gi: 54
@@ -142,8 +132,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 6
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -153,15 +143,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 2
-    band: poor
-    nrf: 17.2
-    nr: 30.7
-    lim: 13.5
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 30.6
+    lim: 10.1
     penalties:
       satFat: 6.5
       freeSugar: 1.2
-      sodium: 5.8
+      sodium: 2.4
     coverage: 0.93
     energySources:
       - name: "bulgur"
@@ -245,10 +235,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel the celeriac, cut it into 1.5–2 cm cubes and toss with 2 tbsp olive oil, the thyme, salt and black pepper. Spread on a lined baking tray and roast for 25–30 minutes, until golden outside and creamy inside.
-2. Meanwhile, rinse the bulgur and cook it in twice its volume of hot, lightly salted water over low heat for 10–12 minutes, until it has absorbed the liquid. Take off the heat, cover for 5 minutes, then fluff with a fork.
+1. Preheat the oven to 200 °C. Peel the celeriac, cut it into 1.5–2 cm cubes and toss with 2 tbsp olive oil, the thyme and black pepper. Spread on a lined baking tray and roast for 25–30 minutes, until golden outside and creamy inside.
+2. Meanwhile, rinse the bulgur and cook it in twice its volume of hot water over low heat for 10–12 minutes, until it has absorbed the liquid. Take off the heat, cover for 5 minutes, then fluff with a fork.
 3. Toast the walnuts in a dry pan over low heat for 2–3 minutes until fragrant, then let them cool and chop roughly.
-4. In a small bowl whisk the remaining 2 tbsp olive oil with the balsamic vinegar, honey and a pinch of salt and pepper.
+4. In a small bowl whisk the remaining 2 tbsp olive oil with the balsamic vinegar, honey and a pinch of pepper.
 5. In a large salad bowl toss the warm bulgur with the roasted celeriac and the rocket. Pour over the dressing and mix gently.
 6. Crumble the gorgonzola over the salad and scatter with the toasted walnuts. Serve warm.
 7. For more bite, whisk a teaspoon of wholegrain Dijon mustard into the dressing.

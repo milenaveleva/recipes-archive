@@ -152,16 +152,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 400 ml water
     group: Pantry staples
     quantity: 400
@@ -183,7 +173,7 @@ nutrition:
     carbs_g: 108.4
     fiber_g: 12.6
     sugar_g: 12.9
-    sodium_mg: 135
+    sodium_mg: 59
     availableCarb_g: 95.8
   glycemic:
     gi: 57
@@ -207,13 +197,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
+    nrf: 40.1
     nr: 42.6
-    lim: 3
+    lim: 2.5
     penalties:
       satFat: 2
       freeSugar: 0.1
-      sodium: 0.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -299,9 +289,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer for 60-90 minutes until tender. Drain.
-2. Cook the brown basmati rice in salted water for 35-40 minutes until tender, then drain.
+2. Cook the brown basmati rice in water for 35-40 minutes until tender, then drain.
 3. Peel the onion and the garlic and chop them finely. Peel the ginger (scraping with the edge of a spoon is easiest) and cut it into thin strips. Blend the tomatoes coarsely or cut them into small dice.
 4. Heat the oil in a deep frying pan. Add the onion, garlic and ginger and fry over medium heat for 3-4 minutes. Sprinkle in the garam masala, the ground coriander, the cumin and the paprika and fry for another 30-60 seconds until fragrant.
 5. Pour 400 ml of water into the pan and add the cooked chickpeas and the tomatoes. Stir, turn the heat down and cook for 15-20 minutes until the sauce thickens. Meanwhile chop the parsley finely.
-6. Take the pan off the heat. Stir in the salt, the lemon juice and the chopped parsley. Divide between 2 plates and serve with the basmati rice and a spoonful of yogurt each.
+6. Take the pan off the heat. Stir in the lemon juice and the chopped parsley. Divide between 2 plates and serve with the basmati rice and a spoonful of yogurt each.
 7. The plain yogurt served alongside balances the heat of the spices well.

@@ -74,14 +74,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -100,7 +92,7 @@ nutrition:
     carbs_g: 12.3
     fiber_g: 2.2
     sugar_g: 1.6
-    sodium_mg: 535
+    sodium_mg: 344
     availableCarb_g: 10.1
   glycemic:
     gi: 42
@@ -111,8 +103,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -124,13 +116,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32
+    nrf: 34
     nr: 44.8
-    lim: 12.8
+    lim: 10.7
     penalties:
       satFat: 6.6
       freeSugar: 0.4
-      sodium: 5.7
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "fish fillet"

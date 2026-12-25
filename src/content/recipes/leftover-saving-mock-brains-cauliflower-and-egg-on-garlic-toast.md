@@ -77,16 +77,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Spices and fat
     quantity: 1
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 51.9
     fiber_g: 10.2
     sugar_g: 9.2
-    sodium_mg: 1482
+    sodium_mg: 337
     availableCarb_g: 38.8
   glycemic:
     gi: 47
@@ -138,26 +128,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 46.8
+    nrf: 57.3
     nr: 66.2
-    lim: 19.4
+    lim: 8.8
     penalties:
       satFat: 4.9
       freeSugar: 0.8
-      sodium: 13.7
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
@@ -182,14 +172,14 @@ nutrition:
     thiamin: 30
     phosphorus: 30
     iron: 29
-    zinc: 25
     vitE: 24
     vitB12: 24
+    zinc: 24
     magnesium: 21
     vitA: 20
     potassium: 20
     niacin: 19
-    calcium: 14
+    calcium: 13
   processing:
     minimallyProcessedPct: 66.2
     ultraProcessedPct: 0
@@ -241,8 +231,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Break the cauliflower into small florets and cook in boiling salted water for 5 minutes until half-tender (skip this step if you are using leftover cooked cauliflower). Drain well and crush roughly with a fork so it keeps a brain-like texture.
-2. Finely chop the onion and peel the garlic. Beat the eggs lightly with a fork in a small bowl with a pinch of salt.
+1. Break the cauliflower into small florets and cook in boiling water for 5 minutes until half-tender (skip this step if you are using leftover cooked cauliflower). Drain well and crush roughly with a fork so it keeps a brain-like texture.
+2. Finely chop the onion and peel the garlic. Beat the eggs lightly with a fork in a small bowl.
 3. In a large frying pan, heat half of the olive oil, add the onion and cook over medium heat until golden and sweet. Grate in 2 cloves of garlic at the end and fry for half a minute until fragrant.
 4. Take the pan off the heat and sprinkle over the paprika, marjoram and black pepper. Stir, add the crushed cauliflower, return to the heat and fry thoroughly for 3–4 minutes.
 5. Pour in the beaten eggs and cook over moderate heat, stirring constantly, just until they are juicy and creamy. Do not overcook them: they are best when soft enough to spread.

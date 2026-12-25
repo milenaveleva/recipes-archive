@@ -67,15 +67,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 470
@@ -86,7 +77,7 @@ nutrition:
     carbs_g: 66.5
     fiber_g: 9.3
     sugar_g: 5.8
-    sodium_mg: 228
+    sodium_mg: 151
     availableCarb_g: 57.2
   glycemic:
     gi: 47
@@ -110,13 +101,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
+    nrf: 37.2
     nr: 41.2
-    lim: 4.7
+    lim: 4
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 2.1
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -197,7 +188,7 @@ createdAt: "2026-11-22"
 ## Method
 
 1. Heat the olive oil in a deep frying pan, drop in the whole garlic clove, then add the washed and cleaned black mussels. Start frying them.
-2. Add the quartered cherry tomatoes to the mussels. Meanwhile, cook the spaghetti al dente in salted water in a pot. About 1 minute before the end of the cooking time, drain the pasta and add it to the pan with the mussels.
+2. Add the quartered cherry tomatoes to the mussels. Meanwhile, cook the spaghetti al dente in water in a pot. About 1 minute before the end of the cooking time, drain the pasta and add it to the pan with the mussels.
 3. Pour in a little of the pasta cooking water and cook together for another minute so the flavours come together. Finally, sprinkle with freshly grated organic lemon zest and serve immediately.
 4. Eat only the mussels that opened during cooking. Discard any that stayed closed.
 5. Nutrition counts about 100 g of mussel meat for the 300 g of mussels in shell.

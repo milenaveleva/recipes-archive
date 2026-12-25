@@ -42,16 +42,6 @@ ingredients:
     fdcId: 175043
     matchConfidence: high
     cooking: fried
-  - raw: 1¾ tsp salt
-    group: Dough
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10.5
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 200 ml lukewarm water
     group: Dough
     quantity: 200
@@ -92,16 +82,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch sea salt
-    group: To serve
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 412
@@ -112,7 +92,7 @@ nutrition:
     carbs_g: 70.7
     fiber_g: 10.3
     sugar_g: 2.7
-    sodium_mg: 714
+    sodium_mg: 21
     availableCarb_g: 60.5
   glycemic:
     gi: 66
@@ -123,26 +103,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
+    nrf: 39.4
     nr: 41.1
-    lim: 9
+    lim: 1.7
     penalties:
       satFat: 1.5
       freeSugar: 0
-      sodium: 7.5
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat bread flour"
@@ -224,9 +204,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the sweet potato and cut it into small cubes. Put it in a pan, salt lightly, cover with water and cook over a medium heat until soft (about 20 minutes). Drain, mash to a purée and leave to cool completely.
-2. Weigh the flour into the bowl of a stand mixer and add the sweet potato purée, the salt, the dried yeast and the 200 ml water. Knead with the machine for at least 5 minutes until the dough is even. Take it out of the bowl and work it a few times with the slap-and-fold technique: lift the dough, stretch it gently, slap it onto the worktop and fold it back over itself. Shape into a ball, return to the bowl, cover and leave to rise in a warm place for about 1 hour, until doubled.
+1. Peel the sweet potato and cut it into small cubes. Put it in a pan, cover with water and cook over a medium heat until soft (about 20 minutes). Drain, mash to a purée and leave to cool completely.
+2. Weigh the flour into the bowl of a stand mixer and add the sweet potato purée, the dried yeast and the 200 ml water. Knead with the machine for at least 5 minutes until the dough is even. Take it out of the bowl and work it a few times with the slap-and-fold technique: lift the dough, stretch it gently, slap it onto the worktop and fold it back over itself. Shape into a ball, return to the bowl, cover and leave to rise in a warm place for about 1 hour, until doubled.
 3. Divide the risen dough into 6 equal pieces (about 150 g each). Shape them into balls, dust with a little flour and leave to rise for another 30 minutes under a tea towel.
 4. Heat a cast-iron frying pan. Flour the worktop and flatten the balls into rounds about 12 cm across. Brush off the excess flour and put them in the dry pan. Cook over a low heat for 4 minutes on each side.
-5. To serve, make the herb oil: finely chop the parsley and mix it with the olive oil, the crushed garlic and the sea salt. Split the warm flatbreads in half and spread them generously with the herb oil.
+5. To serve, make the herb oil: finely chop the parsley and mix it with the olive oil and the crushed garlic. Split the warm flatbreads in half and spread them generously with the herb oil.
 6. Bolo do caco makes an excellent base for a sandwich: fill it with a fried egg and grilled vegetables.

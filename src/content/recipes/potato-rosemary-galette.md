@@ -53,13 +53,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste (optional)
     item: black pepper, to taste
     note: optional
@@ -77,7 +70,7 @@ nutrition:
     carbs_g: 49.7
     fiber_g: 6.1
     sugar_g: 2.3
-    sodium_mg: 113
+    sodium_mg: 17
     availableCarb_g: 43.6
   glycemic:
     gi: 78
@@ -94,20 +87,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 57.2
+    nrf: 58.9
     nr: 60.1
-    lim: 2.9
+    lim: 1.2
     penalties:
       satFat: 0.9
       freeSugar: 0
-      sodium: 2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "gold potatoes"
@@ -180,7 +173,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F).
 2. Brush an ovenproof skillet with a little of the olive oil.
-3. Cover the base with overlapping potato slices, add a second layer, then scatter over some herbs, salt and pepper and brush very lightly with oil. Keep layering the rest of the potatoes the same way, seasoning and oiling every few layers.
+3. Cover the base with overlapping potato slices, add a second layer, then scatter over some herbs and pepper and brush very lightly with oil. Keep layering the rest of the potatoes the same way, seasoning and oiling every few layers.
 4. Set the skillet over medium-high heat until it starts to sizzle, then move it to the middle of the oven.
 5. Bake for 25–30 minutes until golden on top and tender all the way through, then let it cool for 5–10 minutes.
 6. Serve from the pan, or run a knife around the edge, set a board over the skillet and flip the galette out.

@@ -105,16 +105,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.5
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 304
@@ -125,7 +115,7 @@ nutrition:
     carbs_g: 36.1
     fiber_g: 1.7
     sugar_g: 14
-    sodium_mg: 129
+    sodium_mg: 113
     availableCarb_g: 34.4
   glycemic:
     gi: 62
@@ -137,7 +127,7 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -148,13 +138,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.2
+    nrf: 6.4
     nr: 21.5
-    lim: 15.2
+    lim: 15
     penalties:
       satFat: 4.4
       freeSugar: 9
-      sodium: 1.8
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -208,7 +198,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -228,7 +217,7 @@ createdAt: "2026-12-22"
 2. Mix the two flours with the baking powder.
 3. Separate the eggs.
 4. Beat the olive oil with the egg yolks, cinnamon, honey, vanilla seeds, cloves and orange zest with a hand mixer until fluffy, then add half of the flour and work it into the creamy mixture. Once done, add the other half of the flour too.
-5. Add a pinch of salt to the egg whites and whisk them to stiff peaks. Gently fold half into the floury batter with a wooden spoon, then add the other half.
+5. Whisk the egg whites them to stiff peaks. Gently fold half into the floury batter with a wooden spoon, then add the other half.
 6. Oil and flour the bundt tin and pour in the batter, spreading it evenly with a wooden spoon.
 7. Bake in an oven preheated to 170°C for 50-55 minutes.
 8. When the cake is done, turn it out of the tin onto a wire rack and, once cooled, dust it with cinnamon.

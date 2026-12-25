@@ -86,17 +86,6 @@ ingredients:
     fdcId: 169977
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp sea salt (optional)
-    group: Filling
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1½ cups cassava flour
     group: Wrapper dough
     quantity: 1.5
@@ -115,17 +104,6 @@ ingredients:
     grams: 64
     milliliters: 118.294
     fdcId: 84003983
-    matchConfidence: medium
-    cooking: fried
-  - raw: 1 tsp sea salt (optional)
-    group: Wrapper dough
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
     matchConfidence: medium
     cooking: fried
   - raw: ¼ cup boiling water, plus more if needed
@@ -224,7 +202,7 @@ nutrition:
     carbs_g: 62.9
     fiber_g: 4.4
     sugar_g: 6
-    sodium_mg: 881
+    sodium_mg: 22
     availableCarb_g: 58.5
   glycemic:
     gi: 66
@@ -235,26 +213,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 9
   nutriScore:
-    grade: D
-    points: 12
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 11.7
-    nr: 30
-    lim: 18.2
+    score: 3
+    band: low
+    nrf: 25.6
+    nr: 29.9
+    lim: 4.3
     penalties:
       satFat: 0.7
       freeSugar: 3.3
-      sodium: 14.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -322,8 +300,8 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. For the filling, heat a medium nonstick skillet over medium-high heat. Cook the sesame oil, spring onions, garlic and ginger for 3–4 minutes until soft and fragrant. Add the carrot, broccoli, cabbage and salt and cook for 3–5 minutes more until tender. Set aside.
-2. For the wrappers, whisk the cassava flour, arrowroot and salt in a large bowl. Pour in the boiling water and stir until combined. When cool enough to handle, knead into a smooth, pliable dough that is not sticky, adding a little water if it is dry or a little cassava flour if it is wet.
+1. For the filling, heat a medium nonstick skillet over medium-high heat. Cook the sesame oil, spring onions, garlic and ginger for 3–4 minutes until soft and fragrant. Add the carrot, broccoli and cabbage and cook for 3–5 minutes more until tender. Set aside.
+2. For the wrappers, whisk the cassava flour and arrowroot in a large bowl. Pour in the boiling water and stir until combined. When cool enough to handle, knead into a smooth, pliable dough that is not sticky, adding a little water if it is dry or a little cassava flour if it is wet.
 3. Cover half the dough with a damp towel. Roll the other half into a rope about 2.5 cm thick, cut it into 2.5 cm pieces, and flatten and roll each piece into a very thin round (a tortilla press lined with parchment makes this easy). Repeat with the second half.
 4. Put a spoonful of filling in the centre of each round, fold it over into a half moon and pinch the edges to seal.
 5. Heat a large nonstick skillet over medium-high heat with the oil. Set the dumplings in the pan without touching, in batches if needed, and cook for 4–5 minutes until crisp and golden underneath. Pour in the water, cover at once and steam for 5–6 minutes until the wrappers are cooked through.

@@ -78,13 +78,6 @@ ingredients:
     fdcId: 169134
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 173
@@ -95,7 +88,7 @@ nutrition:
     carbs_g: 9.2
     fiber_g: 5.1
     sugar_g: 2.4
-    sodium_mg: 99
+    sodium_mg: 4
     availableCarb_g: 4
   glycemic:
     gi: 37
@@ -107,7 +100,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -119,13 +112,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
+    nrf: 35.3
     nr: 43.7
-    lim: 10.9
+    lim: 8.5
     penalties:
       satFat: 8.3
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "avocados"

@@ -128,16 +128,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 46.3
     fiber_g: 7.3
     sugar_g: 9.9
-    sodium_mg: 1311
+    sodium_mg: 739
     availableCarb_g: 39
   glycemic:
     gi: 57
@@ -180,25 +170,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
+    nrf: 37.3
     nr: 55.7
-    lim: 23
+    lim: 18.4
     penalties:
       satFat: 11.3
       freeSugar: 1.1
-      sodium: 10.7
+      sodium: 6
     coverage: 0.92
     energySources:
       - name: "stale whole-wheat bread"
@@ -286,8 +276,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the stale bread into 2-3 cm cubes. Finely chop the onion, dice the peppers and tomatoes, and crush the garlic.
-2. Heat 1 tbsp of the sunflower oil in a frying pan and soften the onion and peppers for 3-4 minutes. Add the crushed garlic, the paprika, salt, pepper and the tomatoes and toss for another 2 minutes to make a juicy lecsó base.
-3. In a bowl, beat the eggs with the oat milk and half of the plant-based sour cream, and season with a little salt and pepper.
+2. Heat 1 tbsp of the sunflower oil in a frying pan and soften the onion and peppers for 3-4 minutes. Add the crushed garlic, the paprika, pepper and the tomatoes and toss for another 2 minutes to make a juicy lecsó base.
+3. In a bowl, beat the eggs with the oat milk and half of the plant-based sour cream, and season with a little pepper.
 4. Grease a medium baking tin with the remaining oil. Spread half of the bread cubes in it, spoon the lecsó vegetables over them, sprinkle with half of the grated cheese, then cover with the rest of the bread.
 5. Pour the egg mixture evenly over the top so the bread cubes soak it up well. Spoon the remaining sour cream on top and sprinkle with the remaining grated cheese.
 6. Bake in an oven preheated to 180 °C for 25-30 minutes, until the top is golden and the cheese is crisp and bubbling.

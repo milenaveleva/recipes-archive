@@ -66,13 +66,6 @@ ingredients:
     fdcId: 171411
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -90,7 +83,7 @@ nutrition:
     carbs_g: 79.6
     fiber_g: 14.7
     sugar_g: 5.4
-    sodium_mg: 966
+    sodium_mg: 203
     availableCarb_g: 64.9
   glycemic:
     gi: 46
@@ -101,26 +94,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 5
     band: moderate
-    nrf: 32
+    nrf: 34.4
     nr: 40.8
-    lim: 8.8
+    lim: 6.4
     penalties:
       satFat: 5.7
       freeSugar: 0
-      sodium: 3.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -151,7 +144,7 @@ nutrition:
     potassium: 55
     zinc: 47
     vitC: 42
-    iron: 34
+    iron: 33
     vitA: 24
     calcium: 15
   processing:
@@ -204,7 +197,7 @@ createdAt: "2026-11-14"
 
 1. Preheat the oven to 200 °C.
 2. Heat the oil in a pan over medium-high heat.
-3. Season the salmon fillets with salt and pepper and place them in the pan. Cook for 3-4 minutes on each side until crisp and golden brown.
+3. Season the salmon fillets with pepper and place them in the pan. Cook for 3-4 minutes on each side until crisp and golden brown.
 4. Remove the salmon from the pan and set it aside to cool.
 5. Meanwhile, prepare the salad base by dividing the arugula between the plates.
 6. Add the cooked rice and shelled edamame to the salad.

@@ -136,16 +136,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Sweetening and pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 567
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 81.2
     fiber_g: 8.3
     sugar_g: 45.2
-    sodium_mg: 320
+    sodium_mg: 294
     availableCarb_g: 70.2
   glycemic:
     gi: 59
@@ -168,7 +158,7 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -179,13 +169,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
+    nrf: 10.5
     nr: 25.6
-    lim: 15.3
+    lim: 15.1
     penalties:
       satFat: 2.9
       freeSugar: 9.9
-      sodium: 2.5
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -273,7 +263,7 @@ createdAt: "2026-12-22"
 5. Heat the 1 tbsp olive oil for the pears in a frying pan, add the pears, drizzle with 15 g of the honey and add the cinnamon. Cook over medium heat for 4–5 minutes until soft and the juices have thickened slightly.
 6. Spread half of the soaked rolls evenly over the bottom of the greased dish. Spread with half of the apricot jam, scatter over the walnuts, then add the spiced stewed pears.
 7. Cover with the remaining soaked rolls and spread the rest of the jam on top. Bake in the oven at 180 °C for 20–25 minutes until set.
-8. While it bakes, whisk the egg whites with the pinch of salt to soft peaks, then gradually add the remaining 60 g honey and whisk to a glossy, stiff meringue.
+8. While it bakes, whisk the egg whites to soft peaks, then gradually add the remaining 60 g honey and whisk to a glossy, stiff meringue.
 9. Take the pudding out of the oven and turn the temperature down to 150 °C. Spread the meringue over the top and use a spoon to make decorative swirls and peaks.
 10. Return it to the oven for another 12–15 minutes, until the top of the meringue is pale golden and crisp. Let it cool until lukewarm, then serve in slices.
 11. Choose ripe but still firm pears (such as Williams), so they keep their juicy texture and don't fall apart as they stew.

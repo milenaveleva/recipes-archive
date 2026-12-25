@@ -153,14 +153,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Dressing
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 487
@@ -171,7 +163,7 @@ nutrition:
     carbs_g: 71.9
     fiber_g: 10.2
     sugar_g: 11.8
-    sodium_mg: 187
+    sodium_mg: 92
     availableCarb_g: 61.3
   glycemic:
     gi: 48
@@ -188,20 +180,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 8
     band: high
-    nrf: 70.8
+    nrf: 71.7
     nr: 75.5
-    lim: 4.7
+    lim: 3.8
     penalties:
       satFat: 2.8
       freeSugar: 0.2
-      sodium: 1.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -281,6 +273,6 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Put the quinoa, water and garlic powder in a medium pot and bring to a boil. Cover, turn the heat to low and simmer for 15 minutes, then fluff with a fork and leave uncovered for 10 minutes to cool a little.
-2. Whisk the peanut butter, coconut aminos, ginger and lime juice in a small bowl, adding water a tablespoon at a time until pourable. Season with salt.
+2. Whisk the peanut butter, coconut aminos, ginger and lime juice in a small bowl, adding water a tablespoon at a time until pourable.
 3. Combine the quinoa, bell pepper, cucumber, carrots, cabbage, scallions and cilantro in a large bowl.
 4. Pour over the dressing and toss well. Serve in bowls topped with the chopped peanuts.

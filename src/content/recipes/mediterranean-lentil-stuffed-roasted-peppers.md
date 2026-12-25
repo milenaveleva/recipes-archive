@@ -97,16 +97,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 34.3
     fiber_g: 6.5
     sugar_g: 13
-    sodium_mg: 545
+    sodium_mg: 506
     availableCarb_g: 27.8
   glycemic:
     gi: 22
@@ -161,13 +151,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 97.5
+    nrf: 98
     nr: 115.3
-    lim: 17.8
+    lim: 17.3
     penalties:
       satFat: 11.1
       freeSugar: 0
-      sodium: 6.6
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
@@ -250,9 +240,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Simmer the lentils in plenty of water until tender, about 20–30 minutes; drain.
-2. Preheat the oven to 200 °C (180 °C fan). Halve the bell peppers lengthways and carefully remove the seeds and white ribs; you can keep the stalks on for a nice presentation. Place the pepper boats cut side up in a lightly oiled baking dish, season lightly with salt and pepper and drizzle with 1 teaspoon of the olive oil.
+2. Preheat the oven to 200 °C (180 °C fan). Halve the bell peppers lengthways and carefully remove the seeds and white ribs; you can keep the stalks on for a nice presentation. Place the pepper boats cut side up in a lightly oiled baking dish, season lightly with pepper and drizzle with 1 teaspoon of the olive oil.
 3. Heat the remaining olive oil in a frying pan over medium heat. Add the finely chopped onion and cook for about 3–4 minutes until translucent. Stir in the crushed garlic and the dried oregano and fry for another minute until fragrant.
-4. Add the rinsed and well-drained lentils and the chopped tomatoes to the pan. Season with salt and pepper and simmer gently for about 8–10 minutes until the sauce thickens slightly. Finally, stir in half of the finely chopped fresh basil.
+4. Add the rinsed and well-drained lentils and the chopped tomatoes to the pan. Season with pepper and simmer gently for about 8–10 minutes until the sauce thickens slightly. Finally, stir in half of the finely chopped fresh basil.
 5. Spoon the hot tomato and lentil ragù evenly into the pepper boats. Sprinkle the tops with the grated mozzarella and the freshly grated Parmesan.
 6. Bake in the preheated oven for 25–30 minutes, until the peppers are soft and the cheese has melted and turned golden. Let rest for 5 minutes, then scatter with the remaining fresh basil leaves and serve warm.
 7. For a vegan version, use a plant-based grated cheese instead of the mozzarella and Parmesan, or top with toasted pine nuts and breadcrumbs for crunch.

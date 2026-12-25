@@ -83,15 +83,6 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ⅛ tsp ground cloves
     quantity: 0.125
     unit: tsp
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 14.2
     fiber_g: 1.7
     sugar_g: 8.3
-    sodium_mg: 62
+    sodium_mg: 24
     availableCarb_g: 12.4
   glycemic:
     gi: 56
@@ -123,7 +114,7 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: D
-    points: 17
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -135,13 +126,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.3
+    nrf: 22.2
     nr: 34.9
-    lim: 13.7
+    lim: 12.7
     penalties:
       satFat: 3.8
       freeSugar: 8.4
-      sodium: 1.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -204,7 +195,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the almond flour, arrowroot, ginger, cinnamon, cloves, baking soda and salt together in a large bowl. Add the olive oil and honey and mix into a soft, sticky dough.
+1. Stir the almond flour, arrowroot, ginger, cinnamon, cloves and baking soda together in a large bowl. Add the olive oil and honey and mix into a soft, sticky dough.
 2. For cut-out shapes, firm the dough in the freezer for about an hour (or the fridge overnight). Roll it out to about 6 mm thick between sheets of baking paper, dusting with a little arrowroot to stop it sticking, and stamp out shapes, re-rolling the trimmings.
 3. For simple rounds, skip the chilling: roll tablespoons of dough into balls and flatten them with your palm.
 4. Heat the oven to 175 °C and lay the cookies on a tray lined with baking paper.

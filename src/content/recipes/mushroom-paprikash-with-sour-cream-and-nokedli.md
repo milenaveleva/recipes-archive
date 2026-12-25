@@ -125,16 +125,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Spices and pantry
     quantity: 1
@@ -165,7 +155,7 @@ nutrition:
     carbs_g: 80.9
     fiber_g: 13.5
     sugar_g: 7.8
-    sodium_mg: 645
+    sodium_mg: 72
     availableCarb_g: 67.3
   glycemic:
     gi: 59
@@ -177,25 +167,25 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.7
-    nr: 52.1
-    lim: 7.3
+    score: 7
+    band: high
+    nrf: 48.9
+    nr: 52
+    lim: 3.2
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 4.7
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -278,9 +268,9 @@ createdAt: "2026-12-22"
 
 1. Finely chop the onions and crush the garlic. Wash the wax pepper and the tomato and dice them small. Clean the mushrooms and cut them into thick wedges.
 2. Heat the sunflower oil in a pan, add the onion and cook over medium heat until translucent. Add the garlic, the diced pepper and the tomato, and fry together for 2–3 minutes.
-3. Take the pan off the heat, sprinkle in the sweet paprika, stir quickly, then return it to the heat. Add the mushrooms, season with salt and pepper, cover and cook in their own juices for 12–15 minutes until tender.
-4. Bring a large pot of water to the boil with a little salt.
-5. In a bowl, mix most of the flour (300 g; set the remaining 50 g aside for thickening) with the eggs, a pinch of salt and about 150–180 ml of cold water. Work it together with a wooden spoon just until you have a loose dumpling dough.
+3. Take the pan off the heat, sprinkle in the sweet paprika, stir quickly, then return it to the heat. Add the mushrooms, season with pepper, cover and cook in their own juices for 12–15 minutes until tender.
+4. Bring a large pot of water to the boil.
+5. In a bowl, mix most of the flour (300 g; set the remaining 50 g aside for thickening) with the eggs and about 150–180 ml of cold water. Work it together with a wooden spoon just until you have a loose dumpling dough.
 6. Press the nokedli through a nokedli maker into the boiling water. Once the dumplings float to the top, cook them for another 1–2 minutes, then drain and toss them with the olive oil.
 7. Whisk the sour cream until smooth with the reserved 50 g of flour and 1–2 ladles of the hot mushroom juices to temper it.
 8. Pour the thickened sour cream into the tender mushrooms, stirring constantly. Simmer gently for 2–3 minutes until you have a thick, creamy sauce.

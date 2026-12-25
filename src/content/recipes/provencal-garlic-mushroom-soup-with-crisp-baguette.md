@@ -102,16 +102,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: For the soup
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For the soup
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 48.1
     fiber_g: 5.2
     sugar_g: 7.3
-    sodium_mg: 1625
+    sodium_mg: 1053
     availableCarb_g: 42.9
   glycemic:
     gi: 59
@@ -162,8 +152,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 66
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -175,13 +165,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.7
+    nrf: 19.7
     nr: 36
-    lim: 23.3
+    lim: 16.2
     penalties:
       satFat: 2.8
       freeSugar: 0.4
-      sodium: 20.1
+      sodium: 13
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -263,7 +253,7 @@ createdAt: "2026-12-22"
 2. In a heavy-based saucepan, heat half of the olive oil. Add the sliced mushrooms and fry over high heat for 6–8 minutes until they take on a deep golden colour and a seared crust. Set a third of the mushrooms aside in a small bowl for serving.
 3. Add the remaining olive oil, the chopped shallots and the whole and sliced garlic to the mushrooms in the pan. Cook over medium heat for 3–4 minutes until the shallots are translucent and fragrant.
 4. Pour in the 150 ml broth and the lemon juice and scrape up the caramelised bits from the bottom of the pan with a wooden spoon. Boil briskly for 2–3 minutes until the liquid reduces by half.
-5. Pour in the vegetable broth and add the thyme sprigs and the bay leaves. Season with salt and pepper, bring to the boil, then simmer half covered over low heat for 15–20 minutes so the flavours meld in the Provençal style.
+5. Pour in the vegetable broth and add the thyme sprigs and the bay leaves. Season with pepper, bring to the boil, then simmer half covered over low heat for 15–20 minutes so the flavours meld in the Provençal style.
 6. At the end of cooking, remove the thyme sprigs and bay leaves. Stir in the finely chopped parsley and the reserved seared mushrooms.
 7. Preheat the oven to 200 °C. Cut the baguette diagonally into finger-thick slices and toast for 5–6 minutes until golden and crisp.
 8. Ladle the hot garlic mushroom soup into deep bowls, sprinkle with a little more parsley and freshly ground black pepper, and serve at once with the warm, crisp baguette.

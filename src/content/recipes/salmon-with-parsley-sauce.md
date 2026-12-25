@@ -124,16 +124,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -154,7 +144,7 @@ nutrition:
     carbs_g: 9.6
     fiber_g: 1.8
     sugar_g: 5.1
-    sodium_mg: 181
+    sodium_mg: 104
     availableCarb_g: 7.8
   glycemic:
     gi: 33
@@ -165,26 +155,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 54
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 5
     band: moderate
-    nrf: 36
+    nrf: 36.6
     nr: 45.8
-    lim: 9.7
+    lim: 9.1
     penalties:
       satFat: 6.6
       freeSugar: 1.7
-      sodium: 1.4
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -267,6 +257,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200-205 °C. Line a baking tray of at least 30 × 30 cm with baking paper.
-2. Prepare the salmon fillets: wash them, pat them dry and brush them with the rapeseed oil. Season with salt and pepper, drizzle with a little honey and place them on the prepared tray. Bake for 10-11 minutes, depending on the thickness of the fillets.
-3. Meanwhile make the sauce: put the peeled garlic in a tall blender jug. Add the parsley, dill, lemon zest and lemon juice, salt, pepper, olive oil, dried oregano and 50 ml water. Blend everything smooth with a stick blender, then leave the sauce at room temperature.
+2. Prepare the salmon fillets: wash them, pat them dry and brush them with the rapeseed oil. Season with pepper, drizzle with a little honey and place them on the prepared tray. Bake for 10-11 minutes, depending on the thickness of the fillets.
+3. Meanwhile make the sauce: put the peeled garlic in a tall blender jug. Add the parsley, dill, lemon zest and lemon juice, pepper, olive oil, dried oregano and 50 ml water. Blend everything smooth with a stick blender, then leave the sauce at room temperature.
 4. When the salmon is done, divide it into two portions and serve with the freshly made parsley sauce.

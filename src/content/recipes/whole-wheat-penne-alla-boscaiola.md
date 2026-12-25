@@ -80,15 +80,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ¾ tsp fine salt
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -127,7 +118,7 @@ nutrition:
     carbs_g: 72.1
     fiber_g: 10.8
     sugar_g: 7.6
-    sodium_mg: 759
+    sodium_mg: 282
     availableCarb_g: 61.4
   glycemic:
     gi: 47
@@ -138,26 +129,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
+    nrf: 36.1
     nr: 42.8
-    lim: 10.4
+    lim: 6.7
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 5.8
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -172,7 +163,7 @@ nutrition:
     selenium: 157
     manganese: 124
     vitK: 119
-    copper: 100
+    copper: 99
     niacin: 50
     riboflavin: 46
     phosphorus: 42
@@ -241,8 +232,8 @@ createdAt: "2026-11-14"
 
 1. **Making the vegetable base:** Clean the cremini mushrooms and cut them into even slices. Chop the shallots and garlic finely. Have the frozen peas ready on the counter; they do not need to be thawed beforehand.
 2. Heat the extra virgin olive oil in a deep pan. Add the finely chopped shallots and cook until glassy over low heat, about 2 or 3 minutes. Then add the garlic and fry for another minute, taking care it does not burn.
-3. Raise the heat to medium, add the sliced cremini mushrooms and fry for 5 or 6 minutes until nicely browned and the liquid they release has evaporated. Add the peas, season with the fine salt and ground black pepper and toss for another 2 minutes.
-4. **Cooking the pasta and finishing the sauce:** Bring plenty of water to the boil in a large pot, salt it well, then cook the dried penne until al dente, 1 minute less than the time on the package. Before draining, scoop out a cup of starchy cooking water.
+3. Raise the heat to medium, add the sliced cremini mushrooms and fry for 5 or 6 minutes until nicely browned and the liquid they release has evaporated. Add the peas, season with the ground black pepper and toss for another 2 minutes.
+4. **Cooking the pasta and finishing the sauce:** Bring plenty of water to the boil in a large pot, then cook the dried penne until al dente, 1 minute less than the time on the package. Before draining, scoop out a cup of starchy cooking water.
 5. Pour the cream into the mushroom and pea base in the pan and simmer over low heat for 2 or 3 minutes until it thickens slightly and forms a creamy sauce. If you find it thick, add a few tablespoons of pasta cooking water.
 6. Tip the drained penne directly into the hot pan. Add half of the freshly grated Parmesan and the finely chopped fresh parsley. Toss thoroughly for 1 or 2 minutes so the silky sauce coats every groove of the pasta. Serve immediately hot, sprinkled with the remaining Parmesan.
 7. Cremini mushrooms give a fuller, nuttier flavour than plain white mushrooms, so it is worth browning them well so the aromas fully develop.

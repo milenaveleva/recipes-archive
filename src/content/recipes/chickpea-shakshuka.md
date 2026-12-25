@@ -119,15 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch sea salt
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -147,7 +138,7 @@ nutrition:
     carbs_g: 53.3
     fiber_g: 8.4
     sugar_g: 9.7
-    sodium_mg: 721
+    sodium_mg: 683
     availableCarb_g: 44.6
   glycemic:
     gi: 51
@@ -171,13 +162,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46
+    nrf: 46.4
     nr: 58.4
-    lim: 12.4
+    lim: 12
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 7.2
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-grain sourdough bread"
@@ -264,6 +255,6 @@ createdAt: "2026-11-14"
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. Heat 1 tbsp olive oil in a large pan, then add the finely chopped onion and diced bell pepper. Cook over medium heat for 5-10 minutes until soft.
 3. Add the crushed garlic, paprika and cumin and fry for a few seconds to release their aroma. Then add the canned tomatoes (lightly crushed with a fork) and cook until the sauce thickens.
-4. Add the cooked chickpeas, season with salt and pepper and cook for a few more minutes. Make four small wells in the sauce and crack an egg into each.
+4. Add the cooked chickpeas, season with pepper and cook for a few more minutes. Make four small wells in the sauce and crack an egg into each.
 5. Cover the pan and cook over low heat for 6-8 minutes, until the whites have set but the yolks are still slightly soft.
 6. To serve, sprinkle with fresh basil or parsley and crumble the feta over the top.

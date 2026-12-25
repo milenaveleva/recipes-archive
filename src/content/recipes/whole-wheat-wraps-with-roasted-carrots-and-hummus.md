@@ -90,15 +90,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 330
@@ -109,7 +100,7 @@ nutrition:
     carbs_g: 39.3
     fiber_g: 10
     sugar_g: 4.6
-    sodium_mg: 618
+    sodium_mg: 580
     availableCarb_g: 29.3
   glycemic:
     gi: 53
@@ -132,13 +123,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
+    nrf: 42.6
     nr: 57.4
-    lim: 15.2
+    lim: 14.7
     penalties:
       satFat: 6.5
       freeSugar: 0.6
-      sodium: 8.2
+      sodium: 7.6
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -213,6 +204,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the carrots into large batons, then toss them with the olive oil, smoked paprika, cumin and a little salt. Roast in an oven preheated to 200 °C for about 20 minutes, until soft and lightly browned.
+1. Cut the carrots into large batons, then toss them with the olive oil, smoked paprika and cumin. Roast in an oven preheated to 200 °C for about 20 minutes, until soft and lightly browned.
 2. Spread the tortillas thickly with hummus, then divide the fresh rocket, the roasted carrots and the thinly sliced radishes between them. Season with pepper to taste.
 3. Roll the tortillas up tightly and, if needed, wrap them in paper to make them easier to eat.

@@ -1,6 +1,6 @@
 ---
 title: Sriracha Roasted Pumpkin Seeds
-description: Green pumpkin seeds tossed with a little oil, sriracha and salt and roasted low and slow into a crunchy, spicy snack.
+description: Green pumpkin seeds tossed with a little oil and sriracha and roasted low and slow into a crunchy, spicy snack.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/02/Pumpkin-Seeds-4.jpg
 imageAlt: Sriracha Roasted Pumpkin Seeds
 source:
@@ -42,15 +42,6 @@ ingredients:
     fdcId: 171186
     matchConfidence: medium
     cooking: baked
-  - raw: ⅜ tsp salt
-    quantity: 0.375
-    unit: tsp
-    item: salt
-    grams: 2.3
-    milliliters: 1.848345
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 192
@@ -61,7 +52,7 @@ nutrition:
     carbs_g: 3.8
     fiber_g: 2
     sugar_g: 0.7
-    sodium_mg: 256
+    sodium_mg: 37
     availableCarb_g: 1.8
   glycemic:
     gi: 15
@@ -72,25 +63,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
+    nrf: 44.7
     nr: 53.5
-    lim: 13.7
+    lim: 8.7
     penalties:
       satFat: 7.7
       freeSugar: 0.2
-      sodium: 5.8
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
@@ -133,7 +124,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -147,7 +137,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 150 °C and line a small baking tray with baking paper.
-2. Mix the pumpkin seeds with the oil, sriracha and salt, either in a bowl or straight on the tray.
+2. Mix the pumpkin seeds with the oil and sriracha, either in a bowl or straight on the tray.
 3. Roast for 10–12 minutes, until the seeds have darkened a little, smell toasty and look dry.
 4. Let them cool completely before eating.
 5. Kept in an airtight jar on the counter, they stay crunchy for up to a week.

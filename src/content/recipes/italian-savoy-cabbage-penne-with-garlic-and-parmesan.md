@@ -89,16 +89,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 68.3
     fiber_g: 11.6
     sugar_g: 5.3
-    sodium_mg: 865
+    sodium_mg: 293
     availableCarb_g: 56.5
   glycemic:
     gi: 48
@@ -130,8 +120,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -141,15 +131,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 31.6
+    score: 5
+    band: moderate
+    nrf: 36.3
     nr: 43.7
-    lim: 12.2
+    lim: 7.4
     penalties:
       satFat: 4.9
       freeSugar: 0
-      sodium: 7.2
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -170,7 +160,7 @@ nutrition:
     niacin: 31
     folate: 31
     magnesium: 31
-    zinc: 30
+    zinc: 29
     vitB6: 28
     thiamin: 25
     vitE: 20
@@ -230,9 +220,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the savoy cabbage, halve it, cut out the tough core and slice the leaves into thin strips about 1 cm wide. Peel the garlic and slice it thinly. Finely grate the zest of the organic lemon.
-2. Bring a large pot of generously salted water to the boil for the pasta. When it is at a rolling boil, add the penne and cook for 2 minutes less than the packet time (very al dente). Before draining, scoop out and set aside about 200 ml of the starchy cooking water.
+2. Bring a large pot of water to the boil for the pasta. When it is at a rolling boil, add the penne and cook for 2 minutes less than the packet time (very al dente). Before draining, scoop out and set aside about 200 ml of the starchy cooking water.
 3. Meanwhile, heat the 3 tablespoons of olive oil in a wide, deep frying pan over medium heat. Add the sliced garlic and chilli flakes and fry for about 1 minute until the garlic is golden but not burnt.
-4. Add the cabbage strips, season with the salt and freshly ground black pepper, and fry over brisk heat for 4–5 minutes until the cabbage is lightly browned at the edges and wilted. Pour in 100 ml of the hot pasta water and steam, covered, for another 3 minutes until tender but still with some bite.
+4. Add the cabbage strips, season with the freshly ground black pepper, and fry over brisk heat for 4–5 minutes until the cabbage is lightly browned at the edges and wilted. Pour in 100 ml of the hot pasta water and steam, covered, for another 3 minutes until tender but still with some bite.
 5. Add the drained penne to the garlicky cabbage. Stir in the remaining 1½ tablespoons of olive oil and the lemon zest, then add a little more hot pasta water. Toss and shake over high heat for 1–2 minutes until the starchy water and oil form a glossy, creamy sauce on the pasta.
 6. Take off the heat, sprinkle with half the grated Parmesan and toss well. Serve on warm plates, topped with the remaining Parmesan and a little more freshly ground black pepper.
 7. Starchy pasta water is the secret of a velvety Italian sauce, so never pour it all down the drain.

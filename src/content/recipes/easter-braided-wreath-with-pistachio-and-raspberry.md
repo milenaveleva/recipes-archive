@@ -126,15 +126,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 450
@@ -145,7 +136,7 @@ nutrition:
     carbs_g: 64.2
     fiber_g: 6.8
     sugar_g: 25.1
-    sodium_mg: 44
+    sodium_mg: 28
     availableCarb_g: 57.4
   glycemic:
     gi: 66
@@ -168,13 +159,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.3
+    nrf: 11.4
     nr: 24.6
-    lim: 13.3
+    lim: 13.2
     penalties:
       satFat: 2.9
       freeSugar: 10.1
-      sodium: 0.4
+      sodium: 0.3
     coverage: 0.99
     energySources:
       - name: "whole-wheat flour"
@@ -250,7 +241,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, 100 g of honey and the salt. Crumble the yeast into the lukewarm oat milk and pour it into the flour mixture. Add 5 tbsp of the olive oil, the eggs and the grated lemon zest. Knead into a smooth, elastic dough, then cover and leave to rise in a warm place for about an hour, until doubled in size.
+1. In a large bowl, mix the flour and 100 g of honey. Crumble the yeast into the lukewarm oat milk and pour it into the flour mixture. Add 5 tbsp of the olive oil, the eggs and the grated lemon zest. Knead into a smooth, elastic dough, then cover and leave to rise in a warm place for about an hour, until doubled in size.
 2. For the filling, warm the remaining olive oil with 70 g of honey in a frying pan, then add the finely chopped pistachios and the cinnamon. Cook briefly until the flavours come together, then leave to cool.
 3. Roll out the risen dough on a floured surface into a rectangle. Spread with the pistachio filling, sprinkle with the crushed freeze-dried raspberries, then roll it up like a roulade. Cut it in half lengthways and twist the two strands together. Shape into a wreath and place in a round baking tin lined with baking paper. Leave to rise for another 20 minutes.
 4. Preheat the oven to 180 °C and bake the wreath for 50–60 minutes until golden (check with a skewer). Meanwhile make the glaze: in a small saucepan, simmer 5 tbsp of honey with the vanilla and the lemon juice until slightly thickened. Brush the hot wreath with the glaze as soon as it comes out of the oven.

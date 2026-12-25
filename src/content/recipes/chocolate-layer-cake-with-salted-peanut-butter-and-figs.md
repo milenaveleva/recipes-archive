@@ -157,16 +157,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: ¾ tsp sea salt
-    group: Peanut butter cream
-    quantity: 0.75
-    unit: tsp
-    item: sea salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 45 g fig fruit spread, no added sugar
     group: To assemble
     quantity: 45
@@ -197,16 +187,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     proxyOk: true
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp extra virgin olive oil, for greasing the tin
     quantity: 0.5
     unit: tbsp
@@ -228,7 +208,7 @@ nutrition:
     carbs_g: 40.9
     fiber_g: 5.2
     sugar_g: 26.2
-    sodium_mg: 281
+    sodium_mg: 75
     availableCarb_g: 35.7
   glycemic:
     gi: 57
@@ -240,7 +220,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: D
-    points: 17
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -249,15 +229,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.5
+    nrf: 10.3
     nr: 31.7
-    lim: 23.2
+    lim: 21.4
     penalties:
       satFat: 11.2
       freeSugar: 9.5
-      sodium: 2.5
+      sodium: 0.7
     coverage: 0.97
     energySources:
       - name: "dark chocolate"
@@ -332,11 +312,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Line the base of a 24 cm cake tin with baking paper, grease the sides with olive oil and dust with cocoa. Preheat the oven to 170 °C (fan).
-2. Sift the flour with 40 g cocoa. Separate the eggs (7 eggs go into the sponge). Whisk the 7 whites with a pinch of salt to stiff peaks, adding the 80 g honey a spoonful at a time, then the yolks one by one. Finally fold in the cocoa flour gently.
+2. Sift the flour with 40 g cocoa. Separate the eggs (7 eggs go into the sponge). Whisk the 7 whites to stiff peaks, adding the 80 g honey a spoonful at a time, then the yolks one by one. Finally fold in the cocoa flour gently.
 3. Pour the batter into the tin, smooth it and bake for 25–30 minutes. Leave to cool completely in the tin. It can be made the day before.
-4. Line the base of the 24 cm tin with baking paper again. Whisk the remaining 3 egg whites with a pinch of salt to stiff peaks. Whisking at full speed, add the 100 g honey a spoonful at a time until glossy. Finally mix in the remaining 20 g cocoa, the starch and the lemon juice briefly.
+4. Line the base of the 24 cm tin with baking paper again. Whisk the remaining 3 egg whites to stiff peaks. Whisking at full speed, add the 100 g honey a spoonful at a time until glossy. Finally mix in the remaining 20 g cocoa, the starch and the lemon juice briefly.
 5. Spread the meringue in the tin. Bake at 170 °C (no fan) for 20 minutes, then lower the heat to 100 °C (fan) and dry for another 20 minutes. Leave to cool in the tin.
 6. Chop the chocolate. Heat 100 ml of the cream (do not boil), pour it over the chocolate, wait 30 seconds, then stir until smooth. Chill until set. Once set, beat in 3½ tbsp olive oil, then fold in the remaining 60 ml cream, whipped.
-7. For the peanut layer, beat 3 tbsp olive oil with the 40 g honey and half of the 36 g honey. Add the cinnamon, sea salt and mascarpone and beat briefly until smooth. Mix in the peanut butter.
+7. For the peanut layer, beat 3 tbsp olive oil with the 40 g honey and half of the 36 g honey. Add the cinnamon and mascarpone and beat briefly until smooth. Mix in the peanut butter.
 8. Cut the sponge in half horizontally. Spread the bottom layer with the fig spread, then with the chocolate cream. Put the second sponge layer on top, spread with the peanut cream and finish with the meringue layer. Chill for at least 2 hours. To serve, decorate with fresh fig wedges and sage leaves and drizzle with the remaining honey.
 9. The meringue layer is best when crisp outside and still a little chewy inside.

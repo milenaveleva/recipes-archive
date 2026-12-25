@@ -50,15 +50,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 125
@@ -69,7 +60,7 @@ nutrition:
     carbs_g: 0.8
     fiber_g: 0
     sugar_g: 0.8
-    sodium_mg: 301
+    sodium_mg: 15
     availableCarb_g: 0.8
   glycemic:
     gi: 61
@@ -80,25 +71,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: E
-    points: 30
+    grade: D
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -7.6
-    nr: 11.6
-    lim: 19.2
+    nrf: 2.3
+    nr: 11.5
+    lim: 9.2
     penalties:
       satFat: 7.5
       freeSugar: 1.2
-      sodium: 10.5
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -136,7 +127,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

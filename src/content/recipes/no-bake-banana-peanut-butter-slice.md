@@ -96,16 +96,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 317
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 36.9
     fiber_g: 6.5
     sugar_g: 19.2
-    sodium_mg: 22
+    sodium_mg: 12
     availableCarb_g: 30.4
   glycemic:
     gi: 57
@@ -139,13 +129,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14
+    nrf: 14.1
     nr: 32.3
-    lim: 18.3
+    lim: 18.2
     penalties:
       satFat: 9.9
       freeSugar: 8.1
-      sodium: 0.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -217,6 +207,6 @@ createdAt: "2026-12-22"
 1. Start with the base. In a bowl, mix the buckwheat flakes, desiccated coconut, 160 g of the peanut butter and 100 g of the honey. Add one banana mashed with a fork and work everything into an even mixture.
 2. Press the mixture evenly into a cake tin about 20 cm across. Slice the second banana and lay the slices on top.
 3. For the first layer, blend the remaining banana, 200 g peanut butter, 120 g honey, the coconut flour and the coconut milk. Pour it into the tin over the base.
-4. Finally, make the top cream: blend the avocado with the cocoa, the remaining 15 g honey, the pinch of salt and the vanilla until smooth. Spread it over the previous layer and smooth the top.
+4. Finally, make the top cream: blend the avocado with the cocoa, the remaining 15 g honey and the vanilla until smooth. Spread it over the previous layer and smooth the top.
 5. Chill the slice for at least 2 hours before serving so the flavours meld and the layers set.
 6. Use ripe bananas and a soft avocado for the best texture.

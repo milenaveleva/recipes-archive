@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Spices and pantry
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 39.8
     fiber_g: 4.1
     sugar_g: 7.4
-    sodium_mg: 1701
+    sodium_mg: 1129
     availableCarb_g: 34.2
   glycemic:
     gi: 61
@@ -153,25 +143,25 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 58.4
-    nr: 87.7
-    lim: 29.3
+    nrf: 63.4
+    nr: 87.6
+    lim: 24.2
     penalties:
       satFat: 14.2
       freeSugar: 0
-      sodium: 15.2
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "sheep's curd cheese"
@@ -253,10 +243,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the millet thoroughly in a fine sieve under warm running water. Put it in a pan with three times its volume (about 450 ml) of lightly salted water, bring to the boil, then cover and cook over low heat for about 15 minutes until it has absorbed all the water and is tender. Take it off the heat, leave it covered to steam for 5 more minutes, then fluff it with a fork and let it cool a little.
+1. Rinse the millet thoroughly in a fine sieve under warm running water. Put it in a pan with three times its volume (about 450 ml) of water, bring to the boil, then cover and cook over low heat for about 15 minutes until it has absorbed all the water and is tender. Take it off the heat, leave it covered to steam for 5 more minutes, then fluff it with a fork and let it cool a little.
 2. Heat 1 tablespoon of the sunflower oil in a frying pan and cook the sliced spring onions for 2–3 minutes, then add the crushed garlic and fry for half a minute more. Take off the heat and stir in the sweet paprika.
-3. In a mixing bowl, combine the cooked millet with the onion mixture, the sheep's curd cheese, the sour cream and the finely chopped dill. Season with salt and freshly ground black pepper, bearing in mind that the cheese is already salty. Mix to a creamy filling.
-4. Wash the pointed peppers and halve them lengthways, keeping the stalks on, then carefully remove the seeds and membranes. Brush the insides of the pepper boats thinly with oil and salt them lightly.
+3. In a mixing bowl, combine the cooked millet with the onion mixture, the sheep's curd cheese, the sour cream and the finely chopped dill. Season with freshly ground black pepper. Mix to a creamy filling.
+4. Wash the pointed peppers and halve them lengthways, keeping the stalks on, then carefully remove the seeds and membranes. Brush the insides of the pepper boats thinly with oil.
 5. Lightly oil a baking tin or ovenproof dish. Fill the peppers generously with the millet and cheese filling and arrange them side by side in the dish.
 6. Sprinkle the tops with the grated trappista cheese. Bake in an oven preheated to 190 °C for 25–30 minutes, until the peppers are tender and the cheese is golden brown. Serve warm with fresh dill and extra sour cream if you like.
 7. Rinsing the millet with hot water before cooking makes it neutral and mildly nutty and removes any bitter aftertaste.

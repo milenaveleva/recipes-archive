@@ -74,16 +74,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: pinch of salt
-    group: Ice cream
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 85 g dark chocolate chips
     group: Chocolate coating
     quantity: 85
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 25.4
     fiber_g: 5.8
     sugar_g: 14.6
-    sodium_mg: 45
+    sodium_mg: 7
     availableCarb_g: 19.6
   glycemic:
     gi: 44
@@ -136,13 +126,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.6
+    nrf: 1.2
     nr: 31.7
-    lim: 31.1
+    lim: 30.5
     penalties:
       satFat: 24.6
       freeSugar: 5.8
-      sodium: 0.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "dark chocolate chips"
@@ -201,7 +191,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the banana, raspberries, coconut cream, vanilla, honey, lemon juice and salt in a high-speed blender, starting slowly and building up the speed, using the tamper if needed, until smooth.
+1. Blend the banana, raspberries, coconut cream, vanilla, honey and lemon juice in a high-speed blender, starting slowly and building up the speed, using the tamper if needed, until smooth.
 2. Spoon the mixture into ice-lolly moulds, tap them on the counter to settle it, push in the sticks and freeze for at least 6 hours.
 3. Set a heatproof bowl over a small pan with a few centimetres of barely simmering water. Melt the chocolate with the oil in it, stirring, then take it off the heat and let it cool for 2–3 minutes.
 4. Unmould the bars and spoon, drizzle or dip the chocolate over them.

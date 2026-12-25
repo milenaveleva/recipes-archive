@@ -49,16 +49,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Fish and potatoes
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 800 ml water, for poaching
     group: Fish and potatoes
     quantity: 800
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 45.9
     fiber_g: 7.2
     sugar_g: 5.3
-    sodium_mg: 1284
+    sodium_mg: 139
     availableCarb_g: 38.7
   glycemic:
     gi: 55
@@ -141,26 +131,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.8
+    nrf: 46.1
     nr: 50.6
-    lim: 12.8
+    lim: 4.5
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 9.4
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -177,7 +167,7 @@ nutrition:
     vitB6: 47
     vitE: 41
     potassium: 35
-    copper: 33
+    copper: 32
     magnesium: 26
     manganese: 23
     iron: 21
@@ -240,8 +230,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the potatoes and cut them into slices about half a centimetre thick. Peel the onion and cut it into thick slices.
-2. In a wide, shallow pan, bring to the boil just enough water to cover the vegetables. Add the salt, the bay leaves, the potato slices and the onion. Cook over medium heat for about 10-12 minutes, until the potatoes are half tender.
-3. Cut the cod fillet into 2-4 large portions, pat dry with kitchen paper and salt lightly. Lay the fish carefully on top of the simmering bed of potatoes and onion.
+2. In a wide, shallow pan, bring to the boil just enough water to cover the vegetables. Add the bay leaves, the potato slices and the onion. Cook over medium heat for about 10-12 minutes, until the potatoes are half tender.
+3. Cut the cod fillet into 2-4 large portions, pat dry with kitchen paper. Lay the fish carefully on top of the simmering bed of potatoes and onion.
 4. Cover the pan, turn the heat down low and poach the fish at a gentle simmer for 6-8 minutes, until the flesh is opaque, silky and flakes easily. Then turn off the heat.
 5. In a small frying pan, warm the olive oil. Add the thinly sliced garlic and fry over low to medium heat until golden (take care it does not burn). Take the pan off the heat and let the oil cool for 1 minute.
 6. Stir the smoked paprika into the warm oil, then add the white wine vinegar so the flavours come together.

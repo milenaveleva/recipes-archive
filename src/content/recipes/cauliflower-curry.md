@@ -127,14 +127,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt, to taste
-    group: Ingredients
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 327
@@ -145,7 +137,7 @@ nutrition:
     carbs_g: 23.7
     fiber_g: 6.2
     sugar_g: 12.5
-    sodium_mg: 287
+    sodium_mg: 32
     availableCarb_g: 16.1
   glycemic:
     gi: 30
@@ -156,26 +148,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 24
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
     score: 7
     band: high
-    nrf: 50.9
+    nrf: 54.3
     nr: 60.6
-    lim: 9.8
+    lim: 6.4
     penalties:
       satFat: 3.5
       freeSugar: 2.5
-      sodium: 3.8
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -255,4 +247,4 @@ createdAt: "2026-12-22"
 2. Heat the rapeseed oil in a medium pot over medium heat. Add the chopped onions, lower the heat and cook gently for 4–5 minutes.
 3. Add the garlic, the tomatoes, the curry powder and the grated ginger. Raise the heat to medium, fry for 1–2 minutes, then pour in 200 ml of water. Add the cauliflower, bring to the boil, then cook uncovered over medium heat for 15–20 minutes, until the cauliflower is soft and the sauce has thickened.
 4. When the cauliflower is almost tender, pour in the plant cream, turn the heat to low and cook for another 2–3 minutes.
-5. Season the finished dish with salt, pepper, lemon juice and honey, then serve.
+5. Season the finished dish with pepper, lemon juice and honey, then serve.

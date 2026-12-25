@@ -94,16 +94,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 101
@@ -114,7 +104,7 @@ nutrition:
     carbs_g: 13.3
     fiber_g: 1.3
     sugar_g: 8.8
-    sodium_mg: 187
+    sodium_mg: 35
     availableCarb_g: 11.9
   glycemic:
     gi: 38
@@ -125,26 +115,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 52
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.5
+    nrf: 42.1
     nr: 57.7
-    lim: 22.2
+    lim: 15.6
     penalties:
       satFat: 2.3
       freeSugar: 11.8
-      sodium: 8.1
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "plant-based sour cream"
@@ -204,6 +194,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash and dry the cucumber thoroughly, then cut it into thin rounds or half-moons. You can also slice it on a mandoline.
-2. In a bowl, mix the plant-based sour cream with the plant-based cream, then add the honey, a pinch of salt, freshly ground pepper, the vinegar and the lemon juice. Finally fold in the finely chopped fresh dill.
+2. In a bowl, mix the plant-based sour cream with the plant-based cream, then add the honey, a pinch of freshly ground pepper, the vinegar and the lemon juice. Finally fold in the finely chopped fresh dill.
 3. Add the cucumber to the dressing and toss well. Garnish with a sprig of fresh dill when serving.
 4. You can serve the salad straight away, but it is even better after a short rest in the fridge so the flavours meld. Stir it again before serving.

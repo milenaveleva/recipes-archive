@@ -91,16 +91,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 100 g whole-wheat flour
     group: Homemade csipetke
     quantity: 100
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 60.1
     fiber_g: 10.7
     sugar_g: 9.7
-    sodium_mg: 705
+    sodium_mg: 123
     availableCarb_g: 48.2
   glycemic:
     gi: 56
@@ -150,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 8
     band: high
-    nrf: 69.9
-    nr: 80
-    lim: 10.1
+    nrf: 76.3
+    nr: 79.9
+    lim: 3.6
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 7.8
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -183,7 +173,7 @@ nutrition:
   micronutrients:
     vitA: 75
     vitK: 60
-    manganese: 59
+    manganese: 58
     vitC: 48
     vitE: 47
     vitB6: 41
@@ -254,9 +244,9 @@ createdAt: "2026-11-14"
 1. **Preparation and vegetable base:** Chop the onions and garlic finely. Cut the carrots and parsley root into rounds, and the celery root and peeled potatoes into even cubes.
 2. Heat the sunflower oil in a larger pot, add the onions and sweat over medium heat until translucent. Add the crushed garlic and fry for 1 more minute.
 3. Take the pot off the heat, sprinkle in the sweet paprika, stir quickly, then immediately pour in 1-2 dl of water so the paprika does not burn and turn bitter.
-4. **Cooking:** Return the pot to the heat and add the prepared carrots, parsley root and celery root. Salt to taste, then pour in about 1.2 litres of water or vegetable stock.
+4. **Cooking:** Return the pot to the heat and add the prepared carrots, parsley root and celery root. Pour in about 1.2 litres of water or vegetable stock.
 5. Bring to a boil, then cover and cook over low heat for about 15 minutes. Add the potato cubes and cook for another 10-12 minutes until the vegetables are almost completely soft.
-6. **Csipetke and finishing:** While the goulash cooks, make the csipetke: work the flour together with the egg and a pinch of salt into a firm, elastic dough. With floured hands, pinch off tiny, bean-sized pieces.
+6. **Csipetke and finishing:** While the goulash cooks, make the csipetke: work the flour together with the egg into a firm, elastic dough. With floured hands, pinch off tiny, bean-sized pieces.
 7. Drop the finished csipetke into the simmering vegetable goulash and cook for another 3-4 minutes, until the pieces of dough float to the top and are soft.
 8. Take off the heat, sprinkle with the finely chopped fresh parsley leaves and serve hot with crusty bread and plant-based sour cream, if you like.
 9. The vegetable goulash is even tastier if you use homemade vegetable stock instead of water.

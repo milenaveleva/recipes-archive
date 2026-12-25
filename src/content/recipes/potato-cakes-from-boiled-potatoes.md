@@ -64,15 +64,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: fried
-  - raw: 1/4 tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1/2 tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -92,7 +83,7 @@ nutrition:
     carbs_g: 45.3
     fiber_g: 6.1
     sugar_g: 1.5
-    sodium_mg: 188
+    sodium_mg: 45
     availableCarb_g: 39.2
   glycemic:
     gi: 75
@@ -104,25 +95,25 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.6
-    nr: 49.8
-    lim: 5.1
+    score: 7
+    band: high
+    nrf: 47
+    nr: 49.7
+    lim: 2.7
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 3.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -200,7 +191,7 @@ createdAt: "2026-12-22"
 
 1. Boil the potatoes in their skins until tender, peel them and let them cool.
 2. Finely grate the potatoes into a bowl.
-3. Add the eggs, the crushed garlic, the marjoram, the salt and the pepper.
+3. Add the eggs, the crushed garlic, the marjoram and the pepper.
 4. Gradually work in the flour to make a thick dough.
 5. Heat the oil in a frying pan. Spoon small cakes of the dough into the pan and fry them golden brown on both sides.
 6. Drain the finished cakes on kitchen paper.

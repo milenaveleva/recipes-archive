@@ -69,13 +69,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -93,7 +86,7 @@ nutrition:
     carbs_g: 16.5
     fiber_g: 4.1
     sugar_g: 7.2
-    sodium_mg: 328
+    sodium_mg: 232
     availableCarb_g: 12.4
   glycemic:
     gi: 14
@@ -117,13 +110,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.8
+    nrf: 41.9
     nr: 54
-    lim: 14.2
+    lim: 12.1
     penalties:
       satFat: 7.1
       freeSugar: 0
-      sodium: 7.2
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
@@ -197,5 +190,5 @@ createdAt: "2026-12-22"
 2. Cut the squash in half across its middle, leaving the skin on, and scoop out the seeds and stringy pulp.
 3. Brush the cut surfaces with the garlic-infused oil and place the halves cut side down on a baking sheet.
 4. Roast for about 45 minutes, until a fork slides in easily, then leave until cool enough to handle.
-5. Rake the flesh out into strands with a fork and gently mix in the tomatoes. Season with salt and pepper.
+5. Rake the flesh out into strands with a fork and gently mix in the tomatoes. Season with pepper.
 6. Divide between plates and top with the pumpkin seeds, parmesan and basil.

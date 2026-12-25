@@ -119,16 +119,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve with
     quantity: 320
@@ -170,7 +160,7 @@ nutrition:
     carbs_g: 127.6
     fiber_g: 13.6
     sugar_g: 18.2
-    sodium_mg: 823
+    sodium_mg: 251
     availableCarb_g: 113.9
   glycemic:
     gi: 54
@@ -182,25 +172,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 44.4
-    lim: 11
+    nrf: 36.7
+    nr: 44.3
+    lim: 7.7
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 4.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -286,13 +276,13 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Preheat the oven to 200 °C. Peel the sweet potatoes and cut them into roughly 2 cm cubes. Toss with 1 tbsp olive oil and a pinch of salt and spread them out on a lined baking tray. Roast for 20–25 minutes until lightly browned outside but soft and creamy inside.
+2. Preheat the oven to 200 °C. Peel the sweet potatoes and cut them into roughly 2 cm cubes. Toss with 1 tbsp olive oil and spread them out on a lined baking tray. Roast for 20–25 minutes until lightly browned outside but soft and creamy inside.
 3. Finely dice the onion and finely grate the garlic and fresh ginger. Drain the chickpeas and rinse them well under cold running water.
-4. Bring the basmati rice to the boil in twice its volume of lightly salted water, then cook covered over low heat for 12 minutes. Turn off the heat and leave it covered until serving.
+4. Bring the basmati rice to the boil in twice its volume of water, then cook covered over low heat for 12 minutes. Turn off the heat and leave it covered until serving.
 5. In a deep frying pan or cast-iron pot, heat the remaining 1 tbsp olive oil. Add the chopped onion and cook over medium heat for 4–5 minutes until translucent. Add the grated garlic and ginger and fry for 1 more minute until fragrant.
 6. Add the spices: garam masala, ground cumin and turmeric. Stir over low heat for half a minute to release their aromas, taking care they do not burn.
-7. Pour in the chopped tomatoes and the coconut milk. Add the rinsed chickpeas and 1 tsp salt. Stir well, bring to the boil, then simmer gently for 12–15 minutes until the sauce thickens slightly.
+7. Pour in the chopped tomatoes and the coconut milk. Add the rinsed chickpeas. Stir well, bring to the boil, then simmer gently for 12–15 minutes until the sauce thickens slightly.
 8. In the last few minutes, fold the roasted, caramelised sweet potato cubes into the thick sauce. Stir gently so the cubes stay whole and heat through for 2–3 minutes.
-9. Taste the curry and adjust with salt or freshly squeezed lime juice. Serve in deep plates with the basmati rice, scattered generously with fresh coriander, with extra lime wedges on the side.
+9. Taste the curry and adjust with freshly squeezed lime juice. Serve in deep plates with the basmati rice, scattered generously with fresh coriander, with extra lime wedges on the side.
 10. Roasting the sweet potato first keeps its sweetness and texture, so it does not fall apart in the coconut sauce and gets a lovely caramelised crust.
 11. The curry freezes well and is perfect for meal prep: by the next day the spices have soaked even deeper into the chickpeas and the sauce.

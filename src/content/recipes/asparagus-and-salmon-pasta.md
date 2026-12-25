@@ -69,15 +69,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 772
@@ -88,7 +79,7 @@ nutrition:
     carbs_g: 66.7
     fiber_g: 9.6
     sugar_g: 6.4
-    sodium_mg: 194
+    sodium_mg: 118
     availableCarb_g: 57.1
   glycemic:
     gi: 41
@@ -105,20 +96,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 38.3
+    nrf: 38.7
     nr: 43.9
-    lim: 5.6
+    lim: 5.1
     penalties:
       satFat: 4.3
       freeSugar: 0.2
-      sodium: 1.1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -193,9 +184,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Pat the salmon dry with paper towels and salt it. Grill both sides in a grill pan for a few minutes, so that it is cooked through but stays juicy and does not dry out. When done, flake it into bite-sized pieces.
+1. Pat the salmon dry with paper towels. Grill both sides in a grill pan for a few minutes, so that it is cooked through but stays juicy and does not dry out. When done, flake it into bite-sized pieces.
 2. Wash the asparagus, cut off the tips and slice the stalks lengthwise into thin ribbons with a vegetable peeler. Chop the remaining pieces smaller.
-3. Bring 2 litres of water to the boil in a pot, add salt, then put in the prepared asparagus. Blanch until the asparagus ribbons are pliable, then drain immediately. Stir the plant-based crème fraîche, lemon juice, salt and ground pepper into the asparagus.
+3. Bring 2 litres of water to the boil in a pot, then put in the prepared asparagus. Blanch until the asparagus ribbons are pliable, then drain immediately. Stir the plant-based crème fraîche, lemon juice and ground pepper into the asparagus.
 4. Cook the pasta al dente according to the packet instructions. Drain, setting aside a little of the cooking water. Add the pasta to the sauce, pour in a few spoonfuls of cooking water and toss together.
 5. To serve, sprinkle with grated lemon zest and top with the salmon pieces.
 6. Use an organic lemon, as the zest is used in the recipe.

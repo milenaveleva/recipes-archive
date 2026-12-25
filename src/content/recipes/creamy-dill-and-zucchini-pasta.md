@@ -84,16 +84,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Spices and staples
     quantity: 1
@@ -114,7 +104,7 @@ nutrition:
     carbs_g: 69.5
     fiber_g: 9.8
     sugar_g: 9.4
-    sodium_mg: 1507
+    sodium_mg: 344
     availableCarb_g: 59.8
   glycemic:
     gi: 46
@@ -125,26 +115,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 30.2
-    nr: 45.3
-    lim: 15
+    score: 5
+    band: moderate
+    nrf: 37.5
+    nr: 45.2
+    lim: 7.7
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 9.4
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -226,9 +216,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Bring plenty of salted water to the boil in a pot and cook the penne al dente according to the packet instructions. Set aside half a cup of the pasta cooking water.
+1. Bring water to the boil in a pot and cook the penne al dente according to the packet instructions. Set aside half a cup of the pasta cooking water.
 2. Meanwhile, wash the zucchini and cut it into thin half-moons or strips. Crush the garlic and chop the fresh dill finely.
 3. Heat the olive oil in a large frying pan over medium heat. Add the garlic and zucchini and fry for 4-5 minutes until the zucchini is lightly browned and soft.
-4. Pour the plant-based cooking cream into the pan and season with salt, freshly ground black pepper and the finely chopped dill. Bring to the boil over low heat and simmer for 2 minutes until the cream thickens slightly.
+4. Pour the plant-based cooking cream into the pan and season with freshly ground black pepper and the finely chopped dill. Bring to the boil over low heat and simmer for 2 minutes until the cream thickens slightly.
 5. Stir the pasta into the dill and zucchini cream sauce. If it seems too thick, add 2-3 tablespoons of the reserved pasta water. Sprinkle with grated Parmesan, mix thoroughly and serve immediately, garnished with fresh dill.
 6. When serving, you can drizzle a little fresh lemon juice over the top, which makes the dill and zucchini combination even fresher.

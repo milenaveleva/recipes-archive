@@ -114,15 +114,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¼ tsp cayenne pepper (optional)
     quantity: 0.25
     unit: tsp
@@ -151,7 +142,7 @@ nutrition:
     carbs_g: 64.2
     fiber_g: 13.2
     sugar_g: 6.6
-    sodium_mg: 531
+    sodium_mg: 150
     availableCarb_g: 50.9
   glycemic:
     gi: 31
@@ -163,25 +154,25 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 67
+    nrf: 71.7
     nr: 74.3
-    lim: 7.4
+    lim: 2.6
     penalties:
       satFat: 0.4
       freeSugar: 0.3
-      sodium: 6.6
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -265,6 +256,6 @@ updatedAt: "2026-12-22"
 
 1. Rinse the lentils and simmer them in plenty of water for 20–25 minutes until tender but whole, then drain.
 2. Cook the onion in 2 tbsp of the broth over medium-high heat for about 5 minutes until soft, adding more broth a spoonful at a time when it sticks.
-3. Add the mushrooms, garlic, lentils, herb blend, chili powder, cumin, paprika, chipotle, honey, salt and, for heat, the cayenne.
+3. Add the mushrooms, garlic, lentils, herb blend, chili powder, cumin, paprika, chipotle, honey and, for heat, the cayenne.
 4. Cook for another 5 minutes until the mushrooms are tender.
 5. Separate the lettuce into leaves and spoon the lentil filling into them like taco shells.

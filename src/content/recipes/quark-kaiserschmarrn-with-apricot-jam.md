@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: For the Kaiserschmarrn
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 23 g honey
     group: To serve
     quantity: 23
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 67.5
     fiber_g: 2.9
     sugar_g: 34.6
-    sodium_mg: 174
+    sodium_mg: 136
     availableCarb_g: 64.7
   glycemic:
     gi: 57
@@ -150,13 +140,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.4
+    nrf: 3.7
     nr: 23.4
-    lim: 20
+    lim: 19.8
     penalties:
       satFat: 9.1
       freeSugar: 9.7
-      sodium: 1.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "quark"
@@ -211,7 +201,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -226,7 +215,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Separate the eggs. Beat the yolks with the 45 g honey and the vanilla extract, then add the pressed quark, the finely grated lemon zest and the salt.
+1. Separate the eggs. Beat the yolks with the 45 g honey and the vanilla extract, then add the pressed quark and the finely grated lemon zest.
 2. Sprinkle the semolina and the whole-wheat flour over the quark base, mix thoroughly, then leave to rest for 15–20 minutes so the semolina absorbs some moisture.
 3. Whisk the egg whites to stiff peaks, then fold them gently into the quark and semolina mixture, taking care not to knock out the air.
 4. Heat the olive oil in a large pan over medium heat. Pour in the quark mixture and cook the underside for a few minutes until it forms a golden-brown crust.

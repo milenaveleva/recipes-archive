@@ -65,16 +65,6 @@ ingredients:
     matchConfidence: high
     cooking: baked
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.5
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 120
@@ -85,7 +75,7 @@ nutrition:
     carbs_g: 9.9
     fiber_g: 1.2
     sugar_g: 2.9
-    sodium_mg: 14
+    sodium_mg: 1
     availableCarb_g: 8.7
   glycemic:
     gi: 66
@@ -108,13 +98,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
+    nrf: 10.8
     nr: 19.9
-    lim: 9.7
+    lim: 9.2
     penalties:
       satFat: 4.6
       freeSugar: 4.6
-      sodium: 0.5
+      sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -176,7 +166,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Grind the walnuts finely, then mix them with the flour, the vanilla and the salt.
+1. Grind the walnuts finely, then mix them with the flour and the vanilla.
 2. Add the olive oil, the honey and the egg yolk, and work everything into a smooth, slightly sticky dough.
 3. Wrap the dough in cling film and chill for 2 hours.
 4. Preheat the oven to 180 °C and line a baking tray with baking paper.

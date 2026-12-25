@@ -107,16 +107,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and spices
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing and spices
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 62.9
     fiber_g: 15.6
     sugar_g: 10.4
-    sodium_mg: 176
+    sodium_mg: 100
     availableCarb_g: 47.2
   glycemic:
     gi: 27
@@ -181,13 +171,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.2
+    nrf: 51.8
     nr: 56.9
-    lim: 5.6
+    lim: 5
     penalties:
       satFat: 4.2
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "white beans"
@@ -277,7 +267,7 @@ createdAt: "2026-12-22"
 2. Lower the eggs into boiling water and cook for 7 minutes until jammy. Cool them in cold water, peel and halve.
 3. Rinse the white beans thoroughly in a sieve and drain. Halve the cherry tomatoes, dice the cucumber and slice the red onion thinly.
 4. Finely chop the fresh parsley and mint leaves, and grate or crush the garlic cloves.
-5. In a small bowl, stir the tahini smooth with the olive oil, the fresh lemon juice, the crushed garlic, ground cumin, salt and freshly ground black pepper. If it is too thick, loosen it with a tablespoon of cold water.
+5. In a small bowl, stir the tahini smooth with the olive oil, the fresh lemon juice, the crushed garlic, ground cumin and freshly ground black pepper. If it is too thick, loosen it with a tablespoon of cold water.
 6. In a large mixing bowl, toss the drained white beans, the diced cucumber, the halved cherry tomatoes and the sliced red onion with the tahini dressing.
 7. Pile the salad onto plates, top with the halved boiled eggs and sprinkle generously with the chopped parsley and mint. Serve with warm whole-wheat pita or crusty bread.
 8. Warm the beans briefly in a frying pan with a little olive oil before serving so they soak up even more of the cumin and lemon dressing.

@@ -123,17 +123,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Flatbread
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 120 g canned diced tomatoes
     group: Marinara
     quantity: 120
@@ -163,17 +152,6 @@ ingredients:
     milliliters: 1.23223
     fdcId: 169230
     matchConfidence: high
-    cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    group: Marinara
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: baked
   - raw: ¼ tsp dried oregano
     group: Marinara
@@ -224,17 +202,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt (optional)
-    group: Pesto
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tbsp ice water
     group: Pesto
     quantity: 1
@@ -256,7 +223,7 @@ nutrition:
     carbs_g: 88.9
     fiber_g: 8.3
     sugar_g: 5.1
-    sodium_mg: 1229
+    sodium_mg: 85
     availableCarb_g: 80.4
   glycemic:
     gi: 69
@@ -267,26 +234,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 29
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 5
-    band: moderate
-    nrf: 36.2
-    nr: 50
-    lim: 13.9
+    score: 7
+    band: high
+    nrf: 48.4
+    nr: 49.9
+    lim: 1.5
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 13.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -314,7 +281,6 @@ nutrition:
     phosphorus: 15
     zinc: 12
     vitA: 10
-    calcium: 10
   processing:
     minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
@@ -370,10 +336,10 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the potatoes, covered, for 15–20 minutes until soft. Cool until you can handle them, then mash until smooth.
-2. Add the cassava flour, potato starch, onion powder, garlic powder and salt, if using, and knead to a soft, smooth dough, adding a little more starch if it is sticky.
-3. Mix the tomatoes, torn basil, garlic, salt and oregano for the marinara.
+2. Add the cassava flour, potato starch, onion powder and garlic powder, if using, and knead to a soft, smooth dough, adding a little more starch if it is sticky.
+3. Mix the tomatoes, torn basil, garlic and oregano for the marinara.
 4. Heat the oven to 180°C (350°F) and line a baking sheet. Press the dough out on it to about 5 mm thick.
 5. Spread with the marinara and top with the zucchini, onion, mushrooms, pepper and cherry tomato. Bake for 25–35 minutes until firm and browned at the edges.
-6. Meanwhile, process the basil, walnuts, garlic and salt with half the lemon juice, then adjust the lemon to taste and add ice water until smooth, scraping down the sides.
+6. Meanwhile, process the basil, walnuts and garlic with half the lemon juice, then adjust the lemon to taste and add ice water until smooth, scraping down the sides.
 7. Spoon the pesto over the hot flatbread, add a few basil leaves and serve warm.
 8. Pine nuts (2 tbsp) can replace the walnuts in the pesto.

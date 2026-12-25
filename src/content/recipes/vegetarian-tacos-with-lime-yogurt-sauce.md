@@ -135,17 +135,6 @@ ingredients:
     fdcId: 82011013
     matchConfidence: medium
     cooking: raw
-  - raw: 2 pinches salt, divided
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    note: divided
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 491
@@ -156,7 +145,7 @@ nutrition:
     carbs_g: 42.6
     fiber_g: 8.7
     sugar_g: 9.3
-    sodium_mg: 251
+    sodium_mg: 175
     availableCarb_g: 33.9
   glycemic:
     gi: 44
@@ -180,13 +169,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.1
+    nrf: 38.7
     nr: 45.9
-    lim: 7.8
+    lim: 7.2
     penalties:
       satFat: 5.6
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 1.5
     coverage: 0.74
     energySources:
       - name: "taco shells"
@@ -271,7 +260,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 150 °C (top and bottom heat). Put the taco shells in the oven and bake for about 25 minutes until crisp.
-2. Meanwhile make the sauce: in a bowl, stir the Greek yogurt with the mustard, a pinch of salt and 1 tbsp of the lime juice until smooth. Chill until needed.
-3. Heat 2 tbsp olive oil in a frying pan and fry the sliced chilli and sliced garlic until golden. Add the halved cherry tomatoes and half the coriander. Season with salt and fry briskly for a few minutes until the tomatoes soften.
-4. Shred or thinly slice the red cabbage. Braise it in another pan in 1 tbsp olive oil, season with salt and pepper and add the remaining lime juice. Cook for about 5 minutes, then set aside.
+2. Meanwhile make the sauce: in a bowl, stir the Greek yogurt with the mustard and 1 tbsp of the lime juice until smooth. Chill until needed.
+3. Heat 2 tbsp olive oil in a frying pan and fry the sliced chilli and sliced garlic until golden. Add the halved cherry tomatoes and half the coriander. Fry briskly for a few minutes until the tomatoes soften.
+4. Shred or thinly slice the red cabbage. Braise it in another pan in 1 tbsp olive oil, season with pepper and add the remaining lime juice. Cook for about 5 minutes, then set aside.
 5. Fill the crisp taco shells: first a little rocket, then a layer of cabbage, the fried tomatoes and the sliced avocado. Finish with the rest of the fresh coriander and drizzle with the chilled lime yogurt sauce.

@@ -93,16 +93,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 561
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 95.4
     fiber_g: 17.2
     sugar_g: 14.8
-    sodium_mg: 248
+    sodium_mg: 172
     availableCarb_g: 78.1
   glycemic:
     gi: 49
@@ -137,13 +127,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55
+    nrf: 55.6
     nr: 58.4
-    lim: 3.4
+    lim: 2.8
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 1.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "white quinoa"
@@ -227,4 +217,4 @@ createdAt: "2026-12-22"
 1. Soak the butter beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the quinoa thoroughly with hot water, then put it in a pan with 200 ml water. As soon as it boils, turn the heat down and simmer, covered, for 15 minutes. Take it off the heat and leave it to stand for another 15 minutes so the grains soften fully. Let it cool.
 3. Cook the butter beans from dry, then drain and rinse. Cut the sun-dried tomatoes into smaller pieces and the radishes into thin slices. Wash and drain the rocket. In a large bowl, combine the cooled quinoa, beans, tomatoes, radishes and rocket.
-4. Whisk the mustard with most of the olive oil, pour over the salad, season with salt and freshly ground black pepper and toss gently. Drizzle with the rest of the olive oil to serve.
+4. Whisk the mustard with most of the olive oil, pour over the salad, season with freshly ground black pepper and toss gently. Drizzle with the rest of the olive oil to serve.

@@ -105,17 +105,6 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp sea salt (optional)
-    group: Rolls
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 240 ml water
     group: Rolls
     quantity: 240
@@ -207,7 +196,7 @@ nutrition:
     carbs_g: 85.9
     fiber_g: 19.8
     sugar_g: 46.7
-    sodium_mg: 713
+    sodium_mg: 141
     availableCarb_g: 64.7
   glycemic:
     gi: 50
@@ -219,25 +208,25 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 9
     band: excellent
-    nrf: 118.2
-    nr: 144.4
-    lim: 26.1
+    nrf: 125.1
+    nr: 144.3
+    lim: 19.2
     penalties:
       satFat: 0.3
       freeSugar: 17.2
-      sodium: 8.7
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "savoy cabbage"
@@ -323,7 +312,7 @@ updatedAt: "2026-12-22"
 
 1. Steam the cabbage leaves in a covered basket over about 8 cm of water for 2–3 minutes, just until they bend without cracking. Cool them under cold running water and set aside.
 2. Heat a nonstick skillet over medium-high heat and cook the mushrooms, spring onions, garlic, ginger and chili flakes for 3–5 minutes until the mushrooms soften.
-3. Add the potato, cauliflower, bell pepper and salt and stir for 1–2 minutes, then pour in the water, cover and simmer for 10–12 minutes until the potato is tender. Stir in the snap peas and take the pan off the heat.
+3. Add the potato, cauliflower and bell pepper and stir for 1–2 minutes, then pour in the water, cover and simmer for 10–12 minutes until the potato is tender. Stir in the snap peas and take the pan off the heat.
 4. Tip the filling into a bowl and mash it lightly so it clumps together.
 5. Put about ¼ cup of filling near the stem end of a leaf, fold in the sides and roll it up snugly. Set it seam side down in the steamer and repeat until everything is used.
 6. Steam the rolls for 10–12 minutes until the leaves are completely soft.

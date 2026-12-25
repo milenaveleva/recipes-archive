@@ -59,15 +59,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tbsp water
     quantity: 1
     unit: tbsp
@@ -88,7 +79,7 @@ nutrition:
     carbs_g: 3.7
     fiber_g: 2.3
     sugar_g: 1.4
-    sodium_mg: 443
+    sodium_mg: 14
     availableCarb_g: 1.5
   glycemic:
     gi: 14
@@ -100,24 +91,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 60.1
-    nr: 77.5
-    lim: 17.4
+    nrf: 71.8
+    nr: 77.4
+    lim: 5.6
     penalties:
       satFat: 4.9
       freeSugar: 0.4
-      sodium: 12.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -176,6 +167,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the tofu dry and put it in a food processor with the lemon juice and zest, olive oil, nutritional yeast and salt.
+1. Pat the tofu dry and put it in a food processor with the lemon juice and zest, olive oil and nutritional yeast.
 2. Process for 1–2 minutes until smooth, scraping down the bowl once or twice and adding a splash of water if it is too stiff.
-3. Taste and adjust with more salt, lemon or nutritional yeast.
+3. Taste and adjust with lemon or nutritional yeast.

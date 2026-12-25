@@ -138,16 +138,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 43.6
     fiber_g: 9.7
     sugar_g: 7.4
-    sodium_mg: 770
+    sodium_mg: 694
     availableCarb_g: 33.5
   glycemic:
     gi: 50
@@ -192,13 +182,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.7
+    nrf: 45.4
     nr: 65.6
-    lim: 20.9
+    lim: 20.2
     penalties:
       satFat: 13.2
       freeSugar: 0.7
-      sodium: 7
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -281,5 +271,5 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180–185 °C and line a large baking tray with baking parchment.
 2. Peel the onion and slice it thinly. Wash and dice the pepper and slice the mozzarella thinly. Lay one tortilla on the tray and spread the pepper, onion, baby spinach and mozzarella evenly over it. Cover with the second tortilla and bake for 5–6 minutes until the cheese has melted and the tortilla is crisp.
-3. Meanwhile make the tomato salsa: dice the tomatoes finely, chop the parsley and mint finely and crush the garlic. Put them in a bowl, add the lemon zest and juice, the chili, the olive oil, salt and pepper, and mix well.
+3. Meanwhile make the tomato salsa: dice the tomatoes finely, chop the parsley and mint finely and crush the garlic. Put them in a bowl, add the lemon zest and juice, the chili, the olive oil and pepper, and mix well.
 4. Cut the baked quesadilla into 4 triangles and serve with the fresh tomato salsa.

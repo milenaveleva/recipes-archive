@@ -393,7 +393,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. If you have a food intolerance or follow a special diet, check the ingredients of each product before you start.
-2. For the plain sponge, separate the eggs. Beat the yolks with the honey until fluffy, add the flour mixed with the baking powder, and finally 2 tbsp water. Whisk the whites with a pinch of salt to stiff peaks, then gently fold them into the batter with a wooden spoon.
+2. For the plain sponge, separate the eggs. Beat the yolks with the honey until fluffy, add the flour mixed with the baking powder, and finally 2 tbsp water. Whisk the whites to stiff peaks, then gently fold them into the batter with a wooden spoon.
 3. Pour the batter into a baking tin lined with baking paper and bake in an oven preheated to 180°C for 15 minutes.
 4. Make the other two sponges the same way, mixing the walnuts into the flour for one and the cocoa for the other.
 5. Bring the syrup ingredients to the boil with 200 ml water, then set aside.

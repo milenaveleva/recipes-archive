@@ -88,15 +88,6 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 251
@@ -107,7 +98,7 @@ nutrition:
     carbs_g: 36
     fiber_g: 4.4
     sugar_g: 14.2
-    sodium_mg: 284
+    sodium_mg: 269
     availableCarb_g: 31.6
   glycemic:
     gi: 55
@@ -130,13 +121,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.2
+    nrf: 11.5
     nr: 29.7
-    lim: 18.5
+    lim: 18.3
     penalties:
       satFat: 7.1
       freeSugar: 6.5
-      sodium: 4.9
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -203,7 +194,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 185 °C. Line a small loaf tin (about 18 cm × 7 cm) with baking paper and get ready a large bowl.
 2. Peel the bananas, put them in the bowl and mash them with a fork. Add the eggs, olive oil and honey and mix well.
-3. Add the spelt flour, oats, baking soda, cinnamon and a pinch of salt and mix to a smooth batter. Chop the dark chocolate into small pieces and fold it in.
+3. Add the spelt flour, oats, baking soda and cinnamon and mix to a smooth batter. Chop the dark chocolate into small pieces and fold it in.
 4. Pour the batter into the prepared tin and bake at 180–185 °C for 45–50 minutes, until a skewer comes out clean.
 5. Leave the loaf to cool in the tin for 10 minutes, then lift it out and let it cool completely on a rack (about 30–60 minutes). Serve sliced.
 6. The riper (browner) the bananas, the sweeter and moister the bread.

@@ -92,16 +92,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch fine sea salt
-    group: Flan
-    quantity: 1
-    unit: pinch
-    item: fine sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 192
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 29
     fiber_g: 0.2
     sugar_g: 28.4
-    sodium_mg: 99
+    sodium_mg: 73
     availableCarb_g: 28.9
   glycemic:
     gi: 59
@@ -129,19 +119,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -22
+    nrf: -21.4
     nr: 18.3
-    lim: 40.3
+    lim: 39.7
     penalties:
       satFat: 9.5
       freeSugar: 28.5
-      sodium: 2.2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "honey"
@@ -186,7 +176,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -203,7 +192,7 @@ createdAt: "2026-12-22"
 1. Heat the oven to 163 °C. Stand a flan mould or round baking dish inside a larger rimmed roasting tin.
 2. Caramel: warm the honey with the water in a saucepan over a medium heat, then let it bubble gently without stirring until it darkens to a deep amber, about 5–7 minutes. Watch it closely, as honey burns quickly.
 3. Pour the hot caramel into the mould and, wearing oven gloves, tilt it to coat the base and a little way up the sides. Leave to cool for 10 minutes.
-4. Flan: blend the eggs, yolks, almond milk, coconut milk, honey, vanilla and salt for 2 minutes, then strain through a fine sieve onto the caramel.
+4. Flan: blend the eggs, yolks, almond milk, coconut milk, honey and vanilla for 2 minutes, then strain through a fine sieve onto the caramel.
 5. Put the tin in the oven and pour hot water into it to come about 1.25 cm up the side of the mould.
 6. Bake for about 25 minutes, then test with a knife in the custard (not down to the caramel): it is ready when the knife comes out clean and the centre barely wobbles. Give it another 10 minutes or more if it is still liquid.
 7. Lift the mould out of the water and cool for 20 minutes, then cover and chill for at least 8 hours.

@@ -112,15 +112,6 @@ ingredients:
     fdcId: 83140870
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 268
@@ -131,7 +122,7 @@ nutrition:
     carbs_g: 30.8
     fiber_g: 2.3
     sugar_g: 16.3
-    sodium_mg: 107
+    sodium_mg: 92
     availableCarb_g: 28.4
   glycemic:
     gi: 57
@@ -154,13 +145,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.8
+    nrf: 16.1
     nr: 32.5
-    lim: 16.7
+    lim: 16.4
     penalties:
       satFat: 3.8
       freeSugar: 11.1
-      sodium: 1.7
+      sodium: 1.5
     coverage: 0.89
     energySources:
       - name: "whole-grain spelt flour"
@@ -226,6 +217,6 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C and line a loaf tin of about 15 cm × 10 cm with baking paper.
 2. In a large bowl, beat the 80 g honey with the olive oil using an electric mixer for 1–2 minutes. Turn the speed down and add the eggs one at a time, then mix in the yogurt.
-3. Add the spelt flour, ground almonds, baking powder and a pinch of salt and work everything into a smooth batter.
+3. Add the spelt flour, ground almonds and baking powder and work everything into a smooth batter.
 4. Pour half of the batter into the prepared tin and scatter over most of the raspberries. Cover with the rest of the batter and bake at 175–180 °C for about 55–60 minutes. Let the cake cool in the tin for at least 30 minutes.
 5. Make the glaze: gradually stir the lemon juice into the 100 g honey until thick but still runny. Drizzle it over the cooled cake and scatter with the flaked almonds and the remaining raspberries. Let the glaze set (about 30 minutes), then slice and serve.

@@ -122,16 +122,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Ingredients
     quantity: 1
@@ -152,7 +142,7 @@ nutrition:
     carbs_g: 74.7
     fiber_g: 4.5
     sugar_g: 6.2
-    sodium_mg: 1038
+    sodium_mg: 987
     availableCarb_g: 70.2
   glycemic:
     gi: 61
@@ -164,7 +154,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -176,13 +166,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.4
+    nrf: 19.8
     nr: 32.4
-    lim: 13
+    lim: 12.6
     penalties:
       satFat: 5.1
       freeSugar: 0.3
-      sodium: 7.7
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -270,6 +260,6 @@ createdAt: "2026-12-22"
 4. Add the mushrooms and fry until they collapse and turn a lovely golden brown, then stir in the thinly sliced garlic and fry for another 1-2 minutes.
 5. Add the rice to the mushroom base and toast for 1 minute, stirring constantly, so the grains take on the oil and flavours.
 6. Pour in 200 ml of the broth with the lemon juice all at once and let it bubble briskly for a couple of minutes.
-7. Then add the remaining broth, season with salt and pepper, and cook over low heat, stirring now and then, for about 30 minutes until the rice is al dente (soft outside with a slight bite in the centre). Check from time to time and add a little more hot broth or water if needed.
+7. Then add the remaining broth, season with pepper, and cook over low heat, stirring now and then, for about 30 minutes until the rice is al dente (soft outside with a slight bite in the centre). Check from time to time and add a little more hot broth or water if needed.
 8. When the rice is ready, take it off the heat and stir in the remaining 1½ tbsp olive oil, the finely chopped fresh parsley and the grated parmesan. The finished risotto should be soft, velvety and creamy, spreading gently on the plate when served.
 9. The secret of a perfect Italian risotto is the mantecatura: beating in the oil and finely grated parmesan off the heat gives it its irresistibly silky, creamy texture.

@@ -160,7 +160,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and cooking:** Beat the eggs with a pinch of salt, fry them in a pan as a thin omelette, leave to cool, then cut into thin strips.
+1. **Preparation and cooking:** Beat the eggs, fry them in a pan as a thin omelette, leave to cool, then cut into thin strips.
 2. Peel the cucumber and carrot and cut them into thin matchsticks, and slice the avocado.
 3. **Assembly and wrapping:** Dip each rice paper briefly into lukewarm water (about 5 seconds) to soften it, then lay it on a flat cutting board.
 4. On the lower third of the sheet layer a lettuce leaf, omelette strips, cucumber, carrot and avocado slices.

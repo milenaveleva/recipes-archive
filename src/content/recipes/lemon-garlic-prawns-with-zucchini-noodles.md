@@ -69,16 +69,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Spices and basics
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Spices and basics
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 19.1
     fiber_g: 3.8
     sugar_g: 14.1
-    sodium_mg: 394
+    sodium_mg: 318
     availableCarb_g: 15.3
   glycemic:
     gi: 13
@@ -131,25 +121,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 64.5
+    nrf: 65.3
     nr: 76.6
-    lim: 12.1
+    lim: 11.3
     penalties:
       satFat: 4.9
       freeSugar: 3
-      sodium: 4.1
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -229,7 +219,7 @@ createdAt: "2026-12-22"
 1. Wash the zucchini and cut them into thin, noodle-like strips with a spiraliser or mandoline (zoodles). Gently pat off the excess moisture with a clean kitchen towel.
 2. Finely chop the garlic, halve the cherry tomatoes, finely chop the parsley and wash the lemon.
 3. In a large pan, heat most of the olive oil. Add the garlic and the pinch of chilli flakes and fry over low heat for about 1 minute until fragrant.
-4. Turn up the heat and add the cleaned prawns and the halved cherry tomatoes. Season with salt and pepper and cook for 2 minutes on each side until the prawns are pink and juicy.
+4. Turn up the heat and add the cleaned prawns and the halved cherry tomatoes. Season with pepper and cook for 2 minutes on each side until the prawns are pink and juicy.
 5. Add the zucchini noodles, the remaining olive oil, the grated lemon zest and the freshly squeezed lemon juice. Toss over high heat for 1–2 minutes so the zucchini stays pleasantly crisp (al dente).
 6. Take off the heat, scatter generously with chopped parsley and serve hot straight away with a little extra lemon juice.
 7. Do not overcook the zucchini noodles: toss them in the hot pan for just 1–2 minutes so they stay crisp and do not release extra water.

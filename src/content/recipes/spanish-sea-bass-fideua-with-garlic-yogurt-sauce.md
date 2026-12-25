@@ -91,15 +91,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¼ tsp ground black pepper
     quantity: 0.25
     unit: tsp
@@ -146,7 +137,7 @@ nutrition:
     carbs_g: 71.8
     fiber_g: 9.7
     sugar_g: 9.2
-    sodium_mg: 1294
+    sodium_mg: 712
     availableCarb_g: 61.8
   glycemic:
     gi: 43
@@ -157,8 +148,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -168,15 +159,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
+    nrf: 43.5
     nr: 51.9
-    lim: 12.7
+    lim: 8.4
     penalties:
       satFat: 2.8
       freeSugar: 0.2
-      sodium: 9.7
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -259,12 +250,12 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and toasting:** Break the dry spaghetti by hand into pieces about 2-3 cm long (this gives fideuà its characteristic short noodles). Rinse the sea bass fillet, pat it completely dry with paper towels, then cut into 3-4 cm bite-sized pieces. Season lightly with salt and pepper.
+1. **Preparation and toasting:** Break the dry spaghetti by hand into pieces about 2-3 cm long (this gives fideuà its characteristic short noodles). Rinse the sea bass fillet, pat it completely dry with paper towels, then cut into 3-4 cm bite-sized pieces. Season lightly with pepper.
 2. Finely dice the onion and the kápia pepper. Crush the garlic cloves and chop finely (set a little aside for the garlic yogurt sauce). Heat the vegetable broth in a small pot.
 3. In a large, wide paella or cast-iron pan, heat 2 tablespoons of olive oil. Add the sea bass pieces and sear quickly for 1.5-2 minutes until they form a nice golden crust but the flesh stays tender inside. Remove to a clean plate and keep warm.
 4. **The sofrito and cooking the fideuà:** Add another 1 tablespoon of olive oil to the fat remaining in the pan, add the broken dry spaghetti, and toast over medium heat, stirring constantly, for 3-4 minutes until golden brown and nutty-smelling, then transfer to a bowl.
 5. Pour the remaining olive oil into the pan and sweat the chopped onion and kápia pepper for 5-6 minutes until soft. Stir in most of the chopped garlic and the smoked paprika, fry for 30 seconds, then stir in the diced tomatoes. Cook for 4-5 minutes until you have a thick sofrito base.
-6. Return the toasted pasta to the sofrito so every piece is coated in the flavourful sauce. Pour in the hot vegetable broth, season to taste with salt and pepper, and shake the pan to distribute evenly. Cook over moderate heat for 10-12 minutes until the pasta has absorbed most of the liquid and stands upright in the pan.
+6. Return the toasted pasta to the sofrito so every piece is coated in the flavourful sauce. Pour in the hot vegetable broth, season to taste with pepper, and shake the pan to distribute evenly. Cook over moderate heat for 10-12 minutes until the pasta has absorbed most of the liquid and stands upright in the pan.
 7. **Finishing and serving:** In the last 3 minutes of cooking, place the pre-seared sea bass pieces on top of the pan, gently pressing them into the pasta so they warm through and steam until tender. Leave the pan for another minute without moving so the bottom crisps and forms the famous crunchy 'socarrat' pasta crust.
 8. For the quick garlic yogurt sauce, mix the Greek yogurt with the reserved crushed garlic and a few drops of fresh lemon juice. Sprinkle the fideuà with freshly chopped parsley and serve straight from the hot pan with lemon wedges and the creamy garlic yogurt sauce.
 9. The essence of fideuà is thoroughly toasting the dry pasta in olive oil: this gives it a nutty, full aroma and keeps it springy and firm instead of getting soggy while cooking.

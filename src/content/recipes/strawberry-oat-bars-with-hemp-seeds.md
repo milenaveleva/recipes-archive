@@ -52,16 +52,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Base and crumble
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 8 tbsp extra virgin olive oil
     group: Base and crumble
     quantity: 8
@@ -129,16 +119,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Strawberry filling
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 345
@@ -149,7 +129,7 @@ nutrition:
     carbs_g: 41.7
     fiber_g: 5.3
     sugar_g: 15.9
-    sodium_mg: 104
+    sodium_mg: 23
     availableCarb_g: 36.4
   glycemic:
     gi: 59
@@ -172,13 +152,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
+    nrf: 29.1
     nr: 39.7
-    lim: 11.7
+    lim: 10.6
     penalties:
       satFat: 3.4
       freeSugar: 6.9
-      sodium: 1.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -244,9 +224,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and line a 20 cm square baking tin with baking paper.
-2. In a large bowl, stir the oats, flour, hemp seeds, baking powder, salt, olive oil, honey and vanilla together until evenly moistened. Set aside about 250 ml of this mixture for the topping.
+2. In a large bowl, stir the oats, flour, hemp seeds, baking powder, olive oil, honey and vanilla together until evenly moistened. Set aside about 250 ml of this mixture for the topping.
 3. With damp hands, press the rest firmly and evenly into the tin so it holds together as a base.
-4. In the same bowl, mix the strawberries with the honey, lemon juice, arrowroot and salt, crushing some of the berries as you go so they release their juice.
+4. In the same bowl, mix the strawberries with the honey, lemon juice and arrowroot, crushing some of the berries as you go so they release their juice.
 5. Spread the strawberry mixture over the base and scatter the reserved oat mixture over the top.
 6. Bake for 38–45 minutes, until the fruit is bubbling and jammy and the topping is golden.
 7. Leave to cool completely in the tin on a rack, then lift out and cut into 9 squares.

@@ -122,16 +122,6 @@ ingredients:
     fdcId: 9000119
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -152,7 +142,7 @@ nutrition:
     carbs_g: 23.1
     fiber_g: 5.2
     sugar_g: 13.9
-    sodium_mg: 127
+    sodium_mg: 51
     availableCarb_g: 17.8
   glycemic:
     gi: 28
@@ -176,13 +166,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.3
+    nrf: 58.4
     nr: 65.9
-    lim: 8.6
+    lim: 7.5
     penalties:
       satFat: 4.7
       freeSugar: 2.2
-      sodium: 1.7
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -206,8 +196,8 @@ nutrition:
     vitB6: 19
     phosphorus: 18
     pantothenicAcid: 16
-    calcium: 16
     potassium: 16
+    calcium: 15
     folate: 13
     thiamin: 12
     magnesium: 12
@@ -263,6 +253,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 195–200 °C and get an ovenproof dish of at least 20 cm × 25 cm ready.
-2. Put the cherry tomatoes and the unpeeled garlic cloves in the dish. In a small bowl, mix the olive oil, oregano, thyme, honey, lemon zest and juice, salt and pepper. Pour the mixture over the tomatoes and garlic, toss, then roast for 20–22 minutes in the preheated oven.
+2. Put the cherry tomatoes and the unpeeled garlic cloves in the dish. In a small bowl, mix the olive oil, oregano, thyme, honey, lemon zest and juice and pepper. Pour the mixture over the tomatoes and garlic, toss, then roast for 20–22 minutes in the preheated oven.
 3. Divide the Greek yogurt between two bowls and pile the roasted tomatoes on top. Squeeze the roasted garlic cloves out of their skins (3 cloves per bowl), then drizzle the bowls with the spiced juices left in the dish. Garnish with fresh basil and oregano and serve.
 4. The creamy texture and sweetish flavour of roasted garlic go wonderfully with the yogurt, so do not leave it out!

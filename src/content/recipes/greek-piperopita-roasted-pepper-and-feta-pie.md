@@ -79,16 +79,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 39.5
     fiber_g: 3
     sugar_g: 7.4
-    sodium_mg: 1300
+    sodium_mg: 1262
     availableCarb_g: 35.2
   glycemic:
     gi: 44
@@ -143,13 +133,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
+    nrf: 41
     nr: 62.4
-    lim: 21.7
+    lim: 21.3
     penalties:
       satFat: 10.8
       freeSugar: 0.1
-      sodium: 10.7
+      sodium: 10.4
     coverage: 1
     energySources:
       - name: "whole-wheat filo pastry"
@@ -225,7 +215,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Wash the peppers, place them on a baking tray and roast for about 25–30 minutes until the skins blacken and blister. Take them out, cover with foil for 10 minutes, then peel off the skins, remove the seeds and stems and cut the flesh into small dice or strips.
-2. In a bowl, crumble the feta. Add the Greek yogurt, the beaten eggs, the dried oregano, a pinch of salt and freshly ground black pepper. Finally fold in the roasted peppers.
+2. In a bowl, crumble the feta. Add the Greek yogurt, the beaten eggs, the dried oregano and a pinch of freshly ground black pepper. Finally fold in the roasted peppers.
 3. Lightly oil a medium pie dish or baking tin with olive oil. Lay in a sheet of filo with its edges slightly overhanging and brush it thinly with olive oil. Repeat with 4–5 more sheets, brushing each lightly with olive oil.
 4. Pour the pepper and feta filling onto the filo base and spread it evenly. Fold the overhanging edges over the filling, then cover with the remaining filo sheets, brushing each layer with olive oil.
 5. Brush the top generously with the remaining olive oil, score the portions with a sharp knife (without cutting all the way through) and sprinkle evenly with sesame seeds. Bake at 180 °C for 35–40 minutes until the pastry is golden and crisp. Let it cool for 10–15 minutes before serving so it slices neatly.

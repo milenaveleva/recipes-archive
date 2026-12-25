@@ -83,15 +83,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 64.8
     fiber_g: 8.4
     sugar_g: 3.8
-    sodium_mg: 280
+    sodium_mg: 184
     availableCarb_g: 56.4
   glycemic:
     gi: 48
@@ -122,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -135,13 +126,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.2
+    nrf: 27.1
     nr: 33.5
-    lim: 7.2
+    lim: 6.4
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
@@ -222,10 +213,10 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation and cooking:** Bring a large pot of generously salted water to the boil, then cook the rigatoni in it until al dente according to the packet instructions. Set aside 1 ladleful (about 100 ml) of the pasta cooking water before draining.
+1. **Preparation and cooking:** Bring a large pot of water to the boil, then cook the rigatoni in it until al dente according to the packet instructions. Set aside 1 ladleful (about 100 ml) of the pasta cooking water before draining.
 2. Clean and slice the brown mushrooms. Chop the garlic cloves finely, grate the zest of the organic lemon and squeeze out its juice, and pick the leaves of the fresh thyme from the stalks.
 3. In a frying pan, heat the olive oil over medium heat. Add the sliced mushrooms and fry for 5-6 minutes, until nicely golden brown.
-4. Stir in the finely chopped garlic and the fresh thyme, then fry for another minute. Season with salt and freshly ground black pepper.
+4. Stir in the finely chopped garlic and the fresh thyme, then fry for another minute. Season with freshly ground black pepper.
 5. Pour the lemon juice, the grated lemon zest and half of the reserved pasta water over the mushrooms. Add the drained rigatoni and half of the grated Parmesan.
 6. Toss gently for 1-2 minutes, until the creamy sauce coats the pasta nicely. Serve immediately, garnished with the remaining grated Parmesan and fresh thyme.
 7. Before grating the zest of the organic lemon, wash the fruit thoroughly with warm water and make sure to grate only the yellow part of the peel.

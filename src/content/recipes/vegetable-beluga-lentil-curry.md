@@ -136,16 +136,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -187,7 +177,7 @@ nutrition:
     carbs_g: 119.6
     fiber_g: 14.8
     sugar_g: 11.8
-    sodium_mg: 811
+    sodium_mg: 239
     availableCarb_g: 104.4
   glycemic:
     gi: 51
@@ -198,8 +188,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -211,13 +201,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43
+    nrf: 46.4
     nr: 54.3
-    lim: 11.3
+    lim: 7.8
     penalties:
       satFat: 6.4
       freeSugar: 0
-      sodium: 4.8
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -302,10 +292,10 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a deep frying pan or pot over medium heat. Add the chopped onion and soften for 3–4 minutes until translucent.
 3. Stir in the grated garlic and ginger, the curry powder and the turmeric. Fry over low heat for 1 minute, stirring constantly, until the spices smell wonderful.
 4. Add the sliced carrots and diced pepper, toss them well in the spice base and fry for another 2 minutes.
-5. Add the rinsed beluga lentils, the chopped tomatoes and the coconut milk. Pour in 200 ml water, season with salt and bring to the boil.
+5. Add the rinsed beluga lentils, the chopped tomatoes and the coconut milk. Pour in 200 ml water and bring to the boil.
 6. As soon as it boils, turn the heat down, cover and simmer gently for 25–30 minutes until the lentils are completely tender but still hold their pleasantly firm texture.
 7. Stir the washed baby spinach into the curry for the last 2 minutes. Once the leaves have wilted in the steam, turn off the heat.
-8. While the curry cooks, rinse the brown basmati rice under cold running water, then put it on to cook in twice its volume of lightly salted cold water. Once boiling, cover and simmer over low heat for about 25 minutes, then turn off the heat and leave it to steam for another 5 minutes.
+8. While the curry cooks, rinse the brown basmati rice under cold running water, then put it on to cook in twice its volume of cold water. Once boiling, cover and simmer over low heat for about 25 minutes, then turn off the heat and leave it to steam for another 5 minutes.
 9. Ladle the hot beluga lentil curry into deep plates beside the rice. Scatter generously with fresh coriander leaves and serve with lime wedges for squeezing.
 10. Unlike red lentils, black beluga lentils do not collapse into a purée as they cook: they keep their shape and a mildly nutty, full flavour.
 11. If you like it hot, add half a teaspoon of chilli flakes or a finely chopped fresh chilli when you fry the onion base.

@@ -80,16 +80,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: For the battered pears
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 300 ml sunflower oil, for frying
     group: For frying
     quantity: 300
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 77.1
     fiber_g: 11.6
     sugar_g: 28.8
-    sodium_mg: 190
+    sodium_mg: 152
     availableCarb_g: 61.9
   glycemic:
     gi: 59
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.7
+    nrf: 28.1
     nr: 35.7
-    lim: 8
+    lim: 7.7
     penalties:
       satFat: 2.3
       freeSugar: 4
-      sodium: 1.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash and peel the pears, then cut them into rings about 1 cm thick. Remove the core from the middle of each ring with a small cutter or a small knife.
-2. In a deep mixing bowl, whisk the eggs with the honey, the vanilla and a pinch of salt until smooth.
+2. In a deep mixing bowl, whisk the eggs with the honey and the vanilla until smooth.
 3. Add the milk, then gradually fold in the flour mixed with the baking powder. Whisk until lump-free: you want a creamy batter thicker than pancake batter, so it clings well to the fruit.
 4. Heat the sunflower oil in a deep frying pan over medium heat (to about 170 °C). Make sure the oil is hot but not smoking.
 5. Spear the pear rings on a fork, dip them thoroughly in the thick batter so they are evenly coated, then lower them carefully into the hot oil.

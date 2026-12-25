@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1½ tbsp extra virgin olive oil
     group: Dough
     quantity: 1.5
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 112.5
     fiber_g: 17.2
     sugar_g: 3.6
-    sodium_mg: 2298
+    sodium_mg: 1154
     availableCarb_g: 95.3
   glycemic:
     gi: 66
@@ -152,26 +142,26 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 18
+    points: 14
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 37.2
-    lim: 21
+    nrf: 20.2
+    nr: 37.1
+    lim: 16.9
     penalties:
       satFat: 12.4
       freeSugar: 0.5
-      sodium: 8.2
-    coverage: 0.89
+      sodium: 4.1
+    coverage: 0.88
     energySources:
       - name: "whole-wheat flour"
         pct: 45
@@ -195,7 +185,7 @@ nutrition:
     vitB12: 55
     folate: 54
     vitA: 50
-    iron: 40
+    iron: 39
     vitB6: 32
     pantothenicAcid: 29
     vitK: 26
@@ -246,7 +236,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, mix the lukewarm water, the honey and the dry yeast, then leave for 5 minutes until it starts to foam.
-2. Add the flour, salt and olive oil and knead into a smooth, elastic dough in about 8-10 minutes. Shape it into a ball, cover with a tea towel and leave to rise in a warm place for 45-60 minutes, until doubled in size.
+2. Add the flour and olive oil and knead into a smooth, elastic dough in about 8-10 minutes. Shape it into a ball, cover with a tea towel and leave to rise in a warm place for 45-60 minutes, until doubled in size.
 3. Preheat the oven to its highest setting (230-250 °C) and heat a pizza tray or pizza stone with it.
 4. Grate the gouda and the parmesan, tear or cut the mozzarella into smaller pieces and crumble the gorgonzola.
 5. Divide the risen dough in two and roll or stretch each half by hand on a floured surface into a thin, round base.

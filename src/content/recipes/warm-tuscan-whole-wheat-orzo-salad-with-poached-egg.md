@@ -90,15 +90,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: juiced
-  - raw: 1 pinch fine salt
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -118,7 +109,7 @@ nutrition:
     carbs_g: 85.7
     fiber_g: 14.1
     sugar_g: 17.8
-    sodium_mg: 566
+    sodium_mg: 489
     availableCarb_g: 71.7
   glycemic:
     gi: 50
@@ -142,13 +133,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.5
+    nrf: 48
     nr: 56.2
-    lim: 8.7
+    lim: 8.2
     penalties:
       satFat: 5.3
       freeSugar: 0.1
-      sodium: 3.2
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
@@ -226,10 +217,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Bring plenty of lightly salted water to the boil in a pot. Cook the orzo in it according to the package instructions (whole-wheat orzo usually takes 10-11 minutes) until al dente, then drain and drizzle with a little extra virgin olive oil so it doesn't stick together.
+1. Bring plenty of water to the boil in a pot. Cook the orzo in it according to the package instructions (whole-wheat orzo usually takes 10-11 minutes) until al dente, then drain and drizzle with a little extra virgin olive oil so it doesn't stick together.
 2. In a dry frying pan, toast the pine nuts to golden yellow over low heat in 1-2 minutes, taking care they don't burn, then set aside in a small bowl.
 3. In the same pan, heat a tablespoon of olive oil. Add the halved cherry tomatoes and the strips of sun-dried tomato and fry for 2-3 minutes until the fresh tomatoes soften slightly and caramelise.
-4. Take the pan off the heat and toss in the still-warm cooked orzo, the fresh baby spinach, the toasted pine nuts and half of the grated Parmesan. The warmth of the pasta wilts the spinach pleasantly. Season with freshly squeezed organic lemon juice, salt, pepper and the remaining extra virgin olive oil.
+4. Take the pan off the heat and toss in the still-warm cooked orzo, the fresh baby spinach, the toasted pine nuts and half of the grated Parmesan. The warmth of the pasta wilts the spinach pleasantly. Season with freshly squeezed organic lemon juice, pepper and the remaining extra virgin olive oil.
 5. Make the poached eggs: bring simmering water to a small pot, create a whirlpool in it with a spoon, then slide in the eggs, cracked one by one into a separate bowl. Cook for exactly 3 minutes so the white sets but the yolk stays perfectly runny. Lift out carefully with a slotted spoon.
 6. Serving: Divide the warm Tuscan orzo salad among deep plates. Place a poached egg on top of each portion, sprinkle with the remaining shaved Parmesan and freshly ground black pepper. At the table, cut open the egg so the silky yolk coats the salad.
 7. For the perfect poached egg, use the freshest eggs possible, and you can add 1 tablespoon of vinegar to the cooking water, which helps the white set quickly.

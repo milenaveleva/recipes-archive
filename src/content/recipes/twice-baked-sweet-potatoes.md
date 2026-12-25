@@ -88,16 +88,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp sea salt
-    group: Crumble
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 320
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 47.4
     fiber_g: 4.5
     sugar_g: 17.7
-    sodium_mg: 242
+    sodium_mg: 51
     availableCarb_g: 42.9
   glycemic:
     gi: 44
@@ -120,7 +110,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -130,15 +120,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 6
-    band: moderate
-    nrf: 45
+    score: 7
+    band: high
+    nrf: 47.5
     nr: 51.7
-    lim: 6.8
+    lim: 4.2
     penalties:
       satFat: 3.3
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -218,7 +208,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F). Prick the sweet potatoes with a fork and bake them directly on the oven rack for 30–50 minutes, until a knife slides in easily. Leave until cool enough to handle.
-2. Pulse the pecans, rosemary and salt in a food processor to a fine crumble and set aside.
+2. Pulse the pecans and rosemary in a food processor to a fine crumble and set aside.
 3. Blend the cashews, garlic, date and half the lemon juice with about 120 ml water until completely smooth.
 4. Slice the top quarter off each sweet potato and scoop out most of the flesh, leaving a thin wall inside the skin.
 5. Process the scooped flesh with about 120 ml of the cashew cream and the remaining lemon juice until smooth, then stir in the raisins.

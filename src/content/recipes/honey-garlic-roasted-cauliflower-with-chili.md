@@ -112,16 +112,6 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 28.7
     fiber_g: 7
     sugar_g: 14.6
-    sodium_mg: 148
+    sodium_mg: 72
     availableCarb_g: 18.1
   glycemic:
     gi: 47
@@ -166,13 +156,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 86.2
+    nrf: 87.4
     nr: 99.1
-    lim: 12.9
+    lim: 11.7
     penalties:
       satFat: 4.2
       freeSugar: 6.3
-      sodium: 2.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -256,7 +246,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200-205 °C. Line a baking tray with baking paper.
-2. Make the marinade: in a large bowl, beat the egg, then add the sunflower oil, cornstarch, smoked paprika, chili, honey, lemon juice and grated lemon zest. Season with salt and pepper, and finally add the crushed garlic. Whisk everything together thoroughly.
+2. Make the marinade: in a large bowl, beat the egg, then add the sunflower oil, cornstarch, smoked paprika, chili, honey, lemon juice and grated lemon zest. Season with pepper, and finally add the crushed garlic. Whisk everything together thoroughly.
 3. Break the cauliflower into small florets, then toss them in the marinade so that every piece is evenly coated. Spread the seasoned florets on the tray and roast in the preheated oven for 30-33 minutes, until golden brown and crisp.
 4. Serve the roasted cauliflower hot. It is excellent on its own or with a light dip.
 5. For a more Asian flavour, serve the cauliflower with a dressing of soy sauce, ginger, honey and vinegar.

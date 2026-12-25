@@ -41,16 +41,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp sea salt (optional)
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 140 g romaine lettuce
     quantity: 140
     unit: g
@@ -105,7 +95,7 @@ nutrition:
     carbs_g: 66.6
     fiber_g: 13.4
     sugar_g: 35.3
-    sodium_mg: 1167
+    sodium_mg: 23
     availableCarb_g: 53.2
   glycemic:
     gi: 52
@@ -117,24 +107,24 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 162
-    nr: 194.7
-    lim: 32.7
+    nrf: 179.9
+    nr: 194.6
+    lim: 14.7
     penalties:
       satFat: 0.3
       freeSugar: 14
-      sodium: 18.4
+      sodium: 0.4
     coverage: 0.9
     energySources:
       - name: "butternut squash"
@@ -214,7 +204,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 220°C (430°F) and line a large baking sheet with baking paper.
-2. Spread the squash and sprouts on the sheet, drizzle with the honey, sprinkle with salt if using, and toss to coat.
+2. Spread the squash and sprouts on the sheet, drizzle with the honey and toss to coat.
 3. Roast for 15–25 minutes until tender, then set aside.
 4. In a bowl, toss the romaine and sage with the lemon juice and honey.
 5. Arrange the dressed greens on a platter, top with the roasted vegetables and spoon the cranberry-orange sauce over. Serve straight away.

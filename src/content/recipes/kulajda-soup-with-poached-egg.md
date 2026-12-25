@@ -98,13 +98,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
-  - raw: salt to taste
-    group: Pantry staples
-    item: salt to taste
-    grams: 1.5
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1.1 l water
     group: Pantry staples
     quantity: 1.1
@@ -126,7 +119,7 @@ nutrition:
     carbs_g: 42.9
     fiber_g: 5.1
     sugar_g: 12.7
-    sodium_mg: 237
+    sodium_mg: 94
     availableCarb_g: 37.8
   glycemic:
     gi: 68
@@ -150,13 +143,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.1
+    nrf: 25.4
     nr: 35.4
-    lim: 11.3
+    lim: 10
     penalties:
       satFat: 5.1
       freeSugar: 4.1
-      sodium: 2.1
+      sodium: 0.8
     coverage: 0.9
     energySources:
       - name: "extra virgin olive oil"
@@ -235,11 +228,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a saucepan over medium heat, heat 4 tbsp of the olive oil, add the flour and toast for 2 minutes. Pour in 1.1 l of cold water, whisk well and bring to the boil.
-2. Meanwhile, peel the potatoes and cut them into 1.5–2 cm cubes. Add them to the pan with salt and bring back to the boil. Lower the heat and simmer for 5 minutes.
-3. Clean the mushrooms; cut the larger ones into pieces and leave the small ones whole. Heat the remaining olive oil in a frying pan over high heat and quickly fry the mushrooms on all sides for 2 minutes. Season with salt and pepper, then add them to the soup. Cook for another 10 minutes.
-4. Stir in the plant-based cream, season with the honey and about 45 ml of the vinegar, then bring back to the boil. Cook for 3 minutes, take off the heat, add the finely chopped dill and stir. Season with salt and pepper to taste.
+2. Meanwhile, peel the potatoes and cut them into 1.5–2 cm cubes. Add them to the pan and bring back to the boil. Lower the heat and simmer for 5 minutes.
+3. Clean the mushrooms; cut the larger ones into pieces and leave the small ones whole. Heat the remaining olive oil in a frying pan over high heat and quickly fry the mushrooms on all sides for 2 minutes. Season with pepper, then add them to the soup. Cook for another 10 minutes.
+4. Stir in the plant-based cream, season with the honey and about 45 ml of the vinegar, then bring back to the boil. Cook for 3 minutes, take off the heat, add the finely chopped dill and stir. Season with pepper to taste.
 5. **Poached eggs:** Bring 1.5 l of water to the boil in a pan and add the rest of the vinegar. Crack the eggs one by one into small cups. Stir the boiling water quickly to make a whirlpool in the middle and gently tip an egg into its centre; the whirlpool helps the white wrap around the yolk. Cook for 3 minutes.
 6. When the white has set, lift the egg out with a slotted spoon, dip it in clean water and drain. Repeat with the other eggs. Ladle the soup into bowls and set a poached egg in the middle of each.
-7. Don't salt the mushrooms at the start of frying, so they don't release their water.
-8. Don't cook the dill any further in the soup, so it keeps its bright colour.
-9. The vinegar in the poaching water helps the eggs hold together.
+7. Don't cook the dill any further in the soup, so it keeps its bright colour.
+8. The vinegar in the poaching water helps the eggs hold together.

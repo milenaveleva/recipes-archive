@@ -83,15 +83,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 1½ tsp salt
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tbsp oat milk, unsweetened, for the egg wash
     quantity: 1
     unit: tbsp
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 51.2
     fiber_g: 7
     sugar_g: 5.4
-    sodium_mg: 466
+    sodium_mg: 37
     availableCarb_g: 44.1
   glycemic:
     gi: 69
@@ -123,25 +114,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.1
+    nrf: 26.5
     nr: 32.1
-    lim: 11
+    lim: 5.6
     penalties:
       satFat: 2.6
       freeSugar: 2.5
-      sodium: 5.9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -216,7 +207,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir the yeast into the lukewarm oat milk and water with the honey and leave for 10 minutes until frothy.
-2. Add the flour, salt and 2 of the eggs and work into a sticky but even dough.
+2. Add the flour and 2 of the eggs and work into a sticky but even dough.
 3. Add the olive oil a little at a time and knead for another 10–12 minutes until the dough is smooth, elastic and slightly glossy.
 4. Cover and leave to rise in a warm place for 1½–2 hours, until doubled in size.
 5. Divide into 8 equal pieces, shape into balls, place on a baking tray lined with baking paper and leave to rise for another 45–60 minutes.

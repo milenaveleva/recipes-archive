@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 15.1
     fiber_g: 5.1
     sugar_g: 3.9
-    sodium_mg: 377
+    sodium_mg: 326
     availableCarb_g: 9.8
   glycemic:
     gi: 35
@@ -124,7 +114,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -133,15 +123,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.2
+    score: 7
+    band: high
+    nrf: 47.1
     nr: 63.7
-    lim: 17.5
+    lim: 16.6
     penalties:
       satFat: 10.5
       freeSugar: 0.5
-      sodium: 6.5
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "eggs"
@@ -213,9 +203,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring 1 litre of water to the boil in a large pan. While it heats, cut the cabbage into strips or smaller pieces. As soon as the water boils, salt it, add the cabbage and cook over a high heat for 10 minutes.
+1. Bring 1 litre of water to the boil in a large pan. While it heats, cut the cabbage into strips or smaller pieces. As soon as the water boils, add the cabbage and cook over a high heat for 10 minutes.
 2. Meanwhile, finely grate the edam.
 3. When the cabbage is cooked, drain it, rinse it with cold water and squeeze out the excess moisture thoroughly.
-4. Preheat the oven to 180-185°C. Line a baking tray with baking paper. Separate the eggs: put the whites in a tall mixing bowl and the yolks in a larger bowl. Add the cooked cabbage, the breadcrumbs, the grated cheese, the nutmeg, the olive oil, salt and pepper to the yolks and mix well. Add a pinch of salt to the whites and whisk to stiff peaks (about 2-3 minutes). Gently fold the whites into the cabbage mixture. Shape the mixture into patties about 7-8 cm across and 0.5-1 cm thick on the tray.
+4. Preheat the oven to 180-185°C. Line a baking tray with baking paper. Separate the eggs: put the whites in a tall mixing bowl and the yolks in a larger bowl. Add the cooked cabbage, the breadcrumbs, the grated cheese, the nutmeg, the olive oil and pepper to the yolks and mix well. Whisk the whites to stiff peaks (about 2-3 minutes). Gently fold the whites into the cabbage mixture. Shape the mixture into patties about 7-8 cm across and 0.5-1 cm thick on the tray.
 5. Bake the patties in the preheated oven for 23-25 minutes, until golden brown.
 6. Serve with plant-based sour cream or a garlic dip for an even fuller flavour.

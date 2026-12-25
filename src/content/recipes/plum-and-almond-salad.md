@@ -75,11 +75,11 @@ ingredients:
     fdcId: 169103
     matchConfidence: high
     cooking: raw
-  - raw: sea salt and black pepper, to taste
-    item: sea salt and black pepper
+  - raw: black pepper, to taste
+    item: black pepper
     note: to taste
-    grams: 1
-    fdcId: 94402918
+    grams: 0.5
+    fdcId: 170931
     matchConfidence: medium
     cooking: raw
   - raw: ¼ cup flaked almonds
@@ -94,15 +94,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 172
-    energyKj: 718
+    energyKj: 720
     protein_g: 5.7
     fat_g: 6.6
     satFat_g: 0.5
-    carbs_g: 27.2
+    carbs_g: 27.4
     fiber_g: 5.4
     sugar_g: 19.4
-    sodium_mg: 239
-    availableCarb_g: 19.7
+    sodium_mg: 48
+    availableCarb_g: 19.8
   glycemic:
     gi: 55
     gl: 11
@@ -113,24 +113,25 @@ nutrition:
     measuredGiPct: 10
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
+    aromaticAdjustment: -0.03
   balance:
     score: 9
     band: excellent
-    nrf: 117.4
-    nr: 127.4
-    lim: 10
+    nrf: 122.1
+    nr: 127.3
+    lim: 5.2
     penalties:
       satFat: 1.5
       freeSugar: 2.5
-      sodium: 6.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "ripe plums"
@@ -144,7 +145,7 @@ nutrition:
   micronutrients:
     vitK: 271
     vitC: 58
-    manganese: 41
+    manganese: 43
     copper: 37
     vitA: 36
     folate: 36
@@ -192,6 +193,7 @@ nutrition:
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
@@ -202,6 +204,6 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Put the plums, spinach and basil in a bowl.
-2. Add the lemon juice and zest, orange juice and zest, salt and pepper and toss gently.
+2. Add the lemon juice and zest, orange juice and zest and pepper and toss gently.
 3. Divide between plates and scatter with the flaked almonds just before serving.
 4. Pears, apricots, strawberries or peaches can replace the plums.

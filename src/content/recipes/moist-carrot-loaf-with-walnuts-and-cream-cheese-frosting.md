@@ -135,15 +135,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 415
@@ -154,7 +145,7 @@ nutrition:
     carbs_g: 31.1
     fiber_g: 3.3
     sugar_g: 15.8
-    sodium_mg: 231
+    sodium_mg: 212
     availableCarb_g: 27.9
   glycemic:
     gi: 55
@@ -178,13 +169,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.1
+    nrf: 17.3
     nr: 32.8
-    lim: 15.7
+    lim: 15.5
     penalties:
       satFat: 9.3
       freeSugar: 4
-      sodium: 2.4
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -261,7 +252,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180–185 °C. Line a loaf tin of about 30 × 15 cm with baking paper.
-2. Peel and finely grate the carrots. Finely chop the walnuts. In a large bowl, combine the spelt flour, grated carrot, eggs, 40 g of the honey, the sunflower oil, ginger, nutmeg, 2 teaspoons of the vanilla extract, the cinnamon, baking powder, raisins, 50 g of the chopped walnuts and a pinch of salt. Mix the batter thoroughly.
+2. Peel and finely grate the carrots. Finely chop the walnuts. In a large bowl, combine the spelt flour, grated carrot, eggs, 40 g of the honey, the sunflower oil, ginger, nutmeg, 2 teaspoons of the vanilla extract, the cinnamon, baking powder, raisins and 50 g of the chopped walnuts. Mix the batter thoroughly.
 3. Pour the batter into the prepared tin and bake in the preheated oven for 35–40 minutes. Take it out and let it cool completely (about 1 hour).
 4. For the frosting, in a small bowl stir the cream cheese with the olive oil, the remaining honey and the remaining vanilla extract until smooth. Spread the thick frosting over the cooled loaf and sprinkle with the remaining chopped walnuts. Chill for at least 45 minutes before serving.
 5. The loaf is even moister if it rests overnight in the fridge before serving.

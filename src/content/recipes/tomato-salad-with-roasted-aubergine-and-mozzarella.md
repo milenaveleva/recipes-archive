@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 466
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 20.2
     fiber_g: 8.7
     sugar_g: 11.9
-    sodium_mg: 1030
+    sodium_mg: 992
     availableCarb_g: 11.1
   glycemic:
     gi: 10
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
+    nrf: 42.5
     nr: 68.7
-    lim: 26.5
+    lim: 26.2
     penalties:
       satFat: 16.9
       freeSugar: 0
-      sodium: 9.6
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -225,6 +215,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C.
-2. Trim the ends off the aubergine and cut it, skin and all, into roughly 2 cm cubes. Season with salt and pepper, add 3 tablespoons of the olive oil, mix and spread in a single layer on a baking tray. Roast in the preheated oven for 20 minutes. Tip the roasted aubergine into a bowl, mix with the remaining olive oil and leave to cool.
-3. Cut the peppers into 2 cm squares and halve the cherry tomatoes. Add the basil, capers and red wine vinegar, mix, then season with salt and pepper to taste. Tear the mozzarella into bite-sized pieces.
+2. Trim the ends off the aubergine and cut it, skin and all, into roughly 2 cm cubes. Season with pepper, add 3 tablespoons of the olive oil, mix and spread in a single layer on a baking tray. Roast in the preheated oven for 20 minutes. Tip the roasted aubergine into a bowl, mix with the remaining olive oil and leave to cool.
+3. Cut the peppers into 2 cm squares and halve the cherry tomatoes. Add the basil, capers and red wine vinegar, mix, then season with pepper to taste. Tear the mozzarella into bite-sized pieces.
 4. Divide the cooled aubergine between the plates. Pile the mixed vegetables and the torn mozzarella on top.

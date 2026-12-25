@@ -42,16 +42,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 471
@@ -62,7 +52,7 @@ nutrition:
     carbs_g: 45.2
     fiber_g: 5.3
     sugar_g: 3.3
-    sodium_mg: 72
+    sodium_mg: 33
     availableCarb_g: 40
   glycemic:
     gi: 76
@@ -85,13 +75,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
+    nrf: 33.7
     nr: 38.1
-    lim: 4.8
+    lim: 4.4
     penalties:
       satFat: 4.1
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -144,7 +134,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -158,10 +147,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the potatoes into even pieces, put them in a pot and cover with water by 2 cm. Add a teaspoon of salt, cover and cook until tender.
+1. Cut the potatoes into even pieces, put them in a pot and cover with water by 2 cm. Cover and cook until tender.
 2. Drain the tender potatoes and press them through a potato ricer, or mash them thoroughly in a clean saucepan.
 3. Warm the olive oil in a small pan until hot, then remove from the heat. Bring the cream to the boil in another pan and remove it from the heat as well.
-4. Set the pan of potatoes over the lowest possible heat and gradually whisk in the hot olive oil with a hand whisk. Then add the hot cream in batches. Season with salt as needed and whisk until smooth.
+4. Set the pan of potatoes over the lowest possible heat and gradually whisk in the hot olive oil with a hand whisk. Then add the hot cream in batches. Whisk until smooth.
 5. As you whisk the mash, water keeps evaporating from the potatoes, which intensifies the flavour.
 6. Whisking in the hot cream makes the mash lighter and airier.
 7. The mash is excellent the next day too: just add a few spoonfuls of oat milk and reheat, stirring constantly.

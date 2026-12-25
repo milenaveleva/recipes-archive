@@ -114,16 +114,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 11.9
     fiber_g: 3.6
     sugar_g: 5
-    sodium_mg: 439
+    sodium_mg: 287
     availableCarb_g: 7.9
   glycemic:
     gi: 10
@@ -156,25 +146,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 7
     band: high
-    nrf: 51.6
+    nrf: 53.3
     nr: 67.9
-    lim: 16.4
+    lim: 14.6
     penalties:
       satFat: 11.4
       freeSugar: 0
-      sodium: 4.9
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -255,7 +245,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the onion and chop it finely. Cut the bell pepper and tomato into small cubes. Clean the mushroom and dice it too. Grate the cheddar finely. Crack the eggs into a bowl, season with salt and pepper and beat them. Slice the avocado.
-2. Heat the oil in a medium frying pan over a medium heat. Add the chopped onion and mushroom, salt lightly and fry for 3-4 minutes. Then add the tomato and pepper and fry for another 1-2 minutes.
+1. Peel the onion and chop it finely. Cut the bell pepper and tomato into small cubes. Clean the mushroom and dice it too. Grate the cheddar finely. Crack the eggs into a bowl, season with pepper and beat them. Slice the avocado.
+2. Heat the oil in a medium frying pan over a medium heat. Add the chopped onion and mushroom and fry for 3-4 minutes. Then add the tomato and pepper and fry for another 1-2 minutes.
 3. Turn the heat down, pour the beaten eggs into the pan and add the baby spinach and grated cheddar. Cook for 2-4 minutes, stirring constantly, until the eggs reach the texture you like and the cheese has melted.
 4. Spoon the scrambled eggs onto a plate, arrange the avocado slices alongside and garnish with fresh sprouts (such as cress). Serve fresh.

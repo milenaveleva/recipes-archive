@@ -1,6 +1,6 @@
 ---
 title: Indian Red Lentil Flatbread
-description: Gluten-free, vegan flatbreads made only from soaked red lentils blended with water, oil and salt, cooked in a dry pan until golden.
+description: Gluten-free, vegan flatbreads made only from soaked red lentils blended with water and oil, cooked in a dry pan until golden.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_11116_1775650406249_indian-red-lentil-flatbreads_d8ba0f48.png
 source:
   name: kifli.hu
@@ -34,16 +34,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 120
@@ -54,7 +44,7 @@ nutrition:
     carbs_g: 15.8
     fiber_g: 2.7
     sugar_g: 0.3
-    sodium_mg: 192
+    sodium_mg: 2
     availableCarb_g: 13.1
   glycemic:
     gi: 32
@@ -66,24 +56,24 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: -4
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.3
+    score: 5
+    band: moderate
+    nrf: 37.2
     nr: 39.1
-    lim: 8.8
+    lim: 1.9
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -123,7 +113,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -137,6 +126,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cover the red lentils with water and leave them to soak for at least 8 hours (ideally overnight).
-2. After soaking, drain the lentils and rinse them well under cold running water. Put them in a blender, add 180 ml fresh water, 1 tablespoon of oil and ⅓ teaspoon of salt, and blend into a smooth batter.
+2. After soaking, drain the lentils and rinse them well under cold running water. Put them in a blender, add 180 ml fresh water and 1 tablespoon of oil, and blend into a smooth batter.
 3. Heat a medium (about 20 cm) non-stick frying pan dry over medium heat. Then turn the heat down to low-medium and make 4 flatbreads from the batter: pour a quarter of the batter into the pan and cook each side for 2–3 minutes until golden brown.
 4. Serve the flatbreads straight away, or keep them in the fridge and eat within 2–3 days.

@@ -266,7 +266,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the brown jasmine rice well in cold water, then cook it covered in twice its volume of lightly salted boiling water over low heat until tender, about 25–30 minutes.
+1. Rinse the brown jasmine rice well in cold water, then cook it covered in twice its volume of boiling water over low heat until tender, about 25–30 minutes.
 2. Pat the cod fillet dry with kitchen paper, cut into smaller pieces and blitz in a food processor to a fine paste.
 3. Add the red curry paste, beaten egg, fish sauce, honey, cornstarch and the finely grated zest of half the lime to the fish paste. Work together thoroughly until springy and smooth.
 4. Slice the green beans into very thin rounds and mix them into the fish mixture so they keep their fresh crunch.

@@ -115,16 +115,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 21.6
     fiber_g: 5.2
     sugar_g: 11.2
-    sodium_mg: 978
+    sodium_mg: 406
     availableCarb_g: 15.9
   glycemic:
     gi: 12
@@ -167,25 +157,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 67
-    nr: 80.3
-    lim: 13.3
+    nrf: 72
+    nr: 80.2
+    lim: 8.2
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 8.6
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
@@ -268,8 +258,8 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 190 °C (top and bottom heat). Finely chop the onions and thinly slice the garlic. Wash and deseed the pointed and green peppers and cut them into thin strips or rings.
 2. Heat 3 tablespoons of the olive oil in a large ovenproof frying pan (or a deep roasting tin). Add the onion, pepper strips and garlic and soften over medium heat for 8–10 minutes.
-3. Add the canned tomatoes, the bay leaves and the smoked paprika. Season with half a teaspoon of salt and some black pepper. Pour in the vegetable broth and lemon juice and simmer for 5 minutes until the sofrito thickens slightly.
-4. Clean and rinse the sea bream thoroughly, then pat completely dry with kitchen paper. Season both sides and the cavity lightly with the remaining salt and pepper and drizzle with the remaining tablespoon of olive oil.
+3. Add the canned tomatoes, the bay leaves and the smoked paprika. Season with some black pepper. Pour in the vegetable broth and lemon juice and simmer for 5 minutes until the sofrito thickens slightly.
+4. Clean and rinse the sea bream thoroughly, then pat completely dry with kitchen paper. Season both sides and the cavity lightly with the pepper and drizzle with the remaining tablespoon of olive oil.
 5. Lay the fish on top of the thick pepper and tomato sofrito. Bake for 20–25 minutes until the flesh is white, flaky and comes away easily from the bone.
 6. Scatter with chopped fresh parsley and serve hot, with whole-grain bread or boiled potatoes to mop up the sauce.
 7. For an authentic Andalusian sofrito, cook the vegetables slowly and gently so the sweetness of the onion and peppers balances the tart tomato.

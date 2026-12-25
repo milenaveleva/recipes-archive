@@ -90,16 +90,6 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: ⅓ tsp salt
-    group: Cookies
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 100 ml blood orange juice
     group: Orange cream
     quantity: 100
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 23.3
     fiber_g: 2.7
     sugar_g: 15.7
-    sodium_mg: 96
+    sodium_mg: 48
     availableCarb_g: 20.5
   glycemic:
     gi: 55
@@ -189,7 +179,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 17
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -200,13 +190,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.5
+    nrf: 7.3
     nr: 29.6
-    lim: 23.1
+    lim: 22.4
     penalties:
       satFat: 10.3
       freeSugar: 11.3
-      sodium: 1.5
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -273,7 +263,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Melt 150 g of the dark chocolate with the cookie olive oil over steam, then leave to cool.
-2. Whisk the eggs with the 150 g honey until pale and fluffy. Stir in the cooled chocolate mixture, then add the flour, cocoa powder, ground nuts, salt and baking soda.
+2. Whisk the eggs with the 150 g honey until pale and fluffy. Stir in the cooled chocolate mixture, then add the flour, cocoa powder, ground nuts and baking soda.
 3. Finally fold in the remaining 80 g chocolate, finely chopped. Chill the dough for 30–60 minutes.
 4. Preheat the oven to 180 °C (top and bottom heat). Spoon small mounds of dough onto a tray lined with baking paper, leaving about 5 cm between them.
 5. Bake for 9 minutes. If you want perfectly round cookies, neaten the edges with a round cutter, then bake for another 2–3 minutes. Leave to cool on the tray.

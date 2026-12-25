@@ -92,15 +92,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 452
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 53.1
     fiber_g: 10.4
     sugar_g: 9.2
-    sodium_mg: 599
+    sodium_mg: 17
     availableCarb_g: 42
   glycemic:
     gi: 37
@@ -122,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 54
-    nr: 63.3
-    lim: 9.3
+    nrf: 59.6
+    nr: 63.2
+    lim: 3.7
     penalties:
       satFat: 3.5
       freeSugar: 0.1
-      sodium: 5.8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -220,9 +211,9 @@ createdAt: "2026-11-22"
 ## Method
 
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
-2. Add the chickpea pasta to boiling salted water and cook for about 9 minutes (or as the packet says) until al dente.
+2. Add the chickpea pasta to boiling water and cook for about 9 minutes (or as the packet says) until al dente.
 3. Heat the olive oil in a frying pan. Add the finely chopped garlic and the red bell peppers cut into strips. Fry over medium heat for about 5 minutes until the peppers soften and brown slightly. Take off the heat.
-4. Put about 3/4 of the fried pepper strips into a blender. Add the cashews, nutritional yeast flakes, salt, freshly squeezed lemon juice and about 180 ml of water (you can use some of the pasta cooking water for a richer flavour).
+4. Put about 3/4 of the fried pepper strips into a blender. Add the cashews, nutritional yeast flakes, freshly squeezed lemon juice and about 180 ml of water (you can use some of the pasta cooking water for a richer flavour).
 5. Blend everything until it becomes a completely smooth, creamy sauce.
 6. Reheat the pan with the remaining peppers, add the cooked chickpeas, the cooked pasta and pour in the creamy pepper sauce.
 7. Toss thoroughly so the sauce coats the pasta everywhere. Sprinkle with freshly chopped parsley when serving.

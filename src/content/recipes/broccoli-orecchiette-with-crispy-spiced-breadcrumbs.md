@@ -71,16 +71,6 @@ ingredients:
     fdcId: 169103
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pasta and sauce
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Pasta and sauce
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 79
     fiber_g: 12.5
     sugar_g: 5.7
-    sodium_mg: 905
+    sodium_mg: 323
     availableCarb_g: 66
   glycemic:
     gi: 50
@@ -130,26 +120,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.4
-    nr: 55.9
-    lim: 11.4
+    score: 7
+    band: high
+    nrf: 48.9
+    nr: 55.8
+    lim: 7
     penalties:
       satFat: 4.2
       freeSugar: 0.3
-      sodium: 6.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
@@ -229,8 +219,8 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Make the pangrattato (crispy breadcrumbs):** In a small frying pan, heat 1 tablespoon of olive oil, then add the breadcrumbs. Toast over medium heat, stirring constantly, for 3–4 minutes, until beautifully golden brown and crunchy. Turn off the heat, stir in a pinch of salt and set aside in a small bowl.
-2. **Cook the pasta and broccoli:** Bring plenty of water to the boil in a large pot, then salt it generously. Cut the broccoli into small florets and slice the tender stem parts into thin rounds. When the water is at a rolling boil, add the dry pasta and the broccoli pieces at the same time and cook until al dente for the time stated on the pasta packet. Before draining, scoop out 1.5–2 ladlefuls (about 150 ml) of the cooking water, because you will need it for the silky sauce!
+1. **Make the pangrattato (crispy breadcrumbs):** In a small frying pan, heat 1 tablespoon of olive oil, then add the breadcrumbs. Toast over medium heat, stirring constantly, for 3–4 minutes, until beautifully golden brown and crunchy. Turn off the heat and set aside in a small bowl.
+2. **Cook the pasta and broccoli:** Bring plenty of water to the boil in a large pot. Cut the broccoli into small florets and slice the tender stem parts into thin rounds. When the water is at a rolling boil, add the dry pasta and the broccoli pieces at the same time and cook until al dente for the time stated on the pasta packet. Before draining, scoop out 1.5–2 ladlefuls (about 150 ml) of the cooking water, because you will need it for the silky sauce!
 3. **Assemble and serve:** In a deep, wide frying pan, heat the remaining olive oil. Add the thinly sliced garlic and the chili flakes and fry over low heat for 1 minute, until fragrant (take care not to burn it). Tip the drained broccoli pasta into the pan, pour in the reserved starchy cooking water and toss over high heat for 1–2 minutes, so that the broccoli coats the pasta creamily.
 4. Take the pan off the heat, sprinkle with freshly grated Parmesan, the grated zest of the organic lemon and a little freshly ground black pepper. Toss once more, then divide into deep plates and top generously with the golden, crunchy breadcrumbs. Serve immediately, piping hot!
 5. Cooking the broccoli and pasta in one pot not only saves time, but the broccoli also becomes perfectly soft and, mixed with the starchy cooking water, forms a soft, creamy coating on the pasta even without cream.

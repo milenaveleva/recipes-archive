@@ -84,15 +84,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 71.9
     fiber_g: 11.1
     sugar_g: 8.7
-    sodium_mg: 999
+    sodium_mg: 417
     availableCarb_g: 60.7
   glycemic:
     gi: 45
@@ -123,8 +114,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -134,15 +125,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.4
-    nr: 51.6
-    lim: 13.2
+    nrf: 43.6
+    nr: 51.5
+    lim: 7.9
     penalties:
       satFat: 4.1
       freeSugar: 0
-      sodium: 9
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -224,10 +215,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Bring plenty of water to a boil in a large pot for the pasta and salt it generously. Peel the kohlrabi and cut it into small cubes about 0.5 cm. Peel the garlic cloves and slice them thinly or chop finely.
+1. Bring plenty of water to a boil in a large pot for the pasta. Peel the kohlrabi and cut it into small cubes about 0.5 cm. Peel the garlic cloves and slice them thinly or chop finely.
 2. When the cooking water is at a rolling boil, add the penne and cook according to the package instructions, usually 11-13 minutes for whole-wheat penne, until springy and al dente. Before draining, scoop out and set aside about a mugful of the starchy cooking water.
 3. While the pasta cooks, heat the extra virgin olive oil in a deep, wide pan over medium heat. Add the diced kohlrabi and fry, stirring constantly, for 5-6 minutes until lightly golden brown at the edges but still pleasantly crunchy inside.
-4. Add the sliced garlic and chilli flakes (adjusting the heat to taste) to the kohlrabi. Fry gently for 1 more minute, taking care that the garlic does not burn. Pour in the canned chopped tomatoes, season with salt and freshly ground black pepper, then simmer over medium heat and reduce for 6-8 minutes. If it becomes too thick, loosen it with a little pasta water.
+4. Add the sliced garlic and chilli flakes (adjusting the heat to taste) to the kohlrabi. Fry gently for 1 more minute, taking care that the garlic does not burn. Pour in the canned chopped tomatoes, season with freshly ground black pepper, then simmer over medium heat and reduce for 6-8 minutes. If it becomes too thick, loosen it with a little pasta water.
 5. Toss the drained al dente penne directly in the pan with the bubbling spicy sauce, together with the finely chopped fresh parsley and half of the grated Parmesan. Shake over high heat for 1 minute so the emulsion coats the pasta velvety smooth.
 6. Serve immediately on warm plates, sprinkled with the remaining freshly grated Parmesan and drizzled with a few drops of good extra virgin olive oil.
 7. Cut the kohlrabi into even, small cubes so it softens perfectly at the same time in the tomato sauce while keeping its pleasant, refreshing texture.

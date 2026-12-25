@@ -305,5 +305,5 @@ updatedAt: "2026-12-22"
 5. Stir in the chickpeas and cook for a few minutes until hot through.
 6. Pour in the sauce and simmer, stirring, for a few minutes until it thickens and coats everything. Add the noodles and toss until glossy.
 7. Divide between bowls and scatter with the spring onion greens.
-8. For a version without coconut aminos, mix 2 tbsp tomato paste into ½ cup water with a pinch of salt and use only 2 tbsp honey.
+8. For a version without coconut aminos, mix 2 tbsp tomato paste into ½ cup water and use only 2 tbsp honey.
 9. Sweet potato noodles work in place of rice noodles; potato starch can replace the arrowroot.

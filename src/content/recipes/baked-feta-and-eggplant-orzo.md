@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Spices and basics
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 69
     fiber_g: 10.9
     sugar_g: 8
-    sodium_mg: 1917
+    sodium_mg: 1344
     availableCarb_g: 58
   glycemic:
     gi: 47
@@ -151,7 +141,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14
-    nr: 37.6
-    lim: 23.5
+    nrf: 18.5
+    nr: 37.5
+    lim: 19
     penalties:
       satFat: 8.3
       freeSugar: 0.1
-      sodium: 15.1
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -252,7 +242,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (180 °C fan). Wash the vegetables. Cut the eggplant into roughly 1.5 cm cubes, finely chop the garlic and leave the cherry tomatoes whole or halve them.
-2. Tip the dry orzo, the eggplant cubes, the cherry tomatoes and the garlic into a large ovenproof dish or tray. Season with the oregano, salt and freshly ground black pepper, drizzle with 2 tbsp of the olive oil and toss well.
+2. Tip the dry orzo, the eggplant cubes, the cherry tomatoes and the garlic into a large ovenproof dish or tray. Season with the oregano and freshly ground black pepper, drizzle with 2 tbsp of the olive oil and toss well.
 3. Pour the warm vegetable broth into the tray and level the orzo mixture. Make a space in the middle and set the whole block of feta in it. Drizzle the feta with the remaining 1 tbsp olive oil and add a pinch of pepper.
 4. Bake in the oven at 200 °C for 25–30 minutes, until the orzo has absorbed the liquid and is tender and the feta is soft and lightly browned on top.
 5. Take the tray out of the oven. Break up the hot baked feta with a wooden spoon or fork and stir it through the orzo and the juicy vegetables so it coats every grain.

@@ -94,16 +94,6 @@ ingredients:
     fdcId: 169387
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 2 tsp ground black pepper
     group: Pantry
     quantity: 2
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 70.5
     fiber_g: 9.9
     sugar_g: 9.3
-    sodium_mg: 706
+    sodium_mg: 134
     availableCarb_g: 60.1
   glycemic:
     gi: 46
@@ -136,25 +126,25 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64.1
-    nr: 74.2
-    lim: 10.1
+    nrf: 70.3
+    nr: 74.1
+    lim: 3.8
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 7.7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -236,9 +226,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring plenty of water to the boil in a large saucepan for the pasta. When it boils, salt it, add the penne and cook for the time on the packet (about 15-16 minutes) until al dente.
+1. Bring plenty of water to the boil in a large saucepan for the pasta. When it boils, add the penne and cook for the time on the packet (about 15-16 minutes) until al dente.
 2. While the pasta cooks, prepare the other ingredients. Drain the tuna. Dice the cucumber and red pepper finely and halve the cherry tomatoes.
-3. In a large bowl, mix the chopped vegetables and the drained tuna. Add the plain yogurt and the Greek yogurt, then season with salt and freshly ground black pepper. Toss well.
+3. In a large bowl, mix the chopped vegetables and the drained tuna. Add the plain yogurt and the Greek yogurt, then season with freshly ground black pepper. Toss well.
 4. When the pasta is ready, drain it and rinse it thoroughly in cold water so it cools completely. Add the cooled pasta to the bowl, mix, then chill for at least 1 hour so the flavours can blend.
 5. Before serving, divide the salad into 4 portions. Garnish with fresh rocket or lamb's lettuce to taste.
 6. The salad is even better with a squeeze of fresh lemon juice just before serving.

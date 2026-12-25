@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp salt
-    group: Pantry
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Pantry
     quantity: 1
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 1.8
     fiber_g: 0.5
     sugar_g: 0.6
-    sodium_mg: 290
+    sodium_mg: 4
     availableCarb_g: 1.3
   glycemic:
     gi: 62
@@ -123,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.3
+    nrf: 14.8
     nr: 22.3
-    lim: 15
+    lim: 7.5
     penalties:
       satFat: 7.4
       freeSugar: 0
-      sodium: 7.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -201,7 +191,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the finely chopped parsley, garlic, shallots, oregano, chili, red wine vinegar, salt and pepper in a food processor. Pulse a few times to chop, but take care not to make it completely creamy: the texture should stay slightly chunky.
+1. Put the finely chopped parsley, garlic, shallots, oregano, chili, red wine vinegar and pepper in a food processor. Pulse a few times to chop, but take care not to make it completely creamy: the texture should stay slightly chunky.
 2. Transfer the mixture to a bowl, pour in the extra virgin olive oil and mix well.
 3. Serve alongside grilled vegetables, halloumi or fish, or use it as a marinade before cooking. For the best result, let it stand for at least 20 minutes before serving so the flavours come together.
 4. Kept in the fridge, chimichurri lasts up to a week, and its flavour only deepens over time.

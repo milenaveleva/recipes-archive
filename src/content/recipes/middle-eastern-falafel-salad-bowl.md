@@ -157,16 +157,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Spices and pantry
     quantity: 0.5
@@ -198,7 +188,7 @@ nutrition:
     carbs_g: 51.1
     fiber_g: 11.2
     sugar_g: 10.5
-    sodium_mg: 639
+    sodium_mg: 67
     availableCarb_g: 39.9
   glycemic:
     gi: 36
@@ -210,25 +200,25 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 6
-    band: moderate
-    nrf: 41.4
+    score: 7
+    band: high
+    nrf: 47.3
     nr: 51.2
-    lim: 9.8
+    lim: 3.9
     penalties:
       satFat: 3.1
       freeSugar: 0.1
-      sodium: 6.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -313,9 +303,9 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas overnight in plenty of cold water, then drain, cover with fresh water and simmer for 60–90 minutes until tender. Drain well and pat dry with kitchen paper so the falafel stay crisp outside.
 2. Put the chickpeas in a food processor with the chopped onion, 3 cloves of the garlic, the parsley and half of the mint.
-3. Add half of the cumin, half a teaspoon of salt, a pinch of black pepper and the whole-wheat flour. Pulse a few times to chop the mixture coarsely, taking care not to turn it into a smooth purée. With wet hands shape walnut-sized balls and flatten them slightly.
+3. Add half of the cumin, a pinch of black pepper and the whole-wheat flour. Pulse a few times to chop the mixture coarsely, taking care not to turn it into a smooth purée. With wet hands shape walnut-sized balls and flatten them slightly.
 4. Heat the 3 tablespoons of olive oil for frying in a frying pan over medium heat. Fry the falafel for 3–4 minutes on each side until golden and crisp. Drain on kitchen paper.
-5. For the dressing, mix the tahini, the lemon juice, the last clove of garlic (crushed), a pinch of salt and the remaining 1 tablespoon of olive oil in a small bowl. Gradually whisk in 3–4 tablespoons of cold water until pale and silky.
+5. For the dressing, mix the tahini, the lemon juice, the last clove of garlic (crushed) and the remaining 1 tablespoon of olive oil in a small bowl. Gradually whisk in 3–4 tablespoons of cold water until pale and silky.
 6. Slice the cucumber into half-moons, halve the cherry tomatoes and slice the red onion very thinly. Roughly chop the remaining mint leaves.
 7. Divide the mixed salad leaves between plates or deep bowls and arrange the cucumber, tomatoes and red onion on top.
 8. Place the hot falafel on the vegetables, drizzle generously with the garlicky lemon tahini dressing, scatter with the fresh mint and serve at once.

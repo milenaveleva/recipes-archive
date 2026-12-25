@@ -89,15 +89,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -117,7 +108,7 @@ nutrition:
     carbs_g: 104.5
     fiber_g: 6.8
     sugar_g: 8.9
-    sodium_mg: 986
+    sodium_mg: 910
     availableCarb_g: 97.7
   glycemic:
     gi: 55
@@ -141,13 +132,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.9
+    nrf: 18.3
     nr: 30.3
-    lim: 12.4
+    lim: 12
     penalties:
       satFat: 7.2
       freeSugar: 0.1
-      sodium: 5.1
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -226,9 +217,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring plenty of salted water to the boil and cook the gnocchi according to the packet (about 2–3 minutes, until they float). Drain, keeping back about half a mug of the cooking water.
+1. Bring water to the boil and cook the gnocchi according to the packet (about 2–3 minutes, until they float). Drain, keeping back about half a mug of the cooking water.
 2. Heat the olive oil in a large frying pan over a medium heat. Add the finely chopped garlic and fry for about 1 minute until fragrant, without letting it burn.
 3. Stir in the ricotta, the grated lemon zest and 1–2 tbsp freshly squeezed lemon juice. Add a little of the reserved cooking water and stir into a silky, creamy sauce.
-4. Add the baby spinach and the cooked gnocchi. Toss gently for 1–2 minutes until the spinach wilts and the sauce coats the gnocchi. Season with salt, black pepper and the grated Parmesan.
+4. Add the baby spinach and the cooked gnocchi. Toss gently for 1–2 minutes until the spinach wilts and the sauce coats the gnocchi. Season with black pepper and the grated Parmesan.
 5. Serve hot straight away, topped with a little more Parmesan and lemon zest.
 6. The secret of a light ricotta sauce is the gnocchi cooking water: add it gradually for a perfectly creamy texture.

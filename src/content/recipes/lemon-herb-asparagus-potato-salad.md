@@ -119,17 +119,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    group: Dressing
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 g dill, fresh, finely chopped
     group: Dressing
     quantity: 1
@@ -160,7 +149,7 @@ nutrition:
     carbs_g: 52.5
     fiber_g: 10
     sugar_g: 8.1
-    sodium_mg: 343
+    sodium_mg: 57
     availableCarb_g: 42.1
   glycemic:
     gi: 70
@@ -172,25 +161,25 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 9
     band: excellent
-    nrf: 88.6
+    nrf: 93.7
     nr: 96.3
-    lim: 7.8
+    lim: 2.6
     penalties:
       satFat: 0.3
       freeSugar: 1.3
-      sodium: 6.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "baby potatoes"
@@ -276,6 +265,6 @@ updatedAt: "2026-12-22"
 
 1. Steam the potatoes, covered, over boiling water for 15–20 minutes until tender but still firm, then cool.
 2. Steam the asparagus for 5–7 minutes and the peas for 3–5 minutes, until just tender, and cool them too.
-3. For the dressing, steam the cauliflower for 10–12 minutes until soft, then blend with the lemon zest and juice, almond milk, water, honey and salt, if using, until smooth. Stir in the dill and chives.
+3. For the dressing, steam the cauliflower for 10–12 minutes until soft, then blend with the lemon zest and juice, almond milk, water and honey, if using, until smooth. Stir in the dill and chives.
 4. Combine the potatoes, asparagus, peas and red onion in a large bowl, pour over the dressing and toss gently.
 5. Leave for a few minutes for the flavours to mingle, then serve as it is or over the salad leaves.

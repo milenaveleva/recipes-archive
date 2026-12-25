@@ -43,13 +43,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -67,7 +60,7 @@ nutrition:
     carbs_g: 12.3
     fiber_g: 3.6
     sugar_g: 5.9
-    sodium_mg: 178
+    sodium_mg: 83
     availableCarb_g: 8.7
   glycemic:
     gi: 39
@@ -89,15 +82,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 140
+    nrf: 144.2
     nr: 151.7
-    lim: 11.7
+    lim: 7.5
     penalties:
       satFat: 3.8
       freeSugar: 0
-      sodium: 7.9
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "carrots"
@@ -156,7 +149,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the carrots in a large pan of salted water for about 30 minutes, until completely tender, then drain.
+1. Boil the carrots in a large pan of water for about 30 minutes, until completely tender, then drain.
 2. Tip them into a food processor with the oil and cumin and blend until smooth.
-3. Season with salt and pepper and serve with rice crackers and raw vegetable sticks such as cucumber and green pepper.
+3. Season with pepper and serve with rice crackers and raw vegetable sticks such as cucumber and green pepper.
 4. It keeps for two days in a sealed container in the fridge.

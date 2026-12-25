@@ -84,16 +84,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: For the spiced roasted cauliflower
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: For the spiced roasted cauliflower
     quantity: 0.5
@@ -179,7 +169,7 @@ nutrition:
     carbs_g: 18.1
     fiber_g: 6.4
     sugar_g: 7.1
-    sodium_mg: 627
+    sodium_mg: 46
     availableCarb_g: 9.2
   glycemic:
     gi: 27
@@ -190,26 +180,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 17
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 7
     band: high
-    nrf: 47
+    nrf: 54.5
     nr: 61.6
-    lim: 14.6
+    lim: 7.1
     penalties:
       satFat: 6.4
       freeSugar: 0.1
-      sodium: 8.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -232,7 +222,7 @@ nutrition:
     vitE: 22
     phosphorus: 19
     riboflavin: 18
-    potassium: 17
+    potassium: 16
     choline: 15
     magnesium: 13
     zinc: 13
@@ -292,12 +282,12 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparing and steaming:** Remove the outer green leaves of the cauliflower and trim the stem flat so the cauliflower head stands stably on its base. Bring plenty of lightly salted water to the boil in a large pot.
+1. **Preparing and steaming:** Remove the outer green leaves of the cauliflower and trim the stem flat so the cauliflower head stands stably on its base. Bring plenty of water to the boil in a large pot.
 2. Place the cauliflower head-down in the boiling water and par-cook over medium heat for 12 minutes until slightly softened but still holding its shape. Carefully lift out with a slotted spoon, let drain thoroughly, then pat dry with paper towel.
-3. **Seasoning and roasting:** Preheat the oven to 220 °C (top and bottom heat). In a small bowl mix the extra virgin olive oil, smoked paprika, garlic powder, chili, ground cumin, salt and freshly ground black pepper.
+3. **Seasoning and roasting:** Preheat the oven to 220 °C (top and bottom heat). In a small bowl mix the extra virgin olive oil, smoked paprika, garlic powder, chili, ground cumin and freshly ground black pepper.
 4. Place the par-cooked cauliflower on a baking tray lined with baking paper, standing on its base. With a brush coat it generously on all sides with the spiced marinade, working plenty into the crevices as well.
 5. Put it in the oven preheated to 220 °C and roast for about 45 minutes until the outside is deep red and crisp, and the inside is tender. Once or twice during roasting brush with the spiced fat collected in the tray.
-6. **Tahini cream and serving:** While the cauliflower roasts, make the dip: mix the plain yogurt, tahini, freshly squeezed lemon juice and finely grated garlic until you get a completely silky cream. Enrich with a pinch of salt to taste.
+6. **Tahini cream and serving:** While the cauliflower roasts, make the dip: mix the plain yogurt, tahini, freshly squeezed lemon juice and finely grated garlic until you get a completely silky cream.
 7. To serve, spread the tahini yogurt cream on a large flat serving plate. Set the hot roasted cauliflower in the middle, then sprinkle with coarsely chopped pistachios, fresh pomegranate seeds and finely chopped parsley. Serve immediately!
 8. For a vegan version, simply replace the yogurt with plain plant-based yogurt.
 9. The tart sweetness of the pomegranate and the crunch of plain roasted pistachios form a perfect harmony with the smoky-spicy roasted cauliflower and the creamy tahini.

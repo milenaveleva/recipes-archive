@@ -64,16 +64,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    group: Ingredients
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 201
@@ -84,7 +74,7 @@ nutrition:
     carbs_g: 25.6
     fiber_g: 3.3
     sugar_g: 1.3
-    sodium_mg: 250
+    sodium_mg: 59
     availableCarb_g: 22.3
   glycemic:
     gi: 59
@@ -95,25 +85,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 8
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 21
+    nrf: 25.1
     nr: 29.9
-    lim: 8.8
+    lim: 4.7
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 5.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -123,7 +113,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 11
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -151,7 +141,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

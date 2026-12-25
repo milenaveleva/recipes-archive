@@ -110,16 +110,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp salt
-    group: Pantry staples
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 1096
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 118.4
     fiber_g: 17.5
     sugar_g: 29.3
-    sodium_mg: 213
+    sodium_mg: 23
     availableCarb_g: 100.9
   glycemic:
     gi: 58
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.2
+    nrf: 22
     nr: 33.4
-    lim: 12.1
+    lim: 11.4
     penalties:
       satFat: 7.6
       freeSugar: 3.7
-      sodium: 0.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "shelled unsalted pistachios"
@@ -236,7 +226,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Make the kataifi: mix the flour, cornstarch and salt, add the oil and about 150 g water. Whisk until smooth, then add another 50 g water to get a thin, smooth batter. Stir with a spatula for 5 more minutes, then leave to rest for 1 hour.
+1. Make the kataifi: mix the flour and cornstarch, add the oil and about 150 g water. Whisk until smooth, then add another 50 g water to get a thin, smooth batter. Stir with a spatula for 5 more minutes, then leave to rest for 1 hour.
 2. Fry: heat a frying pan and grease it lightly. Pour the rested batter into a piping bag with a small hole cut in the tip and pipe long, thin strands into the hot pan. When the strands come away from the pan, lift them onto a plate. Cook all the batter this way. About half of it is needed for the dessert.
 3. Pistachio cream: grind the pistachios finely, then mix with the cream and the honey. Blend until creamy. If it is too thick, add a little more cream.
 4. Toast the kataifi: chop half of the kataifi finely, then heat the olive oil in a frying pan. Add the strands and toast for a few minutes until crisp.

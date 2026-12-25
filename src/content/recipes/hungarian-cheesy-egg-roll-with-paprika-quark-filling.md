@@ -46,16 +46,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: 1 pinch salt
-    group: Egg sheet
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Egg sheet
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 6.6
     fiber_g: 1
     sugar_g: 4.2
-    sodium_mg: 468
+    sodium_mg: 430
     availableCarb_g: 5.1
   glycemic:
     gi: 10
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
+    nrf: 33.6
     nr: 57.7
-    lim: 24.5
+    lim: 24.1
     penalties:
       satFat: 19.3
       freeSugar: 0
-      sodium: 5.3
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -221,7 +211,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C (top and bottom heat). Line a baking tray of about 25 × 35 cm with baking paper and brush it thinly with the olive oil so the baked egg sheet comes away easily.
-2. In a bowl, beat the 6 eggs thoroughly with the salt and black pepper. Mix in half of the grated trappista cheese.
+2. In a bowl, beat the 6 eggs thoroughly with the black pepper. Mix in half of the grated trappista cheese.
 3. Pour the egg mixture into the prepared tray, spread it evenly, then sprinkle with the remaining grated cheese. Bake for 12–15 minutes, until the egg sheet is set and the cheese is golden. Take it out and let it cool until lukewarm.
 4. While the egg sheet cools, make the creamy quark filling: mash the quark with a fork, then mix it smooth with the sour cream and the paprika. Dice the spring onions and the kapia pepper very finely and fold them into the quark cream.
 5. Lay the lukewarm egg sheet flat on the work surface. Spread the paprika and spring-onion quark cream evenly over it, leaving a finger-wide border around the edges.

@@ -93,15 +93,6 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: fried
-  - raw: ¼ tsp fine sea salt
-    quantity: 0.25
-    unit: tsp
-    item: fine sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 tbsp canola oil
     quantity: 2
     unit: tbsp
@@ -139,7 +130,7 @@ nutrition:
     carbs_g: 18.8
     fiber_g: 2.5
     sugar_g: 1.5
-    sodium_mg: 1204
+    sodium_mg: 1061
     availableCarb_g: 16.3
   glycemic:
     gi: 40
@@ -151,7 +142,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 0.85
@@ -163,13 +154,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64
+    nrf: 66.4
     nr: 87.1
-    lim: 23.1
+    lim: 20.7
     penalties:
       satFat: 2.1
       freeSugar: 0.8
-      sodium: 20.2
+      sodium: 17.8
     coverage: 0.85
     energySources:
       - name: "crab meat"
@@ -253,8 +244,7 @@ createdAt: "2026-12-22"
 
 1. Set aside about a quarter of the crab in the fridge. Put the rest in a bowl with the chiles, breadcrumbs, yoghurt, egg white, a third of the lime juice, the chives and half the pepper, and mix gently.
 2. Shape into four patties about 1.25 cm thick, lay them on a plate and chill for 30 minutes to firm up.
-3. Mix the rice flour with the salt and remaining pepper in a shallow dish and lightly coat both sides of each patty.
+3. Mix the rice flour with the remaining pepper in a shallow dish and lightly coat both sides of each patty.
 4. Heat the oil in a large non-stick frying pan over a medium-high heat. Add the patties, cover and cook without moving them for 3–4 minutes until the underside is golden.
 5. Turn them carefully, lower the heat to medium-low, cover again and cook for about 4 minutes more, until crisp outside and soft inside. Let them rest for a few minutes.
 6. Divide the lettuce between four plates, set a crab cake on each and top with the reserved crab. Sprinkle the rest of the lime juice over the cakes and leaves, dust with smoked paprika and serve straight away.
-7. Canned chiles and crab are often salty already, so taste before salting the flour.

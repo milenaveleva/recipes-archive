@@ -123,16 +123,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 687
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 18.6
     fiber_g: 2.6
     sugar_g: 3.3
-    sodium_mg: 270
+    sodium_mg: 232
     availableCarb_g: 15.5
   glycemic:
     gi: 39
@@ -167,13 +157,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.4
+    nrf: 29.6
     nr: 37.7
-    lim: 8.4
+    lim: 8.1
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -252,5 +242,5 @@ createdAt: "2026-12-22"
 
 1. **Preparation:** Cut the celeriac and carrot into thin matchsticks (julienne). Slice the red onion into thin half-moons and the spring onion into rings. Boil the potatoes in their skins until just tender, then halve them lengthwise. Mix all the vegetables together in a bowl.
 2. **Assembly:** Lay out a sheet of foil, place a same-sized sheet of baking parchment on top, and brush it with a tablespoon of olive oil. Pile a portion of the prepared vegetables in the middle and lay a sprig of thyme on top.
-3. Cut the salmon into slices about 4 mm thick, lay them across the bed of vegetables and season with pepper. Salt the potatoes and place them beside the fish. Drizzle with a tablespoon of oil, two tablespoons of broth and a little lemon juice.
+3. Cut the salmon into slices about 4 mm thick, lay them across the bed of vegetables and season with pepper. Place them beside the fish. Drizzle with a tablespoon of oil, two tablespoons of broth and a little lemon juice.
 4. **Baking and serving:** Fold the edges of the parchment and foil together, then crimp them tightly several times to make a completely sealed parcel. Place the parcel on a hot grill or in a 200 °C oven. As soon as the parcel puffs up, reduce the heat and cook for 1 more minute. Take it off the heat, let it rest for half a minute, then carefully cut open the parcel and serve immediately.

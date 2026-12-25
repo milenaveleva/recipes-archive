@@ -112,16 +112,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and serving
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Seasoning and serving
     quantity: 1
@@ -142,7 +132,7 @@ nutrition:
     carbs_g: 73.9
     fiber_g: 10.8
     sugar_g: 7.3
-    sodium_mg: 846
+    sodium_mg: 274
     availableCarb_g: 63.1
   glycemic:
     gi: 47
@@ -153,8 +143,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -166,13 +156,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.8
+    nrf: 37.9
     nr: 46.1
-    lim: 12.3
+    lim: 8.2
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 6.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -195,14 +185,14 @@ nutrition:
     magnesium: 30
     thiamin: 26
     vitB6: 25
-    calcium: 25
     pantothenicAcid: 24
     vitB12: 24
+    calcium: 24
     vitK: 22
     vitE: 19
     iron: 18
     folate: 15
-    potassium: 13
+    potassium: 12
   processing:
     minimallyProcessedPct: 79.6
     ultraProcessedPct: 0
@@ -256,8 +246,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the carrots and grate them coarsely or slice very thinly so they cook quickly and evenly. Crush or finely chop the garlic. Toast the walnuts in a dry frying pan over medium heat for 1–2 minutes until fragrant, then chop roughly.
-2. Bring a large pot of salted water to a rolling boil and cook the penne according to the packet until al dente (about 10–12 minutes). Before draining, scoop out 150 ml of the starchy cooking water.
-3. While the pasta cooks, heat the olive oil in a deep frying pan over medium heat. Add the carrots, garlic and thyme. Season with salt and pepper, cover and cook, stirring now and then, for 6–8 minutes until the carrots are completely soft and lightly caramelised.
+2. Bring a large pot of water to a rolling boil and cook the penne according to the packet until al dente (about 10–12 minutes). Before draining, scoop out 150 ml of the starchy cooking water.
+3. While the pasta cooks, heat the olive oil in a deep frying pan over medium heat. Add the carrots, garlic and thyme. Season with pepper, cover and cook, stirring now and then, for 6–8 minutes until the carrots are completely soft and lightly caramelised.
 4. Put three-quarters of the softened carrots into a tall container or blender, add the ricotta and about 80 ml of the hot pasta water. Blend with a stick blender into a silky smooth sauce. Leave the rest of the carrots in the pan as rustic pieces.
 5. Pour the creamy carrot sauce back into the pan with the remaining carrots. Add the drained hot penne and half of the grated Parmesan. If it seems thick, add 1–2 more tablespoons of pasta water and toss well over high heat for 1 minute so the sauce coats the pasta beautifully.
 6. Serve at once in warmed bowls, topped with the toasted walnuts, the remaining Parmesan and, if you like, fresh thyme or a few drops of extra virgin olive oil.

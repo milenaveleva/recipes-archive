@@ -77,15 +77,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -105,7 +96,7 @@ nutrition:
     carbs_g: 10.8
     fiber_g: 2.2
     sugar_g: 4.9
-    sodium_mg: 443
+    sodium_mg: 404
     availableCarb_g: 8.3
   glycemic:
     gi: 28
@@ -116,8 +107,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 48
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -128,13 +119,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.8
+    nrf: 47.3
     nr: 65.7
-    lim: 18.9
+    lim: 18.4
     penalties:
       satFat: 12.8
       freeSugar: 0
-      sodium: 6.1
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -217,7 +208,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Preheat the oven to 185-190 °C. Prepare an ovenproof pan at least 27 cm in diameter and grease it with 1 tablespoon of olive oil.
-2. Wash the cherry tomatoes and cut them in half. Wash the broccoli and break it into small florets. Finely grate the Edam. In a large bowl, beat the 8 eggs, add the oat milk, grated cheese, broccoli florets, halved tomatoes, salt and pepper, and mix thoroughly.
+2. Wash the cherry tomatoes and cut them in half. Wash the broccoli and break it into small florets. Finely grate the Edam. In a large bowl, beat the 8 eggs, add the oat milk, grated cheese, broccoli florets, halved tomatoes and pepper, and mix thoroughly.
 3. Pour the egg mixture into the prepared pan. Place it in the oven and bake for 40-45 minutes at 185-190 °C until the top is golden brown and the egg has set.
 4. After baking, take the frittata out of the oven, cut it into 4 portions and serve fresh.
 5. **Tip:** Sprinkle the frittata with finely chopped fresh chives when serving for an even fresher flavour.

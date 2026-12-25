@@ -65,15 +65,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.17
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 13.8
     fiber_g: 3.1
     sugar_g: 1.6
-    sodium_mg: 1342
+    sodium_mg: 197
     availableCarb_g: 10.7
   glycemic:
     gi: 34
@@ -132,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 59
   nutriScore:
-    grade: C
-    points: 5
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 3
-    band: low
-    nrf: 24.1
-    nr: 48.2
-    lim: 24.1
+    score: 5
+    band: moderate
+    nrf: 38.4
+    nr: 48.1
+    lim: 9.7
     penalties:
       satFat: 7.2
       freeSugar: 0
-      sodium: 16.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "eggs"
@@ -225,7 +216,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Start the bay leaf sauce: heat the olive oil in a small saucepan, add the whole-wheat flour and cook over low heat for 1 minute into a pale roux. Add the bay leaves, then gradually pour in about 150 ml lukewarm water, whisking until smooth.
-2. Stir in the sour cream: lower the heat, add the silky sour cream, the salt, freshly ground black pepper and a pinch of sweet paprika. Bring to a gentle simmer, stirring, for 2–3 minutes until thick and velvety. Finally season with 1 teaspoon (about 5 ml) of the vinegar for a pleasant tang, then keep the sauce warm over the lowest heat.
+2. Stir in the sour cream: lower the heat, add the silky sour cream, the freshly ground black pepper and a pinch of sweet paprika. Bring to a gentle simmer, stirring, for 2–3 minutes until thick and velvety. Finally season with 1 teaspoon (about 5 ml) of the vinegar for a pleasant tang, then keep the sauce warm over the lowest heat.
 3. Poach the eggs: bring water to the boil in a deeper pan, then turn it down to a gentle simmer. Add the remaining 25 ml vinegar to the water. Crack the eggs one by one into small bowls. Stir a whirlpool into the centre of the water with a spoon and gently slide in the eggs. Simmer quietly for 3–3½ minutes, until the whites have set but the yolks are still runny and creamy. Lift them out with a slotted spoon and drain on kitchen paper.
 4. To serve, spoon the hot seasoned sour cream sauce into deep plates and remove the bay leaves. Carefully set the soft, wobbly poached eggs on top. Sprinkle with finely chopped fresh parsley and a breath of paprika. Serve at once with fresh toasted sourdough bread.
 5. Use the freshest eggs you can for poaching, as their whites hold together better in the water.

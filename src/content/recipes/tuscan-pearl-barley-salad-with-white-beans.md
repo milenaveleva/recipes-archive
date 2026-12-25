@@ -92,16 +92,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 91
     fiber_g: 13.9
     sugar_g: 13.7
-    sodium_mg: 759
+    sodium_mg: 186
     availableCarb_g: 77.1
   glycemic:
     gi: 55
@@ -162,26 +152,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 12
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.3
+    nrf: 41.2
     nr: 46.2
-    lim: 8.9
+    lim: 5
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 5.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -266,9 +256,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Rinse the barley thoroughly in cold water, then cook it in three times its volume of lightly salted water for about 25–30 minutes until springy and al dente. Drain and leave to cool until lukewarm.
+2. Rinse the barley thoroughly in cold water, then cook it in three times its volume of water for about 25–30 minutes until springy and al dente. Drain and leave to cool until lukewarm.
 3. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes until golden and fragrant, then tip them into a small bowl to cool.
-4. Make the Tuscan dressing in a small bowl: whisk the olive oil with the freshly squeezed lemon juice, the finely grated lemon zest, the crushed garlic, and salt and freshly ground black pepper until smooth.
+4. Make the Tuscan dressing in a small bowl: whisk the olive oil with the freshly squeezed lemon juice, the finely grated lemon zest, the crushed garlic, and freshly ground black pepper until smooth.
 5. Halve the cherry tomatoes and cut the sun-dried tomatoes into thin strips. Rinse and drain the white beans well.
 6. In a large salad bowl toss the lukewarm barley with the white beans, cherry tomatoes, sun-dried tomatoes and fresh rocket. Pour over the olive oil and lemon dressing and mix gently.
 7. Divide the salad between plates and sprinkle with the toasted pine nuts, fresh basil leaves and thinly shaved Parmesan. It makes a filling Italian main course, lukewarm or chilled.

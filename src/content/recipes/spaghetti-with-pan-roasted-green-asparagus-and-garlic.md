@@ -63,16 +63,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Seasoning and fat
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning and fat
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 65.7
     fiber_g: 10.2
     sugar_g: 4.9
-    sodium_mg: 220
+    sodium_mg: 182
     availableCarb_g: 55.4
   glycemic:
     gi: 48
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
+    nrf: 35.5
     nr: 41.7
-    lim: 6.6
+    lim: 6.3
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -230,9 +220,9 @@ createdAt: "2026-12-22"
 
 1. Snap or cut off the woody ends of the asparagus, then cut the stems diagonally into 3–4 cm pieces. Leave the tender tips whole.
 2. Peel the garlic and slice it thinly. Finely grate the zest of the lemon and squeeze the juice.
-3. Bring a large pot of lightly salted water to the boil. Add the spaghetti and cook it 1 minute less than the packet says, so it stays perfectly al dente. Before draining, scoop out a mug of the starchy pasta water.
+3. Bring a large pot of water to the boil. Add the spaghetti and cook it 1 minute less than the packet says, so it stays perfectly al dente. Before draining, scoop out a mug of the starchy pasta water.
 4. In a deep, wide frying pan, heat the 2 tablespoons of olive oil and half of the remaining olive oil over medium heat. Add the asparagus stems and tips and fry for 3–4 minutes, until bright green and crisp-tender.
-5. Add the sliced garlic and the chilli flakes and fry, stirring constantly, for 1 more minute, taking care that the garlic does not burn. Season with a little salt and freshly ground black pepper.
+5. Add the sliced garlic and the chilli flakes and fry, stirring constantly, for 1 more minute, taking care that the garlic does not burn. Season with a little freshly ground black pepper.
 6. Lift the hot spaghetti straight into the pan with the asparagus. Add about half a mug of the reserved pasta water, the rest of the olive oil, the lemon zest and 1 tablespoon of lemon juice.
 7. Turn off the heat and sprinkle in half the grated Parmesan. Toss quickly until the oil, pasta water and cheese form a glossy, creamy emulsion on the spaghetti. Add a little more pasta water if needed.
 8. Serve in deep plates, topped with the remaining Parmesan and a little more lemon zest. Serve hot.

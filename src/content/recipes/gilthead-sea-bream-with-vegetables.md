@@ -103,16 +103,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 432
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 44.3
     fiber_g: 7.4
     sugar_g: 7.3
-    sodium_mg: 414
+    sodium_mg: 376
     availableCarb_g: 36.9
   glycemic:
     gi: 55
@@ -147,13 +137,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.5
+    nrf: 55.9
     nr: 63.8
-    lim: 8.3
+    lim: 7.9
     penalties:
       satFat: 3.3
       freeSugar: 0.8
-      sodium: 4.2
+      sodium: 3.8
     coverage: 0.9
     energySources:
       - name: "whole gilthead sea bream (about 750 g)"
@@ -233,7 +223,7 @@ createdAt: "2026-12-22"
 2. Peel the onions, halve them and place them cut side down in the olive oil heated in a frying pan.
 3. Peel the potatoes, slice them about 5 mm thick and add them to the onions. Brown both sides evenly.
 4. Meanwhile, trim the pepper, cut it into rings about 2 cm wide and add it to the pan with the asparagus pieces.
-5. Season with salt, add the halved cherry tomatoes and a few whole parsley leaves. Fry everything together, then pour in the vegetable broth.
+5. Add the halved cherry tomatoes and a few whole parsley leaves. Fry everything together, then pour in the vegetable broth.
 6. Lay the fish pieces skin side down on the vegetables, cover and steam together for about 4 minutes. Do not stir: the fish should stay on top of the vegetables and cook only in the steam.
 7. Serve the fish on the dry-toasted bread, garnished with the vegetables and the juices left in the pan.
 8. Borettane onions give the dish a particularly sweet flavour; if you can't find them, shallots are an excellent substitute.

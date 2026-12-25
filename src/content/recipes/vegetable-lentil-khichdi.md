@@ -139,16 +139,6 @@ ingredients:
     fdcId: 9000110
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -189,7 +179,7 @@ nutrition:
     carbs_g: 100.8
     fiber_g: 12
     sugar_g: 6.8
-    sodium_mg: 633
+    sodium_mg: 51
     availableCarb_g: 88.1
   glycemic:
     gi: 58
@@ -201,25 +191,25 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 6
     band: moderate
-    nrf: 42
+    nrf: 46.5
     nr: 48.3
-    lim: 6.4
+    lim: 1.8
     penalties:
       satFat: 1.3
       freeSugar: 0
-      sodium: 5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -305,7 +295,7 @@ createdAt: "2026-11-14"
 1. **Preparation:** Rinse the brown basmati rice and red lentils thoroughly under cold running water in a sieve until the water runs completely clear, then drain. Peel the carrot and cut into small dice, and break the cauliflower into very small florets. Chop the onion, garlic and fresh ginger finely.
 2. **Cooking:** In a heavy-bottomed pot heat the olive oil over medium heat. Add the chopped onion and cook for 3-4 minutes until glassy. Then stir in the finely chopped garlic, grated ginger, ground cumin and ground turmeric and fry, stirring constantly, for about 1 minute until the spices smell wonderful.
 3. Add the drained brown basmati rice and red lentils to the spiced base and stir thoroughly so the spiced oil coats every grain. Stir in the diced carrot and small cauliflower florets too.
-4. Pour in about 900 ml of water (or vegetable broth), salt and sprinkle with freshly ground black pepper. Bring to the boil, then turn the heat to low, cover the pot and simmer for 35-40 minutes (brown basmati takes longer than white; add a little more water if it gets dry) until the lentils are creamy-soft and the rice has absorbed the spiced liquid. Stir occasionally so it does not stick.
-5. When the rice and lentils are tender, add the frozen green peas, the fresh baby spinach and the garam masala. Gently fold together, cover again and leave on the heat for another 2-3 minutes until the spinach leaves wilt slightly and the peas warm through. Taste and, if needed, adjust the seasoning with a little salt.
+4. Pour in about 900 ml of water (or vegetable broth) and sprinkle with freshly ground black pepper. Bring to the boil, then turn the heat to low, cover the pot and simmer for 35-40 minutes (brown basmati takes longer than white; add a little more water if it gets dry) until the lentils are creamy-soft and the rice has absorbed the spiced liquid. Stir occasionally so it does not stick.
+5. When the rice and lentils are tender, add the frozen green peas, the fresh baby spinach and the garam masala. Gently fold together, cover again and leave on the heat for another 2-3 minutes until the spinach leaves wilt slightly and the peas warm through. Taste and, if needed, adjust the seasoning.
 6. **Serving:** Take the pot off the heat and serve the warm, creamy khichdi in deep bowls. Sprinkle generously with fresh chopped cilantro and drizzle with freshly squeezed lemon juice. A spoon of cooling plain yogurt or crispy Indian papadum goes excellently with it.
 7. The texture of the khichdi can be adjusted to taste: if you want a softer, creamier, risotto-like one-pot, add another 100-150 ml of hot water or broth at the end of cooking. By the next day the rice and lentils thicken further, so when reheating it is worth loosening with a little water.

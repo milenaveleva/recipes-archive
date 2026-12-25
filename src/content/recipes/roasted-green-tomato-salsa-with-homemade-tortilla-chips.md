@@ -65,16 +65,6 @@ ingredients:
     fdcId: 174081
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 134
@@ -85,7 +75,7 @@ nutrition:
     carbs_g: 22
     fiber_g: 4.8
     sugar_g: 5.2
-    sodium_mg: 508
+    sodium_mg: 222
     availableCarb_g: 17.2
   glycemic:
     gi: 50
@@ -96,26 +86,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 7
     band: high
-    nrf: 54.1
-    nr: 77.9
-    lim: 23.8
+    nrf: 63.3
+    nr: 77.8
+    lim: 14.5
     penalties:
       satFat: 6.3
       freeSugar: 1
-      sodium: 16.5
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -187,6 +177,6 @@ createdAt: "2026-12-22"
 
 1. Wash the tomatoes well and halve them. Place them cut side down on a lined baking tray. Add the garlic cloves and the halved jalapeños.
 2. Preheat the oven to 180 °C and roast the vegetables for about 20 minutes until soft and lightly charred.
-3. After roasting, peel the tomatoes, then finely chop all the roasted vegetables (or pulse them coarsely in a food processor). Add the lime juice, salt and finely chopped coriander. Mix well and chill before serving so the flavours meld.
+3. After roasting, peel the tomatoes, then finely chop all the roasted vegetables (or pulse them coarsely in a food processor). Add the lime juice and finely chopped coriander. Mix well and chill before serving so the flavours meld.
 4. For the chips, cut the tortillas into triangles. Spread them on a baking tray and bake at 200 °C for a few minutes until golden and crisp. Watch them, as they burn quickly. They crisp up fully once cooled.
 5. For a creamier salsa, blend in half a ripe avocado.

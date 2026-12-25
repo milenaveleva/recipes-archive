@@ -106,16 +106,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
-  - raw: 1½ tsp salt
-    group: Seasoning and fat
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 607
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 75
     fiber_g: 11.7
     sugar_g: 5.4
-    sodium_mg: 1200
+    sodium_mg: 342
     availableCarb_g: 63.3
   glycemic:
     gi: 62
@@ -137,26 +127,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.4
+    nrf: 41.6
     nr: 50.5
-    lim: 15.1
+    lim: 8.9
     penalties:
       satFat: 6.3
       freeSugar: 0.1
-      sodium: 8.6
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -234,10 +224,10 @@ createdAt: "2026-12-22"
 
 1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel and grate the potatoes and half the onion into a bowl, then squeeze out the excess liquid.
-3. Mix in the flour, the eggs and a pinch of salt until evenly combined.
+3. Mix in the flour and the eggs until evenly combined.
 4. Heat the sunflower oil in a frying pan and shape large, flat pancakes from the mixture. Fry both sides until golden and crisp, then drain on kitchen paper.
 5. In another frying pan, heat a little of the oil and fry the remaining finely chopped onion. Add the rinsed beans and the tomato purée.
-6. Season with salt and simmer gently for 8–10 minutes until thick and saucy.
+6. Simmer gently for 8–10 minutes until thick and saucy.
 7. Pile the chilli beans onto half of each warm rösti, fold the other half over, then top with sour cream and sprinkle with grated trappista. Serve straight away.
 8. The rösti gets really crisp if you squeeze the grated potato thoroughly before mixing.
 9. Sprinkle with fresh dill or chives for an even fresher finish.

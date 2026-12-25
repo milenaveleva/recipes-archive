@@ -96,16 +96,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: For frying and flavour
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 150 g apricot fruit spread, no added sugar
     group: To decorate and serve
     quantity: 150
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 83.1
     fiber_g: 6
     sugar_g: 40.4
-    sodium_mg: 621
+    sodium_mg: 583
     availableCarb_g: 77.1
   glycemic:
     gi: 64
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.2
+    nrf: 27.4
     nr: 48.3
-    lim: 21.1
+    lim: 20.8
     penalties:
       satFat: 7.2
       freeSugar: 10
-      sodium: 3.9
+      sodium: 3.7
     coverage: 0.9
     energySources:
       - name: "whole-wheat braided loaf"
@@ -250,7 +240,7 @@ createdAt: "2026-12-22"
 4. Make the quark cream: mash the quark with a fork and mix it with the other 2 yolks, 30 g of the honey, the rest of the vanilla extract, the finely grated zest of the well-washed lemon and a teaspoon of lemon juice.
 5. Heat the olive oil in a large frying pan over medium heat. Dip the bread slices in the vanilla milk-and-egg mixture (don't soak them too long or they will fall apart), then fry both sides for 1–2 minutes until golden.
 6. Arrange the fried slices side by side in a greased baking dish. Spread the lemony quark cream evenly over them, then dot generously with apricot fruit spread.
-7. Start whisking the 4 egg whites with a pinch of salt, then gradually add the remaining 30 g of honey and whisk to a stiff, glossy meringue that holds peaks.
+7. Start whisking the 4 egg whites, then gradually add the remaining 30 g of honey and whisk to a stiff, glossy meringue that holds peaks.
 8. Spread the meringue over the quark cream and fruit spread (or pipe a lattice on top from a piping bag), then bake at 180 °C for 12–15 minutes until the peaks of the meringue are beautifully golden.
 9. Leave to cool for 5 minutes, drizzle with the 15 g honey and serve lukewarm with a little extra apricot fruit spread.
 10. To pipe the lattice, fill a piping bag with a plain nozzle with the stiff meringue and pipe diagonal lines over the bread; fill the gaps with a little more apricot fruit spread for the authentic Rákóczi look.

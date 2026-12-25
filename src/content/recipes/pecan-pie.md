@@ -107,17 +107,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    group: Filling
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1½ tsp alcohol-free vanilla extract
     group: Filling
     quantity: 1.5
@@ -169,7 +158,7 @@ nutrition:
     carbs_g: 79.8
     fiber_g: 9.1
     sugar_g: 57.1
-    sodium_mg: 107
+    sodium_mg: 11
     availableCarb_g: 70.7
   glycemic:
     gi: 57
@@ -192,13 +181,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.1
-    nr: 25
-    lim: 19.9
+    nrf: 5.5
+    nr: 24.9
+    lim: 19.4
     penalties:
       satFat: 8
       freeSugar: 11.3
-      sodium: 0.5
+      sodium: 0.1
     coverage: 0.99
     energySources:
       - name: "pecan halves"
@@ -271,7 +260,7 @@ updatedAt: "2026-12-22"
 1. Heat the oven to 180°C (350°F).
 2. For the crust, whisk the almond flour, oat flour and tapioca flour together, then work in the honey. Add the cold water a spoonful at a time until the dough holds together and feels smooth rather than sticky.
 3. Press the dough over the base and up the sides of a 23 cm (9-inch) pie dish, flattening the bottom with the base of a glass. Prick it a few times with a fork and chill it while you make the filling.
-4. Whisk the coconut milk, arrowroot, honey, salt (if using) and vanilla in a jug until no lumps remain.
+4. Whisk the coconut milk, arrowroot, honey and vanilla in a jug until no lumps remain.
 5. Warm the olive oil in a saucepan over medium-high heat, add the pecans and stir for about 30 seconds to toast them. Pour in the coconut milk mixture and keep stirring until it simmers and starts to thicken, then take it off the heat.
 6. Pour the filling into the crust and bake for about 30 minutes, until the centre looks set and the pastry has browned. If the edges darken before 20 minutes are up, shield them with foil.
 7. Let the pie cool at room temperature for at least 3 hours. For cleaner slices, chill it overnight and give it 30 to 60 minutes out of the fridge before serving, with whipped coconut cream if you like.

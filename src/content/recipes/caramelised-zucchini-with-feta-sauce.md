@@ -84,15 +84,6 @@ ingredients:
     fdcId: 173475
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 10.3
     fiber_g: 2.8
     sugar_g: 7.6
-    sodium_mg: 765
+    sodium_mg: 688
     availableCarb_g: 7.5
   glycemic:
     gi: 13
@@ -134,15 +125,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 4
-    band: low
-    nrf: 31.6
+    score: 5
+    band: moderate
+    nrf: 32.7
     nr: 55.8
-    lim: 24.2
+    lim: 23.2
     penalties:
       satFat: 13.7
       freeSugar: 0
-      sodium: 10.6
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -223,6 +214,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the zucchini, pat dry and halve lengthways. With a sharp knife, score a close diagonal lattice into the cut sides without cutting through the skin. Salt them well, rubbing the salt gently into the cuts. Leave for 30 minutes so the zucchini sweat out their excess water. Meanwhile preheat the oven to 190 °C.
+1. Wash the zucchini, pat dry and halve lengthways. With a sharp knife, score a close diagonal lattice into the cut sides without cutting through the skin. Meanwhile preheat the oven to 190 °C.
 2. Pat the zucchini completely dry with paper towels. Heat a little of the olive oil in an ovenproof frying pan and lay the zucchini in it cut side down. Sear over high heat for about 5 minutes, until golden and caramelised. Turn and cook the other side for 5 minutes. Put the pan in the preheated oven for 5 minutes, then turn the zucchini back onto their cut side and bake for a further 5 minutes, until completely tender.
-3. While the zucchini bake, make the sauce. Put the yogurt, the remaining olive oil, the fresh herbs (parsley, basil, mint), the garlic and 50 g of the feta in a food processor. Season with salt and pepper and blend until smooth. Spread the sauce on a plate, lay the zucchini on top and finish with the remaining crumbled feta and fresh parsley. Toasted pistachios are an optional garnish.
+3. While the zucchini bake, make the sauce. Put the yogurt, the remaining olive oil, the fresh herbs (parsley, basil, mint), the garlic and 50 g of the feta in a food processor. Season with pepper and blend until smooth. Spread the sauce on a plate, lay the zucchini on top and finish with the remaining crumbled feta and fresh parsley. Toasted pistachios are an optional garnish.

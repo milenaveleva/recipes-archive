@@ -1,6 +1,6 @@
 ---
 title: Potato & Vegetable Breakfast Scramble
-description: An egg-free breakfast scramble of potato flakes coloured with turmeric and seasoned with black salt, folded together with sautéed onion, zucchini, red pepper and burst cherry tomatoes.
+description: An egg-free breakfast scramble of potato flakes coloured with turmeric, folded together with sautéed onion, zucchini, red pepper and burst cherry tomatoes.
 imageUrl: https://www.medicalmedium.com/blog-images-optimised/veggie-and-cheese-scramble.jpg
 imageAlt: Potato & Vegetable Breakfast Scramble
 source:
@@ -59,25 +59,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: fried
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
-  - raw: ½ tsp kala namak black salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: kala namak black salt
-    note: optional
-    grams: 2.5
-    milliliters: 2.46446
-    fdcId: 9000159
-    matchConfidence: high
-    cooking: fried
   - raw: 160 g sweet onion, chopped (optional)
     quantity: 160
     unit: g
@@ -133,7 +114,7 @@ nutrition:
     carbs_g: 114.4
     fiber_g: 11.9
     sugar_g: 12.8
-    sodium_mg: 1098
+    sodium_mg: 49
     availableCarb_g: 101.7
   glycemic:
     gi: 65
@@ -145,25 +126,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.1
-    nr: 73.6
-    lim: 10.5
+    nrf: 72.4
+    nr: 73.5
+    lim: 1.2
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 9.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potato flakes"
@@ -236,7 +217,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Pour the water into a large frying pan and add the potato flakes, cumin, turmeric, garlic powder, sea salt and black salt.
+1. Pour the water into a large frying pan and add the potato flakes, cumin, turmeric and garlic powder.
 2. Set the pan over medium-high heat and cook, folding gently rather than stirring and breaking up any big lumps, until the mixture is cooked through and looks like scrambled egg. Take off the heat.
 3. In a second pan, cook the onion, zucchini, red pepper and tomatoes for 8–10 minutes until soft and the tomatoes start to burst, adding a splash of water if they stick.
 4. Fold the vegetables into the scramble and serve straight away, scattered with parsley.

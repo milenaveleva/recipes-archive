@@ -73,14 +73,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -99,7 +91,7 @@ nutrition:
     carbs_g: 67
     fiber_g: 8.4
     sugar_g: 3.5
-    sodium_mg: 410
+    sodium_mg: 28
     availableCarb_g: 58.6
   glycemic:
     gi: 77
@@ -111,7 +103,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -121,15 +113,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.1
+    score: 7
+    band: high
+    nrf: 46.7
     nr: 49.9
-    lim: 6.8
+    lim: 3.2
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 3.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "roasting potatoes"
@@ -206,9 +198,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Halve the potatoes, cutting larger ones into 3-4 pieces, and boil them in well-salted water until tender.
+1. Halve the potatoes, cutting larger ones into 3-4 pieces, and boil them in water until tender.
 2. Wash and chop the fresh herbs.
 3. Warm half of the olive oil, toss the boiled potatoes in it, then roast them in a 180 °C oven until lightly golden.
 4. Meanwhile, warm the rest of the olive oil in a frying pan big enough to hold all the potatoes and stir in the herbs.
-5. Toss the roasted potatoes in the herb oil, season with salt and pepper if needed, and serve topped with more fresh herbs.
+5. Toss the roasted potatoes in the herb oil, season with pepper if needed, and serve topped with more fresh herbs.
 6. Any fresh herb works, even sage, basil or tarragon, but go carefully with thyme or rosemary because their flavour is very strong.

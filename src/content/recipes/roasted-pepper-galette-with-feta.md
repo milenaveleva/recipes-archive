@@ -111,16 +111,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Seasoning and pantry
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 44.8
     fiber_g: 6.6
     sugar_g: 4.6
-    sodium_mg: 1302
+    sodium_mg: 730
     availableCarb_g: 37.2
   glycemic:
     gi: 60
@@ -153,25 +143,25 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 14
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.8
+    nrf: 40
     nr: 54.9
-    lim: 19.1
+    lim: 14.8
     penalties:
       satFat: 9.4
       freeSugar: 0
-      sodium: 9.7
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -184,7 +174,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 134
-    manganese: 86
+    manganese: 85
     riboflavin: 47
     vitE: 38
     selenium: 38
@@ -252,10 +242,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour with a pinch of salt in a bowl, then rub in the olive oil until the mixture looks like crumbs.
+1. Mix the flour in a bowl, then rub in the olive oil until the mixture looks like crumbs.
 2. Add 2–3 tablespoons of ice-cold water and quickly bring it together into a smooth ball of dough. Wrap it and chill it for at least 30 minutes.
-3. Wash and deseed the pointed peppers and cut them into thin rings or long strips. Heat 1 tablespoon of the olive oil in a frying pan, add the crushed garlic and the peppers, and fry over medium heat for 4–5 minutes until slightly softened. Season with salt and pepper and sprinkle with the oregano.
-4. In a small bowl, mix the ricotta with half of the crumbled feta, a pinch of salt and pepper, and the remaining tablespoon of olive oil.
+3. Wash and deseed the pointed peppers and cut them into thin rings or long strips. Heat 1 tablespoon of the olive oil in a frying pan, add the crushed garlic and the peppers, and fry over medium heat for 4–5 minutes until slightly softened. Season with pepper and sprinkle with the oregano.
+4. In a small bowl, mix the ricotta with half of the crumbled feta and a pinch of pepper, and the remaining tablespoon of olive oil.
 5. Roll the chilled dough out on lightly floured baking paper into a circle about 30 cm across. Spread it with the ricotta cream, leaving a 4 cm border free all round.
 6. Spread the peppers over the cream and scatter the rest of the feta on top. Loosely fold the free edges of the pastry over the filling, making rustic pleats.
 7. Beat the egg with a fork and brush it over the folded pastry edges so they bake golden brown.

@@ -94,13 +94,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -118,7 +111,7 @@ nutrition:
     carbs_g: 41.8
     fiber_g: 7.5
     sugar_g: 4.6
-    sodium_mg: 423
+    sodium_mg: 41
     availableCarb_g: 34.3
   glycemic:
     gi: 49
@@ -130,25 +123,25 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 53.6
-    nr: 61.8
-    lim: 8.1
+    nrf: 59.1
+    nr: 61.7
+    lim: 2.6
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 6.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -232,5 +225,5 @@ createdAt: "2026-11-14"
 4. Add the diced potatoes, carrots, bay leaves, red lentils and 750 ml water to the pan. Bring to the boil over high heat, then reduce the heat and cook uncovered for 15-20 minutes until the vegetables are tender.
 5. Meanwhile, finely chop the fresh parsley.
 6. When the cooking time is up, remove the bay leaves. Ladle a third of the soup into a small bowl and purée the rest smooth in the pan with a hand blender.
-7. Pour the reserved chunky part back into the puréed soup and stir in the chopped parsley. Season with salt and pepper and serve, divided into 3 portions.
+7. Pour the reserved chunky part back into the puréed soup and stir in the chopped parsley. Season with pepper and serve, divided into 3 portions.
 8. When serving, a little lemon juice or a spoonful of plant-based sour cream makes the soup even creamier and tangier.

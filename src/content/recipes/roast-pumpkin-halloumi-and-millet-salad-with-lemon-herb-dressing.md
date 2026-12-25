@@ -173,14 +173,6 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Dressing
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Dressing
     item: black pepper
@@ -199,7 +191,7 @@ nutrition:
     carbs_g: 76.5
     fiber_g: 12.4
     sugar_g: 22.5
-    sodium_mg: 524
+    sodium_mg: 429
     availableCarb_g: 64.1
   glycemic:
     gi: 51
@@ -221,15 +213,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 67.2
+    nrf: 67.9
     nr: 79
-    lim: 11.8
+    lim: 11.1
     penalties:
       satFat: 7.7
       freeSugar: 0.2
-      sodium: 3.9
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "kabocha squash"
@@ -308,7 +300,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Simmer the brown lentils in plenty of water until tender, about 20–30 minutes; drain.
-2. Cook the millet in plenty of boiling salted water until tender; drain.
+2. Cook the millet in plenty of boiling water until tender; drain.
 3. Heat the oven to 180 °C. Toss the pumpkin with the oil, cumin, cinnamon and paprika, spread on a lined tray and roast for about 45 minutes, until tender.
 4. Meanwhile, put the lentils, millet, currants and rocket in a large salad bowl.
 5. Toast the pumpkin seeds in a dry frying pan, stirring, until golden, and add them to the bowl.

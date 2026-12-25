@@ -100,16 +100,6 @@ ingredients:
     fdcId: 169412
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and crisp topping
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning and crisp topping
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 40.3
     fiber_g: 8.7
     sugar_g: 7.7
-    sodium_mg: 1517
+    sodium_mg: 945
     availableCarb_g: 31.4
   glycemic:
     gi: 64
@@ -142,25 +132,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 2
-    band: poor
-    nrf: 17.2
-    nr: 42.2
-    lim: 25
+    score: 3
+    band: low
+    nrf: 22.5
+    nr: 42.1
+    lim: 19.7
     penalties:
       satFat: 10.8
       freeSugar: 0
-      sodium: 14.2
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "feta"
@@ -242,7 +232,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat) and lightly oil a medium baking tin or ovenproof dish with olive oil.
 2. Wash the aubergines and potatoes and cut both into even slices about 3–4 mm thick (a mandoline helps). Mix the chopped garlic with 2 tbsp olive oil.
-3. In a bowl, crumble the feta, stir in the Greek yogurt and the finely chopped mint, and season with pepper. In a small bowl, mix the flour with the salt and the rest of the black pepper.
+3. In a bowl, crumble the feta, stir in the Greek yogurt and the finely chopped mint, and season with pepper. In a small bowl, mix the flour with the rest of the black pepper.
 4. Lay a layer of thin potato slices in the bottom of the dish, dust lightly with the seasoned flour and brush with a little garlic oil.
 5. Add a layer of aubergine slices, dust with a little flour too, and spread a third of the minty feta cream over them. Repeat the layers (potato, garlic oil, aubergine, feta cream) until everything is used up, finishing with a mixed top layer of potato and aubergine.
 6. Drizzle the top with the remaining olive oil, sprinkle with the sesame seeds and cover the dish with foil. Bake at 180 °C for 40 minutes until the vegetables are meltingly tender.

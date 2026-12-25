@@ -244,25 +244,11 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste (for the filling)
-    item: salt, to taste
-    note: for the filling
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
     grams: 0.5
     fdcId: 170931
-    matchConfidence: medium
-    cooking: boiled
-  - raw: salt, to taste (for the cabbage base)
-    item: salt, to taste
-    note: for the cabbage base
-    grams: 3
-    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: freshly ground black pepper, to taste
@@ -282,7 +268,7 @@ nutrition:
     carbs_g: 55.8
     fiber_g: 16.4
     sugar_g: 10
-    sodium_mg: 2966
+    sodium_mg: 2393
     availableCarb_g: 39.3
   glycemic:
     gi: 54
@@ -294,7 +280,7 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -306,13 +292,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
+    nrf: 45.3
     nr: 70.3
-    lim: 29.9
+    lim: 25
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 25.7
+      sodium: 20.7
     coverage: 1
     energySources:
       - name: "oil"
@@ -325,7 +311,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 95
-    manganese: 93
+    manganese: 92
     selenium: 73
     vitK: 64
     vitC: 59
@@ -396,10 +382,10 @@ createdAt: "2026-11-14"
 
 1. Cut the mushrooms into roughly 1 cm cubes and sear them in a dry, hot pan.
 2. When the mushrooms have nice colour, add the oil, chopped onion and thinly sliced garlic and keep frying.
-3. Add the meat substitute, season with salt, pepper, sweet and smoked paprika and caraway, and sprinkle with the soy sauce. After a short fry the base of the filling is done.
+3. Add the meat substitute, season with pepper, sweet and smoked paprika and caraway, and sprinkle with the soy sauce. After a short fry the base of the filling is done.
 4. Add the pre-cooked rice to this base, mix and leave to cool. Once cool, add the eggs and mix again.
 5. For the cabbage base, sauté the chopped onion in oil in a pot over medium-high heat, add the garlic and fry briefly. Then spoon in the tomato paste and fry until golden brown.
-6. Sprinkle with caraway and paprika, season with salt and pepper and, after stirring, add the shredded sauerkraut. (Taste the sauerkraut first; if it is too sour, rinse it once.)
+6. Sprinkle with caraway and paprika, season with pepper and, after stirring, add the shredded sauerkraut. (Taste the sauerkraut first; if it is too sour, rinse it once.)
 7. Mix the cabbage base with the onion base, add water and simmer over medium heat while you stuff the leaves.
 8. Thinly slice off the thick stem part of the stuffing leaves and place an oblong, meatball-sized portion of filling at the bottom of each. Roll up and tuck in any overhanging parts.
 9. When all are stuffed, lift out half of the cabbage base and arrange the stuffed cabbage rolls on the cabbage left in the pot. Cover with the removed cabbage, add water to almost cover the rolls and cook covered for 1 hour over low heat.

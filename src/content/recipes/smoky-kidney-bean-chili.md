@@ -161,13 +161,6 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: freshly ground black pepper, to taste (optional)
     item: freshly ground black pepper, to taste
     note: optional
@@ -204,7 +197,7 @@ nutrition:
     carbs_g: 52.8
     fiber_g: 12.5
     sugar_g: 11.9
-    sodium_mg: 662
+    sodium_mg: 567
     availableCarb_g: 40.1
   glycemic:
     gi: 35
@@ -216,7 +209,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -228,13 +221,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.2
+    nrf: 76.7
     nr: 87.3
-    lim: 12.1
+    lim: 10.6
     penalties:
       satFat: 0.4
       freeSugar: 1
-      sodium: 10.6
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "kidney beans"
@@ -323,7 +316,7 @@ updatedAt: "2026-12-22"
 3. Add the garlic for 1 minute, then stir in the tomato paste and cook for 1–2 minutes until it darkens.
 4. Add the crushed tomatoes, beans, broth, spices, oregano and coconut aminos, stir well and bring to a gentle simmer.
 5. Cook uncovered on low for 25–35 minutes, stirring now and then, until thick but still saucy; add a splash of water if it gets too dry.
-6. Season with salt and pepper and finish with lime juice and cilantro.
+6. Season with pepper and finish with lime juice and cilantro.
 7. No chipotle? Use ¼ tsp smoked paprika and a little extra cayenne.
 8. Use less cayenne and chipotle for a milder pot.
 9. It tastes even better the next day, keeps for 5 days in the fridge and freezes for up to 3 months.

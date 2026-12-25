@@ -120,13 +120,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -144,7 +137,7 @@ nutrition:
     carbs_g: 66.2
     fiber_g: 8.3
     sugar_g: 10.5
-    sodium_mg: 104
+    sodium_mg: 8
     availableCarb_g: 57.6
   glycemic:
     gi: 46
@@ -161,20 +154,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 9
     band: excellent
-    nrf: 102.6
+    nrf: 103.8
     nr: 105.1
-    lim: 2.4
+    lim: 1.2
     penalties:
       satFat: 1
       freeSugar: 0.2
-      sodium: 1.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -185,7 +178,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 170
-    manganese: 87
+    manganese: 86
     copper: 66
     vitB6: 47
     magnesium: 44
@@ -195,7 +188,7 @@ nutrition:
     riboflavin: 29
     zinc: 28
     vitE: 25
-    iron: 24
+    iron: 23
     potassium: 22
     vitK: 18
     niacin: 18
@@ -259,5 +252,5 @@ updatedAt: "2026-12-22"
 
 1. Rinse the quinoa, then simmer it in about twice its volume of water for 15–20 minutes until tender and the water is absorbed. Spread out to cool.
 2. Chop the vegetables and toss them with the cooled quinoa, garlic, thyme, lemon juice, zest and cumin.
-3. Season with salt and pepper and adjust the lemon and jalapeño to taste.
+3. Season with pepper and adjust the lemon and jalapeño to taste.
 4. For a warm salad, stir the vegetables and dressing through the quinoa as soon as it is cooked and eat straight away.

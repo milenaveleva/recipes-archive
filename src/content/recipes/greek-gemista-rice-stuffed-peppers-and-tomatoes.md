@@ -106,16 +106,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Stuffed vegetables and filling
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Stuffed vegetables and filling
     quantity: 1
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 64.2
     fiber_g: 7.3
     sugar_g: 14.1
-    sodium_mg: 1141
+    sodium_mg: 569
     availableCarb_g: 55.5
   glycemic:
     gi: 54
@@ -178,25 +168,25 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 8
     band: high
-    nrf: 74
+    nrf: 78.8
     nr: 89.6
-    lim: 15.6
+    lim: 10.8
     penalties:
       satFat: 6.1
       freeSugar: 0
-      sodium: 9.5
+      sodium: 4.7
     coverage: 0.75
     energySources:
       - name: "short-grain brown rice"
@@ -280,7 +270,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 190 °C. Wash the vegetables. Cut the tops off the kápia peppers and the tomatoes and set the tops aside. Remove the seeds from the peppers, carefully scoop the insides of the tomatoes into a bowl and chop the flesh with a fork or knife.
 2. Heat half of the extra virgin olive oil (2 tablespoons) in a large frying pan and cook the finely chopped onion for 3–4 minutes until translucent. Add the crushed garlic and the pine nuts and fry for another 1–2 minutes until fragrant.
-3. Stir in the rinsed rice, the scooped-out tomato flesh, the chopped canned tomatoes, the dried oregano and the finely chopped fresh mint and parsley. Season with salt and black pepper. Add about 100 ml of water and simmer over low heat for 8–10 minutes, until the rice is half-tender and has soaked up the flavours.
+3. Stir in the rinsed rice, the scooped-out tomato flesh, the chopped canned tomatoes, the dried oregano and the finely chopped fresh mint and parsley. Season with black pepper. Add about 100 ml of water and simmer over low heat for 8–10 minutes, until the rice is half-tender and has soaked up the flavours.
 4. Stand the hollowed peppers and tomatoes snugly side by side in an oiled baking tray or ovenproof dish. Fill them with the herby rice mixture, leaving a little space at the top because the rice will swell further as it bakes.
 5. Put the tops back on the vegetables. Drizzle with the remaining olive oil (2 tablespoons), then pour about 50–100 ml of water into the bottom of the tray so the vegetables steam gently and stay juicy.
 6. Cover the tray with foil and bake at 190 °C for 35 minutes. Then remove the foil and bake for another 15–20 minutes, until the skins of the vegetables are lightly browned and caramelised. Leave to rest for 10 minutes before serving, then crumble fresh feta over the top.

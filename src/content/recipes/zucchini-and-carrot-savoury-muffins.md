@@ -73,15 +73,6 @@ ingredients:
     fdcId: 84002448
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 145
@@ -92,7 +83,7 @@ nutrition:
     carbs_g: 15.5
     fiber_g: 2.5
     sugar_g: 0.9
-    sodium_mg: 72
+    sodium_mg: 57
     availableCarb_g: 13
   glycemic:
     gi: 67
@@ -115,13 +106,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.8
+    nrf: 39.2
     nr: 46.2
-    lim: 7.4
+    lim: 6.9
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 2.2
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -181,7 +172,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Finely grate the zucchini and carrot and squeeze out the excess liquid.
-2. In a bowl, mix the eggs, oil and salt, then fold in the grated vegetables.
+2. In a bowl, mix the eggs and oil, then fold in the grated vegetables.
 3. Add the flour mixed with the baking powder and half of the cheese, and stir into a smooth batter.
 4. Fill a muffin tin and sprinkle the tops with the remaining cheese.
 5. Bake in a preheated oven at 180 °C for about 20 minutes.

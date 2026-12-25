@@ -109,16 +109,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: For the lemon-olive oil dressing
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: For the lemon-olive oil dressing
     quantity: 1
@@ -165,7 +155,7 @@ nutrition:
     carbs_g: 85.4
     fiber_g: 14
     sugar_g: 8.5
-    sodium_mg: 1509
+    sodium_mg: 927
     availableCarb_g: 71.4
   glycemic:
     gi: 40
@@ -176,8 +166,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -189,13 +179,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
+    nrf: 38.3
     nr: 50.5
-    lim: 15.8
+    lim: 12.2
     penalties:
       satFat: 5.7
       freeSugar: 0.7
-      sodium: 9.4
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "green lentils"
@@ -280,10 +270,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Cooking the lentils and preparing the ingredients:** Rinse the lentils thoroughly in cold water in a sieve, then put them in a pot with plenty of lightly salted water. Bring to a boil, then cook over moderate heat until al dente (about 18–20 minutes), taking care that the grains stay tender but don't burst. Drain, rinse with cold water to stop the cooking, and let drain completely and cool.
+1. **Cooking the lentils and preparing the ingredients:** Rinse the lentils thoroughly in cold water in a sieve, then put them in a pot with plenty of water. Bring to a boil, then cook over moderate heat until al dente (about 18–20 minutes), taking care that the grains stay tender but don't burst. Drain, rinse with cold water to stop the cooking, and let drain completely and cool.
 2. While the lentils cool, prepare the vegetables. Quarter the cherry tomatoes, halve the cucumber lengthwise, scoop out the watery seeds with a spoon and cut into small cubes. Slice the spring onions thinly. Pick the parsley and mint leaves off the thicker stems and chop them very finely with a sharp knife.
 3. **Toasting the pine nuts and making the dressing:** Toast the pine nuts in a dry pan over medium heat for 2–3 minutes until golden and fragrant, shaking the pan constantly, then tip them into a small bowl to cool.
-4. In a small bowl, mix the freshly squeezed lemon juice, the finely crushed garlic, ground cumin, fine salt and ground black pepper. Drizzle in the extra virgin olive oil in a thin stream while whisking into a smooth emulsion.
+4. In a small bowl, mix the freshly squeezed lemon juice, the finely crushed garlic, ground cumin and ground black pepper. Drizzle in the extra virgin olive oil in a thin stream while whisking into a smooth emulsion.
 5. **Assembly and serving:** In a spacious mixing bowl, combine the cooled lentils, diced tomatoes, cucumber and spring onions. Pour over the lemon dressing and toss thoroughly. Finally add the generous amount of fresh parsley and mint and fold in gently.
 6. Serve the lentil tabbouleh on a large platter or in deep plates. Crumble the creamy feta on top and sprinkle with the golden pine nuts. Warm the pitas in a pan until soft, cut into wedges and serve alongside the salad.
 7. The secret of lentil tabbouleh is lots of fresh herbs: fold the parsley and mint into the salad right before serving so they stay fresh, crisp and bright green.

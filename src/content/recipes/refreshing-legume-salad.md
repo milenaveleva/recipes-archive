@@ -129,13 +129,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 362
@@ -146,7 +139,7 @@ nutrition:
     carbs_g: 44.7
     fiber_g: 9.9
     sugar_g: 5.2
-    sodium_mg: 204
+    sodium_mg: 13
     availableCarb_g: 34.8
   glycemic:
     gi: 34
@@ -158,7 +151,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: -8
+    points: -10
     category: general
     version: "2023"
     coverage: 1
@@ -170,13 +163,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42
+    nrf: 44.2
     nr: 47.4
-    lim: 5.5
+    lim: 3.2
     penalties:
       satFat: 2.9
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -259,5 +252,5 @@ createdAt: "2026-11-14"
 1. Soak the dried kidney beans, white beans and chickpeas separately in plenty of cold water overnight (8–12 hours). Drain, cover each with fresh water and bring to the boil; boil the kidney beans hard for at least 10 minutes. Simmer all three for 60–90 minutes until tender, then drain and cool.
 2. Rinse the green lentils and simmer in plenty of water for 20–25 minutes until tender, then drain and cool.
 3. Finely chop the red onion and garlic. Dice the tomatoes into pieces about the size of a bean. Thinly slice the spring onions into rings.
-4. In a large bowl combine all the ingredients: the cooked legumes (lentils, beans, chickpeas), the chopped vegetables, the lemon juice and the olive oil. Season with cumin, fresh parsley, salt and pepper.
+4. In a large bowl combine all the ingredients: the cooked legumes (lentils, beans, chickpeas), the chopped vegetables, the lemon juice and the olive oil. Season with cumin, fresh parsley and pepper.
 5. Let the salad mature for at least 30 minutes at room temperature so the flavours come together well.

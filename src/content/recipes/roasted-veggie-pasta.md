@@ -81,15 +81,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¼ tsp red pepper flakes (optional)
     quantity: 0.25
     unit: tsp
@@ -135,7 +126,7 @@ nutrition:
     carbs_g: 92.3
     fiber_g: 10.5
     sugar_g: 14.9
-    sodium_mg: 366
+    sodium_mg: 79
     availableCarb_g: 81.7
   glycemic:
     gi: 47
@@ -157,15 +148,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.6
+    nrf: 69.4
     nr: 70.5
-    lim: 3.9
+    lim: 1.1
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 3.7
+      sodium: 0.8
     coverage: 0.74
     energySources:
       - name: "brown rice pasta"
@@ -248,7 +239,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F) and line two baking trays with parchment.
 2. Spread the tomatoes, red onion, zucchini, carrot, asparagus and garlic over the trays and roast for 15–20 minutes, until tender.
-3. Once cool enough to handle, squeeze 4 of the garlic cloves out of their skins into a blender with 1 cup of the roasted tomatoes, the lemon juice, salt and chili flakes. Blend into a smooth, light sauce.
+3. Once cool enough to handle, squeeze 4 of the garlic cloves out of their skins into a blender with 1 cup of the roasted tomatoes, the lemon juice and chili flakes. Blend into a smooth, light sauce.
 4. Meanwhile, cook the pasta in boiling water according to the packet and drain.
 5. Toss the pasta with the sauce so it is just coated, then fold in the rest of the roasted vegetables and the remaining peeled garlic.
 6. Serve on a bed of arugula, with black pepper to taste.

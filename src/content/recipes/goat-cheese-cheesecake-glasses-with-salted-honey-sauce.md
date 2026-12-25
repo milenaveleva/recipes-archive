@@ -82,16 +82,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 941
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 58.6
     fiber_g: 5.1
     sugar_g: 42
-    sodium_mg: 417
+    sodium_mg: 340
     availableCarb_g: 53.5
   glycemic:
     gi: 56
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0
+    nrf: 0.4
     nr: 21.8
-    lim: 21.8
+    lim: 21.4
     penalties:
       satFat: 11.8
       freeSugar: 8
-      sodium: 1.9
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "oat biscuits"
@@ -184,7 +174,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
@@ -200,5 +189,5 @@ createdAt: "2026-12-22"
 
 1. Crush the biscuits finely or break them into small pieces with a rolling pin. Mix the crumbs thoroughly with 1½ tbsp olive oil.
 2. For the cream, all the ingredients must be cold. Beat the fresh goat cheese with the cream cheese and the honey until fluffy (about 2 minutes). Pour in 100 ml of the cream and keep whisking until the cream thickens (another 2 minutes or so). If you do not like goat cheese, leave it out and use more cream cheese.
-3. In a heavy-based saucepan, warm the remaining 1½ tbsp olive oil over a low heat. Add the 45 g honey and let it bubble for about 3 minutes, stirring now and then. Pour in the remaining 90 ml cream and cook over a low heat, stirring constantly, until the sauce starts to thicken and reduces a little. Finally stir in the sea salt.
+3. In a heavy-based saucepan, warm the remaining 1½ tbsp olive oil over a low heat. Add the 45 g honey and let it bubble for about 3 minutes, stirring now and then. Pour in the remaining 90 ml cream and cook over a low heat, stirring constantly, until the sauce starts to thicken and reduces a little.
 4. Put a heaped tablespoon of the biscuit base into the bottom of each glass and press down lightly. Add a spoonful of cream, then a little sauce. Repeat the layers once more. Chill for at least an hour. Decorate with edible rose petals before serving if you like.

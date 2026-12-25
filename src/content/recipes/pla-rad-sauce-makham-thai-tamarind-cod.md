@@ -252,7 +252,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the rice under cold running water until the water runs clear. Bring it to the boil in twice its volume of lightly salted water, then cover and simmer over low heat until tender. Turn off the heat and leave it to rest covered.
+1. Rinse the rice under cold running water until the water runs clear. Bring it to the boil in twice its volume of water, then cover and simmer over low heat until tender. Turn off the heat and leave it to rest covered.
 2. Rinse the cod fillets and pat them completely dry with kitchen paper, then cut into 2–3 large pieces. Dust them thinly with the cornstarch and gently shake off the excess; this makes the fish crisp outside and juicy inside. Peel and thinly slice the shallots and garlic, and slice the chilli into rings.
 3. Heat the sunflower oil in a pan over medium heat. Add the thinly sliced shallots and fry until golden and crisp (about 3–4 minutes). Lift them out with a slotted spoon onto kitchen paper to drain. Fry the garlic the same way for 1 minute, then set aside.
 4. Carefully lay the coated cod pieces into the same hot pan. Fry for 3–4 minutes on each side until golden brown, crisp outside and cooked through and flaky inside. Lift the fish out carefully onto a warm plate.

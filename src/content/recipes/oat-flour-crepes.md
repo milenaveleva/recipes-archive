@@ -42,16 +42,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1¾ cups almond milk, unsweetened
     quantity: 1.75
     unit: cups
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 74
     fiber_g: 3.6
     sugar_g: 26.8
-    sodium_mg: 301
+    sodium_mg: 110
     availableCarb_g: 70.4
   glycemic:
     gi: 58
@@ -114,7 +104,7 @@ nutrition:
     measuredGiPct: 37
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11
+    nrf: 13.3
     nr: 28.7
-    lim: 17.7
+    lim: 15.4
     penalties:
       satFat: 1
       freeSugar: 13.1
-      sodium: 3.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
@@ -197,7 +187,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the oat flour, potato starch and salt in a bowl. Add the almond milk, water and honey and whisk until smooth with no lumps. Cover and leave at room temperature for 2 hours.
+1. Whisk the oat flour and potato starch in a bowl. Add the almond milk, water and honey and whisk until smooth with no lumps. Cover and leave at room temperature for 2 hours.
 2. Heat a medium non-stick pan over medium-high heat. Pour in about ½ cup of batter and swirl the pan straight away so it coats the base thinly.
 3. Cook for 2–3 minutes until the underside is set, flip carefully and cook the other side for 30–60 seconds. Repeat with the rest of the batter.
 4. Serve the crêpes topped with the berries and a drizzle of honey.

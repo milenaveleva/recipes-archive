@@ -142,15 +142,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 2 pinches salt
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 466
@@ -161,7 +152,7 @@ nutrition:
     carbs_g: 57.6
     fiber_g: 10.9
     sugar_g: 12.9
-    sodium_mg: 620
+    sodium_mg: 467
     availableCarb_g: 43.8
   glycemic:
     gi: 62
@@ -172,8 +163,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -185,13 +176,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.3
+    nrf: 54.7
     nr: 65.5
-    lim: 12.2
+    lim: 10.8
     penalties:
       satFat: 4.2
       freeSugar: 2.3
-      sodium: 5.8
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -275,9 +266,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 235 °C and line a baking tray with baking paper. Break the cauliflower into small florets, wash and dry them thoroughly.
-2. In a bowl, mix the flour, sweet paprika, garlic granules, a pinch of salt and the pepper. Gradually add the water and stir into a thick, lump-free batter. Toss the florets in it so they are evenly coated all over.
+2. In a bowl, mix the flour, sweet paprika, garlic granules and a pinch of the pepper. Gradually add the water and stir into a thick, lump-free batter. Toss the florets in it so they are evenly coated all over.
 3. Spread the cauliflower on the tray so the pieces don't touch. Bake in the preheated oven for 25 minutes, turning the florets halfway through so every side gets crisp.
 4. Meanwhile make the Buffalo sauce: warm the olive oil with the honey in a small pan, then add the sriracha sauce and stir until smooth.
 5. Take the baked cauliflower out of the oven and brush it all over with the spicy sauce. Return to the oven for another 10 minutes, keeping an eye on it so it doesn't burn.
-6. Finally make the dip: mix the Greek yogurt with the crushed garlic, the lemon juice, the finely chopped parsley and the remaining pinch of salt. Serve the hot, crispy cauliflower with the cooling yogurt dip.
+6. Finally make the dip: mix the Greek yogurt with the crushed garlic, the lemon juice and the finely chopped parsley. Serve the hot, crispy cauliflower with the cooling yogurt dip.
 7. For an even crunchier result, mix a little whole-wheat panko into the batter.

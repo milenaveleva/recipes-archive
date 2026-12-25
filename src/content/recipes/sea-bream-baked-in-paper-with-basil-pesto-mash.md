@@ -104,16 +104,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 774
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 49.8
     fiber_g: 6.7
     sugar_g: 4.1
-    sodium_mg: 1355
+    sodium_mg: 210
     availableCarb_g: 43.1
   glycemic:
     gi: 64
@@ -135,25 +125,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 29.5
-    nr: 43.2
-    lim: 13.6
+    score: 5
+    band: moderate
+    nrf: 35.9
+    nr: 43.1
+    lim: 7.2
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 7.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -234,8 +224,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200 °C. Have ready a sheet of baking paper about 50 × 50 cm.
-2. Rinse the fish and pat it dry with kitchen paper. Salt it well inside and out. Slice the lemon and put the slices inside the fish. Lay the fish on the baking paper, drizzle with 1 tbsp olive oil and wrap it up tightly in the paper.
+2. Rinse the fish and pat it dry with kitchen paper. Slice the lemon and put the slices inside the fish. Lay the fish on the baking paper, drizzle with 1 tbsp olive oil and wrap it up tightly in the paper.
 3. Bake the fish for 25–30 minutes, depending on its size.
 4. For the pesto, put the basil leaves, grated cheese, the remaining 3 tbsp olive oil and the sunflower seeds in a chopper and blend as smooth as possible.
-5. Peel the potatoes, cut into cubes and boil in salted water until tender. Drain and mash. Add the basil pesto and the oat milk and mix well. Season with more salt if needed. Serve alongside the juicy fish.
+5. Peel the potatoes, cut into cubes and boil in water until tender. Drain and mash. Add the basil pesto and the oat milk and mix well. Serve alongside the juicy fish.
 6. The fish baked in paper can also be cooked on the barbecue in summer.

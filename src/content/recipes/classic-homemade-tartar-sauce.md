@@ -64,16 +64,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch freshly ground black pepper
     group: Pantry staples
     quantity: 1
@@ -94,7 +84,7 @@ nutrition:
     carbs_g: 3
     fiber_g: 0.1
     sugar_g: 2.7
-    sodium_mg: 122
+    sodium_mg: 96
     availableCarb_g: 2.8
   glycemic:
     gi: 17
@@ -118,13 +108,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 36.7
-    lim: 23.7
+    nrf: 15.1
+    nr: 36.6
+    lim: 21.6
     penalties:
       satFat: 11.5
       freeSugar: 2.2
-      sodium: 10.1
+      sodium: 8
     coverage: 0.94
     energySources:
       - name: "Greek yogurt"
@@ -175,6 +165,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse and drain the capers, then chop them finely. Grate the gherkins finely. Cut the onion into very small dice.
-2. Put the Greek yogurt in a bowl and add the capers, gherkins, onion, honey and lemon juice. Season to taste with salt and freshly ground pepper. Mix well and chill in the fridge for half an hour.
+2. Put the Greek yogurt in a bowl and add the capers, gherkins, onion, honey and lemon juice. Season to taste with freshly ground pepper. Mix well and chill in the fridge for half an hour.
 3. You can stir a chopped hard-boiled egg into the sauce, or add a pinch of cayenne pepper or a few drops of Tabasco.
 4. A teaspoon of Dijon mustard also works well; in that case leave out the honey.

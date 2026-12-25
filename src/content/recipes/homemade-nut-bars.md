@@ -60,15 +60,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 tsp vanilla extract (optional)
     quantity: 1
     unit: tsp
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 17.9
     fiber_g: 2.6
     sugar_g: 13.1
-    sodium_mg: 17
+    sodium_mg: 4
     availableCarb_g: 15.3
   glycemic:
     gi: 53
@@ -133,13 +124,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.4
+    nrf: 4.6
     nr: 30.8
-    lim: 26.5
+    lim: 26.2
     penalties:
       satFat: 13.9
       freeSugar: 12.2
-      sodium: 0.4
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "almonds"
@@ -199,6 +190,6 @@ createdAt: "2026-11-29"
 
 1. Heat the oven to 160 °C and line a 20 cm square tin with baking paper.
 2. Spread the almonds, cashews and coconut flakes on a baking sheet and toast for 8–10 minutes until lightly golden, stirring once. Roughly chop the nuts.
-3. Warm the honey, water and salt in a small pan until runny and bubbling, then take off the heat and stir in the vanilla.
+3. Warm the honey and water in a small pan until runny and bubbling, then take off the heat and stir in the vanilla.
 4. Toss the nuts and coconut (and any dried fruit, seeds or puffed rice) with the honey mixture until evenly coated, then press firmly into the tin.
 5. Bake for about 30 minutes until golden at the edges. Cool completely in the tin before lifting out and cutting into 12 bars.

@@ -62,16 +62,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp black pepper
     group: Pantry and seasoning
     quantity: 0.5
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 68.2
     fiber_g: 10.8
     sugar_g: 6
-    sodium_mg: 790
+    sodium_mg: 218
     availableCarb_g: 57.5
   glycemic:
     gi: 47
@@ -122,26 +112,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.9
+    nrf: 40.5
     nr: 46.7
-    lim: 10.8
+    lim: 6.1
     penalties:
       satFat: 4.3
       freeSugar: 0.1
-      sodium: 6.5
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -168,7 +158,7 @@ nutrition:
     iron: 24
     vitK: 23
     vitB6: 20
-    calcium: 19
+    calcium: 18
     folate: 17
   processing:
     minimallyProcessedPct: 90.3
@@ -219,10 +209,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring plenty of water to the boil in a large pot, add 1 teaspoon of salt and cook the tagliatelle al dente according to the packet. Set aside 1–1½ ladlefuls (about 150 ml) of the cooking water before draining.
+1. Bring plenty of water to the boil in a large pot and cook the tagliatelle al dente according to the packet. Set aside 1–1½ ladlefuls (about 150 ml) of the cooking water before draining.
 2. Toast the flaked almonds in a dry frying pan over low heat for 2–3 minutes until golden, taking care not to burn them, then set aside in a small bowl.
 3. In the same pan, heat most of the olive oil. Add the finely chopped or crushed garlic and sweat it over low heat for 1 minute until fragrant.
-4. Add the trimmed sugar snap peas, halved on the diagonal. Season with salt and freshly ground black pepper and sauté over medium heat for 3–4 minutes so they stay bright green and pleasantly crunchy.
+4. Add the trimmed sugar snap peas, halved on the diagonal. Season with freshly ground black pepper and sauté over medium heat for 3–4 minutes so they stay bright green and pleasantly crunchy.
 5. Add the remaining olive oil, the finely grated lemon zest and 2 tablespoons of freshly squeezed lemon juice. Pour in some of the reserved starchy pasta water and stir vigorously until a silky, glossy emulsion forms.
 6. Toss the drained tagliatelle and half of the grated Parmesan into the pan. Shake and stir for 1 minute so the sauce coats every strand.
 7. Divide among warm plates, sprinkle with the toasted almonds and the remaining Parmesan, and serve immediately.

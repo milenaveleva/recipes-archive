@@ -78,13 +78,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 170
@@ -95,7 +88,7 @@ nutrition:
     carbs_g: 7.2
     fiber_g: 3.3
     sugar_g: 2.1
-    sodium_mg: 435
+    sodium_mg: 339
     availableCarb_g: 3.9
   glycemic:
     gi: 20
@@ -106,25 +99,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 49.6
-    lim: 16.3
+    nrf: 35.7
+    nr: 49.5
+    lim: 13.8
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 11.1
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "shelled edamame"
@@ -187,5 +180,5 @@ createdAt: "2026-12-22"
 
 1. Cook the edamame in boiling water for 3–4 minutes, then drain.
 2. Put the edamame, spring onion greens, miso, both oils, lemon juice and chilli flakes into a small food processor and whizz for 1–2 minutes, scraping down the sides, until smooth.
-3. Taste and add salt or more lemon as needed. For a lighter, fluffier dip, blend in a tablespoon or two of water.
+3. Taste and add more lemon as needed. For a lighter, fluffier dip, blend in a tablespoon or two of water.
 4. Serve with raw vegetable sticks or crackers.

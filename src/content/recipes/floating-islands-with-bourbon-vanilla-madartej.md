@@ -64,16 +64,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 516
@@ -84,7 +74,7 @@ nutrition:
     carbs_g: 46
     fiber_g: 0.1
     sugar_g: 38.5
-    sodium_mg: 830
+    sodium_mg: 257
     availableCarb_g: 45.9
   glycemic:
     gi: 57
@@ -95,8 +85,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -105,15 +95,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 6.2
+    nrf: 11
     nr: 30.8
-    lim: 24.6
+    lim: 19.7
     penalties:
       satFat: 5.6
       freeSugar: 11.9
-      sodium: 7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -189,7 +179,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Separate the eggs and beat the yolks with the honey and the scraped vanilla seeds.
-2. Whisk the whites to a foam with a pinch of salt and a little honey.
+2. Whisk the whites to a foam with a little honey.
 3. Bring the oat milk to the boil and pull it off the heat, then use two spoons to drop dumplings of the egg white into it and poach them, covered, over low heat for 10 minutes.
 4. Strain the oat milk, add the cream and the scraped vanilla pod, and bring to the boil.
 5. Beat the yolk mixture well, then pour in the hot milk while stirring constantly.

@@ -200,16 +200,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 160 ml water
     group: Pantry staples
     quantity: 160
@@ -231,7 +221,7 @@ nutrition:
     carbs_g: 48.2
     fiber_g: 3
     sugar_g: 28.1
-    sodium_mg: 253
+    sodium_mg: 234
     availableCarb_g: 45.1
   glycemic:
     gi: 62
@@ -243,7 +233,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -254,13 +244,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.5
+    nrf: 1.7
     nr: 21.6
-    lim: 20.1
+    lim: 20
     penalties:
       satFat: 8.3
       freeSugar: 9.7
-      sodium: 2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -333,10 +323,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the pumpkin, halve it and scrape out the seeds; Hokkaido does not need peeling. Cut the flesh into 3 cm cubes, setting a small piece aside for decoration.
-2. Heat ¾ tbsp olive oil in a saucepan, add the pumpkin, a pinch of salt and about 50 ml water. Cover and steam for 15–20 minutes, then purée.
+2. Heat ¾ tbsp olive oil in a saucepan, add the pumpkin and about 50 ml water. Cover and steam for 15–20 minutes, then purée.
 3. Line the bases of two 20 cm cake tins with baking paper and oil the sides. Preheat the oven to 170 °C.
 4. Sift the flour with the baking powder and baking soda, then mix in the spices.
-5. Separate the eggs. Whisk the whites with a pinch of salt to stiff peaks, add 220 g honey, then the yolks, and finally 14 tbsp olive oil. Fold in the flour mixture and 300 g of the pumpkin purée.
+5. Separate the eggs. Whisk the whites to stiff peaks, add 220 g honey, then the yolks, and finally 14 tbsp olive oil. Fold in the flour mixture and 300 g of the pumpkin purée.
 6. Divide the batter between the two tins and bake for 35–40 minutes. Leave to cool on a rack.
 7. For the frosting, beat 11 tbsp olive oil with 100 g honey and the vanilla until creamy, then add the cream cheese. Chop the pecans finely and stir them into the frosting.
 8. Cut both sponges in half horizontally. Spread the layers with the apricot spread and the frosting and stack them. Chill for at least an hour.

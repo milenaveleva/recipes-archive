@@ -102,15 +102,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -138,7 +129,7 @@ nutrition:
     carbs_g: 63.6
     fiber_g: 6.7
     sugar_g: 8.1
-    sodium_mg: 1490
+    sodium_mg: 909
     availableCarb_g: 56.9
   glycemic:
     gi: 49
@@ -150,25 +141,25 @@ nutrition:
     measuredGiPct: 49
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 2
     band: poor
-    nrf: 12.9
-    nr: 30.3
-    lim: 17.3
+    nrf: 18.5
+    nr: 30.2
+    lim: 11.7
     penalties:
       satFat: 2.7
       freeSugar: 0.2
-      sodium: 14.4
+      sodium: 8.8
     coverage: 0.88
     energySources:
       - name: "crusty whole-wheat baguette"
@@ -247,7 +238,7 @@ createdAt: "2026-11-14"
 1. **Preparation:** Clean the cremini mushrooms and cut them into thin slices (set aside 4-5 nice slices for serving). Roughly chop the cooked or roasted chestnuts. Finely chop the shallots and garlic.
 2. **Cooking:** In a deep pot, heat the olive oil and half of the extra virgin olive oil. Add the finely chopped shallots and sweat over medium heat until translucent, about 3-4 minutes. Stir in the crushed garlic and the picked fresh thyme leaves and fry for another minute until fragrant.
 3. Add the sliced mushrooms to the onion base and fry over high heat for 5-6 minutes until their moisture has evaporated and they turn a nice golden brown. Stir in the prepared chestnuts.
-4. Pour in the first 100 ml of vegetable broth with a squeeze of lemon juice and boil for 2-3 minutes until the flavours have come together. Then pour in the rest of the warm vegetable broth, season with salt and pepper, and simmer gently under a lid for 15 minutes so the chestnuts become completely soft.
+4. Pour in the first 100 ml of vegetable broth with a squeeze of lemon juice and boil for 2-3 minutes until the flavours have come together. Then pour in the rest of the warm vegetable broth, season with pepper, and simmer gently under a lid for 15 minutes so the chestnuts become completely soft.
 5. Remove from the heat, add the cream, then blend with an immersion blender until completely silky, smooth and velvety. Taste and adjust the seasoning if necessary.
 6. **Serving:** In a small pan, heat the remaining extra virgin olive oil and fry the reserved mushroom slices until crisp and golden brown, about 2 minutes. Meanwhile slice the fresh baguette.
 7. Ladle the hot, velvety chestnut and mushroom soup into deep plates. Top with the fried mushroom slices, garnish with a few fresh thyme leaves and a few drops of extra virgin olive oil, and serve with crusty baguette.

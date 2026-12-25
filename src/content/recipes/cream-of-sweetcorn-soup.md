@@ -74,14 +74,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -111,7 +103,7 @@ nutrition:
     carbs_g: 13.5
     fiber_g: 3.6
     sugar_g: 4.9
-    sodium_mg: 302
+    sodium_mg: 16
     availableCarb_g: 9.6
   glycemic:
     gi: 18
@@ -123,25 +115,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.4
-    nr: 45.7
-    lim: 11.3
+    nrf: 41.1
+    nr: 45.6
+    lim: 4.5
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 7.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -210,5 +202,5 @@ createdAt: "2026-12-22"
 1. Chop the onions and sauté them in a little olive oil.
 2. Add the finely chopped garlic and cook until fragrant.
 3. Add the sweetcorn to the onions, then just enough water to cover.
-4. Season with salt and pepper to taste, and with ground nutmeg if you like.
+4. Season with pepper to taste, and with ground nutmeg if you like.
 5. Cook covered for 15-20 minutes, then add the plant-based cooking cream and blend until creamy.

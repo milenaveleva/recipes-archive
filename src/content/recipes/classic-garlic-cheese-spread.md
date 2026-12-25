@@ -40,16 +40,6 @@ ingredients:
     fdcId: 171304
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch freshly ground black pepper
     group: Pantry staples
     quantity: 1
@@ -70,7 +60,7 @@ nutrition:
     carbs_g: 5.3
     fiber_g: 0.2
     sugar_g: 4.1
-    sodium_mg: 524
+    sodium_mg: 485
     availableCarb_g: 5.1
   glycemic:
     gi: 19
@@ -82,7 +72,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -94,13 +84,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.1
+    nrf: 12.7
     nr: 39.6
-    lim: 27.5
+    lim: 26.9
     penalties:
       satFat: 19.4
       freeSugar: 0
-      sodium: 8
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "Edam cheese"
@@ -168,5 +158,5 @@ createdAt: "2026-12-22"
 
 1. Finely grate the Edam and put it in a bowl.
 2. Halve the peeled garlic cloves lengthwise and remove the green germ from the middle (it can cause an unpleasant burning feeling in the stomach). Then grate the garlic finely or use a garlic press, and add it to the cheese.
-3. Add the Greek yogurt and mix thoroughly. Season with salt and pepper to taste, then stir again.
+3. Add the Greek yogurt and mix thoroughly. Season with pepper to taste, then stir again.
 4. Chill the finished spread for at least 20 minutes so the flavours blend. Serve with fresh whole-wheat baguette or toast.

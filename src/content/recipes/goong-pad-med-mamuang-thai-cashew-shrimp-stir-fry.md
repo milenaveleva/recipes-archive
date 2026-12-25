@@ -248,7 +248,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the brown jasmine rice in cold water, then cook it covered in twice its volume of lightly salted water over low heat until tender (about 35–40 minutes for brown rice). Take it off the heat and leave it to rest, covered.
+1. Rinse the brown jasmine rice in cold water, then cook it covered in twice its volume of water over low heat until tender (about 35–40 minutes for brown rice). Take it off the heat and leave it to rest, covered.
 2. Clean and rinse the shrimp, then pat them thoroughly dry with kitchen paper. Cut the red pepper into bite-sized pieces and the spring onions into 3–4 cm lengths; finely chop the garlic and chilli.
 3. Stir the sauce smooth in a small bowl: mix the oyster sauce, soy sauce and honey until combined.
 4. Heat a wok or deep frying pan over high heat. Pour in a third of the sunflower oil, add the raw cashews and toast them, stirring constantly, for 1–2 minutes until light golden, then lift them out into a small bowl.

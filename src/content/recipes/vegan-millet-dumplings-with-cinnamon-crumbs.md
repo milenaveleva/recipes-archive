@@ -85,16 +85,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: pinch of salt
-    group: Dumplings
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tbsp sunflower oil
     group: Crumbs
     quantity: 1
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 45.4
     fiber_g: 2.4
     sugar_g: 7
-    sodium_mg: 108
+    sodium_mg: 70
     availableCarb_g: 43
   glycemic:
     gi: 71
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.6
+    nrf: 5.1
     nr: 22.1
-    lim: 17.5
+    lim: 17
     penalties:
       satFat: 12.6
       freeSugar: 3.4
-      sodium: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "millet"
@@ -232,7 +222,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the millet thoroughly under running water, then put it in a saucepan with the coconut milk and the water. Add the salt, the honey, the lemon juice and the vanilla (or grated lemon zest).
+1. Rinse the millet thoroughly under running water, then put it in a saucepan with the coconut milk and the water. Add the honey, the lemon juice and the vanilla (or grated lemon zest).
 2. Cook over low heat, stirring often, for about 10 minutes, then add the rice flour and cook until done (about 3–5 minutes), until the millet is completely soft and the mixture creamy.
 3. Leave the mixture to cool until lukewarm and meanwhile make the crumbs: heat a little oil in a frying pan, mix the breadcrumbs with the cinnamon and toast until golden.
 4. With wet hands, shape the lukewarm millet mixture into medium-sized dumplings (about 14) and roll them in the cinnamon crumbs. Serve straight away, with fresh fruit, jam or plant-based yogurt if you like.

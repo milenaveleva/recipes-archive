@@ -42,16 +42,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pizza dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     group: Pizza dough
     quantity: 2
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 69
     fiber_g: 10.7
     sugar_g: 2.7
-    sodium_mg: 1178
+    sodium_mg: 606
     availableCarb_g: 58.3
   glycemic:
     gi: 65
@@ -161,26 +151,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 3
     band: low
-    nrf: 20.9
-    nr: 40
-    lim: 19.1
+    nrf: 24.5
+    nr: 39.9
+    lim: 15.5
     penalties:
       satFat: 11.3
       freeSugar: 0.4
-      sodium: 7.4
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -261,14 +251,14 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour, yeast, salt and honey in a bowl. Pour in 200 ml lukewarm water and 20 ml olive oil and knead for 8–10 minutes into a smooth, elastic dough that comes away from the sides of the bowl.
+1. Mix the flour, yeast and honey in a bowl. Pour in 200 ml lukewarm water and 20 ml olive oil and knead for 8–10 minutes into a smooth, elastic dough that comes away from the sides of the bowl.
 2. Shape the dough into a ball, brush the surface lightly with oil, cover and leave to rise in a warm place for 45–50 minutes, until doubled in size.
 3. Preheat the oven to 200 °C and line a baking tray with baking paper. Roll the risen dough out on a lightly floured surface into a rectangle of about 30 × 40 cm.
 4. Scatter the grated Gouda, the torn or chopped mozzarella and three quarters of the finely grated Parmesan evenly over the dough, then sprinkle over a pinch of the dried oregano, leaving a 2 cm border free all round.
 5. Starting from a long side, roll the dough up tightly, fold the ends in and pinch the long seam firmly closed so the melted cheese cannot leak out while baking. Lay the roll seam-side down on the lined tray.
 6. Mix the remaining 10 ml olive oil with the crushed garlic and the rest of the oregano. Brush it generously over the top of the stromboli and sprinkle with the remaining Parmesan. Cut 4–5 diagonal slits in the top with a sharp knife to let the steam escape.
 7. Bake in the preheated oven for 20–25 minutes, until the crust is golden brown and crisp and the cheese is bubbling at the cuts.
-8. While the stromboli bakes, simmer the passata with a pinch of salt and the chopped basil over low heat for 5 minutes until creamy.
+8. While the stromboli bakes, simmer the passata with the chopped basil over low heat for 5 minutes until creamy.
 9. Let the stromboli rest for 5–8 minutes after it comes out of the oven so the cheese sets a little and it slices cleanly. Cut into thick slices and serve with the warm tomato dip, garnished with fresh basil leaves.
 10. Fold both ends of the roll inwards like a burrito so the hot cheese stays inside and does not run out onto the tray.
 11. It reheats very well: a few minutes in a 180 °C oven the next day brings back the crunch without drying it out.

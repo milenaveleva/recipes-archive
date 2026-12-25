@@ -79,16 +79,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -109,7 +99,7 @@ nutrition:
     carbs_g: 24.2
     fiber_g: 2.5
     sugar_g: 2.5
-    sodium_mg: 178
+    sodium_mg: 159
     availableCarb_g: 21.7
   glycemic:
     gi: 48
@@ -133,13 +123,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15
+    nrf: 15.2
     nr: 27.4
-    lim: 12.5
+    lim: 12.2
     penalties:
       satFat: 10
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -215,6 +205,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 220 °C. Roll out the puff pastry and lay it in a lightly oiled tart tin about 28 cm across. Fold the edges back to make a thicker rim and prick the base with a fork. Cover with baking paper, weigh down with dried beans or lentils and blind-bake for 10–12 minutes. Then turn the oven down to 180 °C.
-2. While the pastry bakes, make the filling. Wash the asparagus and trim off the woody ends. Cut the spears into pieces about 2 cm long, keeping a few whole for decoration. Slice the red onions into half-moons, setting a little aside. Heat the rest of the olive oil in a frying pan and soften the onion with half of the chopped thyme until translucent. Add the cut asparagus (and the whole spears) and fry for another 4 minutes. Season with salt and pepper.
-3. In a bowl whisk the eggs with the oat milk and the remaining chopped thyme, and season with salt and pepper.
+2. While the pastry bakes, make the filling. Wash the asparagus and trim off the woody ends. Cut the spears into pieces about 2 cm long, keeping a few whole for decoration. Slice the red onions into half-moons, setting a little aside. Heat the rest of the olive oil in a frying pan and soften the onion with half of the chopped thyme until translucent. Add the cut asparagus (and the whole spears) and fry for another 4 minutes. Season with pepper.
+3. In a bowl whisk the eggs with the oat milk and the remaining chopped thyme, and season with pepper.
 4. Once the pastry is blind-baked, remove the weights and paper. Spread the fried asparagus and onion over it, crumble over the ricotta, then pour in the egg mixture. Decorate the top with the reserved whole asparagus and onion slices. Bake for 30–35 minutes, until the filling has set and turned golden.

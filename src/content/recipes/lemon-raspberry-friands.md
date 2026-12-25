@@ -49,15 +49,6 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 5 egg whites, from about 6 eggs
     quantity: 5
     item: egg whites
@@ -101,7 +92,7 @@ nutrition:
     carbs_g: 24.1
     fiber_g: 2.3
     sugar_g: 14.7
-    sodium_mg: 123
+    sodium_mg: 27
     availableCarb_g: 21.8
   glycemic:
     gi: 61
@@ -113,7 +104,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: D
-    points: 15
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -124,13 +115,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.6
+    nrf: 13.1
     nr: 27.3
-    lim: 15.7
+    lim: 14.2
     penalties:
       satFat: 4.1
       freeSugar: 9.7
-      sodium: 1.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -177,7 +168,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
@@ -195,7 +185,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C (160 °C fan) and oil a 12-hole friand or muffin tin.
-2. Mix the almond flour, cassava flour, lemon zest and salt in a large bowl.
+2. Mix the almond flour, cassava flour and lemon zest in a large bowl.
 3. In a clean bowl, whisk the egg whites until white, foamy and just holding soft peaks.
 4. Fold the whites gently into the dry mixture, then fold in the honey, oil and vanilla.
 5. Fill each hole about two-thirds full and set two raspberries on top of each.

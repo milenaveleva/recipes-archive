@@ -114,13 +114,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -138,7 +131,7 @@ nutrition:
     carbs_g: 11.5
     fiber_g: 4.9
     sugar_g: 4.1
-    sodium_mg: 277
+    sodium_mg: 181
     availableCarb_g: 6.5
   glycemic:
     gi: 19
@@ -162,13 +155,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 100.7
+    nrf: 103.8
     nr: 116.3
-    lim: 15.6
+    lim: 12.5
     penalties:
       satFat: 6.1
       freeSugar: 0.4
-      sodium: 9
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "avocado"
@@ -239,4 +232,4 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Put everything in a large bowl and toss gently.
-2. Taste, adjust the salt, pepper and lemon, and serve.
+2. Taste, adjust the pepper and lemon, and serve.

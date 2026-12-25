@@ -91,16 +91,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 112.4
     fiber_g: 11.4
     sugar_g: 43.2
-    sodium_mg: 1595
+    sodium_mg: 450
     availableCarb_g: 101
   glycemic:
     gi: 57
@@ -150,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 39
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 2
     band: poor
-    nrf: 12.9
+    nrf: 17.9
     nr: 26.7
-    lim: 13.8
+    lim: 8.8
     penalties:
       satFat: 5.1
       freeSugar: 1.8
-      sodium: 7
+      sodium: 2
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -194,8 +184,8 @@ nutrition:
     thiamin: 27
     iron: 25
     riboflavin: 21
-    potassium: 21
     selenium: 21
+    potassium: 20
     folate: 19
     pantothenicAcid: 16
     vitB12: 15
@@ -254,10 +244,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Wash and drain the grapes, then spread them on a tray lined with baking paper. Drizzle with 1 tablespoon of the olive oil, sprinkle with the finely chopped fresh rosemary and a pinch of salt and pepper, then roast for 15–18 minutes until the grapes soften and caramelise slightly.
-2. Meanwhile, cook the bulgur covered in twice its volume of hot, lightly salted water or vegetable stock for 10–12 minutes, until it has absorbed the liquid and is tender. Let it cool until lukewarm, then fluff up the grains with a fork.
+1. Preheat the oven to 200 °C. Wash and drain the grapes, then spread them on a tray lined with baking paper. Drizzle with 1 tablespoon of the olive oil, sprinkle with the finely chopped fresh rosemary and a pinch of pepper, then roast for 15–18 minutes until the grapes soften and caramelise slightly.
+2. Meanwhile, cook the bulgur covered in twice its volume of hot water or vegetable stock for 10–12 minutes, until it has absorbed the liquid and is tender. Let it cool until lukewarm, then fluff up the grains with a fork.
 3. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, then chop them roughly. Slice the red onion into very thin half-moons.
-4. In a small bowl, whisk the remaining 3 tablespoons of olive oil with the balsamic vinegar and honey, then season with salt and freshly ground black pepper until you have a silky emulsion.
+4. In a small bowl, whisk the remaining 3 tablespoons of olive oil with the balsamic vinegar and honey, then season with freshly ground black pepper until you have a silky emulsion.
 5. In a large salad bowl, toss the warm bulgur with the fresh rocket, the thinly sliced red onion and the honey-balsamic dressing.
 6. Gently fold in the juicy roasted grapes together with their sweet, herby roasting juices. Top with the toasted walnuts and freshly shaved Parmesan. Serve warm or at room temperature.
 7. Roast the grapes at a high temperature (200 °C) so they burst slightly and caramelise while staying juicy.

@@ -98,16 +98,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.4
     cooking: baked
-  - raw: 1 pinch salt
-    group: Base ingredients and spices
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 40 ml ice-cold water
     group: Base ingredients and spices
     quantity: 40
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 44.5
     fiber_g: 7
     sugar_g: 13.3
-    sodium_mg: 37
+    sodium_mg: 12
     availableCarb_g: 37.5
   glycemic:
     gi: 65
@@ -152,13 +142,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27
+    nrf: 27.3
     nr: 35.2
-    lim: 8.1
+    lim: 7.9
     penalties:
       satFat: 3.5
       freeSugar: 4.2
-      sodium: 0.4
+      sodium: 0.1
     coverage: 0.97
     energySources:
       - name: "whole-wheat flour"
@@ -210,7 +200,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -224,7 +213,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, the 23 g honey and a pinch of salt, then quickly rub in the olive oil until the mixture looks like sand.
+1. In a large bowl, mix the flour and the 23 g honey, then quickly rub in the olive oil until the mixture looks like sand.
 2. Add the ice-cold water a tablespoon at a time and quickly knead into a smooth ball of dough. Wrap it in cling film and rest it in the fridge for at least 30 minutes.
 3. In a bowl, mix the pitted sour cherries with the 38 g honey and cornstarch, so the juice released during baking thickens nicely.
 4. Preheat the oven to 180 °C (fan). Roll out the rested dough on baking paper into a circle about 30 cm across and 3–4 mm thick.

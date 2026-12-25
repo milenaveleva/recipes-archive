@@ -121,16 +121,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Dressing and sautéing
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ground black pepper, 1 pinch
     group: Dressing and sautéing
     quantity: 1
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 79.1
     fiber_g: 9.9
     sugar_g: 15.5
-    sodium_mg: 1615
+    sodium_mg: 451
     availableCarb_g: 69.2
   glycemic:
     gi: 57
@@ -162,8 +152,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -173,15 +163,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 2
-    band: poor
-    nrf: 18.3
-    nr: 32.2
-    lim: 13.8
+    score: 3
+    band: low
+    nrf: 24
+    nr: 32.1
+    lim: 8.1
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 8
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "farro (spelt grains)"
@@ -206,7 +196,7 @@ nutrition:
     magnesium: 42
     thiamin: 41
     vitE: 38
-    calcium: 35
+    calcium: 34
     potassium: 30
     folate: 28
     iron: 28
@@ -266,8 +256,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparing and cooking the grain:** Rinse the farro thoroughly under cold running water in a fine sieve. Put it in a medium saucepan, pour over plenty of lightly salted water and bring to the boil. Cook covered over medium heat for about 20–25 minutes, until the grains are pleasantly chewy (al dente). Drain and leave to cool to lukewarm in a bowl.
-2. **Sautéing the mushrooms and dressing:** Clean the cremini mushrooms with a damp cloth, then cut them into thicker wedges or quarters. Finely chop the shallots and garlic cloves. In a larger, heavy frying pan, heat 1 tablespoon of extra virgin olive oil and 11 g more extra virgin olive oil over medium-high heat. Add the shallots and fry for 2–3 minutes until translucent. Add the cremini mushrooms to the pan. Fry over high heat for 5–6 minutes, shaking the pan without stirring too much, so the mushrooms get a nice golden crust. Add the remaining 11 g of olive oil, the crushed garlic and the fresh thyme. Season to taste with salt and pepper, then drizzle with the Modena balsamic vinegar and toss for 1–2 minutes until a silky glaze forms on the mushrooms. Turn off the heat. In a dry pan, without any fat, toast the walnuts for 2–3 minutes until golden brown, then chop coarsely.
+1. **Preparing and cooking the grain:** Rinse the farro thoroughly under cold running water in a fine sieve. Put it in a medium saucepan, pour over plenty of water and bring to the boil. Cook covered over medium heat for about 20–25 minutes, until the grains are pleasantly chewy (al dente). Drain and leave to cool to lukewarm in a bowl.
+2. **Sautéing the mushrooms and dressing:** Clean the cremini mushrooms with a damp cloth, then cut them into thicker wedges or quarters. Finely chop the shallots and garlic cloves. In a larger, heavy frying pan, heat 1 tablespoon of extra virgin olive oil and 11 g more extra virgin olive oil over medium-high heat. Add the shallots and fry for 2–3 minutes until translucent. Add the cremini mushrooms to the pan. Fry over high heat for 5–6 minutes, shaking the pan without stirring too much, so the mushrooms get a nice golden crust. Add the remaining 11 g of olive oil, the crushed garlic and the fresh thyme. Season to taste with pepper, then drizzle with the Modena balsamic vinegar and toss for 1–2 minutes until a silky glaze forms on the mushrooms. Turn off the heat. In a dry pan, without any fat, toast the walnuts for 2–3 minutes until golden brown, then chop coarsely.
 3. **Assembly and serving:** In a large mixing bowl, toss the lukewarm cooked farro with the fresh arugula and the remaining 2 tablespoons of extra virgin olive oil. Divide the grain base among deep plates and pile the warm, fragrant sautéed mushrooms on top, together with the spicy balsamic juices left in the pan. Sprinkle with the crunchy toasted walnuts and freshly shaved Parmesan. Eat immediately, fresh!
 4. Farro keeps well in the fridge for 3–4 days in a closed container, so you can cook it ahead and make this filling, nourishing lunch in no time.
 5. For an even more characterful flavour, instead of Parmesan you can top it with aged Tuscan pecorino or gorgonzola!

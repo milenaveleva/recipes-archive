@@ -102,15 +102,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp vanilla seeds, scraped from 1 pod
     quantity: 0.5
     unit: tsp
@@ -158,7 +149,7 @@ nutrition:
     carbs_g: 27.6
     fiber_g: 4.5
     sugar_g: 13
-    sodium_mg: 111
+    sodium_mg: 101
     availableCarb_g: 23.1
   glycemic:
     gi: 56
@@ -181,13 +172,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
+    nrf: 23.4
     nr: 33.6
-    lim: 10.3
+    lim: 10.2
     penalties:
       satFat: 3.3
       freeSugar: 5.6
-      sodium: 1.4
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -262,7 +253,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 160 °C fan (175 °C conventional). Grease and line a 25 cm round tin or a large loaf tin, or set out 20 large muffin cases.
 2. Chop the roasted walnuts roughly, and grate the carrots coarsely by hand or in a food processor.
-3. Whisk the eggs, honey, vanilla seeds, salt and oil together for about 2 minutes.
+3. Whisk the eggs, honey, vanilla seeds and oil together for about 2 minutes.
 4. In a large bowl, sift the teff flour, xanthan gum and baking powder, then stir in the linseeds and oat bran.
 5. Mix in the chopped walnuts, pineapple and carrot, then add the egg mixture and stir until evenly combined.
 6. Fold in the oat milk a little at a time, stopping once the batter is soft but not runny.

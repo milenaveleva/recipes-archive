@@ -81,15 +81,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp fine salt
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¾ tsp ground black pepper
     quantity: 0.75
     unit: tsp
@@ -109,7 +100,7 @@ nutrition:
     carbs_g: 73.2
     fiber_g: 9.1
     sugar_g: 4.8
-    sodium_mg: 1420
+    sodium_mg: 466
     availableCarb_g: 64
   glycemic:
     gi: 44
@@ -121,25 +112,25 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.2
-    nr: 38
-    lim: 16.8
+    nrf: 26.6
+    nr: 37.9
+    lim: 11.3
     penalties:
       satFat: 8.5
       freeSugar: 0.1
-      sodium: 8.1
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -221,9 +212,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Bring plenty of water to the boil in a large pot for the pasta. When the water is at a rolling boil, add fine salt, then add the dry tagliatelle and cook for 1-2 minutes less than the package time so it stays al dente. Before draining, scoop out at least 150 ml of the starchy cooking water.
+1. Bring plenty of water to the boil in a large pot for the pasta. When the water is at a rolling boil, then add the dry tagliatelle and cook for 1-2 minutes less than the package time so it stays al dente. Before draining, scoop out at least 150 ml of the starchy cooking water.
 2. In a dry frying pan over low or medium heat, toast the pine nuts until golden brown and fragrant, 2-3 minutes, shaking the pan constantly so they do not burn. Set aside in a small bowl.
-3. In a bowl, stir the creamy ricotta smooth with the extra virgin olive oil, the finely grated organic lemon zest, 2 tablespoons of freshly squeezed lemon juice, the crushed fresh garlic, half of the grated Parmesan, a little fine salt and freshly ground black pepper. Add 50-100 ml of warm pasta water to get a silky, creamy sauce.
+3. In a bowl, stir the creamy ricotta smooth with the extra virgin olive oil, the finely grated organic lemon zest, 2 tablespoons of freshly squeezed lemon juice, the crushed fresh garlic, half of the grated Parmesan and a little freshly ground black pepper. Add 50-100 ml of warm pasta water to get a silky, creamy sauce.
 4. Return the drained hot tagliatelle to the warm pot or a deep frying pan. Pour the prepared lemon ricotta cream over it and add the fresh rocket. Toss thoroughly over low heat, or off the heat, for 1 minute: the heat of the hot pasta just wilts the rocket and the ricotta sauce coats the strands beautifully. If necessary, add another spoonful of cooking water to reach the desired creamy consistency.
 5. Serve immediately, hot, in deep plates. Sprinkle with the toasted pine nuts, the remaining grated Parmesan and freshly ground black pepper.
 6. The untreated peel of an organic lemon gives the sauce its irresistible fresh aroma, so be sure to use an organic or unwaxed lemon.

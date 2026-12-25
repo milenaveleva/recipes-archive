@@ -84,15 +84,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 13.3
     fiber_g: 5.2
     sugar_g: 2.2
-    sodium_mg: 555
+    sodium_mg: 126
     availableCarb_g: 8
   glycemic:
     gi: 37
@@ -133,25 +124,25 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: A
-    points: -2
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 48.7
+    nrf: 55.6
     nr: 62.4
-    lim: 13.7
+    lim: 6.8
     penalties:
       satFat: 4.4
       freeSugar: 0.4
-      sodium: 9
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra firm tofu"
@@ -223,7 +214,7 @@ createdAt: "2026-12-22"
 
 1. If you are grilling, heat the barbecue to about 200–230 °C.
 2. Wrap the tofu in kitchen paper and press it gently on every side to soak up the surface water.
-3. Put the breadcrumbs, flaxseed, ketchup, tahini, paprika, thyme, cumin, salt and plenty of pepper into a food processor, then crumble the tofu in on top.
+3. Put the breadcrumbs, flaxseed, ketchup, tahini, paprika, thyme, cumin and plenty of pepper into a food processor, then crumble the tofu in on top.
 4. Pulse until the mixture clumps into a thick, dough-like mass. If it is too tacky to shape, leave it for 2–3 minutes to firm up.
 5. Split it into four and press each portion firmly into a patty about 1 cm thick and 8–10 cm across.
 6. To pan-fry, warm the oil in a non-stick frying pan over a medium heat and cook the patties for 5–7 minutes a side until a golden crust forms, turning the heat down if they colour too quickly. To grill, oil the grates and cook for 7–10 minutes a side until marked.

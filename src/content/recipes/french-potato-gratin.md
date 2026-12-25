@@ -64,16 +64,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -94,7 +84,7 @@ nutrition:
     carbs_g: 35.4
     fiber_g: 4.4
     sugar_g: 2
-    sodium_mg: 56
+    sodium_mg: 18
     availableCarb_g: 31
   glycemic:
     gi: 77
@@ -118,13 +108,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
+    nrf: 38
     nr: 42
-    lim: 4.5
+    lim: 4
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "waxy potatoes"
@@ -198,6 +188,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the potatoes and cut them into the thinnest possible slices. Have two ovenproof frying pans ready: a larger one (about 25 cm across) and a slightly smaller one (about 20 cm across).
-2. Preheat the oven to 170°C. In a large bowl mix the olive oil with the crushed garlic, the nutmeg, the salt and the pepper. Toss the potato slices in it so the seasoned oil coats them all over.
+2. Preheat the oven to 170°C. In a large bowl mix the olive oil with the crushed garlic, the nutmeg and the pepper. Toss the potato slices in it so the seasoned oil coats them all over.
 3. Arrange the potatoes in the larger pan, pour over the plant-based cooking cream and cover with baking paper. Set the smaller pan on top as a weight (you can fill it with dried beans or peas to make it heavier). Bake at 170°C for 60-65 minutes. Then remove the weight and the paper, raise the heat to 220°C and bake for another 20-25 minutes until golden brown.
 4. Take it out of the oven, cover again with the paper and the weight, and leave it to cool in the fridge for at least 3 hours. Before serving, cut it into 4 portions and reheat in a 180°C oven for 5-7 minutes. Serve straight away.

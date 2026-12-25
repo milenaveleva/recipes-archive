@@ -211,16 +211,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 487
@@ -231,7 +221,7 @@ nutrition:
     carbs_g: 54.4
     fiber_g: 5.2
     sugar_g: 31.2
-    sodium_mg: 97
+    sodium_mg: 84
     availableCarb_g: 49.2
   glycemic:
     gi: 58
@@ -254,13 +244,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.5
+    nrf: 9.6
     nr: 28.7
-    lim: 19.2
+    lim: 19.1
     penalties:
       satFat: 6.3
       freeSugar: 12
-      sodium: 0.9
+      sodium: 0.7
     coverage: 0.94
     energySources:
       - name: "extra virgin olive oil"
@@ -335,7 +325,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C (top and bottom heat). Brush a loaf tin with the olive oil and dust it with a little cocoa powder.
-2. In a bowl mix the two flours, the baking powder, salt, cinnamon, the rest of the cocoa and the lemon zest. In a second deep bowl whisk the olive oil with the honey, then beat in the eggs one at a time. Add the dry ingredients and the kefir alternately while mixing, starting and finishing with the flour mixture. Stir in the 45 ml orange juice, then fold in the grated carrot, the roughly chopped nuts and the chopped chocolate.
+2. In a bowl mix the two flours, the baking powder, cinnamon, the rest of the cocoa and the lemon zest. In a second deep bowl whisk the olive oil with the honey, then beat in the eggs one at a time. Add the dry ingredients and the kefir alternately while mixing, starting and finishing with the flour mixture. Stir in the 45 ml orange juice, then fold in the grated carrot, the roughly chopped nuts and the chopped chocolate.
 3. Pour the batter into the prepared tin and bake on the middle shelf for about 50–60 minutes. Check after 40 minutes; if the top browns too quickly, cover it with foil. Test with a skewer.
 4. As soon as it comes out of the oven, brush the top of the cake with a mixture of the 30 ml orange juice, the 1½ tbsp olive oil and the 20 g honey. Leave in the tin for 15 minutes, then cool completely on a rack.
 5. For the glaze, stir the set honey with the lemon juice until smooth and drizzle it over the cooled cake. Cut into 12 slices.

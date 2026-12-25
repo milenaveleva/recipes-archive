@@ -51,15 +51,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ¾ tsp fine salt
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -97,7 +88,7 @@ nutrition:
     carbs_g: 74.3
     fiber_g: 11.1
     sugar_g: 11
-    sodium_mg: 1005
+    sodium_mg: 528
     availableCarb_g: 61.5
   glycemic:
     gi: 48
@@ -109,25 +100,25 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 2
     band: poor
-    nrf: 14.7
+    nrf: 17.5
     nr: 29.4
-    lim: 14.7
+    lim: 11.8
     penalties:
       satFat: 8.7
       freeSugar: 0
-      sodium: 6
+      sodium: 3.2
     coverage: 0.87
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -208,7 +199,7 @@ createdAt: "2026-11-14"
 
 1. **Preparation and toasting the walnuts:** Toast the walnuts in a dry pan over medium heat for 2-3 minutes until fragrant, then tip onto a chopping board, chop roughly and set aside.
 2. Peel the pears, remove the cores and cut them into thin wedges or cubes. Break the gorgonzola into smaller pieces.
-3. **Cooking and assembly:** Bring plenty of water to the boil in a large pot, salt it, and cook the tagliatelle al dente according to the package instructions. Before draining, set aside 1-2 ladlefuls of the cooking water!
+3. **Cooking and assembly:** Bring plenty of water to the boil in a large pot and cook the tagliatelle al dente according to the package instructions. Before draining, set aside 1-2 ladlefuls of the cooking water!
 4. In a deeper frying pan, heat the olive oil. Add the pears and lightly caramelise them for 3-4 minutes until golden brown.
 5. Reduce the heat, add the gorgonzola and a little of the reserved pasta water. Melt the cheese until creamy, stirring constantly, then season with freshly ground black pepper.
 6. Toss the cooked tagliatelle directly into the sauce. If needed, loosen the sauce with more cooking water so it coats the pasta strands silkily.

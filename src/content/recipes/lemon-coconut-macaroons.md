@@ -65,15 +65,6 @@ ingredients:
     fdcId: 169103
     matchConfidence: medium
     cooking: baked
-  - raw: pinch of sea salt
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp alcohol-free vanilla extract
     quantity: 1
     unit: tsp
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 8.9
     fiber_g: 1.9
     sugar_g: 6.8
-    sodium_mg: 17
+    sodium_mg: 4
     availableCarb_g: 7
   glycemic:
     gi: 59
@@ -116,13 +107,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.6
+    nrf: -13.2
     nr: 21.3
-    lim: 34.9
+    lim: 34.5
     penalties:
       satFat: 24.8
       freeSugar: 9.5
-      sodium: 0.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "shredded coconut"

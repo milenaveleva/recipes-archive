@@ -89,16 +89,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1/2 tsp ground black pepper
     group: For frying and seasoning
     quantity: 0.5
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 115.6
     fiber_g: 15.5
     sugar_g: 15.6
-    sodium_mg: 2166
+    sodium_mg: 1022
     availableCarb_g: 99.9
   glycemic:
     gi: 54
@@ -130,26 +120,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
-    band: moderate
-    nrf: 41.1
+    score: 7
+    band: high
+    nrf: 46.7
     nr: 56.8
-    lim: 15.7
+    lim: 10.1
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 10.6
+      sodium: 5
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 
 1. Pull off the outer leaves of the Brussels sprouts, trim the stems and cut them into thin slices or quarters. Peel the garlic and slice it thinly. Wash the lemon well, finely grate the zest and squeeze the juice.
 2. In a large, heavy frying pan, heat 2 tbsp of the olive oil over medium-high heat. Add the gnocchi straight from the pack (not boiled) in a single layer. Fry, shaking the pan, for about 6–8 minutes until golden and crisp on all sides and soft inside. Lift the gnocchi onto a plate.
-3. Add the remaining olive oil to the same pan. Add the sliced sprouts and season with salt and freshly ground black pepper. Fry over high heat for 4–5 minutes until the leaves caramelise in places but stay pleasantly crunchy.
+3. Add the remaining olive oil to the same pan. Add the sliced sprouts and season with freshly ground black pepper. Fry over high heat for 4–5 minutes until the leaves caramelise in places but stay pleasantly crunchy.
 4. Add the sliced garlic and the chilli flakes and fry together for 1 more minute, taking care the garlic does not burn.
 5. Return the crisp gnocchi to the pan with the sprouts. Pour over the lemon juice, scatter with the lemon zest and toss well so the fragrant lemony pan juices coat everything.
 6. Take the pan off the heat, sprinkle with half of the freshly grated Parmesan and serve straight away in deep plates, topped with the remaining Parmesan and a little more freshly ground pepper if you like.

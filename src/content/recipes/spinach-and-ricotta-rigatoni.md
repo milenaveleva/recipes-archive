@@ -88,16 +88,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 68.2
     fiber_g: 9.2
     sugar_g: 3.1
-    sodium_mg: 870
+    sodium_mg: 297
     availableCarb_g: 58.9
   glycemic:
     gi: 46
@@ -151,7 +141,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
+    nrf: 37.3
     nr: 46.5
-    lim: 13.2
+    lim: 9.1
     penalties:
       satFat: 7
       freeSugar: 0
-      sodium: 6.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat rigatoni"
@@ -184,13 +174,13 @@ nutrition:
     vitK: 263
     manganese: 169
     selenium: 128
-    copper: 67
+    copper: 66
     magnesium: 43
     vitA: 41
     phosphorus: 41
     riboflavin: 39
-    zinc: 38
     folate: 37
+    zinc: 37
     niacin: 34
     calcium: 30
     vitE: 28
@@ -251,10 +241,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put a large pot of water on to boil and salt it generously. When it is boiling hard, add the rigatoni and cook from dry until al dente according to the packet, about 10–12 minutes. Before draining, scoop out a mug (about 150 ml) of the pasta cooking water for the sauce.
+1. Put a large pot of water on to boil. When it is boiling hard, add the rigatoni and cook from dry until al dente according to the packet, about 10–12 minutes. Before draining, scoop out a mug (about 150 ml) of the pasta cooking water for the sauce.
 2. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until golden, then tip them into a small bowl to cool.
 3. Heat the olive oil in a wide frying pan over medium heat. Add the finely chopped garlic and the chilli flakes and fry for 1 minute until fragrant, taking care not to burn the garlic. Drizzle a few drops of oil over the finished dish later.
-4. Add the washed spinach to the pan in several batches and wilt it in the garlic oil in 2 minutes. Season with the salt and ground black pepper.
+4. Add the washed spinach to the pan in several batches and wilt it in the garlic oil in 2 minutes. Season with the ground black pepper.
 5. Turn the heat down to low and stir the ricotta, half of the finely grated parmesan, the finely grated lemon zest and a little lemon juice into the spinach. Add about 100 ml of the reserved pasta water and stir into a creamy sauce.
 6. Toss the cooked rigatoni in the creamy ricotta and spinach sauce. If needed, add a little more pasta water for a perfectly silky consistency.
 7. Serve the warm pasta in deep plates, sprinkled with the remaining grated parmesan and the toasted pine nuts.

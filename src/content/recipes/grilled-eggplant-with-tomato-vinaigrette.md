@@ -86,15 +86,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: salt, 1 pinch
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: grilled
 nutrition:
   perServing:
     energyKcal: 173
@@ -105,7 +96,7 @@ nutrition:
     carbs_g: 11.9
     fiber_g: 5.3
     sugar_g: 7.1
-    sodium_mg: 151
+    sodium_mg: 75
     availableCarb_g: 6.5
   glycemic:
     gi: 18
@@ -127,15 +118,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.5
+    score: 7
+    band: high
+    nrf: 48.4
     nr: 55.8
-    lim: 9.4
+    lim: 7.4
     penalties:
       satFat: 5.5
       freeSugar: 0
-      sodium: 3.8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -206,9 +197,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Wash the cherry tomatoes and cut them into eighths. Put them in a bowl, add the crushed garlic and the chopped capers, then season with one tablespoon of olive oil, the red wine vinegar, a pinch of salt and pepper. Mix well and chill in the fridge to mature while the eggplant is being prepared.
+1. Wash the cherry tomatoes and cut them into eighths. Put them in a bowl, add the crushed garlic and the chopped capers, then season with one tablespoon of olive oil, the red wine vinegar and a pinch of pepper. Mix well and chill in the fridge to mature while the eggplant is being prepared.
 2. Wash the eggplant and wipe dry. Cut it into slices about 1 cm thick and drizzle with the remaining olive oil.
 3. Heat a grill (or grill pan) to about 230 °C. Place the eggplant slices on it and grill for about 5 minutes per side until nicely striped and soft.
-4. Lightly salt the grilled eggplant slices and arrange on a serving dish. Pile the chilled tomato mixture on top (making sure the excess liquid stays in the bowl).
+4. Arrange on a serving dish. Pile the chilled tomato mixture on top (making sure the excess liquid stays in the bowl).
 5. Sprinkle with fresh basil leaves, drizzle with a little more olive oil and serve immediately.
 6. For a more filling dish, serve with fresh whole-wheat baguette or sprinkle with a little crumbled feta.

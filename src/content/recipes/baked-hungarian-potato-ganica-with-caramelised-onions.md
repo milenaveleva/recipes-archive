@@ -45,17 +45,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: baked
-  - raw: 1 tbsp fine salt
-    group: Potato gánica
-    quantity: 1
-    unit: tbsp
-    item: fine salt
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.5
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Potato gánica
     quantity: 1
@@ -113,7 +102,7 @@ nutrition:
     carbs_g: 89.5
     fiber_g: 12.8
     sugar_g: 6.2
-    sodium_mg: 900
+    sodium_mg: 41
     availableCarb_g: 76.7
   glycemic:
     gi: 69
@@ -124,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
+    score: 5
+    band: moderate
+    nrf: 37.4
     nr: 40.3
-    lim: 8.9
+    lim: 2.9
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 6.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -214,7 +203,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes, cut them into even cubes and put them in a large pan. Pour over just enough water to cover, add the salt and bring to the boil. Cook until tender, about 15–20 minutes.
+1. Peel the potatoes, cut them into even cubes and put them in a large pan. Pour over just enough water to cover and bring to the boil. Cook until tender, about 15–20 minutes.
 2. When the potatoes are soft, do not drain off the cooking water. Mash the potatoes thoroughly in the water left in the pan with a potato masher to make a thick, purée-like base.
 3. Return the pan to a very low heat and sprinkle in the flour a little at a time, along with the ground black pepper. Stir vigorously with a wooden spoon for 3–4 minutes, until the mixture thickens, cooks through and comes away from the sides of the pan. Take off the heat.
 4. Peel the onions and slice them into fine half-moons or small dice. Heat the olive oil in a frying pan, add the onions and cook over medium heat, first softening them and then frying them until nicely golden brown and caramelised. Off the heat, stir in the sweet paprika.

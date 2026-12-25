@@ -69,16 +69,6 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Fritters
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Fritters
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 42.8
     fiber_g: 8.3
     sugar_g: 9.8
-    sodium_mg: 736
+    sodium_mg: 164
     availableCarb_g: 34.5
   glycemic:
     gi: 69
@@ -141,26 +131,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.7
+    score: 7
+    band: high
+    nrf: 53
     nr: 58.1
-    lim: 12.4
+    lim: 5.1
     penalties:
       satFat: 3
       freeSugar: 0
-      sodium: 9.5
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "sunflower oil, for frying"
@@ -239,12 +229,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash and peel the beetroot and potatoes, then grate them on the coarse side of a grater. Salt lightly and leave in a bowl for 10 minutes.
+1. Wash and peel the beetroot and potatoes, then grate them on the coarse side of a grater. Leave in a bowl for 10 minutes.
 2. Squeeze the grated vegetables firmly by hand to remove as much liquid as possible. This is what makes the fritters crisp.
-3. Add 2 crushed garlic cloves (keep the third for serving), the eggs, flour, marjoram, salt and ground black pepper to the squeezed vegetables and mix well.
+3. Add 2 crushed garlic cloves (keep the third for serving), the eggs, flour, marjoram and ground black pepper to the squeezed vegetables and mix well.
 4. Heat the sunflower oil in a frying pan over medium-high heat. Drop small heaps of the mixture into the hot oil with a tablespoon and flatten them to about 1 cm with the back of the spoon.
 5. Fry the fritters for 3–4 minutes on each side until crisp and golden. Lift them onto a plate lined with kitchen paper.
-6. For the garlic sour cream, mix the plant-based sour cream with the remaining crushed garlic clove, a pinch of salt and half the finely chopped parsley.
+6. For the garlic sour cream, mix the plant-based sour cream with the remaining crushed garlic clove and half the finely chopped parsley.
 7. Serve the hot, crisp fritters straight away with the cool garlic sour cream, scattered with the remaining parsley.
 8. Squeezing the grated vegetables well is key: wrapped in a clean tea towel, the excess juice comes out even more easily.
 9. A little grated cheese or toasted pumpkin seeds on top make this homely dish even richer.

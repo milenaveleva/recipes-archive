@@ -104,16 +104,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 47.8
     fiber_g: 7.6
     sugar_g: 6.3
-    sodium_mg: 2404
+    sodium_mg: 115
     availableCarb_g: 40.2
   glycemic:
     gi: 68
@@ -143,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: C
-    points: 10
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 4
-    band: low
-    nrf: 28.7
-    nr: 61.8
-    lim: 33.1
+    score: 7
+    band: high
+    nrf: 57.9
+    nr: 61.6
+    lim: 3.8
     penalties:
       satFat: 1.7
       freeSugar: 0.5
-      sodium: 30.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "potato"
@@ -190,7 +180,6 @@ nutrition:
     phosphorus: 13
     vitA: 11
     folate: 11
-    zinc: 10
   processing:
     minimallyProcessedPct: 88.8
     ultraProcessedPct: 0

@@ -112,16 +112,6 @@ ingredients:
     fdcId: 9000167
     matchConfidence: medium
     cooking: raw
-  - raw: pinch of salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 186
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 9.2
     fiber_g: 1.4
     sugar_g: 5.3
-    sodium_mg: 106
+    sodium_mg: 91
     availableCarb_g: 7.9
   glycemic:
     gi: 47
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3
+    nrf: 3.4
     nr: 25.1
-    lim: 22
+    lim: 21.7
     penalties:
       satFat: 16.1
       freeSugar: 3.4
-      sodium: 2.5
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -219,7 +209,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Crush the biscuits in a food processor, then mix with the olive oil. Each biscuit absorbs a different amount of fat, so if the crumbs feel too dry, add a little more oil.
-2. In a bowl, beat the cream cheese until smooth, then add the honey, yogurt, egg, lemon juice, vanilla seeds and a pinch of salt. Mix on medium speed for 2-3 minutes until smooth.
+2. In a bowl, beat the cream cheese until smooth, then add the honey, yogurt, egg, lemon juice and vanilla seeds. Mix on medium speed for 2-3 minutes until smooth.
 3. Press the biscuit mixture firmly into the bottom of silicone or paper-lined muffin moulds, about ½ cm thick, and pre-bake at 165°C for about 10 minutes.
 4. Take them out of the oven and spread the filling evenly on top. Fill the moulds well, but not to the very top, as the filling rises a little while baking. Return to the oven at 155°C for about 22 minutes.
 5. Let the cheesecakes cool in the moulds, then remove them from the cases and chill in the fridge for 2-3 hours.

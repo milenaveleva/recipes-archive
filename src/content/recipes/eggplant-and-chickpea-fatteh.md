@@ -128,16 +128,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry and spices
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Pantry and spices
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 91.1
     fiber_g: 18.8
     sugar_g: 22.5
-    sodium_mg: 364
+    sodium_mg: 288
     availableCarb_g: 72.1
   glycemic:
     gi: 43
@@ -182,13 +172,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.2
+    nrf: 29.6
     nr: 35.9
-    lim: 6.7
+    lim: 6.3
     penalties:
       satFat: 4.3
       freeSugar: 0.5
-      sodium: 1.8
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -273,10 +263,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Preheat the oven to 200 °C and line a baking tray with baking paper. Cut the eggplant into 2 cm cubes and toss with 2 tablespoons of the olive oil, a pinch of salt and black pepper. Spread them over one half of the tray.
+2. Preheat the oven to 200 °C and line a baking tray with baking paper. Cut the eggplant into 2 cm cubes and toss with 2 tablespoons of the olive oil and a pinch of black pepper. Spread them over one half of the tray.
 3. Cut or tear the pitas into bite-sized pieces, toss with 1 tablespoon of olive oil and spread them over the other half of the tray. Bake everything for about 15–20 minutes, until the eggplant is meltingly soft and golden and the pita pieces are crisp.
-4. Warm a little olive oil in a frying pan, add the chickpeas and the ground cumin, and fry over medium heat for 3–4 minutes until heated through and fragrant, then salt to taste.
-5. In a small bowl, whisk the Greek yogurt with the tahini, the crushed garlic, the lemon juice and a pinch of salt until smooth. If it is too thick, add 1–2 tablespoons of water to make a creamy, pourable sauce.
+4. Warm a little olive oil in a frying pan, add the chickpeas and the ground cumin, and fry over medium heat for 3–4 minutes until heated through and fragrant.
+5. In a small bowl, whisk the Greek yogurt with the tahini, the crushed garlic and the lemon juice until smooth. If it is too thick, add 1–2 tablespoons of water to make a creamy, pourable sauce.
 6. Toast the pine nuts in a dry frying pan over low heat for 1–2 minutes until golden, taking care they don't burn.
 7. Pile the crisp pita pieces in the bottom of a large dish. Layer the warm spiced chickpeas and the roasted eggplant on top. Drizzle generously with the creamy garlic and tahini yogurt, and finish with the toasted pine nuts, fresh pomegranate seeds and roughly torn mint. Serve at once.
 8. Make the pita even more special by sprinkling it with a little za'atar or smoked paprika before baking.

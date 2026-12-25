@@ -147,16 +147,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
-  - raw: ¼ tsp salt
-    group: Pantry staples
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 295
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 34.4
     fiber_g: 2.8
     sugar_g: 22.5
-    sodium_mg: 248
+    sodium_mg: 196
     availableCarb_g: 30.9
   glycemic:
     gi: 58
@@ -178,8 +168,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -188,15 +178,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8
+    nrf: 8.8
     nr: 31.7
-    lim: 23.7
+    lim: 22.9
     penalties:
       satFat: 8.2
       freeSugar: 11.9
-      sodium: 3.7
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "honey"
@@ -260,7 +250,7 @@ createdAt: "2026-12-22"
 
 1. Cut the Hokkaido pumpkin into pieces, drizzle with the olive oil and roast in an oven preheated to 185 °C for about 25–30 minutes. Blend to a purée and leave to cool.
 2. Preheat the oven to 180 °C (top and bottom heat). Line a baking tray with baking paper.
-3. Mix the dry ingredients (flour, baking soda, salt, spice mix). In a large bowl whisk the eggs with the honey until foamy, then gently fold in the pumpkin purée. Finally add the dry mixture and the ground hazelnuts.
+3. Mix the dry ingredients (flour, baking soda, spice mix). In a large bowl whisk the eggs with the honey until foamy, then gently fold in the pumpkin purée. Finally add the dry mixture and the ground hazelnuts.
 4. Pour the batter onto the tray and bake for about 15 minutes (test with a skewer). After baking cover it with a damp tea towel, turn it upside down, peel off the baking paper, then cover again with the paper and leave to cool completely.
 5. For the cream, whisk the cream cheese, plant cream and honey together until smooth.
 6. For the fruit filling, peel and core the pears and cook them with the vanilla and lemon juice until soft. Leave to cool.

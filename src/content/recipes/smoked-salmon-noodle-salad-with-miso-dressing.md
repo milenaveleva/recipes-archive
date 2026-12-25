@@ -298,7 +298,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice vermicelli in plenty of boiling salted water until tender; drain.
+1. Cook the brown rice vermicelli in plenty of boiling water until tender; drain.
 2. Blanch the broccoli in boiling water for 1–2 minutes, then cool it under cold running water.
 3. Fry the tofu cubes in a non-stick pan until golden on all sides.
 4. Toss the drained noodles, lettuce, cabbage, carrot, broccoli, tofu and avocado in a large bowl, or arrange each one in its own section for a bowl-style platter.

@@ -85,15 +85,6 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 150 g Greek yogurt tartare sauce
     group: To serve
     quantity: 150
@@ -123,7 +114,7 @@ nutrition:
     carbs_g: 19.2
     fiber_g: 5.3
     sugar_g: 6.8
-    sodium_mg: 795
+    sodium_mg: 718
     availableCarb_g: 13.9
   glycemic:
     gi: 29
@@ -147,13 +138,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
+    nrf: 43
     nr: 53.9
-    lim: 11.5
+    lim: 10.9
     penalties:
       satFat: 4.5
       freeSugar: 0.4
-      sodium: 6.6
+      sodium: 6
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -240,8 +231,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First make the garlic-ginger paste: put the 3 garlic cloves, the peeled ginger, 1 tbsp oil and a pinch of salt in a small blender or mortar and blend or pound until creamy. Kept in a sealed jar in the fridge, it lasts for weeks, so it is worth making extra.
-2. In a bowl mix the tandoori paste, 2 tbsp of the garlic-ginger paste, salt, the juice of 2 lemons and the ground coriander.
+1. First make the garlic-ginger paste: put the 3 garlic cloves, the peeled ginger and 1 tbsp oil in a small blender or mortar and blend or pound until creamy. Kept in a sealed jar in the fridge, it lasts for weeks, so it is worth making extra.
+2. In a bowl mix the tandoori paste, 2 tbsp of the garlic-ginger paste, the juice of 2 lemons and the ground coriander.
 3. Coat the sea bass fillets thoroughly with this marinade and leave in the fridge for at least 30 minutes.
 4. Scrape the excess marinade off the fish before cooking. Heat a little oil in a frying pan and lay the fillets in skin side down. Fry for about 1–2 minutes per side, until the skin is nicely crisp.
 5. Serve the fish with the tartare sauce, lemon wedges and fresh mixed salad.

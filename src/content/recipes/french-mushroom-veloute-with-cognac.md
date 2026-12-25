@@ -111,16 +111,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 42.4
     fiber_g: 4
     sugar_g: 5.4
-    sodium_mg: 1451
+    sodium_mg: 879
     availableCarb_g: 38.4
   glycemic:
     gi: 59
@@ -161,26 +151,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 73
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 2
     band: poor
-    nrf: 12.3
+    nrf: 18.6
     nr: 32
-    lim: 19.7
+    lim: 13.4
     penalties:
       satFat: 3.5
       freeSugar: 0.3
-      sodium: 15.9
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -262,7 +252,7 @@ createdAt: "2026-12-22"
 2. Heat half of the olive oil in a deep saucepan. Add the chopped shallots and garlic and cook for 2–3 minutes until translucent.
 3. Add the sliced mushrooms and the picked thyme leaves. Fry over higher heat for 6–8 minutes until the mushrooms release their liquid and then turn golden brown.
 4. Pour in both portions of broth and the lemon juice and boil for 2 minutes.
-5. Add the hot vegetable stock and season with salt and pepper. Bring to the boil, then cover and simmer gently over low heat for 15 minutes.
+5. Add the hot vegetable stock and season with pepper. Bring to the boil, then cover and simmer gently over low heat for 15 minutes.
 6. Take the soup off the heat, pour in the cream and blend with a stick blender until completely smooth and silky.
 7. Heat the remaining olive oil in a frying pan and fry the reserved mushroom slices for 2–3 minutes until crisp. Slice the baguette and toast it in a pan or the oven.
 8. Ladle the hot velouté into bowls and top with the crisp mushroom slices, a few drops of olive oil and fresh thyme. Serve with the toasted baguette.

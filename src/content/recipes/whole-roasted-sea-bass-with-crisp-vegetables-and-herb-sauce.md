@@ -140,37 +140,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 140 g salt, for the brine
-    group: Brine
-    quantity: 140
-    unit: g
-    item: salt
-    note: for the brine
-    grams: 140
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: raw
-  - raw: 2 litres water, for the brine
-    group: Brine
-    quantity: 2
-    unit: litres
-    item: water
-    note: for the brine
-    grams: 2003.5
-    milliliters: 2000
-    fdcId: 174158
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -189,7 +158,7 @@ nutrition:
     carbs_g: 25.2
     fiber_g: 6
     sugar_g: 6.7
-    sodium_mg: 503
+    sodium_mg: 312
     availableCarb_g: 18.6
   glycemic:
     gi: 37
@@ -201,7 +170,7 @@ nutrition:
     measuredGiPct: 35
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -213,13 +182,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
+    nrf: 38.5
     nr: 45.6
-    lim: 8.2
+    lim: 7.1
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 3
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -295,14 +264,14 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Brine the whole fish first: score them along the lateral line, dissolve 140 g salt in 2 litres of water and leave the fish in it for 3-4 hours, depending on their size.
+1. Score the whole fish along the lateral line.
 2. Then take them out and pat them dry.
 3. Clean the vegetables and cut them into bite-sized pieces.
 4. For the sauce, put the vegetable broth, lemon juice and finely chopped onion in a pan and simmer over low heat until only a spoonful is left.
-5. Season with salt and pepper and, keeping it warm, whisk in three quarters of the olive oil.
+5. Season with pepper and, keeping it warm, whisk in three quarters of the olive oil.
 6. Keep the finished sauce warm until serving. Fresh herbs make it more exciting, to taste.
 7. Start the fish in a large frying pan in a little hot olive oil, first over high heat, then turn it down and fry for at least 5 minutes. Turn it over, spoon some of the remaining olive oil over it and keep basting. If needed, finish it in a 160°C oven for 5-10 minutes, but with patience it cooks through in the pan.
-8. Boil the potatoes in salted water and blanch the zucchini and snow peas.
+8. Boil the potatoes in water and blanch the zucchini and snow peas.
 9. Then sauté them with the mushrooms and leeks in the rest of the olive oil. Season with herbs.
 10. Serve the fish with the vegetables and the herb sauce.
 11. You can also make it with one and a half fish, fish fillets or prawns.

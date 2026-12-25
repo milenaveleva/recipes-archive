@@ -124,16 +124,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    group: Dressing
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: pinch dried chilli flakes
     group: Dressing
     quantity: 1
@@ -154,7 +144,7 @@ nutrition:
     carbs_g: 31
     fiber_g: 5
     sugar_g: 8.5
-    sodium_mg: 457
+    sodium_mg: 28
     availableCarb_g: 26
   glycemic:
     gi: 46
@@ -166,24 +156,24 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.8
-    nr: 35.2
-    lim: 13.4
+    nrf: 27.1
+    nr: 35.1
+    lim: 8
     penalties:
       satFat: 4
       freeSugar: 3.7
-      sodium: 5.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "tahini"
@@ -263,8 +253,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the quinoa, put it in a small pan with 240 ml water and a pinch of salt and bring it to the boil. Turn the heat down, set the lid slightly ajar and simmer for 10–15 minutes until the water has gone. Spread it out on a plate or baking paper so it cools quickly.
-2. While the quinoa cooks, blend or whisk the tahini, cold water, lemon juice, honey, olive oil, salt and chilli flakes until smooth, and slice the vegetables and herbs.
+1. Rinse the quinoa, put it in a small pan with 240 ml water and bring it to the boil. Turn the heat down, set the lid slightly ajar and simmer for 10–15 minutes until the water has gone. Spread it out on a plate or baking paper so it cools quickly.
+2. While the quinoa cooks, blend or whisk the tahini, cold water, lemon juice, honey, olive oil and chilli flakes until smooth, and slice the vegetables and herbs.
 3. Put the cooled quinoa in a salad bowl with the radicchio, cucumber, dill, mint and walnuts. Pour over the dressing just before serving and toss.
 4. Covered in the fridge, it keeps for up to 3 days. Two cups of leftover cooked quinoa can stand in for the dry quinoa.
 5. It makes 4 side portions, or 2–3 more generous main-course bowls.

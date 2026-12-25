@@ -107,15 +107,6 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 541
@@ -126,7 +117,7 @@ nutrition:
     carbs_g: 81.1
     fiber_g: 10.8
     sugar_g: 33.6
-    sodium_mg: 142
+    sodium_mg: 123
     availableCarb_g: 67.3
   glycemic:
     gi: 60
@@ -149,13 +140,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
+    nrf: 17
     nr: 27.8
-    lim: 11
+    lim: 10.9
     penalties:
       satFat: 3
       freeSugar: 6.9
-      sodium: 1.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -229,7 +220,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour with the baking powder and salt. Add the olive oil and rub it in quickly with your fingertips or pulse in a food processor until it looks like sand.
+1. In a large bowl, mix the flour with the baking powder. Add the olive oil and rub it in quickly with your fingertips or pulse in a food processor until it looks like sand.
 2. Add 1 egg, 100 g honey and the plant-based sour cream to the crumbly mixture and quickly bring it together into a smooth, pliable dough.
 3. Divide the dough into two pieces (roughly two-thirds and one-third). Wrap both and chill for at least 30 minutes.
 4. Peel and core the pears, then grate them coarsely or slice thinly. Mix with the freshly squeezed lemon juice and the grated lemon zest.

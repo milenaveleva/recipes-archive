@@ -70,16 +70,6 @@ ingredients:
     fdcId: 86001958
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 1178
@@ -90,7 +80,7 @@ nutrition:
     carbs_g: 78.7
     fiber_g: 7.7
     sugar_g: 6.2
-    sodium_mg: 1069
+    sodium_mg: 993
     availableCarb_g: 70.8
   glycemic:
     gi: 51
@@ -107,19 +97,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.8
+    nrf: 11.1
     nr: 26.7
-    lim: 15.9
+    lim: 15.6
     penalties:
       satFat: 11.9
       freeSugar: 0
-      sodium: 3.9
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "puff pastry"
@@ -195,7 +185,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 220°C (top and bottom heat).
 2. Roll the puff pastry out to about 3 mm thick, then cut it along the shorter side into strips about 3 cm wide.
 3. Wash and dry the asparagus and snap off the woody ends. Wrap each spear in a slice of cheese, then twist a strip of pastry around it in a spiral.
-4. Place the twists on a baking tray lined with baking paper and brush with the beaten egg. Sprinkle the tops with a little salt and the grated aged cheese.
+4. Place the twists on a baking tray lined with baking paper and brush with the beaten egg. Sprinkle the tops with the grated aged cheese.
 5. Bake for about 15 minutes, until golden brown.
 6. Serve with basil pesto.
 7. There is no need to cut off the woody end of the asparagus with a knife: if you bend the spear, it snaps by itself where the woody part begins.

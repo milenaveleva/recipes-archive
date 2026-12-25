@@ -50,16 +50,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Fritters
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Fritters
     quantity: 1
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 25.2
     fiber_g: 4.9
     sugar_g: 3.6
-    sodium_mg: 635
+    sodium_mg: 63
     availableCarb_g: 20.3
   glycemic:
     gi: 57
@@ -122,26 +112,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.8
-    nr: 56.5
-    lim: 13.7
+    score: 7
+    band: high
+    nrf: 51.5
+    nr: 56.4
+    lim: 4.9
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 9.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -220,10 +210,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the pattypan well, trim the ends and grate it coarsely into a bowl. Sprinkle with a pinch of salt, leave for 10 minutes, then squeeze out the excess liquid thoroughly.
+1. Wash the pattypan well, trim the ends and grate it coarsely into a bowl. Leave for 10 minutes, then squeeze out the excess liquid thoroughly.
 2. Peel and crush the garlic. Wash the dill and chop it finely.
-3. For the dip, mix the sour cream with half the dill and 1 crushed garlic clove. Season with a pinch of salt and pepper and chill.
-4. Add the eggs, the flour, the remaining 2 crushed garlic cloves, the rest of the dill, salt and black pepper to the squeezed pattypan. Mix well into a thick batter that holds its shape.
+3. For the dip, mix the sour cream with half the dill and 1 crushed garlic clove. Season with a pinch of pepper and chill.
+4. Add the eggs, the flour, the remaining 2 crushed garlic cloves, the rest of the dill and black pepper to the squeezed pattypan. Mix well into a thick batter that holds its shape.
 5. Heat the sunflower oil in a frying pan over a medium heat. Drop spoonfuls of the batter into the pan and flatten them into rösti shapes.
 6. Fry for 3–4 minutes per side until golden and crisp. Drain on kitchen paper.
 7. Serve the warm, crisp fritters drizzled with the cold dill and garlic sour cream.

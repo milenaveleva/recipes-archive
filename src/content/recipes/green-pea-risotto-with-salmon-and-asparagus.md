@@ -137,13 +137,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -161,7 +154,7 @@ nutrition:
     carbs_g: 75.7
     fiber_g: 5.9
     sugar_g: 7.5
-    sodium_mg: 2435
+    sodium_mg: 2148
     availableCarb_g: 69.8
   glycemic:
     gi: 59
@@ -185,13 +178,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.6
+    nrf: 16.9
     nr: 33
-    lim: 17.4
+    lim: 16.1
     penalties:
       satFat: 5.7
       freeSugar: 0.4
-      sodium: 11.4
+      sodium: 10
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -275,12 +268,12 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Cut the salmon fillets into 4 equal pieces and soak in a mixture of 2 litres of water and 120 g salt for 1.5 hours.
+1. Cut the salmon fillets into 4 equal pieces and soak in a mixture of 2 litres of water for 1.5 hours.
 2. Sauté the finely chopped onion and crushed garlic in a little oil, then add the brown arborio rice and toast it, then pour in the first 200 ml of hot vegetable broth.
 3. Meanwhile heat the broth and add it to the risotto a ladle at a time while simmering, adding only as much as the rice absorbs. Brown arborio needs about 40-45 minutes and more broth than white risotto rice.
 4. Meanwhile take the salmon out of the brine and gently pan-fry it in a little olive oil, taking care to keep it juicy inside.
-5. When the risotto is almost completely tender, take it off the heat and stir in a drizzle of extra virgin olive oil, grated Parmesan and a little grated lemon zest, season with salt and pepper and add a few drops of lemon juice.
-6. Sauté the asparagus in a little olive oil for 2-3 minutes, season with salt and cut into bite-sized pieces.
+5. When the risotto is almost completely tender, take it off the heat and stir in a drizzle of extra virgin olive oil, grated Parmesan and a little grated lemon zest, season with pepper and add a few drops of lemon juice.
+6. Sauté the asparagus in a little olive oil for 2-3 minutes and cut into bite-sized pieces.
 7. When the risotto is ready, stir in the pea purée and serve with the salmon, pea shoots, fresh dill and asparagus.
 8. You can also make a purée from the asparagus and add fresh green peas.
 9. Can be made with other vegetables, such as zucchini, broccoli or green beans.

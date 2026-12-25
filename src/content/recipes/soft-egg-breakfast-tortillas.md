@@ -74,13 +74,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -98,7 +91,7 @@ nutrition:
     carbs_g: 13.1
     fiber_g: 2.5
     sugar_g: 3
-    sodium_mg: 351
+    sodium_mg: 256
     availableCarb_g: 10.7
   glycemic:
     gi: 29
@@ -110,25 +103,25 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 3
     band: low
-    nrf: 20.8
-    nr: 39.8
-    lim: 19
+    nrf: 22.1
+    nr: 39.7
+    lim: 17.7
     penalties:
       satFat: 14.1
       freeSugar: 0
-      sodium: 4.8
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -205,7 +198,7 @@ createdAt: "2026-12-22"
 1. Bring a pot of water to a simmer, lower in the eggs and cook for 5½ minutes. Cool them under cold running water, then peel.
 2. Warm the tortillas one at a time in a dry non-stick pan over a medium heat, about 20 seconds per side, and stack them in a covered container under a tea towel so they stay soft.
 3. Spread each tortilla with yoghurt and top with the mozzarella and tomato.
-4. Halve the eggs, set two halves on each tortilla, then scatter over the dukkah and parsley and season with salt and pepper.
+4. Halve the eggs, set two halves on each tortilla, then scatter over the dukkah and parsley and season with pepper.
 5. Eat open, or press the egg down and roll the tortilla up to take with you.
 6. A few drops of garlic-infused olive oil or a squeeze of lemon over the top is a good finish.
 7. Check the label: the tortillas should be made from corn only.

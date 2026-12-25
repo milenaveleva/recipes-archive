@@ -135,16 +135,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Tahini dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Tahini dressing and seasoning
     quantity: 1
@@ -165,7 +155,7 @@ nutrition:
     carbs_g: 70.7
     fiber_g: 17.9
     sugar_g: 21.8
-    sodium_mg: 2574
+    sodium_mg: 1430
     availableCarb_g: 52.7
   glycemic:
     gi: 34
@@ -176,8 +166,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 38
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -187,15 +177,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.3
+    nrf: 27.1
     nr: 41.8
-    lim: 19.5
+    lim: 14.7
     penalties:
       satFat: 8.6
       freeSugar: 0.1
-      sodium: 10.7
+      sodium: 6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -208,7 +198,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 253
-    copper: 144
+    copper: 143
     manganese: 97
     vitC: 87
     riboflavin: 77
@@ -283,9 +273,9 @@ createdAt: "2026-12-22"
 
 1. Soak the red kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 200 °C (190 °C fan). Rinse the kidney beans well with cold water in a sieve, then pat off the excess moisture with kitchen paper so they can roast really crisp.
-3. In a bowl, toss the dry beans with 2 tablespoons (about 30 ml) of olive oil, 1 teaspoon of ground cumin, half a teaspoon of fine salt and a pinch of ground black pepper.
+3. In a bowl, toss the dry beans with 2 tablespoons (about 30 ml) of olive oil, 1 teaspoon of ground cumin and a pinch of ground black pepper.
 4. Spread the spiced beans in a single layer on a tray lined with baking paper. Roast for 20–25 minutes, shaking the tray halfway, until the outsides are crisp and golden. Take out and leave to cool for a few minutes.
-5. Make the tahini dressing: in a small bowl, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, 1 tablespoon of olive oil, a pinch of salt and pepper and 2–3 tablespoons of cold water until creamy and smooth.
+5. Make the tahini dressing: in a small bowl, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, 1 tablespoon of olive oil and a pinch of pepper and 2–3 tablespoons of cold water until creamy and smooth.
 6. Halve the cherry tomatoes, dice the cucumber into bite-sized pieces, slice the red onion into thin half-moons and finely chop the parsley. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly. Break open the pomegranate and take out the ruby seeds.
 7. In a large salad bowl, mix the cucumber, tomatoes, red onion and half of the chopped parsley with the remaining 1 tablespoon of olive oil.
 8. Arrange the vegetables in deep bowls, spoon the warm, crisp spiced beans on top and drizzle generously with the lemony tahini dressing.

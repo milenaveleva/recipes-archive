@@ -76,16 +76,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch fine salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 21
     fiber_g: 7.1
     sugar_g: 12.1
-    sodium_mg: 194
+    sodium_mg: 156
     availableCarb_g: 13.8
   glycemic:
     gi: 17
@@ -140,13 +130,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 94.8
+    nrf: 95.5
     nr: 106
-    lim: 11.2
+    lim: 10.4
     penalties:
       satFat: 7.4
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -224,7 +214,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 190 °C (180 °C fan). Thinly slice the onion and crush the garlic. Soften them in 1 tablespoon of the olive oil in a frying pan for 4–5 minutes until translucent, then spread them evenly over the bottom of an oval or round ovenproof dish as the aromatic base of the tian.
 2. Wash the eggplants, bell peppers and tomatoes and cut them with a sharp knife into even slices about 4–5 mm thick. Stand the slices upright in the dish, alternating them in rows or in a spiral over the onion base.
-3. Drizzle the vegetables with the remaining 2 tablespoons of olive oil and sprinkle with the crumbled thyme, salt and freshly ground black pepper so the seasoning gets between the slices.
+3. Drizzle the vegetables with the remaining 2 tablespoons of olive oil and sprinkle with the crumbled thyme and freshly ground black pepper so the seasoning gets between the slices.
 4. Cover the dish with baking paper or foil and bake for 35 minutes until the vegetables are tender. Uncover, sprinkle with the grated Parmesan and bake for another 15 minutes until the cheese is golden.
 5. Leave to rest for 5–10 minutes. Serve with crusty whole-wheat baguette as a light main, or as a Mediterranean side to grilled dishes.
 6. For an even richer flavour, tuck a few rounds of soft goat's cheese between the vegetable slices.

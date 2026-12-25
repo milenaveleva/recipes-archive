@@ -76,16 +76,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch freshly ground black pepper
     group: Ingredients
     quantity: 1
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 55.3
     fiber_g: 5.3
     sugar_g: 8.9
-    sodium_mg: 1008
+    sodium_mg: 970
     availableCarb_g: 50
   glycemic:
     gi: 54
@@ -139,13 +129,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.4
-    nr: 41
-    lim: 15.5
+    nrf: 25.7
+    nr: 40.9
+    lim: 15.2
     penalties:
       satFat: 7.9
       freeSugar: 0
-      sodium: 7.6
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -218,7 +208,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C (top and bottom heat). Line a baking tray with baking paper.
 2. Wash the zucchini and cut it into thin half-moons. Wash the cherry tomatoes and halve the larger ones.
-3. In a large bowl, toss the gnocchi, zucchini and cherry tomatoes with the green pesto and the olive oil. Season with a pinch of salt and freshly ground black pepper.
+3. In a large bowl, toss the gnocchi, zucchini and cherry tomatoes with the green pesto and the olive oil. Season with a pinch of freshly ground black pepper.
 4. Spread the gnocchi and vegetable mixture evenly on the prepared tray.
 5. Tear the mozzarella over the top and sprinkle with the grated Parmesan.
 6. Bake in the preheated oven for about 15–18 minutes, until the gnocchi are tender and the cheese has melted and turned golden.

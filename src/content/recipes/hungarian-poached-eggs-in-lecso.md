@@ -77,16 +77,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Spices and pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 58.1
     fiber_g: 11.9
     sugar_g: 15.6
-    sodium_mg: 618
+    sodium_mg: 542
     availableCarb_g: 46.2
   glycemic:
     gi: 50
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 77.9
+    nrf: 78.4
     nr: 89
-    lim: 11.2
+    lim: 10.6
     penalties:
       satFat: 5.6
       freeSugar: 1
-      sodium: 4.6
+      sodium: 4
     coverage: 0.81
     energySources:
       - name: "slices whole-grain sourdough bread"
@@ -249,7 +239,7 @@ createdAt: "2026-12-22"
 
 1. Finely chop the onion and crush the garlic. Wash and deseed the wax peppers and cut them into rings or strips, and dice the tomatoes.
 2. Heat the sunflower oil in a large frying pan, add the onion and soften it over medium heat until translucent, about 4–5 minutes. Stir in the garlic and cook for another half minute.
-3. Take the pan off the heat, sprinkle with the sweet paprika, then immediately add the sliced peppers and diced tomatoes. Season with salt and freshly ground black pepper.
+3. Take the pan off the heat, sprinkle with the sweet paprika, then immediately add the sliced peppers and diced tomatoes. Season with freshly ground black pepper.
 4. Put the pan back on the heat and cook, covered, over medium heat for 10–12 minutes, until the vegetables are soft and you have a thick, juicy lecsó base.
 5. Make 4 small hollows in the lecsó with a wooden spoon. Carefully crack the eggs one by one into the hollows so the yolks stay whole.
 6. Cover the pan, turn the heat to low and cook for 4–6 minutes, until the egg whites are completely set but the yolks are still pleasantly creamy and runny.

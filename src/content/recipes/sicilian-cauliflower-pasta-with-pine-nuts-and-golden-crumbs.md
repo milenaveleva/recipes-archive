@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Spices and oil
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 81.3
     fiber_g: 12.2
     sugar_g: 12.1
-    sodium_mg: 646
+    sodium_mg: 73
     availableCarb_g: 67.3
   glycemic:
     gi: 49
@@ -160,25 +150,25 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36
+    nrf: 40.5
     nr: 43.7
-    lim: 7.7
+    lim: 3.2
     penalties:
       satFat: 2.5
       freeSugar: 0.2
-      sodium: 5.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -196,7 +186,7 @@ nutrition:
     copper: 64
     vitC: 63
     niacin: 38
-    magnesium: 34
+    magnesium: 33
     zinc: 32
     thiamin: 31
     vitB6: 29
@@ -260,11 +250,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the raisins in 1-2 tbsp warm water, and dissolve the saffron in 2 tbsp lukewarm water so it releases its deep golden colour.
-2. In a frying pan, toast the breadcrumbs with 1 tbsp of the olive oil and a pinch of salt until golden and fragrant, then set aside in a small bowl for serving.
-3. Break the cauliflower into small florets and cook them in plenty of boiling salted water for 4-5 minutes, until just tender but still crisp. Lift the cauliflower out with a slotted spoon, but keep the cooking water!
+2. In a frying pan, toast the breadcrumbs with 1 tbsp of the olive oil until golden and fragrant, then set aside in a small bowl for serving.
+3. Break the cauliflower into small florets and cook them in plenty of boiling water for 4-5 minutes, until just tender but still crisp. Lift the cauliflower out with a slotted spoon, but keep the cooking water!
 4. Cook the pasta in the same boiling cauliflower water until al dente, following the packet time. Before draining, set aside a mugful of the starchy cooking water.
 5. In a large frying pan, heat the remaining 3 tbsp olive oil, add the finely chopped onion, the crushed garlic and the pine nuts and cook over medium heat for 2-3 minutes.
-6. Add the parboiled cauliflower florets, the soaked raisins, the dissolved saffron, the chilli flakes, and salt and freshly ground pepper to taste. Gently crush some of the cauliflower with a wooden spoon to form a juicy, creamy base.
+6. Add the parboiled cauliflower florets, the soaked raisins, the dissolved saffron, the chilli flakes, and freshly ground pepper to taste. Gently crush some of the cauliflower with a wooden spoon to form a juicy, creamy base.
 7. Tip the cooked pasta into the pan, add a few spoonfuls of the reserved cooking water and toss so the spiced sauce coats the pasta beautifully.
 8. Serve at once in deep plates, sprinkled generously with the reserved crisp breadcrumbs and freshly chopped parsley.
 9. In Sicily, toasted breadcrumbs are called the poor man's parmesan (pangrattato); they give the pasta an irresistible crunch.

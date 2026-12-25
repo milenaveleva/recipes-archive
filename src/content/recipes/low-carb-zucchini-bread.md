@@ -90,16 +90,6 @@ ingredients:
     fdcId: 170567
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 171
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 3
     fiber_g: 0.5
     sugar_g: 1.7
-    sodium_mg: 96
+    sodium_mg: 81
     availableCarb_g: 2.4
   glycemic:
     gi: 14
@@ -134,13 +124,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.9
+    nrf: 50.3
     nr: 57.2
-    lim: 7.2
+    lim: 6.8
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 2.4
+      sodium: 2.1
     coverage: 0.7
     energySources:
       - name: "ground almonds"
@@ -208,7 +198,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the zucchini and grate it finely. Squeeze out as much of the excess water as you can. Grind the almonds to a fine flour (or use ready-made almond flour) and add it to the zucchini.
-2. Add the 3 eggs, the olive oil, baking powder, crushed garlic, herbs and salt. Mix well until you have a soft batter.
+2. Add the 3 eggs, the olive oil, baking powder, crushed garlic and herbs. Mix well until you have a soft batter.
 3. Line a loaf tin with baking paper and pour in the batter. Sprinkle the top with the flaked almonds.
 4. Bake in an oven preheated to 180 °C for about 45 minutes, until the top is golden brown. Leave to cool completely before slicing.
 5. Keep the bread in the fridge: it stays fresh and moist for several days. It is wonderful toasted, too.

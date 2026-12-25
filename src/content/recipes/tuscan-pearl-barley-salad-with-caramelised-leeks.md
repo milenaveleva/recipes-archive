@@ -110,15 +110,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -138,7 +129,7 @@ nutrition:
     carbs_g: 75.1
     fiber_g: 8.9
     sugar_g: 6.4
-    sodium_mg: 1164
+    sodium_mg: 582
     availableCarb_g: 66.2
   glycemic:
     gi: 59
@@ -149,8 +140,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -160,15 +151,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
-    nrf: 19.1
+    score: 3
+    band: low
+    nrf: 23.2
     nr: 31.8
-    lim: 12.7
+    lim: 8.6
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 8.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -190,13 +181,13 @@ nutrition:
     phosphorus: 26
     iron: 24
     vitE: 22
-    calcium: 21
+    calcium: 20
     thiamin: 19
     zinc: 19
     folate: 17
     vitA: 13
-    potassium: 13
     vitC: 12
+    potassium: 12
     riboflavin: 11
     pantothenicAcid: 11
   processing:
@@ -252,12 +243,12 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparing the barley and ingredients:** Rinse the pearl barley thoroughly in a sieve under cold water. Put it in a pot with the vegetable broth, add a pinch of salt and bring to a boil. Cook covered over low heat for about 25-30 minutes until pleasantly al dente, springy and tender. Drain off any excess liquid, then let it cool to lukewarm.
+1. **Preparing the barley and ingredients:** Rinse the pearl barley thoroughly in a sieve under cold water. Put it in a pot with the vegetable broth and bring to a boil. Cook covered over low heat for about 25-30 minutes until pleasantly al dente, springy and tender. Drain off any excess liquid, then let it cool to lukewarm.
 2. Cut off the green parts of the leeks, halve the white and light green stalks lengthwise, wash the layers out thoroughly, then slice into half-moons about 1 cm thick. Finely chop the garlic, toast the walnuts in a dry pan for 2-3 minutes until fragrant, then chop them roughly.
-3. **Caramelising the leeks:** In a wide pan over medium heat, heat 1 tablespoon of extra virgin olive oil together with the additional olive oil. Add the sliced leeks and thyme, and salt lightly.
+3. **Caramelising the leeks:** In a wide pan over medium heat, heat 1 tablespoon of extra virgin olive oil together with the additional olive oil. Add the sliced leeks and thyme.
 4. Cook and sauté the leeks over low-medium heat, stirring often, for 12-15 minutes until completely soft and a beautiful golden-brown, sweet caramelised colour. In the last minutes add the finely chopped garlic.
 5. Drizzle the caramelised leeks with 1 teaspoon of balsamic vinegar, stir well to dissolve the flavourful bits stuck to the bottom, then turn off the heat.
-6. **Assembling and serving the salad:** In a small bowl, whisk the remaining extra virgin olive oil with the remaining balsamic vinegar, fine salt and freshly ground black pepper until you get a glossy, silky dressing.
+6. **Assembling and serving the salad:** In a small bowl, whisk the remaining extra virgin olive oil with the remaining balsamic vinegar and freshly ground black pepper until you get a glossy, silky dressing.
 7. In a spacious mixing bowl, toss the lukewarm barley with the caramelised leeks and the fresh rocket. Drizzle with the balsamic dressing and toss gently.
 8. Divide the salad among plates. Sprinkle with the toasted walnuts and garnish generously with thinly shaved Parmesan. Serve warm or lukewarm!
 9. It is worth caramelising the leeks patiently over low heat, because that way their natural sugars come through best alongside the salty Parmesan and fresh rocket.

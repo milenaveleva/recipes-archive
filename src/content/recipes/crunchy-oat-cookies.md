@@ -74,15 +74,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 151
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 19
     fiber_g: 2
     sugar_g: 9.4
-    sodium_mg: 16
+    sodium_mg: 1
     availableCarb_g: 16.5
   glycemic:
     gi: 57
@@ -116,13 +107,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
+    nrf: 15.7
     nr: 25.5
-    lim: 10.2
+    lim: 9.8
     penalties:
       satFat: 3.2
       freeSugar: 6.5
-      sodium: 0.5
+      sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -165,7 +156,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -181,7 +171,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the dried cranberries and apricots into small pieces. Chop the hazelnuts roughly.
-2. In a small pan, combine the olive oil and the honey and warm briefly until the oil has completely melted. Stir in the vanilla extract and the salt.
+2. In a small pan, combine the olive oil and the honey and warm briefly until the oil has completely melted. Stir in the vanilla extract.
 3. Put the oats, dried fruit and hazelnuts in a bowl, pour the honey and coconut mixture over them and mix well.
 4. Preheat the oven to 180 °C (top and bottom heat). Spoon tablespoon-sized mounds of the mixture onto a baking tray lined with baking paper and flatten them into cookies about 7–8 cm across.
 5. Bake in the middle of the oven for 12–15 minutes, until golden brown. Leave the cookies to cool completely on the tray so they crisp up, then serve.

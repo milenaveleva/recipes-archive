@@ -122,13 +122,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: pinch of salt and black pepper
+  - raw: pinch of black pepper
     quantity: 1
     unit: pinch
-    item: salt and black pepper
-    grams: 0.4
+    item: black pepper
+    grams: 0.1
     milliliters: 0.3080575
-    fdcId: 94402918
+    fdcId: 170931
     matchConfidence: medium
     cooking: boiled
 nutrition:
@@ -141,7 +141,7 @@ nutrition:
     carbs_g: 69.1
     fiber_g: 11.4
     sugar_g: 11.9
-    sodium_mg: 790
+    sodium_mg: 752
     availableCarb_g: 55.9
   glycemic:
     gi: 38
@@ -165,13 +165,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.1
+    nrf: 56.5
     nr: 66.2
-    lim: 10.1
+    lim: 9.7
     penalties:
       satFat: 2.4
       freeSugar: 0.2
-      sodium: 7.5
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -260,4 +260,4 @@ createdAt: "2026-11-29"
 3. Meanwhile warm the remaining 2 tbsp of oil in a large pot and fry the onion, garlic and ginger for about 2 minutes, until fragrant.
 4. Add the lentils, 500 ml of the broth and the water, bring to the boil and simmer gently for about 15 minutes, until the lentils are soft.
 5. Add the roasted vegetables, cumin, coriander, turmeric and the remaining 500 ml of broth to the pot.
-6. Blend until smooth with a stick blender, warm through and season with salt and pepper.
+6. Blend until smooth with a stick blender, warm through and season with pepper.

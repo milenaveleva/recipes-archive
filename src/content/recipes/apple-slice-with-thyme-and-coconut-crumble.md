@@ -123,16 +123,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp ice-cold water
     quantity: 2
     unit: tbsp
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 57.4
     fiber_g: 5.8
     sugar_g: 25.4
-    sodium_mg: 18
+    sodium_mg: 5
     availableCarb_g: 50.9
   glycemic:
     gi: 60
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.9
+    nrf: 16
     nr: 29.6
-    lim: 13.7
+    lim: 13.6
     penalties:
       satFat: 5.9
       freeSugar: 7.7
-      sodium: 0.2
+      sodium: 0.1
     coverage: 0.92
     energySources:
       - name: "extra virgin olive oil"
@@ -251,7 +241,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the pastry, weigh out 200 g flour and 50 g starch, sift them together and stir in the salt. Add 8½ tbsp olive oil, 50 g honey, the egg yolk and 2 tbsp ice-cold water and bring together quickly. Shape into a ball, wrap in cling film and chill for at least an hour.
+1. For the pastry, weigh out 200 g flour and 50 g starch, sift them together. Add 8½ tbsp olive oil, 50 g honey, the egg yolk and 2 tbsp ice-cold water and bring together quickly. Shape into a ball, wrap in cling film and chill for at least an hour.
 2. Roll the rested pastry out on baking paper into a rectangle the size of your baking tin (about 25 × 35 cm). Prick it with a fork and chill for another 30 minutes.
 3. While the pastry chills, make the filling. Peel and quarter the apples, remove the cores and slice thinly. Mix with the 3 tbsp honey and the fresh thyme.
 4. Spread the chilled pastry base with the orange fruit spread, then spread the apple filling evenly over it.

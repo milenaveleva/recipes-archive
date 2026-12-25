@@ -223,13 +223,13 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200°C. Score the squash flesh in a criss-cross pattern and place the halves cut side up in a roasting tin. Season with salt and pepper, scatter the onion wedges over, drizzle with a little oil, cover with foil and roast for 60 minutes, until the squash is soft.
+1. Preheat the oven to 200°C. Score the squash flesh in a criss-cross pattern and place the halves cut side up in a roasting tin. Season with pepper, scatter the onion wedges over, drizzle with a little oil, cover with foil and roast for 60 minutes, until the squash is soft.
 2. Remove the foil, lift the onion into a bowl and set aside. Scoop out the squash flesh, leaving a rim of about 1 cm in the skin.
-3. Meanwhile rinse the buckwheat and cook it in lightly salted water until tender.
+3. Meanwhile rinse the buckwheat and cook it in water until tender.
 4. Heat a little oil in a large frying pan over medium-high heat, add the whole sage leaves, fry briefly until crisp, then lift them onto kitchen paper.
 5. Add a little more oil to the same pan with the reserved roasted onion, the cumin and 2 crushed garlic cloves; cook over medium heat for 3–4 minutes, stirring now and then.
 6. Cut the scooped squash flesh into bite-sized pieces, add it to the pan with the cooked buckwheat and heat through.
-7. Stir in the vinegar, taste and adjust the seasoning (salt, pepper), then take off the heat.
+7. Stir in the vinegar, taste and adjust the seasoning (pepper), then take off the heat.
 8. Spoon the mixture back into the squash boats and return to the oven for 25–30 minutes, until the squash is fully done and the top lightly browned.
 9. Whisk the tahini with the remaining crushed garlic clove, the lemon zest and juice, then add 2–3 tbsp cold water to make a pourable, silky sauce.
 10. To serve, drizzle the stuffed squash with the tahini sauce and scatter the crispy sage leaves on top.

@@ -87,16 +87,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Stew
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground caraway
     group: Stew
     quantity: 1
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 22.9
     fiber_g: 9.5
     sugar_g: 4.4
-    sodium_mg: 917
+    sodium_mg: 345
     availableCarb_g: 13.4
   glycemic:
     gi: 19
@@ -139,25 +129,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
     coverage: 0.52
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 8
-    band: high
-    nrf: 84.8
-    nr: 107.4
-    lim: 22.5
+    score: 9
+    band: excellent
+    nrf: 96.8
+    nr: 107.3
+    lim: 10.5
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 19.3
+      sodium: 7.3
     coverage: 0.94
     energySources:
       - name: "sunflower oil"
@@ -241,7 +231,7 @@ createdAt: "2026-12-22"
 2. Finely chop the onions and crush or chop the garlic. Finely dice the wax pepper and the fresh tomato for the classic pörkölt base.
 3. Heat the sunflower oil in a deep pan, add the chopped onions and cook over medium heat for about 5 minutes until golden and translucent.
 4. Add the diced pepper and the crushed garlic and fry for another 2 minutes, then add the tomato and cook it down into a saucy lecsó-style base.
-5. Take the pan off the heat and stir in the sweet paprika, ground caraway and salt. Immediately pour in about 100 ml of water so the paprika keeps its bright colour and sweet flavour.
+5. Take the pan off the heat and stir in the sweet paprika and ground caraway. Immediately pour in about 100 ml of water so the paprika keeps its bright colour and sweet flavour.
 6. Return to the heat and stir in the cubed vegetables and the mushrooms. Add enough water (about 200 ml) to half-cover the vegetables. Cover and simmer over moderate heat for 20 minutes, until the vegetables are butter-soft and the sauce has thickened nicely.
 7. Serve hot with fresh nokedli, tarhonya, steamed brown rice or a thick slice of whole-grain bread. Garnish with a spoonful of plant-based sour cream or fresh parsley if you like.
 8. Use any root vegetables, squash, kohlrabi or cooked soup vegetables left in the fridge; add cooked vegetables only for the last 5 minutes so they do not fall apart.

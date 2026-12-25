@@ -48,15 +48,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 144
@@ -67,7 +58,7 @@ nutrition:
     carbs_g: 10.1
     fiber_g: 0.8
     sugar_g: 8.6
-    sodium_mg: 44
+    sodium_mg: 6
     availableCarb_g: 9.3
   glycemic:
     gi: 50
@@ -88,15 +79,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 47.7
-    lim: 15.9
+    lim: 14.8
     penalties:
       satFat: 3.2
       freeSugar: 11.4
-      sodium: 1.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
@@ -142,7 +133,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -154,7 +144,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the water, hemp seeds, honey, vanilla and salt in a high-speed blender.
+1. Put the water, hemp seeds, honey and vanilla in a high-speed blender.
 2. Blend on full speed for 1–2 minutes, until the seeds have disappeared and the milk is pale and frothy.
 3. Pour into jars and refrigerate; shake before pouring.
 4. It keeps for up to 5 days in the fridge. Adjust the honey to taste, or leave it out for an unsweetened milk.

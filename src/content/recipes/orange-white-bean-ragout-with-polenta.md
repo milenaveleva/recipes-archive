@@ -133,15 +133,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 100 ml water
     quantity: 100
     unit: ml
@@ -171,7 +162,7 @@ nutrition:
     carbs_g: 97.4
     fiber_g: 13.9
     sugar_g: 11.9
-    sodium_mg: 656
+    sodium_mg: 465
     availableCarb_g: 83
   glycemic:
     gi: 52
@@ -183,25 +174,25 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
+    nrf: 41.8
     nr: 48.1
-    lim: 7.6
+    lim: 6.3
     penalties:
       satFat: 1.6
       freeSugar: 1.3
-      sodium: 4.7
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "cornmeal"
@@ -293,9 +284,9 @@ createdAt: "2026-11-14"
 4. Let the onions caramelise slightly.
 5. Add the finely sliced celery and the cooked beans to the onions.
 6. Pour in enough vegetable broth to just cover. Season and leave to simmer.
-7. Meanwhile make the sauce that will thicken the ragout. Put the tofu, nutritional yeast, salt, garlic powder and nearly 150 ml of unsweetened almond milk into a blender.
+7. Meanwhile make the sauce that will thicken the ragout. Put the tofu, nutritional yeast, garlic powder and nearly 150 ml of unsweetened almond milk into a blender.
 8. Blend until creamy.
 9. When the bean ragout has reduced a little, stir in the tofu cream. Simmer together for a few more minutes.
-10. In the meantime, make the polenta. Put the cornmeal on to cook in salted water, adding enough water to cover it.
+10. In the meantime, make the polenta. Put the cornmeal on to cook in water, adding enough water to cover it.
 11. Then add more water as you go, depending on how thin you like it. Over medium heat with fairly frequent stirring it is ready very quickly.
 12. Finally serve everything together. Sprinkle with toasted, crushed walnuts and fresh parsley to taste.

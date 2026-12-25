@@ -70,15 +70,6 @@ ingredients:
     fdcId: 168576
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 33
@@ -89,7 +80,7 @@ nutrition:
     carbs_g: 4.5
     fiber_g: 1.5
     sugar_g: 2.9
-    sodium_mg: 232
+    sodium_mg: 3
     availableCarb_g: 3
   glycemic:
     gi: 15
@@ -101,24 +92,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 84.3
-    nr: 119.1
-    lim: 34.8
+    score: 9
+    band: excellent
+    nrf: 114.6
+    nr: 118.9
+    lim: 4.3
     penalties:
       satFat: 3.7
       freeSugar: 0.2
-      sodium: 30.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "tomatillos"
@@ -173,6 +164,6 @@ createdAt: "2026-12-22"
 
 1. Halve the tomatillos and lay them cut side down on a lined baking tray. Put them under a very hot grill for 5–7 minutes, until the skins are browned and blistered.
 2. Let them cool a little, then tip them with all their juices into a blender or food processor with the lime juice, spring onion greens, oil, coriander and jalapeño.
-3. Pulse until everything is finely chopped, season with salt and let it cool.
+3. Pulse until everything is finely chopped and let it cool.
 4. It keeps about 4 days in the fridge and freezes well. It sets firm when cold; stir it with a fork to loosen.
 5. Good with grilled fish, corn chips or vegetable sticks.

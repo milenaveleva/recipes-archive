@@ -75,15 +75,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1/2 tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 43.8
     fiber_g: 5.3
     sugar_g: 4.6
-    sodium_mg: 871
+    sodium_mg: 298
     availableCarb_g: 38.5
   glycemic:
     gi: 72
@@ -114,26 +105,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
+    nrf: 37.5
     nr: 49.4
-    lim: 17.2
+    lim: 11.9
     penalties:
       satFat: 9.1
       freeSugar: 0
-      sodium: 8.1
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -214,7 +205,7 @@ createdAt: "2026-12-22"
 1. Boil the potatoes in their skins until just tender, then peel them and let them cool.
 2. Preheat the oven to 200 °C and brush a baking dish with olive oil.
 3. Slice the potatoes and the eggs. Clean the leek and cut it into rings.
-4. Layer the potato, leek and egg in the dish, seasoning each layer lightly with salt and pepper.
+4. Layer the potato, leek and egg in the dish, seasoning each layer lightly with pepper.
 5. In a bowl, mix the cream with the paprika, then pour it evenly over the potatoes.
 6. Sprinkle the top with the grated cheese.
 7. Bake for 20–25 minutes until the cheese is golden brown.

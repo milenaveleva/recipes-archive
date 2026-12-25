@@ -105,16 +105,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Main ingredients
     quantity: 1
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 68.5
     fiber_g: 10
     sugar_g: 8.1
-    sodium_mg: 1013
+    sodium_mg: 963
     availableCarb_g: 58.5
   glycemic:
     gi: 49
@@ -147,7 +137,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
+    nrf: 40.9
     nr: 53.4
-    lim: 13.1
+    lim: 12.5
     penalties:
       satFat: 1.9
       freeSugar: 0.2
-      sodium: 10.9
+      sodium: 10.3
     coverage: 0.92
     energySources:
       - name: "whole-wheat penne"
@@ -240,7 +230,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pan of salted water to the boil, add the pasta and cook over high heat for 14–15 minutes until al dente. Drain.
-2. In a large frying pan or saucepan, fry the carrots over medium heat without oil (or with a splash of water) for about 3 minutes. Add the tomatoes, olives, salt, pepper, dill and vegetable stock. Lower the heat and simmer together for 5–6 minutes.
+1. Bring a large pan of water to the boil, add the pasta and cook over high heat for 14–15 minutes until al dente. Drain.
+2. In a large frying pan or saucepan, fry the carrots over medium heat without oil (or with a splash of water) for about 3 minutes. Add the tomatoes, olives, pepper, dill and vegetable stock. Lower the heat and simmer together for 5–6 minutes.
 3. Turn off the heat, stir the yogurt into the vegetables, then add the smoked salmon and the cooked pasta. Toss well.
 4. Sprinkle with fresh parsley and serve at once.

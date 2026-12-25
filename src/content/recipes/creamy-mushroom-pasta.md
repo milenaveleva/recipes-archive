@@ -92,15 +92,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 540
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 76
     fiber_g: 12.3
     sugar_g: 7.4
-    sodium_mg: 464
+    sodium_mg: 388
     availableCarb_g: 63.7
   glycemic:
     gi: 47
@@ -122,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -135,13 +126,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.7
+    nrf: 38.3
     nr: 43.6
-    lim: 6
+    lim: 5.3
     penalties:
       satFat: 2.1
       freeSugar: 0.1
-      sodium: 3.7
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat linguine"
@@ -214,6 +205,6 @@ createdAt: "2026-11-22"
 
 1. Clean the mushrooms and cut them into thick slices (halve or quarter the smaller ones). Peel the shallot and chop it finely.
 2. Heat one tablespoon of the oil in a frying pan and fry the mushrooms for about 3 minutes, until golden brown. Take them out and set aside. In the remaining oil, sweat the shallot until translucent, then pour in the broth and plant-based cooking cream. Add the nutritional yeast as well. Cook the sauce over low heat for at least 5 minutes, until it thickens.
-3. Meanwhile, cook the pasta in salted water according to the packet instructions (al dente).
-4. Return the mushrooms to the sauce, season with pepper and, if needed, salt. Drain the cooked pasta and toss it into the sauce immediately. Serve garnished with fresh parsley.
+3. Meanwhile, cook the pasta in water according to the packet instructions (al dente).
+4. Return the mushrooms to the sauce, season with pepper. Drain the cooked pasta and toss it into the sauce immediately. Serve garnished with fresh parsley.
 5. Nutritional yeast not only thickens the sauce but also gives it a pleasantly cheesy, nutty flavour, making it an excellent vegan alternative to Parmesan.

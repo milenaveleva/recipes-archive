@@ -137,16 +137,6 @@ ingredients:
     fdcId: 9000119
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 77.5
     fiber_g: 13.2
     sugar_g: 7.3
-    sodium_mg: 508
+    sodium_mg: 478
     availableCarb_g: 64.3
   glycemic:
     gi: 44
@@ -184,20 +174,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 57.3
-    lim: 9.1
+    nrf: 48.4
+    nr: 57.2
+    lim: 8.9
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 3.9
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
@@ -280,9 +270,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel and finely chop the onion. Clean the mushrooms and slice them thinly. Peel the garlic and grate it finely.
-2. Heat 3 tablespoons of oil in a frying pan over medium heat. Add the onion and mushrooms and fry for 6-7 minutes. Then add the diced tomatoes, sprinkle with the dried oregano, salt and pepper, and cook together for another 4-5 minutes.
+2. Heat 3 tablespoons of oil in a frying pan over medium heat. Add the onion and mushrooms and fry for 6-7 minutes. Then add the diced tomatoes, sprinkle with the dried oregano and pepper, and cook together for another 4-5 minutes.
 3. Meanwhile, preheat the oven to 190-195 °C and get a baking dish of about 25 x 30 cm ready.
-4. When the tomato base has thickened, add the baby spinach and the grated garlic and cook for another 3-4 minutes. Then take it off the heat. In a bowl, mix the grated Edam, the egg and the cottage cheese, and season with salt and pepper.
+4. When the tomato base has thickened, add the baby spinach and the grated garlic and cook for another 3-4 minutes. Then take it off the heat. In a bowl, mix the grated Edam, the egg and the cottage cheese, and season with pepper.
 5. Layer the lasagne: put half of the sheets in the bottom of the dish, spread half of the mushroom and spinach ragù over them, then spread half of the cheese mixture on top. Repeat the layers with the remaining ingredients. Bake in the preheated oven for 40-45 minutes.
 6. After baking, let it rest for a few minutes, then cut it into 5 portions and serve garnished with fresh basil or oregano.
 7. Garnish the lasagne with fresh oregano or basil before serving for an even more intense flavour.

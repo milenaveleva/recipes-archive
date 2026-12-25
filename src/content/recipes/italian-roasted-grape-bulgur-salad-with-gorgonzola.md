@@ -91,16 +91,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and spices
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing and spices
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 81.9
     fiber_g: 8.5
     sugar_g: 19.2
-    sodium_mg: 320
+    sodium_mg: 282
     availableCarb_g: 73.4
   glycemic:
     gi: 58
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
+    nrf: 15.4
     nr: 24.8
-    lim: 9.6
+    lim: 9.3
     penalties:
       satFat: 6.5
       freeSugar: 1.2
-      sodium: 1.9
+      sodium: 1.7
     coverage: 0.92
     energySources:
       - name: "bulgur"
@@ -231,10 +221,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Wash and dry the grapes, then toss them with 1 tablespoon of the olive oil, a pinch of salt and freshly ground black pepper. Spread them on a lined baking tray and roast for 15–20 minutes, until the grapes burst and caramelise lightly.
-2. Meanwhile bring twice the bulgur’s volume of lightly salted water to the boil. Add the bulgur, simmer gently for 10 minutes, then take off the heat, cover and leave for another 10 minutes to absorb the remaining moisture. Fluff with a fork and leave to cool to room temperature.
+1. Preheat the oven to 200 °C. Wash and dry the grapes, then toss them with 1 tablespoon of the olive oil and a pinch of freshly ground black pepper. Spread them on a lined baking tray and roast for 15–20 minutes, until the grapes burst and caramelise lightly.
+2. Meanwhile bring twice the bulgur’s volume of water to the boil. Add the bulgur, simmer gently for 10 minutes, then take off the heat, cover and leave for another 10 minutes to absorb the remaining moisture. Fluff with a fork and leave to cool to room temperature.
 3. Toast the walnuts in a dry frying pan over medium heat for 3 minutes until fragrant. Take off the heat and chop roughly.
-4. Make the dressing: in a small bowl, whisk the remaining 3 tablespoons of olive oil with the balsamic vinegar, the honey and salt and pepper to taste.
+4. Make the dressing: in a small bowl, whisk the remaining 3 tablespoons of olive oil with the balsamic vinegar, the honey and pepper to taste.
 5. In a large salad bowl, toss the warm bulgur with the fresh rocket and the dressing. Pile the roasted, caramelised grapes on top, crumble over the gorgonzola and sprinkle with the crunchy walnuts.
 6. Serve straight away, warm or at room temperature, with fresh, crusty whole-grain bread.
 7. To make the salad even more filling, add roasted chickpeas.

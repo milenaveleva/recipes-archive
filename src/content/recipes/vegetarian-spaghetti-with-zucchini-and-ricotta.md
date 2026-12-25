@@ -98,15 +98,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 615
@@ -117,7 +108,7 @@ nutrition:
     carbs_g: 87.4
     fiber_g: 13.6
     sugar_g: 10.9
-    sodium_mg: 298
+    sodium_mg: 222
     availableCarb_g: 73.8
   glycemic:
     gi: 48
@@ -141,13 +132,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
+    nrf: 45.9
     nr: 52.6
-    lim: 7.2
+    lim: 6.7
     penalties:
       satFat: 4.8
       freeSugar: 0.4
-      sodium: 2.1
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -233,5 +224,5 @@ createdAt: "2026-11-22"
 1. Heat olive oil in a large frying pan and fry the slices of bread until golden brown. Season with grated lemon zest, then take them out of the pan and cut into small cubes (croutons).
 2. Cut the zucchini into 1 cm cubes. In the same pan, start frying the crushed garlic and a whole sprig of parsley. Add the zucchini and pour in a little water so the garlic does not burn.
 3. Stir in half a tablespoon of ricotta, add a few basil leaves and the chopped green beans. Cook the vegetables until done.
-4. Cook the spaghetti al dente (firm to the bite) in a large pot of salted water. Drain, then toss with the vegetables in the pan.
+4. Cook the spaghetti al dente (firm to the bite) in a large pot of water. Drain, then toss with the vegetables in the pan.
 5. Stir in the remaining ricotta, drizzle with olive oil, and sprinkle over the lemony croutons and the fresh lemon zest. When serving, sprinkle a little more ricotta on top and drizzle with olive oil.

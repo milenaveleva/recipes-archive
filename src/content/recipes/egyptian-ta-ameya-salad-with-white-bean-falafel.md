@@ -139,16 +139,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Oils and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 45 ml cold water, for the dressing
     group: Salad and tahini dressing
     quantity: 45
@@ -171,7 +161,7 @@ nutrition:
     carbs_g: 74.1
     fiber_g: 19.1
     sugar_g: 9.4
-    sodium_mg: 1187
+    sodium_mg: 42
     availableCarb_g: 55
   glycemic:
     gi: 35
@@ -183,25 +173,25 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: A
-    points: -4
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 41.4
+    score: 7
+    band: high
+    nrf: 48.3
     nr: 52.6
-    lim: 11.2
+    lim: 4.3
     penalties:
       satFat: 3.9
       freeSugar: 0.2
-      sodium: 7.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "white beans"
@@ -220,7 +210,7 @@ nutrition:
     thiamin: 59
     folate: 53
     magnesium: 53
-    zinc: 49
+    zinc: 48
     iron: 46
     phosphorus: 44
     vitE: 39
@@ -287,11 +277,11 @@ createdAt: "2026-12-22"
 
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the beans under cold water, drain thoroughly and pat dry with a kitchen towel. Roughly chop the spring onions and garlic and chop the parsley.
-3. Put the beans, spring onion, garlic, parsley, flour, half of the cumin and half of the salt in a food processor. Pulse into a thick, shapeable mixture; it should not become a smooth purée but keep a fine texture.
+3. Put the beans, spring onion, garlic, parsley, flour and half of the cumin in a food processor. Pulse into a thick, shapeable mixture; it should not become a smooth purée but keep a fine texture.
 4. With slightly damp hands, shape the mixture into 8–10 small flattened patties. Spread the sesame seeds on a small plate and press both sides of each patty into them so they are well coated.
 5. Heat the sunflower oil in a frying pan to medium-high. Carefully add the sesame patties and fry for 3–4 minutes per side until golden and crisp. Drain on kitchen paper.
-6. Quarter the cucumber lengthwise and slice it. Halve the cherry tomatoes. In a bowl, toss the vegetables with the olive oil, half of the lemon juice and a pinch of salt.
-7. In a small bowl, whisk the tahini with the remaining lemon juice, the remaining cumin, a pinch of salt and 2–3 tbsp cold water into a creamy, pale dressing.
+6. Quarter the cucumber lengthwise and slice it. Halve the cherry tomatoes. In a bowl, toss the vegetables with the olive oil and half of the lemon juice.
+7. In a small bowl, whisk the tahini with the remaining lemon juice, the remaining cumin and 2–3 tbsp cold water into a creamy, pale dressing.
 8. Pile the cucumber and tomato salad into deep bowls, top with the hot, crisp ta'ameya and drizzle generously with the tahini dressing. Serve at once.
 9. The secret of crisp ta'ameya is drying the beans well before blending, so the mixture is not too wet and the patties hold together in the pan.
 10. It is a filling vegetarian main on its own, but warm pita or pickled vegetables make it heartier still.

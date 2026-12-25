@@ -64,16 +64,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Crêpe batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 500 g plums
     group: Cinnamon plum filling
     quantity: 500
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 68.6
     fiber_g: 7.4
     sugar_g: 27.2
-    sodium_mg: 103
+    sodium_mg: 65
     availableCarb_g: 59.5
   glycemic:
     gi: 67
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.3
+    nrf: 23.7
     nr: 32.1
-    lim: 8.8
+    lim: 8.4
     penalties:
       satFat: 2.7
       freeSugar: 5.1
-      sodium: 1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -245,7 +235,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, whisk the eggs with the pinch of salt and half of the milk. Gradually add the sifted whole-wheat flour and whisk until smooth and lump-free.
+1. In a bowl, whisk the eggs with half of the milk. Gradually add the sifted whole-wheat flour and whisk until smooth and lump-free.
 2. Add the rest of the milk, the soda water and 15 ml of the sunflower oil (keep the rest for frying). Whisk into a smooth batter and leave to rest in the fridge for 20 minutes.
 3. Wash and stone the plums and cut them into wedges. Wash the lemon, finely grate its zest and squeeze out 1 tablespoon of juice.
 4. Heat the olive oil in a frying pan, add the plum wedges, the honey and the ground cinnamon, then stir in the lemon zest and juice.

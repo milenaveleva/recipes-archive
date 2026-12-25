@@ -57,13 +57,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -141,7 +134,7 @@ nutrition:
     carbs_g: 46.2
     fiber_g: 9.7
     sugar_g: 12.6
-    sodium_mg: 693
+    sodium_mg: 503
     availableCarb_g: 36.5
   glycemic:
     gi: 50
@@ -153,7 +146,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -165,13 +158,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.6
+    nrf: 48.9
     nr: 58.9
-    lim: 11.3
+    lim: 10
     penalties:
       satFat: 4.6
       freeSugar: 2.1
-      sodium: 4.6
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "extra firm tofu"
@@ -245,7 +238,7 @@ createdAt: "2026-12-22"
 
 1. Blend or whisk the peanut butter, soy sauce, lime juice, honey, ginger and water into a smooth, spreadable sauce.
 2. Cut the tofu through its middle into two thinner slabs.
-3. Warm the oil in a non-stick frying pan over medium heat, lay in the tofu and season with salt and pepper. Fry for 4–6 minutes until golden and crisp, turn, season again and fry the second side the same way.
+3. Warm the oil in a non-stick frying pan over medium heat, lay in the tofu and season with pepper. Fry for 4–6 minutes until golden and crisp, turn, season again and fry the second side the same way.
 4. Toast the bread and spread each slice with about a tablespoon of the sauce.
 5. Lay a tofu slab on two of the slices, cover with cucumber and coriander, add a little more sauce if you like, and close with the remaining toast.
 6. The sauce keeps well in the fridge, so it is worth making four times the amount and using the rest on noodles or bowls during the week.

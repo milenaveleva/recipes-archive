@@ -111,15 +111,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 306
@@ -130,7 +121,7 @@ nutrition:
     carbs_g: 23
     fiber_g: 3.7
     sugar_g: 6.5
-    sodium_mg: 660
+    sodium_mg: 634
     availableCarb_g: 19
   glycemic:
     gi: 49
@@ -154,13 +145,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.9
+    nrf: 51.3
     nr: 70.6
-    lim: 19.6
+    lim: 19.3
     penalties:
       satFat: 10.1
       freeSugar: 0.2
-      sodium: 9.4
+      sodium: 9
     coverage: 1
     energySources:
       - name: "cheddar cheese"
@@ -248,4 +239,4 @@ createdAt: "2026-11-14"
 3. Gradually pour in the broth and oat milk, add the broccoli stems and cook, stirring occasionally, for about 10 minutes.
 4. Remove the broccoli stems (or leave them in if completely soft), add the broccoli florets and most of the grated cheddar, and keep cooking until the broccoli is tender.
 5. Finally add the spinach and plant-based cooking cream, cook for another 5 minutes, then blend everything silky smooth with an immersion blender.
-6. **Serving:** Season with salt and pepper to taste. Sprinkle with the remaining grated cheddar when serving and offer crunchy croutons alongside.
+6. **Serving:** Season with pepper to taste. Sprinkle with the remaining grated cheddar when serving and offer crunchy croutons alongside.

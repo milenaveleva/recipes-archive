@@ -110,16 +110,6 @@ ingredients:
     fdcId: 9000124
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 36.8
     fiber_g: 4
     sugar_g: 4
-    sodium_mg: 998
+    sodium_mg: 425
     availableCarb_g: 32.8
   glycemic:
     gi: 58
@@ -162,25 +152,25 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 7
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.5
+    nrf: 28.1
     nr: 44.3
-    lim: 21.8
+    lim: 16.2
     penalties:
       satFat: 11.9
       freeSugar: 0.1
-      sodium: 9.8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -255,10 +245,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in twice its volume of lightly salted water until tender, then let it cool; leftover rice from the day before is ideal.
+1. Cook the brown rice in twice its volume of water until tender, then let it cool; leftover rice from the day before is ideal.
 2. Preheat the oven to 180 °C (top and bottom heat). Finely chop the onion and coarsely grate the peeled carrots.
 3. Heat the 1 tbsp olive oil in a frying pan and cook the onion for 3–4 minutes until translucent. Add the grated carrot, sprinkle with the sweet paprika and cook for another 4–5 minutes until the vegetables are tender but still have some bite. Take off the heat and let cool until lukewarm.
-4. Separate the eggs. Whisk the whites with a pinch of salt to stiff, glossy peaks. In a large bowl, beat the yolks with the sour cream, the salt and the freshly ground black pepper until smooth.
+4. Separate the eggs. Whisk the whites to stiff, glossy peaks. In a large bowl, beat the yolks with the sour cream and the freshly ground black pepper until smooth.
 5. Fold the room-temperature rice into the yolk mixture, together with the onion and carrot, the finely chopped parsley and two thirds of the grated trappista (about 100 g).
 6. With a spatula, gently fold in the whisked egg whites in loose strokes, taking care not to knock out the air: this gives the bake its light, airy texture.
 7. Grease a roughly 20 × 25 cm tin or ovenproof dish with the olive oil for the dish and sprinkle it evenly with the breadcrumbs. Spread the rice mixture in it and scatter the reserved 50 g of trappista over the top.

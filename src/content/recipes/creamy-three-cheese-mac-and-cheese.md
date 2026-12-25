@@ -116,15 +116,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 20 g whole-wheat breadcrumbs (optional, for baking)
     quantity: 20
     unit: g
@@ -144,7 +135,7 @@ nutrition:
     carbs_g: 76.8
     fiber_g: 5.8
     sugar_g: 6.2
-    sodium_mg: 1042
+    sodium_mg: 1004
     availableCarb_g: 71
   glycemic:
     gi: 47
@@ -167,13 +158,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.4
+    nrf: 17.6
     nr: 34.4
-    lim: 17
+    lim: 16.8
     penalties:
       satFat: 12
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat macaroni"
@@ -247,9 +238,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the macaroni in lightly salted water until al dente. Drain and set aside.
+1. Cook the macaroni in water until al dente. Drain and set aside.
 2. Make the cheese sauce: warm the olive oil in a pan over a medium heat, add the flour and whisk for a minute until it thickens. Slowly pour in the oat milk and the plant-based cream, whisking constantly.
-3. Add the Dijon mustard, smoked paprika, salt and pepper. Then gradually stir in the grated cheddar, Gruyère and Parmesan until the cheese has melted completely and the sauce is smooth.
+3. Add the Dijon mustard, smoked paprika and pepper. Then gradually stir in the grated cheddar, Gruyère and Parmesan until the cheese has melted completely and the sauce is smooth.
 4. Fold the cooked macaroni into the sauce so it is evenly coated.
 5. For a baked version, transfer the mixture to an ovenproof dish, sprinkle with the breadcrumbs and a little extra cheese, and bake in an oven preheated to 180 °C for 10–15 minutes, until golden and crisp on top.
 6. Serve hot.

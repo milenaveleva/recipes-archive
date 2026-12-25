@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 250 ml lukewarm water
     group: Ingredients
     quantity: 250
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 80.2
     fiber_g: 12.2
     sugar_g: 3.9
-    sodium_mg: 1027
+    sodium_mg: 455
     availableCarb_g: 67.9
   glycemic:
     gi: 65
@@ -155,25 +145,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: C
-    points: 10
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 26.5
+    nrf: 29.8
     nr: 40.6
-    lim: 14.1
+    lim: 10.8
     penalties:
       satFat: 7.6
       freeSugar: 0.5
-      sodium: 6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -248,7 +238,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, stir the lukewarm water with the honey and yeast and leave for 5 minutes until lightly foamy.
-2. Weigh the flour and salt into a large bowl, pour in the yeast water and the olive oil and knead for about 8–10 minutes into a smooth, elastic dough. Cover and leave to rise at room temperature for 60 minutes, until doubled.
+2. Weigh the flour into a large bowl, pour in the yeast water and the olive oil and knead for about 8–10 minutes into a smooth, elastic dough. Cover and leave to rise at room temperature for 60 minutes, until doubled.
 3. Divide the risen dough into 4 equal pieces, shape them into balls, then pat them out by hand into rounds of about 15 cm, slightly thicker at the edges.
 4. Heat the sunflower oil in a deep frying pan to 170–180 °C. Carefully slide the dough rounds into the hot oil and fry for 1–1½ minutes per side until light golden and puffed. Drain on kitchen paper.
 5. Preheat the oven to 220 °C (grill function if you have it). Lay the fried rounds on a tray lined with baking paper.

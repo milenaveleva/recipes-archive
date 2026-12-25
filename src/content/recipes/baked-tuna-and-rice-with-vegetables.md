@@ -129,15 +129,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 551
@@ -148,7 +139,7 @@ nutrition:
     carbs_g: 83.4
     fiber_g: 6
     sugar_g: 7.9
-    sodium_mg: 399
+    sodium_mg: 361
     availableCarb_g: 77.1
   glycemic:
     gi: 66
@@ -172,13 +163,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.6
+    nrf: 31.9
     nr: 37.2
-    lim: 5.6
+    lim: 5.3
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 3.2
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -262,7 +253,7 @@ createdAt: "2026-12-22"
 
 1. Rinse the rice, cook it in plenty of boiling water for about 25 minutes until just tender, then drain well.
 2. Preheat the oven to 185–190 °C and get ready a baking dish of about 30 cm × 40 cm.
-3. Peel the carrot and onion, then dice them finely together with the zucchini and celery. In a large bowl, mix the chopped vegetables with the cooked rice, lemon zest, grated Parmesan, oat milk, flour, thyme, drained tuna and olive oil. Season with salt and pepper and mix thoroughly.
+3. Peel the carrot and onion, then dice them finely together with the zucchini and celery. In a large bowl, mix the chopped vegetables with the cooked rice, lemon zest, grated Parmesan, oat milk, flour, thyme, drained tuna and olive oil. Season with pepper and mix thoroughly.
 4. Spread the mixture in the prepared dish and bake at 185–190 °C for 50–55 minutes, until the top is golden brown.
 5. Take it out of the oven, let it rest for a few minutes, then divide into portions and serve warm.
 6. Sprinkle with fresh parsley or extra Parmesan when serving for an even richer flavour.

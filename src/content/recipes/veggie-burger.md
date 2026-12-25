@@ -118,14 +118,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: grilled
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
 nutrition:
   perServing:
     energyKcal: 459
@@ -136,7 +128,7 @@ nutrition:
     carbs_g: 50
     fiber_g: 6.2
     sugar_g: 8.6
-    sodium_mg: 1162
+    sodium_mg: 1067
     availableCarb_g: 43.8
   glycemic:
     gi: 46
@@ -147,8 +139,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.98
@@ -160,13 +152,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
+    nrf: 24.9
     nr: 42.1
-    lim: 18
+    lim: 17.1
     penalties:
       satFat: 6.1
       freeSugar: 0.9
-      sodium: 11
+      sodium: 10.1
     coverage: 0.93
     energySources:
       - name: "whole-wheat sesame burger buns"
@@ -236,5 +228,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Prepare a lidded grill and heat it to about 200°C.
-2. Split the burger buns and toast both halves on the hot grill. Brush both sides of the patties with oil and season with salt and pepper to taste. Put the patties on the grill and cook for about 2 minutes on each side. Melt a slice of cheese on each patty.
+2. Split the burger buns and toast both halves on the hot grill. Brush both sides of the patties with oil and season with pepper to taste. Put the patties on the grill and cook for about 2 minutes on each side. Melt a slice of cheese on each patty.
 3. Spread the bottom of each bun with a little Greek yogurt and mustard. Add lettuce and a few onion rings, then a patty. Top with pickles and ketchup to taste, and finish with the other half of the bun.

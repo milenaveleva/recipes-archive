@@ -41,15 +41,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -69,7 +60,7 @@ nutrition:
     carbs_g: 39.5
     fiber_g: 3.1
     sugar_g: 1.4
-    sodium_mg: 297
+    sodium_mg: 11
     availableCarb_g: 36.5
   glycemic:
     gi: 73
@@ -80,26 +71,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.5
+    nrf: 44.7
     nr: 45.2
-    lim: 7.7
+    lim: 0.5
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 7.5
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -168,6 +159,6 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 220°C (425°F) and line a large baking sheet with baking paper.
-2. Toss the potato rounds with the garlic, thyme, salt and pepper in a large bowl.
+2. Toss the potato rounds with the garlic, thyme and pepper in a large bowl.
 3. Lay them on the sheet about 1 cm apart and bake for 30–45 minutes until cooked through and browned.
 4. Serve alongside a bowl of soup or broth.

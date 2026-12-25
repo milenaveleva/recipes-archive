@@ -83,15 +83,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 70.6
     fiber_g: 12.4
     sugar_g: 4.6
-    sodium_mg: 1817
+    sodium_mg: 673
     availableCarb_g: 58.2
   glycemic:
     gi: 47
@@ -122,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 2
-    band: poor
-    nrf: 18.7
+    score: 3
+    band: low
+    nrf: 25.8
     nr: 35.9
-    lim: 17.2
+    lim: 10.1
     penalties:
       satFat: 5.6
       freeSugar: 0.2
-      sodium: 11.4
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -222,8 +213,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil and salt it. When it is boiling hard, add the tagliatelle and cook it 1–2 minutes less than the packet says, so it stays firm and al dente. Before draining, scoop out at least 150–200 ml of the cooking water.
+1. Bring a large pot of water to the boil. When it is boiling hard, add the tagliatelle and cook it 1–2 minutes less than the packet says, so it stays firm and al dente. Before draining, scoop out at least 150–200 ml of the cooking water.
 2. While the pasta cooks, prepare the rest: drain the artichokes and cut them into quarters, slice the garlic thinly, strip the thyme leaves from the stems, finely grate the lemon zest and squeeze the juice.
 3. In a wide frying pan, heat the 2 tablespoons of olive oil and half of the remaining olive oil over medium heat. Add the garlic and thyme and fry for about 1 minute until fragrant (do not let it burn). Add the artichoke pieces and fry for 3–4 minutes until lightly golden.
-4. Pour in about 100 ml pasta water, the rest of the olive oil, the lemon zest and half the lemon juice. Season with salt and freshly ground black pepper and boil briskly for 1–2 minutes, shaking the pan, until the oil and starchy water form a silky, glossy emulsion.
+4. Pour in about 100 ml pasta water, the rest of the olive oil, the lemon zest and half the lemon juice. Season with freshly ground black pepper and boil briskly for 1–2 minutes, shaking the pan, until the oil and starchy water form a silky, glossy emulsion.
 5. Add the drained hot tagliatelle straight to the artichoke sauce. Toss and shake over the heat for 1 more minute so every strand is coated in the glossy citrus sauce (add a little more cooking water if needed). Turn off the heat, stir in half the grated Parmesan and the remaining lemon juice to taste. Serve warm, topped with the remaining Parmesan, a few thyme leaves and freshly ground pepper.

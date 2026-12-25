@@ -64,16 +64,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp sea salt
-    group: Fries
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2½ tbsp ground golden flaxseeds
     group: Fries
     quantity: 2.5
@@ -186,7 +176,7 @@ nutrition:
     carbs_g: 62.6
     fiber_g: 15.5
     sugar_g: 25.8
-    sodium_mg: 1273
+    sodium_mg: 128
     availableCarb_g: 47.1
   glycemic:
     gi: 48
@@ -197,26 +187,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 22
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 55
-    nr: 78.7
-    lim: 23.7
+    nrf: 69
+    nr: 78.6
+    lim: 9.6
     penalties:
       satFat: 0.8
       freeSugar: 7.2
-      sodium: 15.7
+      sodium: 1.6
     coverage: 0.89
     energySources:
       - name: "chickpea breadcrumbs"
@@ -292,8 +282,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line a large baking tray with baking paper.
-2. Mix the chickpea crumbs, 1 tsp oregano, paprika, ½ tsp garlic powder and salt in a shallow bowl.
+2. Mix the chickpea crumbs, 1 tsp oregano, paprika and ½ tsp garlic powder in a shallow bowl.
 3. In another bowl whisk the flax into the almond milk and leave for 5 minutes to thicken.
 4. Dip each zucchini stick in the flax mixture, roll it in the crumbs to coat and lay it on the tray.
 5. Bake for 20–25 minutes until golden and crisp.
-6. While they bake, whisk all the ketchup ingredients together until smooth, adding salt to taste if you like. Serve the fries hot with the ketchup.
+6. While they bake, whisk all the ketchup ingredients together until smooth. Serve the fries hot with the ketchup.

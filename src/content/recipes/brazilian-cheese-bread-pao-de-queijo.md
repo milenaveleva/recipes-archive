@@ -45,16 +45,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    group: Ingredients
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 egg
     group: Ingredients
     quantity: 1
@@ -82,7 +72,7 @@ nutrition:
     carbs_g: 57.6
     fiber_g: 0
     sugar_g: 1.4
-    sodium_mg: 739
+    sodium_mg: 453
     availableCarb_g: 57.6
   glycemic:
     gi: 59
@@ -94,24 +84,24 @@ nutrition:
     measuredGiPct: 4
   nutriScore:
     grade: D
-    points: 14
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 8.6
+    nrf: 11.3
     nr: 22.1
-    lim: 13.5
+    lim: 10.9
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 6.9
+      sodium: 4.2
     coverage: 0.57
     energySources:
       - name: "tapioca starch"
@@ -175,7 +165,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring the milk, oil and salt to the boil in a small pan.
+1. Bring the milk and oil to the boil in a small pan.
 2. Pour the hot mixture over the tapioca starch in a bowl and stir with a wooden spoon into a smooth, thick, sticky paste.
 3. Once the dough has cooled to lukewarm, work in the egg and the finely grated parmesan (or trappista) until you have an even dough that holds its shape.
 4. With lightly oiled hands, shape the dough into small walnut-sized balls and place them a little apart on a baking tray lined with baking paper.

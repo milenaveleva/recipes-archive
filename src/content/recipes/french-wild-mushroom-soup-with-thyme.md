@@ -92,16 +92,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp black pepper
     group: Basics
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 12.1
     fiber_g: 1.8
     sugar_g: 5.1
-    sodium_mg: 1349
+    sodium_mg: 777
     availableCarb_g: 10.3
   glycemic:
     gi: 35
@@ -143,8 +133,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -154,15 +144,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 2.1
-    nr: 41.4
-    lim: 39.3
+    nrf: 16
+    nr: 41.3
+    lim: 25.3
     penalties:
       satFat: 5.6
       freeSugar: 0.7
-      sodium: 33
+      sodium: 19
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -240,10 +230,10 @@ createdAt: "2026-12-22"
 1. Clean the mushrooms with a soft brush or kitchen paper and cut into even, fairly large slices. Peel the shallots and garlic and chop finely.
 2. Get the vegetable stock ready and measure out the broth, lemon juice, olive oil and seasonings.
 3. Heat the olive oil in a heavy-based saucepan over medium heat. Add the chopped shallots and cook for 3–4 minutes until translucent and lightly caramelised. Add the garlic and thyme and fry for another minute.
-4. Add the sliced mushrooms and season with salt and pepper to taste. Fry over higher heat for 6–8 minutes, until nicely golden and deeply aromatic.
+4. Add the sliced mushrooms and season with pepper to taste. Fry over higher heat for 6–8 minutes, until nicely golden and deeply aromatic.
 5. Pour the broth and lemon juice over the browned mushrooms and let it bubble for 2 minutes to lift the browned bits from the pan. Then pour in the warm vegetable stock.
 6. Turn the heat down low, cover and simmer gently for 15–20 minutes, so the flavours of the mushrooms and herbs fully come together.
-7. Taste the soup and adjust the seasoning with a little salt and freshly ground black pepper if needed.
+7. Taste the soup and adjust the seasoning with a little freshly ground black pepper if needed.
 8. Ladle the steaming soup with its mushrooms into deep plates. Sprinkle with freshly chopped parsley and serve with toasted sourdough bread or baguette.
 9. For an even richer flavour, use a mix of wild mushrooms (porcini, chanterelle, chestnut mushrooms), or add a little fresh lemon zest at the end of cooking.
 10. The soup keeps for 2–3 days in a closed container in the fridge, and the flavours become even more rounded when reheated.

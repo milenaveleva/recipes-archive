@@ -74,15 +74,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 610
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 40.6
     fiber_g: 6.8
     sugar_g: 2.9
-    sodium_mg: 700
+    sodium_mg: 624
     availableCarb_g: 33.8
   glycemic:
     gi: 60
@@ -105,25 +96,25 @@ nutrition:
     measuredGiPct: 46
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 24.1
+    nrf: 24.7
     nr: 39.2
-    lim: 15.1
+    lim: 14.6
     penalties:
       satFat: 9.9
       freeSugar: 0.3
-      sodium: 5
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -204,7 +195,7 @@ createdAt: "2026-12-22"
 
 1. Peel the potato and grate it finely. Grate the cheddar too, and shred the iceberg finely.
 2. Lay a tortilla on each of two plates. Heat 1 tbsp oil in a large frying pan over medium heat. Add the grated potato and fry for 4–5 minutes, until soft and cooked through. Divide it evenly down the middle of the tortillas.
-3. In a small bowl, beat the eggs with the salt and pepper. Add the second tablespoon of oil to the pan, turn the heat down and pour in the egg mixture. Cook for 3–4 minutes, stirring constantly, until creamy. Divide the scrambled egg over the potato, then scatter over the shredded iceberg and grated cheddar.
+3. In a small bowl, beat the eggs with the pepper. Add the second tablespoon of oil to the pan, turn the heat down and pour in the egg mixture. Cook for 3–4 minutes, stirring constantly, until creamy. Divide the scrambled egg over the potato, then scatter over the shredded iceberg and grated cheddar.
 4. Fold in the two sides of each tortilla over the filling, then roll up tightly from the bottom edge.
 5. Put the burritos back in the pan, seam side down, and toast them in the dry pan over medium heat for 1–2 minutes on each side, until golden and crisp.
 6. Take the burritos out of the pan and serve straight away.

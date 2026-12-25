@@ -159,16 +159,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 946
@@ -179,7 +169,7 @@ nutrition:
     carbs_g: 76.2
     fiber_g: 6.5
     sugar_g: 48.1
-    sodium_mg: 318
+    sodium_mg: 303
     availableCarb_g: 69.8
   glycemic:
     gi: 60
@@ -202,13 +192,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.6
+    nrf: 4.7
     nr: 22.2
     lim: 17.6
     penalties:
       satFat: 7.8
       freeSugar: 8.3
-      sodium: 1.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -293,7 +283,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 170 °C and prepare a 24 cm cake tin. Line the base with baking paper and grease the sides with a little rapeseed oil.
 2. In a large bowl, whisk the 4 eggs with the honey until frothy. Slowly pour in the rapeseed oil while whisking constantly, then add the vanilla extract.
-3. Sift the flour into the mixture, add the baking powder, the ground cinnamon and a pinch of salt and mix well. Finally fold in the raisins, the grated carrot and the roughly chopped walnuts (keep a few back for decoration). Pour the batter into the prepared tin.
+3. Sift the flour into the mixture, add the baking powder and the ground cinnamon and mix well. Finally fold in the raisins, the grated carrot and the roughly chopped walnuts (keep a few back for decoration). Pour the batter into the prepared tin.
 4. Bake in the preheated oven for 45–50 minutes at 170–175 °C. Leave to cool completely (about 1–2 hours).
 5. Meanwhile, make the frosting. Beat the olive oil with the honey in a bowl, then work in the cream cheese until smooth.
 6. Cut the cooled cake in half horizontally. Spread the bottom layer with some of the frosting, put the top layer on it, then spread the rest of the frosting over the top and sides of the cake.

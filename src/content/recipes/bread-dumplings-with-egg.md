@@ -59,13 +59,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 724
@@ -76,7 +69,7 @@ nutrition:
     carbs_g: 54.3
     fiber_g: 7.6
     sugar_g: 6.6
-    sodium_mg: 913
+    sodium_mg: 760
     availableCarb_g: 46.7
   glycemic:
     gi: 64
@@ -100,13 +93,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.2
+    nrf: 25.1
     nr: 36.9
-    lim: 12.7
+    lim: 11.8
     penalties:
       satFat: 6
       freeSugar: 1.2
-      sodium: 5.5
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat bread dumplings"
@@ -180,7 +173,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the bread dumplings into roughly 1 cm cubes. Crack the eggs into a bowl and beat them with a fork. Season with salt and pepper to taste.
+1. Cut the bread dumplings into roughly 1 cm cubes. Crack the eggs into a bowl and beat them with a fork. Season with pepper to taste.
 2. Heat the olive oil in a frying pan over medium heat, add the dumpling cubes and fry for 1 minute. Add the finely chopped onion, stir and fry the dumplings until golden brown, stirring now and then.
-3. Pour in the beaten eggs, mix thoroughly, then take the pan off the heat. Off the heat, stir the dumplings again. The residual heat of the pan cooks the eggs just right and keeps the dish moist. Season with more salt and freshly ground pepper if needed.
+3. Pour in the beaten eggs, mix thoroughly, then take the pan off the heat. Off the heat, stir the dumplings again. The residual heat of the pan cooks the eggs just right and keeps the dish moist. Season with more freshly ground pepper if needed.
 4. Sprinkle the finished dish with chopped parsley or chives. It is also good with pickled gherkins.

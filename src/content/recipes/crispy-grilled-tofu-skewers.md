@@ -41,15 +41,6 @@ ingredients:
     fdcId: 82011009
     matchConfidence: high
     cooking: grilled
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -87,7 +78,7 @@ nutrition:
     carbs_g: 6.6
     fiber_g: 2.2
     sugar_g: 1.1
-    sodium_mg: 442
+    sodium_mg: 13
     availableCarb_g: 4.4
   glycemic:
     gi: 38
@@ -99,25 +90,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 56.7
-    nr: 72.3
-    lim: 15.6
+    nrf: 67.5
+    nr: 72.2
+    lim: 4.6
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 11.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -185,7 +176,7 @@ createdAt: "2026-12-22"
 
 1. Heat a grill to about 230 °C, or the oven to 205 °C. Brush the grill bars with oil, and if your skewers are wooden, leave them to soak in water.
 2. Blot the tofu thoroughly with a clean towel, then pull it apart by hand into rough pieces of 2.5–4 cm.
-3. Put the tofu in a bowl, scatter over the cornstarch, nutritional yeast, salt and pepper, add the oil and vinegar, and toss gently until every piece is coated.
+3. Put the tofu in a bowl, scatter over the cornstarch, nutritional yeast and pepper, add the oil and vinegar, and toss gently until every piece is coated.
 4. Thread the pieces onto the skewers with a little space between them so the edges can crisp.
 5. Grill for about 15 minutes in total, turning two or three times, until golden and crunchy all over. In the oven, lay them on a lined tray and roast for 15 minutes, turn, and roast 10–15 minutes more.
 6. Serve hot with a dipping sauce.

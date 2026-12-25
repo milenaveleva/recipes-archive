@@ -1,6 +1,6 @@
 ---
 title: Preserved Sweetcorn for Winter
-description: Sweetcorn kernels, part-cooked in salted water and sealed in jars with their cooking liquid, ready for the pantry. Use them in salads, soups and pickles.
+description: Sweetcorn kernels, part-cooked in water and sealed in jars with their cooking liquid, ready for the pantry. Use them in salads, soups and pickles.
 imageUrl: https://cdn.kifli.hu/images/meals/large/10330-1656322052426.jpg
 source:
   name: kifli.hu
@@ -22,17 +22,6 @@ ingredients:
     fdcId: 169998
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp salt (from 2 tbsp in the cooking water, mostly drained off)
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    note: from 2 tbsp in the cooking water, mostly drained off
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 58
@@ -43,7 +32,7 @@ nutrition:
     carbs_g: 12.6
     fiber_g: 1.3
     sugar_g: 4.2
-    sodium_mg: 296
+    sodium_mg: 10
     availableCarb_g: 11.3
   glycemic:
     gi: 53
@@ -54,25 +43,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 43.8
-    lim: 24
+    score: 6
+    band: moderate
+    nrf: 41
+    nr: 43.6
+    lim: 2.6
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 22.2
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "sweet corn"
@@ -105,7 +94,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -118,8 +106,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Part-cook the corn cobs in 2 litres of salted water (about 3 cobs fill one medium jar).
+1. Part-cook the corn cobs in 2 litres of water (about 3 cobs fill one medium jar).
 2. Lift them out of the water, let them cool, and cut the kernels off with a sharp knife.
 3. Pack the kernels into sterilised jars and pour over enough of the cooking water to cover them well. Screw the lids on tightly and steam-process the jars for 1 hour.
 4. Let them cool, and they are ready for the pantry!
-5. Drain the kernels before use; most of the salt stays in the brine.
+5. Drain the kernels before use.

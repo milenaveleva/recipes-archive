@@ -54,16 +54,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: fried
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp black pepper
     group: Pantry staples
     quantity: 0.5
@@ -84,7 +74,7 @@ nutrition:
     carbs_g: 74.3
     fiber_g: 6.4
     sugar_g: 13.7
-    sodium_mg: 870
+    sodium_mg: 107
     availableCarb_g: 67.9
   glycemic:
     gi: 48
@@ -95,26 +85,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.3
+    score: 7
+    band: high
+    nrf: 52.3
     nr: 54.8
-    lim: 9.5
+    lim: 2.5
     penalties:
       satFat: 1.5
       freeSugar: 0
-      sodium: 8
+      sodium: 1
     coverage: 1
     energySources:
       - name: "sweet potato"

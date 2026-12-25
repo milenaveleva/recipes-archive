@@ -69,13 +69,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 310
@@ -86,7 +79,7 @@ nutrition:
     carbs_g: 64.1
     fiber_g: 13.9
     sugar_g: 5.7
-    sodium_mg: 974
+    sodium_mg: 688
     availableCarb_g: 50.2
   glycemic:
     gi: 45
@@ -97,25 +90,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.4
+    nrf: 70.4
     nr: 80.8
-    lim: 14.4
+    lim: 10.4
     penalties:
       satFat: 0.4
       freeSugar: 0.3
-      sodium: 13.7
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "white beans (cannellini)"
@@ -194,6 +187,6 @@ createdAt: "2026-11-14"
 2. Soak the dried white beans in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain, keeping the cooking liquid.
 3. Wash the greens thoroughly, removing any soil and damaged leaves. Drain them, or use a salad spinner. Wash and peel the potatoes and carrots, cutting the potatoes into cubes and the carrots into half-moons.
 4. Bring the vegetable broth to a boil over medium heat, then add the potatoes and carrots. Simmer gently for about 15-20 minutes until the vegetables are soft.
-5. Add the cooked beans together with a ladleful of their cooking liquid. Season with salt and paprika, then add the greens. Cook for about 5 more minutes until the leaves are tender.
+5. Add the cooked beans together with a ladleful of their cooking liquid. Season with paprika, then add the greens. Cook for about 5 more minutes until the leaves are tender.
 6. Mentes Anyu tip: "Cannellini beans are a white, creamy-textured bean often used in Mediterranean and Italian cooking. They are long and flat, and are among the larger beans. They can be used in many dishes, such as soups, salads, pasta or side dishes. They are often used in vegetarian and vegan dishes as an excellent source of protein. They go very well as an accompaniment to cold or hot dishes."
 7. Source: Mentes Anyu's Express Cookbook. Photo: Gábor Nemes.

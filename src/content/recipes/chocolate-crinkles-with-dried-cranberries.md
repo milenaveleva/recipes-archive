@@ -82,16 +82,6 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 97
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 10.6
     fiber_g: 1.4
     sugar_g: 5.3
-    sodium_mg: 46
+    sodium_mg: 40
     availableCarb_g: 9.1
   glycemic:
     gi: 57
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.1
+    nrf: 7.3
     nr: 29.3
-    lim: 22.3
+    lim: 22
     penalties:
       satFat: 11.9
       freeSugar: 8.3
-      sodium: 2.1
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -174,7 +164,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -191,7 +180,7 @@ createdAt: "2026-12-22"
 1. Roughly chop the dried cranberries and soak them in the orange juice. If you can, do this a few hours before baking so the cranberries soak it up well.
 2. Melt the dark chocolate with the olive oil over a pan of simmering water, slowly and stirring several times so the chocolate does not burn. Take off the heat and leave to cool.
 3. Whisk the eggs with the honey until thick and pale; with a stand mixer this takes about 5 minutes, until the foam is dense and holds its shape.
-4. In a bowl mix the flour with the baking soda and salt. Add the soaked cranberries with their juice to the melted chocolate.
+4. In a bowl mix the flour with the baking soda. Add the soaked cranberries with their juice to the melted chocolate.
 5. Pour the chocolate mixture into the egg foam in a thin stream, stirring constantly. Finally work in the flour mixture a spoonful at a time.
 6. Cover the soft dough with cling film and chill for at least 2 hours; the high chocolate content firms it up enough to shape.
 7. Heat the oven to 160 °C and line two baking trays. Scoop pieces of the firm dough slightly larger than a hazelnut with a teaspoon and roll into balls.

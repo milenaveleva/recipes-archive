@@ -67,16 +67,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 427
@@ -87,7 +77,7 @@ nutrition:
     carbs_g: 46.9
     fiber_g: 5.9
     sugar_g: 2.7
-    sodium_mg: 126
+    sodium_mg: 50
     availableCarb_g: 41
   glycemic:
     gi: 75
@@ -104,20 +94,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
+    nrf: 42.7
     nr: 46.7
-    lim: 4.7
+    lim: 4
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 1.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -189,7 +179,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the potatoes and grate them on the large holes of a grater. Put the grated potato in a clean tea towel or paper towels and squeeze out as much liquid as you can. This is what makes the hash browns really crisp.
-2. In a bowl, mix the grated potato with the finely chopped onion (if using). For a better texture, add the egg and the flour too; for a simpler version you can leave them out. Season with salt and pepper to taste.
+2. In a bowl, mix the grated potato with the finely chopped onion (if using). For a better texture, add the egg and the flour too; for a simpler version you can leave them out. Season with pepper to taste.
 3. Heat enough oil in a frying pan over medium-high heat. Shape small patties from the mixture (about 2–3 tablespoons each). Put them into the hot oil and fry each side for 3–4 minutes, until golden brown and crisp.
 4. Drain the hash browns on paper towels to remove excess oil. Serve hot as a breakfast side, or on their own with your favourite sauces.
 5. For a healthier version, bake them instead: place the patties on a tray lined with baking paper and bake at 200 °C for about 20–25 minutes.

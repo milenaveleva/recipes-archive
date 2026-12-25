@@ -82,15 +82,6 @@ ingredients:
     fdcId: 171718
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 433
@@ -101,7 +92,7 @@ nutrition:
     carbs_g: 47.1
     fiber_g: 7.1
     sugar_g: 20.7
-    sodium_mg: 26
+    sodium_mg: 7
     availableCarb_g: 40
   glycemic:
     gi: 62
@@ -124,13 +115,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.8
+    nrf: 10
     nr: 25.6
-    lim: 15.7
+    lim: 15.6
     penalties:
       satFat: 7
       freeSugar: 8.5
-      sodium: 0.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -199,7 +190,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C and line a small baking tin with baking paper.
 2. Melt the finely broken dark chocolate with the olive oil over a pan of steaming water, then leave to cool a little.
-3. In a bowl, mix the dry ingredients: the flour, the cocoa powder and the salt.
+3. In a bowl, mix the dry ingredients: the flour and the cocoa powder.
 4. Add the egg replacer (mixed with water as the packet directs), the honey and the melted chocolate mixture to the dry ingredients and work everything together well.
 5. Finally, fold in the roughly chopped pecans and the drained sour cherries.
 6. Pour the batter into the prepared tin and bake for 25–30 minutes. Take care not to overbake: the centre should stay fudgy.

@@ -86,18 +86,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.02
     cooking: boiled
-  - raw: 3⅓ tbsp salt, for the cooking water
-    group: Pantry staples
-    quantity: 3.333
-    unit: tbsp
-    item: salt
-    note: for the cooking water
-    grams: 60
-    milliliters: 49.2844044
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.02
-    cooking: boiled
   - raw: 3 l water
     quantity: 3
     unit: l
@@ -118,7 +106,7 @@ nutrition:
     carbs_g: 28.1
     fiber_g: 3.1
     sugar_g: 9.3
-    sodium_mg: 136
+    sodium_mg: 21
     availableCarb_g: 25
   glycemic:
     gi: 54
@@ -130,25 +118,25 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.8
-    nr: 31.7
-    lim: 6.9
+    nrf: 26.6
+    nr: 31.6
+    lim: 5
     penalties:
       satFat: 4.5
       freeSugar: 0.2
-      sodium: 2.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "sweet corn"
@@ -222,6 +210,6 @@ createdAt: "2026-12-22"
 
 1. Press the garlic through a garlic press.
 2. Warm the olive oil in a small saucepan, add the garlic and the grated lemon zest and heat briefly over low heat until the garlic smells fragrant, taking care it does not brown. Take off the heat and stir in the finely chopped fresh coriander.
-3. Bring 3 litres of water to the boil in a large pot with the salt and the honey. Add the corn cobs and cook, covered, for about 30 minutes, turning them now and then. Drain the cooked corn well in a colander.
+3. Bring 3 litres of water to the boil in a large pot with the honey. Add the corn cobs and cook, covered, for about 30 minutes, turning them now and then. Drain the cooked corn well in a colander.
 4. Heat the sunflower oil in a frying pan over high heat and brown the cobs on all sides. Finally drizzle with the coriander oil and serve straight away.
 5. Finish the corn on the grill instead of the pan for a smokier flavour.

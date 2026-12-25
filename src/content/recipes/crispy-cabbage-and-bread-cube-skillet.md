@@ -50,16 +50,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For caramelising and frying
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: For caramelising and frying
     quantity: 1
@@ -90,7 +80,7 @@ nutrition:
     carbs_g: 40.5
     fiber_g: 7.9
     sugar_g: 12.5
-    sodium_mg: 796
+    sodium_mg: 223
     availableCarb_g: 32.5
   glycemic:
     gi: 49
@@ -101,26 +91,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 6
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 7
     band: high
-    nrf: 47.5
-    nr: 65
-    lim: 17.5
+    nrf: 56
+    nr: 64.9
+    lim: 8.9
     penalties:
       satFat: 3.3
       freeSugar: 2.4
-      sodium: 11.8
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "stale whole-wheat crescent rolls"
@@ -185,7 +175,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Clean the cabbage, remove the outer leaves and the core, then grate it or cut it into thin strips. Sprinkle with the salt and leave for 10 minutes to release its juice, then squeeze it out thoroughly.
+1. Clean the cabbage, remove the outer leaves and the core, then grate it or cut it into thin strips. Leave for 10 minutes to release its juice, then squeeze it out thoroughly.
 2. In a deep, wide frying pan or saucepan, heat 2 tablespoons of the olive oil, add the honey and caramelise lightly over medium heat until golden. Add the finely chopped onion, then the squeezed cabbage.
 3. Fry the cabbage over medium heat for 15–20 minutes, stirring often, until it is caramel-brown, soft and fragrant. Season generously with freshly ground black pepper.
 4. While the cabbage browns, slice the stale rolls or cut them into 1–2 cm cubes. Heat the remaining tablespoon of olive oil in another frying pan, add the bread cubes and toss for a few minutes until crisp at the edges.

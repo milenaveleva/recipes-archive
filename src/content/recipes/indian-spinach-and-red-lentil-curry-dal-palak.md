@@ -128,16 +128,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 15 ml lemon juice
     group: Spices and pantry
     quantity: 15
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 93.4
     fiber_g: 12.7
     sugar_g: 8.7
-    sodium_mg: 1228
+    sodium_mg: 656
     availableCarb_g: 80.8
   glycemic:
     gi: 47
@@ -188,8 +178,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -199,15 +189,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.2
+    score: 7
+    band: high
+    nrf: 48.9
     nr: 56
-    lim: 11.8
+    lim: 7.1
     penalties:
       satFat: 1.6
       freeSugar: 0.1
-      sodium: 10
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -292,9 +282,9 @@ createdAt: "2026-12-22"
 
 1. Rinse the red lentils under cold water and drain. Finely chop the onion, crush the garlic and finely grate the fresh ginger. Wash the fresh spinach thoroughly and chop roughly.
 2. Heat the olive oil in a deep frying pan or saucepan over medium heat. Add the chopped onion and cook for 4–5 minutes until translucent. Stir in the grated ginger and garlic and fry for another minute until fragrant.
-3. Sprinkle the spices over the onion base: the garam masala, ground turmeric, ground cumin and salt. Stir quickly for half a minute so the spices release their aroma without burning.
+3. Sprinkle the spices over the onion base: the garam masala, ground turmeric and ground cumin. Stir quickly for half a minute so the spices release their aroma without burning.
 4. Add the rinsed lentils and the chopped tomatoes and pour in the vegetable stock. Bring to the boil, then turn the heat to low, cover and simmer for 15–20 minutes, until the lentils are tender and creamy.
-5. Meanwhile, cook the brown basmati rice in a separate pan in twice its volume of lightly salted water until tender.
+5. Meanwhile, cook the brown basmati rice in a separate pan in twice its volume of water until tender.
 6. When the lentils are creamy, stir in the chopped fresh spinach. Cook for another 2–3 minutes, just until the spinach wilts and stays bright green. Turn off the heat and season with the fresh lemon juice.
 7. Serve the hot spinach and lentil curry with steaming basmati rice, topped with a spoonful of plain yogurt and a sprinkle of freshly chopped coriander.
 8. For a vegan version, use thick coconut yogurt or coconut cream instead of the plain yogurt.

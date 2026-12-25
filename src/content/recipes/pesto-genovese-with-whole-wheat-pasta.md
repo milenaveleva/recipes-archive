@@ -72,16 +72,6 @@ ingredients:
     fdcId: 169738
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 20 ml water
     group: Pantry staples
     quantity: 20
@@ -103,7 +93,7 @@ nutrition:
     carbs_g: 60.8
     fiber_g: 7.9
     sugar_g: 2.5
-    sodium_mg: 188
+    sodium_mg: 150
     availableCarb_g: 52.9
   glycemic:
     gi: 50
@@ -127,13 +117,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.3
+    nrf: 24.7
     nr: 30.4
-    lim: 6.1
+    lim: 5.8
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -212,6 +202,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Have a tall blending container ready. Peel the garlic and put it in the container. Grate the parmesan finely and add it too.
-2. Add the fresh basil, the pine nuts, the olive oil, a little water (about 20 ml) and a pinch of salt. Blend everything with a stick blender until smooth and creamy.
-3. Cook the pasta in salted water until al dente, drain it and toss it with the freshly made pesto. Any pesto you do not use keeps for 1-2 weeks in a tightly closed jar in the fridge.
+2. Add the fresh basil, the pine nuts, the olive oil, a little water (about 20 ml). Blend everything with a stick blender until smooth and creamy.
+3. Cook the pasta in water until al dente, drain it and toss it with the freshly made pesto. Any pesto you do not use keeps for 1-2 weeks in a tightly closed jar in the fridge.
 4. Instead of a stick blender you can crush the ingredients in a mortar for a truly rustic texture. Serve the pasta with extra parmesan shavings and garnish with fresh basil leaves.

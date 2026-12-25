@@ -41,16 +41,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 285
@@ -61,7 +51,7 @@ nutrition:
     carbs_g: 50.2
     fiber_g: 2.7
     sugar_g: 1.6
-    sodium_mg: 577
+    sodium_mg: 4
     availableCarb_g: 47.5
   glycemic:
     gi: 68
@@ -72,26 +62,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 2
     band: poor
-    nrf: 9.1
+    nrf: 17.8
     nr: 19.8
-    lim: 10.7
+    lim: 2
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 8.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -154,6 +144,6 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C.
 2. Wash the rice thoroughly in cold water, then leave it to drain. Peel the onion and cut it into small cubes.
 3. Heat the olive oil in an ovenproof pot over medium heat. Add the chopped onion and sweat until translucent. Add the rice and toast it for 1–2 minutes, stirring constantly, until the grains are hot.
-4. Pour in twice the volume of hot water (about 500 ml) and add the salt. Bring to the boil, then cover tightly with a lid and cook over low heat for 10 minutes.
+4. Pour in twice the volume of hot water (about 500 ml). Bring to the boil, then cover tightly with a lid and cook over low heat for 10 minutes.
 5. Put the covered pot in the oven and bake for another 30–35 minutes, until the rice has absorbed all the liquid and is perfectly tender.
 6. Take the pot out of the oven, remove the lid and gently fluff the grains with a fork to let the excess steam escape. Serve hot alongside your favourite main dish.

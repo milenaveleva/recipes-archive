@@ -91,16 +91,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 721
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 96.1
     fiber_g: 12.4
     sugar_g: 4.6
-    sodium_mg: 510
+    sodium_mg: 224
     availableCarb_g: 83.7
   glycemic:
     gi: 72
@@ -123,7 +113,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -134,13 +124,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
+    nrf: 44.5
     nr: 47.8
-    lim: 5
+    lim: 3.3
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 3.1
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -215,8 +205,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour and salt in a bowl and make a well in the centre. In another bowl whisk the oat milk and egg until frothy, pour into the well and beat vigorously to a light, airy batter. Set aside to rest.
+1. Mix the flour in a bowl and make a well in the centre. In another bowl whisk the oat milk and egg until frothy, pour into the well and beat vigorously to a light, airy batter. Set aside to rest.
 2. Heat the oil in a frying pan. When it is hot enough, add the vegetable broth to the batter and mix well.
 3. Run your fingers over the fillets to make sure there are no bones, then dip them fully in the batter so they are evenly coated. Fry in the hot oil until golden, then drain on a paper-lined plate. Keep the fish warm in a 140°C oven while the chips cook.
 4. Peel the potatoes and cut them into roughly 1 cm thick chips. Rinse under cold water and dry thoroughly with paper towels. Heat oil in a pan and fry the chips until crisp and golden.
-5. Serve the fish and chips on a plate with a sprinkle of salt, with lemon wedges and the Greek yogurt or ketchup on the side.
+5. Serve the fish and chips on a plate with lemon wedges and the Greek yogurt or ketchup on the side.

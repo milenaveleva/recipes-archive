@@ -83,14 +83,6 @@ ingredients:
     fdcId: 170499
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Salad
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     group: Salad
     item: black pepper
@@ -148,16 +140,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    group: Dressing
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: pinch dried chilli flakes
     group: Dressing
     quantity: 1
@@ -178,7 +160,7 @@ nutrition:
     carbs_g: 47.2
     fiber_g: 7.3
     sugar_g: 13.1
-    sodium_mg: 370
+    sodium_mg: 20
     availableCarb_g: 39.9
   glycemic:
     gi: 42
@@ -189,26 +171,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.2
+    nrf: 40.7
     nr: 46.3
-    lim: 10.2
+    lim: 5.6
     penalties:
       satFat: 2.8
       freeSugar: 2.6
-      sodium: 4.8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -285,9 +267,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 220 °C and line a rimmed baking tray with baking paper.
-2. Halve the squash lengthwise, scrape out the seeds and cut it into 1 cm half-moons. Toss them on the tray with the oil and a little salt and pepper.
+2. Halve the squash lengthwise, scrape out the seeds and cut it into 1 cm half-moons. Toss them on the tray with the oil and a little pepper.
 3. Roast for 20 minutes, turn the slices, and roast for another 15–18 minutes until browned in patches.
-4. Meanwhile, boil the orzo in salted water until tender, following the packet timing, then drain.
-5. Blend or whisk the tahini, cold water, lemon juice, honey, olive oil, salt and chilli flakes until smooth.
+4. Meanwhile, boil the orzo in water until tender, following the packet timing, then drain.
+5. Blend or whisk the tahini, cold water, lemon juice, honey, olive oil and chilli flakes until smooth.
 6. Toss the rocket and orzo with half the dressing on a large platter, then scatter over the squash, shallot, dates and almonds. Spoon over the rest of the dressing and season to taste.
 7. It serves 6 as a side or 4 as a main. A drained can of chickpeas roasted with the squash adds protein, and crumbled tofu ricotta can go on top.

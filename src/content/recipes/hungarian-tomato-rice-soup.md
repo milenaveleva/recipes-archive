@@ -98,16 +98,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Pantry and spices
     quantity: 0.5
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 46.8
     fiber_g: 6.7
     sugar_g: 9.7
-    sodium_mg: 1551
+    sodium_mg: 979
     availableCarb_g: 39.2
   glycemic:
     gi: 43
@@ -169,7 +159,7 @@ nutrition:
     measuredGiPct: 53
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -181,13 +171,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.9
-    nr: 77.2
-    lim: 26.2
+    nrf: 59.2
+    nr: 77.1
+    lim: 17.9
     penalties:
       satFat: 2.5
       freeSugar: 1
-      sodium: 22.7
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "long-grain brown rice"
@@ -268,10 +258,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the brown rice. Finely dice the onion and crush the garlic. Cut the peeled carrots and celeriac into small dice or thin slices.
-2. Heat the olive oil in a large pot over medium heat. Add the onion with a pinch of salt and sweat for 4–5 minutes until translucent.
+2. Heat the olive oil in a large pot over medium heat. Add the onion and sweat for 4–5 minutes until translucent.
 3. Add the carrot and celeriac and fry for another 3–4 minutes to bring out their natural sweetness and aroma. Finally stir in the crushed garlic and fry for half a minute until fragrant.
 4. Take the pot off the heat and sprinkle in the sweet paprika, ground caraway and freshly ground black pepper. Stir quickly into the oil so the paprika dissolves without burning.
-5. Immediately pour in the passata and the warm vegetable broth, then add the rinsed brown rice. Return to the heat, season with salt, bring to the boil, then cover and simmer gently for 30–35 minutes, until the rice and vegetables are tender and the rice has thickened the soup to a silky consistency.
-6. Taste and adjust with a little more salt or pepper; if the tomatoes are sharp, soften the flavour with a touch of honey.
+5. Immediately pour in the passata and the warm vegetable broth, then add the rinsed brown rice. Return to the heat, bring to the boil, then cover and simmer gently for 30–35 minutes, until the rice and vegetables are tender and the rice has thickened the soup to a silky consistency.
+6. Taste and adjust with pepper; if the tomatoes are sharp, soften the flavour with a touch of honey.
 7. Ladle the hot soup into deep bowls, scatter generously with freshly chopped parsley and serve with a spoonful of cold plant-based sour cream.
 8. Any vegetables left over in the fridge, such as kohlrabi or green peas, suit the Hungarian tomato base.

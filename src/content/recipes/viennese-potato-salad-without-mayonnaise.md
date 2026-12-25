@@ -94,29 +94,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1.5 tsp salt, for the dressing
-    group: Pantry staples
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    note: for the dressing
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
-  - raw: 1.5 tsp salt, for the cooking water
-    group: Pantry staples
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    note: for the cooking water
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.1
-    cooking: boiled
   - raw: 1 tsp freshly ground black pepper
     quantity: 1
     unit: tsp
@@ -136,7 +113,7 @@ nutrition:
     carbs_g: 53.9
     fiber_g: 6.6
     sugar_g: 9.2
-    sodium_mg: 1101
+    sodium_mg: 157
     availableCarb_g: 47.3
   glycemic:
     gi: 75
@@ -147,26 +124,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.9
-    nr: 49.4
-    lim: 16.5
+    nrf: 42.6
+    nr: 49.3
+    lim: 6.7
     penalties:
       satFat: 2.6
       freeSugar: 2.5
-      sodium: 11.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "waxy potatoes"
@@ -187,7 +164,7 @@ nutrition:
     niacin: 16
     magnesium: 16
     thiamin: 15
-    iron: 14
+    iron: 13
     pantothenicAcid: 12
     phosphorus: 12
   processing:
@@ -237,7 +214,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Finely chop the shallots.
-2. Scrub the potatoes well and boil them in their skins in salted water until tender. Peel them while still warm, cut into 0.5 cm slices and put them in a bowl.
-3. Pour the stock into a small pan with two thirds of the white wine vinegar (30 ml), and add salt, pepper, the honey and the shallots. Bring to the boil, cook for 15 seconds, then pour it, still hot, over the potatoes. Mix gently.
+2. Scrub the potatoes well and boil them in their skins in water until tender. Peel them while still warm, cut into 0.5 cm slices and put them in a bowl.
+3. Pour the stock into a small pan with two thirds of the white wine vinegar (30 ml), and add pepper, the honey and the shallots. Bring to the boil, cook for 15 seconds, then pour it, still hot, over the potatoes. Mix gently.
 4. After 10 minutes, add the 75 ml sunflower oil and turn gently again. Leave to rest in the fridge for 3–4 hours, ideally overnight.
-5. Just before serving, mix the remaining white wine vinegar (15 ml), the cider vinegar, the tablespoon of oil and a pinch of salt in a small bowl, toss with the fresh lamb's lettuce and add it to the potatoes.
+5. Just before serving, mix the remaining white wine vinegar (15 ml), the cider vinegar and the tablespoon of oil in a small bowl, toss with the fresh lamb's lettuce and add it to the potatoes.

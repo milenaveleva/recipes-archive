@@ -98,16 +98,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 313
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 32.3
     fiber_g: 2.8
     sugar_g: 10.8
-    sodium_mg: 80
+    sodium_mg: 42
     availableCarb_g: 29.5
   glycemic:
     gi: 62
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.3
+    nrf: 9.9
     nr: 24.2
-    lim: 14.9
+    lim: 14.4
     penalties:
       satFat: 8
       freeSugar: 5.8
-      sodium: 1.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -194,7 +184,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -212,5 +201,5 @@ createdAt: "2026-12-22"
 
 1. Knead the pastry ingredients together, wrap in cling film and chill.
 2. For the filling, beat the olive oil and honey until smooth, then add the egg yolks and the quark. Then add the cornstarch and vanilla.
-3. Whisk the egg whites with a pinch of salt to stiff peaks and gently fold them into the quark cream in 2 batches.
+3. Whisk the egg whites to stiff peaks and gently fold them into the quark cream in 2 batches.
 4. Press the pastry into a 24 cm tin about half a centimetre thick, then spoon in the quark cream. Bake at 165-170 °C for about 45 minutes.

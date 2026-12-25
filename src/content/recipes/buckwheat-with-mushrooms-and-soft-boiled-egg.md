@@ -69,16 +69,6 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Pantry staples
     quantity: 0.5
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 65.8
     fiber_g: 9.3
     sugar_g: 5.1
-    sodium_mg: 410
+    sodium_mg: 124
     availableCarb_g: 56.5
   glycemic:
     gi: 55
@@ -122,7 +112,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -134,13 +124,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
+    nrf: 38.4
     nr: 42.4
-    lim: 7.2
+    lim: 4
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 4.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "hulled buckwheat"
@@ -216,5 +206,5 @@ createdAt: "2026-12-22"
 2. If you like a stronger buckwheat flavour: rinse it under cold water, then cook it in the 300 ml water.
 3. Boil the eggs for 4–6 minutes from when the water boils, so the yolks stay soft.
 4. Finely chop the onion and cut the mushrooms into thick slices. Heat the olive oil, fry the onion until golden, then add the mushrooms and fry until nicely browned.
-5. Add the pesto and the cooked buckwheat to the mushrooms. Season with salt and freshly ground pepper.
+5. Add the pesto and the cooked buckwheat to the mushrooms. Season with freshly ground pepper.
 6. To finish: stir in the chopped fresh dill and serve topped with the soft-boiled egg.

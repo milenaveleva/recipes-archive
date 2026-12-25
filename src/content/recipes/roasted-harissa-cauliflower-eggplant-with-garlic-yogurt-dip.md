@@ -95,17 +95,6 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: baked
-  - raw: 3 pinches salt, divided
-    group: Roasted vegetables
-    quantity: 3
-    unit: pinches
-    item: salt
-    note: divided
-    grams: 1.1
-    milliliters: 0.9241725
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 small cauliflower, cut into florets
     group: Roasted vegetables
     quantity: 1
@@ -177,7 +166,7 @@ nutrition:
     carbs_g: 69
     fiber_g: 19.9
     sugar_g: 16.2
-    sodium_mg: 372
+    sodium_mg: 162
     availableCarb_g: 45.3
   glycemic:
     gi: 33
@@ -201,13 +190,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 82.7
+    nrf: 84.6
     nr: 88.7
-    lim: 6
+    lim: 4
     penalties:
       satFat: 2.2
       freeSugar: 0.4
-      sodium: 3.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "black lentils"
@@ -292,7 +281,7 @@ createdAt: "2026-11-29"
 
 1. Heat the oven to 200 °C. Rinse the lentils, simmer them in plenty of water for 20–25 minutes until tender, then drain.
 2. Peel the loose papery skin off the garlic head, slice about 5 mm off the top to expose the cloves, wrap it in foil and roast for 40 minutes. Let it cool a little, then squeeze out the soft cloves.
-3. While the garlic roasts, stir most of the olive oil with the harissa, cumin, turmeric, cornstarch and a pinch of salt. Toss the cauliflower and eggplant in it until well coated, spread on a baking tray with the lemon halves, cut side up, and roast for 30 minutes.
-4. Mix the lentils with the rest of the olive oil, the parsley, the dukkah and a pinch of salt.
-5. For the dip, squeeze the juice from the roasted lemon and stir it into the yogurt with the roasted garlic, the tahini and a pinch of salt.
+3. While the garlic roasts, stir most of the olive oil with the harissa, cumin, turmeric and cornstarch. Toss the cauliflower and eggplant in it until well coated, spread on a baking tray with the lemon halves, cut side up, and roast for 30 minutes.
+4. Mix the lentils with the rest of the olive oil, the parsley and the dukkah.
+5. For the dip, squeeze the juice from the roasted lemon and stir it into the yogurt with the roasted garlic and the tahini.
 6. Spread the dip on plates, top with the lentils and then the roasted vegetables.

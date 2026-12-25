@@ -116,16 +116,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 106.6
     fiber_g: 21.1
     sugar_g: 20.8
-    sodium_mg: 782
+    sodium_mg: 210
     availableCarb_g: 85.5
   glycemic:
     gi: 63
@@ -189,25 +179,25 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 0.93
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 7
     band: high
-    nrf: 54.9
-    nr: 62.1
-    lim: 7.2
+    nrf: 58.8
+    nr: 62
+    lim: 3.3
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 5.3
+      sodium: 1.4
     coverage: 0.93
     energySources:
       - name: "whole-wheat flour"
@@ -292,11 +282,11 @@ createdAt: "2026-12-22"
 1. Wash and peel the beetroot and cut it into even cubes of about 1.5 cm. Finely chop the onions and garlic, and dice the wax peppers and tomatoes into smaller pieces.
 2. In a deep, heavy-based saucepan, heat the sunflower oil, add the chopped onion and fry over medium heat until golden.
 3. Add the diced peppers, tomatoes and crushed garlic. Cook together for a few minutes until the vegetables release their juices and form a rich, aromatic stew base.
-4. Take the pan off the heat, sprinkle with the paprika, ground caraway, salt and freshly ground black pepper, and stir well into the juices, taking care the paprika does not burn.
+4. Take the pan off the heat, sprinkle with the paprika, ground caraway and freshly ground black pepper, and stir well into the juices, taking care the paprika does not burn.
 5. Add the cubed beetroot, toss well in the spiced base, then pour in enough warm water (about 300 ml) to come barely halfway up.
 6. Cover and braise slowly over low to medium heat for about 30–35 minutes, until the beetroot is pleasantly tender but still holds its shape and the sauce is thick and velvety.
-7. For the dumplings, mix the flour with the eggs, a pinch of salt and about 150–200 ml water with a wooden spoon into a loose, lump-free batter. Do not overwork it, so the dumplings stay light and soft.
-8. Press the dough through a dumpling maker into a large pot of boiling salted water. Once they float to the surface, cook for 1–2 more minutes, then lift out with a slotted spoon and drain.
+7. For the dumplings, mix the flour with the eggs and about 150–200 ml water with a wooden spoon into a loose, lump-free batter. Do not overwork it, so the dumplings stay light and soft.
+8. Press the dough through a dumpling maker into a large pot of boiling water. Once they float to the surface, cook for 1–2 more minutes, then lift out with a slotted spoon and drain.
 9. Spoon plenty of the saucy beetroot stew over the warm dumplings, top each portion with a spoonful of cool sour cream, garnish with freshly chopped parsley and serve straight away.
 10. The natural sweetness of the beetroot is beautifully balanced by the classic Hungarian stew base and the creamy tang of the sour cream.
 11. Mix the dumpling dough only just before pressing it into the water, so the cooked dumplings are guaranteed to be soft and airy.

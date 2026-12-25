@@ -89,16 +89,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¾ tsp ground black pepper
     group: Seasoning and dressing
     quantity: 0.75
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 76.3
     fiber_g: 9.5
     sugar_g: 5.3
-    sodium_mg: 750
+    sodium_mg: 178
     availableCarb_g: 66.8
   glycemic:
     gi: 59
@@ -150,7 +140,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -160,15 +150,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.9
-    nr: 34.3
-    lim: 9.4
+    nrf: 28.8
+    nr: 34.2
+    lim: 5.4
     penalties:
       satFat: 4.1
       freeSugar: 0.1
-      sodium: 5.2
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -252,11 +242,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the bulgur in a heatproof bowl or pot. Pour over twice its volume (about 650 ml) of boiling, lightly salted water, cover and leave for 15–20 minutes until the grains are tender. Fluff with a fork and let it cool to room temperature.
+1. Put the bulgur in a heatproof bowl or pot. Pour over twice its volume (about 650 ml) of boiling water, cover and leave for 15–20 minutes until the grains are tender. Fluff with a fork and let it cool to room temperature.
 2. Toast the walnuts in a dry pan over low heat for 2–3 minutes until fragrant. Set aside to cool, then chop roughly.
 3. Wash the leeks well between the layers and slice them into 1 cm rings. Finely chop the garlic.
-4. In the same pan heat 2 tbsp olive oil over medium heat. Add the leeks and fresh thyme, season lightly with salt and pepper and cook slowly for 8–10 minutes, until the leeks collapse and caramelise to golden. Stir in the garlic for the last minute, then take off the heat.
-5. Make the dressing: whisk the remaining olive oil with the juice and grated zest of the lemon, a pinch of salt and freshly ground black pepper.
+4. In the same pan heat 2 tbsp olive oil over medium heat. Add the leeks and fresh thyme, season lightly with pepper and cook slowly for 8–10 minutes, until the leeks collapse and caramelise to golden. Stir in the garlic for the last minute, then take off the heat.
+5. Make the dressing: whisk the remaining olive oil with the juice and grated zest of the lemon and a pinch of freshly ground black pepper.
 6. In a large salad bowl toss the warm bulgur with the caramelised leeks and the rocket. Drizzle with the lemon dressing and mix gently.
 7. Scatter with the toasted walnuts and plenty of Parmesan shavings. Serve warm or at room temperature.
 8. Caramelise the leeks patiently over medium-low heat so their natural sweetness develops and they stay soft.

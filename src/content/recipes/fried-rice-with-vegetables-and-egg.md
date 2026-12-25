@@ -111,16 +111,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 560
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 75.4
     fiber_g: 6.3
     sugar_g: 5.9
-    sodium_mg: 667
+    sodium_mg: 591
     availableCarb_g: 69.2
   glycemic:
     gi: 65
@@ -143,7 +133,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
+    nrf: 27.7
     nr: 35.1
-    lim: 8
+    lim: 7.4
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 5.2
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -247,5 +237,5 @@ createdAt: "2026-12-22"
 2. Peel the carrot and cut it into small, pea-sized dice. Peel the onion and chop it finely. Peel the garlic and chop it coarsely, and slice the leek into thin rings.
 3. Heat 1 tbsp rapeseed oil in a large non-stick frying pan or wok over high heat. Add the chopped onion and garlic and fry for 60-90 seconds. Then immediately add the rice and fry for another 8-10 minutes over medium-high heat. Adjust the heat so that the rice almost crisps but does not burn.
 4. Add the diced carrot, the leek and the peas to the pan. Fry for 1 more minute over high heat, then push the mixture to one side of the pan. Pour 1 tbsp rapeseed oil onto the free space, crack in the two eggs and add 1 tbsp soy sauce. Stir the eggs with the soy sauce and cook over high heat for 2-3 minutes, until almost completely set. Finally stir the egg through the rest of the pan, add another 1 tbsp soy sauce and fry everything for 1-2 more minutes.
-5. Take the pan off the heat, season the fried rice with salt and pepper to taste, and serve immediately.
+5. Take the pan off the heat, season the fried rice with pepper to taste, and serve immediately.
 6. For an even richer flavour, sprinkle the rice with white sesame seeds, ground chili and fresh parsley when serving.

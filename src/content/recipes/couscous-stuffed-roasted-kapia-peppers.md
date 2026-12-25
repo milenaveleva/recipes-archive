@@ -100,16 +100,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry basics
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry basics
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 47.2
     fiber_g: 5.5
     sugar_g: 12.3
-    sodium_mg: 750
+    sodium_mg: 712
     availableCarb_g: 40.4
   glycemic:
     gi: 57
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 70.8
+    nrf: 71.2
     nr: 86.8
-    lim: 16
+    lim: 15.6
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "couscous"
@@ -243,7 +233,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (180 °C fan).
-2. Put the couscous in a heatproof bowl, stir in a pinch of salt and pour over 180 ml hot water. Cover with a plate and leave for 5–7 minutes until the couscous has absorbed the liquid, then fluff it up with a fork.
+2. Put the couscous in a heatproof bowl and pour over 180 ml hot water. Cover with a plate and leave for 5–7 minutes until the couscous has absorbed the liquid, then fluff it up with a fork.
 3. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes until fragrant and golden, then set aside to cool.
 4. Finely chop the sun-dried tomatoes and the parsley, and crush the garlic.
 5. Mix the softened couscous with the sun-dried tomatoes, toasted pine nuts, parsley, crushed garlic and the crumbled feta. Season with 1 tablespoon of the olive oil and a pinch of ground black pepper.

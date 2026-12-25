@@ -140,14 +140,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 427
@@ -158,7 +150,7 @@ nutrition:
     carbs_g: 28.7
     fiber_g: 5
     sugar_g: 6.6
-    sodium_mg: 1152
+    sodium_mg: 1089
     availableCarb_g: 23.9
   glycemic:
     gi: 55
@@ -170,7 +162,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -182,13 +174,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.3
+    nrf: 20
     nr: 43.7
-    lim: 24.4
+    lim: 23.7
     penalties:
       satFat: 11.9
       freeSugar: 0.8
-      sodium: 11.7
+      sodium: 11.1
     coverage: 0.94
     energySources:
       - name: "slices stale whole-wheat bread"
@@ -277,8 +269,8 @@ createdAt: "2026-12-22"
 1. Cut the bread into cubes of about 2 cm and set aside.
 2. Heat the olive oil in a frying pan over medium heat. Add the chopped onion and garlic and cook until translucent. Add the thinly sliced zucchini and cook for a few more minutes until slightly softened. Take off the heat and let it cool.
 3. In a large bowl mix the bread cubes, the halved cherry tomatoes, the olives, the crumbled feta and the grated cheese.
-4. Add the onion and zucchini mixture, the dried oregano, salt and pepper, and toss well.
-5. In another bowl beat the eggs with the oat milk and season with salt and pepper.
+4. Add the onion and zucchini mixture, the dried oregano and pepper, and toss well.
+5. In another bowl beat the eggs with the oat milk and season with pepper.
 6. Pour the egg mixture over the bread and mix well so the bread is moistened everywhere and soaks up the liquid. Leave to rest for about 10 minutes.
 7. Preheat the oven to 180°C. Oil an ovenproof dish of about 20x30 cm with a little olive oil and spread the mixture in it.
 8. Bake in the preheated oven for 35-40 minutes, until the top is golden and crisp and the inside is set. Let it rest for 5-10 minutes before serving.

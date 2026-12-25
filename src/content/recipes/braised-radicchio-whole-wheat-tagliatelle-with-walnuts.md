@@ -65,15 +65,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 64.4
     fiber_g: 8.9
     sugar_g: 3.2
-    sodium_mg: 872
+    sodium_mg: 290
     availableCarb_g: 55.5
   glycemic:
     gi: 48
@@ -122,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
-    band: poor
-    nrf: 19.1
-    nr: 30.4
-    lim: 11.2
+    score: 3
+    band: low
+    nrf: 23.7
+    nr: 30.3
+    lim: 6.7
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 6.8
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -223,11 +214,11 @@ createdAt: "2026-11-14"
 
 1. **Preparation:** Toast the walnuts in a dry pan over medium heat for 2-3 minutes until fragrant, then tip onto a cutting board and chop coarsely.
 2. Remove the outer leaves of the radicchio, cut in half and into quarters, remove the core, then slice the leaves into finger-width strips and rinse in cold water.
-3. **Cooking and braising:** Bring plenty of salted water to the boil in a large pot for the pasta.
+3. **Cooking and braising:** Bring water to the boil in a large pot for the pasta.
 4. In a wide pan heat the olive oil with a small drizzle of the extra virgin olive oil, add the finely crushed garlic and fry for half a minute, taking care it does not brown.
-5. Add the drained radicchio, season lightly with salt and pepper, and wilt over high heat for 3-4 minutes until it collapses and caramelises slightly.
+5. Add the drained radicchio, season lightly with pepper, and wilt over high heat for 3-4 minutes until it collapses and caramelises slightly.
 6. Pour in the vegetable broth and the red wine vinegar and boil over medium heat for 4-5 minutes until the liquid has reduced by half, forming a glossy glaze.
-7. **Assembly and serving:** Meanwhile cook the tagliatelle in the boiling salted water until al dente. Before draining, scoop out 1 ladle (about 80-100 ml) of starchy cooking water.
+7. **Assembly and serving:** Meanwhile cook the tagliatelle in the boiling water until al dente. Before draining, scoop out 1 ladle (about 80-100 ml) of starchy cooking water.
 8. Tip the drained pasta straight onto the braised radicchio. Add the remaining extra virgin olive oil and half of the reserved cooking water and, over lively heat, stir and toss continuously for 1-2 minutes until it emulsifies into a silky sauce.
 9. Take off the heat, stir in two thirds of the freshly grated Parmesan, taste and, if needed, season with another pinch of pepper.
 10. Pile onto plates, sprinkle with the coarsely chopped fragrant toasted walnuts and the remaining grated Parmesan, and serve immediately, piping hot.

@@ -83,13 +83,6 @@ ingredients:
     fdcId: 81017064
     matchConfidence: high
     cooking: boiled
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 289
@@ -100,7 +93,7 @@ nutrition:
     carbs_g: 17.7
     fiber_g: 4.7
     sugar_g: 4.8
-    sodium_mg: 59
+    sodium_mg: 21
     availableCarb_g: 10.9
   glycemic:
     gi: 44
@@ -124,13 +117,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.1
+    nrf: 50.6
     nr: 56.3
-    lim: 6.2
+    lim: 5.7
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 0.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -209,7 +202,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Remove the outer leaves from the cauliflower and break the head into small florets. Cut the core and the smaller stems into roughly 1 cm cubes. Wash the prepared vegetables well in cold water. Finely chop the onion.
-2. Bring 1.1 litres of water to the boil in a pot and add a level teaspoon of salt. Put the chopped cauliflower into the boiling water and cook until almost tender (al dente). Then lift it out into a bowl with a strainer and set aside. Strain the water the cauliflower cooked in through a fine sieve into a clean pan.
+2. Bring 1.1 litres of water to the boil in a pot. Put the chopped cauliflower into the boiling water and cook until almost tender (al dente). Then lift it out into a bowl with a strainer and set aside. Strain the water the cauliflower cooked in through a fine sieve into a clean pan.
 3. In a saucepan over medium heat, warm 4 tablespoons of the olive oil. Add the onion and cook until translucent, stirring often. Turn the heat down to a third, sprinkle in the flour and cook for 3 minutes. Pour in the cauliflower cooking water, turn up the heat and whisk thoroughly with a hand whisk until the roux has completely dissolved.
-4. Set aside a third of the cooked florets and add the rest to the soup. As soon as the soup boils, turn the heat down to a third and simmer uncovered for 20 minutes. Add the plant cream, a pinch of white pepper and nutmeg. Stir, then blend thoroughly with a stick blender. Strain the finished soup through a coarser sieve into a clean pot, add the reserved florets and heat through. Take off the heat and stir in the remaining olive oil. Season with salt if needed.
+4. Set aside a third of the cooked florets and add the rest to the soup. As soon as the soup boils, turn the heat down to a third and simmer uncovered for 20 minutes. Add the plant cream, a pinch of white pepper and nutmeg. Stir, then blend thoroughly with a stick blender. Strain the finished soup through a coarser sieve into a clean pot, add the reserved florets and heat through. Take off the heat and stir in the remaining olive oil.
 5. Finely snip a few chives into the finished soup.

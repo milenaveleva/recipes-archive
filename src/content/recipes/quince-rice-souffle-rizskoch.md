@@ -102,16 +102,6 @@ ingredients:
     fdcId: 9000124
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: For the rice pudding
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 500 g quince
     group: For the spiced quince layer
     quantity: 500
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 69.3
     fiber_g: 6
     sugar_g: 31.1
-    sodium_mg: 147
+    sodium_mg: 121
     availableCarb_g: 63.4
   glycemic:
     gi: 65
@@ -173,13 +163,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.2
+    nrf: 14.5
     nr: 27
-    lim: 12.8
+    lim: 12.6
     penalties:
       satFat: 3.3
       freeSugar: 8.1
-      sodium: 1.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -255,11 +245,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the rice in cold water, then put it in a saucepan with 200 ml water and the oat milk. Add the pinch of salt and cook over low heat, stirring often, until soft and thick (about 40–45 minutes for brown rice; add a little more water if it gets too thick). While the rice pudding is still hot, stir in 3 tbsp of the olive oil and the vanilla extract, then let it cool to lukewarm.
+1. Rinse the rice in cold water, then put it in a saucepan with 200 ml water and the oat milk. Cook over low heat, stirring often, until soft and thick (about 40–45 minutes for brown rice; add a little more water if it gets too thick). While the rice pudding is still hot, stir in 3 tbsp of the olive oil and the vanilla extract, then let it cool to lukewarm.
 2. Meanwhile wash the quinces, pat them dry, peel, core and cut into thin wedges or dice. Heat 1½ tbsp of the olive oil in a frying pan, drizzle in 38 g of the honey and the cinnamon and squeeze in the juice of half the lemon. Add the quince and cook over medium heat for 8–10 minutes until tender and lightly caramelised. Set aside to cool.
 3. Preheat the oven to 180 °C (top and bottom heat). Grease a medium baking tin or ovenproof dish (about 20 × 30 cm) thinly with olive oil and dust evenly with the breadcrumbs.
 4. Separate the eggs. Beat the yolks with the remaining 75 g honey and the finely grated lemon zest until pale, then fold into the lukewarm rice pudding.
-5. Whisk the egg whites with a pinch of salt to stiff, glossy peaks. Stir a third of the whites firmly into the rice mixture to loosen it, then gently fold in the remaining two thirds with an upward motion, taking care not to knock out the air.
+5. Whisk the egg whites to stiff, glossy peaks. Stir a third of the whites firmly into the rice mixture to loosen it, then gently fold in the remaining two thirds with an upward motion, taking care not to knock out the air.
 6. Spread half the airy rice mixture in the prepared tin. Spread the stewed cinnamon quince evenly over it (with its juices), then cover with the other half of the rice mixture and smooth the top.
 7. Bake on the middle shelf of the preheated oven for 40–45 minutes until golden with a crisp top. Don't open the oven door for the first 25 minutes so the soufflé rises well.
 8. Let it rest in the tin for 10–15 minutes so it slices neatly. Cut into squares, drizzle with the 15 g honey and serve warm or lukewarm.

@@ -105,17 +105,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    group: Dressing
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp red hot chili pepper, finely chopped
     group: Dressing
     quantity: 0.5
@@ -157,7 +146,7 @@ nutrition:
     carbs_g: 123.3
     fiber_g: 5.3
     sugar_g: 42.7
-    sodium_mg: 1212
+    sodium_mg: 67
     availableCarb_g: 117.5
   glycemic:
     gi: 42
@@ -168,26 +157,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 33
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.1
+    nrf: 42.2
     nr: 57.3
-    lim: 25.3
+    lim: 15.1
     penalties:
       satFat: 0.1
       freeSugar: 14.4
-      sodium: 10.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "pea vermicelli noodles"

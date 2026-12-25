@@ -35,16 +35,6 @@ ingredients:
     fdcId: 9000109
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp kosher salt
-    group: Roasted vegetables
-    quantity: 0.5
-    unit: tsp
-    item: kosher salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ red onion, cut into 1 cm wedges
     group: Roasted vegetables
     quantity: 0.5
@@ -142,16 +132,6 @@ ingredients:
     fdcId: 92006194
     matchConfidence: medium
     cooking: raw
-  - raw: ⅛ tsp kosher salt
-    group: Slaw
-    quantity: 0.125
-    unit: tsp
-    item: kosher salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 15 ml lime juice
     group: Slaw
     quantity: 15
@@ -172,7 +152,7 @@ nutrition:
     carbs_g: 87.3
     fiber_g: 18.5
     sugar_g: 23
-    sodium_mg: 799
+    sodium_mg: 74
     availableCarb_g: 68.8
   glycemic:
     gi: 38
@@ -184,25 +164,25 @@ nutrition:
     measuredGiPct: 36
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 8
     band: high
-    nrf: 77.6
+    nrf: 82.4
     nr: 87
-    lim: 9.5
+    lim: 4.6
     penalties:
       satFat: 2.2
       freeSugar: 1.8
-      sodium: 5.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "black beans"
@@ -224,14 +204,14 @@ nutrition:
     iron: 46
     folate: 39
     magnesium: 39
-    potassium: 36
+    potassium: 35
     phosphorus: 33
     pantothenicAcid: 30
     zinc: 30
     riboflavin: 28
     niacin: 21
     vitE: 19
-    calcium: 17
+    calcium: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -285,9 +265,9 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Heat the oven to 200 °C and line a large tray. Mix the cumin, chipotle and salt.
+2. Heat the oven to 200 °C and line a large tray. Mix the cumin and chipotle.
 3. Spread the onion, sweet potato and peppers on the tray, sprinkle with most of the spice mix and a splash of water, toss and roast for 20–25 minutes, turning once, until the sweet potato is tender and browned.
 4. Toss the pecans with the honey and the rest of the spice mix on a small tray and roast for the last 6–8 minutes, watching that they do not burn.
 5. Warm the black beans in a small pan with a splash of their liquid or water.
-6. Toss the cabbage with the olive oil, cilantro, coriander, salt and lime juice.
+6. Toss the cabbage with the olive oil, cilantro, coriander and lime juice.
 7. Divide the vegetables, beans and slaw between two bowls and top with the pecans.

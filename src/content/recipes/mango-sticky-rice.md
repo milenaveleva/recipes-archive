@@ -49,16 +49,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Coconut syrup
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 80 ml reduced-fat coconut milk, for the sauce
     group: Coconut sauce
     quantity: 80
@@ -69,16 +59,6 @@ ingredients:
     milliliters: 80
     fdcId: 9000104
     matchConfidence: high
-    cooking: boiled
-  - raw: 1 pinch salt
-    group: Coconut sauce
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp brown rice flour
     group: Coconut sauce
@@ -111,7 +91,7 @@ nutrition:
     carbs_g: 108.7
     fiber_g: 8.4
     sugar_g: 36.2
-    sodium_mg: 164
+    sodium_mg: 12
     availableCarb_g: 100.3
   glycemic:
     gi: 65
@@ -134,13 +114,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17
+    nrf: 18.3
     nr: 32.4
-    lim: 15.3
+    lim: 14.1
     penalties:
       satFat: 6.3
       freeSugar: 7.7
-      sodium: 1.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown glutinous rice"
@@ -210,9 +190,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the rice thoroughly (about 5 times), then soak it in water overnight (or for at least 4 hours). Drain it, handling it gently, as the soaked grains are fragile. Wrap the rice in a clean tea towel or steaming cloth and steam it, covered, for about 30 minutes.
-2. While the rice steams, make the syrup: mix 80 ml coconut milk, the honey and a pinch of salt. The syrup needs to be ready by the time the rice is done, because the two are mixed while warm.
+2. While the rice steams, make the syrup: mix 80 ml coconut milk and the honey. The syrup needs to be ready by the time the rice is done, because the two are mixed while warm.
 3. Gently mix the hot steamed rice with the coconut syrup in a bowl, then leave it to rest for 20 minutes so the rice soaks up the flavours.
-4. For the salted coconut sauce, bring the remaining 80 ml coconut milk to the boil with a pinch of salt. In a small bowl stir the rice flour and the water until smooth, then pour it into the coconut milk. Boil briefly until it thickens. This sauce is poured over the rice when serving.
+4. For the salted coconut sauce, bring the remaining 80 ml coconut milk to the boil. In a small bowl stir the rice flour and the water until smooth, then pour it into the coconut milk. Boil briefly until it thickens. This sauce is poured over the rice when serving.
 5. To serve, put the sticky rice on a plate next to the sliced mango and drizzle with the salted coconut sauce.
 6. Thai sticky rice gives the most authentic result, but round-grain rice works if you can't find it.
 7. Sprinkle with toasted sesame seeds or mung beans for a more authentic finish.

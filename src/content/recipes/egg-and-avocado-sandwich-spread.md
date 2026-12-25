@@ -95,15 +95,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 413
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 35
     fiber_g: 8.5
     sugar_g: 5.7
-    sodium_mg: 1148
+    sodium_mg: 576
     availableCarb_g: 26.3
   glycemic:
     gi: 58
@@ -125,26 +116,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
+    score: 5
+    band: moderate
+    nrf: 37.7
     nr: 51.3
-    lim: 19.5
+    lim: 13.5
     penalties:
       satFat: 6.3
       freeSugar: 1.1
-      sodium: 12.1
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
@@ -176,7 +167,7 @@ nutrition:
     iron: 20
     potassium: 18
     vitA: 17
-    calcium: 15
+    calcium: 14
   processing:
     minimallyProcessedPct: 63.4
     ultraProcessedPct: 36.6
@@ -231,6 +222,6 @@ createdAt: "2026-12-22"
 2. Finely chop the celery. Halve the avocados, remove the stones and scoop out the flesh. Cut it into roughly 0.5 cm cubes.
 3. Halve the boiled eggs, put the yolks in a bowl and mash them with a fork together with the mustard and lemon juice. Add the yogurt and stir until smooth.
 4. Finely chop the egg whites and fold them into the yolk cream.
-5. Add the chopped celery, the avocado and the chives, season with salt and pepper, and stir gently. Chill in the fridge. Add more salt later if needed.
+5. Add the chopped celery, the avocado and the chives, season with pepper, and stir gently. Chill in the fridge.
 6. Cut the tomatoes into 1 cm thick slices. Toast the bread, put a slice of tomato on each, then pile the egg and avocado spread on top.
 7. Instead of dicing the avocado you can roughly mash it with a fork for a different texture, or mash half and dice the other half. A few drops of Tabasco make the spread spicier.

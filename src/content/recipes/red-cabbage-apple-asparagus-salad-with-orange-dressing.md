@@ -126,17 +126,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
-  - raw: ⅛ tsp sea salt (optional)
-    group: Dressing
-    quantity: 0.125
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ⅛ tsp cayenne pepper (optional)
     group: Dressing
     quantity: 0.125
@@ -158,7 +147,7 @@ nutrition:
     carbs_g: 61.6
     fiber_g: 11.8
     sugar_g: 41.5
-    sodium_mg: 340
+    sodium_mg: 187
     availableCarb_g: 48.7
   glycemic:
     gi: 40
@@ -175,20 +164,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 10
     band: excellent
-    nrf: 183.3
+    nrf: 185.8
     nr: 204.7
-    lim: 21.4
+    lim: 18.8
     penalties:
       satFat: 0.5
       freeSugar: 15.2
-      sodium: 5.7
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "apples"
@@ -208,7 +197,7 @@ nutrition:
     copper: 52
     vitB6: 42
     riboflavin: 41
-    potassium: 38
+    potassium: 37
     thiamin: 36
     magnesium: 36
     iron: 34
@@ -269,5 +258,5 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Toss the cabbage, carrot, asparagus, radish, apple and coriander with the leafy greens in a large bowl.
-2. Blend the lemon juice, orange juice, garlic, honey, water, and the salt and cayenne if using, until smooth.
+2. Blend the lemon juice, orange juice, garlic, honey and water and cayenne if using, until smooth.
 3. Pour the dressing over the salad, toss well and divide between two bowls.

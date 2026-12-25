@@ -67,15 +67,6 @@ ingredients:
     fdcId: 82011069
     matchConfidence: high
     cooking: fried
-  - raw: 1¼ tsp salt
-    quantity: 1.25
-    unit: tsp
-    item: salt
-    grams: 7
-    milliliters: 6.161149999999999
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 419
@@ -86,7 +77,7 @@ nutrition:
     carbs_g: 74.1
     fiber_g: 9.8
     sugar_g: 2.6
-    sodium_mg: 749
+    sodium_mg: 81
     availableCarb_g: 64.3
   glycemic:
     gi: 58
@@ -97,25 +88,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 13
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.9
+    score: 7
+    band: high
+    nrf: 51.8
     nr: 55.1
-    lim: 10.2
+    lim: 3.3
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 7.8
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -164,7 +155,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -180,8 +170,8 @@ createdAt: "2026-11-22"
 
 1. Preheat the oven to 200 °C. Wash the butternut squash, cut it in half and remove the seeds with a spoon. Cut it into slices about 2 cm thick and place them on a baking tray lined with baking paper. Drizzle with a little olive oil and bake for 15–20 minutes, until soft. Leave to cool.
 2. Weigh out 350 g of the roasted squash (set the rest aside for other dishes; it keeps in the fridge for days). Purée the squash with a stick blender.
-3. Add the egg, flour, grated Parmesan and salt to the squash purée. Knead into a uniform dough. On a floured surface divide the dough into several parts, shape them into rolls, then cut into small pieces. Use extra flour for dusting if needed. Shape the typical ridged gnocchi with the back of a fork.
+3. Add the egg, flour and grated Parmesan to the squash purée. Knead into a uniform dough. On a floured surface divide the dough into several parts, shape them into rolls, then cut into small pieces. Use extra flour for dusting if needed. Shape the typical ridged gnocchi with the back of a fork.
 4. Heat the olive oil in a frying pan and briefly fry the sage leaves in it until fragrant and crisp.
-5. Bring 2.5 litres of water to the boil in a large pot and salt it. When the water is boiling, reduce the heat, add half of the gnocchi and cook for about 3 minutes (until they float to the surface). Lift them out with a slotted spoon, then cook the second batch.
+5. Bring 2.5 litres of water to the boil in a large pot. When the water is boiling, reduce the heat, add half of the gnocchi and cook for about 3 minutes (until they float to the surface). Lift them out with a slotted spoon, then cook the second batch.
 6. Toss the drained gnocchi with the sage oil. When serving, you can sprinkle with extra Parmesan. Also an excellent side dish for baked salmon.
 7. The gnocchi dough is best when it is not kneaded for too long, so that it stays light and soft.

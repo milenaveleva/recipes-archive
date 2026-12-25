@@ -114,16 +114,6 @@ ingredients:
     fdcId: 87003709
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 749
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 89.2
     fiber_g: 17.6
     sugar_g: 17
-    sodium_mg: 369
+    sodium_mg: 293
     availableCarb_g: 68.1
   glycemic:
     gi: 43
@@ -157,13 +147,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.3
+    nrf: 51.7
     nr: 58.1
-    lim: 6.8
+    lim: 6.4
     penalties:
       satFat: 4.1
       freeSugar: 0.6
-      sodium: 2.1
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -246,6 +236,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Simmer the lentils in plenty of water until tender, about 20–30 minutes; drain.
-2. Preheat the oven to 200°C. Break the cauliflower into small florets, put them in a roasting tin, then toss with the olive oil, curry powder, chilli and a pinch of salt. Roast for about 20-25 minutes, until golden brown and tender.
+2. Preheat the oven to 200°C. Break the cauliflower into small florets, put them in a roasting tin, then toss with the olive oil, curry powder and chilli. Roast for about 20-25 minutes, until golden brown and tender.
 3. Drain and rinse the lentils. Mix them with the finely chopped parsley and the lemon juice. For the dressing, stir the Greek yogurt and the tahini until smooth.
 4. Spread the tahini yogurt over the bottom of the plates, pile the lentils on top, then the roasted cauliflower florets. Scatter with fresh pomegranate seeds and serve with warmed pita.

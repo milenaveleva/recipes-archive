@@ -132,16 +132,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pantry
     quantity: 1
@@ -162,7 +152,7 @@ nutrition:
     carbs_g: 27.5
     fiber_g: 2.9
     sugar_g: 5.2
-    sodium_mg: 1167
+    sodium_mg: 595
     availableCarb_g: 24.6
   glycemic:
     gi: 44
@@ -174,25 +164,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 4.3
+    nrf: 11
     nr: 25.1
-    lim: 20.8
+    lim: 14.2
     penalties:
       satFat: 7
       freeSugar: 0.2
-      sodium: 13.6
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
@@ -272,7 +262,7 @@ createdAt: "2026-12-22"
 1. Finely chop the shallots and garlic. Clean the cremini and wild mushrooms and cut them into bite-sized pieces and slices.
 2. Heat the olive oil in a saucepan, add the shallots and garlic and cook over medium heat until translucent. Add the mushrooms and thyme and fry over higher heat for 5–6 minutes until golden brown.
 3. Pour the 100 ml vegetable broth and the lemon juice over the browned mushrooms and bubble for 1–2 minutes, loosening the tasty bits from the bottom of the pan.
-4. Add the hot vegetable stock, season with salt and pepper and simmer gently for 10 minutes. Stir in the plant-based cooking cream, simmer for 2 more minutes, then take off the heat and leave to cool a little so the pastry doesn't soften when it goes on.
+4. Add the hot vegetable stock, season with pepper and simmer gently for 10 minutes. Stir in the plant-based cooking cream, simmer for 2 more minutes, then take off the heat and leave to cool a little so the pastry doesn't soften when it goes on.
 5. Preheat the oven to 200 °C. Ladle the soup into 4 ovenproof ceramic ramekins, leaving about 1.5 cm free below the rim.
 6. Unroll the puff pastry and cut out 4 circles about 2 cm wider than the ramekins. Brush the rims with beaten egg, lay the pastry circles carefully on top, press them firmly onto the rims, then brush the tops with egg too.
 7. Put the ramekins on a baking tray and bake in the preheated oven for 15–18 minutes until the pastry has puffed up, crisp and deep golden. Serve hot, straight from the oven.

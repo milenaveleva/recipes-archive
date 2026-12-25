@@ -43,16 +43,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Crêpes and filling
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 3⅓ tbsp extra virgin olive oil
     group: Crêpes and filling
     quantity: 3.333
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 85.8
     fiber_g: 8.2
     sugar_g: 42
-    sodium_mg: 115
+    sodium_mg: 90
     availableCarb_g: 76.9
   glycemic:
     gi: 60
@@ -172,13 +162,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12
+    nrf: 12.2
     nr: 23.9
-    lim: 11.9
+    lim: 11.7
     penalties:
       satFat: 2.9
       freeSugar: 8.2
-      sodium: 0.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -254,7 +244,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour with a pinch of salt. In a separate bowl, whisk 2 of the eggs with the oat milk and 20 g of the honey, then gradually add the flour until the batter is completely smooth. Finally stir in 1 tablespoon of the olive oil and let the batter rest on the counter for 15 minutes.
+1. Mix the flour. In a separate bowl, whisk 2 of the eggs with the oat milk and 20 g of the honey, then gradually add the flour until the batter is completely smooth. Finally stir in 1 tablespoon of the olive oil and let the batter rest on the counter for 15 minutes.
 2. Brush a hot frying pan thinly with olive oil and fry 10–12 thin, golden crêpes, a ladleful at a time, on both sides.
 3. Peel and core the apples and slice them thinly or grate them coarsely. Heat 1½ tablespoons olive oil in a frying pan, add the apples, 50 g honey and the cinnamon and cook over medium heat for 6–8 minutes until soft and fragrant and the juices have thickened slightly.
 4. Mix the ground walnuts with the remaining 30 g honey.

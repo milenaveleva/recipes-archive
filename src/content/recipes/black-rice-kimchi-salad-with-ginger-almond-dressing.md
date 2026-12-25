@@ -55,16 +55,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    group: Salad
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 cucumber, diced
     group: Salad
     quantity: 1
@@ -181,7 +171,7 @@ nutrition:
     carbs_g: 88.3
     fiber_g: 14.9
     sugar_g: 11
-    sodium_mg: 269
+    sodium_mg: 231
     availableCarb_g: 73.3
   glycemic:
     gi: 49
@@ -205,13 +195,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.5
+    nrf: 51.8
     nr: 56.7
-    lim: 5.2
+    lim: 4.9
     penalties:
       satFat: 2.5
       freeSugar: 0.7
-      sodium: 1.9
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "black rice"
@@ -293,6 +283,6 @@ createdAt: "2026-11-29"
 
 1. Rinse the black rice, cover it with plenty of water and simmer for 30–35 minutes, until tender but still chewy. Drain and let it cool.
 2. Blend the almond butter, ginger, tamari, honey and rice vinegar until smooth, adding a spoonful of water if it is too thick.
-3. Rub the shredded cabbage with the lime juice and salt for a minute or two, until it softens.
+3. Rub the shredded cabbage with the lime juice for a minute or two, until it softens.
 4. Divide the dressing between four containers, then layer in the edamame, rice, cabbage, cucumber, cilantro, scallions and kimchi.
 5. To serve, shake or toss the container to coat everything in the dressing, then top with avocado and sesame seeds.

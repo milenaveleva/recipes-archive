@@ -74,16 +74,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pasta and sauce
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pasta and sauce
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 72.9
     fiber_g: 12.2
     sugar_g: 4.2
-    sodium_mg: 946
+    sodium_mg: 374
     availableCarb_g: 60.7
   glycemic:
     gi: 52
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.1
+    nrf: 40.6
     nr: 48.6
-    lim: 12.6
+    lim: 8
     penalties:
       satFat: 4.7
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette"
@@ -235,8 +225,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat 1 tablespoon of the olive oil in a small frying pan, then add the breadcrumbs. Toast over medium heat, stirring constantly, for 3–4 minutes until evenly golden and fragrant. Turn off the heat, add a pinch of salt and tip into a small bowl so they do not keep browning in the hot pan.
-2. Wash the kale thoroughly, remove the thick woody stems and tear or cut the tender green leaves into bite-sized pieces. Bring a large pot of plenty of water to the boil and salt it well.
+1. Heat 1 tablespoon of the olive oil in a small frying pan, then add the breadcrumbs. Toast over medium heat, stirring constantly, for 3–4 minutes until evenly golden and fragrant. Turn off the heat and tip into a small bowl so they do not keep browning in the hot pan.
+2. Wash the kale thoroughly, remove the thick woody stems and tear or cut the tender green leaves into bite-sized pieces. Bring a large pot of plenty of water to the boil.
 3. When the water is at a rolling boil, add the orecchiette. For the last 3 minutes of cooking, add the kale to the boiling water too, so it softens perfectly with the pasta and stays bright green. Before draining, scoop out about 150 ml of the starchy cooking water: it is the base of the silky sauce.
 4. Heat the remaining olive oil in a large, deep frying pan. Add the thinly sliced garlic and the chilli flakes and fry gently over low heat for about 1 minute, just until the garlic releases its aroma without burning. Tip in the drained hot pasta and kale, pour in the reserved cooking water and toss vigorously over high heat for 1–2 minutes until the oil and starch emulsify into a glossy sauce that coats the pasta.
 5. Take the pan off the heat and add the freshly grated Parmesan, the finely grated zest of the organic lemon, a few drops of lemon juice and freshly ground black pepper. Toss well, then divide straight away between deep plates. Scatter generously with the crisp toasted crumbs (pangrattato) and serve hot.

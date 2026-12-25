@@ -93,16 +93,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 305
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 31.1
     fiber_g: 8
     sugar_g: 7.5
-    sodium_mg: 273
+    sodium_mg: 235
     availableCarb_g: 23
   glycemic:
     gi: 60
@@ -137,13 +127,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.9
+    nrf: 34.4
     nr: 43.1
-    lim: 9.3
+    lim: 8.7
     penalties:
       satFat: 4.1
       freeSugar: 1.2
-      sodium: 3.9
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -222,5 +212,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the eggplants and cut them into thin slices, about 3 mm. Grill the slices over low heat, turning once. Watch them, as thin slices burn quickly. Alternatively, cook them on a baking tray lined with baking paper under the oven grill at 160 °C for about 25–30 minutes.
-2. Meanwhile, in a large bowl, mix the olive oil (keep a little back for the bread), one crushed garlic clove, the chopped mint and parsley and the white wine vinegar. Let the grilled eggplant cool slightly, season with salt and pepper and toss it in the herb oil. It is best to massage the oil into the eggplant thoroughly with your hands. Leave in the fridge to marinate, then taste before serving and add more salt or pepper if needed.
+2. Meanwhile, in a large bowl, mix the olive oil (keep a little back for the bread), one crushed garlic clove, the chopped mint and parsley and the white wine vinegar. Let the grilled eggplant cool slightly, season with pepper and toss it in the herb oil. It is best to massage the oil into the eggplant thoroughly with your hands. Leave in the fridge to marinate, then taste before serving and add pepper if needed.
 3. Halve the bread slices and toast them until crisp in the oven, a toaster or on the grill. Rub the toasted bread with the other garlic clove and drizzle with a little olive oil. Serve topped with the herby eggplant.

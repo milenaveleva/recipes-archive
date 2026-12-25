@@ -114,16 +114,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and butter
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Spices and butter
     quantity: 1
@@ -154,7 +144,7 @@ nutrition:
     carbs_g: 51.4
     fiber_g: 7.4
     sugar_g: 5.7
-    sodium_mg: 1500
+    sodium_mg: 928
     availableCarb_g: 44
   glycemic:
     gi: 66
@@ -166,25 +156,25 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 2
-    band: poor
-    nrf: 19.4
+    score: 3
+    band: low
+    nrf: 23.3
     nr: 44.1
-    lim: 24.7
+    lim: 20.7
     penalties:
       satFat: 14.4
       freeSugar: 0
-      sodium: 10.3
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -206,8 +196,8 @@ nutrition:
     manganese: 28
     potassium: 27
     vitB12: 25
-    magnesium: 23
     vitK: 22
+    magnesium: 22
     selenium: 22
     niacin: 20
     pantothenicAcid: 20
@@ -267,12 +257,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the potatoes well and cook them in their skins in lightly salted water for about 15–20 minutes until half-cooked, taking care they don't fall apart. Drain, let them cool, then peel and slice into rounds about 5 mm thick.
+1. Wash the potatoes well and cook them in their skins in water for about 15–20 minutes until half-cooked, taking care they don't fall apart. Drain, let them cool, then peel and slice into rounds about 5 mm thick.
 2. Peel the red onion and dice it finely. Finely chop the chives. Grate the Trappist cheese on the coarse side of a grater.
-3. In a large mixing bowl, mash the quark and the sheep curd cheese with a fork. Stir in the sour cream, the 1½ tbsp olive oil, the chopped red onion, the sweet paprika, the caraway, the salt and the black pepper until you have a smooth, even körözött spread.
+3. In a large mixing bowl, mash the quark and the sheep curd cheese with a fork. Stir in the sour cream, the 1½ tbsp olive oil, the chopped red onion, the sweet paprika, the caraway and the black pepper until you have a smooth, even körözött spread.
 4. Preheat the oven to 190 °C. Grease a baking tin or ovenproof dish with the 1 tbsp olive oil.
 5. Spread half of the potato slices over the bottom of the dish and cover them evenly with half of the körözött. Layer the rest of the potatoes on top, cover with the remaining körözött and finally sprinkle generously with the grated Trappist cheese.
 6. Bake in the preheated oven at 190 °C for 30–35 minutes, until the potatoes are completely tender, the layers have melded together and the cheese on top is golden and crisp.
 7. Let it rest for 5–10 minutes after baking so it cuts into neat portions. Sprinkle generously with the chopped chives before serving, with a crisp green salad or pickles on the side.
-8. The sheep curd cheese is naturally salty, so taste the körözött before layering and adjust the salt.
-9. For a really smooth spread, blend the cheeses and sour cream with a stick blender before adding the onion and spices.
+8. For a really smooth spread, blend the cheeses and sour cream with a stick blender before adding the onion and spices.

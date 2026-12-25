@@ -97,16 +97,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing and spices
     quantity: 1
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 37.2
     fiber_g: 8.3
     sugar_g: 7.7
-    sodium_mg: 590
+    sodium_mg: 18
     availableCarb_g: 28.9
   glycemic:
     gi: 32
@@ -159,25 +149,25 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
-    band: moderate
-    nrf: 39
-    nr: 50.5
-    lim: 11.5
+    score: 7
+    band: high
+    nrf: 46.7
+    nr: 50.4
+    lim: 3.7
     penalties:
       satFat: 3.3
       freeSugar: 0.2
-      sodium: 8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -260,7 +250,7 @@ createdAt: "2026-12-22"
 3. Tip the chickpeas and kidney beans into a sieve, rinse well under cold water and leave to drain completely.
 4. Wash the cucumber and cut into small cubes. Quarter the cherry tomatoes. Finely chop the red onion.
 5. Wash the fresh parsley and mint, pat dry and chop finely with a sharp knife.
-6. In a small bowl, mix the extra virgin olive oil with the freshly squeezed lemon juice, the crushed garlic, ground cumin, salt and freshly ground black pepper.
+6. In a small bowl, mix the extra virgin olive oil with the freshly squeezed lemon juice, the crushed garlic, ground cumin and freshly ground black pepper.
 7. Put the drained chickpeas, kidney beans, cucumber, tomatoes and red onion in a large mixing bowl. Add the fresh parsley and mint, then pour over the fragrant lemon dressing. Toss gently so the flavours coat everything. It is worth leaving it to rest for 10–15 minutes before serving.
 8. Serve it as a filling vegan main on its own, or with warm pitta bread or grilled cheese for a lovely summer meal.
 9. Covered in the fridge it stays fresh and crunchy for 2–3 days, and the pulses soak up even more flavour.

@@ -93,16 +93,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 514
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 29.8
     fiber_g: 5.4
     sugar_g: 4.3
-    sodium_mg: 211
+    sodium_mg: 134
     availableCarb_g: 24.4
   glycemic:
     gi: 46
@@ -136,13 +126,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
+    nrf: 48.8
     nr: 55.7
-    lim: 7.5
+    lim: 6.9
     penalties:
       satFat: 5.6
       freeSugar: 0.2
-      sodium: 1.8
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -219,7 +209,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat the ½ tbsp olive oil in a frying pan and lay the salted salmon fillet in it. Fry for a few minutes, then cover with a lid so the salmon cooks through evenly and stays juicy.
-2. Meanwhile boil the potatoes in salted water until tender. Make the salad: toss the mixed salad leaves with the halved cherry tomatoes and drizzle with the ¾ tbsp olive oil.
+1. Heat the ½ tbsp olive oil in a frying pan and lay the salmon fillet in it. Fry for a few minutes, then cover with a lid so the salmon cooks through evenly and stays juicy.
+2. Meanwhile boil the potatoes in water until tender. Make the salad: toss the mixed salad leaves with the halved cherry tomatoes and drizzle with the ¾ tbsp olive oil.
 3. Sprinkle the cooked salmon with fresh lemon juice. Scatter sliced spring onions over the boiled potatoes and serve with the fresh salad.
 4. Fry the salmon skin side down first so the skin turns crisp.

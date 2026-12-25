@@ -1,6 +1,6 @@
 ---
 title: Bavarian Pretzels
-description: Homemade soft pretzels with a glossy, chewy crust from a quick baking-soda bath, sprinkled with coarse sea salt.
+description: Homemade soft pretzels with a glossy, chewy crust from a quick baking-soda bath.
 imageUrl: https://cdn.kifli.hu/images/meals/large/10521-1717062060136.jpg
 source:
   name: kifli.hu
@@ -74,16 +74,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 2 tsp coarse sea salt
-    group: Pantry staples
-    quantity: 2
-    unit: tsp
-    item: coarse sea salt
-    grams: 10
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 162
@@ -94,7 +84,7 @@ nutrition:
     carbs_g: 28.3
     fiber_g: 4.1
     sugar_g: 1.5
-    sodium_mg: 320
+    sodium_mg: 2
     availableCarb_g: 24.2
   glycemic:
     gi: 69
@@ -105,25 +95,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 9
+    grade: A
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.2
+    nrf: 30.7
     nr: 33.8
-    lim: 11.6
+    lim: 3
     penalties:
       satFat: 1.3
       freeSugar: 1.7
-      sodium: 8.6
+      sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -169,7 +159,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -183,12 +172,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Activate the yeast in the lukewarm water mixed with the honey. Use a large bowl that will also do for kneading and proofing.
-2. Add the flour, the olive oil and finally the salt. Mix with a stand mixer or a tablespoon until the dough is thick and smooth.
+2. Add the flour and the olive oil. Mix with a stand mixer or a tablespoon until the dough is thick and smooth.
 3. If the dough is sticky, add a little more flour, then knead until it is glossy and comes away from the sides of the bowl.
 4. Shape the dough into a ball, cover and leave to rest and rise for 10–15 minutes.
 5. Divide the dough into 12 pieces and roll each by hand into a rope about 50 cm long.
 6. Shape the pretzels. Meanwhile bring 2–3 litres of water to the boil with about 150 g baking soda stirred in.
 7. Drop the pretzels one at a time into the baking-soda bath for 20–30 seconds; this gives Bavarian pretzels their typical flavour and glossy crust.
-8. Drain the pretzels and sprinkle them with coarse sea salt.
+8. Drain the pretzels.
 9. Bake in a 200°C oven for 15 minutes. Best eaten while still warm.
 10. If baking in batches, the pretzels keep in the fridge for up to a day after the bath. Cover them well or close them in a box so the dough does not dry out.

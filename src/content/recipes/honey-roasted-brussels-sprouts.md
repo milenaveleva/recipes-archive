@@ -76,16 +76,6 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 1/2 tsp sea salt, divided
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: divided
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 158
@@ -96,7 +86,7 @@ nutrition:
     carbs_g: 34.5
     fiber_g: 10.9
     sugar_g: 20.8
-    sodium_mg: 300
+    sodium_mg: 14
     availableCarb_g: 23.4
   glycemic:
     gi: 41
@@ -108,25 +98,25 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 10
     band: excellent
-    nrf: 158.8
-    nr: 184.3
-    lim: 25.5
+    nrf: 166.6
+    nr: 184.2
+    lim: 17.6
     penalties:
       satFat: 0.4
       freeSugar: 16.8
-      sodium: 8.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
@@ -207,7 +197,7 @@ createdAt: "2026-11-26"
 
 1. Heat the oven to 230°C (450°F) and line two baking trays with parchment.
 2. Trim the Brussels sprouts and cut them in half from top to stem.
-3. Blend the lemon juice, honey, garlic, cayenne, paprika, chilli flakes and half the salt into a smooth glaze. Toss the sprouts in it in a large bowl.
+3. Blend the lemon juice, honey, garlic, cayenne, paprika and chilli flakes into a smooth glaze. Toss the sprouts in it in a large bowl.
 4. Lay the sprouts cut side down on the trays, leaving the extra glaze in the bowl.
 5. Roast for 15–20 minutes, until golden. Grill for a final minute if you want them crisper.
-6. Tip the hot sprouts back into the bowl, toss in the remaining glaze, sprinkle with the rest of the salt and serve right away.
+6. Tip the hot sprouts back into the bowl, toss in the remaining glaze and serve right away.

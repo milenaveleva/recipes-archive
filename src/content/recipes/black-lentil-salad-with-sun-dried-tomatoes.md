@@ -75,16 +75,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 308
@@ -95,7 +85,7 @@ nutrition:
     carbs_g: 59
     fiber_g: 11.1
     sugar_g: 13.3
-    sodium_mg: 75
+    sodium_mg: 37
     availableCarb_g: 47.9
   glycemic:
     gi: 38
@@ -119,13 +109,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.7
+    nrf: 65.3
     nr: 66.3
-    lim: 1.5
+    lim: 1
     penalties:
       satFat: 0.4
       freeSugar: 0.1
-      sodium: 1.1
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "beluga lentils"
@@ -192,9 +182,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the lentils thoroughly, then cook them in lightly salted water until tender (about 20–25 minutes). Take care not to overcook them; they should keep a slight bite. Drain and let cool.
+1. Rinse the lentils thoroughly, then cook them in water until tender (about 20–25 minutes). Take care not to overcook them; they should keep a slight bite. Drain and let cool.
 2. While the lentils cook, prepare the other ingredients: cut the fresh and sun-dried tomatoes into small dice.
 3. Peel the red onion and chop it finely. Chop the fresh coriander too.
 4. In a large bowl, mix the cooled lentils with the tomatoes, onion and coriander.
-5. Drizzle with freshly squeezed lime juice, season with salt and freshly ground black pepper and toss thoroughly.
+5. Drizzle with freshly squeezed lime juice, season with freshly ground black pepper and toss thoroughly.
 6. Let the salad rest in the fridge for at least 30 minutes before serving so the flavours can meld.

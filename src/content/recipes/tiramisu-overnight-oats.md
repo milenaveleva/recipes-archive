@@ -84,15 +84,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 150 ml water
     quantity: 150
     unit: ml
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 50.9
     fiber_g: 5.9
     sugar_g: 14.7
-    sodium_mg: 109
+    sodium_mg: 58
     availableCarb_g: 44.9
   glycemic:
     gi: 58
@@ -136,13 +127,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.1
+    nrf: 19.8
     nr: 33.8
-    lim: 14.7
+    lim: 14
     penalties:
       satFat: 5.6
       freeSugar: 7.6
-      sodium: 1.6
+      sodium: 0.8
     coverage: 0.98
     energySources:
       - name: "quick-cooking rolled oats"
@@ -185,7 +176,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -201,7 +191,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Get ready 3 glasses or jars of about 250 ml each to divide the oats between.
-2. Weigh the oats into a medium bowl and add a pinch of salt and 5 g of the cocoa powder. Mix the dry ingredients well.
+2. Weigh the oats into a medium bowl and add 5 g of the cocoa powder. Mix the dry ingredients well.
 3. Add the honey, almond milk, water, espresso, yogurt, mascarpone and vanilla extract. Stir everything until smooth.
 4. Divide the mixture between the prepared glasses, cover them and leave in the fridge overnight (or for at least 6 hours).
 5. Before serving, dust the tops with the remaining 5 g of cocoa powder.

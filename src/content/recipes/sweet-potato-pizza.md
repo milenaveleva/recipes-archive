@@ -55,16 +55,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt
-    group: Crust
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ⅓ cup tomato paste
     group: Tomato sauce
     quantity: 0.333
@@ -105,14 +95,6 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: baked
-  - raw: sea salt, to taste
-    group: Tomato sauce
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: baked
   - raw: black pepper, to taste
     group: Tomato sauce
@@ -196,7 +178,7 @@ nutrition:
     carbs_g: 116
     fiber_g: 22.7
     sugar_g: 32.8
-    sodium_mg: 1822
+    sodium_mg: 296
     availableCarb_g: 93.1
   glycemic:
     gi: 50
@@ -207,26 +189,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 53
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 8
-    band: high
-    nrf: 84.9
-    nr: 103.4
-    lim: 18.5
+    score: 9
+    band: excellent
+    nrf: 96.9
+    nr: 103.3
+    lim: 6.4
     penalties:
       satFat: 3.1
       freeSugar: 1
-      sodium: 14.4
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -240,7 +222,7 @@ nutrition:
   micronutrients:
     copper: 149
     vitC: 132
-    manganese: 118
+    manganese: 117
     vitA: 116
     vitK: 74
     vitB6: 55
@@ -310,7 +292,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F) and line a baking sheet with parchment.
 2. Steam the diced sweet potato, covered, for 10–15 minutes until tender, then let it cool and mash it smooth. Measure 1 cup of mash and save the rest for another meal.
-3. Mix the mash with the coconut flour, arrowroot, oregano and salt until even. Press it out on the lined sheet with your hands to a round about 5 mm thick and bake for 20 minutes until firm on top.
-4. Whisk the tomato paste with the oregano, thyme, water and some salt and pepper to make the sauce.
+3. Mix the mash with the coconut flour, arrowroot and oregano until even. Press it out on the lined sheet with your hands to a round about 5 mm thick and bake for 20 minutes until firm on top.
+4. Whisk the tomato paste with the oregano, thyme, water and some pepper to make the sauce.
 5. Spread the sauce over the crust, add the onion, cherry tomatoes, pepper, olives and zucchini, and bake for 10 minutes more until the edges brown.
 6. Scatter over the arugula and basil and serve hot.

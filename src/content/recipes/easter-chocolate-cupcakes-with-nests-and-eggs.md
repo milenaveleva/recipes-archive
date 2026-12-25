@@ -103,16 +103,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Cupcakes
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 250 ml plant-based whipping cream
     group: Cream and decoration
     quantity: 250
@@ -162,7 +152,7 @@ nutrition:
     carbs_g: 27.6
     fiber_g: 3.2
     sugar_g: 16.8
-    sodium_mg: 97
+    sodium_mg: 84
     availableCarb_g: 24.4
   glycemic:
     gi: 59
@@ -174,7 +164,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -185,13 +175,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.2
+    nrf: 5.4
     nr: 28.3
-    lim: 23
+    lim: 22.8
     penalties:
       satFat: 12.9
       freeSugar: 8.9
-      sodium: 1.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "mascarpone"
@@ -260,7 +250,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 176 °C and line a muffin tin with paper cases.
-2. In a bowl, mix the flour, 45 g of the cocoa, the baking soda and a pinch of salt.
+2. In a bowl, mix the flour, 45 g of the cocoa and the baking soda.
 3. In a larger bowl, beat the olive oil with the sunflower oil, honey and vanilla for about 7 minutes, until pale and light.
 4. Add the eggs one at a time, mixing well after each.
 5. Mixing continuously, gradually add the dry ingredients and the oat milk.

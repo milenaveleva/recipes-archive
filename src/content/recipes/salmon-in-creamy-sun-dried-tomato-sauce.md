@@ -109,15 +109,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 2/3 tsp salt
-    quantity: 0.667
-    unit: tsp
-    item: salt
-    grams: 4
-    milliliters: 3.28758964
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 564
@@ -128,7 +119,7 @@ nutrition:
     carbs_g: 13.8
     fiber_g: 3.1
     sugar_g: 6.5
-    sodium_mg: 798
+    sodium_mg: 417
     availableCarb_g: 10.7
   glycemic:
     gi: 35
@@ -140,25 +131,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 4
-    band: low
-    nrf: 30.8
+    score: 5
+    band: moderate
+    nrf: 33.8
     nr: 51.2
-    lim: 20.4
+    lim: 17.4
     penalties:
       satFat: 14.2
       freeSugar: 0
-      sodium: 6.2
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -242,7 +233,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First peel and finely chop the onion and garlic. Cut the sun-dried tomatoes into smaller pieces and finely grate the Parmesan. Rinse the salmon fillets, pat them dry and season both sides with salt and pepper.
+1. First peel and finely chop the onion and garlic. Cut the sun-dried tomatoes into smaller pieces and finely grate the Parmesan. Rinse the salmon fillets, pat them dry and season both sides with pepper.
 2. Heat the rapeseed oil in a large frying pan over a medium heat. Lay the salmon fillets skin-side down in the hot oil and fry for about 30 seconds. Then lower the heat and fry for another 5–6 minutes. Turn the fillets and fry the other side for 1–2 minutes over a low heat. Lift the salmon out of the pan and set aside.
 3. In the same pan, add the olive oil, chopped onion, garlic and sun-dried tomatoes and fry for 1–2 minutes over a low heat. Pour in the coconut milk, add the grated Parmesan and stir. Return the salmon fillets to the pan and simmer for 4–5 minutes over a low heat. Meanwhile finely chop the parsley. Finally stir the baby spinach and parsley into the sauce, cook for 1 more minute, then take off the heat.
 4. Serve with steamed brown rice and a slice of lemon.

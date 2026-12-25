@@ -109,16 +109,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 78.2
     fiber_g: 8.9
     sugar_g: 13.8
-    sodium_mg: 584
+    sodium_mg: 298
     availableCarb_g: 69.2
   glycemic:
     gi: 62
@@ -150,25 +140,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
+    nrf: 35.1
     nr: 43.4
-    lim: 10.5
+    lim: 8.2
     penalties:
       satFat: 3
       freeSugar: 2.9
-      sodium: 4.5
+      sodium: 2.3
     coverage: 0.98
     energySources:
       - name: "couscous"
@@ -249,7 +239,7 @@ createdAt: "2026-12-22"
 
 1. In a small bowl mix the olive oil, wholegrain mustard, honey and 1 tbsp water until you have a smooth dressing.
 2. Lower the eggs into boiling water and cook for 9 minutes. Then put them straight into cold water so they are easier to peel.
-3. Pour 300 ml boiling water over the couscous, salt it, cover and leave for 5 minutes until the grains swell.
-4. Wash the asparagus and snap off the woody ends (the spear breaks naturally where it stops being woody). Cook in salted water for 2–3 minutes depending on thickness, then plunge into cold water so it keeps its bright green colour.
+3. Pour 300 ml boiling water over the couscous, cover and leave for 5 minutes until the grains swell.
+4. Wash the asparagus and snap off the woody ends (the spear breaks naturally where it stops being woody). Cook in water for 2–3 minutes depending on thickness, then plunge into cold water so it keeps its bright green colour.
 5. Wash the radishes and slice them thinly.
 6. Mix the couscous with the salad leaves and radishes. Divide among four plates and top with the asparagus and halved eggs. Sprinkle with sunflower seeds and finally drizzle with the honey-mustard dressing.

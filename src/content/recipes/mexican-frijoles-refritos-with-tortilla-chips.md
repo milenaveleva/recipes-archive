@@ -80,16 +80,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 45.8
     fiber_g: 5
     sugar_g: 1.7
-    sodium_mg: 1141
+    sodium_mg: 569
     availableCarb_g: 40.8
   glycemic:
     gi: 40
@@ -129,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 72
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 2
     band: poor
-    nrf: 8.8
+    nrf: 13.9
     nr: 25.3
-    lim: 16.5
+    lim: 11.3
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 10.3
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "tortilla chips"
@@ -226,7 +216,7 @@ createdAt: "2026-12-22"
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Finely chop the onion and garlic cloves. Heat the olive oil in a deep frying pan or saucepan over medium heat.
 3. Add the chopped onion and cook for 4–5 minutes until translucent and soft. Stir in the crushed garlic and the ground cumin and fry for another minute until fragrant.
-4. Pour the black beans into the pan with their own liquid (or a little water). Season with salt and pepper to taste. Bring to the boil, then simmer gently over low heat for about 8–10 minutes so the flavours come together and the beans soften.
+4. Pour the black beans into the pan with their own liquid (or a little water). Season with pepper to taste. Bring to the boil, then simmer gently over low heat for about 8–10 minutes so the flavours come together and the beans soften.
 5. Mash the beans thoroughly in the pan with a potato masher or fork until thick, creamy and rustic (add a little warm water if needed to get a perfectly creamy texture). Keep frying, stirring, for another 2–3 minutes until it comes away from the sides of the pan.
 6. Spoon the warm, silky bean purée into a bowl, drizzle with fresh lime juice, crumble the salty feta on top and serve straight away with crisp tortilla chips.
 7. Avocado oil works just as well as olive oil for frying the beans.

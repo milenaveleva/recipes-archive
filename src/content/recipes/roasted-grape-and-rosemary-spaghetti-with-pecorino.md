@@ -92,16 +92,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 77.8
     fiber_g: 9.2
     sugar_g: 16.9
-    sodium_mg: 374
+    sodium_mg: 336
     availableCarb_g: 68.6
   glycemic:
     gi: 51
@@ -146,13 +136,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.6
+    nrf: 17.8
     nr: 25
-    lim: 7.4
+    lim: 7.2
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -234,9 +224,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of well-salted water to the boil. Cook the spaghetti until al dente, 1–2 minutes less than the packet time. Before draining, set aside about 150–200 ml of the starchy cooking water.
+1. Bring a large pot of water to the boil. Cook the spaghetti until al dente, 1–2 minutes less than the packet time. Before draining, set aside about 150–200 ml of the starchy cooking water.
 2. Toast the roughly chopped walnuts in a dry frying pan for 2 minutes until fragrant and lightly golden, then set aside in a small bowl.
-3. Heat the olive oil in the same pan over medium heat. Add the washed grapes, the finely chopped rosemary leaves and the thinly sliced garlic. Fry for 4–5 minutes, until the grapes begin to burst, brown and release their sweet juice. Drizzle with the balsamic vinegar and season with salt and pepper.
+3. Heat the olive oil in the same pan over medium heat. Add the washed grapes, the finely chopped rosemary leaves and the thinly sliced garlic. Fry for 4–5 minutes, until the grapes begin to burst, brown and release their sweet juice. Drizzle with the balsamic vinegar and season with pepper.
 4. Add the olive oil and about 100 ml of the hot pasta water to the pan and bring to the boil to emulsify the sauce, then toss in the hot drained spaghetti. Toss over high heat for 1–2 minutes so the pasta absorbs the sweet rosemary sauce (add a little more cooking water if needed).
 5. Take the pan off the heat, add half of the grated pecorino and the toasted walnuts and toss well. Serve hot, sprinkled with the remaining pecorino and freshly ground pepper.
 6. Choose crisp, seedless dark or red grapes, which caramelise beautifully and add a sharp sweetness to the salty pecorino.

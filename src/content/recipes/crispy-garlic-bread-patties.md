@@ -109,16 +109,6 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and frying
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Spices and frying
     quantity: 1
@@ -160,7 +150,7 @@ nutrition:
     carbs_g: 56.3
     fiber_g: 8
     sugar_g: 8.7
-    sodium_mg: 1325
+    sodium_mg: 753
     availableCarb_g: 48.3
   glycemic:
     gi: 66
@@ -172,7 +162,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -182,15 +172,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.3
+    nrf: 29.8
     nr: 44.8
-    lim: 19.5
+    lim: 14.9
     penalties:
       satFat: 7.4
       freeSugar: 1.5
-      sodium: 10.6
+      sodium: 6
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
@@ -280,7 +270,7 @@ createdAt: "2026-12-22"
 1. Cut or tear the stale bread into small cubes, put it in a deep bowl and pour over the lukewarm oat milk. Leave for 5–10 minutes until the bread has soaked up the liquid, then mash it thoroughly by hand or with a fork into an even mixture.
 2. Gently fry the finely chopped onion in a small frying pan in 1 tablespoon of the oil until translucent, then take it off the heat and let it cool a little.
 3. Add the softened onion, the crushed garlic, the eggs, the grated cheese and the finely chopped parsley to the soaked bread.
-4. Season with the sweet paprika, crumbled marjoram, salt and ground black pepper. Mix in the breadcrumbs (or as much as you need for a mixture that holds its shape and is not too soft), then knead everything together well.
+4. Season with the sweet paprika, crumbled marjoram and ground black pepper. Mix in the breadcrumbs (or as much as you need for a mixture that holds its shape and is not too soft), then knead everything together well.
 5. With slightly damp or oiled hands, shape the mixture into about 8–10 palm-sized patties, flattened to about 1.5–2 cm thick.
 6. Heat the rest of the sunflower oil in a frying pan over medium heat (about a finger deep). Add the patties, taking care not to crowd the pan.
 7. Fry the patties for 3–4 minutes on each side until golden brown and crisp, then lift them onto a tray lined with kitchen paper to soak up the excess oil.

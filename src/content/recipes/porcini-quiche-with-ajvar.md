@@ -97,16 +97,6 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: baked
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp ice-cold water
     quantity: 2
     unit: tbsp
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 20
     fiber_g: 3.3
     sugar_g: 1.1
-    sodium_mg: 468
+    sodium_mg: 429
     availableCarb_g: 16.6
   glycemic:
     gi: 52
@@ -150,13 +140,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
+    nrf: 17.3
     nr: 36.5
-    lim: 19.5
+    lim: 19.2
     penalties:
       satFat: 15
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "Gouda"
@@ -215,7 +205,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -230,7 +219,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put an ice cube in a glass of water and let it melt a little so the water is ice-cold. Mix the flour with a pinch of salt, then add the olive oil and two tablespoons of the ice-cold water. Bring the dough together quickly so it does not warm up in your hands. Roll out the dough and line a pie dish about 24 cm across, ideally with a removable base. Chill while you make the filling.
+1. Put an ice cube in a glass of water and let it melt a little so the water is ice-cold. Mix the flour, then add the olive oil and two tablespoons of the ice-cold water. Bring the dough together quickly so it does not warm up in your hands. Roll out the dough and line a pie dish about 24 cm across, ideally with a removable base. Chill while you make the filling.
 2. Coarsely grate the Gouda. Clean the porcini and slice them thinly. Spread the ajvar evenly over the pastry base, then sprinkle the grated cheese over it. Arrange the mushroom slices neatly on top of the cheese.
-3. In a bowl, whisk the crème fraîche, the cream and the eggs by hand. Season with a pinch of salt and the white pepper, then pour over the mushrooms.
+3. In a bowl, whisk the crème fraîche, the cream and the eggs by hand. Season with a pinch of the white pepper, then pour over the mushrooms.
 4. Bake in a fan oven preheated to 175 °C for about 35 minutes, until the filling has set and the top is golden. Serve warm straight away; it is also excellent cold.

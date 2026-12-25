@@ -59,13 +59,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: fried
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¼ tsp extra virgin olive oil (optional)
     quantity: 0.25
     unit: tsp
@@ -147,7 +140,7 @@ nutrition:
     carbs_g: 54.1
     fiber_g: 10.2
     sugar_g: 6.3
-    sodium_mg: 213
+    sodium_mg: 22
     availableCarb_g: 43.8
   glycemic:
     gi: 70
@@ -164,20 +157,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 8
     band: high
-    nrf: 72.3
+    nrf: 75.1
     nr: 77.6
-    lim: 5.3
+    lim: 2.4
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 3.2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -256,7 +249,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Squeeze the grated potato hard in a clean cloth or nut-milk bag to remove as much liquid as possible.
-2. Mix the potato with the arrowroot, thyme, onion powder, garlic powder and a little salt, if using.
+2. Mix the potato with the arrowroot, thyme, onion powder and garlic powder, if using.
 3. Brush a non-stick crêpe pan with the oil and set it over medium-low heat. Press the potato into a thin, even round and cook for 12–15 minutes, pressing it down now and then, until the base is crisp and brown. Flip and cook the other side for 10–12 minutes.
 4. Meanwhile, in a second non-stick pan over medium-high heat, soften the red onion for 2–3 minutes. Add the asparagus and cook, stirring, for 3–5 minutes, then add the oregano and tomatoes and cook until the tomatoes start to split, 2–3 minutes. Season and take off the heat.
 5. Slide the hash brown onto a plate, spread the avocado over one half if using, and pile the vegetables on top. Add the arugula and a squeeze of lemon, fold the other half over and serve.

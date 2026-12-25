@@ -157,14 +157,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -183,7 +175,7 @@ nutrition:
     carbs_g: 90.5
     fiber_g: 14
     sugar_g: 17.3
-    sodium_mg: 1087
+    sodium_mg: 801
     availableCarb_g: 74.8
   glycemic:
     gi: 54
@@ -200,20 +192,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 6
     band: moderate
-    nrf: 43.2
+    nrf: 44.6
     nr: 54.3
-    lim: 11.1
+    lim: 9.7
     penalties:
       satFat: 5.7
       freeSugar: 0.1
-      sodium: 5.3
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -300,7 +292,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Par-boil the cauliflower and broccoli in salted broth for a few minutes, until crisp-tender.
+1. Par-boil the cauliflower and broccoli in broth for a few minutes, until crisp-tender.
 2. Sauté the finely chopped onion and crushed garlic in a little olive oil, then add the rinsed bulgur and toss it in the oil as well.
 3. Pour in 1 litre of broth first, check the seasoning, cover and simmer until tender.
 4. Top up with more broth during cooking if needed.

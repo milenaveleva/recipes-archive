@@ -159,16 +159,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 l water
     group: Pantry staples
     quantity: 1
@@ -190,7 +180,7 @@ nutrition:
     carbs_g: 28.6
     fiber_g: 5.8
     sugar_g: 9.2
-    sodium_mg: 787
+    sodium_mg: 215
     availableCarb_g: 22.7
   glycemic:
     gi: 36
@@ -202,25 +192,25 @@ nutrition:
     measuredGiPct: 56
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 56.4
-    nr: 74.7
-    lim: 18.3
+    nrf: 68.4
+    nr: 74.6
+    lim: 6.2
     penalties:
       satFat: 1.6
       freeSugar: 0.1
-      sodium: 16.6
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "brown lentils"

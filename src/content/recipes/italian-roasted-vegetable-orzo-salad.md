@@ -95,16 +95,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Spices and pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 74.3
     fiber_g: 10.8
     sugar_g: 8.7
-    sodium_mg: 477
+    sodium_mg: 439
     availableCarb_g: 63.1
   glycemic:
     gi: 44
@@ -168,13 +158,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
+    nrf: 42.7
     nr: 50.5
-    lim: 8
+    lim: 7.8
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 3.3
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -254,8 +244,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a large baking tray with baking paper.
-2. Wash the vegetables. Cut the courgette and red pepper into cubes of about 1.5–2 cm and the red onion into thin wedges. Leave the cherry tomatoes whole or halve them. Spread the vegetables on the tray, drizzle with 2 tablespoons of the olive oil, season with salt and freshly ground black pepper and toss. Roast at 200 °C for 20–25 minutes until the edges are golden and caramelised.
-3. While the vegetables roast, bring a large pot of lightly salted water to the boil. Cook the orzo al dente according to the packet (about 8–10 minutes). Drain, rinse with lukewarm water, drain well, then toss with a teaspoon of olive oil so the grains do not stick together.
+2. Wash the vegetables. Cut the courgette and red pepper into cubes of about 1.5–2 cm and the red onion into thin wedges. Leave the cherry tomatoes whole or halve them. Spread the vegetables on the tray, drizzle with 2 tablespoons of the olive oil, season with freshly ground black pepper and toss. Roast at 200 °C for 20–25 minutes until the edges are golden and caramelised.
+3. While the vegetables roast, bring a large pot of water to the boil. Cook the orzo al dente according to the packet (about 8–10 minutes). Drain, rinse with lukewarm water, drain well, then toss with a teaspoon of olive oil so the grains do not stick together.
 4. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes, shaking constantly, until golden, then tip onto a plate to cool.
 5. In a large mixing bowl, mix the cooked orzo with the basil pesto and the remaining olive oil. Fold in the roasted vegetables and the olives.
 6. Divide the salad between deep plates or a large platter. Spoon the fresh, silky ricotta on top, sprinkle with the toasted pine nuts and garnish with fresh basil leaves. Delicious warm or cold.

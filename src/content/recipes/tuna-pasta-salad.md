@@ -194,4 +194,4 @@ createdAt: "2026-12-22"
 
 1. Cook the pasta according to the packet instructions. Drain it, but do not rinse it with cold water. While the pasta cooks, cut the vegetables into bite-sized pieces.
 2. For the dressing, use the oil drained from the tuna. Warm it in a frying pan over low heat and add the sliced garlic until it smells fragrant.
-3. In a large bowl, mix the warm pasta, the warm dressing, the chopped vegetables and the flaked tuna. Add salt if needed. Add the olives and the fresh herbs. Only move it to a serving dish once everything is mixed.
+3. In a large bowl, mix the warm pasta, the warm dressing, the chopped vegetables and the flaked tuna. Add the olives and the fresh herbs. Only move it to a serving dish once everything is mixed.

@@ -60,15 +60,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: ⅛ tsp salt
-    quantity: 0.125
-    unit: tsp
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 193
@@ -79,7 +70,7 @@ nutrition:
     carbs_g: 17.8
     fiber_g: 1.9
     sugar_g: 15.5
-    sodium_mg: 54
+    sodium_mg: 3
     availableCarb_g: 15.9
   glycemic:
     gi: 52
@@ -102,13 +93,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.7
-    nr: 33.8
-    lim: 44.5
+    nrf: -9.6
+    nr: 33.7
+    lim: 43.3
     penalties:
       satFat: 31.9
       freeSugar: 11.4
-      sodium: 1.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "coconut cream"
@@ -165,6 +156,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. The night before, spread the halved strawberries on a lined tray and freeze them, and stir the coconut cream well before pouring it into an ice-cube tray to freeze.
-2. Put the frozen strawberries and coconut cubes in a food processor with the honey, lemon juice, vanilla and salt.
+2. Put the frozen strawberries and coconut cubes in a food processor with the honey, lemon juice and vanilla.
 3. Process for about 5 minutes, stopping often to scrape down the bowl, until it suddenly turns into a thick, smooth sorbet.
 4. Serve straight away as soft-serve, or spread it in a lined loaf tin and freeze for 30 minutes to 3 hours for a firmer scoop. Frozen longer, it sets hard and needs 10–20 minutes at room temperature before scooping.

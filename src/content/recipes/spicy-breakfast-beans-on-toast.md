@@ -98,15 +98,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -133,7 +124,7 @@ nutrition:
     carbs_g: 53
     fiber_g: 10.9
     sugar_g: 9.7
-    sodium_mg: 911
+    sodium_mg: 873
     availableCarb_g: 42.1
   glycemic:
     gi: 44
@@ -157,13 +148,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.8
+    nrf: 42.2
     nr: 59.4
-    lim: 17.7
+    lim: 17.2
     penalties:
       satFat: 6.2
       freeSugar: 1.1
-      sodium: 10.4
+      sodium: 10
     coverage: 1
     energySources:
       - name: "white beans"
@@ -253,7 +244,7 @@ createdAt: "2026-12-22"
 2. Heat the olive oil in a frying pan. Peel and finely chop the shallots and cook them until golden.
 3. Add the peeled, finely chopped garlic and the chopped chilli. Fry for a few more seconds, stirring constantly; don't let the garlic burn or it will turn bitter.
 4. Cut the peeled tomatoes into smaller pieces and add them to the pan. Simmer for 2–3 minutes, stirring now and then.
-5. Add the drained beans, the passata and the tomato paste. Season with salt and pepper to taste. Stir, bring to the boil and cook for 1–2 minutes, until the sauce thickens and the flavours come together.
+5. Add the drained beans, the passata and the tomato paste. Season with pepper to taste. Stir, bring to the boil and cook for 1–2 minutes, until the sauce thickens and the flavours come together.
 6. Toast the bread until crisp and spoon the beans on top. Crumble the feta over and sprinkle with freshly chopped chives.
 7. For an even bolder flavour, add smoked paprika or a pinch of ground cumin.
 8. Instead of feta you can use goat's cheese or grated cheddar; cool cottage cheese also balances the heat nicely.

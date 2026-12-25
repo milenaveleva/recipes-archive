@@ -90,16 +90,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 250
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 46.2
     fiber_g: 7.1
     sugar_g: 6.7
-    sodium_mg: 689
+    sodium_mg: 117
     availableCarb_g: 37.3
   glycemic:
     gi: 64
@@ -121,26 +111,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 65.4
+    nrf: 75.3
     nr: 79.1
-    lim: 13.7
+    lim: 3.7
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 12
+      sodium: 2
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -216,8 +206,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel and clean the vegetables and potatoes, then cut them into roughly hazelnut-sized cubes.
-2. Heat the olive oil in a medium pot and sweat the chopped root vegetables (carrot, parsley root, celeriac) for about three minutes, stirring now and then. Add the onion, season with salt and keep cooking, stirring, until the vegetables start to brown lightly. Pour in 1.25 litres of hot water, cover and cook for 5 minutes.
+2. Heat the olive oil in a medium pot and sweat the chopped root vegetables (carrot, parsley root, celeriac) for about three minutes, stirring now and then. Add the onion and keep cooking, stirring, until the vegetables start to brown lightly. Pour in 1.25 litres of hot water, cover and cook for 5 minutes.
 3. Add the potatoes to the soup, put the lid back on and cook for another 10 minutes. It does not matter if some of the vegetables break down; it only thickens the soup.
 4. Take two ladlefuls of vegetables and potato out of the soup (with as little liquid as possible) and set them aside. Blend what is left in the pot with a stick blender or food processor until completely smooth.
-5. Return the reserved vegetable pieces to the soup. Taste and add more salt if needed. Serve sprinkled generously with fresh chopped parsley.
+5. Return the reserved vegetable pieces to the soup. Serve sprinkled generously with fresh chopped parsley.
 6. For a richer flavour, add a little crushed garlic or a teaspoon of crumbled marjoram at the end of cooking.

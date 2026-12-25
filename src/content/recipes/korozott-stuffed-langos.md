@@ -53,16 +53,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: fried
-  - raw: 2 tsp salt
-    group: Dough
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 125 ml lukewarm water
     group: Dough
     quantity: 125
@@ -184,7 +174,7 @@ nutrition:
     carbs_g: 101.6
     fiber_g: 15
     sugar_g: 6.7
-    sodium_mg: 2405
+    sodium_mg: 1261
     availableCarb_g: 86.6
   glycemic:
     gi: 68
@@ -196,25 +186,25 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 14
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 2
     band: poor
-    nrf: 13.7
+    nrf: 18.3
     nr: 33.9
-    lim: 20.2
+    lim: 15.5
     penalties:
       satFat: 10
       freeSugar: 0.3
-      sodium: 9.9
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -226,7 +216,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 204
+    manganese: 203
     selenium: 79
     copper: 74
     zinc: 71
@@ -300,7 +290,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the oat milk, add the honey and crumble in the fresh yeast, then leave it to activate for 5–10 minutes.
-2. Weigh the flour and salt into a large bowl. Pour in the yeasted milk and, as needed, about 100–150 ml lukewarm water, and knead into a soft, elastic, bubbly lángos dough.
+2. Weigh the flour into a large bowl. Pour in the yeasted milk and, as needed, about 100–150 ml lukewarm water, and knead into a soft, elastic, bubbly lángos dough.
 3. Brush the top of the dough thinly with a little oil, cover with a clean tea towel and leave in a warm place for about 45–50 minutes until doubled in size.
 4. In a mixing bowl, mash the sheep's curd cheese and the quark with a fork together with the olive oil and the sour cream until creamy and smooth.
 5. Stir in the paprika, the ground caraway, the very finely chopped red onion and the grated Trappista cheese. Mix well, then chill until filling so the flavours come together.

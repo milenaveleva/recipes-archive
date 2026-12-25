@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tbsp water
     quantity: 1
     unit: tbsp
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 12.7
     fiber_g: 2.8
     sugar_g: 6.9
-    sodium_mg: 571
+    sodium_mg: 419
     availableCarb_g: 9.4
   glycemic:
     gi: 10
@@ -148,20 +138,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
+    nrf: 44.1
     nr: 59.3
-    lim: 16.4
+    lim: 15.2
     penalties:
       satFat: 11.9
       freeSugar: 0
-      sodium: 4.6
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "eggs"
@@ -247,9 +237,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Prepare the fillings first. Finely chop the cheese.
-2. Remove the mushroom stalks and thinly slice the caps. Heat 1 tsp olive oil in a frying pan over medium heat and fry the mushrooms for 1 minute, stirring constantly. Season with salt and pepper.
+2. Remove the mushroom stalks and thinly slice the caps. Heat 1 tsp olive oil in a frying pan over medium heat and fry the mushrooms for 1 minute, stirring constantly. Season with pepper.
 3. Core and finely chop the pepper. Remove the hard centre and seeds of the tomato and cut the flesh into small cubes.
-4. Crack the eggs into a bowl, season with salt and pepper, add 1 tbsp water and beat with a fork.
+4. Crack the eggs into a bowl, season with pepper, add 1 tbsp water and beat with a fork.
 5. Heat 1 tbsp olive oil in a frying pan over low heat. When it is warm, pour in the egg mixture.
 6. Using a flat wooden spatula, draw the mixture from the edge of the pan towards the centre. When it no longer runs but the surface is still soft, spread the prepared fillings evenly over it.
 7. Fold the omelette in half with the spatula, pressing the fold lightly against the pan and its edge, then cook for another 10–15 seconds. Slide the omelette onto a plate, sprinkle with chopped chives and serve immediately.

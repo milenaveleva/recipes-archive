@@ -65,16 +65,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: raw
-  - raw: 1¼ tsp salt
-    group: Pantry staples
-    quantity: 1.25
-    unit: tsp
-    item: salt
-    grams: 7.5
-    milliliters: 6.161149999999999
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 307
@@ -85,7 +75,7 @@ nutrition:
     carbs_g: 6.1
     fiber_g: 1
     sugar_g: 4.1
-    sodium_mg: 741
+    sodium_mg: 25
     availableCarb_g: 4.7
   glycemic:
     gi: 12
@@ -96,26 +86,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 3
-    band: low
-    nrf: 22
-    nr: 44.2
-    lim: 22.2
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 44.1
+    lim: 12.1
     penalties:
       satFat: 11.7
       freeSugar: 0
-      sodium: 10.5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -171,5 +161,5 @@ createdAt: "2026-12-22"
 
 1. Finely chop the onion. Seed the kápia pepper, cut it into thirds or quarters, then dice it as finely as possible.
 2. Stir the sweet paprika into 1 tbsp olive oil.
-3. Put the quark, the salt and the remaining olive oil in a food processor and blend on medium speed until smooth and creamy. Turn the machine to its lowest setting and add the paprika oil, then fold in the chopped vegetables. Scrape the sides of the bowl with a spatula and give a final short mix until the colour is even.
+3. Put the quark and the remaining olive oil in a food processor and blend on medium speed until smooth and creamy. Turn the machine to its lowest setting and add the paprika oil, then fold in the chopped vegetables. Scrape the sides of the bowl with a spatula and give a final short mix until the colour is even.
 4. The spread is also excellent without the paprika and pepper, made just with spring onion or chives.

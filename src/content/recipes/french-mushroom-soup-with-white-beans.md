@@ -112,16 +112,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1½ tsp ground black pepper
     group: Pantry
     quantity: 1.5
@@ -161,7 +151,7 @@ nutrition:
     carbs_g: 52.8
     fiber_g: 7.8
     sugar_g: 7.2
-    sodium_mg: 1431
+    sodium_mg: 858
     availableCarb_g: 45
   glycemic:
     gi: 53
@@ -172,8 +162,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 70
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -183,15 +173,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.46
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.7
-    nr: 43.6
-    lim: 20.8
+    nrf: 30
+    nr: 43.5
+    lim: 13.5
     penalties:
       satFat: 2.1
       freeSugar: 0.4
-      sodium: 18.4
+      sodium: 11
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -277,7 +267,7 @@ createdAt: "2026-12-22"
 3. Heat the 20 ml olive oil and half of the remaining olive oil in a heavy-based saucepan. Add the mushrooms and brown them over high heat for 6–8 minutes, not stirring for the first few minutes, until a deep golden crust forms.
 4. Add the rest of the olive oil, the chopped shallots and garlic and cook over medium heat for 2–3 minutes until fragrant and the shallots are translucent.
 5. Pour in the 150 ml vegetable broth and the lemon juice and scrape up the browned bits from the bottom of the pan with a wooden spoon. Let it bubble for 2 minutes until reduced by half.
-6. Pour in the hot vegetable broth, add the rinsed white beans and the fresh thyme sprigs, and season with salt and freshly ground black pepper. Bring to the boil, then cover and simmer gently over low heat for 15 minutes, so the flavours come together and the beans thicken the soup.
+6. Pour in the hot vegetable broth, add the rinsed white beans and the fresh thyme sprigs, and season with freshly ground black pepper. Bring to the boil, then cover and simmer gently over low heat for 15 minutes, so the flavours come together and the beans thicken the soup.
 7. Remove the thyme sprigs, taste and adjust the seasoning. Meanwhile slice the baguette and toast it golden in a frying pan or the oven.
 8. Ladle the steaming soup into deep plates, sprinkle with freshly chopped parsley and serve with the crisp toasted baguette slices.
 9. Do not move the mushrooms too much in the first few minutes: that is how they get the caramelised crust behind the soup's deep umami flavour.

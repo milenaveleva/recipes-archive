@@ -104,16 +104,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: 1¾ tsp salt
-    group: Pantry
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10.5
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 857
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 101
     fiber_g: 16.1
     sugar_g: 3
-    sodium_mg: 1527
+    sodium_mg: 526
     availableCarb_g: 84.9
   glycemic:
     gi: 67
@@ -135,26 +125,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 9
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31
+    score: 5
+    band: moderate
+    nrf: 36.1
     nr: 44.6
-    lim: 13.6
+    lim: 8.5
     penalties:
       satFat: 5.8
       freeSugar: 0
-      sodium: 7.7
-    coverage: 0.87
+      sodium: 2.7
+    coverage: 0.86
     energySources:
       - name: "whole-wheat bread flour"
         pct: 54
@@ -212,7 +202,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -228,7 +217,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the squash into small cubes, toss with 1 tablespoon of olive oil and roast in an oven preheated to 200 °C for about 20 minutes, until tender and lightly caramelised.
-2. In a large bowl, mix the flour, the instant yeast and the salt. Add the lukewarm water and 2 tablespoons of olive oil and knead into a soft, elastic dough.
+2. In a large bowl, mix the flour and the instant yeast. Add the lukewarm water and 2 tablespoons of olive oil and knead into a soft, elastic dough.
 3. Shape the dough into a ball, cover with a tea towel and leave to rise in a warm place for 1–1½ hours, until doubled in size.
 4. Grease a round baking tin, frying pan or tray generously with olive oil. Put the risen dough in and gently press it out to the shape of the tin with your fingertips, making the characteristic little dimples.
 5. Press the roasted squash cubes and the sage leaves evenly into the dimples, then cover and leave the dough to rise in the tin for another 30 minutes.

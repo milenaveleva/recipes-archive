@@ -57,16 +57,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 500 ml water
     quantity: 500
     unit: ml
@@ -87,7 +77,7 @@ nutrition:
     carbs_g: 117.4
     fiber_g: 16.7
     sugar_g: 11
-    sodium_mg: 593
+    sodium_mg: 20
     availableCarb_g: 100.7
   glycemic:
     gi: 72
@@ -99,24 +89,24 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34
+    nrf: 37.6
     nr: 41.8
-    lim: 7.8
+    lim: 4.2
     penalties:
       satFat: 1.7
       freeSugar: 2.4
-      sodium: 3.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -175,7 +165,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -189,7 +178,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel and wash the potatoes, cut them into smaller pieces and put them in a pot. Cover with 500 ml cold water, add salt and bring to the boil. Cook, covered, over medium heat until soft.
+1. Peel and wash the potatoes, cut them into smaller pieces and put them in a pot. Cover with 500 ml cold water and bring to the boil. Cook, covered, over medium heat until soft.
 2. When the potatoes are almost soft, pour off about half of the water, leaving the rest in the pot with the potatoes. Quickly mash the hot potatoes with a potato masher.
 3. With the handle of a wooden spoon, poke holes in the potato mash all the way to the bottom of the pot. Sprinkle the flour over the top and cover. The flour steams better through the holes. Leave it in a warm place for at least 10–12 minutes. Then mash the steamed flour and potatoes together thoroughly once more and stir until smooth with a wooden spoon.
 4. With a spoon dipped in hot olive oil, scoop dumplings (škubánky) from the dough. On the plate, sprinkle them with the ground poppy seeds, drizzle with the honey and finally with the warm olive oil.

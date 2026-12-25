@@ -128,16 +128,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and roasting
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Spices and roasting
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 64.4
     fiber_g: 15.7
     sugar_g: 13.4
-    sodium_mg: 594
+    sodium_mg: 21
     availableCarb_g: 48.5
   glycemic:
     gi: 35
@@ -170,25 +160,25 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 31.6
+    score: 5
+    band: moderate
+    nrf: 35.8
     nr: 39.2
-    lim: 7.7
+    lim: 3.4
     penalties:
       satFat: 3.1
       freeSugar: 0.1
-      sodium: 4.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -270,11 +260,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Wash the eggplants, pat them dry and cut them into 2 cm cubes. Spread them on a lined baking tray and toss with 2 tablespoons of the olive oil, half of the ground cumin, half a teaspoon of salt and freshly ground black pepper. Roast for 20–25 minutes until golden and soft, turning once halfway.
-2. Rinse the lentils well in cold water, then put them in a saucepan with twice their volume of lightly salted water and the rest of the cumin. Bring to the boil, then simmer gently for 18–20 minutes until tender but still pleasantly firm (al dente). Drain and leave to cool to room temperature.
+1. Preheat the oven to 200 °C. Wash the eggplants, pat them dry and cut them into 2 cm cubes. Spread them on a lined baking tray and toss with 2 tablespoons of the olive oil, half of the ground cumin and freshly ground black pepper. Roast for 20–25 minutes until golden and soft, turning once halfway.
+2. Rinse the lentils well in cold water, then put them in a saucepan with twice their volume of water and the rest of the cumin. Bring to the boil, then simmer gently for 18–20 minutes until tender but still pleasantly firm (al dente). Drain and leave to cool to room temperature.
 3. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly. Halve the pomegranate and take out the seeds. Slice the red onion into fine, thin half-moons and finely chop the fresh parsley and mint.
-4. For the dressing, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, the remaining 2 tablespoons of olive oil and a pinch of salt in a small bowl. Gradually add 2–3 tablespoons of cold water until you have a pale, creamy, silky emulsion.
+4. For the dressing, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic and the remaining 2 tablespoons of olive oil in a small bowl. Gradually add 2–3 tablespoons of cold water until you have a pale, creamy, silky emulsion.
 5. In a large bowl, gently toss the warm lentils, the spiced roasted eggplant, the thinly sliced red onion and most of the parsley and mint. Stir in 2–3 tablespoons of the tahini dressing so the warm lentils absorb the flavours.
 6. Spoon the salad into deep plates or onto a platter, drizzle with the rest of the silky tahini dressing and scatter generously with the crunchy toasted walnuts, the juicy pomegranate seeds and the remaining fresh herbs. Serve straight away, warm or at room temperature.
 7. Watch the lentils as they cook: do not let them fall apart, so the grains stay whole and firm and the salad has a perfect texture.
-8. There is no need to salt and drain the cubed eggplant: roasting at a high temperature gives it a silky inside and a caramelised surface.
+8. Roasting at a high temperature gives the cubed eggplant a silky inside and a caramelised surface.

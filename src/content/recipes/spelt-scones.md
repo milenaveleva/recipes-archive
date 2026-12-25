@@ -75,15 +75,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 150 g plant-based sour cream
     group: To serve
     quantity: 150
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 32.6
     fiber_g: 2.8
     sugar_g: 10.2
-    sodium_mg: 157
+    sodium_mg: 132
     availableCarb_g: 29.8
   glycemic:
     gi: 60
@@ -125,7 +116,7 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +127,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.7
+    nrf: 42.2
     nr: 56.6
-    lim: 14.9
+    lim: 14.4
     penalties:
       satFat: 2.8
       freeSugar: 8.9
-      sodium: 3.2
+      sodium: 2.7
     coverage: 0.83
     energySources:
       - name: "whole-grain spelt flour"
@@ -203,7 +194,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the flour, the baking powder and a pinch of salt. Add the olive oil and the honey and rub them into the flour until the mixture is crumbly.
+1. In a bowl, mix the flour and the baking powder. Add the olive oil and the honey and rub them into the flour until the mixture is crumbly.
 2. In another bowl beat the oat milk with the egg, then pour it into the dry ingredients. Knead into a compact dough, then knead briefly on a floured board. Roll the dough out about 1.5 cm thick and cut out 5 cm rounds with a glass.
 3. Place the rounds on a baking tray lined with baking paper, brush the tops with beaten egg and bake at 200 °C for about 10 minutes, until golden brown.
 4. Serve with the fruit spread and the plant-based sour cream.

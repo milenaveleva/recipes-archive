@@ -139,15 +139,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -177,7 +168,7 @@ nutrition:
     carbs_g: 30.5
     fiber_g: 3.6
     sugar_g: 24.7
-    sodium_mg: 1072
+    sodium_mg: 1034
     availableCarb_g: 26.9
   glycemic:
     gi: 41
@@ -201,13 +192,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.9
+    nrf: 46.5
     nr: 74.6
-    lim: 28.7
+    lim: 28.1
     penalties:
       satFat: 3.3
       freeSugar: 8.4
-      sodium: 17
+      sodium: 16.4
     coverage: 1
     energySources:
       - name: "unsalted peanuts"
@@ -286,7 +277,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the mango, carrot and cucumber into thin matchsticks (julienne). Put them in a bowl with the bean sprouts and the chopped perilla, mint and coriander.
-2. Fry the prawns for 2–3 minutes, until pink and cooked through, with a little of the garlic and the ginger, then season with a little fish sauce (about ½ tbsp), salt and pepper.
+2. Fry the prawns for 2–3 minutes, until pink and cooked through, with a little of the garlic and the ginger, then season with a little fish sauce (about ½ tbsp) and pepper.
 3. Make the dressing: mix the remaining 2 tbsp fish sauce, the lime juice, honey, half the chopped chilli and the rest of the garlic, crushed, with 2 tbsp water.
-4. Toss the salad thoroughly with the dressing. Season with salt and pepper to taste. Serve the prawns on top of the salad.
+4. Toss the salad thoroughly with the dressing. Season with pepper to taste. Serve the prawns on top of the salad.
 5. Toast the peanuts, leave them to cool, then crush them coarsely. Sprinkle over the salad before serving.

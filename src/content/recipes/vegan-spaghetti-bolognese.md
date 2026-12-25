@@ -114,15 +114,6 @@ ingredients:
     fdcId: 82011009
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1¼ tsp black pepper
     quantity: 1.25
     unit: tsp
@@ -142,7 +133,7 @@ nutrition:
     carbs_g: 110.7
     fiber_g: 20.7
     sugar_g: 19.7
-    sodium_mg: 662
+    sodium_mg: 90
     availableCarb_g: 89.9
   glycemic:
     gi: 45
@@ -154,25 +145,25 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 53.8
+    nrf: 57.5
     nr: 60.6
-    lim: 6.8
+    lim: 3.1
     penalties:
       satFat: 2
       freeSugar: 0.6
-      sodium: 4.3
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -256,6 +247,6 @@ createdAt: "2026-11-22"
 2. Add the finely chopped carrot, zucchini and red pepper; fry briefly until they start to soften. Then add the finely chopped garlic and cook for another minute.
 3. Add the chopped fresh tomatoes, the rinsed lentils and the tomato paste. If needed, add a little water too.
 4. Cook covered over low heat for about an hour (or until the lentils and vegetables are soft). Stir occasionally and add water if the mixture becomes too thick.
-5. Meanwhile, cook the spaghetti in salted water according to the packet instructions.
+5. Meanwhile, cook the spaghetti in water according to the packet instructions.
 6. Mix the cooked pasta with the sauce. (If you are making portions ahead, it is best to combine the pasta and sauce fresh, just before serving.)
-7. Season with salt and pepper and garnish with chopped basil. If you like, sprinkle with vegan cheese or nutritional yeast flakes.
+7. Season with pepper and garnish with chopped basil. If you like, sprinkle with vegan cheese or nutritional yeast flakes.

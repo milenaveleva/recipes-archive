@@ -51,16 +51,6 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 100 g almond flour
     group: Filling and fruit
     quantity: 100
@@ -109,7 +99,7 @@ nutrition:
     carbs_g: 38.9
     fiber_g: 5
     sugar_g: 13.7
-    sodium_mg: 26
+    sodium_mg: 7
     availableCarb_g: 33.9
   glycemic:
     gi: 63
@@ -132,13 +122,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.1
+    nrf: 25.4
     nr: 31.8
-    lim: 6.6
+    lim: 6.4
     penalties:
       satFat: 3.6
       freeSugar: 2.8
-      sodium: 0.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -190,7 +180,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
@@ -206,7 +195,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rub the olive oil quickly into the whole-wheat flour with the honey and a pinch of salt until crumbly.
+1. Rub the olive oil quickly into the whole-wheat flour with the honey until crumbly.
 2. Add the egg yolk and knead into a smooth, supple ball of dough. Wrap it in film and chill it in the fridge for 30 minutes.
 3. Stir the almond flour with the plant-based cream and the vanilla extract into a smooth, spreadable cream.
 4. Roll out the chilled dough on a floured surface to about 3–4 mm thick and press it into a tart tin, bringing it up the sides. Prick the base with a fork.

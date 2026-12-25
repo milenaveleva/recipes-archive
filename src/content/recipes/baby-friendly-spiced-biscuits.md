@@ -104,15 +104,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: 1 small pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: small
-    item: pinch salt
-    grams: 0.3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 331
@@ -123,7 +114,7 @@ nutrition:
     carbs_g: 42.5
     fiber_g: 5
     sugar_g: 9.4
-    sodium_mg: 64
+    sodium_mg: 36
     availableCarb_g: 37.5
   glycemic:
     gi: 68
@@ -146,13 +137,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
+    nrf: 16.1
     nr: 25.2
-    lim: 9.4
+    lim: 9.1
     penalties:
       satFat: 3.3
       freeSugar: 5.3
-      sodium: 0.8
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"

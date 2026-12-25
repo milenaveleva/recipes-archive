@@ -99,16 +99,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: water, a few tablespoons for deglazing
     item: water
     note: a few tablespoons for deglazing
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 36.1
     fiber_g: 4
     sugar_g: 11
-    sodium_mg: 1591
+    sodium_mg: 1019
     availableCarb_g: 32.1
   glycemic:
     gi: 44
@@ -137,8 +127,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -148,15 +138,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.9
+    nrf: 14.3
     nr: 37.7
-    lim: 31.8
+    lim: 23.4
     penalties:
       satFat: 5.9
       freeSugar: 2.5
-      sodium: 23.4
+      sodium: 15
     coverage: 1
     energySources:
       - name: "slices whole-wheat baguette"
@@ -171,7 +161,7 @@ nutrition:
     thiamin: 24
     vitE: 22
     selenium: 19
-    copper: 18
+    copper: 17
     vitB6: 15
     folate: 15
     calcium: 15
@@ -226,6 +216,6 @@ createdAt: "2026-12-22"
 2. Heat the olive oil and sunflower oil in a large pan and add half the onions. Fry them quickly over high heat, stirring constantly, until golden brown in places; the colour is what matters. If they start to catch, add a few tablespoons of water to lift the browned bits, and repeat this 2–3 times until the onions are evenly golden brown.
 3. When the first batch is browned, add the rest of the onions and let them soften, stirring all the time; this second batch does not need to brown, which gives the soup a more interesting texture. Finally add the honey and stir for another minute until it melts in.
 4. Sprinkle the flour over the onions and fry briefly so it blends into the fat. Pour in a third of the stock and stir well so no lumps remain.
-5. Add the rest of the stock and the lemon juice. Season with salt, bring to the boil, then cover and simmer gently for 20 minutes, stirring now and then.
+5. Add the rest of the stock and the lemon juice. Bring to the boil, then cover and simmer gently for 20 minutes, stirring now and then.
 6. Meanwhile heat the oven to 200 °C (or use the grill). Put the baguette slices on a baking tray, sprinkle with the grated cheese and bake for about 5 minutes, until the cheese melts and the edges of the bread are golden.
-7. Taste the soup and add salt or pepper if needed. Ladle into bowls and top with the hot cheese toasts.
+7. Taste the soup and add pepper if needed. Ladle into bowls and top with the hot cheese toasts.

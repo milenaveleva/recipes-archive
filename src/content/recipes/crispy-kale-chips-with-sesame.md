@@ -47,16 +47,6 @@ ingredients:
     fdcId: 169412
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 183
@@ -67,7 +57,7 @@ nutrition:
     carbs_g: 6.2
     fiber_g: 5.2
     sugar_g: 1.2
-    sodium_mg: 120
+    sodium_mg: 44
     availableCarb_g: 1.1
   glycemic:
     gi: 10
@@ -79,25 +69,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 82.6
+    nrf: 84.4
     nr: 92.1
-    lim: 9.5
+    lim: 7.7
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 2.8
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -169,7 +159,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the kale leaves well and remove the tough stems. Tear the leaves into bite-sized pieces. Make sure the leaves are completely dry before baking so they turn as crisp as possible.
-2. In a bowl, mix the olive oil with the salt and freshly ground black pepper.
+2. In a bowl, mix the olive oil with the freshly ground black pepper.
 3. Toss the dry kale in the seasoned oil until every piece is coated, then spread it on a baking tray lined with baking paper so the leaves do not overlap. Sprinkle the sesame seeds over the top.
 4. Bake in an oven preheated to 180 °C for about 7–10 minutes. Watch that they do not burn: they are ready when crisp but still a bright green.
 5. For an even more special flavour, add a little garlic powder or smoked paprika to the oil mixture.

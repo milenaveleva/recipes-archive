@@ -1,6 +1,6 @@
 ---
 title: Tahini Chocolate Chip Cookies
-description: Soft tahini cookies sweetened with honey and studded with dark chocolate, made with just a little flour and finished with flaky salt.
+description: Soft tahini cookies sweetened with honey and studded with dark chocolate, made with just a little flour.
 imageUrl: https://desireerd.com/wp-content/uploads/2024/08/Tahini-Choco-Chip-Cookies-2880.jpg
 imageAlt: Tahini Chocolate Chip Cookies
 source:
@@ -40,15 +40,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 80 g brown rice flour
     quantity: 80
     unit: g
@@ -66,15 +57,6 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch flaky sea salt
-    quantity: 1
-    unit: pinch
-    item: flaky sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 144
@@ -85,7 +67,7 @@ nutrition:
     carbs_g: 14.4
     fiber_g: 2
     sugar_g: 6.2
-    sodium_mg: 83
+    sodium_mg: 11
     availableCarb_g: 12.4
   glycemic:
     gi: 53
@@ -97,7 +79,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: D
-    points: 18
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -108,13 +90,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.2
+    nrf: 7.4
     nr: 24.2
-    lim: 18.9
+    lim: 16.8
     penalties:
       satFat: 7.9
       freeSugar: 8.5
-      sodium: 2.5
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "tahini"
@@ -157,7 +139,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -172,9 +153,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and line a baking tray with baking paper.
-2. Whisk the tahini, honey, vanilla and salt together in a bowl until smooth.
+2. Whisk the tahini, honey and vanilla together in a bowl until smooth.
 3. Stir in the flour just until no dry patches remain, then fold through the chocolate.
-4. Drop level tablespoons of dough onto the tray, press each one down to about 1 cm thick and sprinkle a few flakes of salt over the tops.
+4. Drop level tablespoons of dough onto the tray, press each one down to about 1 cm thick.
 5. Bake for 9–12 minutes, taking them out while the tops are only just dry and the edges are starting to colour; they firm up as they cool.
 6. Move the tray to a wire rack and leave the cookies for at least 5 minutes before eating.
 7. Once completely cool, keep them in an airtight tin for 3–4 days; left uncovered they dry out quickly.

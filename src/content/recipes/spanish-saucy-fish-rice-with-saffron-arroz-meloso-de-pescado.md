@@ -132,15 +132,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -160,7 +151,7 @@ nutrition:
     carbs_g: 75.4
     fiber_g: 5.6
     sugar_g: 7.8
-    sodium_mg: 1438
+    sodium_mg: 866
     availableCarb_g: 69.5
   glycemic:
     gi: 61
@@ -171,8 +162,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -182,15 +173,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.1
-    nr: 53
-    lim: 13.9
+    nrf: 43.7
+    nr: 52.9
+    lim: 9.2
     penalties:
       satFat: 2
       freeSugar: 0.3
-      sodium: 11.6
+      sodium: 7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -270,7 +261,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the cod dry with kitchen paper and cut it into bite-sized pieces of about 3–4 cm. Season lightly with salt and pepper and set aside. Finely dice the onion and the deseeded kapia pepper, crush the garlic and finely chop the parsley.
+1. Pat the cod dry with kitchen paper and cut it into bite-sized pieces of about 3–4 cm. Season lightly with pepper and set aside. Finely dice the onion and the deseeded kapia pepper, crush the garlic and finely chop the parsley.
 2. Bring the 900 ml vegetable broth to the boil in a small pan, crumble in the saffron and keep it warm over low heat so the saffron releases all its golden colour and aroma.
 3. Heat the olive oil in a deep, heavy-based frying pan or casserole over medium heat. Add the fish pieces and sear for 1 minute on each side, just until they turn white, then lift them onto a plate and set aside (this keeps them juicy and tender).
 4. In the same pan, add the onion and kapia pepper and cook over medium heat for 4–5 minutes until soft. Add the garlic, smoked paprika and chopped tomatoes and cook for another 2 minutes until you have a thick, fragrant sofrito.

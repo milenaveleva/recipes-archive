@@ -108,15 +108,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -136,7 +127,7 @@ nutrition:
     carbs_g: 58.1
     fiber_g: 8.6
     sugar_g: 4.6
-    sodium_mg: 435
+    sodium_mg: 53
     availableCarb_g: 49.5
   glycemic:
     gi: 66
@@ -147,26 +138,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 4
     band: low
-    nrf: 27.2
+    nrf: 31
     nr: 37
-    lim: 9.8
+    lim: 6
     penalties:
       satFat: 5.2
       freeSugar: 0.2
-      sodium: 4.4
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -245,11 +236,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins in lightly salted water until tender, then peel them while still warm and mash them completely smooth with a potato masher. Let cool until lukewarm.
+1. Boil the potatoes in their skins in water until tender, then peel them while still warm and mash them completely smooth with a potato masher. Let cool until lukewarm.
 2. Stir the honey into the lukewarm milk, crumble in the fresh yeast and leave to activate for 10 minutes.
-3. Sift the flour into a large bowl and add the mashed potato, most of the olive oil (keep a little back for the onions), 1 whole egg, the activated yeast and 1 teaspoon of salt. Knead into an elastic dough with a glossy surface. Cover and leave in a warm place to double in size, about 50 minutes.
+3. Sift the flour into a large bowl and add the mashed potato, most of the olive oil (keep a little back for the onions), 1 whole egg and the activated yeast. Knead into an elastic dough with a glossy surface. Cover and leave in a warm place to double in size, about 50 minutes.
 4. Finely chop the red onions and cook them in the reserved olive oil in a frying pan until translucent and soft, then let them cool.
-5. Mash the quark with a fork in a bowl, add the softened red onion, the sweet paprika, the ground caraway, a pinch of salt and freshly ground black pepper, and mix well.
+5. Mash the quark with a fork in a bowl, add the softened red onion, the sweet paprika, the ground caraway and a pinch of freshly ground black pepper, and mix well.
 6. Roll out the risen dough on a lightly floured surface into a rectangle of about 30 × 40 cm. Spread the spiced quark filling evenly over it, then roll it up tightly from the long side.
 7. Cut the roll in half lengthways with a sharp knife so the cut faces point up, then braid the two strands tightly over each other. Press the ends together gently and tuck them underneath.
 8. Put the braided babka in a tray or loaf tin lined with baking paper. Cover and leave to rise for another 20 minutes.

@@ -99,16 +99,6 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 463
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 58.9
     fiber_g: 10.7
     sugar_g: 10.5
-    sodium_mg: 1137
+    sodium_mg: 564
     availableCarb_g: 48.1
   glycemic:
     gi: 38
@@ -131,7 +121,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +133,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71
+    nrf: 76.4
     nr: 88
-    lim: 17
+    lim: 11.6
     penalties:
       satFat: 6.1
       freeSugar: 0.2
-      sodium: 10.7
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "green lentils"
@@ -232,8 +222,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Pick over and rinse the lentils, then put them in a saucepan. Cover generously with water and bring to the boil. If you have time, drain, cover with fresh cold water and bring to the boil again. Add the thyme and simmer for about 25 minutes, until tender but still holding their shape.
-2. Peel the squash, halve it and scoop out the seeds with a spoon. Cut it into 4–5 cm wedges. Toss with two tablespoons of olive oil and a big pinch of salt. Spread on a tray lined with baking paper and roast in an oven preheated to 200–220 °C until soft and golden.
-3. Meanwhile peel and finely chop the red onion and garlic. Heat the remaining olive oil in a frying pan and soften the onion and garlic with a pinch of salt. Add the passata and two tablespoons of water, and let it simmer gently until the lentils are ready.
-4. Drain the cooked lentils and stir them into the tomato sauce. Salt to taste and leave to rest for 5 minutes. Meanwhile cut the tomatoes into small pieces, slice the spring onions and crumble the feta.
+2. Peel the squash, halve it and scoop out the seeds with a spoon. Cut it into 4–5 cm wedges. Toss with two tablespoons of olive oil. Spread on a tray lined with baking paper and roast in an oven preheated to 200–220 °C until soft and golden.
+3. Meanwhile peel and finely chop the red onion and garlic. Heat the remaining olive oil in a frying pan and soften the onion and garlic. Add the passata and two tablespoons of water, and let it simmer gently until the lentils are ready.
+4. Drain the cooked lentils and stir them into the tomato sauce. Leave to rest for 5 minutes. Meanwhile cut the tomatoes into small pieces, slice the spring onions and crumble the feta.
 5. Finally stir the tomato pieces into the lentil sauce and divide among plates. Top with the roasted squash, sprinkle with the feta and spring onion, and serve at once.
 6. Drizzle with a little extra virgin olive oil or balsamic glaze when serving for an even richer flavour.

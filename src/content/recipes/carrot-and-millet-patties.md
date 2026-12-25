@@ -177,16 +177,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 1
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 133
@@ -197,7 +187,7 @@ nutrition:
     carbs_g: 24.1
     fiber_g: 3.7
     sugar_g: 4.6
-    sodium_mg: 397
+    sodium_mg: 302
     availableCarb_g: 20.4
   glycemic:
     gi: 58
@@ -208,8 +198,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 65
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -221,13 +211,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 76.7
+    nrf: 79.8
     nr: 91.2
-    lim: 14.4
+    lim: 11.3
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 13
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "millet"
@@ -299,8 +289,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Millet: rinse the millet thoroughly under hot water (four times) to remove any bitterness, then cook it in the water until done.
-2. Vegetables: finely grate the carrots and chop the onion. Sauté the onion and the carrots separately (salt the carrots lightly first) until soft.
-3. Combine: in a bowl, mix the cooked millet, the sautéed carrots and onion, the crumbled tofu, all the spices, the nutritional yeast, the soy sauce, salt and pepper.
+2. Vegetables: finely grate the carrots and chop the onion. Sauté the onion and the carrots separately until soft.
+3. Combine: in a bowl, mix the cooked millet, the sautéed carrots and onion, the crumbled tofu, all the spices, the nutritional yeast, the soy sauce and pepper.
 4. Then add the cornstarch and corn flour to bind the mixture.
 5. Mix thoroughly until the mixture is even and slightly sticky. Shape it into patties and place them on a tray lined with baking paper. Drizzle or brush them lightly with oil.
 6. Baking: bake at 190 °C (in an air fryer or fan oven) for about 25 minutes, or until the patties are cooked through and slightly crisp outside.

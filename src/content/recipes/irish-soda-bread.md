@@ -56,16 +56,6 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    group: Pantry
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 153
@@ -76,7 +66,7 @@ nutrition:
     carbs_g: 29.1
     fiber_g: 4
     sugar_g: 1.3
-    sodium_mg: 241
+    sodium_mg: 97
     availableCarb_g: 25.2
   glycemic:
     gi: 70
@@ -88,24 +78,24 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 27.6
+    nrf: 31.6
     nr: 35.1
-    lim: 7.5
+    lim: 3.5
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 6.9
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"

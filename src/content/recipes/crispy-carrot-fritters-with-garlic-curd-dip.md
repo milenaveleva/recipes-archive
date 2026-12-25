@@ -80,14 +80,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    group: Fritters
-    item: salt
-    note: to taste
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: fried
   - raw: black pepper, to taste
     group: Fritters
     item: black pepper
@@ -125,14 +117,6 @@ ingredients:
     grams: 3
     fdcId: 169230
     matchConfidence: high
-    cooking: raw
-  - raw: salt, to taste
-    group: Dip
-    item: salt
-    note: to taste
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
     cooking: raw
 nutrition:
   perServing:
@@ -260,8 +244,8 @@ createdAt: "2026-12-22"
 
 1. Prepare the vegetables: peel the carrots and grate them finely into a bowl.
 2. Mix the batter: add the finely chopped spring onion, the crushed garlic, the thyme leaves, the eggs and the flour to the grated carrot.
-3. Season with salt and pepper, then mix everything until you get a compact, sticky batter.
+3. Season with pepper, then mix everything until you get a compact, sticky batter.
 4. Fry: heat enough oil in a frying pan. Once hot, add spoonfuls of the batter shaped into fritters.
 5. Fry both sides until golden brown and cooked through. Then transfer to a plate lined with kitchen paper to absorb the excess oil.
-6. Finally make the dip: mix the curd cheese with the crushed garlic and the finely chopped parsley. Season with salt and stir once more.
+6. Finally make the dip: mix the curd cheese with the crushed garlic and the finely chopped parsley. Stir once more.
 7. Serve the fritters straight away with the creamy garlic curd dip.

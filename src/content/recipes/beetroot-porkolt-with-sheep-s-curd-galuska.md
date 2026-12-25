@@ -145,16 +145,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Spices and basics
     quantity: 1
@@ -185,7 +175,7 @@ nutrition:
     carbs_g: 85.2
     fiber_g: 17.3
     sugar_g: 18.7
-    sodium_mg: 1679
+    sodium_mg: 1106
     availableCarb_g: 67.9
   glycemic:
     gi: 63
@@ -197,7 +187,7 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.97
@@ -207,15 +197,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.3
+    nrf: 41.1
     nr: 54.6
-    lim: 17.3
+    lim: 13.5
     penalties:
       satFat: 6.1
       freeSugar: 0
-      sodium: 11.1
+      sodium: 7.3
     coverage: 0.97
     energySources:
       - name: "whole-wheat flour"
@@ -244,7 +234,7 @@ nutrition:
     niacin: 35
     vitB12: 34
     pantothenicAcid: 31
-    potassium: 28
+    potassium: 27
     vitA: 24
     calcium: 21
     choline: 20
@@ -301,10 +291,10 @@ createdAt: "2026-12-22"
 1. Peel the beetroot and cut it into cubes of about 1.5 cm. Chop the onions finely, crush the garlic, and dice the wax pepper and tomato small.
 2. Heat the sunflower oil in a pan, add the chopped onions and cook slowly until translucent, then add the diced pepper and tomato and cook for 3–4 more minutes.
 3. Take the pan off the heat, sprinkle in the sweet paprika, the ground caraway and the crushed garlic. Stir well so the paprika blooms in the hot oil, taking care that it does not burn.
-4. Add the cubed beetroot to the spiced base. Season with the salt and pepper to taste, then pour in the vegetable stock.
+4. Add the cubed beetroot to the spiced base. Season with the pepper to taste, then pour in the vegetable stock.
 5. Cover and cook over medium heat for about 30–35 minutes, until the beetroot is pleasantly tender but still has a slight bite. If the liquid reduces too much, add a little water so you end up with a thick, rich sauce.
-6. While the stew cooks, beat the 2 eggs in a mixing bowl with a pinch of salt and about 150 ml water. Gradually add the flour and stir into a smooth, soft dumpling batter.
-7. Bring a large pot of lightly salted water to the boil. Press the batter into it through a nokedli maker, and once the dumplings rise to the surface, cook for 2 more minutes. Drain well.
+6. While the stew cooks, beat the 2 eggs in a mixing bowl with about 150 ml water. Gradually add the flour and stir into a smooth, soft dumpling batter.
+7. Bring a large pot of water to the boil. Press the batter into it through a nokedli maker, and once the dumplings rise to the surface, cook for 2 more minutes. Drain well.
 8. Toss the hot, freshly cooked dumplings with the room-temperature sheep's curd and 2–3 tablespoons of sour cream, so the curd coats them creamily.
 9. Spoon the warm sheep's curd dumplings onto plates and top generously with the deep red beetroot stew. Finish with a spoonful of sour cream and finely chopped parsley.
 10. Cut the beetroot into even, bite-sized cubes so it softens evenly and quickly in the sauce.

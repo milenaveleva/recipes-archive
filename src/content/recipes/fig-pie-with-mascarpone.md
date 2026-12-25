@@ -103,16 +103,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 323
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 28.8
     fiber_g: 2.6
     sugar_g: 16.4
-    sodium_mg: 43
+    sodium_mg: 28
     availableCarb_g: 26.3
   glycemic:
     gi: 61
@@ -146,13 +136,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.7
+    nrf: 4.9
     nr: 25.2
-    lim: 20.4
+    lim: 20.2
     penalties:
       satFat: 12.8
       freeSugar: 7.1
-      sodium: 0.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "mascarpone"
@@ -200,7 +190,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

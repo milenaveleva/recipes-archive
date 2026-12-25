@@ -86,16 +86,6 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 211
@@ -106,7 +96,7 @@ nutrition:
     carbs_g: 16.7
     fiber_g: 8.1
     sugar_g: 5.8
-    sodium_mg: 675
+    sodium_mg: 293
     availableCarb_g: 8.4
   glycemic:
     gi: 15
@@ -118,25 +108,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 9
     band: excellent
-    nrf: 133.4
-    nr: 156.6
-    lim: 23.2
+    nrf: 141.2
+    nr: 156.5
+    lim: 15.3
     penalties:
       satFat: 9.3
       freeSugar: 0
-      sodium: 13.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "Brussels sprouts"
@@ -215,5 +205,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 220 °C.
-2. In a bowl, mix the grated Parmesan, olive oil, garlic granules, onion granules, salt and pepper. Spread the cheese mixture in an even layer in the middle of a large baking tray lined with baking parchment. Press the halved Brussels sprouts cut side down into the cheese mixture.
+2. In a bowl, mix the grated Parmesan, olive oil, garlic granules, onion granules and pepper. Spread the cheese mixture in an even layer in the middle of a large baking tray lined with baking parchment. Press the halved Brussels sprouts cut side down into the cheese mixture.
 3. Roast in the preheated oven for 16–18 minutes, until the sprouts are tender and the cheese layer is golden and crisp. Let them stand for 5 minutes after taking them out, then carefully separate the sprouts. Sprinkle with freshly grated lemon zest and serve hot.

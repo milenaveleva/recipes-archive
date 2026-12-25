@@ -129,16 +129,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp ground black pepper
     group: Spices and pantry
     quantity: 0.5
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 64.5
     fiber_g: 12.2
     sugar_g: 10.2
-    sodium_mg: 1298
+    sodium_mg: 726
     availableCarb_g: 52.2
   glycemic:
     gi: 42
@@ -170,8 +160,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -181,15 +171,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.7
+    nrf: 28.3
     nr: 39.7
-    lim: 15
+    lim: 11.4
     penalties:
       satFat: 6.6
       freeSugar: 0.1
-      sodium: 8.3
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -275,10 +265,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the lentils well in cold water, then put them in a pan with twice their volume of lightly salted water. Add half of the ground cumin, bring to the boil, then cover and simmer over low heat until tender but still with a pleasant bite (about 18–20 minutes). Drain and keep warm.
+1. Rinse the lentils well in cold water, then put them in a pan with twice their volume of water. Add half of the ground cumin, bring to the boil, then cover and simmer over low heat until tender but still with a pleasant bite (about 18–20 minutes). Drain and keep warm.
 2. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly. Take the juicy seeds out of the pomegranate. Finely chop the parsley and mint leaves.
-3. Trim the leeks and slice them into rings about 5 mm thick. Heat 2 tablespoons of olive oil in a large frying pan, add the leeks, a pinch of salt, pepper and the rest of the cumin. Fry slowly over medium-low heat for 10–12 minutes, stirring now and then, until sweet, soft and golden.
-4. In a small bowl, whisk the tahini with the fresh lemon juice, the crushed garlic, 2 tablespoons of olive oil and 2–3 tablespoons of lukewarm water until creamy and smooth. Season with salt and freshly ground pepper.
+3. Trim the leeks and slice them into rings about 5 mm thick. Heat 2 tablespoons of olive oil in a large frying pan, add the leeks, a pinch of pepper and the rest of the cumin. Fry slowly over medium-low heat for 10–12 minutes, stirring now and then, until sweet, soft and golden.
+4. In a small bowl, whisk the tahini with the fresh lemon juice, the crushed garlic, 2 tablespoons of olive oil and 2–3 tablespoons of lukewarm water until creamy and smooth. Season with freshly ground pepper.
 5. Toss the warm lentils in the pan with the golden caramelised leeks, the chopped herbs (parsley and mint) and the toasted walnuts.
 6. Pile the warm lentil salad onto plates or a large platter. Crumble the feta over the top, scatter with the pomegranate seeds and drizzle generously with the lemony tahini dressing.
 7. Don't let the lentils cook to mush; whole lentils give the salad its best texture.

@@ -89,13 +89,6 @@ ingredients:
     fdcId: 170106
     matchConfidence: medium
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 403
@@ -106,7 +99,7 @@ nutrition:
     carbs_g: 3.3
     fiber_g: 0.3
     sugar_g: 1.3
-    sodium_mg: 225
+    sodium_mg: 130
     availableCarb_g: 3
   glycemic:
     gi: 28
@@ -130,13 +123,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.5
+    nrf: 23.6
     nr: 31.5
-    lim: 9
+    lim: 7.9
     penalties:
       satFat: 5.9
       freeSugar: 0.6
-      sodium: 2.4
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -202,7 +195,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Remove the prawn heads and squeeze their juices into a small bowl. Peel the prawns, leaving the last tail segment on. In another bowl, mix the cleaned prawns with the lemon and orange juice, add two pinches of salt, mix and leave to marinate for 10 minutes.
+1. Remove the prawn heads and squeeze their juices into a small bowl. Peel the prawns, leaving the last tail segment on. In another bowl, mix the cleaned prawns with the lemon and orange juice, mix and leave to marinate for 10 minutes.
 2. Heat the olive oil in a frying pan over a medium heat, then add the prawns (keep the marinade). Sear for half a minute, then turn them over. Add the finely chopped ginger, the chopped chili and the crushed garlic. Fry for another half minute.
 3. Add the juices from the prawn heads to the citrus marinade the prawns rested in.
 4. Pour the marinade into the pan and cook for 1 minute, stirring now and then. Take off the heat and stir in the fresh coriander. Serve with lime wedges and fresh whole-wheat bread or baguette.

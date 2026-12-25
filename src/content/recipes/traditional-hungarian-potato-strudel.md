@@ -51,16 +51,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For the strudel
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For the strudel
     quantity: 1
@@ -98,7 +88,7 @@ nutrition:
     carbs_g: 73.4
     fiber_g: 7.5
     sugar_g: 5.1
-    sodium_mg: 848
+    sodium_mg: 276
     availableCarb_g: 65.8
   glycemic:
     gi: 66
@@ -109,26 +99,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 59
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.9
-    nr: 36.2
-    lim: 10.3
+    nrf: 30.8
+    nr: 36.1
+    lim: 5.3
     penalties:
       satFat: 2.8
       freeSugar: 0.1
-      sodium: 7.4
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -201,9 +191,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes, cut into even cubes and boil in lightly salted water for about 15–20 minutes until completely tender. Drain and mash while still warm.
+1. Peel the potatoes, cut into even cubes and boil in water for about 15–20 minutes until completely tender. Drain and mash while still warm.
 2. Chop the onions finely. Heat 3 tablespoons of the olive oil in a frying pan, add the onion and cook over medium heat until golden and sweet.
-3. Mix the softened onion with its oil into the mashed potato. Season with the salt and the freshly ground black pepper (traditionally it is generously peppered), stir until smooth and creamy and leave to cool until lukewarm.
+3. Mix the softened onion with its oil into the mashed potato. Season with the freshly ground black pepper (traditionally it is generously peppered), stir until smooth and creamy and leave to cool until lukewarm.
 4. Preheat the oven to 190 °C (top and bottom heat) and line a large baking tray with baking paper. Keep the remaining 1½ tablespoons of olive oil ready for brushing.
 5. Spread a sheet of filo on a clean tea towel, brush it thinly with olive oil, then lay 2–3 more sheets on top, brushing each lightly with oil.
 6. Spread the lukewarm peppery potato filling in a strip along the bottom third of the pastry, fold the sides in slightly, then use the tea towel to roll the strudel up tightly.

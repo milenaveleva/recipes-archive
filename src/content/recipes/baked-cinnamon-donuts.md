@@ -52,15 +52,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: ¼ tsp sea salt
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground cinnamon
     quantity: 1
     unit: tsp
@@ -126,7 +117,7 @@ nutrition:
     carbs_g: 32.1
     fiber_g: 2.6
     sugar_g: 19.2
-    sodium_mg: 143
+    sodium_mg: 48
     availableCarb_g: 29.5
   glycemic:
     gi: 59
@@ -137,8 +128,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 62
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -149,13 +140,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.8
-    nr: 33.9
-    lim: 24
+    nrf: 12
+    nr: 33.8
+    lim: 21.9
     penalties:
       satFat: 1.6
       freeSugar: 19.2
-      sodium: 3.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -223,6 +214,6 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180°C (350°F).
-2. Whisk the oat flour, almond flour, baking powder, baking soda, salt and cinnamon together in a bowl.
+2. Whisk the oat flour, almond flour, baking powder, baking soda and cinnamon together in a bowl.
 3. Stir the honey, vanilla, lemon juice and almond milk together in a jug, pour over the dry mix and fold to a thick but pourable batter, adjusting with a little more flour or milk if needed.
 4. Pipe the batter into a non-stick donut tin and bake for 12–14 minutes. Let the donuts cool completely in the tin before turning out.

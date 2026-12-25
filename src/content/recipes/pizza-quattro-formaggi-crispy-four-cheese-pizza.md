@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: For the pizza dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     group: For the pizza dough
     quantity: 2
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 91.9
     fiber_g: 13.7
     sugar_g: 2
-    sodium_mg: 1293
+    sodium_mg: 721
     availableCarb_g: 78.2
   glycemic:
     gi: 68
@@ -153,24 +143,24 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 14
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.8
+    score: 3
+    band: low
+    nrf: 21.6
     nr: 36.5
-    lim: 17.8
+    lim: 15
     penalties:
       satFat: 11.1
       freeSugar: 0.3
-      sodium: 6.3
+      sodium: 3.5
     coverage: 0.9
     energySources:
       - name: "whole-wheat flour"
@@ -244,7 +234,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir the fresh yeast and the honey into the lukewarm water and leave for 5–10 minutes to activate.
-2. Sift the whole-wheat flour into a large bowl and add the salt, the olive oil and the activated yeast water. Knead into a smooth, elastic dough for about 8–10 minutes.
+2. Sift the whole-wheat flour into a large bowl and add the olive oil and the activated yeast water. Knead into a smooth, elastic dough for about 8–10 minutes.
 3. Shape the dough into a ball, brush it thinly with olive oil, cover with a tea towel and leave to rise in a warm place for 45–60 minutes, until doubled in size.
 4. Preheat the oven to its highest setting (240–250 °C). If you have a pizza stone or tray, heat it as well.
 5. Divide the risen dough into two equal pieces and gently stretch each one by hand on a floured surface into a round base, leaving the rim slightly thicker.

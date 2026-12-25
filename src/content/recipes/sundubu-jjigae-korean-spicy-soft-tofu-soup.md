@@ -98,16 +98,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Spices and seasonings
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 306
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 11.3
     fiber_g: 2.2
     sugar_g: 3.8
-    sodium_mg: 1347
+    sodium_mg: 1271
     availableCarb_g: 9.1
   glycemic:
     gi: 16
@@ -142,13 +132,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.8
+    nrf: 30.9
     nr: 55.4
-    lim: 25.6
+    lim: 24.5
     penalties:
       satFat: 6.1
       freeSugar: 0.3
-      sodium: 19.1
+      sodium: 18
     coverage: 1
     energySources:
       - name: "soft tofu"
@@ -233,7 +223,7 @@ createdAt: "2026-12-22"
 1. Finely grate the garlic and slice the spring onions, keeping the white and green parts separate. Clean the white mushrooms and slice them thinly.
 2. Cut the tofu into large cubes, then gently blot off the excess moisture with kitchen paper.
 3. Heat the sesame oil in a medium saucepan, then add the grated garlic, chilli flakes and the white parts of the spring onions. Fry over medium heat for 1–2 minutes, until you have a fragrant, aromatic chilli oil base.
-4. Pour in the vegetable broth and add half of the soy sauce and a pinch of salt. Bring to the boil, then add the sliced mushrooms and the tofu. Simmer gently over low heat for about 5–7 minutes.
+4. Pour in the vegetable broth and add half of the soy sauce. Bring to the boil, then add the sliced mushrooms and the tofu. Simmer gently over low heat for about 5–7 minutes.
 5. Carefully crack the eggs into the hot, simmering soup, cover and cook for another 2 minutes, until the whites set but the yolks are still runny.
 6. Ladle the soup into deep bowls, sprinkle with the reserved fresh spring onion greens and serve piping hot.
 7. For a more authentic texture, use silken tofu and break it with a spoon straight into the hot soup.

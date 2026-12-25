@@ -194,16 +194,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 497
@@ -214,7 +204,7 @@ nutrition:
     carbs_g: 30.8
     fiber_g: 4.2
     sugar_g: 7.9
-    sodium_mg: 778
+    sodium_mg: 206
     availableCarb_g: 26.6
   glycemic:
     gi: 45
@@ -225,8 +215,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -236,15 +226,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.6
+    nrf: 28.6
     nr: 36.2
-    lim: 12.6
+    lim: 7.6
     penalties:
       satFat: 5.3
       freeSugar: 0.5
-      sodium: 6.8
+      sodium: 1.8
     coverage: 0.97
     energySources:
       - name: "extra virgin olive oil"
@@ -275,7 +265,6 @@ nutrition:
     folate: 13
     vitA: 11
     vitB12: 10
-    calcium: 10
   processing:
     minimallyProcessedPct: 71.3
     ultraProcessedPct: 28.7
@@ -329,10 +318,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Clean the mushrooms and cut them into eighths. Finely chop the onion and garlic for the ragout. Strip the thyme and marjoram leaves from the stalks.
-2. Heat the 3 tablespoons of olive oil in a frying pan over a medium heat, add the onion and garlic and sweat until translucent, stirring often. Add the mushrooms and fry for 3 minutes, stirring constantly. Season with salt, pepper, caraway and thyme, then keep frying until all the water released by the mushrooms has cooked away.
+2. Heat the 3 tablespoons of olive oil in a frying pan over a medium heat, add the onion and garlic and sweat until translucent, stirring often. Add the mushrooms and fry for 3 minutes, stirring constantly. Season with pepper, caraway and thyme, then keep frying until all the water released by the mushrooms has cooked away.
 3. Pour in the cream and boil until it has reduced by half. Finally stir in the fresh marjoram.
 4. Preheat the oven to 140 °C. Cut the bread rolls into 1 cm cubes, spread them on a baking tray and dry them in the oven for 7 minutes. Then tip them into a bowl.
-5. Finely chop the onion and the cremini mushrooms for the dumplings. Heat the 2.75 tablespoons of olive oil in a non-stick frying pan over a medium heat, add the onion and sweat until translucent. Lower the heat, add the mushrooms and fry for another 2 minutes. Season with salt and pepper.
-6. Separate the eggs. Beat the yolks in a bowl, add the cream, season with salt, pepper and a pinch of nutmeg. Pour this mixture over the bread cubes and toss. Add the chopped parsley and the onion and mushroom mixture and mix well.
+5. Finely chop the onion and the cremini mushrooms for the dumplings. Heat the 2.75 tablespoons of olive oil in a non-stick frying pan over a medium heat, add the onion and sweat until translucent. Lower the heat, add the mushrooms and fry for another 2 minutes. Season with pepper.
+6. Separate the eggs. Beat the yolks in a bowl, add the cream, season with pepper and a pinch of nutmeg. Pour this mixture over the bread cubes and toss. Add the chopped parsley and the onion and mushroom mixture and mix well.
 7. Whisk the egg whites to stiff peaks and gently fold them into the mixture in two batches. With wet hands, shape dumplings about 5 cm across.
 8. Set a steamer basket in a saucepan and pour in enough water so it does not touch the bottom of the basket. Bring the water to the boil, place the dumplings in the basket, cover and steam for 7 minutes. Serve hot with the mushroom ragout.

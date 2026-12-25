@@ -77,15 +77,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 114
@@ -96,7 +87,7 @@ nutrition:
     carbs_g: 8.2
     fiber_g: 1
     sugar_g: 6.2
-    sodium_mg: 76
+    sodium_mg: 13
     availableCarb_g: 7.3
   glycemic:
     gi: 54
@@ -108,7 +99,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: E
-    points: 23
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -119,13 +110,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.5
+    nrf: 14.9
     nr: 30.2
-    lim: 17.7
+    lim: 15.3
     penalties:
       satFat: 6.8
       freeSugar: 8
-      sodium: 2.9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -168,7 +159,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -184,7 +174,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 190 °C and line a large baking tray with baking paper.
 2. Mix the ground flaxseed with the warm water in a mixing bowl and leave it for about 5 minutes until it turns gel-like.
-3. Add the peanut butter, honey and vanilla and beat with a fork until smooth. Scatter the almond flour, baking powder and salt over the top and work them in until you have a thick, even dough.
+3. Add the peanut butter, honey and vanilla and beat with a fork until smooth. Scatter the almond flour and baking powder over the top and work them in until you have a thick, even dough.
 4. Roll level tablespoons of dough into balls, set them on the tray with a little space between them and press each one into a disc about 5 cm across and just under 1 cm thick.
 5. Bake for 8–10 minutes, until the tops crack and the undersides are golden. Leave them on the tray for at least 10 minutes, as they firm up while cooling.
 6. Kept loosely covered at room temperature they last 3–4 days, and they freeze well.

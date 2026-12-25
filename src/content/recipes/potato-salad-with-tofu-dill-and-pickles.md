@@ -68,15 +68,6 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¼ tsp ground turmeric
     quantity: 0.25
     unit: tsp
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 22.8
     fiber_g: 4
     sugar_g: 2.4
-    sodium_mg: 253
+    sodium_mg: 109
     availableCarb_g: 18.7
   glycemic:
     gi: 68
@@ -126,25 +117,25 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 62.1
+    nrf: 65.6
     nr: 71.2
-    lim: 9
+    lim: 5.5
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 6.2
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "waxy potatoes"
@@ -198,7 +189,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -214,7 +204,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pan of well-salted water to the boil, add the potatoes and simmer over medium heat for 10–15 minutes, until a fork slides in easily.
-2. While they cook, whisk the yoghurt, mustard, nutritional yeast, vinegar, salt and turmeric in a large serving bowl, then add the tofu, pickles and dill.
+1. Bring a large pan of water to the boil, add the potatoes and simmer over medium heat for 10–15 minutes, until a fork slides in easily.
+2. While they cook, whisk the yoghurt, mustard, nutritional yeast, vinegar and turmeric in a large serving bowl, then add the tofu, pickles and dill.
 3. Drain the potatoes, cool them under cold running water and let them stand for 10 minutes.
 4. Fold the potatoes into the dressing. Serve straight away or, for a fuller flavour, chill for at least 30 minutes, then check the seasoning before serving.

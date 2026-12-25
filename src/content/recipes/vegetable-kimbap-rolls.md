@@ -73,15 +73,6 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 2 tbsp low-sodium soy sauce
     quantity: 2
     unit: tbsp
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 85.7
     fiber_g: 6.4
     sugar_g: 4.1
-    sodium_mg: 767
+    sodium_mg: 691
     availableCarb_g: 79.2
   glycemic:
     gi: 67
@@ -133,13 +124,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
+    nrf: 35
     nr: 43
-    lim: 8.8
+    lim: 8.1
     penalties:
       satFat: 1.5
       freeSugar: 0
-      sodium: 7.3
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "short-grain brown rice"
@@ -209,7 +200,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Cook the short-grain brown rice according to the package instructions and, while still warm, mix it with 1 teaspoon of sesame oil and the sesame seeds.
-2. Cut the carrot and cucumber into thin strips; briefly blanch the spinach in salted water, then drain.
+2. Cut the carrot and cucumber into thin strips; briefly blanch the spinach in water, then drain.
 3. Cut the nori sheets in half and spread a thin layer of rice along the bottom edge.
 4. Place the carrot, cucumber and spinach strips on the rice and roll up tightly.
 5. Cut the rolls into bite-sized pieces. Make the dip: mix the soy sauce with the remaining 1 teaspoon of sesame oil and mustard to taste. For children, serve the dip without mustard - just soy sauce with a little sesame oil.

@@ -111,15 +111,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: freshly ground black pepper
     item: freshly ground black pepper
     grams: 0.5
@@ -136,7 +127,7 @@ nutrition:
     carbs_g: 78.8
     fiber_g: 11.6
     sugar_g: 10.2
-    sodium_mg: 673
+    sodium_mg: 100
     availableCarb_g: 66.7
   glycemic:
     gi: 47
@@ -148,25 +139,25 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
     score: 7
     band: high
-    nrf: 58.5
+    nrf: 63.3
     nr: 67.1
-    lim: 8.6
+    lim: 3.8
     penalties:
       satFat: 3
       freeSugar: 0
-      sodium: 5.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -249,10 +240,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (top and bottom heat).
-2. Wash and dry the vegetables. Cut the peppers into thick strips, the courgette into large batons and the red onion into wedges. Leave the cherry tomatoes whole. Line a baking tray with baking paper, spread out the vegetables, drizzle with olive oil, season with salt and sprinkle with dried oregano.
+2. Wash and dry the vegetables. Cut the peppers into thick strips, the courgette into large batons and the red onion into wedges. Leave the cherry tomatoes whole. Line a baking tray with baking paper, spread out the vegetables, drizzle with olive oil and sprinkle with dried oregano.
 3. Cut the garlic heads in half crossways, drizzle with a little olive oil and wrap in foil. Put them on the tray next to the vegetables and roast everything for 20 minutes. The vegetables should stay crisp. Take the vegetables out of the oven, but roast the garlic for at least another 20 minutes, until completely soft.
 4. Meanwhile hard-boil the eggs (about 8–10 minutes). Once cool, peel them and halve or quarter them.
-5. Squeeze the roasted garlic out of its skins and mash it with a fork. Mix it with the sour cream and season with salt and pepper.
+5. Squeeze the roasted garlic out of its skins and mash it with a fork. Mix it with the sour cream and season with pepper.
 6. Cook the pasta according to the packet instructions, then drain. Toss it with the creamy garlic dressing. Add the lamb's lettuce and the roasted vegetables and fold together gently. Season with freshly ground pepper and serve with the boiled eggs.
 7. The salad tastes even better if you let the flavours meld for a while before serving.
 8. For extra protein, add chickpeas.

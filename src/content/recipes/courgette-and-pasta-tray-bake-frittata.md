@@ -104,16 +104,6 @@ ingredients:
     fdcId: 86001958
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 48.9
     fiber_g: 7
     sugar_g: 5.6
-    sodium_mg: 207
+    sodium_mg: 185
     availableCarb_g: 41.9
   glycemic:
     gi: 45
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
+    nrf: 43.1
     nr: 50.1
-    lim: 7.2
+    lim: 7
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 2.3
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (elbow macaroni)"
@@ -240,10 +230,10 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Cook the pasta:** Bring plenty of salted water to the boil in a large pot. Add the whole-wheat pasta and cook it according to the packet instructions (about 8-10 minutes) until al dente.
+1. **Cook the pasta:** Bring water to the boil in a large pot. Add the whole-wheat pasta and cook it according to the packet instructions (about 8-10 minutes) until al dente.
 2. Preheat the oven to 180 °C. Prepare a tray of about 40 cm × 40 cm and line it with baking parchment.
 3. Meanwhile, prepare the vegetables: grate the courgette on the large holes of a grater, finely chop the diced onion and finely chop the parsley.
-4. **Assembly and baking:** In a large bowl, beat the eggs, then stir in the grated courgette, the onion and the parsley. Season the mixture with chilli flakes, sweet paprika, salt and pepper.
+4. **Assembly and baking:** In a large bowl, beat the eggs, then stir in the grated courgette, the onion and the parsley. Season the mixture with chilli flakes, sweet paprika and pepper.
 5. Drain the cooked pasta, rinse it with cold water, drain it thoroughly, then add it to the egg and vegetable mixture. Toss thoroughly and pour into the prepared tray.
 6. Cut the tomatoes into thicker slices and arrange them on top of the frittata. Bake at 170-180 °C for about 25-30 minutes, until the egg has set and the top is golden brown. Serve with basil pesto if you like.
 7. The frittata is excellent cold too, so it is perfect as lunch the next day.

@@ -130,16 +130,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -179,7 +169,7 @@ nutrition:
     carbs_g: 133.5
     fiber_g: 16.3
     sugar_g: 10.9
-    sodium_mg: 900
+    sodium_mg: 328
     availableCarb_g: 114.5
   glycemic:
     gi: 49
@@ -190,8 +180,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -201,15 +191,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 29.9
+    score: 5
+    band: moderate
+    nrf: 33
     nr: 40.7
-    lim: 10.8
+    lim: 7.7
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 4.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -292,11 +282,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the celeriac and cut it into small cubes of about 1.5 cm. Peel the onion, garlic and ginger and chop them finely. Rinse the red lentils thoroughly in a sieve under cold running water, then drain.
-2. Heat 1 tablespoon olive oil in a deep frying pan or cast-iron pot over medium-high heat. Add the celeriac with a pinch of salt and fry for 6–8 minutes, turning, until golden and caramelised all over. Lift into a bowl and set aside.
+2. Heat 1 tablespoon olive oil in a deep frying pan or cast-iron pot over medium-high heat. Add the celeriac and fry for 6–8 minutes, turning, until golden and caramelised all over. Lift into a bowl and set aside.
 3. Add the remaining tablespoon of olive oil to the same pot and cook the onion for 3–4 minutes until translucent. Stir in the chopped garlic and ginger and fry for half a minute until fragrant.
 4. Sprinkle in the garam masala, turmeric and cumin and fry over low heat for 30 seconds, stirring constantly so they do not burn.
-5. Pour the chopped tomatoes and coconut milk over the spiced base, add the rinsed lentils, season with salt and pour in 300 ml water. Bring to the boil, then lower the heat and simmer, covered, for 12–15 minutes. Stir in the browned celeriac and cook for another 8–10 minutes, until the lentils are creamy and the celeriac is butter-soft.
-6. While the dahl cooks, cook the brown basmati rice in twice its volume of lightly salted water until tender, then let it rest covered for a few minutes.
+5. Pour the chopped tomatoes and coconut milk over the spiced base, add the rinsed lentils and pour in 300 ml water. Bring to the boil, then lower the heat and simmer, covered, for 12–15 minutes. Stir in the browned celeriac and cook for another 8–10 minutes, until the lentils are creamy and the celeriac is butter-soft.
+6. While the dahl cooks, cook the brown basmati rice in twice its volume of water until tender, then let it rest covered for a few minutes.
 7. Take the dahl off the heat and squeeze in the juice of half the lime. Serve with the warm rice, scatter generously with chopped coriander and offer the remaining lime in wedges.
 8. Browning the celeriac first is key: the caramelised crust gives it a deep, nutty aroma that balances the spicy, creamy lentils.
 9. If you like real Indian heat, fry a finely chopped green chilli with the onion.

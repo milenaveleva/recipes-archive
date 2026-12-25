@@ -86,17 +86,6 @@ ingredients:
     fdcId: 170010
     matchConfidence: medium
     cooking: fried
-  - raw: ½ tsp sea salt (optional)
-    group: Filling
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 195 g cassava flour
     group: Wrapper dough
     quantity: 195
@@ -115,17 +104,6 @@ ingredients:
     milliliters: 118.294
     fdcId: 84003983
     matchConfidence: high
-    cooking: steamed
-  - raw: 1 tsp sea salt (optional)
-    group: Wrapper dough
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: steamed
   - raw: 60 ml boiling water
     group: Wrapper dough
@@ -199,7 +177,7 @@ nutrition:
     carbs_g: 72.5
     fiber_g: 4.9
     sugar_g: 15.4
-    sodium_mg: 876
+    sodium_mg: 18
     availableCarb_g: 67.6
   glycemic:
     gi: 65
@@ -211,25 +189,25 @@ nutrition:
     measuredGiPct: 21
   nutriScore:
     grade: C
-    points: 10
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 4.9
-    nr: 27.2
-    lim: 22.3
+    nrf: 17.5
+    nr: 27.1
+    lim: 9.7
     penalties:
       satFat: 0.3
       freeSugar: 9
-      sodium: 12.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -297,8 +275,8 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. For the filling, warm the sesame oil in a non-stick frying pan over medium-high heat and cook the spring onions, garlic and ginger for 3–4 minutes until soft. Add the shiitake, carrot, snap peas and salt and cook for 3–5 minutes until the mushrooms are tender. Set aside.
-2. For the dough, whisk the cassava flour, arrowroot and salt in a large bowl, pour in the boiling water and stir. When cool enough to handle, knead into a smooth, pliable dough that does not stick, adding a little water or cassava flour as needed.
+1. For the filling, warm the sesame oil in a non-stick frying pan over medium-high heat and cook the spring onions, garlic and ginger for 3–4 minutes until soft. Add the shiitake, carrot and snap peas and cook for 3–5 minutes until the mushrooms are tender. Set aside.
+2. For the dough, whisk the cassava flour and arrowroot in a large bowl, pour in the boiling water and stir. When cool enough to handle, knead into a smooth, pliable dough that does not stick, adding a little water or cassava flour as needed.
 3. Keep half the dough under a damp cloth. Roll the rest into a rope about 2.5 cm thick and cut it into 2.5 cm pieces. Flatten each piece and roll it out as thinly as you can into a round (a tortilla press between baking paper works well).
 4. Put a spoonful of filling in the centre of each wrapper, fold it over and pinch the edges to seal. Repeat with the remaining dough.
 5. Steam the dumplings over boiling water, not touching, for 6–8 minutes until cooked through, in batches if needed.

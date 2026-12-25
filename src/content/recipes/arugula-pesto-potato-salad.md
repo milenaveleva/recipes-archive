@@ -44,17 +44,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Salad
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¼ tsp black pepper (optional)
     group: Salad
     quantity: 0.25
@@ -166,17 +155,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt (optional)
-    group: Pesto
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tbsp ice water, as needed to blend
     group: Pesto
     quantity: 1
@@ -199,7 +177,7 @@ nutrition:
     carbs_g: 51.1
     fiber_g: 5.6
     sugar_g: 11.7
-    sodium_mg: 453
+    sodium_mg: 24
     availableCarb_g: 45.4
   glycemic:
     gi: 72
@@ -210,26 +188,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 7
     band: high
-    nrf: 48.6
+    nrf: 57
     nr: 65.8
-    lim: 17.3
+    lim: 8.8
     penalties:
       satFat: 0.2
       freeSugar: 8.1
-      sodium: 9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "small potatoes"
@@ -305,9 +283,9 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 210°C (415°F) and line a large baking tray with parchment.
-2. Halve the small potatoes and quarter any larger ones. Spread them on the tray, toss with the lemon juice and honey and season with salt and pepper.
+2. Halve the small potatoes and quarter any larger ones. Spread them on the tray, toss with the lemon juice and honey and season with pepper.
 3. Roast for 30–35 minutes, turning once, until golden and tender.
-4. Meanwhile, pulse the basil, arugula, garlic, honey, lemon zest, lemon juice and salt in a food processor to a slightly textured pesto, adding ice water to loosen. Adjust the lemon and salt to taste.
+4. Meanwhile, pulse the basil, arugula, garlic, honey, lemon zest and lemon juice in a food processor to a slightly textured pesto, adding ice water to loosen. Adjust the lemon.
 5. Let the potatoes cool for 10–15 minutes until just warm, then tip them into a large bowl with the radishes, cucumber, spring onions and arugula.
 6. Pour over the pesto, toss gently and serve straight away.
 7. Make the pesto ahead and toss everything together once the potatoes come out of the oven; the salad is best eaten freshly mixed.

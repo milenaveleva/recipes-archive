@@ -88,16 +88,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: For the sauce and cooking
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1.5 l water
     group: For the sauce and cooking
     quantity: 1.5
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 32.1
     fiber_g: 5.9
     sugar_g: 4.9
-    sodium_mg: 685
+    sodium_mg: 113
     availableCarb_g: 26.3
   glycemic:
     gi: 53
@@ -141,25 +131,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.3
+    score: 7
+    band: high
+    nrf: 52.9
     nr: 57.1
-    lim: 10.8
+    lim: 4.1
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 8
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the potatoes and cut them into thick slices, about 1–1.5 cm. Peel the onion and cut it into wedges.
-2. In a pan, bring plenty of water to the boil with the bay leaves and the salt. Add the potato slices and the onion and cook over medium heat for about 12–15 minutes, until the potatoes are almost tender.
+2. In a pan, bring plenty of water to the boil with the bay leaves. Add the potato slices and the onion and cook over medium heat for about 12–15 minutes, until the potatoes are almost tender.
 3. Add the frozen peas to the pan and cook everything together for another 3 minutes.
 4. Lay the rinsed and patted-dry hake fillets on top of the simmering vegetable water, then lower the heat to a gentle simmer. Cover and poach the fish for 5–7 minutes, until the flesh turns white and flakes easily.
 5. With a slotted spoon, carefully lift out the potatoes, onion, peas and hake fillets and arrange them neatly on a deep serving plate.

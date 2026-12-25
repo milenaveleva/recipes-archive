@@ -76,15 +76,6 @@ ingredients:
     fdcId: 83120360
     matchConfidence: high
     cooking: baked
-  - raw: salt, 1 pinch
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ground black pepper, 1 pinch
     quantity: 1
     unit: pinch
@@ -104,7 +95,7 @@ nutrition:
     carbs_g: 14.5
     fiber_g: 4.9
     sugar_g: 6.7
-    sodium_mg: 382
+    sodium_mg: 331
     availableCarb_g: 9.5
   glycemic:
     gi: 28
@@ -127,13 +118,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.1
+    nrf: 31.9
     nr: 51.8
-    lim: 20.7
+    lim: 19.9
     penalties:
       satFat: 14.6
       freeSugar: 0.3
-      sodium: 5.9
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
@@ -209,6 +200,6 @@ createdAt: "2026-11-14"
 
 1. Preheat the oven to 190–195 °C. Line a roughly 20 x 30 cm baking tray with baking paper.
 2. Wash the eggplant and tomatoes, then cut them into slices about 0.5 cm thick. Arrange them in the tray, alternating eggplant and tomato slices. Bake the vegetables in the preheated oven for 12–13 minutes.
-3. Meanwhile, make the Parmesan crumbs: chop the basil finely, then mix it in a small bowl with the whole-wheat breadcrumbs, the grated Parmesan, 2 tablespoons of olive oil, salt and pepper.
+3. Meanwhile, make the Parmesan crumbs: chop the basil finely, then mix it in a small bowl with the whole-wheat breadcrumbs, the grated Parmesan, 2 tablespoons of olive oil and pepper.
 4. Take the tray out of the oven and raise the temperature to 210–215 °C. Sprinkle the crumb mixture evenly over the vegetables and tear the mozzarella over the top. Return to the oven and bake for another 10–11 minutes, until the cheese has melted and the crumbs are golden brown.
 5. After baking, divide into 3 portions and serve fresh.

@@ -80,16 +80,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 164
@@ -100,7 +90,7 @@ nutrition:
     carbs_g: 8.5
     fiber_g: 6.4
     sugar_g: 0.9
-    sodium_mg: 247
+    sodium_mg: 222
     availableCarb_g: 2.1
   glycemic:
     gi: 16
@@ -121,15 +111,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
+    score: 5
+    band: moderate
+    nrf: 32.6
     nr: 55.1
-    lim: 23.2
+    lim: 22.5
     penalties:
       satFat: 16.7
       freeSugar: 0
-      sodium: 6.5
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "cream cheese"

@@ -109,16 +109,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 133
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 18.1
     fiber_g: 2.2
     sugar_g: 5.1
-    sodium_mg: 52
+    sodium_mg: 42
     availableCarb_g: 15.8
   glycemic:
     gi: 54
@@ -141,7 +131,7 @@ nutrition:
     measuredGiPct: 39
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -152,13 +142,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31
+    nrf: 31.3
     nr: 36.3
-    lim: 5.3
+    lim: 5
     penalties:
       satFat: 3.2
       freeSugar: 0.4
-      sodium: 1.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -224,7 +214,7 @@ createdAt: "2026-12-22"
 2. Finely grate the peeled carrot and the apple (with its skin).
 3. In a bowl mix the spelt flour, the oat flour, the cinnamon and the baking powder.
 4. Separate the eggs. In another bowl blend the yolks, banana, yogurt and oil with a stick blender. Pour the liquid mixture into the dry ingredients and mix well.
-5. Add a pinch of salt to the egg whites and whisk to stiff peaks. Gently fold the whites into the batter. Fill the muffin moulds (silicone or paper cases) with the batter.
+5. Whisk the egg whites to stiff peaks. Gently fold the whites into the batter. Fill the muffin moulds (silicone or paper cases) with the batter.
 6. Drain the raisins and chop them into smaller pieces. Add them to the batter with the grated carrot and apple, and stir through.
 7. Bake at 180 °C for 30–35 minutes until golden brown.
 8. Let the muffins cool completely before serving; that is when they taste best. They are great for lunch boxes too.

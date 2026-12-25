@@ -75,15 +75,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 4.2
     fiber_g: 1.3
     sugar_g: 1.6
-    sodium_mg: 924
+    sodium_mg: 352
     availableCarb_g: 3
   glycemic:
     gi: 10
@@ -123,25 +114,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 0.87
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 26.3
-    nr: 57.9
-    lim: 31.6
+    score: 5
+    band: moderate
+    nrf: 34.8
+    nr: 57.8
+    lim: 23
     penalties:
       satFat: 17.7
       freeSugar: 0
-      sodium: 13.8
+      sodium: 5.3
     coverage: 0.87
     energySources:
       - name: "eggs"
@@ -214,7 +205,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Grease a medium ovenproof ceramic dish or baking tin well with the olive oil.
 2. Wash and deseed the pepper and cut into thin strips or small dice. Slice the spring onions and finely chop the parsley. Coarsely grate the trappista cheese.
-3. Crack the eggs into a large mixing bowl and add the plant-based sour cream, paprika, salt and freshly ground black pepper. Whisk by hand until smooth and slightly frothy.
+3. Crack the eggs into a large mixing bowl and add the plant-based sour cream, paprika and freshly ground black pepper. Whisk by hand until smooth and slightly frothy.
 4. Spread the pepper pieces and two-thirds of the spring onions evenly over the bottom of the greased dish.
 5. Pour over the seasoned egg mixture so it reaches everywhere, then sprinkle the top evenly with the grated cheese.
 6. Bake in the hot oven for 20–25 minutes until golden and well risen, the cheese has melted and started to brown, and the centre is set but still moist.

@@ -68,16 +68,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Dough and apple filling
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 150 g whole-wheat breadcrumbs
     group: Toasted breadcrumbs and serving
     quantity: 150
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 115.7
     fiber_g: 15.4
     sugar_g: 34.4
-    sodium_mg: 329
+    sodium_mg: 291
     availableCarb_g: 99.1
   glycemic:
     gi: 64
@@ -127,8 +117,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -139,13 +129,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.1
+    nrf: 27.4
     nr: 36.1
-    lim: 9
+    lim: 8.7
     penalties:
       satFat: 2
       freeSugar: 4.8
-      sodium: 2.1
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -222,12 +212,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins in lightly salted water until tender, then peel while hot and press through a potato ricer. Leave to cool completely to room temperature.
+1. Boil the potatoes in their skins in water until tender, then peel while hot and press through a potato ricer. Leave to cool completely to room temperature.
 2. Peel and core the apples and cut them into small cubes. Toss them in a frying pan with the honey and ground cinnamon, then cook over medium heat for 3–4 minutes until soft and the juices have evaporated. Set aside to cool.
-3. Add the flour, the whole egg and a pinch of salt to the cooled riced potato. Quickly knead into a soft, elastic dough (don't knead too long or it will turn sticky).
+3. Add the flour and the whole egg to the cooled riced potato. Quickly knead into a soft, elastic dough (don't knead too long or it will turn sticky).
 4. Roll the dough out on a floured surface to about 1 cm thick and cut into 12 equal squares. Place a heaped tablespoon of the cinnamon apple filling in the centre of each.
 5. Fold up the corners of the squares, pinch the seams together carefully, then shape into neat round dumplings with lightly floured hands.
-6. Bring a large pot of lightly salted water to the boil. Lower the dumplings in carefully and, once they rise to the surface, simmer for another 3–4 minutes. Lift out with a slotted spoon and drain well.
+6. Bring a large pot of water to the boil. Lower the dumplings in carefully and, once they rise to the surface, simmer for another 3–4 minutes. Lift out with a slotted spoon and drain well.
 7. Meanwhile, heat the olive oil in a frying pan, add the breadcrumbs and toast, stirring constantly, until golden and fragrant.
 8. Roll the drained dumplings thoroughly in the hot toasted breadcrumbs. Drizzle with the 30 g honey and serve warm.
 9. Rice the potatoes while warm, but only knead in the flour and egg once they have cooled completely, otherwise the dough absorbs extra flour and turns heavy.

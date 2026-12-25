@@ -116,14 +116,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 534
@@ -134,7 +126,7 @@ nutrition:
     carbs_g: 91.7
     fiber_g: 12.6
     sugar_g: 14.5
-    sodium_mg: 318
+    sodium_mg: 32
     availableCarb_g: 78.5
   glycemic:
     gi: 55
@@ -151,19 +143,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 48.9
+    nrf: 51.3
     nr: 53.2
-    lim: 4.3
+    lim: 2
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 2.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "couscous"
@@ -244,5 +236,4 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Bring a little water to the boil in a pot, set a sieve over it, pour in the couscous (so the bottom of the sieve does not touch the water), cover with a lid and steam it.
 3. Cut the vegetables into any size and shape you like. Sauté the eggplant in a little olive oil, add the carrot, and when it is crisp-tender add the spices, the zucchini, the pepper and the drained chickpeas and cook until done.
-4. Salt only once the vegetables are done, so they stay pleasantly crisp.
-5. Toss the steamed couscous with the sautéed vegetables and serve with tomato halves fried in a little olive oil.
+4. Toss the steamed couscous with the sautéed vegetables and serve with tomato halves fried in a little olive oil.

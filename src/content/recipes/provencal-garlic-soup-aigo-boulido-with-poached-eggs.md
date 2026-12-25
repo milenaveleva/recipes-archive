@@ -70,15 +70,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 19.2
     fiber_g: 2.2
     sugar_g: 0.5
-    sodium_mg: 767
+    sodium_mg: 185
     availableCarb_g: 16.9
   glycemic:
     gi: 66
@@ -109,26 +100,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: D
-    points: 15
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 2
     band: poor
-    nrf: 10.7
-    nr: 28.7
-    lim: 18
+    nrf: 19.6
+    nr: 28.6
+    lim: 9
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 11.8
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -207,7 +198,7 @@ createdAt: "2026-11-14"
 
 1. Peel the garlic cloves, then gently crush them with the flat of a knife blade to release their precious aromas.
 2. In a heavy-bottomed pot, heat 3 tablespoons of extra virgin olive oil. Add the garlic cloves and cook over low heat, watching constantly, for 2–3 minutes until fragrant but not browned at all.
-3. Pour in 1.2 litres of water and add the bay leaves, thyme sprigs, rosemary sprig, salt and freshly ground black pepper. Bring to a boil, then reduce the heat and simmer, covered, for 20–25 minutes so the aromas fully infuse the soup.
+3. Pour in 1.2 litres of water and add the bay leaves, thyme sprigs, rosemary sprig and freshly ground black pepper. Bring to a boil, then reduce the heat and simmer, covered, for 20–25 minutes so the aromas fully infuse the soup.
 4. While the soup cooks, drizzle the baguette slices with the remaining 1 tablespoon of olive oil and toast them in a dry pan or the oven until golden and crisp.
 5. Take the finished soup off the heat and strain it (or leave the garlic cloves in and lift out the herb sprigs). Gently poach the eggs one at a time in the simmering garlic broth for 3–4 minutes until the white is set but the yolk is still runny.
 6. To serve, place a slice of toasted baguette in the bottom of each deep plate, carefully set a poached egg on top, then ladle over the hot, fragrant garlic broth. Garnish with fresh herbs and serve immediately.

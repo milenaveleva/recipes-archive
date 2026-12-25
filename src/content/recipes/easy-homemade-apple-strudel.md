@@ -64,16 +64,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: ⅓ tsp salt
-    group: Dough
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 egg, beaten, for brushing
     group: Dough
     quantity: 1
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 55.5
     fiber_g: 5.2
     sugar_g: 31
-    sodium_mg: 112
+    sodium_mg: 48
     availableCarb_g: 49.8
   glycemic:
     gi: 60
@@ -170,13 +160,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.3
+    nrf: 7
     nr: 22.2
-    lim: 15.9
+    lim: 15.1
     penalties:
       satFat: 2.9
       freeSugar: 11.7
-      sodium: 1.4
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -248,7 +238,7 @@ createdAt: "2026-12-22"
 
 1. Stir 30 g of the honey into the lukewarm oat milk, mix in the yeast and leave it in a warm place to activate.
 2. Gently warm 7 tbsp of the olive oil and let it cool to lukewarm.
-3. Work the flour together with the warm olive oil, the salt, the yeast mixture and the rest of the dough honey. Knead it, then leave it to rise for about 1 hour, until doubled in size.
+3. Work the flour together with the warm olive oil, the yeast mixture and the rest of the dough honey. Knead it, then leave it to rise for about 1 hour, until doubled in size.
 4. For the filling, heat the remaining olive oil and toast the breadcrumbs in it with the cinnamon.
 5. Wash and peel the apples, remove the cores and dice the flesh.
 6. Add the cinnamon crumbs, the juice and grated zest of the lemon, the honey and the raisins, then mix everything together.

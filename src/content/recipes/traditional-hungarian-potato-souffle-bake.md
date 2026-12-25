@@ -83,16 +83,6 @@ ingredients:
     fdcId: 9000124
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 50.7
     fiber_g: 6.4
     sugar_g: 3.1
-    sodium_mg: 1018
+    sodium_mg: 446
     availableCarb_g: 44.3
   glycemic:
     gi: 72
@@ -144,25 +134,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 26.7
+    nrf: 31.2
     nr: 45.2
-    lim: 18.6
+    lim: 14
     penalties:
       satFat: 10.3
       freeSugar: 0.2
-      sodium: 8.1
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -181,7 +171,7 @@ nutrition:
     copper: 43
     phosphorus: 39
     riboflavin: 34
-    manganese: 32
+    manganese: 31
     zinc: 29
     vitB12: 28
     choline: 28
@@ -239,11 +229,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the potatoes well, then cook them in their skins in lightly salted water until tender, about 25–30 minutes.
+1. Wash the potatoes well, then cook them in their skins in water until tender, about 25–30 minutes.
 2. Once cooked and slightly cooled, peel them and, while still warm, press them through a potato ricer into a bowl to give a smooth, lump-free mash.
-3. Mix the 2 tablespoons of olive oil into the still lukewarm potato (the rest is for greasing the dish), along with the plant-based sour cream, 1 teaspoon of salt, freshly ground black pepper and a pinch of freshly grated nutmeg.
+3. Mix the 2 tablespoons of olive oil into the still lukewarm potato (the rest is for greasing the dish), along with the plant-based sour cream, freshly ground black pepper and a pinch of freshly grated nutmeg.
 4. Separate the eggs. Beat the yolks into the seasoned potato one at a time, then fold in two thirds (100 g) of the grated trappista.
-5. Whisk the egg whites with a pinch of salt in a clean bowl to stiff, glossy peaks.
+5. Whisk the egg whites in a clean bowl to stiff, glossy peaks.
 6. Stir a third of the whisked whites firmly into the potato to loosen it, then fold in the rest with a spatula, using gentle lifting movements so it stays airy.
 7. Preheat the oven to 180 °C (top and bottom heat). Grease a medium baking tin or ovenproof dish with the remaining olive oil and sprinkle it evenly with the breadcrumbs.
 8. Smooth the airy potato mixture into the prepared dish and sprinkle the top with the remaining 50 g of grated trappista.

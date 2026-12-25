@@ -69,16 +69,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Main ingredients
     quantity: 1
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 70.8
     fiber_g: 11.5
     sugar_g: 3.2
-    sodium_mg: 182
+    sodium_mg: 106
     availableCarb_g: 59
   glycemic:
     gi: 55
@@ -127,20 +117,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 47.6
+    nrf: 48.3
     nr: 52.4
-    lim: 4.9
+    lim: 4.1
     penalties:
       satFat: 3.1
       freeSugar: 0
-      sodium: 1.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "brown rice spaghetti"
@@ -221,9 +211,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pan of salted water to the boil. When it boils, add the spaghetti and cook for 14–15 minutes until al dente. Drain.
+1. Bring a large pan of water to the boil. When it boils, add the spaghetti and cook for 14–15 minutes until al dente. Drain.
 2. Meanwhile, cut the broccoli into florets and blitz finely in a food processor with the peeled garlic clove.
 3. When the pasta is ready, heat the olive oil in a frying pan over high heat. Add the chopped broccoli and fry for 1–2 minutes, stirring constantly. Lower the heat to medium, add the cooked pasta, the water and the white wine vinegar, and fry for another 2 minutes.
-4. Crack the 2 eggs into the pan, season with salt and pepper and cook over medium-high heat for 1 minute, stirring constantly, until the egg has set.
+4. Crack the 2 eggs into the pan, season with pepper and cook over medium-high heat for 1 minute, stirring constantly, until the egg has set.
 5. Take the pan off the heat, toss well, divide between plates and serve at once.
 6. Top with a little grated Parmesan or fresh parsley for an even richer flavour.

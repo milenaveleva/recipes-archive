@@ -85,16 +85,6 @@ ingredients:
     fdcId: 169373
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp and 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: and 1 pinch salt
-    grams: 6.4
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 333
@@ -105,7 +95,7 @@ nutrition:
     carbs_g: 31.5
     fiber_g: 5.4
     sugar_g: 6.8
-    sodium_mg: 641
+    sodium_mg: 31
     availableCarb_g: 26.1
   glycemic:
     gi: 40
@@ -116,26 +106,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.9
-    nr: 34.3
-    lim: 12.4
+    nrf: 29.8
+    nr: 34.2
+    lim: 4.4
     penalties:
       satFat: 4
       freeSugar: 0.1
-      sodium: 8.4
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -211,8 +201,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Set a sieve over a large bowl and line it with a clean tea towel or muslin. Pour in the plain yogurt and leave it in the fridge overnight. The whey drips out and only the thick cream cheese stays in the cloth. The next day, season it with a pinch of salt and pepper.
+2. Set a sieve over a large bowl and line it with a clean tea towel or muslin. Pour in the plain yogurt and leave it in the fridge overnight. The whey drips out and only the thick cream cheese stays in the cloth. The next day, season it with a pinch of pepper.
 3. Preheat the oven to 180°C. Line a baking tray with baking paper.
-4. Drain the canned chickpeas and peel the garlic. Put them in a food processor and blend until almost smooth. Add the oats, the rapeseed oil, the lemon juice and a teaspoon of salt, then blend for another 1-2 minutes until everything comes together.
+4. Drain the canned chickpeas and peel the garlic. Put them in a food processor and blend until almost smooth. Add the oats, the rapeseed oil and the lemon juice, then blend for another 1-2 minutes until everything comes together.
 5. Spread the mixture over the lined tray. Cover with another sheet of baking paper and roll it out with a rolling pin to about 3 mm thick. Remove the top paper, cut the dough into squares or any shapes you like and bake at 170-180°C for 30-35 minutes.
 6. After baking, let the crackers cool for at least 20 minutes, then serve with the homemade cream cheese. The cream cheese keeps for 4-6 days in the fridge, and the crackers for 4-5 days in an airtight container at room temperature.

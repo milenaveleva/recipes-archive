@@ -34,14 +34,6 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: baked
-  - raw: sea salt, to taste
-    group: Fries
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 170 g tomato paste
     group: Ketchup
     quantity: 170
@@ -122,14 +114,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Ketchup
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 271
@@ -140,7 +124,7 @@ nutrition:
     carbs_g: 65.7
     fiber_g: 7.2
     sugar_g: 28.7
-    sodium_mg: 496
+    sodium_mg: 115
     availableCarb_g: 58.5
   glycemic:
     gi: 51
@@ -151,26 +135,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 8
-    band: high
-    nrf: 83.1
-    nr: 100.8
-    lim: 17.6
+    score: 9
+    band: excellent
+    nrf: 89.2
+    nr: 100.7
+    lim: 11.5
     penalties:
       satFat: 0.3
       freeSugar: 9.4
-      sodium: 8
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -251,7 +235,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line one or two baking trays with parchment.
-2. Cut the sweet potatoes into fries, peeled or not, and spread them on the trays. Sprinkle with the onion powder and a little salt.
+2. Cut the sweet potatoes into fries, peeled or not, and spread them on the trays. Sprinkle with the onion powder.
 3. Bake for about 15 minutes until starting to brown underneath, flip, and bake for another 10–15 minutes, checking as ovens vary.
 4. While they bake, whisk or blend all the ketchup ingredients until smooth, then taste and adjust.
 5. Serve the hot fries with the ketchup for dipping.

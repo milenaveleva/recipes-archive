@@ -99,16 +99,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and baking
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning and baking
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 45.7
     fiber_g: 7.1
     sugar_g: 7.2
-    sodium_mg: 847
+    sodium_mg: 275
     availableCarb_g: 38.6
   glycemic:
     gi: 54
@@ -150,26 +140,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.8
+    nrf: 41.5
     nr: 52.8
-    lim: 17
+    lim: 11.3
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 8.5
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -252,10 +242,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Top and tail the green beans, cut them into 3–4 cm pieces, then cook them in lightly salted boiling water for 8–10 minutes until tender but still crisp. Drain and leave to drip well.
-2. Cook the rice in twice its volume of lightly salted water until tender, then leave it to steam, covered, for another 5 minutes.
+1. Top and tail the green beans, cut them into 3–4 cm pieces, then cook them in boiling water for 8–10 minutes until tender but still crisp. Drain and leave to drip well.
+2. Cook the rice in twice its volume of water until tender, then leave it to steam, covered, for another 5 minutes.
 3. Finely chop the onion and crush the garlic cloves. Heat the oil in a frying pan and soften the onion until translucent, take it off the heat, sprinkle with the sweet paprika, then stir in the crushed garlic and the cooked rice.
-4. Whisk the sour cream until smooth with the eggs, a pinch of salt and freshly ground black pepper.
+4. Whisk the sour cream until smooth with the eggs and a pinch of freshly ground black pepper.
 5. Lightly oil a medium baking tin or ovenproof dish. Spread half of the green beans over the bottom, smooth the paprika-onion rice on top, then cover with the rest of the green beans.
 6. Pour the egg and sour cream mixture evenly over the top, then sprinkle with the grated trappista cheese.
 7. Bake in an oven preheated to 180 °C for 30–35 minutes, until the sour cream layer has set and the cheese on top is a lovely golden brown.

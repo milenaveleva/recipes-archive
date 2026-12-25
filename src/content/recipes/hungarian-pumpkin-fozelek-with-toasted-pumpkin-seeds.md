@@ -108,16 +108,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Seasoning
     quantity: 1
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 31.9
     fiber_g: 6.8
     sugar_g: 13.4
-    sodium_mg: 1012
+    sodium_mg: 440
     availableCarb_g: 25.1
   glycemic:
     gi: 46
@@ -179,25 +169,25 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 60
+    nrf: 68.5
     nr: 78.8
-    lim: 18.8
+    lim: 10.3
     penalties:
       satFat: 3.5
       freeSugar: 0.2
-      sodium: 15.1
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "pumpkin flesh"
@@ -277,7 +267,7 @@ createdAt: "2026-12-22"
 
 1. Peel the pumpkin, scrape out the seeds and cut the flesh into 1.5–2 cm cubes. Finely chop the onion and garlic.
 2. Heat the sunflower oil in a large pot, add the onion and cook over medium heat for 4–5 minutes until translucent. Stir in the crushed garlic and the ground caraway and fry for another 30 seconds until fragrant.
-3. Take the pot off the heat, stir in the sweet paprika, then add the pumpkin cubes. Return to the heat, add the bay leaves, salt and black pepper and pour in the warm vegetable broth. Cover and cook over medium heat for about 15 minutes until tender.
+3. Take the pot off the heat, stir in the sweet paprika, then add the pumpkin cubes. Return to the heat, add the bay leaves and black pepper and pour in the warm vegetable broth. Cover and cook over medium heat for about 15 minutes until tender.
 4. When the pumpkin is soft, remove the bay leaves. Scoop 2–3 ladles of pumpkin into a separate bowl, purée with a stick blender or fork and stir it back into the pot; this gives the főzelék its naturally creamy thickness.
 5. In a small bowl whisk the plant-based sour cream with the flour and 1–2 tbsp of the hot cooking liquid until smooth. Drizzle this into the gently simmering főzelék, stirring constantly, then add the apple cider vinegar for a gently tangy balance. Simmer over low heat for another 2–3 minutes until silky and thick.
 6. Heat a dry frying pan, add the pumpkin seeds and toast over medium heat, shaking constantly, for 2–3 minutes until golden and fragrant, then tip onto a plate straight away so they do not burn.

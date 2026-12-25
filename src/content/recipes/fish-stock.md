@@ -120,16 +120,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 2.5 l cold water
     quantity: 2.5
     unit: l
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 2.1
     fiber_g: 0.3
     sugar_g: 0.7
-    sodium_mg: 114
+    sodium_mg: 88
     availableCarb_g: 1.7
   glycemic:
     gi: 33
@@ -162,25 +152,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 32.7
+    nrf: 34.5
     nr: 45.7
-    lim: 13
+    lim: 11.2
     penalties:
       satFat: 4.6
       freeSugar: 0.5
-      sodium: 8
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -243,5 +233,5 @@ createdAt: "2026-12-22"
 
 1. Fillet the fish and cut the trimmings and heads into smaller pieces. Put them in a bowl and rinse thoroughly in cold water to remove any impurities.
 2. Cut the celery, parsley root, fennel, leek and onion into roughly 1 cm cubes. Halve the mushrooms.
-3. Heat the olive oil in a stockpot over medium heat. Add the parsley root, leek, onion and celery and fry for 2 minutes, stirring constantly. Add the fennel and fry for another minute. Finally add the mushrooms, the salt, the broth and the lemon juice, and boil until the liquid has reduced to a third.
+3. Heat the olive oil in a stockpot over medium heat. Add the parsley root, leek, onion and celery and fry for 2 minutes, stirring constantly. Add the fennel and fry for another minute. Finally add the mushrooms, the broth and the lemon juice, and boil until the liquid has reduced to a third.
 4. Add the fish bones and heads and pour in just enough cold water to cover. Bring to the boil, then immediately turn the heat to the lowest setting and skim the foam off the surface with a spoon. Add the peppercorns and simmer uncovered on the lowest possible heat for 40 minutes. Strain through a fine sieve into a clean pot and boil over medium heat until reduced to about 2 litres.

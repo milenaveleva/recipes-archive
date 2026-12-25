@@ -56,16 +56,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 257
@@ -76,7 +66,7 @@ nutrition:
     carbs_g: 44.5
     fiber_g: 4.5
     sugar_g: 20.6
-    sodium_mg: 16
+    sodium_mg: 1
     availableCarb_g: 39.9
   glycemic:
     gi: 59
@@ -99,13 +89,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.1
+    nrf: 17.4
     nr: 28.5
-    lim: 11.4
+    lim: 11.1
     penalties:
       satFat: 1.5
       freeSugar: 9.6
-      sodium: 0.3
+      sodium: 0
     coverage: 1
     energySources:
       - name: "quick rolled oats"
@@ -150,7 +140,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -168,7 +157,7 @@ createdAt: "2026-12-22"
 1. Chop the dried cranberries into small, hazelnut-sized pieces. If they are very dry, soak them overnight in apple juice, orange juice or just water to soften.
 2. Preheat the oven to 180 °C. Heat a dry frying pan over medium heat, add the hazelnuts and toast them, shaking the pan constantly, until fragrant. Tip into a bowl, let cool, then chop coarsely.
 3. Wipe the pan with kitchen paper, add the oats and toast until light golden. Keep stirring, because burnt oats and hazelnuts taste bitter.
-4. Line a baking tin of about 25 × 15 cm with baking paper. Mix the toasted hazelnuts and oats with the flour and salt. Add the cranberries (drained well if soaked), drizzle over the honey and work everything into a sticky mass; your hands are the easiest tool.
+4. Line a baking tin of about 25 × 15 cm with baking paper. Mix the toasted hazelnuts and oats with the flour. Add the cranberries (drained well if soaked), drizzle over the honey and work everything into a sticky mass; your hands are the easiest tool.
 5. Press the mixture evenly into the lined tin (the bottom of an oiled glass helps to compact it). Press it down firmly, then bake in the hot oven for 20–25 minutes.
 6. Take it out of the oven and let it cool completely in the tin. Then lift it out using the baking paper and cut into bars, squares or triangles.
 7. Leftover bars keep longer in the freezer.

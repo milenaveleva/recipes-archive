@@ -61,16 +61,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp salt
-    group: Seasoning and baking
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning and baking
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 76.6
     fiber_g: 10.4
     sugar_g: 4.9
-    sodium_mg: 2060
+    sodium_mg: 916
     availableCarb_g: 66.3
   glycemic:
     gi: 70
@@ -161,26 +151,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 47.6
-    lim: 19.9
+    score: 5
+    band: moderate
+    nrf: 34.5
+    nr: 47.5
+    lim: 13.1
     penalties:
       satFat: 7.2
       freeSugar: 0.4
-      sodium: 12.3
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -263,13 +253,13 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash and peel the potatoes and cut them into even cubes. Boil in lightly salted water for about 20 minutes until completely tender, then drain well. Let the steam evaporate so as little excess moisture as possible stays in them.
-2. While still warm, press them through a potato ricer into a large mixing bowl. Stir in the 3 tbsp olive oil. Season with half of the salt, freshly ground black pepper and the ground nutmeg.
+1. Wash and peel the potatoes and cut them into even cubes. Boil in water for about 20 minutes until completely tender, then drain well. Let the steam evaporate so as little excess moisture as possible stays in them.
+2. While still warm, press them through a potato ricer into a large mixing bowl. Stir in the 3 tbsp olive oil. Season with half of the freshly ground black pepper and the ground nutmeg.
 3. Let the mash cool to lukewarm. Then mix in 2 egg yolks (set the whites aside for the breading), the 60 g flour and the finely grated smoked parenyica. Knead into a smooth mixture you can shape.
 4. With lightly floured hands, shape the potato mixture into even cylinders or batons about 5–6 cm long and 2–3 cm thick.
-5. Beat the remaining whole egg and the 2 reserved egg whites in a deep plate with a pinch of salt. Put the breadcrumbs on another plate. Roll the croquettes in the beaten egg, then coat them thoroughly in the breadcrumbs.
+5. Beat the remaining whole egg and the 2 reserved egg whites in a deep plate. Put the breadcrumbs on another plate. Roll the croquettes in the beaten egg, then coat them thoroughly in the breadcrumbs.
 6. Preheat the oven to 200 °C (180 °C fan). Line a large baking tray with baking paper and brush it with half of the olive oil. Arrange the breaded croquettes on the tray with space between them so they do not touch.
 7. Brush or drizzle the tops of the croquettes with the remaining olive oil. Bake in the hot oven for 22–25 minutes, carefully turning them once halfway, until golden and crisp on all sides.
-8. While the croquettes bake, stir the finely crushed garlic, the freshly chopped parsley and the remaining salt into the cold sour cream. Serve the hot, crisp croquettes with the cold dip.
+8. While the croquettes bake, stir the finely crushed garlic and the freshly chopped parsley into the cold sour cream. Serve the hot, crisp croquettes with the cold dip.
 9. Letting the boiled potatoes steam dry is the key to the right texture: if they stay wet they take up too much flour and the croquettes turn heavy.
 10. Brushing the croquettes with oil before baking gives them a crisp golden crust without soaking them in fat.

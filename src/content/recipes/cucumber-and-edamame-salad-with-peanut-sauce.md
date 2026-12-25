@@ -55,16 +55,6 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: raw
-  - raw: ⅛ tsp salt
-    group: Salad
-    quantity: 0.125
-    unit: tsp
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 10 g coriander, fresh, chopped
     group: Salad
     quantity: 10
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 35.5
     fiber_g: 9.2
     sugar_g: 19.2
-    sodium_mg: 513
+    sodium_mg: 437
     availableCarb_g: 26.3
   glycemic:
     gi: 36
@@ -168,7 +158,7 @@ nutrition:
     measuredGiPct: 33
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -180,13 +170,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
+    nrf: 33.8
     nr: 47.2
-    lim: 14
+    lim: 13.4
     penalties:
       satFat: 6.3
       freeSugar: 3.4
-      sodium: 4.3
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -261,6 +251,6 @@ createdAt: "2026-12-22"
 
 1. Boil the edamame in a small pan of water for about 5 minutes, then drain and cool them under cold running water.
 2. For the sauce, blend or whisk the peanut butter, soy sauce, lime juice, honey, finely grated ginger and water until smooth, adding a splash more water if it is too thick to pour.
-3. Put the cucumber, cabbage and edamame in a salad bowl with the vinegar and salt, add half the peanut sauce and toss thoroughly.
+3. Put the cucumber, cabbage and edamame in a salad bowl with the vinegar, add half the peanut sauce and toss thoroughly.
 4. Add as much of the remaining sauce as you like, then scatter over the peanuts and coriander and serve.
 5. Half the bowl makes a light lunch for one.

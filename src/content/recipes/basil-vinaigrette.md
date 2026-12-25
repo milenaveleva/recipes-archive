@@ -74,15 +74,6 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 286
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 3.3
     fiber_g: 0.6
     sugar_g: 1.3
-    sodium_mg: 28
+    sodium_mg: 3
     availableCarb_g: 2.7
   glycemic:
     gi: 58
@@ -117,13 +108,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.6
+    nrf: 8
     nr: 15.6
-    lim: 8
+    lim: 7.6
     penalties:
       satFat: 7.4
       freeSugar: 0.1
-      sodium: 0.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -184,6 +175,6 @@ createdAt: "2026-12-22"
 
 1. Peel the garlic cloves and the shallots and chop them finely. Wash the basil leaves and gently pat them dry with kitchen paper.
 2. Put the garlic, shallots, basil, lemon juice, cider vinegar and extra virgin olive oil in a blender.
-3. Add the salt and freshly ground white pepper, then blend everything until smooth and emulsified.
+3. Add the freshly ground white pepper, then blend everything until smooth and emulsified.
 4. Pour the finished vinaigrette into a clean jar and keep it in the fridge until serving.
 5. This dressing is excellent with fresh garden salads, tomato dishes or roasted vegetables. It keeps for 3–4 days in the fridge.

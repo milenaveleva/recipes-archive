@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: For the dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 240 ml lukewarm water
     group: For the dough
     quantity: 240
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 162.9
     fiber_g: 24.2
     sugar_g: 6.9
-    sodium_mg: 2066
+    sodium_mg: 922
     availableCarb_g: 138.7
   glycemic:
     gi: 64
@@ -162,25 +152,25 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 9
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24
+    nrf: 27.6
     nr: 39.6
-    lim: 15.6
+    lim: 12
     penalties:
       satFat: 8.9
       freeSugar: 0.2
-      sodium: 6.5
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -263,7 +253,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, dried yeast, salt and honey. Add 240 ml lukewarm water and the olive oil (keep a little back for brushing), then knead into a smooth, elastic dough in about 8–10 minutes.
+1. In a large bowl, mix the flour, dried yeast and honey. Add 240 ml lukewarm water and the olive oil (keep a little back for brushing), then knead into a smooth, elastic dough in about 8–10 minutes.
 2. Shape the dough into a smooth ball, put it in a lightly oiled bowl, cover with a tea towel and leave to rise in a warm place for 45–60 minutes, until doubled in size.
 3. In a bowl, mix the creamy ricotta, the diced mozzarella and the grated parmesan. Stir in the finely chopped fresh basil and a pinch of ground black pepper.
 4. For the dipping sauce, mix the chopped tomatoes with the crushed garlic and warm them gently in a small saucepan.

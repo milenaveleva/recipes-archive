@@ -108,16 +108,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 77.5
     fiber_g: 10.9
     sugar_g: 13
-    sodium_mg: 811
+    sodium_mg: 239
     availableCarb_g: 66.6
   glycemic:
     gi: 59
@@ -161,7 +151,7 @@ nutrition:
     measuredGiPct: 2
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -171,15 +161,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 19.4
+    score: 3
+    band: low
+    nrf: 23.3
     nr: 30.5
-    lim: 11.1
+    lim: 7.2
     penalties:
       satFat: 5.1
       freeSugar: 0.5
-      sodium: 5.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -262,10 +252,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper. Peel the beetroot and cut it into small bite-sized cubes. Crush the garlic and cut the red onion into thin wedges.
-2. Toss the beetroot and onion with 2 tablespoons of the olive oil, the crushed garlic and half of the salt and pepper. Spread evenly on the tray and roast for 25–30 minutes, until the beetroot is tender and caramelised.
-3. While the vegetables roast, pour twice the volume of lightly salted hot water (about 500 ml) over the bulgur. Cover and cook over low heat for 10–12 minutes, then take off the heat and leave covered for another 10 minutes until all the liquid is absorbed. Fluff the grains with a fork.
+2. Toss the beetroot and onion with 2 tablespoons of the olive oil, the crushed garlic and half of the pepper. Spread evenly on the tray and roast for 25–30 minutes, until the beetroot is tender and caramelised.
+3. While the vegetables roast, pour twice the volume of hot water (about 500 ml) over the bulgur. Cover and cook over low heat for 10–12 minutes, then take off the heat and leave covered for another 10 minutes until all the liquid is absorbed. Fluff the grains with a fork.
 4. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, then chop roughly.
-5. In a small bowl, whisk the remaining 2 tablespoons of olive oil with the balsamic vinegar, honey and the remaining salt and pepper.
+5. In a small bowl, whisk the remaining 2 tablespoons of olive oil with the balsamic vinegar, honey and the pepper.
 6. In a large bowl, toss the still-warm bulgur with the roasted beetroot and onion, then pour over the balsamic dressing.
 7. Just before serving, gently fold in the rocket, crumble the goat cheese over the top and scatter with the toasted walnuts. Serve warm or lukewarm.
 8. With pre-cooked vacuum-packed beetroot the roasting time halves to about 12–15 minutes.

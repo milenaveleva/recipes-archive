@@ -111,16 +111,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Curry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -161,7 +151,7 @@ nutrition:
     carbs_g: 102.5
     fiber_g: 10.3
     sugar_g: 10.8
-    sodium_mg: 702
+    sodium_mg: 130
     availableCarb_g: 92.1
   glycemic:
     gi: 61
@@ -172,26 +162,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.8
+    nrf: 26.6
     nr: 34.8
-    lim: 12
+    lim: 8.2
     penalties:
       satFat: 7.2
       freeSugar: 0
-      sodium: 4.7
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -275,10 +265,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Wash the leeks thoroughly and slice the white and light green parts into 1 cm rings. Peel and finely grate the garlic and ginger.
-3. Bring the rice to the boil in twice its volume of lightly salted water, then cover and cook over low heat for about 25 minutes until it has absorbed all the water. Turn off the heat and leave covered to rest.
+3. Bring the rice to the boil in twice its volume of water, then cover and cook over low heat for about 25 minutes until it has absorbed all the water. Turn off the heat and leave covered to rest.
 4. Heat the olive oil in a deep frying pan. Add the leeks and cook over medium heat for 5–6 minutes until softened and lightly caramelised.
 5. Add the grated garlic and ginger and fry for 1 more minute to release their aroma. Stir in the garam masala, turmeric and cumin and toss for 30 seconds.
-6. Pour in the coconut milk and chopped tomatoes, then stir in the chickpeas. Season with the salt.
+6. Pour in the coconut milk and chopped tomatoes, then stir in the chickpeas.
 7. Bring to the boil, then simmer over low heat, stirring now and then, for 15–18 minutes until the leeks are meltingly soft and the curry has thickened to a silky sauce.
 8. Take the curry off the heat and squeeze in the fresh lime juice for a bright citrus note. Spoon the warm rice onto plates, top with the creamy leek and chickpea curry and finish with plenty of chopped fresh coriander.
 9. The gentle, natural sweetness of the leeks complements the warm spices beautifully. For more heat, add a pinch of chilli flakes when frying the spices.

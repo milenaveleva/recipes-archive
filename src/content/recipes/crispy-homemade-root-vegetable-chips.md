@@ -1,6 +1,6 @@
 ---
 title: Crispy Homemade Root Vegetable Chips
-description: Thinly sliced carrot, beetroot, parsley root, parsnip and celeriac, deep-fried until golden and crisp and sprinkled with salt.
+description: Thinly sliced carrot, beetroot, parsley root, parsnip and celeriac, deep-fried until golden and crisp.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12315_1777208626664_root-vegetable-chips_de765743.jpg
 source:
   name: kifli.hu
@@ -63,17 +63,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt (to taste)
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    note: to taste
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 358
@@ -84,7 +73,7 @@ nutrition:
     carbs_g: 35.6
     fiber_g: 8.7
     sugar_g: 14.5
-    sodium_mg: 207
+    sodium_mg: 168
     availableCarb_g: 24.3
   glycemic:
     gi: 52
@@ -107,13 +96,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64
+    nrf: 64.4
     nr: 69.9
-    lim: 5.9
+    lim: 5.4
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "sunflower oil, for deep-frying"
@@ -190,6 +179,6 @@ createdAt: "2026-12-22"
 2. Heat plenty of oil to 160 °C in a deep pan or deep-fryer.
 3. Fry the vegetable slices in small batches until light golden. Take care not to overcrowd the pan.
 4. The carrot and beetroot take about 3–4 minutes, while the parsley root, celeriac and parsnip need 5–6 minutes to turn crisp.
-5. Lift the chips onto a tray lined with kitchen paper to soak up the excess oil. Sprinkle with a little salt while still hot and toss gently.
+5. Lift the chips onto a tray lined with kitchen paper to soak up the excess oil. Toss gently.
 6. A mandoline gives the most even slices, so all the chips cook at the same rate.
 7. Experiment with seasonings: smoked paprika or a little rosemary go very well with them.

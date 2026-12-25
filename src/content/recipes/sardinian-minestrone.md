@@ -153,13 +153,6 @@ ingredients:
     fdcId: 9000139
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: ground black pepper, to taste
     item: ground black pepper
     note: to taste
@@ -177,7 +170,7 @@ nutrition:
     carbs_g: 90
     fiber_g: 23.1
     sugar_g: 17.3
-    sodium_mg: 829
+    sodium_mg: 543
     availableCarb_g: 66.7
   glycemic:
     gi: 47
@@ -201,13 +194,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.8
-    nr: 57.6
-    lim: 8.7
+    nrf: 50.7
+    nr: 57.5
+    lim: 6.9
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 5.3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -296,5 +289,5 @@ createdAt: "2026-11-14"
 1. Soak the beans and chickpeas in water for 8–16 hours, ideally overnight. Then drain and rinse thoroughly.
 2. In a large pot, heat 3 tablespoons of olive oil over medium heat. Add the onion, carrots and celery and sweat for 5 minutes until softened. Add the garlic and cook for another 20 seconds.
 3. Stir in the tomatoes, potatoes, fennel, herbs and the rinsed legumes. Pour in enough water to cover everything by about 2–3 cm (about 1.5–2 litres). Bring to the boil, then lower the heat and cook uncovered for about 1½ hours, until the beans are tender. Top up with water if needed as it evaporates.
-4. Stir in the tarhonya (or fregula), season with salt and pepper. Cook for another 10-12 minutes until the pasta is tender.
+4. Stir in the tarhonya (or fregula), season with pepper. Cook for another 10-12 minutes until the pasta is tender.
 5. To serve, drizzle 1 tablespoon of olive oil into each bowl, ladle in the soup and sprinkle generously with grated Pecorino Romano.

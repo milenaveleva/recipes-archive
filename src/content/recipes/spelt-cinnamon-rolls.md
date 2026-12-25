@@ -87,16 +87,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 1¼ tsp salt
-    group: Pantry staples
-    quantity: 1.25
-    unit: tsp
-    item: salt
-    grams: 7.5
-    milliliters: 6.161149999999999
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 370
@@ -107,7 +97,7 @@ nutrition:
     carbs_g: 53.8
     fiber_g: 6.2
     sugar_g: 11.6
-    sodium_mg: 386
+    sodium_mg: 28
     availableCarb_g: 47.5
   glycemic:
     gi: 60
@@ -118,8 +108,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 26
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -130,13 +120,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.1
-    nr: 26.3
-    lim: 13.2
+    nrf: 17.2
+    nr: 26.2
+    lim: 9
     penalties:
       satFat: 3.1
       freeSugar: 5.6
-      sodium: 4.5
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole spelt flour"
@@ -150,8 +140,8 @@ nutrition:
   micronutrients:
     manganese: 17
     vitE: 16
-    iron: 15
     magnesium: 15
+    iron: 14
   processing:
     minimallyProcessedPct: 97.2
     ultraProcessedPct: 2.8
@@ -202,7 +192,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. The day before baking, separate one of the eggs; cover the yolk and refrigerate it until the next day. Pour 180 ml room-temperature oat milk into a bowl, crumble in the yeast and dissolve it. Add 425 g of the flour, 40 g of the honey, 3 tbsp of the olive oil, the salt, the egg white and the other whole egg.
+1. The day before baking, separate one of the eggs; cover the yolk and refrigerate it until the next day. Pour 180 ml room-temperature oat milk into a bowl, crumble in the yeast and dissolve it. Add 425 g of the flour, 40 g of the honey, 3 tbsp of the olive oil, the egg white and the other whole egg.
 2. Knead with the dough hook of a stand mixer for about 10 minutes until shiny and elastic (don't worry if it is a little sticky; do not add more flour). Shape into a ball, cover and leave to rise in the fridge overnight.
 3. The next day, grease the baking tin with the greasing oil. Dust the work surface with the remaining flour and roll the dough into a square of about 40 × 40 cm. Brush the dough with the remaining 3½ tbsp olive oil. Mix the remaining 60 g honey with the cinnamon and spread it evenly over the dough.
 4. Roll the dough up tightly from the bottom edge, then cut it with a sharp knife into 8 slices about 5 cm wide. Place the rolls in the tin cut side down, cover and leave to rise for another hour.

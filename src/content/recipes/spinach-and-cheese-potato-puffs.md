@@ -109,16 +109,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 25.1
     fiber_g: 3.4
     sugar_g: 2.4
-    sodium_mg: 205
+    sodium_mg: 167
     availableCarb_g: 21.6
   glycemic:
     gi: 63
@@ -156,20 +146,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
+    nrf: 36.5
     nr: 47.8
-    lim: 11.9
+    lim: 11.3
     penalties:
       satFat: 8.7
       freeSugar: 0
-      sodium: 3.3
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -249,10 +239,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins in salted water (about 30-35 minutes), then leave them to cool completely (it is worth doing this up to 6 hours ahead). Peel the cooled potatoes and grate them finely.
+1. Boil the potatoes in their skins in water (about 30-35 minutes), then leave them to cool completely (it is worth doing this up to 6 hours ahead). Peel the cooled potatoes and grate them finely.
 2. Chop the onion finely and the baby spinach roughly. Heat the olive oil and rapeseed oil in a frying pan and soften the onion for 3-4 minutes. Add the spinach, take the pan off the heat, stir and leave to cool for 5 minutes.
 3. Preheat the oven to 180-185 °C and line a baking tray with baking parchment. Finely grate the Edam.
-4. In a large bowl, mix the grated potato, the spinach and onion mixture, the egg yolks, the oat milk, the grated cheese, the flour and the spices (nutmeg, salt, pepper). Work the mixture together thoroughly.
+4. In a large bowl, mix the grated potato, the spinach and onion mixture, the egg yolks, the oat milk, the grated cheese, the flour and the spices (nutmeg, pepper). Work the mixture together thoroughly.
 5. Spoon the mixture into a piping bag and pipe puffs about 3-4 cm across and 3 cm high onto the tray. Without a piping bag you can shape small mounds with two spoons.
 6. Bake in the preheated oven for 20-25 minutes until golden brown. Serve immediately, while hot.
 7. It is worth cooking the potatoes the day before: cold, drier potatoes are easier to work with and the puffs keep their shape better.

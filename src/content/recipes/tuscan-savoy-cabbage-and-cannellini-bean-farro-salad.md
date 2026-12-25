@@ -82,16 +82,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Seasoning and dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Seasoning and dressing
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 90.7
     fiber_g: 15.5
     sugar_g: 16.9
-    sodium_mg: 800
+    sodium_mg: 227
     availableCarb_g: 75
   glycemic:
     gi: 56
@@ -133,25 +123,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 6
-    band: moderate
-    nrf: 44
-    nr: 53.6
-    lim: 9.6
+    score: 7
+    band: high
+    nrf: 48.2
+    nr: 53.5
+    lim: 5.3
     penalties:
       satFat: 3.5
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "farro"
@@ -236,10 +226,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the cannellini beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Rinse the farro well under cold water, then cook in plenty of lightly salted boiling water for about 20–25 minutes until tender but still pleasantly chewy. Drain and leave to cool slightly.
-3. Cut out the thick central ribs of the savoy cabbage and slice the leaves into thin strips. Heat 1 tablespoon extra virgin olive oil in a large frying pan, add the finely chopped garlic, then the shredded cabbage. Cook over medium heat for 3–4 minutes until it wilts and softens but keeps its bright green colour. Season with salt and pepper.
+2. Rinse the farro well under cold water, then cook in plenty of boiling water for about 20–25 minutes until tender but still pleasantly chewy. Drain and leave to cool slightly.
+3. Cut out the thick central ribs of the savoy cabbage and slice the leaves into thin strips. Heat 1 tablespoon extra virgin olive oil in a large frying pan, add the finely chopped garlic, then the shredded cabbage. Cook over medium heat for 3–4 minutes until it wilts and softens but keeps its bright green colour. Season with pepper.
 4. Rinse the canned cannellini beans and drain them well. Slice the sun-dried tomatoes into thin strips.
-5. Mix the dressing in a small bowl: the remaining 3 tablespoons extra virgin olive oil, the freshly squeezed juice and finely grated zest of the lemon, a pinch of salt and freshly ground black pepper.
+5. Mix the dressing in a small bowl: the remaining 3 tablespoons extra virgin olive oil, the freshly squeezed juice and finely grated zest of the lemon and a pinch of freshly ground black pepper.
 6. In a large salad bowl, toss together the warm cooked farro, the sautéed cabbage, the rinsed cannellini beans and the sun-dried tomatoes. Pour over the lemon and olive oil dressing and mix gently.
 7. Just before serving, scatter with freshly shaved Parmesan. Serve warm or at room temperature as a filling main course.
 8. The salad makes an excellent lunch the next day, as the farro grains soak up the lemony, seasoned dressing.

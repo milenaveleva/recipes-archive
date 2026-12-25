@@ -80,16 +80,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning
     quantity: 1
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 29
     fiber_g: 8.5
     sugar_g: 18.5
-    sodium_mg: 843
+    sodium_mg: 271
     availableCarb_g: 18.6
   glycemic:
     gi: 35
@@ -121,26 +111,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 2
     band: poor
-    nrf: 12.7
-    nr: 35.3
-    lim: 22.6
+    nrf: 19.3
+    nr: 35.2
+    lim: 16
     penalties:
       satFat: 10.6
       freeSugar: 2.2
-      sodium: 9.8
+      sodium: 3.2
     coverage: 0.87
     energySources:
       - name: "gorgonzola or other blue cheese"
@@ -219,7 +209,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper. Wash the aubergines, trim off the stalks, then cut lengthways into slices about 1.5–2 cm thick. Score the cut surfaces lightly in a criss-cross pattern with a sharp knife.
-2. Lay the aubergine slices on the tray, sprinkle with the salt, then brush both sides generously with extra virgin olive oil. Roast for about 20–25 minutes until golden and tender.
+2. Lay the aubergine slices on the tray, then brush both sides generously with extra virgin olive oil. Roast for about 20–25 minutes until golden and tender.
 3. While the aubergine roasts, wash and core the pears, then cut into thin wedges. Roughly chop the walnuts and crumble the gorgonzola into smaller pieces.
 4. Take the part-roasted aubergine out of the oven. Arrange the thin pear slices on top, crumble over the creamy gorgonzola, and sprinkle with the chopped walnuts, fresh thyme and freshly ground black pepper.
 5. Drizzle a little honey over the slices, then return to the oven for another 8–10 minutes, until the cheese has melted and browned nicely and the walnuts are fragrant. Serve fresh and warm, on its own or with a crusty baguette.

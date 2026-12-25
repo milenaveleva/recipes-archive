@@ -98,16 +98,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: For frying and seasoning
     quantity: 0.5
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 32.9
     fiber_g: 5.9
     sugar_g: 4.7
-    sodium_mg: 1194
+    sodium_mg: 612
     availableCarb_g: 24.2
   glycemic:
     gi: 41
@@ -159,25 +149,25 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 4
-    band: low
-    nrf: 30.3
+    score: 5
+    band: moderate
+    nrf: 35.6
     nr: 51
-    lim: 20.7
+    lim: 15.4
     penalties:
       satFat: 9.5
       freeSugar: 0.3
-      sodium: 10.9
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "Trappista cheese"
@@ -194,8 +184,8 @@ nutrition:
     vitE: 49
     phosphorus: 41
     selenium: 41
-    calcium: 34
     copper: 34
+    calcium: 33
     riboflavin: 30
     zinc: 29
     vitC: 25
@@ -259,9 +249,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation:** Peel the celeriac and onion, then grate them on the large holes of a grater into a bowl. Sprinkle with a little salt, leave for 10 minutes, then squeeze out the excess liquid thoroughly.
+1. **Preparation:** Peel the celeriac and onion, then grate them on the large holes of a grater into a bowl. Leave for 10 minutes, then squeeze out the excess liquid thoroughly.
 2. Crush the garlic cloves: set aside 2 cloves for the plant-based sour cream dip and add 2 cloves to the squeezed celeriac base.
-3. **Making the fritter mixture and frying:** Mix the grated Trappista cheese, eggs, whole-wheat flour, breadcrumbs, finely chopped fresh parsley, marjoram, salt and freshly ground black pepper into the grated celeriac. Shape the mixture into flat patties the size of a palm. If it is too soft, add a little more breadcrumbs.
+3. **Making the fritter mixture and frying:** Mix the grated Trappista cheese, eggs, whole-wheat flour, breadcrumbs, finely chopped fresh parsley, marjoram and freshly ground black pepper into the grated celeriac. Shape the mixture into flat patties the size of a palm. If it is too soft, add a little more breadcrumbs.
 4. In a frying pan, heat sunflower oil over medium heat. Place the patties in and fry for 4-5 minutes per side until beautifully golden brown and crisp and the cheese has melted inside. Drain them on paper towels.
-5. **Serving:** Mix the plant-based sour cream with the 2 reserved cloves of crushed garlic and a pinch of salt. Serve the hot, crispy cheesy celeriac fritters immediately with the cool garlic dip.
+5. **Serving:** Mix the plant-based sour cream with the 2 reserved cloves of crushed garlic. Serve the hot, crispy cheesy celeriac fritters immediately with the cool garlic dip.
 6. Squeezing out the celeriac thoroughly is the key to a crispy result: the less moisture left in it, the easier it is to shape and the better the crust it gets during frying.

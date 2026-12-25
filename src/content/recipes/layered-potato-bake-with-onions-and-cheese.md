@@ -99,16 +99,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1.5 tsp fine salt
-    group: Spices and fat
-    quantity: 1.5
-    unit: tsp
-    item: fine salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1/2 tsp ground black pepper
     group: Spices and fat
     quantity: 0.5
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 60.5
     fiber_g: 8.8
     sugar_g: 8.6
-    sodium_mg: 1294
+    sodium_mg: 435
     availableCarb_g: 51.7
   glycemic:
     gi: 62
@@ -151,25 +141,25 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 4
-    band: low
-    nrf: 28.5
+    score: 5
+    band: moderate
+    nrf: 35.3
     nr: 49.9
-    lim: 21.4
+    lim: 14.6
     penalties:
       satFat: 11.1
       freeSugar: 0
-      sodium: 10.3
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -252,9 +242,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C (top and bottom heat). Wash and peel the potatoes, then cut them into even slices about half a centimetre thick. Peel the onions and red onions and cut them into thin rings or half-rings.
-2. Heat most of the olive oil in a wide frying pan over medium heat, keeping a little back for the dish. Add the sliced onions and red onions with a pinch of salt, and cook for 8–10 minutes until translucent, lightly golden and sweet. Take the pan off the heat.
-3. In a bowl, stir the sour cream smooth with the crushed garlic, the salt, the ground black pepper, the sweet paprika and the ground caraway.
-4. Thinly grease a medium tray or ovenproof dish with the reserved olive oil. Arrange half the potato slices over the bottom, salt them lightly, then spread half of the golden onion mixture on top.
+2. Heat most of the olive oil in a wide frying pan over medium heat, keeping a little back for the dish. Add the sliced onions and red onions, and cook for 8–10 minutes until translucent, lightly golden and sweet. Take the pan off the heat.
+3. In a bowl, stir the sour cream smooth with the crushed garlic, the ground black pepper, the sweet paprika and the ground caraway.
+4. Thinly grease a medium tray or ovenproof dish with the reserved olive oil. Arrange half the potato slices over the bottom, then spread half of the golden onion mixture on top.
 5. Spoon over half of the seasoned sour cream, then cover with the remaining potato slices and the rest of the onions. Finally, smooth the remaining sour cream over the top and sprinkle evenly with the grated trappista cheese.
 6. Cover the dish with foil and bake at 190 °C for 35 minutes so the potatoes steam until tender. Then remove the foil, raise the temperature to 200 °C and bake for another 15–20 minutes, until the cheese on top is beautifully browned, golden and bubbling.
 7. Take the dish out of the oven and let it rest for 5–10 minutes before cutting so the layers set. Sprinkle with finely chopped fresh parsley, cut into squares and serve hot as a vegetarian main or as a side dish.

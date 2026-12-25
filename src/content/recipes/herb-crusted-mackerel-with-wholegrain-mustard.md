@@ -110,16 +110,6 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 525
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 40.8
     fiber_g: 4.9
     sugar_g: 3.9
-    sodium_mg: 508
+    sodium_mg: 432
     availableCarb_g: 35.8
   glycemic:
     gi: 64
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
+    nrf: 42.1
     nr: 51
-    lim: 9.5
+    lim: 8.9
     penalties:
       satFat: 5.1
       freeSugar: 0.2
-      sodium: 4.2
+      sodium: 3.6
     coverage: 0.95
     energySources:
       - name: "mackerel fillets"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the olive oil with the wholegrain mustard and the lime juice. Finely chop the herbs (thyme, sage, parsley) and the chilli and add them to the marinade. Season with salt and pepper to taste.
+1. In a bowl, mix the olive oil with the wholegrain mustard and the lime juice. Finely chop the herbs (thyme, sage, parsley) and the chilli and add them to the marinade. Season with pepper to taste.
 2. Rinse the mackerel fillets, pat them dry and coat them thoroughly on all sides with the herb mixture.
 3. Heat a frying pan over medium heat. Lay the fish in it skin side down first. Fry for 2 minutes, then turn and fry the other side for another 2 minutes (the time depends on the thickness of the fillets).
 4. Serve straight away with boiled or crushed potatoes. Drizzle the fish with a little extra lime juice at the table if you like.

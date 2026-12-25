@@ -116,16 +116,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: For the dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp ground black pepper
     group: For the dressing and seasoning
     quantity: 0.5
@@ -146,7 +136,7 @@ nutrition:
     carbs_g: 36
     fiber_g: 12.9
     sugar_g: 6.5
-    sodium_mg: 1272
+    sodium_mg: 699
     availableCarb_g: 22.4
   glycemic:
     gi: 31
@@ -157,26 +147,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.4
-    nr: 65.4
-    lim: 19.9
+    score: 7
+    band: high
+    nrf: 50.5
+    nr: 65.3
+    lim: 14.8
     penalties:
       satFat: 8.4
       freeSugar: 0.1
-      sodium: 11.3
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "borlotti beans"
@@ -190,7 +180,7 @@ nutrition:
   micronutrients:
     vitC: 116
     vitK: 79
-    copper: 59
+    copper: 58
     manganese: 50
     folate: 45
     riboflavin: 40
@@ -263,10 +253,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the borlotti beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Preheat the oven to 200 °C. Halve and deseed the kápia peppers and cut them into finger-wide strips. Toss with a little olive oil and a pinch of salt, spread on a lined baking tray and roast for about 20–25 minutes until soft and caramelised at the edges.
+2. Preheat the oven to 200 °C. Halve and deseed the kápia peppers and cut them into finger-wide strips. Toss with a little olive oil, spread on a lined baking tray and roast for about 20–25 minutes until soft and caramelised at the edges.
 3. Toast the walnuts in a dry pan over medium heat for 2–3 minutes until fragrant. Once cooled, chop them roughly.
-4. Drain the beans, rinse well under cold water and leave to drain. Heat 1 tbsp olive oil in a pan, add the beans and sprinkle with the ground cumin, salt and freshly ground pepper. Warm through over medium heat for 3–4 minutes so they take on the spices.
-5. Make the dressing: in a small bowl, mix the remaining olive oil with the freshly squeezed juice and grated zest of the lemon, the crushed garlic and a pinch of salt and pepper.
+4. Drain the beans, rinse well under cold water and leave to drain. Heat 1 tbsp olive oil in a pan, add the beans and sprinkle with the ground cumin and freshly ground pepper. Warm through over medium heat for 3–4 minutes so they take on the spices.
+5. Make the dressing: in a small bowl, mix the remaining olive oil with the freshly squeezed juice and grated zest of the lemon, the crushed garlic and a pinch of pepper.
 6. Put the thinly sliced red onion and the finely chopped parsley and mint into a large bowl. Add the warm spiced beans and the roasted peppers.
 7. Pour over the dressing and toss gently. Before serving, scatter with the toasted walnuts and crumble the feta on top. Serve straight away while pleasantly warm.
 8. For a more filling meal, serve with warm whole-wheat pita.

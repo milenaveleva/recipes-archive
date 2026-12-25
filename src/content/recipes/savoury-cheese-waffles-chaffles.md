@@ -32,16 +32,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 366
@@ -52,7 +42,7 @@ nutrition:
     carbs_g: 0.6
     fiber_g: 0
     sugar_g: 0.3
-    sodium_mg: 727
+    sodium_mg: 651
     availableCarb_g: 0.6
   glycemic:
     gi: 10
@@ -64,7 +54,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 20
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -75,13 +65,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.6
+    nrf: 5.5
     nr: 37.6
-    lim: 33
+    lim: 32.1
     penalties:
       satFat: 24.4
       freeSugar: 0
-      sodium: 8.6
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "grated gouda"
@@ -128,7 +118,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -141,7 +130,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl or food processor, mix or blend the grated gouda (or mozzarella) with the eggs and a pinch of salt until even.
+1. In a bowl or food processor, mix or blend the grated gouda (or mozzarella) with the eggs until even.
 2. Heat the waffle iron (or a non-stick frying pan).
 3. Pour part of the mixture into the hot waffle iron and cook for about 4–5 minutes, until the cheese is a lovely golden colour and extra crisp.
 4. Cook the rest of the mixture the same way to make the other waffles. Put them on a rack after cooking and let them cool a little so they stay perfectly crisp.

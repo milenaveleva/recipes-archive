@@ -129,16 +129,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tsp salt
-    group: Spices and oil
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -188,7 +178,7 @@ nutrition:
     carbs_g: 105.6
     fiber_g: 12.7
     sugar_g: 12.5
-    sodium_mg: 1379
+    sodium_mg: 234
     availableCarb_g: 92.8
   glycemic:
     gi: 58
@@ -199,26 +189,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.6
+    nrf: 42.5
     nr: 49.2
-    lim: 14.6
+    lim: 6.7
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 9.5
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -303,11 +293,11 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 200 °C (180 °C fan) and line a baking tray with baking paper. Rinse and drain the chickpeas well. Peel the carrot and grate it on the finest grater. Finely chop the onions, garlic and peeled ginger.
-3. In a large bowl, mash the chickpeas with a fork or potato masher. Mix in the grated carrot, half of the chopped onion, a third of the garlic and ginger, the flour, 1 teaspoon of the salt, half a tablespoon of the garam masala and half a teaspoon of the ground cumin. Work the mixture together thoroughly.
+3. In a large bowl, mash the chickpeas with a fork or potato masher. Mix in the grated carrot, half of the chopped onion, a third of the garlic and ginger, the flour, half a tablespoon of the garam masala and half a teaspoon of the ground cumin. Work the mixture together thoroughly.
 4. With lightly oiled hands, shape the mixture into walnut-sized balls (about 12–14 kofta) and place them on the tray. Brush or spray them thinly with oil and bake for about 20–25 minutes until golden brown and crisp.
 5. While the kofta bake, heat the rest of the oil in a deep frying pan or pot over medium heat. Add the remaining chopped onion and cook for 5 minutes until golden. Add the remaining garlic and ginger and fry for 1 more minute until fragrant.
-6. Sprinkle in the remaining garam masala, cumin and the turmeric. Stir constantly for 30 seconds so the spices bloom in the oil, then pour in the chopped tomatoes and the coconut milk. Season with salt, bring to the boil, then simmer gently for 10–12 minutes until the sauce is thick and velvety.
-7. In a separate pot, cook the brown basmati rice in twice its volume of lightly salted boiling water for 25–30 minutes, then leave it to steam under the lid.
+6. Sprinkle in the remaining garam masala, cumin and the turmeric. Stir constantly for 30 seconds so the spices bloom in the oil, then pour in the chopped tomatoes and the coconut milk. Bring to the boil, then simmer gently for 10–12 minutes until the sauce is thick and velvety.
+7. In a separate pot, cook the brown basmati rice in twice its volume of boiling water for 25–30 minutes, then leave it to steam under the lid.
 8. When the curry sauce has thickened, take it off the heat and gently fold in the crisp kofta from the oven so the sauce coats them without making them fall apart.
 9. Serve in deep bowls with the hot basmati rice, drizzle with freshly squeezed lime juice and scatter generously with finely chopped fresh coriander.
 10. Rest the kofta mixture for 10 minutes before shaping so the flour absorbs the moisture and the balls are easier to form.

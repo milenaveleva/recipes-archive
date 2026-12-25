@@ -113,17 +113,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Spice mix
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 300 g potatoes, peeled and chopped
     group: Potato-cassava tortillas
     quantity: 300
@@ -143,17 +132,6 @@ ingredients:
     grams: 120
     milliliters: 236.588
     fdcId: 87006184
-    matchConfidence: medium
-    cooking: baked
-  - raw: ½ tsp sea salt, for the dough (optional)
-    group: Potato-cassava tortillas
-    quantity: 0.5
-    unit: tsp
-    item: sea salt, for the dough
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
     matchConfidence: medium
     cooking: baked
   - raw: 1 avocado, thinly sliced (optional)
@@ -196,7 +174,7 @@ nutrition:
     carbs_g: 68.5
     fiber_g: 11.3
     sugar_g: 9.4
-    sodium_mg: 646
+    sodium_mg: 73
     availableCarb_g: 56.6
   glycemic:
     gi: 59
@@ -208,25 +186,25 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66
+    nrf: 72.6
     nr: 75.4
-    lim: 9.5
+    lim: 2.8
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 7.5
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -312,9 +290,9 @@ updatedAt: "2026-12-22"
 
 1. Soak the chickpeas overnight, then drain, cover with fresh water and simmer for 1–1½ hours until tender. Drain and pat dry.
 2. Heat the oven to 200°C (400°F) and line a large baking sheet with parchment.
-3. Spread the peppers, mushrooms, onion, zucchini and chickpeas over the sheet. Mix the chili powder, cumin, paprika, garlic powder, oregano and salt, sprinkle it over and toss until everything is coated.
+3. Spread the peppers, mushrooms, onion, zucchini and chickpeas over the sheet. Mix the chili powder, cumin, paprika, garlic powder and oregano, sprinkle it over and toss until everything is coated.
 4. Roast for 30–40 minutes, stirring halfway, until the vegetables are soft and charred in places.
-5. Meanwhile, steam the potatoes for 15–20 minutes until tender, let them cool a little and mash until smooth. Knead in the cassava flour and salt to a soft, smooth dough, adding more flour if it is sticky or a splash of warm water if it crumbles.
+5. Meanwhile, steam the potatoes for 15–20 minutes until tender, let them cool a little and mash until smooth. Knead in the cassava flour to a soft, smooth dough, adding more flour if it is sticky or a splash of warm water if it crumbles.
 6. Roll the dough between two sheets of parchment to 3–6 mm thick and cut out rounds with an upturned bowl or plate.
 7. Cook each tortilla in a hot dry non-stick ceramic pan for 3–4 minutes per side until browned in spots.
 8. Fill the warm tortillas with the roasted filling and top with avocado, cilantro and a squeeze of lime.

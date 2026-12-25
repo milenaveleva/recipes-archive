@@ -62,16 +62,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 2 pinches salt
-    group: Ingredients
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 138
@@ -82,7 +72,7 @@ nutrition:
     carbs_g: 5.8
     fiber_g: 2.9
     sugar_g: 2.5
-    sodium_mg: 283
+    sodium_mg: 257
     availableCarb_g: 2.9
   glycemic:
     gi: 37
@@ -94,7 +84,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 8
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -105,13 +95,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55
+    nrf: 55.8
     nr: 73
-    lim: 18
+    lim: 17.2
     penalties:
       satFat: 9.1
       freeSugar: 0
-      sodium: 8.9
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "sunflower seeds"
@@ -175,7 +165,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Grind the sunflower seeds finely, then mix them with the water and a pinch of salt. Press the mixture into a pie dish lined with baking paper and prick it with a fork. If it sticks, wet your hands; it is easier to work with that way.
+1. Grind the sunflower seeds finely, then mix them with the water. Press the mixture into a pie dish lined with baking paper and prick it with a fork. If it sticks, wet your hands; it is easier to work with that way.
 2. Pre-bake the crust in an oven preheated to 180 °C for about 7 minutes.
-3. Meanwhile grate the beetroot and mix it with the plant-based sour cream, a pinch of salt and two-thirds (100 g) of the crumbled feta. Keep the rest of the cheese for the top. Spread the mixture over the pre-baked crust, scatter the remaining cheese on top and bake for another 30 minutes.
+3. Meanwhile grate the beetroot and mix it with the plant-based sour cream and two-thirds (100 g) of the crumbled feta. Keep the rest of the cheese for the top. Spread the mixture over the pre-baked crust, scatter the remaining cheese on top and bake for another 30 minutes.
 4. Let the quiche cool a little before serving so the filling sets nicely and slices more easily.

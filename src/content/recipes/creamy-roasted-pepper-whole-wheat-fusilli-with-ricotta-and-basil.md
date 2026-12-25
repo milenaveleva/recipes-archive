@@ -91,15 +91,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp fine salt
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¾ tsp ground black pepper
     quantity: 0.75
     unit: tsp
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 79
     fiber_g: 10.4
     sugar_g: 9.6
-    sodium_mg: 1379
+    sodium_mg: 426
     availableCarb_g: 67.1
   glycemic:
     gi: 43
@@ -130,26 +121,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 7
     band: high
-    nrf: 51.4
+    nrf: 56.9
     nr: 67
-    lim: 15.6
+    lim: 10
     penalties:
       satFat: 7.6
       freeSugar: 0
-      sodium: 8
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
@@ -231,10 +222,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Preheat the oven to 200 °C (400 °F, fan). Wash the red bell peppers, halve them, remove the seeds and cut into larger pieces. Place them skin side up on a baking tray lined with baking paper, together with the peeled garlic cloves. Drizzle with 15 ml extra virgin olive oil, sprinkle with a pinch of fine salt and roast for 20–25 minutes until the pepper flesh is soft and the skin is charred in places.
+1. Preheat the oven to 200 °C (400 °F, fan). Wash the red bell peppers, halve them, remove the seeds and cut into larger pieces. Place them skin side up on a baking tray lined with baking paper, together with the peeled garlic cloves. Drizzle with 15 ml extra virgin olive oil and roast for 20–25 minutes until the pepper flesh is soft and the skin is charred in places.
 2. While the peppers roast, toast the pine nuts in a dry pan over low heat for 2–3 minutes until golden and fragrant, shaking the pan constantly. Set aside to cool.
-3. Put a large pot of plenty of water on to boil for the pasta. When it boils, salt it with fine salt, add the dry fusilli and cook al dente as directed on the package. Before draining, scoop out 100–150 ml of the starchy cooking water.
-4. Put the roasted peppers and garlic into a food processor or blender. Add the ricotta, the remaining 15 ml extra virgin olive oil, half of the chilli flakes, half of the Parmesan, half of the fresh basil leaves, and the remaining fine salt and ground black pepper. Blend into a velvety smooth, creamy sauce. If needed, add 50 ml warm pasta water to reach the desired consistency.
+3. Put a large pot of plenty of water on to boil for the pasta. When it boils, add the dry fusilli and cook al dente as directed on the package. Before draining, scoop out 100–150 ml of the starchy cooking water.
+4. Put the roasted peppers and garlic into a food processor or blender. Add the ricotta, the remaining 15 ml extra virgin olive oil, half of the chilli flakes, half of the Parmesan, half of the fresh basil leaves, and the ground black pepper. Blend into a velvety smooth, creamy sauce. If needed, add 50 ml warm pasta water to reach the desired consistency.
 5. Pour the creamy pepper sauce over the hot, drained fusilli and toss thoroughly over low heat for 1 minute so the spiral ridges of the fusilli trap the sauce perfectly.
 6. Serve the fusilli warm in deep plates. Garnish with the reserved toasted pine nuts, the remaining Parmesan, fresh basil leaves and a pinch of chilli flakes.
 7. If you want to peel the peppers more easily, cover them in a bowl or with foil for 5 minutes while still warm after roasting; but blended with the skins on they also give the sauce a lovely full, sweet, silky flavour.

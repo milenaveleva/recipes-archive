@@ -63,16 +63,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Spices and basics
     quantity: 1
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 71.7
     fiber_g: 10.9
     sugar_g: 9.3
-    sodium_mg: 736
+    sodium_mg: 155
     availableCarb_g: 60.7
   glycemic:
     gi: 51
@@ -123,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.1
+    score: 5
+    band: moderate
+    nrf: 36.5
     nr: 41.5
-    lim: 10.4
+    lim: 5
     penalties:
       satFat: 3.6
       freeSugar: 0
-      sodium: 6.8
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -154,7 +144,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 124
+    manganese: 123
     selenium: 120
     vitK: 78
     copper: 70
@@ -225,11 +215,11 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation and frying:** Put plenty of water on to boil in a large pot for the pasta, and salt it generously.
+1. **Preparation and frying:** Put plenty of water on to boil in a large pot for the pasta.
 2. Halve the fennel, remove the core and cut the bulb into thin strips. Cut the garlic into thin slices and the sun-dried tomatoes into strips.
 3. In a large frying pan, heat 2 tablespoons of extra virgin olive oil. Add the sliced fennel, then fry over medium heat for about 7 minutes until golden brown and softly caramelised.
-4. Add the garlic and the strips of sun-dried tomato to the fennel. Fry for another 1-2 minutes until the garlic smells pleasantly fragrant. Season with a little salt and freshly ground black pepper.
-5. **Cooking the pasta and serving:** Meanwhile, cook the spaghetti al dente in the boiling salted water according to the packet instructions.
+4. Add the garlic and the strips of sun-dried tomato to the fennel. Fry for another 1-2 minutes until the garlic smells pleasantly fragrant. Season with a little freshly ground black pepper.
+5. **Cooking the pasta and serving:** Meanwhile, cook the spaghetti al dente in the boiling water according to the packet instructions.
 6. Before draining the pasta, scoop out a cup (about 100 ml) of the starchy cooking water. Drain the spaghetti, then immediately toss it into the fried fennel ragù in the pan.
 7. Pour in half of the reserved cooking water and the remaining 1 tablespoon of olive oil, then toss over a lively heat for 1 minute so that a silky, glossy sauce coats the pasta.
 8. Take it off the heat, sprinkle with the freshly grated Parmesan and the finely chopped parsley. Serve immediately, hot.

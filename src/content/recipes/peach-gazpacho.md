@@ -103,13 +103,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -127,7 +120,7 @@ nutrition:
     carbs_g: 24.2
     fiber_g: 4.1
     sugar_g: 18.6
-    sodium_mg: 102
+    sodium_mg: 6
     availableCarb_g: 19.6
   glycemic:
     gi: 50
@@ -151,13 +144,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 129
+    nrf: 133.1
     nr: 137
-    lim: 8
+    lim: 3.9
     penalties:
       satFat: 0.4
       freeSugar: 3.2
-      sodium: 4.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "ripe peaches"
@@ -228,6 +221,6 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Blend the peaches, cucumber, tomatoes, pepper, onion, garlic, lime juice, basil, honey and water until smooth, adding more water for a thinner soup. Season with salt and pepper.
+1. Blend the peaches, cucumber, tomatoes, pepper, onion, garlic, lime juice, basil, honey and water until smooth, adding more water for a thinner soup. Season with pepper.
 2. Cover and chill for at least an hour so it gets properly cold and the flavours settle.
 3. Ladle into bowls and top with a little extra diced peach, cucumber and basil.

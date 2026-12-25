@@ -134,16 +134,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 44
@@ -154,28 +144,28 @@ nutrition:
     carbs_g: 0
     fiber_g: 0
     sugar_g: 0
-    sodium_mg: 763
+    sodium_mg: 0
     availableCarb_g: 0
   nutriScore:
     grade: E
-    points: 34
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: -49.3
-    nr: 31.4
-    lim: 80.8
+    score: 3
+    band: low
+    nrf: 25.3
+    nr: 31
+    lim: 5.7
     penalties:
       satFat: 5.7
       freeSugar: 0
-      sodium: 75.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -210,7 +200,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
     - Nutrient-Rich Foods Index (NRF9.3)
@@ -223,9 +212,8 @@ createdAt: "2026-12-22"
 
 1. Coarsely grate the carrots, celeriac and parsley root. Quarter the leeks lengthways, then slice them 0.5 cm thick. Finely chop the onions, mushrooms and tomatoes. Roughly chop the parsley.
 2. Heat the oil in a stockpot over high heat and add the grated carrot, celeriac and parsley root. Fry for 2 minutes, stirring often. Lower the heat to medium, add the leeks, onions, mushrooms and tomatoes and fry for another 8 minutes, stirring often.
-3. Cover with cold water and bring to the boil. Lower the heat and skim off the foam that forms on the surface with a ladle. Add the parsley, thyme, salt and spices. Turn the heat to the lowest setting and simmer slowly, uncovered, for 45 minutes. Do not stir!
+3. Cover with cold water and bring to the boil. Lower the heat and skim off the foam that forms on the surface with a ladle. Add the parsley, thyme and spices. Turn the heat to the lowest setting and simmer slowly, uncovered, for 45 minutes. Do not stir!
 4. Strain the finished stock through a fine sieve into a clean pot and cool it as quickly as possible (for example, by standing the pot in a sink full of iced water). Skim the fat off the top of the cooled stock.
 5. Vegetable stock loses its freshness during long cooking. Unlike other stocks it also loses some aroma when frozen, but it can of course be frozen if needed.
-6. Don't over-salt it: use no more than the recipe says.
-7. The finer you cut the vegetables, the more colour and flavour they give the stock. Reduce the stock by a third for a more intense flavour.
-8. Always cook it uncovered over the lowest possible heat and NEVER stir it, or it will turn cloudy.
+6. The finer you cut the vegetables, the more colour and flavour they give the stock. Reduce the stock by a third for a more intense flavour.
+7. Always cook it uncovered over the lowest possible heat and NEVER stir it, or it will turn cloudy.

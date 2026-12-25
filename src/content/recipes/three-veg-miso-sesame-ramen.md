@@ -299,7 +299,7 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Heat the oven to 220°C. Spread the aubergine, mushrooms and zucchini on a baking tray, drizzle with half the olive oil, season with a pinch of salt and roast for 15–18 minutes, until lightly browned.
+1. Heat the oven to 220°C. Spread the aubergine, mushrooms and zucchini on a baking tray, drizzle with half the olive oil and roast for 15–18 minutes, until lightly browned.
 2. Meanwhile, cut the white pak choi bases into bite-sized pieces. Warm the remaining oil in a wide pan with a lid over medium heat and cook the white pieces for 2–3 minutes, until tender. Lift them onto a plate.
 3. Add the ginger and garlic to the same pan and cook for about a minute, until sizzling.
 4. Whisk in the miso, coconut aminos, kelp powder and the water, add the star anise and bring to the boil.

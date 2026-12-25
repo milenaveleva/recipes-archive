@@ -240,7 +240,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the brown jasmine rice well in cold water, then cook it covered in twice its volume of lightly salted water over low heat for about 25 minutes until tender. Leave covered to rest.
+1. Rinse the brown jasmine rice well in cold water, then cook it covered in twice its volume of water over low heat for about 25 minutes until tender. Leave covered to rest.
 2. Finely chop the garlic, or crush it coarsely in a mortar together with the whole black peppercorns. Peel and devein the prawns, rinse them and pat completely dry with kitchen paper.
 3. In a small bowl mix the soy sauce, oyster sauce, fish sauce and honey into an even sauce.
 4. Heat the sunflower oil in a wok or deep frying pan over medium heat. Add half of the crushed garlic and fry until golden and crisp (about 1–2 minutes), then lift it out with a slotted spoon into a small bowl and set aside for garnish.

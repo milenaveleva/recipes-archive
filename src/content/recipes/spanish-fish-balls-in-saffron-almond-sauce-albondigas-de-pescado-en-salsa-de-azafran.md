@@ -127,16 +127,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Ingredients
     quantity: 0.5
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 15.7
     fiber_g: 2.2
     sugar_g: 3.5
-    sodium_mg: 1146
+    sodium_mg: 574
     availableCarb_g: 13.5
   glycemic:
     gi: 36
@@ -168,26 +158,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.6
+    nrf: 41.2
     nr: 52
-    lim: 17.4
+    lim: 10.8
     penalties:
       satFat: 3.6
       freeSugar: 0.6
-      sodium: 13.1
+      sodium: 6.6
     coverage: 0.96
     energySources:
       - name: "cod fillet"
@@ -205,8 +195,8 @@ nutrition:
     copper: 25
     magnesium: 24
     selenium: 19
-    potassium: 18
     riboflavin: 17
+    potassium: 17
     thiamin: 13
     iron: 12
     phosphorus: 12
@@ -265,12 +255,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the cod thoroughly dry with kitchen paper, check for bones, then chop it finely with a knife or in a food processor. Mix with the breadcrumbs, the lightly beaten egg, 1 crushed garlic clove, half of the finely chopped parsley, salt and freshly ground black pepper.
+1. Pat the cod thoroughly dry with kitchen paper, check for bones, then chop it finely with a knife or in a food processor. Mix with the breadcrumbs, the lightly beaten egg, 1 crushed garlic clove, half of the finely chopped parsley and freshly ground black pepper.
 2. With wet hands, shape the mixture into walnut-sized balls (about 16–20).
 3. In a deep frying pan, heat half of the olive oil and brown the fish balls all over for 3–4 minutes. Lift them onto a plate.
 4. Add the remaining olive oil to the same pan. Toast half of the flaked almonds until golden, then lift them out and crush them finely in a mortar or food processor to thicken the sauce. Toast the other half of the almonds in a dry pan and set aside for serving.
 5. In the oil left in the pan, cook the finely chopped onion and the remaining 2 crushed garlic cloves until translucent. Pour in the broth and boil for 2 minutes.
-6. Add the vegetable broth, the crushed almonds and the saffron. Season with a little salt and pepper and bring to a gentle boil, so the sauce thickens slightly and turns a beautiful golden yellow.
+6. Add the vegetable broth, the crushed almonds and the saffron. Season with a little pepper and bring to a gentle boil, so the sauce thickens slightly and turns a beautiful golden yellow.
 7. Return the fish balls to the pan, cover and simmer gently for 6–8 minutes, until cooked through and they have absorbed the flavours of the sauce.
 8. Serve scattered with the reserved toasted almonds and the remaining fresh parsley, hot, with crusty bread or steamed rice.
 9. Soak the saffron in 1 tbsp warm stock for a few minutes before adding it to the sauce, for an even more intense golden colour and aroma.

@@ -112,15 +112,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1/2 tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 60 ml water, for sautéing
     quantity: 60
     unit: ml
@@ -200,7 +191,7 @@ nutrition:
     carbs_g: 76.3
     fiber_g: 26.8
     sugar_g: 9.8
-    sodium_mg: 675
+    sodium_mg: 103
     availableCarb_g: 49.5
   glycemic:
     gi: 35
@@ -212,25 +203,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -7
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 52.4
-    nr: 59.6
-    lim: 7.2
+    nrf: 56
+    nr: 59.5
+    lim: 3.5
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 4.3
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "black beans"
@@ -318,7 +309,7 @@ createdAt: "2026-11-26"
 1. Soak the black beans overnight, then drain, cover with fresh water and simmer for about 1 hour until tender. Drain well.
 2. Heat the oven to 190°C (375°F) and line a baking tray with parchment.
 3. Warm the water in a frying pan over high heat and cook the onion and garlic, stirring, for about 5 minutes until soft; add a splash more water if they catch.
-4. Pulse the walnuts, chia, parsley, thyme, sage, poultry seasoning, paprika and salt in a food processor to a coarse crumb, then tip into a mixing bowl.
+4. Pulse the walnuts, chia, parsley, thyme, sage, poultry seasoning and paprika in a food processor to a coarse crumb, then tip into a mixing bowl.
 5. Add the beans and the onion mixture to the processor and pulse a few times until roughly broken up, then add the zucchini and pulse briefly. Stir into the walnut crumb until evenly mixed.
 6. Shape into small patties about 7 cm across and set them on the tray. Bake for 30 minutes, turning once halfway.
 7. Serve in whole-grain buns with tomato, cucumber, lettuce, avocado, grilled onion and hummus.

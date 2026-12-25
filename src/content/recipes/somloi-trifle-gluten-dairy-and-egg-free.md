@@ -131,16 +131,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 145 ml water
     group: Pantry staples
     quantity: 145
@@ -162,7 +152,7 @@ nutrition:
     carbs_g: 20.4
     fiber_g: 1.8
     sugar_g: 11.7
-    sodium_mg: 159
+    sodium_mg: 95
     availableCarb_g: 18.7
   glycemic:
     gi: 53
@@ -174,7 +164,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -185,13 +175,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.7
+    nrf: -2.5
     nr: 19.4
-    lim: 23.1
+    lim: 21.9
     penalties:
       satFat: 15.1
       freeSugar: 5
-      sodium: 3
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "ground walnuts"
@@ -254,7 +244,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Dissolve the salt, the honey and the baking soda in the wet ingredients, then add the flour (and the walnuts for the walnut sponge) and whisk by hand until smooth.
+1. Dissolve the honey and the baking soda in the wet ingredients, then add the flour (and the walnuts for the walnut sponge) and whisk by hand until smooth.
 2. Pour the two batters into the two halves of a 21 × 19 cm tin lined with baking paper and put it in the oven.
 3. Bake at 180°C, top and bottom heat, for 25 minutes.
 4. While the sponge bakes, make the puddings and the orange soak.

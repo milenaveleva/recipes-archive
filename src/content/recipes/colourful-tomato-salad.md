@@ -66,15 +66,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 255
@@ -85,7 +76,7 @@ nutrition:
     carbs_g: 22.1
     fiber_g: 2.1
     sugar_g: 10.7
-    sodium_mg: 781
+    sodium_mg: 208
     availableCarb_g: 20
   glycemic:
     gi: 40
@@ -97,25 +88,25 @@ nutrition:
     measuredGiPct: 51
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 0.19
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 1
     band: poor
-    nrf: -22.5
+    nrf: -13.7
     nr: 37.4
-    lim: 59.9
+    lim: 51
     penalties:
       satFat: 5
-      freeSugar: 41.6
-      sodium: 13.3
+      freeSugar: 42.4
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -161,7 +152,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
@@ -179,7 +169,7 @@ createdAt: "2026-12-22"
 1. Cut the tomatoes according to their size: halve the small ones (such as cherry tomatoes), and cut the larger ones into quarters, wedges or slices.
 2. Slice the red onion very finely, rinse it in ice-cold water and let it drain well. Chop the parsley roughly.
 3. Whisk the dressing ingredients in a small bowl until the honey has completely dissolved.
-4. In a bowl, mix the cut tomatoes, the drained onion, the parsley and the salt.
+4. In a bowl, mix the cut tomatoes, the drained onion and the parsley.
 5. Just before serving, drizzle the salad with the dressing and toss gently. It is worth stirring the dressing again before serving.
 6. The dressing keeps for up to a week in a closed container in the fridge.
 7. You can dip the sliced onion in hot water for 5 seconds, then straight into iced water. This takes away its sharpness but keeps it crunchy.

@@ -85,15 +85,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 52
@@ -104,7 +95,7 @@ nutrition:
     carbs_g: 11.7
     fiber_g: 1.2
     sugar_g: 7.8
-    sodium_mg: 312
+    sodium_mg: 235
     availableCarb_g: 10.2
   glycemic:
     gi: 24
@@ -116,7 +107,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: -2
+    points: -3
     category: beverage
     version: "2023"
     coverage: 1
@@ -128,13 +119,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 145.9
-    nr: 200.3
-    lim: 54.4
+    nrf: 152.2
+    nr: 200.2
+    lim: 48.1
     penalties:
       satFat: 0.5
       freeSugar: 27.9
-      sodium: 25.9
+      sodium: 19.6
     coverage: 0.99
     energySources:
       - name: "tomato juice"
@@ -199,6 +190,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the ice cubes in a shaker and pour in the tomato juice, Worcestershire sauce, Tabasco and lemon juice.
-2. Season with salt and pepper and stir gently; do not shake, so it keeps its texture.
+2. Season with pepper and stir gently; do not shake, so it keeps its texture.
 3. Strain into glasses filled with ice and garnish with a celery stick and a lime slice.
 4. Taste and adjust: more Tabasco or more lemon, as you like.

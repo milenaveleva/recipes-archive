@@ -80,16 +80,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp salt
-    group: Pantry and seasoning
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp honey
     group: Pantry and seasoning
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 58.2
     fiber_g: 8.3
     sugar_g: 2.1
-    sodium_mg: 702
+    sodium_mg: 130
     availableCarb_g: 49.9
   glycemic:
     gi: 71
@@ -132,25 +122,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 6
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.2
+    score: 3
+    band: low
+    nrf: 22.4
     nr: 29.5
-    lim: 11.4
+    lim: 7.1
     penalties:
       satFat: 5.9
       freeSugar: 0.2
-      sodium: 5.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -229,9 +219,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the potatoes and boil them in their skins in lightly salted water for about 25 minutes until completely tender. Peel while still warm, press through a potato ricer and leave to cool completely.
+1. Wash the potatoes and boil them in their skins in water for about 25 minutes until completely tender. Peel while still warm, press through a potato ricer and leave to cool completely.
 2. Warm the oat milk until lukewarm, stir in the honey, crumble in the fresh yeast and leave in a warm place for 8–10 minutes until frothy.
-3. Sift the flour into a large bowl and mix in the salt, then rub in the olive oil. Add the riced, cooled potatoes, the frothy yeast mixture, the plant-based sour cream and 1 whole egg (keep the other egg for brushing).
+3. Sift the flour into a large bowl, then rub in the olive oil. Add the riced, cooled potatoes, the frothy yeast mixture, the plant-based sour cream and 1 whole egg (keep the other egg for brushing).
 4. Knead into a smooth, even, easily handled dough. Cover with a clean tea towel and leave to rise at room temperature for 40–45 minutes until doubled in size.
 5. Turn the risen dough onto a lightly floured surface and roll it into a finger-thick rectangle. Fold the top third down to the middle and the bottom third up over it, then fold both sides into the middle. Cover and rest for 20 minutes, then repeat the rolling and folding once more for a nicely layered texture.
 6. Roll the rested dough out about 2–2.5 cm thick. Score the top closely in a diagonal criss-cross with a sharp knife, then cut out the scones with a floured 4–5 cm cutter.

@@ -82,15 +82,6 @@ ingredients:
     fdcId: 9000127
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -110,7 +101,7 @@ nutrition:
     carbs_g: 52.2
     fiber_g: 8.7
     sugar_g: 40
-    sodium_mg: 266
+    sodium_mg: 190
     availableCarb_g: 42.5
   glycemic:
     gi: 60
@@ -134,13 +125,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
+    nrf: 37.4
     nr: 51
-    lim: 14.2
+    lim: 13.5
     penalties:
       satFat: 11.3
       freeSugar: 0.6
-      sodium: 2.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "burrata"
@@ -220,5 +211,5 @@ createdAt: "2026-11-14"
 2. Spread the arugula on a serving plate together with the sliced tomatoes (larger ones in rounds or wedges, cherry tomatoes halved).
 3. Add the warm grilled peaches and the sliced sun-dried tomatoes.
 4. Take the burrata out of its liquid, tear it into smaller pieces and place it on the plate on top of the warm peaches so it melts slightly from the heat.
-5. Finally garnish with fresh basil leaves, season with a pinch of salt and ground black pepper, and drizzle with the remaining olive oil and balsamic glaze. Serve immediately.
+5. Finally garnish with fresh basil leaves, season with a pinch of ground black pepper, and drizzle with the remaining olive oil and balsamic glaze. Serve immediately.
 6. Take the burrata out of the fridge 15–20 minutes before serving so it reaches the perfect creamy texture at room temperature!

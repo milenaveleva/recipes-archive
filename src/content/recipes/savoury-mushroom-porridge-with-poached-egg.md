@@ -80,16 +80,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Porridge and fried mushrooms
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Porridge and fried mushrooms
     quantity: 1
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 43.9
     fiber_g: 6.8
     sugar_g: 6
-    sodium_mg: 300
+    sodium_mg: 223
     availableCarb_g: 37.1
   glycemic:
     gi: 43
@@ -167,7 +157,7 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -179,13 +169,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
+    nrf: 38.5
     nr: 46.9
-    lim: 9.1
+    lim: 8.4
     penalties:
       satFat: 6.2
       freeSugar: 0
-      sodium: 2.9
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "quick rolled oats"
@@ -270,10 +260,10 @@ createdAt: "2026-12-22"
 1. Finely chop the onion and garlic, and clean and thinly slice the mushrooms.
 2. Heat a frying pan, add the olive oil and the onion and cook, stirring now and then, until translucent.
 3. Add the mushroom slices and fry until golden, then stir in the chopped garlic and fry for another half minute.
-4. Sprinkle the oats into the pan and toast them for 30 seconds, stirring constantly, to bring the flavours together, then pour in the water and season with salt and pepper.
+4. Sprinkle the oats into the pan and toast them for 30 seconds, stirring constantly, to bring the flavours together, then pour in the water and season with pepper.
 5. Simmer gently over low heat for about 10 minutes until the porridge is creamy (add a little more water if needed). When it is ready, stir in the fresh baby spinach and let it wilt slightly.
 6. Meanwhile, heat water in a wide pan to just below boiling (it should shimmer, not bubble) and add the vinegar, which helps the egg white set quickly.
 7. Crack the eggs one at a time into a small bowl. Stir the water with a spoon to make a gentle whirlpool and slide an egg carefully into the centre. Cook for exactly 3 minutes: the white should be set and the yolk soft and runny.
-8. Lift the poached egg out carefully with a slotted spoon, blot it gently on kitchen paper and salt it lightly to taste.
+8. Lift the poached egg out carefully with a slotted spoon, blot it gently on kitchen paper.
 9. Divide the warm, creamy porridge between deep plates, top with the poached eggs, sprinkle with the sliced spring onion and chopped chilli, and grate plenty of parmesan over the top.
 10. The secret of a perfect poached egg is freshness. Cut into the egg at the table so the silky yolk runs into the hot mushroom porridge.

@@ -57,16 +57,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1¾ tsp salt
-    group: Ingredients
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 377
@@ -77,7 +67,7 @@ nutrition:
     carbs_g: 5.9
     fiber_g: 0.3
     sugar_g: 3.9
-    sodium_mg: 1378
+    sodium_mg: 424
     availableCarb_g: 5.6
   glycemic:
     gi: 13
@@ -89,25 +79,25 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: D
-    points: 18
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: -3.9
-    nr: 32.8
-    lim: 36.7
+    nrf: 7
+    nr: 32.7
+    lim: 25.7
     penalties:
       satFat: 20.8
       freeSugar: 0
-      sodium: 15.9
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "cream cheese"
@@ -182,6 +172,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Hard-boil the eggs, peel them and halve them lengthways. Put the yolks in a bowl and finely chop the whites.
-2. Mash the yolks with a fork, add the cream cheese, the yogurt, the mustard, the salt and the pepper, then mix thoroughly.
+2. Mash the yolks with a fork, add the cream cheese, the yogurt, the mustard and the pepper, then mix thoroughly.
 3. Stir in the chopped egg whites and chill in the fridge before serving.
 4. Replace part of the mustard with Dijon for a stronger flavour. You can also add finely chopped parsley or chives.

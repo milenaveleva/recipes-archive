@@ -81,16 +81,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Cooking and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1/2 tsp ground black pepper
     group: Cooking and seasoning
     quantity: 0.5
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 72.9
     fiber_g: 10.9
     sugar_g: 9.2
-    sodium_mg: 794
+    sodium_mg: 222
     availableCarb_g: 62
   glycemic:
     gi: 50
@@ -141,8 +131,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -152,15 +142,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
-    nr: 29.9
-    lim: 10
+    score: 3
+    band: low
+    nrf: 23.9
+    nr: 29.8
+    lim: 5.9
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 5.6
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -244,10 +234,10 @@ createdAt: "2026-12-22"
 
 1. Peel the red onions, halve them and slice into thin half-moons. Crush and finely chop the garlic. Strip the rosemary leaves from the sprigs and chop them. Roughly chop the walnuts.
 2. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until golden and fragrant, then tip them into a small bowl so they do not keep browning.
-3. Heat 3 tablespoons of the olive oil in a deep frying pan over medium heat. Add the sliced onions and a pinch of salt, which helps them release their juices. Cook slowly, covered, for about 10–12 minutes until completely soft and collapsed.
+3. Heat 3 tablespoons of the olive oil in a deep frying pan over medium heat. Add the sliced onions. Cook slowly, covered, for about 10–12 minutes until completely soft and collapsed.
 4. Remove the lid, add the chopped garlic, the fresh rosemary and chilli flakes to taste. Fry, stirring constantly, for another 2–3 minutes until wonderfully fragrant.
 5. Pour in the balsamic vinegar, toss well and let it reduce and caramelise over low heat for 4–5 minutes, until the onions turn a deep, glossy purple with a sweet and tangy flavour. Season with freshly ground black pepper.
-6. Meanwhile bring a large pot of salted water to the boil. Cook the spaghetti until al dente, 1 minute less than the packet time. Before draining, scoop out about 150 ml of the cooking water.
+6. Meanwhile bring a large pot of water to the boil. Cook the spaghetti until al dente, 1 minute less than the packet time. Before draining, scoop out about 150 ml of the cooking water.
 7. Tip the drained spaghetti straight into the pan of caramelised onions. Add a little of the starchy cooking water, the remaining tablespoon of olive oil and half of the grated Parmesan.
 8. Toss over high heat for 1–2 minutes, shaking and stirring, until the silky, glossy balsamic sauce coats the strands.
 9. Divide the spaghetti between deep plates. Sprinkle generously with the toasted walnuts, the rest of the finely grated Parmesan and a few fresh rosemary leaves. Serve immediately, piping hot.

@@ -62,16 +62,6 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -92,7 +82,7 @@ nutrition:
     carbs_g: 3.2
     fiber_g: 0.8
     sugar_g: 1.8
-    sodium_mg: 810
+    sodium_mg: 759
     availableCarb_g: 2.3
   glycemic:
     gi: 10
@@ -103,8 +93,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -116,13 +106,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.2
+    nrf: 20.2
     nr: 50.2
-    lim: 30.9
+    lim: 30
     penalties:
       satFat: 16.5
       freeSugar: 0
-      sodium: 14.5
+      sodium: 13.6
     coverage: 1
     energySources:
       - name: "eggs"
@@ -191,7 +181,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180–185°C and get a 6-hole silicone muffin tin ready.
 2. Halve the tomatoes, remove the seeds and finely dice the flesh. Crumble the white cheese finely.
-3. In a large bowl, combine the diced tomato, the crumbled cheese, the eggs, the dried oregano and basil, then season with salt and pepper. Whisk everything together thoroughly with a hand whisk.
+3. In a large bowl, combine the diced tomato, the crumbled cheese, the eggs, the dried oregano and basil, then season with pepper. Whisk everything together thoroughly with a hand whisk.
 4. Spoon the mixture into the muffin tin, filling the holes about ¾ full.
 5. Put the tin in the preheated oven and bake the muffins for 30–35 minutes at 180–185°C.
 6. When the time is up, take the tin out of the oven and serve the muffins straight away.

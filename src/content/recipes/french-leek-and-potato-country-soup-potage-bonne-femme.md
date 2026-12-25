@@ -91,16 +91,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Cooking and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Cooking and seasoning
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 39.4
     fiber_g: 5.5
     sugar_g: 8.8
-    sodium_mg: 1330
+    sodium_mg: 758
     availableCarb_g: 33.9
   glycemic:
     gi: 66
@@ -142,8 +132,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.4
+    nrf: 61.6
     nr: 77
-    lim: 24.6
+    lim: 15.4
     penalties:
       satFat: 2.8
       freeSugar: 0.4
-      sodium: 21.4
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -235,9 +225,9 @@ createdAt: "2026-12-22"
 1. Wash the leeks thoroughly to remove the soil between the layers, then cut the white and light green parts into rings about 1 cm thick. Peel the potatoes and carrots and cut them into even 1.5 cm dice.
 2. Finely chop the parsley, and have the thyme sprigs and bay leaves ready for seasoning.
 3. Heat the olive oil in a large pot over medium heat. Add the leek rings and diced carrots, then sweat them, covered, over low heat for 8–10 minutes until the leeks collapse and turn sweet, taking care that they do not brown.
-4. Add the diced potatoes, thyme sprigs and bay leaves to the pot. Pour in the warm vegetable stock and add 1 teaspoon of salt and freshly ground black pepper.
+4. Add the diced potatoes, thyme sprigs and bay leaves to the pot. Pour in the warm vegetable stock and add freshly ground black pepper.
 5. Bring the soup to the boil, then lower the heat and simmer, covered, for 20–25 minutes until the potatoes and carrots are pleasantly soft and tender.
 6. Remove the bay leaves and thyme sprigs. Press a ladleful of potatoes against the side of the pot with a wooden spoon to give the broth natural body, while keeping the soup chunky and rustic.
-7. Pour in the plant-based cooking cream, simmer together for a minute, then taste and season with more salt and pepper if needed.
+7. Pour in the plant-based cooking cream, simmer together for a minute, then taste and season with more pepper if needed.
 8. Ladle the hot French country soup into deep bowls and scatter generously with freshly chopped parsley. Serve with warm, crusty whole-grain baguette.
 9. Potage Bonne Femme is a rustic French classic: unlike smooth blended cream soups, the vegetables stay chunky, held together by the mellow olive oil and cream.

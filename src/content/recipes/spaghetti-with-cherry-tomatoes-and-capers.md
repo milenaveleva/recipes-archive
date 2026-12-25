@@ -93,16 +93,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 65.6
     fiber_g: 9.5
     sugar_g: 5.8
-    sodium_mg: 904
+    sodium_mg: 332
     availableCarb_g: 56.1
   glycemic:
     gi: 48
@@ -134,26 +124,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 27.3
+    score: 5
+    band: moderate
+    nrf: 32.5
     nr: 39.8
-    lim: 12.5
+    lim: 7.3
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 8.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -232,10 +222,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil for the pasta and salt it generously. When it is at a rolling boil, add the spaghetti and cook for 1–2 minutes less than the packet says, so it stays firm and perfectly al dente. Before draining, scoop out a mugful of the starchy pasta water.
+1. Bring a large pot of water to the boil for the pasta. When it is at a rolling boil, add the spaghetti and cook for 1–2 minutes less than the packet says, so it stays firm and perfectly al dente. Before draining, scoop out a mugful of the starchy pasta water.
 2. While the pasta cooks, halve the cherry tomatoes, slice the peeled garlic cloves thinly and drain the capers.
 3. Heat the olive oil in a large, deep frying pan over medium heat. Add the sliced garlic and chilli flakes and fry gently for 1 minute until soft and fragrant but not browned.
-4. Add the halved tomatoes and drained capers and season with salt and freshly ground black pepper. Cook over medium-high heat for 4–5 minutes, until the tomatoes collapse, caramelise slightly and start to release a thick juice. Gently crush a few tomatoes with a wooden spoon for a silkier sauce.
+4. Add the halved tomatoes and drained capers and season with freshly ground black pepper. Cook over medium-high heat for 4–5 minutes, until the tomatoes collapse, caramelise slightly and start to release a thick juice. Gently crush a few tomatoes with a wooden spoon for a silkier sauce.
 5. Add the drained spaghetti straight to the pan. Pour in about 100–150 ml of the reserved pasta water and toss over high heat for 1–2 minutes until the oil and starchy water emulsify into a creamy sauce that coats every strand.
 6. Turn off the heat. Scatter with freshly torn basil and half of the finely grated Parmesan and toss once more. Serve at once in deep plates, topped with more Parmesan and fresh basil.
 7. The starchy pasta water works wonders: its starch helps the olive oil and tomato juices form a creamy, glossy emulsion that clings to the pasta.

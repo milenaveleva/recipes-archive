@@ -93,16 +93,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp black pepper
     group: Ingredients
     quantity: 0.5
@@ -164,7 +154,7 @@ nutrition:
     carbs_g: 40.8
     fiber_g: 7.9
     sugar_g: 12.4
-    sodium_mg: 1330
+    sodium_mg: 758
     availableCarb_g: 32.8
   glycemic:
     gi: 50
@@ -176,25 +166,25 @@ nutrition:
     measuredGiPct: 53
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37
-    nr: 60.6
-    lim: 23.5
+    nrf: 44.1
+    nr: 60.5
+    lim: 16.4
     penalties:
       satFat: 7
       freeSugar: 0
-      sodium: 16.5
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -275,6 +265,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C. Slice the onion into thin half-moons and finely chop the garlic. Wash and slice the potatoes, tomatoes and eggplant. Spread the onion lecsó over the bottom of a baking dish and scatter the onion and garlic on top.
-2. Arrange the vegetable slices side by side, slightly overlapping, then drizzle with olive oil and season with salt, pepper, oregano and thyme.
+2. Arrange the vegetable slices side by side, slightly overlapping, then drizzle with olive oil and season with pepper, oregano and thyme.
 3. Cover and bake for 40 minutes, then uncover and bake for another 20 minutes until the vegetables are tender and lightly browned.
 4. Before serving, sprinkle with crumbled feta, fresh parsley and basil, and drizzle with a little olive oil. Serve with fresh whole-grain bread or pita.

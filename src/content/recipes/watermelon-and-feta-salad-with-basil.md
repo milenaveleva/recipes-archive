@@ -84,14 +84,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: raw
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -208,5 +200,5 @@ createdAt: "2026-12-22"
 1. Put the watermelon, basil and feta into a large bowl.
 2. In a smaller bowl, whisk together the lime juice, honey, olive oil and balsamic vinegar.
 3. Pour the dressing over the watermelon mixture and gently toss.
-4. Season with salt and pepper to taste.
+4. Season with pepper to taste.
 5. Serve straight away, or cover and chill for up to 1 hour until serving.

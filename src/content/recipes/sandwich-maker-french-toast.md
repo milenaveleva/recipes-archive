@@ -52,16 +52,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 154
@@ -72,7 +62,7 @@ nutrition:
     carbs_g: 20.7
     fiber_g: 2.3
     sugar_g: 3.3
-    sodium_mg: 275
+    sodium_mg: 199
     availableCarb_g: 18.4
   glycemic:
     gi: 70
@@ -84,7 +74,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -95,13 +85,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.5
+    nrf: 29.7
     nr: 40.5
-    lim: 12.9
+    lim: 10.8
     penalties:
       satFat: 3.6
       freeSugar: 1.6
-      sodium: 7.8
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
@@ -168,6 +158,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Dip the bread slices into the oat milk for a moment, then set them aside. Crack the egg into the remaining oat milk, whisk well and add the flour and salt.
+1. Dip the bread slices into the oat milk for a moment, then set them aside. Crack the egg into the remaining oat milk, whisk well and add the flour.
 2. Heat the sandwich maker and brush it with oil, then lay in the bread slices turned in the egg batter and toast for about 6-8 minutes until done.
 3. Suitable from 11 months of age.

@@ -55,16 +55,6 @@ ingredients:
     fdcId: 9000109
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Smoky tofu
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     group: Smoky tofu
     quantity: 2
@@ -221,7 +211,7 @@ nutrition:
     carbs_g: 16.8
     fiber_g: 1.7
     sugar_g: 6.5
-    sodium_mg: 150
+    sodium_mg: 114
     availableCarb_g: 15.1
   glycemic:
     gi: 48
@@ -245,13 +235,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.3
+    nrf: 59.5
     nr: 69.2
-    lim: 10.9
+    lim: 9.7
     penalties:
       satFat: 4.1
       freeSugar: 1.8
-      sodium: 4.9
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "creamy peanut butter"
@@ -317,7 +307,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Heat the oven to 220°C. Slice the tofu across into about 16 thin slabs, pat them dry and lay them on a lined baking sheet.
-2. Stir the smoked paprika, garlic powder, chipotle and salt with the olive oil into a paste, thinning with a few drops of water if needed. Brush half over the tofu.
+2. Stir the smoked paprika, garlic powder and chipotle with the olive oil into a paste, thinning with a few drops of water if needed. Brush half over the tofu.
 3. Bake for 10 minutes, turn the slabs, brush with the rest of the paste and bake for about 10 minutes more, until lightly crisp. Cool, then cut each slab lengthwise into thin sticks.
 4. Cut the mango, cucumber and bell pepper into matchsticks about the size of the tofu sticks.
 5. Fill a wide shallow dish with room-temperature water. Dip one rice paper sheet for a few seconds, just until pliable, and lay it flat.

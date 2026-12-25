@@ -56,14 +56,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Filling
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: steamed
   - raw: 1½ cups cassava flour, plus extra as needed
     group: Dough
     quantity: 1.5
@@ -83,17 +75,6 @@ ingredients:
     grams: 64
     milliliters: 118.294
     fdcId: 84003983
-    matchConfidence: medium
-    cooking: boiled
-  - raw: 1 tsp sea salt (optional)
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
     matchConfidence: medium
     cooking: boiled
   - raw: 60 ml boiling water, plus more as needed
@@ -158,14 +139,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste
-    group: Zucchini-cashew sauce
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 2 tbsp water, if needed
     group: Zucchini-cashew sauce
     quantity: 2
@@ -199,7 +172,7 @@ nutrition:
     carbs_g: 74.4
     fiber_g: 5.6
     sugar_g: 2.7
-    sodium_mg: 776
+    sodium_mg: 13
     availableCarb_g: 68.8
   glycemic:
     gi: 66
@@ -210,26 +183,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 17
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 2
-    band: poor
-    nrf: 18.1
-    nr: 29.2
-    lim: 11.1
+    score: 4
+    band: low
+    nrf: 27.5
+    nr: 29.1
+    lim: 1.7
     penalties:
       satFat: 1.4
       freeSugar: 0.1
-      sodium: 9.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -247,12 +220,12 @@ nutrition:
     vitB6: 20
     vitK: 19
     magnesium: 18
-    potassium: 13
     thiamin: 12
     riboflavin: 12
     pantothenicAcid: 12
     iron: 12
     phosphorus: 12
+    potassium: 12
     zinc: 12
     niacin: 11
   processing:
@@ -305,11 +278,11 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the diced potato for 15 to 20 minutes, until soft, then mash it smooth in a bowl.
-2. Cook the onion and mushrooms in a dry non-stick skillet over medium-high heat for 6 to 8 minutes, until soft and browned. Stir them into the mashed potato with the parsley and a little salt, if using.
-3. For the dough, whisk the cassava flour, arrowroot and salt (if using) in a large bowl, pour in the boiling water and stir. Once it is cool enough to handle, knead into a smooth, pliable dough, adding a few drops of water if it cracks or a little more cassava flour if it sticks.
+2. Cook the onion and mushrooms in a dry non-stick skillet over medium-high heat for 6 to 8 minutes, until soft and browned. Stir them into the mashed potato with the parsley.
+3. For the dough, whisk the cassava flour and arrowroot in a large bowl, pour in the boiling water and stir. Once it is cool enough to handle, knead into a smooth, pliable dough, adding a few drops of water if it cracks or a little more cassava flour if it sticks.
 4. Keep half the dough under a damp cloth. Roll the other half about 6 mm thick and cut 10 cm rounds. Put a spoonful of filling in the middle of each, fold over and pinch the edges closed. Repeat with the remaining dough.
 5. Drop the pierogi into a large pot of boiling water and lift them out with a slotted spoon once they float, after 1 to 2 minutes.
 6. Brown them in a large non-stick skillet over medium-high heat for 4 to 6 minutes per side, until crisp.
-7. For the sauce, blend the zucchini, cashews, lemon juice, onion powder, garlic powder and salt until very smooth, adding a splash of water if needed, then stir in the dill.
+7. For the sauce, blend the zucchini, cashews, lemon juice, onion powder and garlic powder until very smooth, adding a splash of water if needed, then stir in the dill.
 8. Serve the hot pierogi with the sauce alongside.
 9. Chives can replace the dill in the sauce.

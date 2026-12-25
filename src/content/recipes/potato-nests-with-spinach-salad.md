@@ -34,16 +34,6 @@ ingredients:
     fdcId: 87006184
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    group: Nests
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp freshly ground black pepper
     group: Nests
     quantity: 0.5
@@ -103,25 +93,25 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: salt and pepper, to taste
+  - raw: pepper, to taste
     group: Salad
-    item: salt and pepper
+    item: pepper
     note: to taste
-    grams: 1
-    fdcId: 94402918
+    grams: 0.5
+    fdcId: 170931
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 191
-    energyKj: 797
+    energyKj: 799
     protein_g: 4.7
     fat_g: 4
     satFat_g: 0.8
     carbs_g: 36.1
     fiber_g: 4.2
     sugar_g: 2.2
-    sodium_mg: 401
+    sodium_mg: 19
     availableCarb_g: 31.9
   glycemic:
     gi: 70
@@ -132,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.04
+    aromaticAdjustment: -0.05
   balance:
-    score: 6
-    band: moderate
-    nrf: 46
-    nr: 57.2
-    lim: 11.3
+    score: 7
+    band: high
+    nrf: 54.7
+    nr: 57.3
+    lim: 2.6
     penalties:
       satFat: 2
       freeSugar: 0.1
-      sodium: 9.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -226,8 +216,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the whole potatoes in a covered basket over about 5 cm of water until soft but still a little firm in the centre, about 1 hour. Let them cool completely.
-2. Heat the oven to 180°C (350°F). Grate the potatoes into a bowl and mix in the cassava flour, salt and pepper.
+2. Heat the oven to 180°C (350°F). Grate the potatoes into a bowl and mix in the cassava flour and pepper.
 3. Line a muffin tin with squares of parchment. Press the potato mixture firmly into the cups and push a hollow into the middle of each. You should get 12–16 nests.
 4. Bake for 30–45 minutes until the sides are golden and the nests hold their shape.
-5. While they bake, mix the spinach, tomatoes, avocado, cilantro, lemon juice, salt and pepper in a bowl.
+5. While they bake, mix the spinach, tomatoes, avocado, cilantro, lemon juice and pepper in a bowl.
 6. Lift the nests out of the tin, spoon the salad into the hollows and serve straight away.

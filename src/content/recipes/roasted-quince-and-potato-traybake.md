@@ -73,16 +73,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: For roasting and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: For roasting and seasoning
     quantity: 0.5
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 70.9
     fiber_g: 13.6
     sugar_g: 16.6
-    sodium_mg: 621
+    sodium_mg: 39
     availableCarb_g: 57.3
   glycemic:
     gi: 68
@@ -134,25 +124,25 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 48.5
+    nrf: 54.4
     nr: 57.3
-    lim: 8.8
+    lim: 2.9
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 6.3
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -168,7 +158,7 @@ nutrition:
     vitC: 79
     copper: 57
     vitB6: 51
-    potassium: 31
+    potassium: 30
     manganese: 29
     vitE: 23
     niacin: 20
@@ -230,6 +220,6 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation:** Preheat the oven to 200 °C (top and bottom heat). Wash the potatoes thoroughly, peel them, then cut them into even, thicker wedges or sticks. Rub the quinces clean of fuzz with a kitchen towel, wash thoroughly, core them and cut into wedges the same size as the potatoes (the skin does not need to be removed, as it softens pleasantly during roasting and stays aromatic). Peel the onions and cut them into thicker wedges, and peel the garlic cloves and leave them whole, or flatten them slightly with the side of a knife.
-2. **Assembly and roasting:** In a large baking tray or bowl, mix the chopped potatoes, quince, onions and garlic cloves. Drizzle with the olive oil, then season with salt and pepper and sprinkle with the whole caraway seeds. Toss thoroughly so the spiced oil coats every piece. Spread everything evenly in a single layer on the tray so it can roast to a nice crisp rather than just steam. Slide into the 200 °C oven for 40–45 minutes. Carefully turn once halfway with a spatula. It is done when the potatoes are golden and crisp outside and the quince is tender and caramelised.
+2. **Assembly and roasting:** In a large baking tray or bowl, mix the chopped potatoes, quince, onions and garlic cloves. Drizzle with the olive oil, then season with pepper and sprinkle with the whole caraway seeds. Toss thoroughly so the spiced oil coats every piece. Spread everything evenly in a single layer on the tray so it can roast to a nice crisp rather than just steam. Slide into the 200 °C oven for 40–45 minutes. Carefully turn once halfway with a spatula. It is done when the potatoes are golden and crisp outside and the quince is tender and caramelised.
 3. **Serving:** Take out of the oven, immediately sprinkle generously with finely chopped fresh parsley and serve with cold plant-based sour cream. It is a substantial autumn supper on its own, but also perfect as a festive side dish with roast meats.
 4. The tangy aroma of quince softens and caramelises naturally during roasting together with the potatoes; for a more intense aroma you can crumble a hint of thyme over it.

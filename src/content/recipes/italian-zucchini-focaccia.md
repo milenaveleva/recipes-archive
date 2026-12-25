@@ -73,16 +73,6 @@ ingredients:
     fdcId: 171333
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 200 ml lukewarm water
     group: Pantry staples
     quantity: 200
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 57.7
     fiber_g: 8.2
     sugar_g: 2.5
-    sodium_mg: 579
+    sodium_mg: 7
     availableCarb_g: 49.5
   glycemic:
     gi: 58
@@ -115,26 +105,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 1
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.4
-    nr: 33
-    lim: 9.5
+    nrf: 29.9
+    nr: 32.9
+    lim: 3
     penalties:
       satFat: 2.6
       freeSugar: 0.4
-      sodium: 6.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole spelt flour"
@@ -149,7 +139,6 @@ nutrition:
     iron: 19
     vitE: 16
     thiamin: 16
-    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -180,7 +169,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -198,8 +186,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl mix the spelt flour, the yeast, the honey, 1 teaspoon of salt, 200 ml of lukewarm water and the olive oil. Knead into an elastic dough. Cover the bowl with cling film and leave it to rise in a warm place for about 1 hour.
-2. Meanwhile cut the zucchini into rounds about 0.5 cm thick. Put them in a bowl, salt them and leave for 10-15 minutes to release their juice. Pour off the excess water, sprinkle with the dried rosemary and toss.
+1. In a large bowl mix the spelt flour, the yeast, the honey, 200 ml of lukewarm water and the olive oil. Knead into an elastic dough. Cover the bowl with cling film and leave it to rise in a warm place for about 1 hour.
+2. Meanwhile cut the zucchini into rounds about 0.5 cm thick. Put them in a bowl and leave for 10-15 minutes to release their juice. Pour off the excess water, sprinkle with the dried rosemary and toss.
 3. Towards the end of the rising time, preheat the oven to 180-185°C. Line a baking tray (about 30x40 cm) with baking paper. Turn the risen dough onto the tray and press it out with your fingers so it is at least 2 cm thick. Spread the rosemary zucchini slices evenly on top. Bake for 35-40 minutes.
 4. Take the focaccia out of the oven and leave it to cool in the tray for at least 30 minutes. Serve sliced.
 5. The focaccia is even better drizzled with a little extra virgin olive oil just before serving.

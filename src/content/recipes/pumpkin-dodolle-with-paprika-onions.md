@@ -53,16 +53,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For the dödölle
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp black pepper
     group: For the dödölle
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 81.9
     fiber_g: 11.8
     sugar_g: 9.2
-    sodium_mg: 605
+    sodium_mg: 33
     availableCarb_g: 70.1
   glycemic:
     gi: 64
@@ -132,25 +122,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 55.2
-    nr: 62.5
-    lim: 7.3
+    nrf: 60
+    nr: 62.4
+    lim: 2.4
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 5.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -162,7 +152,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 125
+    manganese: 124
     vitK: 82
     copper: 75
     vitA: 71
@@ -172,8 +162,8 @@ nutrition:
     magnesium: 35
     niacin: 33
     phosphorus: 31
-    iron: 30
     selenium: 30
+    iron: 29
     potassium: 29
     zinc: 29
     vitE: 27
@@ -224,8 +214,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the pumpkin into large pieces, scoop out the seeds and roast in the oven preheated to 200 °C for about 35–40 minutes, until soft and fragrant. When done, scoop the flesh into a bowl and mash it finely with a fork.
-2. Meanwhile, peel and dice the potatoes and boil them in lightly salted water until completely tender, about 15–20 minutes. Drain well, keeping back a little of the cooking water.
-3. Add the pumpkin purée to the still-hot mashed potatoes, season with salt and pepper to taste, then gradually stir in the whole-wheat flour. Over low heat, work the mixture hard and constantly with a wooden spoon for a few minutes, until it comes away from the sides of the pot into a thick, shapeable dough.
+2. Meanwhile, peel and dice the potatoes and boil them in water until completely tender, about 15–20 minutes. Drain well, keeping back a little of the cooking water.
+3. Add the pumpkin purée to the still-hot mashed potatoes, season with pepper to taste, then gradually stir in the whole-wheat flour. Over low heat, work the mixture hard and constantly with a wooden spoon for a few minutes, until it comes away from the sides of the pot into a thick, shapeable dough.
 4. Slice the onions thinly into rings or half-moons. Heat most of the olive oil in a wide pan (keep a little back for frying the dödölle) and fry the onions slowly until golden brown and caramelised. Finally take the pan off the heat and sprinkle with the sweet paprika.
 5. Heat the remaining olive oil in another large pan. Dip a tablespoon into the hot oil and scoop large dumplings of the dough straight into the pan. Fry over medium heat until crisp and golden on all sides.
 6. Pile the freshly fried, hot dödölle onto plates, crown them generously with the paprika onions, add a good spoonful of cold plant-based sour cream and scatter with finely chopped fresh parsley.

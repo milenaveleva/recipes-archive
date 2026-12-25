@@ -170,13 +170,6 @@ ingredients:
     fdcId: 174158
     matchConfidence: high
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 183
@@ -187,7 +180,7 @@ nutrition:
     carbs_g: 16.2
     fiber_g: 4.1
     sugar_g: 5.9
-    sodium_mg: 254
+    sodium_mg: 159
     availableCarb_g: 12
   glycemic:
     gi: 23
@@ -199,7 +192,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -211,13 +204,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.6
+    nrf: 65.8
     nr: 77.5
-    lim: 14
+    lim: 11.7
     penalties:
       satFat: 7.9
       freeSugar: 0
-      sodium: 6
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "vegetable oil"
@@ -298,9 +291,9 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Blend the onions, chopped ginger and garlic to a coarse paste. Blend the tomatoes to a purée and whisk in the coconut milk.
-2. Heat the oil in a deep pan over low heat and add the onion paste, ginger-garlic paste, cloves, peppercorns, green and black cardamom, cumin seeds and a pinch of salt.
+2. Heat the oil in a deep pan over low heat and add the onion paste, ginger-garlic paste, cloves, peppercorns, green and black cardamom and cumin seeds.
 3. Cook gently, stirring, until the paste turns crisp and golden, about 8–10 minutes.
 4. Add the tomato and coconut mixture with the turmeric, chilli powder and coriander and stir until the oil starts to separate from the masala.
 5. Add the mushrooms, bell pepper and water, stir well, cover and simmer over low to medium heat for 15–20 minutes.
-6. Season with salt and serve, scattered with chopped coriander if you have it.
+6. Serve, scattered with chopped coriander if you have it.
 7. ½ cup tomato passata can replace the fresh tomatoes. Serve with brown rice or whole-wheat roti.

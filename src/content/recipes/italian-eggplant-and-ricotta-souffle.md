@@ -107,16 +107,6 @@ ingredients:
     fdcId: 9000124
     matchConfidence: high
     cooking: baked
-  - raw: ¾ tsp fine salt
-    group: For baking and seasoning
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ground black pepper, 1 pinch
     group: For baking and seasoning
     quantity: 1
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 20.3
     fiber_g: 5.4
     sugar_g: 6.7
-    sodium_mg: 1000
+    sodium_mg: 523
     availableCarb_g: 14.8
   glycemic:
     gi: 23
@@ -159,7 +149,7 @@ nutrition:
     measuredGiPct: 29
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -171,13 +161,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.4
+    nrf: 26.1
     nr: 44
-    lim: 22.6
+    lim: 17.8
     penalties:
       satFat: 12.4
       freeSugar: 0.2
-      sodium: 10.1
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "ricotta cheese"
@@ -192,8 +182,8 @@ nutrition:
     selenium: 43
     riboflavin: 39
     calcium: 34
-    manganese: 33
     phosphorus: 32
+    manganese: 32
     vitK: 30
     vitB12: 30
     vitE: 27
@@ -258,7 +248,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparing and roasting the eggplant:** Preheat the oven to 200 °C. Wash the eggplants, cut them in half lengthwise and score the flesh crosswise. Brush with extra virgin olive oil and salt lightly. Place cut side down on a baking tray lined with baking paper and bake for 30–35 minutes, until the skin wrinkles and the flesh is completely completely soft. Let the roasted eggplant cool slightly, then scrape out the creamy flesh with a spoon into a sieve. Press out the excess moisture, then mash it in a mixing bowl with a fork or a chopper together with the crushed garlic.
-2. **Assembling and baking the soufflé:** Lower the oven temperature to 180 °C. Grease the moulds (4 soufflé dishes or one small ceramic baking dish) thoroughly with olive oil and sprinkle with breadcrumbs so the soufflé does not stick and can rise nicely. Mix the ricotta, plant-based cooking cream, three quarters of the grated Parmesan and the finely chopped fresh basil into the eggplant purée. Season with salt, freshly ground black pepper and a pinch of ground nutmeg. Separate the eggs. Stir the yolks one by one into the ricotta-eggplant mixture. Beat the whites with a pinch of salt to stiff, glossy peaks, then fold them into the cream with a spatula using gentle, loose movements, taking care that the foam does not collapse. Divide the mixture between the prepared moulds, filling them to two thirds of the way up. Sprinkle the tops with the remaining Parmesan. Bake at 180 °C for about 30–35 minutes, until the soufflé has risen nicely and has a golden, crisp crust. Serve immediately, warm, garnished with fresh basil leaves!
+1. **Preparing and roasting the eggplant:** Preheat the oven to 200 °C. Wash the eggplants, cut them in half lengthwise and score the flesh crosswise. Brush with extra virgin olive oil. Place cut side down on a baking tray lined with baking paper and bake for 30–35 minutes, until the skin wrinkles and the flesh is completely completely soft. Let the roasted eggplant cool slightly, then scrape out the creamy flesh with a spoon into a sieve. Press out the excess moisture, then mash it in a mixing bowl with a fork or a chopper together with the crushed garlic.
+2. **Assembling and baking the soufflé:** Lower the oven temperature to 180 °C. Grease the moulds (4 soufflé dishes or one small ceramic baking dish) thoroughly with olive oil and sprinkle with breadcrumbs so the soufflé does not stick and can rise nicely. Mix the ricotta, plant-based cooking cream, three quarters of the grated Parmesan and the finely chopped fresh basil into the eggplant purée. Season with freshly ground black pepper and a pinch of ground nutmeg. Separate the eggs. Stir the yolks one by one into the ricotta-eggplant mixture. Beat the whites to stiff, glossy peaks, then fold them into the cream with a spatula using gentle, loose movements, taking care that the foam does not collapse. Divide the mixture between the prepared moulds, filling them to two thirds of the way up. Sprinkle the tops with the remaining Parmesan. Bake at 180 °C for about 30–35 minutes, until the soufflé has risen nicely and has a golden, crisp crust. Serve immediately, warm, garnished with fresh basil leaves!
 3. The most important step is draining the roasted eggplant thoroughly: if too much moisture stays in the flesh, the soufflé may be wet in the middle. Always fold in the egg white foam with gentle, upward-curving movements!
 4. For an even richer Mediterranean flavour, serve the warm soufflé with a simple warm tomato sauce with garlic and basil, or with a fresh arugula salad.

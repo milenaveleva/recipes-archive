@@ -242,16 +242,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    group: Pantry staples
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 434
@@ -262,7 +252,7 @@ nutrition:
     carbs_g: 43.6
     fiber_g: 3.6
     sugar_g: 17.6
-    sodium_mg: 210
+    sodium_mg: 67
     availableCarb_g: 40
   glycemic:
     gi: 62
@@ -274,24 +264,24 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 9.9
+    nrf: 11.3
     nr: 25.3
-    lim: 15.4
+    lim: 14
     penalties:
       satFat: 6.5
       freeSugar: 6.9
-      sodium: 2.1
+      sodium: 0.7
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -365,7 +355,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a saucepan combine 135 ml water, 120 ml oat milk, 5½ tbsp olive oil, 14 g honey and the salt and bring to the boil. Take off the heat and stir in the 215 g flour.
+1. In a saucepan combine 135 ml water, 120 ml oat milk, 5½ tbsp olive oil and 14 g honey and bring to the boil. Take off the heat and stir in the 215 g flour.
 2. Return to the hob and stir vigorously over low to medium heat for about 2–3 minutes, until the dough is smooth and holds together. Transfer to the bowl of a stand mixer and beat until it cools slightly, then beat in the 5 eggs one at a time. Cover with cling film and leave to cool.
 3. For the poppy seed craquelin, knead together 50 g flour, the poppy seeds, 65 g honey and 2¾ tbsp olive oil. Chill for 10 minutes, then roll out 2–3 mm thick between two sheets of baking paper and cut out 4 cm rounds.
 4. Spoon the choux dough into a piping bag and pipe 4 cm mounds onto a lined baking tray, then top each with a craquelin round. Bake at 230 °C, immediately turning the oven down to 190 °C, for 15 minutes, then at 170 °C until golden brown. Do not open the oven while they bake.

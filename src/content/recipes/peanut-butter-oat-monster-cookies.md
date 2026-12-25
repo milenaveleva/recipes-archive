@@ -84,15 +84,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 60 g dark chocolate chips
     quantity: 60
     unit: g
@@ -120,7 +111,7 @@ nutrition:
     carbs_g: 26
     fiber_g: 3.2
     sugar_g: 14.8
-    sodium_mg: 102
+    sodium_mg: 44
     availableCarb_g: 21.8
   glycemic:
     gi: 57
@@ -131,25 +122,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.4
+    nrf: 15.3
     nr: 31.6
-    lim: 17.2
+    lim: 16.4
     penalties:
       satFat: 7.4
       freeSugar: 8.3
-      sodium: 1.5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -217,7 +208,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 180 °C and line a baking tray with baking paper.
 2. Whisk the warm water and ground flaxseed together in a large bowl and leave for 5 minutes to thicken.
-3. Beat in the peanut butter, honey and vanilla until smooth, then add the oats, hemp seeds, baking powder and salt and mix until evenly combined.
+3. Beat in the peanut butter, honey and vanilla until smooth, then add the oats, hemp seeds and baking powder and mix until evenly combined.
 4. Fold through the chocolate chips and candy-coated chocolates.
 5. With damp hands, shape portions of about 60 ml into firm discs roughly 6 cm across and set them on the tray; they barely spread, so one tray will hold them all.
 6. Bake for 13–16 minutes, until the tops look dry and golden. Set the tray on a rack and leave the cookies alone until completely cool, as they only firm up then; any cracks can be pressed together while they are still warm.

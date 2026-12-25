@@ -33,15 +33,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 190 ml water
     quantity: 190
     unit: ml
@@ -71,7 +62,7 @@ nutrition:
     carbs_g: 67.7
     fiber_g: 3.4
     sugar_g: 0.1
-    sodium_mg: 849
+    sodium_mg: 277
     availableCarb_g: 64.3
   glycemic:
     gi: 66
@@ -82,25 +73,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: D
-    points: 15
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 14.7
-    nr: 27.1
-    lim: 12.4
+    score: 3
+    band: low
+    nrf: 22
+    nr: 27
+    lim: 5
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 10.9
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -149,7 +140,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -163,7 +153,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour, baking powder and salt in a large bowl.
+1. Mix the flour and baking powder in a large bowl.
 2. Pour in the water and oil gradually, stirring with a wooden spoon until a soft dough forms that is not sticky; add a little more water or flour as needed.
 3. Knead on a lightly floured surface for 5–10 minutes.
 4. Cut into four pieces and press each one out with your hands into a small round base on a tray lined with baking paper.

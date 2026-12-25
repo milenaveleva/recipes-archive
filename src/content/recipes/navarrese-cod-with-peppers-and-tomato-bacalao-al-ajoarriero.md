@@ -94,15 +94,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -129,7 +120,7 @@ nutrition:
     carbs_g: 48.2
     fiber_g: 7
     sugar_g: 9.2
-    sodium_mg: 1086
+    sodium_mg: 514
     availableCarb_g: 40.5
   glycemic:
     gi: 48
@@ -141,7 +132,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -151,15 +142,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 62.4
-    nr: 75
-    lim: 12.5
+    nrf: 67.6
+    nr: 74.9
+    lim: 7.3
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 9.9
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -239,11 +230,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the cod fillet, pat it dry with kitchen paper and cut it into large bite-sized pieces. Season lightly with salt and pepper.
+1. Rinse the cod fillet, pat it dry with kitchen paper and cut it into large bite-sized pieces. Season lightly with pepper.
 2. Dice the onion finely and slice the garlic cloves thinly. Core the kapia and green peppers and cut them into thin strips. Slice the chilli and chop the fresh parsley.
 3. Heat the extra virgin olive oil in a large deep frying pan or cast-iron pot over medium heat. Add the sliced garlic and chilli and fry for 1–2 minutes until fragrant and golden, taking care that they don't burn.
 4. Add the chopped onion and the kapia and green peppers. Cook over low-medium heat for 10–12 minutes until the vegetables are completely soft and lightly caramelised.
-5. Sprinkle in the smoked paprika, stir for half a minute, then pour in the canned tomatoes. Season with salt and ground black pepper and simmer over low heat for about 8 minutes, until you have a thick, cohesive sauce.
+5. Sprinkle in the smoked paprika, stir for half a minute, then pour in the canned tomatoes. Season with ground black pepper and simmer over low heat for about 8 minutes, until you have a thick, cohesive sauce.
 6. Place the cod pieces in the bubbling pepper and tomato sauce. Turn them gently with a spoon so the sauce coats the fish all over, then cover and cook over low heat for 6–8 minutes until the cod flakes.
 7. Take off the heat, sprinkle generously with fresh parsley and leave to stand for 2 minutes so the flavours come together. Serve with thick slices of crusty baguette for mopping up.
 8. In the traditional Navarrese version the cod is often broken into large flakes with a fork at the end, so the fish's natural gelatine makes the tomato and pepper sauce even silkier.

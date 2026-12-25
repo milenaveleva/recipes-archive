@@ -90,16 +90,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 83.2
     fiber_g: 10.5
     sugar_g: 16.3
-    sodium_mg: 324
+    sodium_mg: 285
     availableCarb_g: 70.9
   glycemic:
     gi: 55
@@ -143,13 +133,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18
+    nrf: 18.2
     nr: 28
-    lim: 10
+    lim: 9.7
     penalties:
       satFat: 6.6
       freeSugar: 1.3
-      sodium: 2.1
+      sodium: 1.9
     coverage: 0.91
     energySources:
       - name: "pearl barley"
@@ -229,10 +219,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the pearl barley well under cold running water, then put it in a saucepan with plenty of lightly salted water. Bring to the boil, then cover and simmer over low heat until tender but still pleasantly chewy (al dente, about 25–30 minutes). Drain and let it cool until lukewarm.
+1. Rinse the pearl barley well under cold running water, then put it in a saucepan with plenty of water. Bring to the boil, then cover and simmer over low heat until tender but still pleasantly chewy (al dente, about 25–30 minutes). Drain and let it cool until lukewarm.
 2. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant and golden, then set aside and chop roughly.
 3. Wash and dry the radicchio and cut it into wedges or thick strips. Wash and core the pears and cut them into thin wedges.
-4. Heat 2 tablespoons olive oil in a large frying pan. Add the radicchio and fry over high heat for 2 minutes until it wilts slightly but stays crisp. Pour in the balsamic vinegar and honey and toss for 1 minute until glossy and glazed, then season with salt and pepper. Take off the heat.
+4. Heat 2 tablespoons olive oil in a large frying pan. Add the radicchio and fry over high heat for 2 minutes until it wilts slightly but stays crisp. Pour in the balsamic vinegar and honey and toss for 1 minute until glossy and glazed, then season with pepper. Take off the heat.
 5. In a large bowl, toss the lukewarm barley with the balsamic radicchio and the tasty juices left in the pan. Drizzle with the remaining tablespoon of olive oil.
 6. Divide the salad between plates or spread it on a large platter. Top with the fresh pear slices, crumble over the gorgonzola and sprinkle with the toasted walnuts. Serve lukewarm, so the cheese melts slightly into the warm grains.
 7. The caramelised balsamic and honey soften the bitterness of the radicchio and balance it with the sweet pear.

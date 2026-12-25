@@ -72,18 +72,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp fine salt (mostly in the cooking water)
-    group: Crispy roast potatoes
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    note: mostly in the cooking water
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.3
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Crispy roast potatoes
     quantity: 1
@@ -123,7 +111,7 @@ nutrition:
     carbs_g: 54.5
     fiber_g: 7.3
     sugar_g: 2.8
-    sodium_mg: 212
+    sodium_mg: 40
     availableCarb_g: 47.2
   glycemic:
     gi: 73
@@ -140,20 +128,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 47.3
+    nrf: 49.4
     nr: 52.3
-    lim: 5
+    lim: 2.9
     penalties:
       satFat: 2.4
       freeSugar: 0
-      sodium: 2.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -231,12 +219,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 210 °C (top and bottom heat). Wash and peel the potatoes, then cut them into even wedges about 2–3 cm thick.
-2. Put the wedges in a pot, cover with cold water and add most of the salt. Once it boils, cook for exactly 6–7 minutes – they must not cook through, only the outside should start to soften.
+2. Put the wedges in a pot, cover with cold water. Once it boils, cook for exactly 6–7 minutes – they must not cook through, only the outside should start to soften.
 3. Drain them well, then shake the potatoes hard in the covered pot for 3–4 seconds. This roughens the edges so the cornmeal sticks much better and an extra-crisp crust forms in the oven.
-4. In a small bowl, mix the cornmeal with the sweet paprika, the ground caraway, freshly ground black pepper and another pinch of salt. Warm the olive oil and stir in the crushed garlic.
+4. In a small bowl, mix the cornmeal with the sweet paprika, the ground caraway and freshly ground black pepper. Warm the olive oil and stir in the crushed garlic.
 5. Drizzle the potatoes with the garlic oil, then sprinkle the spiced cornmeal evenly over them. Toss gently but thoroughly so the grains stick everywhere.
 6. Line a large tray with baking paper and spread the wedges out in a single layer, not touching. Roast in the 210 °C oven for 30–35 minutes until beautifully golden and crisp, turning them carefully once halfway.
-7. While the potatoes roast, make the cool dip: mix the cold sour cream with the finely chopped fresh parsley and a pinch of salt.
+7. While the potatoes roast, make the cool dip: mix the cold sour cream with the finely chopped fresh parsley.
 8. Pile the hot, fragrant cornmeal potatoes onto a platter, sprinkle with a little more fresh parsley and serve at once with the cold parsley sour cream.
 9. Parboiling and shaking the potatoes are the key: the cornmeal and oil bake into the roughened surface, so the crust stays crisp for hours.
 10. For more heat, add a pinch of hot or smoked paprika to the spice mix.

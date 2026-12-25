@@ -42,16 +42,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1.5 tsp fine salt
-    group: Dough
-    quantity: 1.5
-    unit: tsp
-    item: fine salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp sunflower oil
     group: Dough
     quantity: 2
@@ -171,7 +161,7 @@ nutrition:
     carbs_g: 101.4
     fiber_g: 16.4
     sugar_g: 6.2
-    sodium_mg: 2116
+    sodium_mg: 1258
     availableCarb_g: 84.9
   glycemic:
     gi: 64
@@ -182,8 +172,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -193,15 +183,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 2
-    band: poor
-    nrf: 16.9
+    score: 3
+    band: low
+    nrf: 20.4
     nr: 36.4
-    lim: 19.6
+    lim: 16
     penalties:
       satFat: 10.7
       freeSugar: 0.1
-      sodium: 8.8
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -284,9 +274,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Measure out 300 ml lukewarm water, stir in the honey, crumble in the fresh yeast and leave it to activate for 5–10 minutes, until a foamy layer forms on top.
-2. Sift the whole-wheat flour into a large mixing bowl, stir in the salt, then pour in the activated yeast and the sunflower oil.
+2. Sift the whole-wheat flour into a large mixing bowl, then pour in the activated yeast and the sunflower oil.
 3. Knead the dough thoroughly by hand for 8–10 minutes (or 5 minutes in a mixer) until it is glossy, elastic and bubbly. Shape it into a ball, cover with a clean tea towel and leave in a warm place to double in size, 45–50 minutes.
-4. While the dough rises, make the körözött: in a bowl, mash the sheep's curd cheese and the quark with a fork together with the olive oil and the sour cream. Mix in the sweet paprika, the ground caraway and a pinch of salt until creamy and smooth.
+4. While the dough rises, make the körözött: in a bowl, mash the sheep's curd cheese and the quark with a fork together with the olive oil and the sour cream. Mix in the sweet paprika and the ground caraway until creamy and smooth.
 5. Peel the red onions and cut them into thin half-rings, coarsely grate the trappista cheese and finely chop the chives.
 6. Turn the risen dough onto a lightly floured board, then roll it out or press it by hand into a large tray lined with baking paper (about 30 × 40 cm).
 7. Spread the körözött evenly over the dough, scatter over the onion slices, then cover everything with the grated trappista cheese.

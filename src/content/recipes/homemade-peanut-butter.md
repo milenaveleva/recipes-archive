@@ -22,13 +22,6 @@ ingredients:
     fdcId: 172430
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 156
@@ -39,7 +32,7 @@ nutrition:
     carbs_g: 4.4
     fiber_g: 2.3
     sugar_g: 1.3
-    sodium_mg: 29
+    sodium_mg: 5
     availableCarb_g: 2.1
   glycemic:
     gi: 30
@@ -51,7 +44,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -62,13 +55,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
+    nrf: 34
     nr: 39.7
-    lim: 6.3
+    lim: 5.7
     penalties:
       satFat: 5.5
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "dry-roasted peanuts"
@@ -111,7 +104,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -125,7 +117,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Tip the peanuts into a food processor and run it for about 5 minutes, stopping to scrape down the sides now and then. The nuts go from crumbs to a thick paste and finally to a smooth, runny butter.
-2. Season with salt if you like, then spoon into a clean jar with a lid.
+2. Spoon into a clean jar with a lid.
 3. It keeps for about a week at room temperature or a month in the fridge.
 4. If your processor struggles, warm the peanuts in a 150 °C oven for 10 minutes first to loosen their oils.
 5. Blend in a little honey for a sweeter spread.

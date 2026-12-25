@@ -46,16 +46,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp sea salt
-    group: Dough
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground cinnamon
     group: Dough
     quantity: 0.5
@@ -136,7 +126,7 @@ nutrition:
     carbs_g: 23.8
     fiber_g: 4.6
     sugar_g: 18.3
-    sodium_mg: 100
+    sodium_mg: 43
     availableCarb_g: 19.2
   glycemic:
     gi: 56
@@ -153,19 +143,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 19.3
+    nrf: 20.3
     nr: 39.3
-    lim: 20
+    lim: 19
     penalties:
       satFat: 4.7
       freeSugar: 13.5
-      sodium: 1.8
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -230,7 +220,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180°C (350°F) and line a baking sheet with parchment. Stir the coating cinnamon into the coating honey in a small bowl.
-2. Whisk the almond flour, coconut flour, baking powder, salt and ½ tsp cinnamon together in a mixing bowl.
+2. Whisk the almond flour, coconut flour, baking powder and ½ tsp cinnamon together in a mixing bowl.
 3. Add the lemon juice, honey, olive oil and vanilla and stir to a smooth, even dough. If it feels too soft to roll, work in a little more coconut flour.
 4. Roll heaped tablespoons of dough into balls, brush them all over with the cinnamon honey and set them on the sheet. Press each one down lightly with your palm or the base of a glass.
 5. Bake for about 10 minutes, until the undersides are lightly golden, then let the cookies cool completely on the sheet.

@@ -80,16 +80,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 70.3
     fiber_g: 8.4
     sugar_g: 8.5
-    sodium_mg: 737
+    sodium_mg: 164
     availableCarb_g: 62
   glycemic:
     gi: 58
@@ -122,24 +112,24 @@ nutrition:
     measuredGiPct: 10
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 16.1
+    nrf: 20.1
     nr: 27.7
-    lim: 11.6
+    lim: 7.6
     penalties:
       satFat: 6.5
       freeSugar: 0
-      sodium: 5.2
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -151,7 +141,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 78
+    manganese: 77
     copper: 57
     zinc: 36
     niacin: 30
@@ -221,10 +211,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Measure the bulgur and cook it in twice its volume of lightly salted hot water over low heat for 10–12 minutes until it absorbs the liquid. Leave covered for another 5 minutes, then fluff with a fork and leave to cool to room temperature.
+1. Measure the bulgur and cook it in twice its volume of hot water over low heat for 10–12 minutes until it absorbs the liquid. Leave covered for another 5 minutes, then fluff with a fork and leave to cool to room temperature.
 2. Toast the walnuts in a dry pan over medium heat for 2–3 minutes until fragrant, then set aside and chop roughly.
 3. Gently wash the figs, pat dry and cut into quarters. Drain the mozzarella and halve any larger balls. Rinse and dry the rocket.
-4. In a small bowl, whisk the olive oil, balsamic vinegar, a pinch of salt and freshly ground black pepper into a creamy emulsion.
+4. In a small bowl, whisk the olive oil, balsamic vinegar and a pinch of freshly ground black pepper into a creamy emulsion.
 5. In a large salad bowl, layer the cooled bulgur with the fresh rocket. Arrange the fig quarters and the mozzarella on top, scatter with the toasted walnuts and finally drizzle with the balsamic dressing.
 6. For deeper caramelised flavour, sear the fig quarters in a pan with a few drops of balsamic vinegar for 1 minute before serving.
 7. It also makes a good next-day lunch; add the dressing just before eating so everything stays fresh.

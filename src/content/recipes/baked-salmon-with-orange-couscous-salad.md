@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 290 ml boiling water
     group: Main ingredients
     quantity: 290
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 74.4
     fiber_g: 5.6
     sugar_g: 9.3
-    sodium_mg: 178
+    sodium_mg: 102
     availableCarb_g: 68.8
   glycemic:
     gi: 58
@@ -149,20 +139,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 5
     band: moderate
-    nrf: 33.4
-    nr: 39.1
-    lim: 5.6
+    nrf: 34
+    nr: 39
+    lim: 5
     penalties:
       satFat: 3
       freeSugar: 1.3
-      sodium: 1.4
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "couscous"
@@ -242,9 +232,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper.
-2. Place the salmon fillet on the tray, drizzle with the juice of half the orange, season with salt and pepper, and bake at 190 °C for 10–12 minutes.
-3. While the fish bakes, make the couscous: put it in a medium bowl with the chilli powder, the orange zest, the rest of the orange juice, salt and pepper. Pour over the boiling water, cover and leave to stand for 10 minutes.
-4. In a smaller bowl, slice the cucumber into half-moons and the red onion thinly. Drizzle with the white wine vinegar, season with salt and pepper, and leave for 10 minutes.
+2. Place the salmon fillet on the tray, drizzle with the juice of half the orange, season with pepper, and bake at 190 °C for 10–12 minutes.
+3. While the fish bakes, make the couscous: put it in a medium bowl with the chilli powder, the orange zest, the rest of the orange juice and pepper. Pour over the boiling water, cover and leave to stand for 10 minutes.
+4. In a smaller bowl, slice the cucumber into half-moons and the red onion thinly. Drizzle with the white wine vinegar, season with pepper, and leave for 10 minutes.
 5. Finally, fold the cucumber and onion into the couscous and serve with the baked salmon.
 6. Do not overbake the salmon so it stays juicy: it is done when the flesh separates easily into flakes.
 7. Fluff the couscous with a fork before mixing in the vegetables.

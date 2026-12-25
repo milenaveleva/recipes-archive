@@ -149,16 +149,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Crumble
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 359
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 41.8
     fiber_g: 5.8
     sugar_g: 24.9
-    sodium_mg: 98
+    sodium_mg: 2
     availableCarb_g: 34.6
   glycemic:
     gi: 60
@@ -193,13 +183,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
+    nrf: 24.4
     nr: 35.7
-    lim: 12.5
+    lim: 11.4
     penalties:
       satFat: 3.3
       freeSugar: 8
-      sodium: 1.2
+      sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -272,7 +262,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 175 °C and brush a 23 cm square baking dish with a little of the olive oil.
 2. In a bowl, mix the peaches and blackberries with the honey, arrowroot, lemon juice, ginger and cinnamon, then tip them into the dish.
-3. Wipe the bowl and use it to combine the oats, hemp seeds, pecans, the rest of the olive oil, honey, vanilla, cinnamon and salt.
+3. Wipe the bowl and use it to combine the oats, hemp seeds, pecans, the rest of the olive oil, honey, vanilla and cinnamon.
 4. Spread the crumble evenly over the fruit and bake for 40–45 minutes, until the top is golden and the fruit is bubbling at the edges.
 5. Cool for at least 10 minutes, then serve warm or at room temperature.
 6. For a lower-FODMAP version, use a mix of rhubarb and strawberries in place of the peaches and blackberries and add a little extra honey to the fruit.

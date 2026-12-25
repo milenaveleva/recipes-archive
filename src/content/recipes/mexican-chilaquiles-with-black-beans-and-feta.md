@@ -59,16 +59,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: For the homemade tomato salsa
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 8 corn tortillas
     group: For the crisp tortillas and black beans
     quantity: 8
@@ -154,7 +144,7 @@ nutrition:
     carbs_g: 45.4
     fiber_g: 8.8
     sugar_g: 6.5
-    sodium_mg: 1077
+    sodium_mg: 505
     availableCarb_g: 36.6
   glycemic:
     gi: 41
@@ -165,26 +155,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 4
-    band: low
-    nrf: 30.1
+    score: 5
+    band: moderate
+    nrf: 37
     nr: 50.3
-    lim: 20.2
+    lim: 13.3
     penalties:
       satFat: 7
       freeSugar: 0.2
-      sodium: 13.1
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "corn tortillas"
@@ -269,7 +259,7 @@ createdAt: "2026-12-22"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. In a saucepan, heat a little of the olive oil. Add the finely chopped onion, the crushed garlic and the sliced jalapeño and fry over medium heat for 3–4 minutes until fragrant and golden.
-3. Add the diced tomatoes, the ground cumin and the salt. Bring to the boil, then lower the heat and simmer for 8–10 minutes until the tomatoes become a thick, full-flavoured sauce.
+3. Add the diced tomatoes and the ground cumin. Bring to the boil, then lower the heat and simmer for 8–10 minutes until the tomatoes become a thick, full-flavoured sauce.
 4. Cut the corn tortillas into triangles. Heat the remaining olive oil in a large frying pan and fry the tortilla chips for 4–5 minutes until golden and crisp (or bake them in a 180 °C oven until crunchy).
 5. Stir the rinsed, drained black beans into the bubbling tomato sauce to heat through. Take the pan off the heat, tip in the crisp tortilla triangles and toss quickly so the sauce coats them while they stay crisp.
 6. Pile the saucy chilaquiles onto plates. Sprinkle generously with crumbled feta and finely chopped red onion.

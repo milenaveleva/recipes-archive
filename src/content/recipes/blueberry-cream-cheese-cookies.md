@@ -90,15 +90,6 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp honey
     group: Glaze
     quantity: 2
@@ -129,7 +120,7 @@ nutrition:
     carbs_g: 18.3
     fiber_g: 1.6
     sugar_g: 6.3
-    sodium_mg: 90
+    sodium_mg: 82
     availableCarb_g: 16.7
   glycemic:
     gi: 58
@@ -152,13 +143,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.1
+    nrf: 6.4
     nr: 24
-    lim: 17.9
+    lim: 17.6
     penalties:
       satFat: 5.9
       freeSugar: 8.6
-      sodium: 3.3
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -216,7 +207,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 170 °C and line a baking tray with baking paper.
-2. In a large bowl, beat the cream cheese, egg, olive oil and honey thoroughly with an electric whisk. Add the lemon juice (and grated lemon zest, if you like) and keep mixing. Then add the spelt flour, cornstarch, baking soda and a pinch of salt and bring together into a dough. Finally, gently fold in the frozen blueberries.
+2. In a large bowl, beat the cream cheese, egg, olive oil and honey thoroughly with an electric whisk. Add the lemon juice (and grated lemon zest, if you like) and keep mixing. Then add the spelt flour, cornstarch and baking soda and bring together into a dough. Finally, gently fold in the frozen blueberries.
 3. Shape the dough into 20 equal balls, place them on the tray and press the tops down slightly with your fingers. Bake at 170–175 °C for 10–15 minutes, until the edges are lightly golden.
 4. Take them out of the oven and let them cool for at least 20 minutes before serving.
 5. Make a lemon glaze: stir the honey and lemon juice until smooth and drizzle it over the completely cooled cookies.

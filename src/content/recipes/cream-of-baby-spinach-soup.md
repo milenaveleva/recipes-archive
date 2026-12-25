@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 21.1
     fiber_g: 3.5
     sugar_g: 3.7
-    sodium_mg: 791
+    sodium_mg: 752
     availableCarb_g: 17.6
   glycemic:
     gi: 58
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 90.6
+    nrf: 91.7
     nr: 117.6
-    lim: 27.1
+    lim: 25.9
     penalties:
       satFat: 2.4
       freeSugar: 0.7
-      sodium: 24
+      sodium: 22.8
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -224,5 +214,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the onion and garlic and chop them finely. Peel and dice the potatoes as well. Wash the baby spinach thoroughly and drain it.
-2. Heat the olive oil in a saucepan and soften the onion and garlic in it until translucent. Add the diced potatoes, pour in the vegetable broth, season with salt and cook over a medium heat until the potatoes are completely tender.
+2. Heat the olive oil in a saucepan and soften the onion and garlic in it until translucent. Add the diced potatoes, pour in the vegetable broth and cook over a medium heat until the potatoes are completely tender.
 3. Pour the soup into a blender (or use a stick blender), add the fresh baby spinach and blend until silky smooth. Finally stir in the plant-based cooking cream and season with freshly ground black pepper and a little nutmeg. Serve hot.

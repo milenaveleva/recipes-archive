@@ -91,16 +91,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 22.6
     fiber_g: 5.1
     sugar_g: 11.8
-    sodium_mg: 1017
+    sodium_mg: 941
     availableCarb_g: 17.4
   glycemic:
     gi: 12
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
+    nrf: 44.4
     nr: 63.1
-    lim: 19.4
+    lim: 18.7
     penalties:
       satFat: 9.8
       freeSugar: 0
-      sodium: 9.6
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "eggs"
@@ -246,8 +236,8 @@ createdAt: "2026-12-22"
 2. In a large frying pan, heat the 2 tbsp oil over medium heat. Add the chopped onion and cook for 2-3 minutes until translucent.
 3. Add the crushed garlic and fry for another 30-60 seconds, taking care that it does not burn.
 4. Pour the canned tomatoes into the pan, stir well, then turn the heat down to low. Let the sauce simmer gently for 8-10 minutes until it thickens slightly.
-5. Season the thickened sauce with salt and pepper to taste. Then use a spoon to make 4 small wells in the sauce.
-6. Crack the eggs one by one into the wells, then season them lightly with salt and pepper. Cover the pan with a lid and cook over low heat for 5-7 minutes, until the whites are set but the yolks are still soft.
+5. Season the thickened sauce with pepper to taste. Then use a spoon to make 4 small wells in the sauce.
+6. Crack the eggs one by one into the wells, then season them lightly with pepper. Cover the pan with a lid and cook over low heat for 5-7 minutes, until the whites are set but the yolks are still soft.
 7. Meanwhile, finely chop the fresh basil. When the eggs are done, sprinkle the pan with the grated parmesan. Cover again for 30-60 seconds so the cheese melts nicely.
 8. Take the pan off the heat and scatter over the fresh basil and the chilli flakes. Serve straight away, ideally with crisply toasted slices of bread.
 9. For an even richer meal, serve with freshly toasted whole-wheat sourdough.

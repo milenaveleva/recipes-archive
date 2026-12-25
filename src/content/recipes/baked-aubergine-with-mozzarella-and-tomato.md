@@ -92,16 +92,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 666
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 37.6
     fiber_g: 11.5
     sugar_g: 15.9
-    sodium_mg: 1290
+    sodium_mg: 1252
     availableCarb_g: 25.9
   glycemic:
     gi: 27
@@ -135,13 +125,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31
+    nrf: 31.3
     nr: 56.9
-    lim: 25.9
+    lim: 25.6
     penalties:
       satFat: 17.1
       freeSugar: 0.3
-      sodium: 8.4
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "balls mozzarella"
@@ -219,10 +209,10 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C.
 2. Trim the stems off the aubergines and cut them lengthways into slices about 0.5 cm thick.
-3. Heat a non-stick frying pan over medium heat and sear the aubergine slices dry for 2 minutes on each side. Lay them on a plate lined with kitchen paper and season one side with salt and pepper. Leave for 10 minutes, then blot off the moisture that appears on the surface.
+3. Heat a non-stick frying pan over medium heat and sear the aubergine slices dry for 2 minutes on each side. Lay them on a plate lined with kitchen paper and season one side with pepper. Leave for 10 minutes, then blot off the moisture that appears on the surface.
 4. Tip the breadcrumbs into the same hot pan and toast them, stirring constantly, until light brown. Take care not to burn them. Pour them into a bowl straight away and leave to cool.
 5. Cut out the hard cores of the fresh tomatoes, then slice them about 0.3 cm thick. Slice the mozzarella to a similar thickness.
-6. Season the canned tomatoes with salt and pepper and mix well.
-7. Pour half of the seasoned tomato sauce into an ovenproof dish. Layer aubergine, mozzarella and fresh tomato on top, then sprinkle with basil. Season lightly with salt and pepper. Repeat the layers until everything is used up. Pour the remaining tomato sauce over the top.
-8. In a bowl, mix the toasted breadcrumbs with the grated Parmesan and a pinch of salt and pepper. Sprinkle this over the dish, drizzle with the olive oil and bake in the 200 °C oven for 30 minutes.
+6. Season the canned tomatoes with pepper and mix well.
+7. Pour half of the seasoned tomato sauce into an ovenproof dish. Layer aubergine, mozzarella and fresh tomato on top, then sprinkle with basil. Season lightly with pepper. Repeat the layers until everything is used up. Pour the remaining tomato sauce over the top.
+8. In a bowl, mix the toasted breadcrumbs with the grated Parmesan and a pinch of pepper. Sprinkle this over the dish, drizzle with the olive oil and bake in the 200 °C oven for 30 minutes.
 9. Take the dish out of the oven and let it rest for 5 minutes before serving.

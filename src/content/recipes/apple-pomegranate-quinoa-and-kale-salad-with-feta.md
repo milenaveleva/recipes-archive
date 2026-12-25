@@ -146,14 +146,6 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    group: Dressing
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: black pepper, to taste
     group: Dressing
     item: black pepper
@@ -172,7 +164,7 @@ nutrition:
     carbs_g: 69.4
     fiber_g: 9.6
     sugar_g: 14.7
-    sodium_mg: 344
+    sodium_mg: 249
     availableCarb_g: 59.4
   glycemic:
     gi: 52
@@ -184,7 +176,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -196,13 +188,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
+    nrf: 37.4
     nr: 44.8
-    lim: 8.3
+    lim: 7.4
     penalties:
       satFat: 3.5
       freeSugar: 1.8
-      sodium: 3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -288,6 +280,6 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Bring the quinoa and water to the boil, cover and simmer gently for about 15 minutes, until the water is absorbed. Leave covered off the heat for 5 minutes, fluff with a fork and cool.
-2. Whisk the vinegar, olive oil, garlic, honey, mustard and curry powder together and season with salt and pepper.
+2. Whisk the vinegar, olive oil, garlic, honey, mustard and curry powder together and season with pepper.
 3. Toss the kale with a little of the dressing and rub it in for a minute to soften.
 4. Add the quinoa, apple, pomegranate and walnuts, pour over the rest of the dressing and toss. Scatter the feta on top.

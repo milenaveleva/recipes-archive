@@ -23,15 +23,6 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tbsp balsamic vinegar
     quantity: 1
     unit: tbsp
@@ -78,7 +69,7 @@ nutrition:
     carbs_g: 4.4
     fiber_g: 1.2
     sugar_g: 3
-    sodium_mg: 13
+    sodium_mg: 1
     availableCarb_g: 3.2
   glycemic:
     gi: 52
@@ -95,19 +86,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 81.5
+    nrf: 83.7
     nr: 97.1
-    lim: 15.7
+    lim: 13.4
     penalties:
       satFat: 1.4
       freeSugar: 11.9
-      sodium: 2.4
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "chia seeds"
@@ -170,6 +161,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Warm the strawberries with the salt in a small saucepan over a medium heat, crushing them with a potato masher or fork as they heat, until steaming, juicy and broken down. Take the pan off the heat.
+1. Warm the strawberries in a small saucepan over a medium heat, crushing them with a potato masher or fork as they heat, until steaming, juicy and broken down. Take the pan off the heat.
 2. Stir in the balsamic, honey and vanilla, then the chia seeds. Leave for 5 minutes to thicken, taste for sweetness and spoon into a jar.
 3. Eat it warm or chill it; it keeps in the fridge for up to 10 days.

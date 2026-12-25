@@ -111,16 +111,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 406
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 70.5
     fiber_g: 10
     sugar_g: 9.6
-    sodium_mg: 391
+    sodium_mg: 365
     availableCarb_g: 60.5
   glycemic:
     gi: 47
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
+    nrf: 37.1
     nr: 44.7
-    lim: 7.9
+    lim: 7.7
     penalties:
       satFat: 3
       freeSugar: 0.7
-      sodium: 4.2
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -244,9 +234,9 @@ createdAt: "2026-12-22"
 1. Peel the shallots and garlic and chop them finely. Wash the fresh tomatoes and cut them into pieces.
 2. Heat the olive oil in a large saucepan and gently fry the shallots and garlic until translucent.
 3. Add the chopped fresh tomatoes and cook for a few minutes until they collapse.
-4. Pour in the canned tomatoes and the broth. Season with salt and pepper to taste.
+4. Pour in the canned tomatoes and the broth. Season with pepper to taste.
 5. Simmer the sauce over low heat until the tomato pieces are completely soft and the flavours have come together.
 6. Blend the cooked sauce with a stick blender until silky smooth. For an even finer texture, pass it through a sieve.
 7. Finally stir in the honey well, to balance the acidity of the tomatoes.
-8. Meanwhile cook the pasta in salted boiling water until al dente, then drain. Serve the sauce with the freshly cooked pasta and top generously with grated Parmesan.
+8. Meanwhile cook the pasta in boiling water until al dente, then drain. Serve the sauce with the freshly cooked pasta and top generously with grated Parmesan.
 9. Garnish with fresh basil for an even more authentic touch.

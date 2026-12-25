@@ -75,15 +75,6 @@ ingredients:
     fdcId: 84008209
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 10 g dark chocolate, chopped
     group: To serve
     quantity: 10
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 62.5
     fiber_g: 17.8
     sugar_g: 24
-    sodium_mg: 353
+    sodium_mg: 201
     availableCarb_g: 44.7
   glycemic:
     gi: 54
@@ -125,8 +116,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -135,15 +126,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.2
-    nr: 45.3
-    lim: 14
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 45.2
+    lim: 12.9
     penalties:
       satFat: 5.2
       freeSugar: 6.3
-      sodium: 2.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "chia seeds"

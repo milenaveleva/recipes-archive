@@ -148,14 +148,6 @@ ingredients:
     fdcId: 82012123
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -174,7 +166,7 @@ nutrition:
     carbs_g: 63.1
     fiber_g: 11.6
     sugar_g: 12.1
-    sodium_mg: 1301
+    sodium_mg: 1110
     availableCarb_g: 51.3
   glycemic:
     gi: 44
@@ -185,8 +177,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.87
@@ -198,13 +190,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.1
+    nrf: 42.1
     nr: 57.2
-    lim: 17.1
+    lim: 15.2
     penalties:
       satFat: 3.6
       freeSugar: 0.3
-      sodium: 13.2
+      sodium: 11.3
     coverage: 0.87
     energySources:
       - name: "extra virgin olive oil"
@@ -297,6 +289,6 @@ createdAt: "2026-12-22"
 5. Add the celery, carrot and onion to the hot oil and fry over high heat for five minutes, until the vegetables are browned.
 6. Add the crushed garlic and fry for another minute. Then add the diced tomatoes, the finely chopped basil and parsley, the potatoes and the fennel.
 7. Add the rinsed beans and chickpeas and stir everything together.
-8. Season with salt and pepper and pour in the broth. Cover and simmer gently for an hour. If the soup gets too thick while cooking, add a little water.
+8. Season with pepper and pour in the broth. Cover and simmer gently for an hour. If the soup gets too thick while cooking, add a little water.
 9. For the last ten minutes add the dry pasta and the chopped kale. Add more water or broth if needed.
 10. Serve with grated Grana Padano and a spoonful of olive oil.

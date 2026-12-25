@@ -53,16 +53,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 2 tsp salt
-    group: Dough
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 tbsp extra virgin olive oil
     group: Dough
     quantity: 2
@@ -152,7 +142,7 @@ nutrition:
     carbs_g: 97.7
     fiber_g: 14.7
     sugar_g: 2.7
-    sodium_mg: 1776
+    sodium_mg: 631
     availableCarb_g: 83
   glycemic:
     gi: 66
@@ -163,26 +153,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 3
     band: low
-    nrf: 20.4
+    nrf: 25.8
     nr: 37.8
-    lim: 17.4
+    lim: 12
     penalties:
       satFat: 8.7
       freeSugar: 0.2
-      sodium: 8.4
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -195,7 +185,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 200
-    copper: 72
+    copper: 71
     selenium: 65
     thiamin: 60
     zinc: 56
@@ -206,7 +196,7 @@ nutrition:
     riboflavin: 46
     calcium: 38
     vitB12: 32
-    iron: 31
+    iron: 30
     vitB6: 28
     vitA: 26
     pantothenicAcid: 24
@@ -257,7 +247,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir the honey and dried yeast into the lukewarm water and leave for 5–10 minutes, until it froths gently and a foamy layer forms on top.
-2. Put the flour in a large bowl, mix in the salt, then add the olive oil and the frothy yeast water.
+2. Put the flour in a large bowl, then add the olive oil and the frothy yeast water.
 3. Knead into an elastic, smooth dough (about 8–10 minutes by hand or 5–6 minutes in a stand mixer). Shape into a ball, brush thinly with olive oil, cover with a tea towel and leave to rise in a warm place for 60 minutes, until doubled in size.
 4. For the filling, drain the mozzarella thoroughly and cut it into small cubes. In a bowl, mix it with the ricotta, the grated pecorino, the thick tomato passata, the dried oregano and the freshly ground black pepper.
 5. Turn the risen dough out onto a lightly floured surface and divide it into 8 equal pieces. Shape them into small balls and leave them to rest, covered, for another 10 minutes.

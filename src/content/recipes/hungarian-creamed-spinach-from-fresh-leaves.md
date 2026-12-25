@@ -71,13 +71,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 158
@@ -88,7 +81,7 @@ nutrition:
     carbs_g: 16.2
     fiber_g: 6.6
     sugar_g: 2.9
-    sodium_mg: 365
+    sodium_mg: 269
     availableCarb_g: 9.6
   glycemic:
     gi: 26
@@ -112,13 +105,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 256.3
+    nrf: 258.9
     nr: 271.3
-    lim: 15
+    lim: 12.4
     penalties:
       satFat: 4.7
       freeSugar: 0.4
-      sodium: 10
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "fresh spinach"
@@ -201,7 +194,7 @@ createdAt: "2026-12-22"
 1. Wash the spinach leaves several times in cold water, remove the thicker stems and roots, and leave to drain. Finely chop the onion and garlic.
 2. Heat the olive oil in a saucepan over a medium heat and sauté the onion until translucent. Turn the heat down, add the garlic and stir for 1 minute.
 3. Add the spinach, stir well and steam under a lid for 1 minute. Remove the lid, stir and cook for another minute. Coarsely blend the spinach with a stick blender (it should not be a smooth purée). Add the eggs and breadcrumbs, mix well and heat everything through for 1 minute.
-4. Finally, season with salt and freshly ground black pepper and stir well.
+4. Finally, season with freshly ground black pepper and stir well.
 5. Soak the spinach in plenty of cold water in a deep bowl so the sand and soil settle at the bottom. Change the water several times.
 6. Cook the spinach only briefly: long cooking turns its bright green colour grey.
 7. If you're not serving it at once, stir in about 80 ml plant-based cooking cream to keep it bright green. Just bring it to the boil and take it off the heat.

@@ -105,15 +105,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 490
@@ -124,7 +115,7 @@ nutrition:
     carbs_g: 31.6
     fiber_g: 8.9
     sugar_g: 13.8
-    sodium_mg: 93
+    sodium_mg: 55
     availableCarb_g: 22.5
   glycemic:
     gi: 51
@@ -148,13 +139,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.2
+    nrf: 27.5
     nr: 33
-    lim: 5.8
+    lim: 5.4
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -239,7 +230,7 @@ createdAt: "2026-11-14"
 1. Preheat the oven to 220 °C. Brush the eggplants with 2 tablespoons of olive oil and roast in the hot oven for 20 minutes. When they have cooled slightly, cut them in half lengthways and scrape the flesh into a bowl with a spoon. Let it cool completely, then chop roughly.
 2. Reduce the oven temperature to 160 °C. Put in the hazelnuts and toast for 15 minutes. Let them cool, then chop these roughly too.
 3. Chop the onion and garlic finely. Peel the potato and cut it into roughly 1 cm cubes.
-4. In a pot over medium heat, heat 2 tablespoons of olive oil, add the onion and cook until translucent. Add the garlic and potato and fry for 2 minutes, stirring constantly. Stir in the chopped eggplant, season with salt and pepper.
-5. Pour in the oat milk and 500 ml water (or vegetable broth for a richer flavour), bring to the boil, then reduce the heat and cook until the potato is soft. Then pour the soup into a blender and blend until smooth. While blending, drizzle in the remaining olive oil. Taste and add more salt if needed.
+4. In a pot over medium heat, heat 2 tablespoons of olive oil, add the onion and cook until translucent. Add the garlic and potato and fry for 2 minutes, stirring constantly. Stir in the chopped eggplant, season with pepper.
+5. Pour in the oat milk and 500 ml water (or vegetable broth for a richer flavour), bring to the boil, then reduce the heat and cook until the potato is soft. Then pour the soup into a blender and blend until smooth. While blending, drizzle in the remaining olive oil.
 6. To serve, drizzle a little olive oil over the soup, sprinkle with chopped parsley and toasted hazelnuts, and finish with a spoonful of Greek yoghurt.
 7. You will need a blender to make the soup. You can use vegetable broth instead of water for a more distinctive flavour.

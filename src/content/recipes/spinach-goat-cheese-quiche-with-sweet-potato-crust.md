@@ -69,15 +69,6 @@ ingredients:
     fdcId: 168462
     matchConfidence: high
     cooking: fried
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: freshly ground black pepper, to taste
     item: freshly ground black pepper
     note: to taste
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 13.5
     fiber_g: 1.8
     sugar_g: 3.9
-    sodium_mg: 256
+    sodium_mg: 160
     availableCarb_g: 11.7
   glycemic:
     gi: 37
@@ -132,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 60.8
+    nrf: 63.3
     nr: 77.4
-    lim: 16.5
+    lim: 14.1
     penalties:
       satFat: 9.9
       freeSugar: 0
-      sodium: 6.6
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "eggs"
@@ -230,7 +221,7 @@ createdAt: "2026-11-29"
 1. Heat the oven to 200°C and grease a 23 cm pie dish with the oil.
 2. Lay the sweet potato slices over the base and up the sides of the dish, overlapping them so there are no gaps. Bake for 15–20 minutes, until just soft, then lower the oven to 180°C.
 3. Meanwhile warm the teaspoon of olive oil in a frying pan over medium heat and cook the onion for 4–5 minutes, until soft. Add the tomato and cook for 2 minutes, then add the spinach and stir until it wilts. Tip into a sieve and press out the excess liquid.
-4. Whisk the eggs with the almond milk, salt and pepper.
+4. Whisk the eggs with the almond milk and pepper.
 5. Spread the vegetables over the sweet potato base, pour in the egg mixture and scatter the goat cheese on top.
 6. Bake for 35–40 minutes, until the centre is set. Rest for 5 minutes before slicing.
 7. Diced red bell pepper works in place of the tomato, and feta in place of the goat cheese.

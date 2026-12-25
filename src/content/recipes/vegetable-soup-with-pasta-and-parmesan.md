@@ -123,14 +123,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -149,7 +141,7 @@ nutrition:
     carbs_g: 31.6
     fiber_g: 4.6
     sugar_g: 5.6
-    sodium_mg: 1142
+    sodium_mg: 1047
     availableCarb_g: 27
   glycemic:
     gi: 42
@@ -161,7 +153,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -173,13 +165,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.3
+    nrf: 29.8
     nr: 55.3
-    lim: 27
+    lim: 25.4
     penalties:
       satFat: 7.6
       freeSugar: 0.5
-      sodium: 18.9
+      sodium: 17.3
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -261,5 +253,5 @@ createdAt: "2026-11-22"
 1. **Preparation:** Wash the tomato and zucchini, then cut them into small cubes of about 0.5 cm. Peel the onion and the red onion and slice them thinly. Peel and crush the garlic.
 2. **Cooking:** Heat the oil in a larger pot over medium heat. Add the onion and sweat for 2–3 minutes. Then add the crushed garlic and the diced zucchini and fry for another 1–2 minutes.
 3. Pour in the vegetable broth, turn up the heat and bring to the boil. As soon as it boils, add the pasta, the red onion and the tomato. Reduce the heat to medium and cook until the pasta is tender (about 8–12 minutes).
-4. When the pasta is cooked, stir in the baby spinach and heat for another 1–2 minutes, stirring continuously. Take off the heat and season with freshly squeezed lemon juice, salt and pepper.
+4. When the pasta is cooked, stir in the baby spinach and heat for another 1–2 minutes, stirring continuously. Take off the heat and season with freshly squeezed lemon juice and pepper.
 5. **Serving:** Divide the finished soup among 4 bowls and sprinkle each portion generously with grated Parmesan before serving.

@@ -138,16 +138,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Spices and pantry
     quantity: 0.5
@@ -178,7 +168,7 @@ nutrition:
     carbs_g: 15.8
     fiber_g: 4.2
     sugar_g: 6.9
-    sodium_mg: 1290
+    sodium_mg: 717
     availableCarb_g: 11.5
   glycemic:
     gi: 13
@@ -190,7 +180,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -200,15 +190,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 6
-    band: moderate
-    nrf: 46.3
+    score: 7
+    band: high
+    nrf: 52.2
     nr: 63.4
-    lim: 17
+    lim: 11.2
     penalties:
       satFat: 3.7
       freeSugar: 0.2
-      sodium: 13.2
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "sea bass fillets"
@@ -240,8 +230,8 @@ nutrition:
     choline: 20
     potassium: 20
     vitA: 13
-    calcium: 11
     folate: 10
+    calcium: 10
   processing:
     minimallyProcessedPct: 91.2
     ultraProcessedPct: 0
@@ -292,11 +282,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the sea bass into large bite-sized pieces and season lightly with salt and pepper. Clean the prawns if needed and rinse the mussels, discarding any that stay open. Finely chop the onion; crush 2 garlic cloves for the sauce and set the other 2 aside for the picada.
+1. Cut the sea bass into large bite-sized pieces and season lightly with pepper. Clean the prawns if needed and rinse the mussels, discarding any that stay open. Finely chop the onion; crush 2 garlic cloves for the sauce and set the other 2 aside for the picada.
 2. Make the Catalan almond picada: toast the almonds in a small dry frying pan until fragrant, then pound them in a mortar with the 2 reserved garlic cloves, the saffron and half of the parsley into a fine, creamy paste.
 3. Heat 2 tbsp olive oil in a wide frying pan or cast-iron casserole. Add the sea bass pieces and the prawns and sear for 1–2 minutes on each side until golden (they need not be cooked through). Lift them onto a plate.
 4. Add the remaining 2 tbsp olive oil to the pan and cook the onion for about 6–8 minutes until soft and translucent. Add the 2 crushed garlic cloves and the smoked paprika, fry briefly for 30 seconds, then pour in the broth. Boil for 2 minutes.
-5. Add the canned tomatoes and the vegetable broth. Season with a little salt and pepper, then stir in the almond and saffron picada, which gives the sauce a silky body and full aroma. Simmer over low heat for 10–12 minutes until the sauce thickens slightly.
+5. Add the canned tomatoes and the vegetable broth. Season with a little pepper, then stir in the almond and saffron picada, which gives the sauce a silky body and full aroma. Simmer over low heat for 10–12 minutes until the sauce thickens slightly.
 6. Return the seared sea bass and prawns to the pan and add the mussels. Cover and cook over low to medium heat for another 4–5 minutes, until the mussels have opened and the fish and seafood are heated through. Discard any mussels that stay closed.
 7. Take off the heat, scatter generously with the remaining parsley and leave to stand for 2–3 minutes before serving. Serve with crusty baguette or sourdough to mop up every drop of the sauce.
 8. The soul of zarzuela is the picada: toasted almonds, garlic, saffron and herbs that naturally bind and thicken the juices released by the seafood.

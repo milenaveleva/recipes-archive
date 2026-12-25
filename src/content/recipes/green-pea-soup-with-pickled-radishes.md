@@ -90,16 +90,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp salt
-    group: Soup
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 180 g radishes
     group: Pickled radishes
     quantity: 180
@@ -131,17 +121,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.2
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pickled radishes
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.2
-    cooking: raw
   - raw: 260 ml hot water
     group: Pickled radishes
     quantity: 260
@@ -163,7 +142,7 @@ nutrition:
     carbs_g: 31
     fiber_g: 8
     sugar_g: 10.5
-    sodium_mg: 802
+    sodium_mg: 545
     availableCarb_g: 22.9
   glycemic:
     gi: 47
@@ -174,8 +153,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -187,13 +166,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.6
-    nr: 76.4
-    lim: 19.7
+    nrf: 61.8
+    nr: 76.3
+    lim: 14.5
     penalties:
       satFat: 2
       freeSugar: 1.6
-      sodium: 16.2
+      sodium: 11
     coverage: 1
     energySources:
       - name: "frozen green peas"
@@ -272,6 +251,6 @@ createdAt: "2026-12-22"
 
 1. Sweat the finely chopped onion in the oil until translucent. Add the chopped garlic, then pour in the vegetable stock. Add the potato, cut into small cubes, and cook until soft.
 2. When the potato is soft, add the frozen peas. Let them thaw and cook for 2 minutes at most, so the peas keep their bright green colour.
-3. Blend the soup until smooth with a stick blender, then press it through a sieve for a silkier texture. Season with freshly ground pepper, the ume vinegar and a pinch of salt.
-4. Slice the radishes thinly. In a bowl mix the honey, the vinegar and the 1 tsp salt, then pour over the hot water. Add the radish slices and leave to pickle (ideally for a day, but even a few hours makes a big difference). To serve, drain the radish slices and arrange them on top of the soup.
+3. Blend the soup until smooth with a stick blender, then press it through a sieve for a silkier texture. Season with freshly ground pepper and the ume vinegar.
+4. Slice the radishes thinly. In a bowl mix the honey and the vinegar, then pour over the hot water. Add the radish slices and leave to pickle (ideally for a day, but even a few hours makes a big difference). To serve, drain the radish slices and arrange them on top of the soup.
 5. The radishes take up about a fifth of the pickling liquid; the rest is discarded.

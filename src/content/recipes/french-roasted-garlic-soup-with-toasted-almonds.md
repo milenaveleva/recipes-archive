@@ -102,16 +102,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: For the soup
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For the soup
     quantity: 1
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 50.6
     fiber_g: 5.7
     sugar_g: 5.3
-    sodium_mg: 1450
+    sodium_mg: 877
     availableCarb_g: 45
   glycemic:
     gi: 65
@@ -160,26 +150,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
-    score: 2
-    band: poor
-    nrf: 16.1
+    score: 3
+    band: low
+    nrf: 20.9
     nr: 32.1
-    lim: 16
+    lim: 11.2
     penalties:
       satFat: 3.5
       freeSugar: 0.2
-      sodium: 12.3
+      sodium: 7.5
     coverage: 0.98
     energySources:
       - name: "whole-wheat baguette"
@@ -191,8 +181,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 51
     vitE: 50
+    copper: 50
     manganese: 49
     selenium: 47
     vitB6: 43
@@ -258,11 +248,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C. Cut the top quarter off the garlic heads crosswise so the cloves are exposed. Peel and halve the shallots.
-2. Put the garlic heads and shallots in a baking dish lined with baking paper or in a nest of foil. Drizzle with 2 tablespoons of the extra virgin olive oil, sprinkle with a pinch of salt and add 2 sprigs of fresh thyme.
+2. Put the garlic heads and shallots in a baking dish lined with baking paper or in a nest of foil. Drizzle with 2 tablespoons of the extra virgin olive oil and add 2 sprigs of fresh thyme.
 3. Wrap the foil loosely and roast for 40–45 minutes, until the garlic cloves are completely soft, golden and creamily caramelised.
 4. In a medium pot, warm the 1⅔ tablespoons of olive oil with the remaining 1 tablespoon of olive oil over low heat. Squeeze the roasted, slightly cooled garlic cloves out of their skins straight into the pot, together with the roasted shallots.
 5. Pour in the 100 ml of vegetable broth and the lemon juice and boil over medium heat for 2–3 minutes so the flavours come together.
-6. Add the picked leaves of the remaining fresh thyme, pour in the hot vegetable broth, then season with salt and freshly ground black pepper. Once it boils, simmer over low heat for 10–15 minutes.
+6. Add the picked leaves of the remaining fresh thyme, pour in the hot vegetable broth, then season with freshly ground black pepper. Once it boils, simmer over low heat for 10–15 minutes.
 7. Turn off the heat and blend the soup with a stick blender until completely smooth and velvety. Pour in the plant-based cooking cream, then return it to the heat for 2 more minutes to heat through creamily, without boiling hard.
 8. Toast the flaked almonds in a dry frying pan over medium heat, shaking the pan, for 2–3 minutes until golden and fragrant, then tip them straight into a bowl so they do not burn.
 9. Slice the baguette on the diagonal and toast it crisp in a frying pan or the oven.

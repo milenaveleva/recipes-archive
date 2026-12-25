@@ -72,15 +72,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 138
@@ -91,7 +82,7 @@ nutrition:
     carbs_g: 9.1
     fiber_g: 2.5
     sugar_g: 4.1
-    sodium_mg: 40
+    sodium_mg: 2
     availableCarb_g: 6.6
   glycemic:
     gi: 45
@@ -103,24 +94,24 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 44.9
+    nrf: 46.1
     nr: 54.4
-    lim: 9.5
+    lim: 8.3
     penalties:
       satFat: 3.5
       freeSugar: 4.8
-      sodium: 1.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond butter"
@@ -165,7 +156,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)

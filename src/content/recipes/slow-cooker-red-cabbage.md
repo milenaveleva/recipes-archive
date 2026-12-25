@@ -195,5 +195,5 @@ createdAt: "2026-11-29"
 
 1. Shred the cabbage, discarding the tough core, and peel, core and chop the apples.
 2. Put the cabbage, onions, apples, orange zest and mixed spice in the slow cooker and toss together.
-3. Whisk the honey into the vinegar and broth, pour over the cabbage and drizzle with the olive oil. Season with salt and pepper.
+3. Whisk the honey into the vinegar and broth, pour over the cabbage and drizzle with the olive oil. Season with pepper.
 4. Cover and cook on high for 4–5 hours (or low for 7–8 hours), stirring once or twice, until the cabbage is very tender. Check the seasoning before serving.

@@ -137,16 +137,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 3 pinches salt
-    group: Pantry
-    quantity: 3
-    unit: pinches
-    item: salt
-    grams: 1.1
-    milliliters: 0.9241725
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 389
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 26.4
     fiber_g: 3.9
     sugar_g: 2.4
-    sodium_mg: 223
+    sodium_mg: 170
     availableCarb_g: 22.5
   glycemic:
     gi: 52
@@ -181,13 +171,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.3
+    nrf: 25.9
     nr: 38.5
-    lim: 13.2
+    lim: 12.6
     penalties:
       satFat: 10.7
       freeSugar: 0
-      sodium: 2.5
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -269,8 +259,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Start with the pastry. Rub the olive oil, flour and salt (2 pinches) together with your fingertips or in a food processor until crumbly. Then add the egg yolk and the ice-cold water and knead into a smooth, only slightly sticky dough. Press it into a pie dish about 25 cm across in an even layer. Prick the base with a fork, then chill for at least 45 minutes.
-2. Preheat the oven to 180 °C and make the filling. Mix the ricotta with the crushed garlic and the eggs, then add the chopped parsley, basil and oregano. Season with salt (1 pinch) and pepper to taste. Finally stir in the coarsely grated cheddar. Slice the tomatoes thinly.
+1. Start with the pastry. Rub the olive oil and flour (2 pinches) together with your fingertips or in a food processor until crumbly. Then add the egg yolk and the ice-cold water and knead into a smooth, only slightly sticky dough. Press it into a pie dish about 25 cm across in an even layer. Prick the base with a fork, then chill for at least 45 minutes.
+2. Preheat the oven to 180 °C and make the filling. Mix the ricotta with the crushed garlic and the eggs, then add the chopped parsley, basil and oregano. Season (1 pinch) and pepper to taste. Finally stir in the coarsely grated cheddar. Slice the tomatoes thinly.
 3. Pour the filling into the pastry case, then arrange the tomato slices evenly on top (they can overlap slightly). Bake in the preheated oven for about 60 minutes, or until the pie is golden and the tomatoes are soft.
-4. Let the pie cool a little, sprinkle with a little more salt and pepper, then garnish with fresh basil leaves. Cut into 8 slices.
+4. Let the pie cool a little, sprinkle with a little more pepper, then garnish with fresh basil leaves. Cut into 8 slices.
 5. Use tomatoes of different colours (red, yellow, orange) for an even more striking result!

@@ -116,15 +116,6 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 305
@@ -135,7 +126,7 @@ nutrition:
     carbs_g: 40.6
     fiber_g: 3.6
     sugar_g: 15.4
-    sodium_mg: 369
+    sodium_mg: 344
     availableCarb_g: 37
   glycemic:
     gi: 59
@@ -158,13 +149,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
+    nrf: 16.5
     nr: 33.7
-    lim: 17.5
+    lim: 17.2
     penalties:
       satFat: 3.2
       freeSugar: 9.1
-      sodium: 5.3
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -229,6 +220,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Separate the eggs. Whisk the whites with a pinch of salt to stiff peaks. Beat the yolks with the honey until pale and fluffy. Add the grated lemon zest, the juice of the whole lemon, the buttermilk and the vanilla extract. Mix in all the dry ingredients (flour, polenta, poppy seeds, baking powder, baking soda), then work the oil thoroughly into the batter. Finally, fold in the egg whites gently with a spatula, taking care not to knock the air out.
+1. Separate the eggs. Whisk the whites to stiff peaks. Beat the yolks with the honey until pale and fluffy. Add the grated lemon zest, the juice of the whole lemon, the buttermilk and the vanilla extract. Mix in all the dry ingredients (flour, polenta, poppy seeds, baking powder, baking soda), then work the oil thoroughly into the batter. Finally, fold in the egg whites gently with a spatula, taking care not to knock the air out.
 2. Preheat the oven to 170 °C (top and bottom heat).
 3. Line a loaf tin with baking paper and pour in the batter. Smooth the top and bake for 35–40 minutes. Test with a skewer: when no batter sticks to it, the cake is done. Leave to cool in the tin before slicing.

@@ -115,16 +115,6 @@ ingredients:
     fdcId: 9000124
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Pantry staples
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 411
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 69.1
     fiber_g: 9.8
     sugar_g: 34.5
-    sodium_mg: 162
+    sodium_mg: 91
     availableCarb_g: 57.8
   glycemic:
     gi: 56
@@ -152,19 +142,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 17.6
+    nrf: 18.3
     nr: 29
-    lim: 11.4
+    lim: 10.7
     penalties:
       satFat: 2.6
       freeSugar: 7.2
-      sodium: 1.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Sift the flour with the baking powder, then stir in the salt and the vanilla. Add the olive oil, the honey, the egg yolk and the sour cream and quickly knead into a smooth dough.
+1. Sift the flour with the baking powder, then stir in the vanilla. Add the olive oil, the honey, the egg yolk and the sour cream and quickly knead into a smooth dough.
 2. Divide the dough into two equal parts. Wrap one half in cling film and put it in the freezer. Press the other half into the base of a 23 cm cake tin lined with baking paper. Prick it with a fork and leave to rest in the fridge for 30 minutes.
 3. While the pastry chills, peel and quarter the apples, then slice or grate them thinly. Mix with the honey (sweeten further to taste) and the ground cinnamon.
 4. Toast the breadcrumbs in a dry frying pan until golden brown.

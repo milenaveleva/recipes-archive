@@ -89,14 +89,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 107
@@ -107,7 +99,7 @@ nutrition:
     carbs_g: 10.5
     fiber_g: 0.6
     sugar_g: 0.2
-    sodium_mg: 117
+    sodium_mg: 66
     availableCarb_g: 9.9
   glycemic:
     gi: 79
@@ -119,7 +111,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 6
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -131,13 +123,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.9
+    nrf: 19
     nr: 30.8
-    lim: 13.8
+    lim: 11.8
     penalties:
       satFat: 9
       freeSugar: 0.1
-      sodium: 4.7
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "millet"
@@ -201,5 +193,5 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the millet according to the packet instructions, then add the grated cheese, crushed garlic, beaten egg and chopped parsley, season with salt and pepper, mix well and with wet hands shape balls of any size.
+1. Cook the millet according to the packet instructions, then add the grated cheese, crushed garlic, beaten egg and chopped parsley, season with pepper, mix well and with wet hands shape balls of any size.
 2. Roll the balls in the breadcrumbs and fry them in hot oil until golden.

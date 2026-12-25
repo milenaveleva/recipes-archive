@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and baking
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning and baking
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 86.6
     fiber_g: 10.1
     sugar_g: 11.6
-    sodium_mg: 965
+    sodium_mg: 392
     availableCarb_g: 76.2
   glycemic:
     gi: 58
@@ -168,26 +158,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.1
+    score: 7
+    band: high
+    nrf: 47.6
     nr: 57.6
-    lim: 13.5
+    lim: 9.9
     penalties:
       satFat: 7.5
       freeSugar: 0
-      sodium: 5.9
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -272,14 +262,14 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the kohlrabi and cut it into slices about 4–5 mm thick. Cook in boiling, lightly salted water for 6–8 minutes until crisp-tender, then drain and let them drip dry well.
-2. Cook the brown rice in twice its volume of lightly salted water until half tender, then leave it covered so it absorbs the remaining liquid.
+1. Peel the kohlrabi and cut it into slices about 4–5 mm thick. Cook in boiling water for 6–8 minutes until crisp-tender, then drain and let them drip dry well.
+2. Cook the brown rice in twice its volume of water until half tender, then leave it covered so it absorbs the remaining liquid.
 3. Finely chop the onion and crush the garlic. Clean the mushrooms and slice them thinly.
 4. Heat the sunflower oil with a third of the olive oil in a frying pan. Add the chopped onion and cook until translucent. Add the crushed garlic and the sliced mushrooms.
-5. Fry over high heat until the mushrooms release their juices and these evaporate. Take off the heat, sprinkle with the sweet paprika, season with salt and pepper and stir in the par-cooked rice and half of the chopped parsley.
+5. Fry over high heat until the mushrooms release their juices and these evaporate. Take off the heat, sprinkle with the sweet paprika, season with pepper and stir in the par-cooked rice and half of the chopped parsley.
 6. Preheat the oven to 180 °C (top and bottom heat). Brush a medium baking dish with the rest of the olive oil.
 7. Lay half of the par-boiled kohlrabi slices in an even layer in the bottom of the dish. Spread the spiced mushroom and rice filling over them, then cover with the remaining kohlrabi.
-8. In a small bowl, whisk the plant-based sour cream with the egg and a pinch of salt and pepper until smooth, then pour it evenly over the kohlrabi. Sprinkle with the grated cheese.
+8. In a small bowl, whisk the plant-based sour cream with the egg and a pinch of pepper until smooth, then pour it evenly over the kohlrabi. Sprinkle with the grated cheese.
 9. Bake in the preheated oven for 35–40 minutes, until the cheese is golden and the sauce is gently bubbling.
 10. Let it rest for 10 minutes after it comes out of the oven so the layers set and slice neatly. Sprinkle with the reserved parsley before serving.
 11. Rest it before slicing: 10–15 minutes is enough for the juices to settle and the layers to hold together.

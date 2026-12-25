@@ -105,16 +105,6 @@ ingredients:
     fdcId: 170580
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 304
@@ -125,7 +115,7 @@ nutrition:
     carbs_g: 22.5
     fiber_g: 3.8
     sugar_g: 10.7
-    sodium_mg: 17
+    sodium_mg: 4
     availableCarb_g: 18.7
   glycemic:
     gi: 47
@@ -148,13 +138,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.8
+    nrf: -0.6
     nr: 24.4
-    lim: 25.2
+    lim: 25
     penalties:
       satFat: 22.6
       freeSugar: 2.4
-      sodium: 0.2
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "coconut cream"
@@ -200,7 +190,6 @@ nutrition:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -219,7 +208,7 @@ createdAt: "2026-12-22"
 1. Pour 150 ml hot water over the pitted dates for the cases and set aside.
 2. Toast the nuts in a dry frying pan over medium heat, then grind them with the oats in a food processor and tip into a bowl.
 3. Blend the softened dates together with their water and the olive oil into a cream in the food processor. Pour this into the nut and oat mixture.
-4. Add a pinch of salt and the cinnamon and work everything together thoroughly.
+4. Add the cinnamon and work everything together thoroughly.
 5. If it is too firm, add a little water; if too soft, add more oats.
 6. Chill the base while you make the cream. Soak the dates for the cream in hot water the same way (this time the water is not used).
 7. Melt the chocolate over steam or in the microwave and stir in the olive oil.

@@ -111,15 +111,6 @@ ingredients:
     fdcId: 170874
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 261
@@ -130,7 +121,7 @@ nutrition:
     carbs_g: 36.5
     fiber_g: 2.1
     sugar_g: 25
-    sodium_mg: 307
+    sodium_mg: 116
     availableCarb_g: 34.3
   glycemic:
     gi: 62
@@ -141,25 +132,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 1.1
+    nrf: 4.2
     nr: 25.9
-    lim: 24.8
+    lim: 21.7
     penalties:
       satFat: 3.6
       freeSugar: 16.1
-      sodium: 5.1
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -229,7 +220,7 @@ createdAt: "2026-12-22"
 4. Line the base of a 23 cm cake tin with baking paper. Pour in about a third of the olive oil and warm the tin in the oven for a few minutes.
 5. Add about 100 g of the honey and 2 tbsp of the mandarin juice to the warm oil and whisk smooth by hand.
 6. Arrange the mandarin slices on the honey mixture, starting in the centre and working outwards, overlapping them slightly. Set the tin aside.
-7. In a medium bowl, mix the flour, baking powder, baking soda and salt.
+7. In a medium bowl, mix the flour, baking powder and baking soda.
 8. In another bowl, beat the remaining olive oil with the remaining honey, 1 tbsp mandarin zest and the vanilla extract with an electric mixer on medium speed until light, about 3 minutes. On low speed, add the eggs one at a time. Add the flour mixture in two parts, alternating with the buttermilk and the remaining mandarin juice.
 9. Carefully pour the batter over the mandarin slices and smooth the top with a spatula.
 10. Bake for 30–35 minutes, until golden and springy. Leave to cool in the tin for 10–15 minutes.

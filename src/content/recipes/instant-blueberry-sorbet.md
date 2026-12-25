@@ -146,4 +146,3 @@ createdAt: "2026-12-22"
 2. Blend, starting slowly and working up to medium-high, for 1–2 minutes, pushing the fruit down with the tamper, until smooth and deep purple. Stop as soon as it is smooth so it doesn't start to melt.
 3. Eat it straight away, or freeze it; if it has been in the freezer more than a couple of hours, leave it out for 10–15 minutes to soften before scooping.
 4. Try a teaspoon of vanilla, some lemon zest, a little grated ginger or 2 tablespoons of cocoa powder for a different flavour, or swap the water for cold chamomile tea.
-5. A tiny pinch of salt sharpens the fruit flavour.

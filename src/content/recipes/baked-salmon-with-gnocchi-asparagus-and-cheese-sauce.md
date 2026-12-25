@@ -66,15 +66,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 729
@@ -85,7 +76,7 @@ nutrition:
     carbs_g: 50.5
     fiber_g: 3.6
     sugar_g: 6.4
-    sodium_mg: 628
+    sodium_mg: 590
     availableCarb_g: 46.9
   glycemic:
     gi: 50
@@ -108,13 +99,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
+    nrf: 22.9
     nr: 32.4
-    lim: 9.7
+    lim: 9.5
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 3.7
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -188,11 +179,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 180 °C. Rinse the salmon fillet, pat dry and season with salt to taste.
+1. Preheat the oven to 180 °C. Rinse the salmon fillet, pat dry.
 2. Place the salmon on a tray lined with baking paper. Drizzle each piece with a little olive oil and bake for about 20 minutes until it flakes.
 3. Meanwhile, prepare the side. Wash the asparagus, snap off the woody ends and slice into rounds, leaving the tips whole.
 4. Heat the remaining olive oil in a frying pan and sauté the asparagus. Pour in the cream and bring to the boil.
-5. Finally add the grated Parmesan to the sauce. Do not cook it any further; just let the cheese melt. Season with salt if needed.
+5. Finally add the grated Parmesan to the sauce. Do not cook it any further; just let the cheese melt.
 6. Cook the gnocchi according to the packet instructions, drain and toss in the creamy sauce.
 7. Serve the creamy gnocchi with the baked salmon. Enjoy!
 8. Check the asparagus is fresh by pressing a fingernail into the cut end: if it releases moisture, it is fresh.

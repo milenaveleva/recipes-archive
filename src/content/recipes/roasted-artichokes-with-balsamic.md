@@ -88,15 +88,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 277
@@ -107,7 +98,7 @@ nutrition:
     carbs_g: 22
     fiber_g: 7
     sugar_g: 7.7
-    sodium_mg: 190
+    sodium_mg: 114
     availableCarb_g: 15
   glycemic:
     gi: 43
@@ -119,7 +110,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -129,15 +120,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
+    score: 5
+    band: moderate
+    nrf: 32.5
     nr: 41.8
-    lim: 10.5
+    lim: 9.3
     penalties:
       satFat: 5.2
       freeSugar: 2.3
-      sodium: 3
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -212,8 +203,8 @@ createdAt: "2026-11-14"
 ## Method
 
 1. First clean the artichokes. Cut off the woody stem, then the top third of the artichoke. Remove the tough outer leaves until you reach the yellowish, softer inner leaves. Cut the artichokes in half lengthways and scrape out the hairy choke in the centre with a spoon.
-2. Put the artichokes into lightly salted boiling water and cook for 20 minutes.
-3. Meanwhile make the marinade. Mix the olive oil, balsamic glaze, crushed garlic, finely chopped herbs, salt and pepper.
+2. Put the artichokes into boiling water and cook for 20 minutes.
+3. Meanwhile make the marinade. Mix the olive oil, balsamic glaze, crushed garlic, finely chopped herbs and pepper.
 4. Drain the artichokes and place them in a baking tray lined with baking paper. Rub them well with the herb mixture. Bake in an oven preheated to 170 °C for about 30 minutes.
 5. Serve warm as a starter, or as an excellent side dish to roasts.
 6. When cleaning artichokes, use lemon water to prevent the leaves from browning.

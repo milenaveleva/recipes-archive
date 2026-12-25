@@ -86,16 +86,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Olive oil hollandaise
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 10 g chives, fresh
     quantity: 10
     unit: g
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 15.6
     fiber_g: 2.4
     sugar_g: 2.5
-    sodium_mg: 1581
+    sodium_mg: 1505
     availableCarb_g: 13.1
   glycemic:
     gi: 42
@@ -135,24 +125,24 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 9.3
+    nrf: 10
     nr: 29.8
-    lim: 20.5
+    lim: 19.8
     penalties:
       satFat: 7
       freeSugar: 0.7
-      sodium: 12.8
+      sodium: 12.2
     coverage: 0.74
     energySources:
       - name: "extra virgin olive oil"
@@ -229,7 +219,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the hollandaise, whisk the egg yolk with the lemon juice and the salt in a heatproof bowl over a pan of barely simmering water until it thickens slightly. Take it off the heat and whisk in the olive oil in a thin stream until thick and glossy. Keep warm.
+1. For the hollandaise, whisk the egg yolk with the lemon juice in a heatproof bowl over a pan of barely simmering water until it thickens slightly. Take it off the heat and whisk in the olive oil in a thin stream until thick and glossy. Keep warm.
 2. Drizzle the bread slices with a little olive oil and toast both sides golden in a frying pan.
 3. Lay the smoked salmon slices on the toasted bread.
 4. Poach the eggs: bring a pan of water to a simmer with a little vinegar (optional). When the water is just bubbling, stir it to make a whirlpool and carefully crack an egg into the centre. Cook over medium heat for exactly 2 minutes so the yolk stays soft.

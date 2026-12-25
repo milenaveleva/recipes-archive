@@ -54,16 +54,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dough and sauce
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 150 g canned chopped tomatoes
     group: Dough and sauce
     quantity: 150
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 186.3
     fiber_g: 29.2
     sugar_g: 4.4
-    sodium_mg: 2477
+    sodium_mg: 1333
     availableCarb_g: 157.2
   glycemic:
     gi: 68
@@ -152,26 +142,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 3
     band: low
-    nrf: 22.3
+    nrf: 25.3
     nr: 38.6
-    lim: 16.2
+    lim: 13.2
     penalties:
       satFat: 9.7
       freeSugar: 0
-      sodium: 6.5
+      sodium: 3.5
     coverage: 0.92
     energySources:
       - name: "whole-wheat flour"
@@ -232,7 +222,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -247,9 +236,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour, dried yeast and salt in a large bowl. Pour in about 300 ml lukewarm water and the olive oil, then knead into a smooth, elastic dough in about 8–10 minutes.
+1. Mix the flour and dried yeast in a large bowl. Pour in about 300 ml lukewarm water and the olive oil, then knead into a smooth, elastic dough in about 8–10 minutes.
 2. Shape it into a ball, cover with a clean tea towel and leave to rise in a warm place for about 1 hour, until doubled in size.
-3. For the tomato sauce, mix the chopped tomatoes with the dried oregano and a pinch of salt.
+3. For the tomato sauce, mix the chopped tomatoes with the dried oregano.
 4. Preheat the oven as hot as it goes (250 °C, fan). Divide the risen dough in two and roll each half into a thin pizza base on a lightly floured surface.
 5. Spread thinly with the seasoned tomato sauce, then scatter evenly with the grated gouda, torn mozzarella and crumbled gorgonzola. Finish with the freshly grated parmesan.
 6. Bake in the hot oven for 8–10 minutes, until the edges are crisp and golden and the cheeses have melted and blistered. Garnish with fresh basil leaves before serving.

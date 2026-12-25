@@ -92,16 +92,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Roux and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Roux and seasoning
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 39.9
     fiber_g: 9.9
     sugar_g: 17.7
-    sodium_mg: 827
+    sodium_mg: 254
     availableCarb_g: 30
   glycemic:
     gi: 30
@@ -134,25 +124,25 @@ nutrition:
     measuredGiPct: 30
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 8
-    band: high
-    nrf: 80.3
+    score: 9
+    band: excellent
+    nrf: 90.6
     nr: 101.6
-    lim: 21.3
+    lim: 10.9
     penalties:
       satFat: 1.9
       freeSugar: 4.5
-      sodium: 15
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "white cabbage"
@@ -227,9 +217,9 @@ createdAt: "2026-12-22"
 1. Remove the outer leaves of the cabbage, cut the head into quarters, cut out the core, then slice into thin strips or shred it.
 2. Peel the onion and chop it finely.
 3. Heat a little of the measured sunflower oil in a large saucepan and sweat the chopped onion until translucent.
-4. Add the shredded cabbage, the ground caraway, the salt and a little ground black pepper. Pour in about 300 ml of water, cover and braise over medium heat for 15–20 minutes until the cabbage has wilted and is half-tender.
+4. Add the shredded cabbage, the ground caraway and the a little ground black pepper. Pour in about 300 ml of water, cover and braise over medium heat for 15–20 minutes until the cabbage has wilted and is half-tender.
 5. Pour in the tomato purée and stir in the honey. Simmer gently for another 10 minutes.
 6. Heat the remaining sunflower oil in a small frying pan, sprinkle in the whole-wheat flour and cook, stirring constantly, into a light golden roux.
 7. Off the heat, ladle 1–2 ladlefuls of the hot cooking liquid into the roux, whisk until smooth, then pour it back into the pan with the cabbage.
-8. Stir well and simmer for another 2–3 minutes until the stew thickens nicely. Taste and adjust with salt, pepper or a little more honey. Serve warm on its own or with fresh bread, perhaps with a fried egg.
+8. Stir well and simmer for another 2–3 minutes until the stew thickens nicely. Taste and adjust with pepper or a little more honey. Serve warm on its own or with fresh bread, perhaps with a fried egg.
 9. Adjust the honey to the acidity of the tomato purée: if it is on the sour side, add a little more for a perfect balance.

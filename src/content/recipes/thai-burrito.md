@@ -143,17 +143,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp sea salt (optional)
-    group: Black beans
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 165 g ripe mango, diced
     group: Mango chili sauce
     quantity: 165
@@ -228,7 +217,7 @@ nutrition:
     carbs_g: 94.9
     fiber_g: 16.2
     sugar_g: 19
-    sodium_mg: 860
+    sodium_mg: 288
     availableCarb_g: 78.5
   glycemic:
     gi: 47
@@ -240,25 +229,25 @@ nutrition:
     measuredGiPct: 47
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 8
     band: high
-    nrf: 67.3
+    nrf: 72.6
     nr: 76.8
-    lim: 9.5
+    lim: 4.2
     penalties:
       satFat: 0.8
       freeSugar: 0.7
-      sodium: 8
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "black beans"
@@ -343,7 +332,7 @@ updatedAt: "2026-12-22"
 1. Soak the black beans overnight, drain, then simmer in fresh water for 60–90 minutes until tender, and drain.
 2. Put the oats and water in a blender jug and leave them to soak for at least 45 minutes. Add the potato starch and blend until completely smooth.
 3. Heat a large non-stick pan over medium-low heat, pour in about ¾ cup of batter and swirl it into an even, not-too-thin layer. Cook for 8–12 minutes until the edges lift and the top has set, flip carefully and cook for 2–3 minutes more. Cool on a rack and repeat with the remaining batter.
-4. While the wraps cook, fry the spring onion, ginger and garlic in a small pan over medium heat until fragrant, then add the beans, lime juice and salt, if using, and stir until hot.
+4. While the wraps cook, fry the spring onion, ginger and garlic in a small pan over medium heat until fragrant, then add the beans and lime juice, if using, and stir until hot.
 5. Blend the mango, lime juice, chili, ginger and coconut aminos until smooth, loosening with a little water if needed.
 6. Lay a wrap flat, pile carrot, cabbage, broccoli, cilantro and greens in the middle, add a spoonful of beans and some mango sauce, fold in the sides and roll up tightly. Repeat and serve at once.
 7. Sliced bell pepper, roasted sweet potato or cucumber are good extra fillings.

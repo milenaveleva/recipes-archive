@@ -112,16 +112,6 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 870
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 63.2
     fiber_g: 9.8
     sugar_g: 26
-    sodium_mg: 117
+    sodium_mg: 79
     availableCarb_g: 53.4
   glycemic:
     gi: 58
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
+    nrf: 13.2
     nr: 29.8
-    lim: 16.8
+    lim: 16.6
     penalties:
       satFat: 10.5
       freeSugar: 5.7
-      sodium: 0.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -219,7 +209,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -234,7 +223,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pour 250 ml water into a medium heavy-based saucepan, add the olive oil, honey and salt, and bring to the boil.
+1. Pour 250 ml water into a medium heavy-based saucepan, add the olive oil and honey, and bring to the boil.
 2. Turn the heat down, tip in the flour and immediately start stirring with a wooden spoon. When the dough has come together in a ball and leaves a thin film on the base and sides of the pan, take it off the heat.
 3. Add one egg to the dough and work it in well, then repeat with the other two eggs one at a time.
 4. Spoon the dough into a piping bag fitted with a star nozzle.

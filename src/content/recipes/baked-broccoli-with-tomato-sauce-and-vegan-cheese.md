@@ -89,13 +89,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -113,7 +106,7 @@ nutrition:
     carbs_g: 24.9
     fiber_g: 5.5
     sugar_g: 11.5
-    sodium_mg: 1120
+    sodium_mg: 929
     availableCarb_g: 19
   glycemic:
     gi: 40
@@ -125,7 +118,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -137,13 +130,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.4
+    nrf: 61.9
     nr: 97.5
-    lim: 39.1
+    lim: 35.6
     penalties:
       satFat: 14.5
       freeSugar: 3.8
-      sodium: 20.8
+      sodium: 17.3
     coverage: 1
     energySources:
       - name: "vegan cheese"
@@ -216,7 +209,7 @@ createdAt: "2026-11-14"
 
 1. Preheat the oven to 190 °C.
 2. Brush a heatproof glass dish with a little sunflower oil. Add the broccoli, cut into 5-7 cm florets, then add the sun-dried tomato vegetable spread.
-3. Add the halved cherry tomatoes next to the broccoli and grate the vegan cheese over the top. Season with salt to taste and put into the preheated oven.
+3. Add the halved cherry tomatoes next to the broccoli and grate the vegan cheese over the top. Put into the preheated oven.
 4. Bake for 30 minutes until done. If your oven has a grill setting, switch it on for the last 8 minutes.
 5. Serve hot with fresh, washed rocket and a little finely sliced spring onion.
 6. It is worth using a vegan cheese that melts.

@@ -70,16 +70,6 @@ ingredients:
     fdcId: 9000165
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: To serve and extras
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: To serve and extras
     quantity: 1
@@ -100,7 +90,7 @@ nutrition:
     carbs_g: 12.6
     fiber_g: 1.8
     sugar_g: 1.5
-    sodium_mg: 740
+    sodium_mg: 664
     availableCarb_g: 10.7
   glycemic:
     gi: 51
@@ -112,25 +102,25 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 14.9
+    nrf: 16
     nr: 36.8
-    lim: 21.9
+    lim: 20.8
     penalties:
       satFat: 10.8
       freeSugar: 0.7
-      sodium: 10.4
+      sodium: 9.4
     coverage: 0.93
     energySources:
       - name: "extra virgin olive oil"
@@ -209,5 +199,5 @@ createdAt: "2026-12-22"
 1. Cut a large round hole in the middle of each slice of bread with a knife or a cookie cutter. Make sure the hole is big enough to hold a whole egg comfortably.
 2. Heat the olive oil in a large frying pan over low heat. Raise the heat to medium, then put the bread slices and the cut-out rounds in the pan. Fry the small rounds for 2-3 minutes on each side until golden. Fry the slices with holes for 30-60 seconds on one side, then turn them over. Lower the heat and press the bread down a little with a spatula so it sits flat against the pan.
 3. Crack an egg into the hole in the middle of each slice. If the white starts to run out from under the bread, quickly press the bread down with the spatula, so the white sets against the bread and stops spreading. Cover the pan with a lid and cook for 3-5 minutes over low heat until the white is set but the yolk is still runny.
-4. Carefully lift the toasts onto a plate, season with salt and pepper to taste, and serve immediately with the fried bread rounds.
+4. Carefully lift the toasts onto a plate, season with pepper to taste, and serve immediately with the fried bread rounds.
 5. Sprinkle the toasts with finely chopped fresh chives and serve with chilli sauce for a spicy kick. If you like it cheesy, put a slice of cheese on top after cracking in the egg and cook covered until the cheese melts.

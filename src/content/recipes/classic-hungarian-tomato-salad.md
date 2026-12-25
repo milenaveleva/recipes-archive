@@ -78,16 +78,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 50 ml water
     quantity: 50
     unit: ml
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 27.9
     fiber_g: 3.2
     sugar_g: 24.2
-    sodium_mg: 168
+    sodium_mg: 15
     availableCarb_g: 24.7
   glycemic:
     gi: 48
@@ -125,20 +115,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.5
+    nrf: 41.2
     nr: 59.1
-    lim: 20.7
+    lim: 17.9
     penalties:
       satFat: 3
       freeSugar: 14.6
-      sodium: 3.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -202,7 +192,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the dressing ingredients: the white wine vinegar, honey, salt and pepper. Add about 50 ml water and stir until the honey and salt have completely dissolved.
+1. In a bowl, mix the dressing ingredients: the white wine vinegar, honey and pepper. Add about 50 ml water and stir until the honey have completely dissolved.
 2. Wash the tomatoes and cut them into cubes or wedges as you like. Add them to the dressing with the finely chopped onion and the chopped parsley.
 3. Finally drizzle with the sunflower oil and toss gently. Chill for 10–15 minutes before serving so the flavours come together.
 4. You can serve the salad straight away, but it is even more refreshing chilled. It goes very well with paprika potatoes.

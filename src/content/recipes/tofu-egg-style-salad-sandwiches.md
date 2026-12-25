@@ -62,16 +62,6 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Filling
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¼ tsp ground turmeric
     group: Filling
     quantity: 0.25
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 28.1
     fiber_g: 5.8
     sugar_g: 4.3
-    sodium_mg: 579
+    sodium_mg: 388
     availableCarb_g: 22.3
   glycemic:
     gi: 58
@@ -144,25 +134,25 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 51.1
+    nrf: 54.1
     nr: 64.8
-    lim: 13.7
+    lim: 10.7
     penalties:
       satFat: 3.1
       freeSugar: 1.5
-      sodium: 9
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
@@ -232,9 +222,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Toss the diced cucumber with the vinegar and a pinch of salt in a small bowl and leave it while you prepare everything else.
+1. Toss the diced cucumber with the vinegar in a small bowl and leave it while you prepare everything else.
 2. Cut the tofu into small cubes, about 5 mm, or crumble it with your fingers for a softer filling.
-3. In a medium bowl, mix the yogurt, mustard, nutritional yeast, turmeric and salt.
+3. In a medium bowl, mix the yogurt, mustard, nutritional yeast and turmeric.
 4. Fold in the tofu, the cucumber with its vinegar, the spring onion greens and dill until evenly coated.
 5. Spread the filling between slices of bread.
 6. The filling keeps for 2–3 days in the fridge.

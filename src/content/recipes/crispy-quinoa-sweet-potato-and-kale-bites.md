@@ -147,15 +147,6 @@ ingredients:
     fdcId: 170106
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tsp salt
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9.1
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 91
@@ -166,7 +157,7 @@ nutrition:
     carbs_g: 12.9
     fiber_g: 2.5
     sugar_g: 1.8
-    sodium_mg: 297
+    sodium_mg: 8
     availableCarb_g: 10.3
   glycemic:
     gi: 56
@@ -177,26 +168,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 56
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 48.3
-    nr: 64.6
-    lim: 16.3
+    nrf: 62.1
+    nr: 64.5
+    lim: 2.5
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 14.2
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "quinoa"

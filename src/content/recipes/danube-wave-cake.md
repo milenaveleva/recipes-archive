@@ -162,15 +162,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 662
@@ -181,7 +172,7 @@ nutrition:
     carbs_g: 59.4
     fiber_g: 5.5
     sugar_g: 28.4
-    sodium_mg: 144
+    sodium_mg: 131
     availableCarb_g: 53.8
   glycemic:
     gi: 62
@@ -206,7 +197,7 @@ nutrition:
     band: poor
     nrf: 4.9
     nr: 21.7
-    lim: 16.8
+    lim: 16.7
     penalties:
       satFat: 8.4
       freeSugar: 7.4
@@ -284,7 +275,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C. Drain the sour cherries thoroughly. Beat half of the olive oil with 200 g honey and the vanilla extract until light, then add the eggs one at a time.
-2. Sift the flour with the baking powder and salt, then fold into the egg mixture. Spread two thirds of the batter in a tray lined with baking paper.
+2. Sift the flour with the baking powder, then fold into the egg mixture. Spread two thirds of the batter in a tray lined with baking paper.
 3. Mix the cocoa powder and 1 tablespoon of oat milk into the remaining batter and spread it over the light batter. Scatter the drained cherries on top and press them in lightly. Bake for about 25–30 minutes, then leave to cool completely.
 4. Mix the custard powder with 100 g honey and a little oat milk, then cook into a thick custard with the remaining 500 ml oat milk. Leave to cool (cover the surface with cling film so no skin forms).
 5. Beat the remaining olive oil with the vanilla extract, then add the cooled custard a spoonful at a time. Spread the cream over the sponge and chill for at least an hour.

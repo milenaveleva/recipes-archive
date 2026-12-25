@@ -46,17 +46,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Cauliflower
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 120 ml coconut aminos
     group: Sauce
     quantity: 120
@@ -189,7 +178,7 @@ nutrition:
     carbs_g: 96.8
     fiber_g: 7.9
     sugar_g: 30.9
-    sodium_mg: 1750
+    sodium_mg: 1368
     availableCarb_g: 86.1
   glycemic:
     gi: 65
@@ -201,7 +190,7 @@ nutrition:
     measuredGiPct: 13
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -213,13 +202,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
+    nrf: 24.3
     nr: 48.2
-    lim: 27.8
+    lim: 23.8
     penalties:
       satFat: 0.7
       freeSugar: 9
-      sodium: 18.1
+      sodium: 14.1
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -300,7 +289,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 220°C (425°F) and line a large baking sheet with parchment.
-2. Whisk the cassava flour, water and salt into a batter thick enough to cling to the cauliflower, loosening it with a little more water if needed.
+2. Whisk the cassava flour and water into a batter thick enough to cling to the cauliflower, loosening it with a little more water if needed.
 3. Toss the florets in the batter, then lift them out with a fork, letting the excess drip off, and space them at least 2–3 cm apart on the sheet.
 4. Bake for 20–25 minutes, turning them halfway, until crisp.
 5. For the glaze, whisk the coconut aminos, honey, sesame oil, lime juice, chili flakes, tomato paste, garlic and ginger in a large saucepan and bring to a simmer over medium-high heat.

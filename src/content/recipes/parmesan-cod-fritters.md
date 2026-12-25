@@ -70,14 +70,6 @@ ingredients:
     fdcId: 81017064
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tbsp extra virgin olive oil, for the pan
     group: Pantry staples
     quantity: 0.5
@@ -99,7 +91,7 @@ nutrition:
     carbs_g: 3.4
     fiber_g: 0.5
     sugar_g: 0.1
-    sodium_mg: 337
+    sodium_mg: 146
     availableCarb_g: 2.9
   glycemic:
     gi: 46
@@ -111,7 +103,7 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -120,15 +112,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.3
-    nr: 60
-    lim: 14.7
+    score: 7
+    band: high
+    nrf: 50.5
+    nr: 59.9
+    lim: 9.4
     penalties:
       satFat: 5.4
       freeSugar: 0
-      sodium: 9.3
+      sodium: 4
     coverage: 1
     energySources:
       - name: "cod fillet"
@@ -189,6 +181,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the fish into strips, then chop it further, as you would chop parsley.
-2. Add the flour, grated parmesan, eggs and chopped parsley to the chopped fish, season with salt and pepper and mix well.
+2. Add the flour, grated parmesan, eggs and chopped parsley to the chopped fish, season with pepper and mix well.
 3. Heat a frying pan, add a little olive oil and drop small mounds of the fish mixture into it. Fry both sides until golden!
 4. Serve with mashed potatoes and a freshly made lettuce salad with a vinegar dressing.

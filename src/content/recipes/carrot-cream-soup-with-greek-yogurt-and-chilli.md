@@ -114,16 +114,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 19.8
     fiber_g: 3.3
     sugar_g: 12.5
-    sodium_mg: 671
+    sodium_mg: 633
     availableCarb_g: 16.5
   glycemic:
     gi: 37
@@ -168,13 +158,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.8
+    nrf: 58.8
     nr: 88.7
-    lim: 30.9
+    lim: 29.9
     penalties:
       satFat: 8
       freeSugar: 5.8
-      sodium: 17.2
+      sodium: 16.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -243,7 +233,7 @@ createdAt: "2026-12-22"
 
 1. Heat 2 tablespoons of olive oil in a large saucepan over medium heat.
 2. When the oil is hot, add the finely chopped onion and the chopped carrots. Fry over medium heat until golden, about 6–7 minutes.
-3. Add the honey, a pinch of ground chilli, the lemon juice, salt and pepper, then pour in the 800 ml vegetable broth. Cover and cook over medium heat for 13–15 minutes.
+3. Add the honey, a pinch of ground chilli, the lemon juice and pepper, then pour in the 800 ml vegetable broth. Cover and cook over medium heat for 13–15 minutes.
 4. Turn the heat down to low, stir in the Greek yogurt and cook for another 3–4 minutes.
 5. Take off the heat and blend with a stick blender until silky smooth. Divide between 4 bowls.
 6. Serve topped with a little plant-based sour cream, finely chopped chives and the remaining chilli flakes.

@@ -127,16 +127,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¾ tsp ground black pepper
     group: Pantry staples
     quantity: 0.75
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 21
     fiber_g: 3.5
     sugar_g: 2.4
-    sodium_mg: 555
+    sodium_mg: 98
     availableCarb_g: 17.5
   glycemic:
     gi: 62
@@ -180,26 +170,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.8
-    nr: 63.2
-    lim: 17.4
+    score: 7
+    band: high
+    nrf: 56.1
+    nr: 63.1
+    lim: 7
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 12.6
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -228,7 +218,6 @@ nutrition:
     potassium: 11
     vitE: 10
     thiamin: 10
-    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -277,10 +266,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Get three pans ready. Wash the potatoes, put them in a larger pan, cover with water, salt and bring to the boil. Put the quinoa in a smaller pan, pour over 300 ml water and bring that to the boil too. Pour about 500 ml water into the third pan for the eggs.
+1. Get three pans ready. Wash the potatoes, put them in a larger pan, cover with water and bring to the boil. Put the quinoa in a smaller pan, pour over 300 ml water and bring that to the boil too. Pour about 500 ml water into the third pan for the eggs.
 2. When the water boils, turn down the heat. Cook the potatoes until tender (about 18–20 minutes) and the quinoa in 11–12 minutes. Put the eggs into the boiling water and cook for 8–9 minutes (medium-hard).
 3. After cooking, drain the potatoes, the quinoa and the eggs, then cool them thoroughly under cold running water. Peel the eggs and cut them into quarters, and dice the potatoes into pieces of about 2.5 cm.
-4. In a large bowl, combine the olive oil, the Dijon mustard, the lemon zest and juice, the salt and the pepper. Whisk well with a hand whisk until emulsified.
+4. In a large bowl, combine the olive oil, the Dijon mustard, the lemon zest and juice and the pepper. Whisk well with a hand whisk until emulsified.
 5. Cut the romaine into thin strips and dice the cucumber and tomatoes, then add them all to the bowl. Add the potatoes and the cooked quinoa. Toss thoroughly.
 6. Divide the salad into 5 portions. Top each portion with egg quarters and garnish with fresh parsley and a few mint leaves. Serve fresh.
 7. The salad is even better if it rests in the fridge for 15-20 minutes before serving, so the flavours can meld.

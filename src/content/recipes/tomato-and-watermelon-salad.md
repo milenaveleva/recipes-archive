@@ -79,16 +79,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 222
@@ -99,7 +89,7 @@ nutrition:
     carbs_g: 19
     fiber_g: 2.1
     sugar_g: 15.4
-    sodium_mg: 581
+    sodium_mg: 8
     availableCarb_g: 16.6
   glycemic:
     gi: 46
@@ -111,25 +101,25 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
-    band: moderate
-    nrf: 38
-    nr: 57.1
-    lim: 19.1
+    score: 7
+    band: high
+    nrf: 49.1
+    nr: 57
+    lim: 7.9
     penalties:
       satFat: 3.8
       freeSugar: 3.9
-      sodium: 11.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -194,6 +184,6 @@ createdAt: "2026-12-22"
 
 1. Wash the tomatoes, pat them dry, remove the stalk end and cut them into cubes of about 3 × 2 cm.
 2. Cut the chilled watermelon into cubes the same size as the tomatoes. Cut the basil leaves into thin strips.
-3. In a bowl, whisk together the vinegar, oil, salt, honey and the finely grated ginger until the honey has fully dissolved.
+3. In a bowl, whisk together the vinegar, oil, honey and the finely grated ginger until the honey has fully dissolved.
 4. Add the cut tomatoes and watermelon, toss gently, sprinkle with the basil and serve immediately.
 5. The salad is at its best when the watermelon is well chilled before assembling.

@@ -139,16 +139,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -188,7 +178,7 @@ nutrition:
     carbs_g: 54.2
     fiber_g: 8.6
     sugar_g: 8.7
-    sodium_mg: 1283
+    sodium_mg: 710
     availableCarb_g: 45.1
   glycemic:
     gi: 53
@@ -199,26 +189,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 10
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.2
+    score: 7
+    band: high
+    nrf: 47
     nr: 61
-    lim: 18.8
+    lim: 14
     penalties:
       satFat: 8
       freeSugar: 0
-      sodium: 10.8
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -247,7 +237,7 @@ nutrition:
     thiamin: 30
     vitB12: 28
     iron: 23
-    potassium: 23
+    potassium: 22
     folate: 19
     calcium: 16
   processing:
@@ -302,11 +292,10 @@ createdAt: "2026-12-22"
 
 1. Peel the pumpkin and cut it into 1.5–2 cm cubes. Wash the aubergine and kápia pepper and cut them into similar-sized pieces. Clean and quarter the cremini mushrooms, cut the red onion into wedges and crush the garlic.
 2. Heat half of the sunflower oil in a large frying pan or wok. Add the pumpkin and aubergine and fry over medium-high heat for 6–8 minutes, until they have a nice golden crust and are half-cooked. Transfer to a bowl.
-3. Add the remaining oil to the pan and fry the mushrooms, kápia pepper and red onion for 4–5 minutes. Add the crushed garlic and the sweet paprika and stir for half a minute so the paprika releases its aroma. Return the pumpkin and aubergine to the pan, season with salt and pepper, cover and cook for another 3–4 minutes until the vegetables are done.
-4. In a heavy-based saucepan, bring 800 ml lightly salted water to the boil. When it simmers, pour in the cornmeal in a thin stream, whisking constantly by hand so that it does not form lumps.
+3. Add the remaining oil to the pan and fry the mushrooms, kápia pepper and red onion for 4–5 minutes. Add the crushed garlic and the sweet paprika and stir for half a minute so the paprika releases its aroma. Return the pumpkin and aubergine to the pan, season with pepper, cover and cook for another 3–4 minutes until the vegetables are done.
+4. In a heavy-based saucepan, bring 800 ml water to the boil. When it simmers, pour in the cornmeal in a thin stream, whisking constantly by hand so that it does not form lumps.
 5. Turn the heat down to the lowest setting and cook the polenta for about 5–7 minutes, stirring constantly, until thick and creamy.
 6. Take it off the heat and stir in the olive oil, the sour cream and two-thirds of the crumbled ewe's cheese. Stir until smooth and silky.
 7. Toast the pumpkin seeds in a dry frying pan for 2–3 minutes until golden, then set aside to cool.
 8. Spoon the warm, creamy ewe's cheese polenta into deep plates. Pile the juicy roasted autumn vegetables and mushrooms on top. Sprinkle with the remaining crumbled ewe's cheese, the crunchy pumpkin seeds and freshly chopped parsley.
-9. Ewe's cheese is naturally salty and full-flavoured, so salt the polenta cooking water sparingly.
-10. For an even creamier polenta, replace half of the cooking water with unsweetened oat milk.
+9. For an even creamier polenta, replace half of the cooking water with unsweetened oat milk.

@@ -113,15 +113,6 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 cup gluten-free rolled oats
     quantity: 1
     unit: cup
@@ -201,16 +192,6 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp sea salt
-    group: Glaze
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 291
@@ -221,7 +202,7 @@ nutrition:
     carbs_g: 56
     fiber_g: 9.1
     sugar_g: 11.3
-    sodium_mg: 509
+    sodium_mg: 32
     availableCarb_g: 46.9
   glycemic:
     gi: 41
@@ -233,25 +214,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: -4
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.8
+    score: 7
+    band: high
+    nrf: 51.9
     nr: 57.3
-    lim: 12.5
+    lim: 5.4
     penalties:
       satFat: 0.5
       freeSugar: 4.4
-      sodium: 7.6
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -336,7 +317,7 @@ updatedAt: "2026-12-22"
 1. Heat the oven to 190°C (375°F) and line a 23 × 13 cm (9 × 5 inch) loaf tin with baking paper.
 2. Rinse the lentils, then bring them to a boil with the broth and bay leaf and simmer for 15–20 minutes until tender but not falling apart.
 3. Meanwhile, cook the onion, carrot and mushrooms in a non-stick pan over medium-high heat for 5–6 minutes, stirring, until the onion is translucent; add a splash of water if they stick.
-4. Add the garlic, smoked paprika, thyme, oregano, tomato paste and salt and cook for 1–2 minutes more. Take off the heat.
+4. Add the garlic, smoked paprika, thyme, oregano and tomato paste and cook for 1–2 minutes more. Take off the heat.
 5. Discard the bay leaf and drain the lentils very thoroughly.
 6. Grind the oats to fine crumbs in a food processor, add the lentils and vegetables and pulse briefly, so some pieces still hold their shape.
 7. Press the mixture firmly into the tin.

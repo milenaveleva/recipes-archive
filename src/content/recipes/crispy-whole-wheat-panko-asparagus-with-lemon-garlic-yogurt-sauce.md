@@ -117,13 +117,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 435
@@ -134,7 +127,7 @@ nutrition:
     carbs_g: 29.8
     fiber_g: 8.5
     sugar_g: 6.7
-    sodium_mg: 1090
+    sodium_mg: 518
     availableCarb_g: 21.3
   glycemic:
     gi: 44
@@ -145,26 +138,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.3
+    score: 7
+    band: high
+    nrf: 50
     nr: 63.9
-    lim: 19.6
+    lim: 13.9
     penalties:
       satFat: 8
       freeSugar: 0.7
-      sodium: 10.9
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "vegetable oil"
@@ -177,7 +170,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 213
-    manganese: 62
+    manganese: 61
     selenium: 56
     vitC: 53
     riboflavin: 52
@@ -251,5 +244,5 @@ createdAt: "2026-11-14"
 1. Preheat the oven to 200 °C and line a baking tray with baking paper.
 2. Wash the asparagus and snap off the woody ends. Beat the eggs in a bowl. In another bowl, mix the panko, the finely grated Parmesan and the garlic granules.
 3. Dip the asparagus spears first in the egg, then roll them thoroughly in the panko mixture. Place the breaded asparagus on the baking tray in a single layer, leaving a little space between them. Drizzle with a little oil and bake in the preheated oven for about 15 minutes, or until the coating is beautifully golden and crisp.
-4. Meanwhile, make the garlic yogurt sauce. Mix the Greek yogurt with the plant-based sour cream, add salt, the crushed garlic, grated lemon zest, lemon juice and finely chopped parsley. Stir well.
+4. Meanwhile, make the garlic yogurt sauce. Mix the Greek yogurt with the plant-based sour cream, add the crushed garlic, grated lemon zest, lemon juice and finely chopped parsley. Stir well.
 5. Serve the hot, crispy asparagus immediately with the lemon garlic yogurt dip.

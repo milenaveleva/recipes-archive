@@ -94,16 +94,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: ¾ tsp salt
-    group: Fat and spices
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¾ tsp ground black pepper
     group: Fat and spices
     quantity: 0.75
@@ -145,7 +135,7 @@ nutrition:
     carbs_g: 22.9
     fiber_g: 6.2
     sugar_g: 7
-    sodium_mg: 1109
+    sodium_mg: 251
     availableCarb_g: 16.7
   glycemic:
     gi: 25
@@ -156,26 +146,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 28
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 54.9
-    nr: 75.2
-    lim: 20.3
+    nrf: 64.1
+    nr: 75.1
+    lim: 11
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 12
+      sodium: 2.7
     coverage: 0.9
     energySources:
       - name: "eggs"
@@ -195,8 +185,8 @@ nutrition:
     vitB12: 47
     vitA: 46
     pantothenicAcid: 44
-    manganese: 38
-    copper: 37
+    manganese: 37
+    copper: 36
     phosphorus: 33
     vitE: 31
     vitB6: 31
@@ -260,7 +250,7 @@ createdAt: "2026-12-22"
 1. Put the eggs in cold water and bring to the boil. Boil for exactly 9–10 minutes from boiling, then transfer straight into iced water. Once completely cool, peel carefully and halve lengthways.
 2. Finely chop the onion and garlic. Dice the wax pepper and the tomato into small, even cubes.
 3. Heat the olive oil in a deep frying pan, add the onion and soften over medium heat until translucent. Stir in the crushed garlic, the pepper and the tomato and cook together for 3–4 minutes until the vegetables collapse.
-4. Take the pan off the heat, sprinkle in the sweet paprika, salt and freshly ground black pepper, stir well and add about 150 ml water. Return to the heat and simmer gently for 5–6 minutes until thick.
+4. Take the pan off the heat, sprinkle in the sweet paprika and freshly ground black pepper, stir well and add about 150 ml water. Return to the heat and simmer gently for 5–6 minutes until thick.
 5. In a small bowl, whisk the plant-based sour cream with the flour and a few spoonfuls of the hot paprika sauce until smooth. Pour it into the pan while stirring and simmer on low heat for 2–3 minutes until velvety and creamy.
 6. Lay the halved eggs yolk side up in the hot sauce. Spoon some sauce over them and warm through for 1–2 minutes; it does not need to boil again.
 7. Scatter generously with finely chopped fresh parsley before serving. Serve warm with crusty whole-grain bread for a Hungarian weekend brunch.

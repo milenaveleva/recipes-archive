@@ -58,16 +58,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -98,7 +88,7 @@ nutrition:
     carbs_g: 41.4
     fiber_g: 4.5
     sugar_g: 9.9
-    sodium_mg: 468
+    sodium_mg: 429
     availableCarb_g: 36.9
   glycemic:
     gi: 56
@@ -120,15 +110,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.4
+    nrf: 8.8
     nr: 23
-    lim: 14.6
+    lim: 14.3
     penalties:
       satFat: 10.6
       freeSugar: 0
-      sodium: 4
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "puff pastry"
@@ -204,6 +194,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the beetroot well, peel it and slice it thinly. If it has fresh leaves and stems, wash those too: cut the stems into 2 cm pieces, leave the small leaves whole and halve the larger ones.
-2. Heat the olive oil in a deep frying pan. Add the garlic clove, crushed with the flat of your hand, fry briefly, then add the beetroot slices. Fry for about 3 minutes, add the stems, and after two more minutes the leaves. Cook the leaves for just one minute, then season with salt and pepper.
+2. Heat the olive oil in a deep frying pan. Add the garlic clove, crushed with the flat of your hand, fry briefly, then add the beetroot slices. Fry for about 3 minutes, add the stems, and after two more minutes the leaves. Cook the leaves for just one minute, then season with pepper.
 3. Lay the puff pastry on a baking sheet lined with baking paper. Pile the beetroot mixture on it, leaving a border of about 2 cm. Spread the slices of goat's cheese over the beetroot. Bake in an oven preheated to 200 °C (fan) for 20–30 minutes.
 4. Sprinkle with fresh dill after baking. Good warm or cold.

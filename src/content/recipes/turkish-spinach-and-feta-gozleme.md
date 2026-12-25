@@ -45,16 +45,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 250 g fresh spinach
     group: Filling
     quantity: 250
@@ -114,7 +104,7 @@ nutrition:
     carbs_g: 56.3
     fiber_g: 9.4
     sugar_g: 0.7
-    sodium_mg: 1546
+    sodium_mg: 973
     availableCarb_g: 46.9
   glycemic:
     gi: 69
@@ -126,25 +116,25 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 15
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 4
     band: low
-    nrf: 26.5
+    nrf: 31.2
     nr: 47.8
-    lim: 21.3
+    lim: 16.6
     penalties:
       satFat: 8.7
       freeSugar: 0
-      sodium: 12.6
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -225,7 +215,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Sift the flour into a bowl and add the salt, olive oil and lukewarm water.
+1. Sift the flour into a bowl and add the olive oil and lukewarm water.
 2. Knead into a smooth, elastic dough in about 5–7 minutes. If it is too sticky, add a little more flour.
 3. Divide the dough into 4 equal balls, cover with a clean tea towel and leave to rest for 20 minutes.
 4. Wash the spinach thoroughly, dry it, then chop it roughly.

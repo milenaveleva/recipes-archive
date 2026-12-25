@@ -52,16 +52,6 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: baked
-  - raw: 2.5 tsp salt
-    group: Pantry staples
-    quantity: 2.5
-    unit: tsp
-    item: salt
-    grams: 15
-    milliliters: 12.322299999999998
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 450 ml water
     quantity: 450
     unit: ml
@@ -82,7 +72,7 @@ nutrition:
     carbs_g: 33.7
     fiber_g: 5.1
     sugar_g: 0.2
-    sodium_mg: 360
+    sodium_mg: 2
     availableCarb_g: 28.6
   glycemic:
     gi: 70
@@ -93,25 +83,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 25.6
-    nr: 34.9
-    lim: 9.3
+    score: 5
+    band: moderate
+    nrf: 33.4
+    nr: 34.8
+    lim: 1.4
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 7.9
+      sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -157,7 +147,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

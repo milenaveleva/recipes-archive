@@ -62,15 +62,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 240 ml water
     quantity: 240
     unit: ml
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 28.7
     fiber_g: 4.6
     sugar_g: 17.4
-    sodium_mg: 167
+    sodium_mg: 14
     availableCarb_g: 24.1
   glycemic:
     gi: 49
@@ -115,19 +106,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 150.3
-    nr: 165
-    lim: 14.7
+    nrf: 156.1
+    nr: 164.9
+    lim: 8.9
     penalties:
       satFat: 0.4
       freeSugar: 7.9
-      sodium: 6.3
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "kiwi"
@@ -146,9 +137,9 @@ nutrition:
     pantothenicAcid: 15
     folate: 13
     magnesium: 13
-    potassium: 13
     thiamin: 12
     vitB6: 12
+    potassium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

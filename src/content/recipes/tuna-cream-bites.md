@@ -101,16 +101,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 48.5
     fiber_g: 4.7
     sugar_g: 4.6
-    sodium_mg: 911
+    sodium_mg: 835
     availableCarb_g: 43.8
   glycemic:
     gi: 55
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.6
+    nrf: 17.2
     nr: 35.3
-    lim: 18.7
+    lim: 18.1
     penalties:
       satFat: 11.1
       freeSugar: 0.1
-      sodium: 7.6
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-grain baguettes"
@@ -246,6 +236,6 @@ createdAt: "2026-12-22"
 
 1. Put the eggs into hot water and boil them for 8–10 minutes until hard.
 2. Finely chop the onion, the chives and the capers. Open the can of tuna and drain off the liquid.
-3. Put all the ingredients except the eggs into a bowl, keeping back a little chives for the top, and mix well. Season to taste with salt and pepper. Slice the baguettes and spread the slices with the cream.
+3. Put all the ingredients except the eggs into a bowl, keeping back a little chives for the top, and mix well. Season to taste with pepper. Slice the baguettes and spread the slices with the cream.
 4. Garnish with sliced hard-boiled egg and fresh chives.
 5. For a stronger flavour, use red onion in place of the brown onion.

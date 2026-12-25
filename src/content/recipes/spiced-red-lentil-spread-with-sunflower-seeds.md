@@ -102,14 +102,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 334
@@ -120,7 +112,7 @@ nutrition:
     carbs_g: 41.8
     fiber_g: 8.9
     sugar_g: 3.7
-    sodium_mg: 199
+    sodium_mg: 8
     availableCarb_g: 32.8
   glycemic:
     gi: 31
@@ -132,7 +124,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1
@@ -142,15 +134,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.4
+    score: 7
+    band: high
+    nrf: 47.8
     nr: 50.1
-    lim: 4.7
+    lim: 2.2
     penalties:
       satFat: 2
       freeSugar: 0.1
-      sodium: 2.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -223,7 +215,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the red lentils well, then cook them in lightly salted water until soft, about 10 minutes. Drain and leave to cool.
+1. Rinse the red lentils well, then cook them in water until soft, about 10 minutes. Drain and leave to cool.
 2. Put the lentils in a bowl and add the sunflower seeds (keep a few back for garnish), the flaxseed oil, the lemon juice, the crushed garlic and the grated ginger. Season with the curry powder, smoked paprika and freshly ground black pepper.
 3. Blend everything with a stick blender until creamy. Finally stir in the finely chopped onion.
 4. To serve, sprinkle with the reserved sunflower seeds toasted in a dry pan. It is best with fresh vegetables and whole-grain bread.

@@ -135,16 +135,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 192
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 28.8
     fiber_g: 3.3
     sugar_g: 8.8
-    sodium_mg: 20
+    sodium_mg: 12
     availableCarb_g: 25.5
   glycemic:
     gi: 64
@@ -178,13 +168,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.4
+    nrf: 15.5
     nr: 27.7
-    lim: 12.4
+    lim: 12.2
     penalties:
       satFat: 3.6
       freeSugar: 8.3
-      sodium: 0.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -249,7 +239,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. If using fresh yeast: stir 1 teaspoon of the honey into about 100 ml of the lukewarm oat milk, crumble in the yeast and leave for about 10 minutes to activate.
-2. Sift the flours into a tall bowl or the bowl of a stand mixer and mix with the salt. If using instant yeast, stir it into the flour; if using fresh yeast, pour it in once it has activated. Add the rest of the oat milk, the honey and the eggs and start working the dough by hand or machine. In the second half of kneading, add the olive oil a little at a time, watching how much the dough takes up.
+2. Sift the flours into a tall bowl or the bowl of a stand mixer and mix. If using instant yeast, stir it into the flour; if using fresh yeast, pour it in once it has activated. Add the rest of the oat milk, the honey and the eggs and start working the dough by hand or machine. In the second half of kneading, add the olive oil a little at a time, watching how much the dough takes up.
 3. When the dough is smooth and no longer sticks to your hands or the side of the bowl, cover with a clean tea towel and leave to rise for 45-60 minutes.
 4. Knead the risen dough lightly on a floured surface and roll it into a rectangle about 3 mm thick. Brush with the olive oil and spread with the cocoa powder mixed with the honey.
 5. Roll the dough up from the long side, as for a bejgli, and cut slices about 2 cm wide with a sharp knife. Place the spirals well apart on a tray lined with baking paper (they will grow while rising and baking) and leave to rise for 30 minutes.

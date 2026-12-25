@@ -93,16 +93,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: For the batter and fruit
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 30 g flaked almonds
     group: To serve and decorate
     quantity: 30
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 45
     fiber_g: 3.7
     sugar_g: 23.9
-    sodium_mg: 125
+    sodium_mg: 87
     availableCarb_g: 41.2
   glycemic:
     gi: 63
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.6
+    nrf: 25
     nr: 36.3
-    lim: 11.7
+    lim: 11.3
     penalties:
       satFat: 3.5
       freeSugar: 6.7
-      sodium: 1.5
+      sodium: 1
     coverage: 0.97
     energySources:
       - name: "whole-wheat flour"
@@ -238,7 +228,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Grease a ceramic or ovenproof pie dish about 24 cm across well with the olive oil, then drizzle it with a little of the honey so the edge of the pudding gets a fine caramel crust.
 2. Drain the pitted sour cherries well (if using frozen, thaw them first and pat off the excess moisture), then spread them evenly over the bottom of the greased dish.
-3. In a bowl, whisk the eggs with the honey, vanilla extract and a pinch of salt until frothy.
+3. In a bowl, whisk the eggs with the honey and vanilla extract until frothy.
 4. Gradually sift in the flour and stir until free of lumps. Then pour in the milk and the cream and stir to a smooth, silky batter the thickness of pancake batter.
 5. Carefully pour the batter over the cherries in the dish. Sprinkle the top with the flaked almonds.
 6. Bake in the preheated oven for 35–40 minutes, until the clafoutis rises nicely, the top is golden brown and the centre is softly set.

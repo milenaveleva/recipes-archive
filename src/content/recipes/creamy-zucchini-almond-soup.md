@@ -39,15 +39,6 @@ ingredients:
     fdcId: 170567
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp extra virgin olive oil
     quantity: 1
     unit: tsp
@@ -85,7 +76,7 @@ nutrition:
     carbs_g: 29.6
     fiber_g: 10.4
     sugar_g: 20.8
-    sodium_mg: 637
+    sodium_mg: 65
     availableCarb_g: 19.2
   glycemic:
     gi: 17
@@ -97,7 +88,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -109,13 +100,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 128.9
+    nrf: 138.2
     nr: 142.5
-    lim: 13.6
+    lim: 4.2
     penalties:
       satFat: 3.2
       freeSugar: 0
-      sodium: 10.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "zucchini"
@@ -197,4 +188,4 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the zucchini and garlic for 5–10 minutes until tender, then drain well.
-2. Tip them into a high-speed blender with the almonds, salt, olive oil, sage and thyme and blend until completely smooth. Serve hot.
+2. Tip them into a high-speed blender with the almonds, olive oil, sage and thyme and blend until completely smooth. Serve hot.

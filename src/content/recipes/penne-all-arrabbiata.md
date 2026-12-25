@@ -90,15 +90,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -118,7 +109,7 @@ nutrition:
     carbs_g: 80.2
     fiber_g: 12.4
     sugar_g: 13.5
-    sodium_mg: 842
+    sodium_mg: 804
     availableCarb_g: 67.8
   glycemic:
     gi: 45
@@ -142,13 +133,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
+    nrf: 43.4
     nr: 55.5
-    lim: 12.4
+    lim: 12.1
     penalties:
       satFat: 5.2
       freeSugar: 0
-      sodium: 7.2
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -230,7 +221,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the penne from dry in salted water according to the packet instructions until al dente. Meanwhile, heat the olive oil in a frying pan.
+1. Cook the penne from dry in water according to the packet instructions until al dente. Meanwhile, heat the olive oil in a frying pan.
 2. Add the finely chopped chilli (don't hold back!) and the finely chopped shallots. When the shallots are golden, add the thinly sliced garlic.
-3. Pour in the chopped tomatoes and season with salt and pepper. Add a few basil leaves, cover and simmer over a low heat for about 5–7 minutes until the sauce thickens.
+3. Pour in the chopped tomatoes and season with pepper. Add a few basil leaves, cover and simmer over a low heat for about 5–7 minutes until the sauce thickens.
 4. Drain the pasta and toss it thoroughly with the tomato sauce. Serve with freshly chopped parsley and plenty of grated Parmesan.

@@ -137,16 +137,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and cooking basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Spices and cooking basics
     quantity: 1
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 58.7
     fiber_g: 11.7
     sugar_g: 9.4
-    sodium_mg: 595
+    sodium_mg: 23
     availableCarb_g: 47.1
   glycemic:
     gi: 35
@@ -179,25 +169,25 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: A
-    points: -4
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 28.5
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 36.4
-    lim: 7.9
+    lim: 3.5
     penalties:
       satFat: 3.2
       freeSugar: 0.1
-      sodium: 4.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -280,10 +270,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the brown lentils thoroughly under cold running water, then put them in a pan with twice their volume of lightly salted water and half of the ground cumin. Bring to the boil, then simmer gently over low heat for 18–20 minutes until al dente, so the lentils stay pleasantly firm and do not split. Drain and leave to cool to room temperature.
-2. Clean the mushrooms with kitchen paper, then cut into thick wedges or quarters. Heat 2 tablespoons extra virgin olive oil in a wide frying pan over medium-high heat. Add the mushrooms, sprinkle with half a teaspoon of salt and freshly ground black pepper, then fry for 6–8 minutes, shaking the pan, until they are deeply golden and their juices caramelise. Turn off the heat and set aside to cool.
+1. Rinse the brown lentils thoroughly under cold running water, then put them in a pan with twice their volume of water and half of the ground cumin. Bring to the boil, then simmer gently over low heat for 18–20 minutes until al dente, so the lentils stay pleasantly firm and do not split. Drain and leave to cool to room temperature.
+2. Clean the mushrooms with kitchen paper, then cut into thick wedges or quarters. Heat 2 tablespoons extra virgin olive oil in a wide frying pan over medium-high heat. Add the mushrooms, sprinkle with freshly ground black pepper, then fry for 6–8 minutes, shaking the pan, until they are deeply golden and their juices caramelise. Turn off the heat and set aside to cool.
 3. Toast the walnuts in a dry frying pan for 2–3 minutes until fragrant, then chop roughly. Halve the pomegranate and remove the seeds. Slice the red onion into very thin half-moons, and finely chop the fresh parsley and mint.
-4. For the dressing, whisk the tahini until smooth with the freshly squeezed lemon juice, the crushed garlic, the remaining ground cumin, the remaining 2 tablespoons olive oil and a pinch of salt. Gradually whisk in 2–3 tablespoons cold water until you have a pale, velvety, creamy dressing.
+4. For the dressing, whisk the tahini until smooth with the freshly squeezed lemon juice, the crushed garlic, the remaining ground cumin and the remaining 2 tablespoons olive oil. Gradually whisk in 2–3 tablespoons cold water until you have a pale, velvety, creamy dressing.
 5. In a large mixing bowl, gently toss the lukewarm lentils, the golden mushrooms, the sliced red onion and most of the parsley and mint. Stir in 2–3 tablespoons of the tahini dressing so the still-warm lentils soak up the flavours.
 6. Arrange the lentil salad on wide plates, drizzle generously with the rest of the tahini dressing, then top with the toasted walnuts, the ruby pomegranate seeds and the remaining herbs. Serve straight away, warm or at room temperature.
 7. Never overcook the lentils: the perfect salad needs al dente, pleasantly firm lentils that keep their shape in the tahini dressing.

@@ -175,16 +175,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: raw
-  - raw: pinch of salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 531
@@ -195,7 +185,7 @@ nutrition:
     carbs_g: 60
     fiber_g: 5.2
     sugar_g: 43.3
-    sodium_mg: 157
+    sodium_mg: 144
     availableCarb_g: 54.8
   glycemic:
     gi: 61
@@ -218,13 +208,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.7
+    nrf: -0.6
     nr: 25.4
-    lim: 26.2
+    lim: 26.1
     penalties:
       satFat: 9.1
       freeSugar: 15.8
-      sodium: 1.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "honey"
@@ -275,7 +265,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -291,7 +280,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180°C (160°C fan, gas mark 4) and line a 12-hole muffin tin with paper cases.
-2. Sift the flour, cocoa powder, baking powder, baking soda and salt into a bowl and set aside.
+2. Sift the flour, cocoa powder, baking powder and baking soda into a bowl and set aside.
 3. In another bowl, whisk the eggs with the oil and the honey until frothy, then mix in the vanilla extract. Add the dry mixture and the buttermilk alternately in small batches and mix well. Fold the chopped chocolate into the batter.
 4. Spoon the batter into the cases until three-quarters full and bake for 20-25 minutes. Press an unwrapped chocolate truffle into the centre of each warm cupcake, leave for 10 minutes, then let them cool completely on a wire rack.
 5. For the frosting, melt the chopped chocolate over a pan of simmering water, then leave it to cool completely.

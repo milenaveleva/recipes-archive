@@ -79,16 +79,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Spices and pantry
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 27.3
     fiber_g: 5.5
     sugar_g: 7.2
-    sodium_mg: 605
+    sodium_mg: 33
     availableCarb_g: 21.9
   glycemic:
     gi: 43
@@ -142,25 +132,25 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 135.4
-    nr: 152.9
-    lim: 17.5
+    nrf: 149.7
+    nr: 152.8
+    lim: 3.1
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 15.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "winter squash"
@@ -182,7 +172,7 @@ nutrition:
     niacin: 27
     pantothenicAcid: 24
     vitB6: 24
-    manganese: 22
+    manganese: 21
     potassium: 20
     thiamin: 18
     magnesium: 15
@@ -243,7 +233,7 @@ createdAt: "2026-12-22"
 1. Wash and clean the vegetables. Finely chop the onion and crush the garlic. Peel the squash (Hokkaido squash can keep its skin), remove the seeds and cut into roughly 2 cm cubes. Slice the carrots into rounds and cut the cremini mushrooms into wedges.
 2. Heat the sunflower oil in a deep frying pan or saucepan. Add the onion and cook over medium heat for 4–5 minutes until translucent. Stir in the garlic and fry for 1 more minute until fragrant.
 3. Take the pan off the heat, sprinkle in the sweet paprika, stir quickly and pour in about 100 ml of the water so the paprika doesn't turn bitter. Return to the heat.
-4. Add the carrots and mushrooms. Season with salt and pepper and simmer, covered, over moderate heat for 8–10 minutes until the mushrooms release their juices and shrink a little.
+4. Add the carrots and mushrooms. Season with pepper and simmer, covered, over moderate heat for 8–10 minutes until the mushrooms release their juices and shrink a little.
 5. Add the squash cubes. If needed, add a little more water (about 100–150 ml), cover and simmer gently for another 12–15 minutes until the squash is creamy-soft but not falling apart and the sauce is thick and rich.
 6. Turn off the heat and scatter the hot ragout with finely chopped fresh parsley. Serve on its own as a filling plant-based main, or with crusty whole-grain bread or boiled pearl barley.
 7. For a richer dish, serve with a spoonful of plant-based sour cream and scatter with pumpkin seeds toasted in a dry pan.

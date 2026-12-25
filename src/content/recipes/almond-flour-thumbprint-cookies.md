@@ -57,15 +57,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 80 g strawberry jam
     quantity: 80
     unit: g
@@ -84,7 +75,7 @@ nutrition:
     carbs_g: 15.1
     fiber_g: 1.3
     sugar_g: 6.7
-    sodium_mg: 31
+    sodium_mg: 3
     availableCarb_g: 13.8
   glycemic:
     gi: 61
@@ -96,7 +87,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -107,13 +98,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.7
+    nrf: 19.5
     nr: 31.2
-    lim: 12.5
+    lim: 11.7
     penalties:
       satFat: 3.3
       freeSugar: 8.3
-      sodium: 0.9
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -156,7 +147,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -173,7 +163,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 175 °C and line a baking tray with baking paper.
 2. Whisk the olive oil, honey and vanilla together in a large bowl.
-3. Scatter the almond flour, rice flour and salt over the top and mix until the dough clings together when pinched, then knead it briefly by hand into one firm ball.
+3. Scatter the almond flour and rice flour over the top and mix until the dough clings together when pinched, then knead it briefly by hand into one firm ball.
 4. Roll level tablespoons of dough into tight balls so they crack less, flatten each into a disc about 1 cm thick and set them on the tray.
 5. Press a shallow well into the centre of each with your thumb or the back of a half-teaspoon measure and fill it with half a teaspoon of jam; a thick jam spreads less.
 6. Bake for 10–12 minutes, until the tops have just set and the bases are golden. Leave the tray on a rack until the cookies are completely cool, which is when they firm up.

@@ -82,15 +82,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: ¾ tsp fine salt
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -117,7 +108,7 @@ nutrition:
     carbs_g: 19.2
     fiber_g: 6.9
     sugar_g: 7.2
-    sodium_mg: 968
+    sodium_mg: 491
     availableCarb_g: 10.6
   glycemic:
     gi: 13
@@ -128,8 +119,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -141,13 +132,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
+    nrf: 46.3
     nr: 64
-    lim: 23
+    lim: 17.7
     penalties:
       satFat: 12.3
       freeSugar: 0
-      sodium: 10.6
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "Trappist cheese"
@@ -230,7 +221,7 @@ createdAt: "2026-11-14"
 
 1. **Preparation and sautéing the vegetables:** Cut the leftover vegetables (cooked soup vegetables, roasted or steamed vegetable leftovers) into bite-sized pieces. Chop the onion finely and crush the garlic. Grate the Trappist cheese on a coarse grater.
 2. In a large pan with a lid, heat the sunflower oil over medium heat. Add the chopped onion and sweat for 2-3 minutes until translucent. Then stir in the crushed garlic and the diced leftover mixed vegetables and fry together for 4-5 minutes so they get a light crust.
-3. **Assembling and cooking the frittata:** In a bowl, beat the eggs with the plant-based sour cream, sweet paprika, salt and ground black pepper until you get a nice, uniform cream. Stir in half of the finely chopped fresh parsley.
+3. **Assembling and cooking the frittata:** In a bowl, beat the eggs with the plant-based sour cream, sweet paprika and ground black pepper until you get a nice, uniform cream. Stir in half of the finely chopped fresh parsley.
 4. Pour the seasoned plant-based sour cream and egg mixture evenly over the warm, sizzling vegetables in the pan. Reduce the heat to low and cover the pan with the lid. Cook like this for 8-10 minutes until the egg mixture sets on the bottom and sides but the top is still slightly wobbly.
 5. Sprinkle the grated Trappist cheese over the top, put the lid back on and cook for another 3-4 minutes until the cheese has completely melted and turned golden and soft. If you have an ovenproof pan, you can also brown the top under a grill preheated to 200 °C for 3 minutes.
 6. Before serving, sprinkle with the remaining fresh parsley. Let it rest in the pan for 2-3 minutes, then cut into cake-like wedges and serve with fresh crusty bread or pickles.

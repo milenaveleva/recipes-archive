@@ -313,7 +313,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Cook the quinoa in plenty of boiling salted water until tender; drain.
+2. Cook the quinoa in plenty of boiling water until tender; drain.
 3. Cover the peanuts with water and leave them to soak for at least 2 hours.
 4. Drain the peanuts and blend them with the soy sauce, chilli paste, vinegar, honey and ginger, adding water a little at a time until smooth and pourable. Add the coriander and pulse until evenly mixed.
 5. Heat the oven to 180 °C. Cut the carrots and red pepper into bite-sized pieces and toss them in a roasting tin with the beans, broccoli, oil, pepper and sesame seeds.

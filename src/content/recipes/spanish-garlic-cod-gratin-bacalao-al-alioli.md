@@ -78,16 +78,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 8.7
     fiber_g: 1.3
     sugar_g: 4.9
-    sodium_mg: 687
+    sodium_mg: 114
     availableCarb_g: 6.9
   glycemic:
     gi: 14
@@ -130,25 +120,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64
+    nrf: 73.1
     nr: 79.7
-    lim: 15.7
+    lim: 6.5
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 11
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "cod fillets"
@@ -219,9 +209,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (grill or top heat). Cut the peppers into thin strips and slice the onion.
-2. Heat 2 tablespoons of olive oil in a pan and cook the onion and pepper strips over medium heat for 8–10 minutes, until soft and lightly caramelised. Season with a little salt and freshly ground black pepper, then spread over the bottom of a baking dish.
-3. For the alioli, mix the crushed garlic with the Greek yogurt, 1 tablespoon of olive oil, the lemon juice and a pinch of salt in a small bowl until silky.
-4. Rinse the cod fillets, pat them dry with paper towels, then salt and pepper both sides. Lay the fish on the bed of peppers and onion in the baking dish.
+2. Heat 2 tablespoons of olive oil in a pan and cook the onion and pepper strips over medium heat for 8–10 minutes, until soft and lightly caramelised. Season with a little freshly ground black pepper, then spread over the bottom of a baking dish.
+3. For the alioli, mix the crushed garlic with the Greek yogurt, 1 tablespoon of olive oil and the lemon juice in a small bowl until silky.
+4. Rinse the cod fillets, pat them dry with paper towels, then pepper both sides. Lay the fish on the bed of peppers and onion in the baking dish.
 5. Spread the garlic alioli generously over the top of the fillets so that it covers them evenly.
 6. Bake in the preheated oven for 12–15 minutes, until the cod flakes easily and the alioli on top is golden and starting to blister.
 7. Take out of the oven, sprinkle with finely chopped fresh parsley and serve warm with crusty whole-wheat bread or steamed vegetables.

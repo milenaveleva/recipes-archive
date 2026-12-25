@@ -68,15 +68,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 56
@@ -87,7 +78,7 @@ nutrition:
     carbs_g: 7.9
     fiber_g: 1.5
     sugar_g: 2.3
-    sodium_mg: 9
+    sodium_mg: 4
     availableCarb_g: 6.3
   glycemic:
     gi: 54
@@ -110,13 +101,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
+    nrf: 34.9
     nr: 46.7
-    lim: 12.2
+    lim: 11.8
     penalties:
       satFat: 9.9
       freeSugar: 1.6
-      sodium: 0.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -176,5 +167,5 @@ createdAt: "2026-11-14"
 1. Peel and grate the carrots.
 2. Grind the oats, desiccated coconut and almonds finely.
 3. Pit the dates and purée them with 150 ml of water.
-4. Combine everything in a bowl, add a pinch of salt and flavour with cinnamon.
+4. Combine everything in a bowl, add flavour with cinnamon.
 5. Mix it all together, then shape into balls and roll them in desiccated coconut.

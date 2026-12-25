@@ -83,16 +83,6 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Tofu crumbles
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tbsp tomato paste
     group: Tofu crumbles
     quantity: 1
@@ -153,16 +143,6 @@ ingredients:
     fdcId: 171304
     matchConfidence: medium
     cooking: raw
-  - raw: pinch of salt
-    group: Jalapeño slaw
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp lime juice
     group: Jalapeño slaw
     quantity: 1
@@ -202,16 +182,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp salt
-    group: Spicy sauce
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 8 small corn tortillas
     group: To serve
     quantity: 8
@@ -231,7 +201,7 @@ nutrition:
     carbs_g: 32.4
     fiber_g: 7.6
     sugar_g: 4.7
-    sodium_mg: 1303
+    sodium_mg: 549
     availableCarb_g: 24.9
   glycemic:
     gi: 41
@@ -242,26 +212,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 50.5
+    nrf: 60
     nr: 70.9
-    lim: 20.4
+    lim: 10.9
     penalties:
       satFat: 3.8
       freeSugar: 0.2
-      sodium: 16.4
+      sodium: 6.9
     coverage: 0.98
     energySources:
       - name: "extra firm tofu"
@@ -338,9 +308,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200 °C and line a rimmed baking tray with baking paper.
-2. Whisk the oil, soy sauce, tomato paste, paprika, cumin, oregano, coriander and salt in a bowl. Break the tofu into the bowl in small crumbs and toss with a fork or your hands until every piece is coated.
+2. Whisk the oil, soy sauce, tomato paste, paprika, cumin, oregano and coriander in a bowl. Break the tofu into the bowl in small crumbs and toss with a fork or your hands until every piece is coated.
 3. Spread the tofu over the tray and bake for 15 minutes, stir, then give it another 5–10 minutes: the shorter time keeps it soft, the longer one makes it chewy and crisp at the edges.
-4. While it bakes, toss the cabbage, carrot, coriander, jalapeños, yoghurt, salt and lime juice together for the slaw.
-5. Stir the yoghurt, hot sauce, lime juice and salt together for the spicy sauce.
+4. While it bakes, toss the cabbage, carrot, coriander, jalapeños, yoghurt and lime juice together for the slaw.
+5. Stir the yoghurt, hot sauce and lime juice together for the spicy sauce.
 6. Warm the tortillas, fill them with the tofu crumbles and slaw, and spoon the sauce over the top.
 7. For a taco salad, make four times the slaw, use it as the base and scatter the tofu, sauce and some crushed tortilla chips on top.

@@ -51,16 +51,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 42.3
     fiber_g: 5.7
     sugar_g: 4.2
-    sodium_mg: 1301
+    sodium_mg: 156
     availableCarb_g: 36.7
   glycemic:
     gi: 55
@@ -129,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 4
-    band: low
-    nrf: 30.6
+    score: 5
+    band: moderate
+    nrf: 37.8
     nr: 43.2
-    lim: 12.6
+    lim: 5.4
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 8.2
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -232,8 +222,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Peel the potatoes and slice them thinly, about 3–4 mm; slice the onion into thin strips.
-2. Drizzle a baking tray with 2 tablespoons of the olive oil, then spread the potato and onion slices evenly over it. Season with salt and pepper and bake for about 20 minutes until the potatoes are tender and lightly golden.
-3. Pat the sea bass fillets dry with kitchen paper and lightly score the skin in a few places with a sharp knife. Season lightly with salt and pepper.
+2. Drizzle a baking tray with 2 tablespoons of the olive oil, then spread the potato and onion slices evenly over it. Season with pepper and bake for about 20 minutes until the potatoes are tender and lightly golden.
+3. Pat the sea bass fillets dry with kitchen paper and lightly score the skin in a few places with a sharp knife. Season lightly with pepper.
 4. Take the tray out of the oven and lay the fillets skin side up on the half-baked potatoes. Drizzle with 1 tablespoon of olive oil and return to the oven for 10–12 minutes, until the fish is cooked through and the skin is crisp.
 5. While the fish bakes, make the classic Bilbao pan dressing (refrito). Slice the garlic thinly and the chilli into rings. Heat the remaining olive oil in a frying pan over medium heat.
 6. Add the garlic and chilli and fry until the garlic is a pale golden brown, then take off the heat and carefully pour in the white wine vinegar so it fizzes into an emulsion with the oil.

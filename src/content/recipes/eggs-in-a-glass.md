@@ -60,16 +60,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 267
@@ -80,7 +70,7 @@ nutrition:
     carbs_g: 18
     fiber_g: 2.5
     sugar_g: 2.2
-    sodium_mg: 362
+    sodium_mg: 324
     availableCarb_g: 15.5
   glycemic:
     gi: 56
@@ -92,24 +82,24 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.5
+    score: 5
+    band: moderate
+    nrf: 32.1
     nr: 45.5
-    lim: 14.1
+    lim: 13.4
     penalties:
       satFat: 7
       freeSugar: 1.1
-      sodium: 5.9
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "eggs"
@@ -190,10 +180,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. If you can, take the eggs out of the fridge at least half an hour before cooking so they are at room temperature.
-2. Bring a small pan of water to the boil, using just enough water to cover the eggs, and add a little salt.
+2. Bring a small pan of water to the boil, using just enough water to cover the eggs.
 3. Lower the eggs gently into the boiling water with a spoon and start the timer straight away. Turn the heat down, cover the pan and cook the eggs for exactly 5 minutes. If the eggs were cold, add another minute.
 4. While the eggs cook, set out four serving glasses, small plates and long spoons. Chop the fresh herbs, toast the bread and drizzle it with the olive oil.
 5. When the time is up, pour off the hot water and cool the eggs under cold running water for exactly a minute and a half. The eggs stay warm inside but the shells come off more easily.
 6. Carefully crack the eggs and spoon them into the glasses. Break them up a little with a spoon so the yolks start to run.
-7. Season with salt and pepper to taste, sprinkle with the fresh herbs and serve with the warm toast.
+7. Season with pepper to taste, sprinkle with the fresh herbs and serve with the warm toast.
 8. Try it with a little grated parmesan on top, or with smoked salmon and caviar for a truly luxurious breakfast.

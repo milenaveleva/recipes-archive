@@ -55,15 +55,6 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 92
@@ -74,7 +65,7 @@ nutrition:
     carbs_g: 4.9
     fiber_g: 1.6
     sugar_g: 2.5
-    sodium_mg: 15
+    sodium_mg: 2
     availableCarb_g: 3.4
   glycemic:
     gi: 43
@@ -97,13 +88,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
+    nrf: 34.8
     nr: 48
-    lim: 13.8
+    lim: 13.2
     penalties:
       satFat: 8.6
       freeSugar: 4.5
-      sodium: 0.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "almond butter"
@@ -145,7 +136,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -160,7 +150,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the olive oil, almond butter, coconut milk, honey and a pinch of salt into a small pan and stir together. Warm over a medium heat for 3–4 minutes, stirring constantly.
+1. Put the olive oil, almond butter, coconut milk and honey into a small pan and stir together. Warm over a medium heat for 3–4 minutes, stirring constantly.
 2. Add 30 g of the cocoa powder and keep cooking and stirring for another 2–3 minutes, until a thick paste forms.
 3. Take it off the heat, transfer the paste to a bowl and chill it in the fridge for about 30–35 minutes.
 4. Shape the chilled paste into 12 balls and roll them in the remaining 5 g of cocoa powder. Serve straight away.

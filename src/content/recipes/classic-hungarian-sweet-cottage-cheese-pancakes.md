@@ -76,16 +76,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pancake batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 500 g quark (túró)
     group: Quark filling
     quantity: 500
@@ -145,7 +135,7 @@ nutrition:
     carbs_g: 72.3
     fiber_g: 7
     sugar_g: 23.8
-    sodium_mg: 163
+    sodium_mg: 125
     availableCarb_g: 65.3
   glycemic:
     gi: 62
@@ -168,13 +158,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
+    nrf: 16.7
     nr: 30.5
-    lim: 14.1
+    lim: 13.9
     penalties:
       satFat: 8
       freeSugar: 5
-      sodium: 1.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -249,7 +239,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a deep bowl, whisk the eggs smooth with the pinch of salt and half of the oat milk. Gradually add the flour and whisk until free of lumps.
+1. In a deep bowl, whisk the eggs smooth with half of the oat milk. Gradually add the flour and whisk until free of lumps.
 2. Pour in the rest of the oat milk, the soda water and the 2 tablespoons of sunflower oil, then mix well. Let the batter rest in the fridge for 15–20 minutes so the flour can swell.
 3. In a bowl, break up the quark with a fork. Add the sour cream, the honey and the vanilla extract, and finely grate in the yellow zest of the well-washed lemon.
 4. Mix thoroughly until you have a soft, creamy but still pleasantly textured quark cream. Add a few drops of fresh lemon juice to taste.

@@ -67,16 +67,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¼ tsp cayenne pepper
     quantity: 0.25
     unit: tsp
@@ -107,7 +97,7 @@ nutrition:
     carbs_g: 12.4
     fiber_g: 1.1
     sugar_g: 9.2
-    sodium_mg: 300
+    sodium_mg: 14
     availableCarb_g: 11.3
   glycemic:
     gi: 57
@@ -119,25 +109,25 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 9
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 4
-    band: low
-    nrf: 30.3
-    nr: 91.9
-    lim: 61.7
+    score: 7
+    band: high
+    nrf: 54.9
+    nr: 91.8
+    lim: 36.9
     penalties:
       satFat: 0.3
       freeSugar: 35.4
-      sodium: 26
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "raw honey"

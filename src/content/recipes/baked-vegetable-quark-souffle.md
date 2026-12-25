@@ -80,16 +80,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and dish
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning and dish
     quantity: 1
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 7.9
     fiber_g: 1.1
     sugar_g: 5.8
-    sodium_mg: 901
+    sodium_mg: 329
     availableCarb_g: 6.4
   glycemic:
     gi: 10
@@ -121,25 +111,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.3
+    score: 5
+    band: moderate
+    nrf: 33.6
     nr: 57.1
-    lim: 29.8
+    lim: 23.5
     penalties:
       satFat: 19.8
       freeSugar: 0
-      sodium: 10
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "quark"
@@ -214,8 +204,8 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat). Grease a medium ovenproof dish or baking tin with the olive oil.
 2. Wash the vegetables. Finely dice the kapia pepper, slice the spring onions and roughly chop the spinach. Grate the trappista cheese.
-3. Separate the eggs. Whisk the whites with a pinch of salt to stiff peaks.
-4. In a bowl, mix the yolks with the quark, 1 tsp salt and a pinch of ground black pepper. Fold in the prepared vegetables and two thirds of the grated cheese.
+3. Separate the eggs. Whisk the whites to stiff peaks.
+4. In a bowl, mix the yolks with the quark and a pinch of ground black pepper. Fold in the prepared vegetables and two thirds of the grated cheese.
 5. With a spatula, gently fold the whipped egg whites into the quark and vegetable mixture with light movements so the soufflé stays airy.
 6. Spread the mixture in the greased dish, sprinkle the top with the remaining cheese and bake at 180 °C for 30–35 minutes until golden and well risen. Serve warm with fresh vegetables or crusty whole-wheat bread.
 7. For a richer flavour, add a pinch of nutmeg or some fresh dill to the mixture. It also slices well cold, so it makes a good packed breakfast.

@@ -97,16 +97,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Pantry staples
     quantity: 1
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 57.8
     fiber_g: 4.4
     sugar_g: 1.4
-    sodium_mg: 969
+    sodium_mg: 397
     availableCarb_g: 53.4
   glycemic:
     gi: 69
@@ -139,25 +129,25 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 7
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 2
-    band: poor
-    nrf: 18.9
+    score: 3
+    band: low
+    nrf: 23.6
     nr: 34.6
-    lim: 15.7
+    lim: 10.9
     penalties:
       satFat: 7.3
       freeSugar: 0.4
-      sodium: 8.1
+      sodium: 3.3
     coverage: 0.49
     energySources:
       - name: "short-grain brown rice"
@@ -230,8 +220,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in salted water until tender, about 30-35 minutes, then drain and let it cool.
-2. Mix the cooked rice with the grated parmesan, salt, pepper, dried oregano and grated lemon zest. Work it together well into a mixture you can shape.
+1. Cook the brown rice in water until tender, about 30-35 minutes, then drain and let it cool.
+2. Mix the cooked rice with the grated parmesan, pepper, dried oregano and grated lemon zest. Work it together well into a mixture you can shape.
 3. Take a tablespoon of rice in your palm and flatten it. Place a cube of mozzarella in the centre, close the rice around it and shape it into a ball. Make sure the cheese does not poke out anywhere.
 4. Set out three bowls: one with the flour, one with the beaten eggs and one with the breadcrumbs. Roll the balls first in the flour, then in the egg, and finally in the breadcrumbs.
 5. Heat plenty of oil in a deep frying pan or saucepan. When the oil is hot, fry the balls over medium heat for 2-3 minutes until golden brown and crisp on all sides.

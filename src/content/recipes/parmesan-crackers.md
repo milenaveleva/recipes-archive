@@ -54,16 +54,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tbsp cold water
     group: Pantry staples
     quantity: 1
@@ -85,7 +75,7 @@ nutrition:
     carbs_g: 12.4
     fiber_g: 1.8
     sugar_g: 0.1
-    sodium_mg: 222
+    sodium_mg: 197
     availableCarb_g: 10.6
   glycemic:
     gi: 61
@@ -97,7 +87,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: E
-    points: 20
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -108,13 +98,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
+    nrf: 16.6
     nr: 29.2
-    lim: 13.1
+    lim: 12.6
     penalties:
       satFat: 9
       freeSugar: 0
-      sodium: 4.1
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -158,7 +148,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -171,7 +160,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl mix the flour, the salt and the cayenne pepper. Add the olive oil and rub it into the flour until the mixture looks like coarse crumbs. Then stir in the finely grated parmesan.
+1. In a bowl mix the flour and the cayenne pepper. Add the olive oil and rub it into the flour until the mixture looks like coarse crumbs. Then stir in the finely grated parmesan.
 2. If the dough seems too dry, add 1 tablespoon of cold water and knead it together quickly. Shape it into a ball, wrap it in cling film and rest it in the fridge for at least 30 minutes.
 3. Preheat the oven to 180°C. Roll the chilled dough out on a floured surface to about 3-4 mm thick. Cut out about 30 crackers with a cutter of any shape and place them carefully on a baking tray lined with baking paper.
 4. Bake in the preheated oven for 10-12 minutes, until the edges are golden. Leave them to cool completely on the tray so they become really crisp.

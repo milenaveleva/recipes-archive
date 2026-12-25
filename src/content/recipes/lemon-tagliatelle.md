@@ -92,15 +92,6 @@ ingredients:
     fdcId: 169387
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -120,7 +111,7 @@ nutrition:
     carbs_g: 62.1
     fiber_g: 7.8
     sugar_g: 2.9
-    sodium_mg: 612
+    sodium_mg: 573
     availableCarb_g: 54.3
   glycemic:
     gi: 49
@@ -144,13 +135,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23
+    nrf: 23.3
     nr: 35.5
-    lim: 12.6
+    lim: 12.3
     penalties:
       satFat: 7.4
       freeSugar: 0.1
-      sodium: 5
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -230,9 +221,9 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Cook the pasta in lightly salted water according to the packet instructions until al dente. After cooking, set aside a little of the cooking water.
+1. Cook the pasta in water according to the packet instructions until al dente. After cooking, set aside a little of the cooking water.
 2. Heat the olive oil in a frying pan over medium heat. Add the finely chopped garlic and the chili and fry briefly until fragrant, taking care that it does not brown.
 3. Finely grate the lemon zest and squeeze out the juice. Pour the lemon juice into the pan and add about 3 tablespoons of the pasta cooking water. Then toss in the cooked pasta and the grated lemon zest.
-4. Sprinkle the grated Parmesan over the hot pasta. Add the chopped basil and season with salt and pepper to taste.
+4. Sprinkle the grated Parmesan over the hot pasta. Add the chopped basil and season with pepper to taste.
 5. To serve, sprinkle the pasta with larger shavings of pecorino and fresh arugula.
 6. Use a good-quality, preferably organic lemon, as the zest is used in the dish.

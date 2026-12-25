@@ -125,16 +125,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt
-    group: Cheese sauce
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp ground black pepper
     group: Cheese sauce
     quantity: 0.5
@@ -176,14 +166,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste
-    group: Broccoli filling
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 286
@@ -194,7 +176,7 @@ nutrition:
     carbs_g: 65.6
     fiber_g: 8
     sugar_g: 3.9
-    sodium_mg: 706
+    sodium_mg: 38
     availableCarb_g: 57.5
   glycemic:
     gi: 73
@@ -205,26 +187,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.2
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 61.7
-    nr: 72.8
-    lim: 11.1
+    nrf: 71.8
+    nr: 72.7
+    lim: 0.9
     penalties:
       satFat: 0.3
       freeSugar: 0.1
-      sodium: 10.7
+      sodium: 0.6
     coverage: 0.98
     energySources:
       - name: "potatoes"
@@ -300,8 +282,8 @@ updatedAt: "2026-12-22"
 
 1. Steam all the potatoes and the carrot in a covered pot until completely soft, 45–60 minutes. Let them cool for 10–15 minutes, then set the large potato and the carrot aside for the sauce.
 2. Mash the remaining potatoes in a wide bowl, then work in the potato starch, tapioca flour and oregano. Add a few drops of warm water if the dough is crumbly, or a little more tapioca flour if it is wet; it should hold together without sticking to your hands.
-3. Blend the reserved potato and carrot with the turmeric, garlic powder, cayenne, lemon juice, salt, pepper and water into a smooth sauce, adding more liquid if it is too thick.
-4. Steam the broccoli until tender, then toss it with the lemon juice and a pinch of salt.
+3. Blend the reserved potato and carrot with the turmeric, garlic powder, cayenne, lemon juice, pepper and water into a smooth sauce, adding more liquid if it is too thick.
+4. Steam the broccoli until tender, then toss it with the lemon juice.
 5. Roll a portion of dough into a ball, press a hollow into it and spoon in some sauce and broccoli. Pinch the dough closed and smooth it over. Repeat with the rest.
 6. Cook the pockets in a non-stick pan for 5–10 minutes per side until browned and crisp. For extra crunch, finish them in the oven at 180°C (350°F) for 20 minutes.
 7. Vegetable broth can replace the water in the sauce.

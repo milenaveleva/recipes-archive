@@ -100,16 +100,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Oil and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Oil and seasoning
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 10.5
     fiber_g: 3
     sugar_g: 2.4
-    sodium_mg: 918
+    sodium_mg: 346
     availableCarb_g: 7.5
   glycemic:
     gi: 25
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 33
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 6
-    band: moderate
-    nrf: 39.5
-    nr: 55.7
-    lim: 16.2
+    score: 7
+    band: high
+    nrf: 47.3
+    nr: 55.6
+    lim: 8.3
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 12.6
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "hake fillet"
@@ -188,8 +178,8 @@ nutrition:
     copper: 23
     magnesium: 20
     riboflavin: 15
-    potassium: 15
-    iron: 11
+    potassium: 14
+    iron: 10
   processing:
     minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
@@ -241,10 +231,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Toast the flaked almonds in a dry, hot frying pan for 2–3 minutes until light golden brown, taking care not to burn them. Set aside 1 tablespoon for serving and put the rest into a food processor or mortar.
-2. Rinse the hake fillets, pat dry with kitchen paper and cut into 4 neat, even portions. Season both sides with salt and ground black pepper, then dust lightly with the flour, shaking off the excess.
+2. Rinse the hake fillets, pat dry with kitchen paper and cut into 4 neat, even portions. Season both sides with ground black pepper, then dust lightly with the flour, shaking off the excess.
 3. Heat 2 tablespoons of the olive oil in a wide frying pan. Add the floured fillets and sear for 2 minutes on each side until lightly golden, then lift onto a clean plate.
 4. Add the remaining olive oil to the same pan with the finely chopped onion and sweat over low heat until translucent. Add the crushed garlic, stir for half a minute, then pour in the first 100 ml of vegetable broth and the lemon juice and boil for 2 minutes.
-5. Add the finely ground toasted almonds and the remaining hot vegetable broth. Blend with a stick blender or food processor into a smooth, silky sauce, then simmer for 3 minutes until pleasantly thickened. Taste and adjust with a little salt and pepper if needed.
+5. Add the finely ground toasted almonds and the remaining hot vegetable broth. Blend with a stick blender or food processor into a smooth, silky sauce, then simmer for 3 minutes until pleasantly thickened. Taste and adjust with a little pepper if needed.
 6. Carefully return the seared hake to the simmering almond sauce. Cover and cook gently over low heat for 5–6 more minutes, until the fish is tender and juicy.
 7. Serve the hot hake in deep plates with plenty of the silky almond sauce, scattered with the reserved toasted almonds and finely chopped parsley. A crusty whole-grain baguette for mopping up or steamed brown rice goes well alongside.
 8. The secret of the almond sauce is careful toasting: almonds release their rich, nutty aroma just as they turn golden. Don't leave them in the hot pan, as they brown quickly.

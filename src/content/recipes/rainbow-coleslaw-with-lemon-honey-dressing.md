@@ -117,14 +117,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Dressing
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 154
@@ -135,7 +127,7 @@ nutrition:
     carbs_g: 23.9
     fiber_g: 5.1
     sugar_g: 15.8
-    sodium_mg: 161
+    sodium_mg: 65
     availableCarb_g: 18.8
   glycemic:
     gi: 41
@@ -152,20 +144,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 9
     band: excellent
-    nrf: 117.7
+    nrf: 120.4
     nr: 137.3
-    lim: 19.6
+    lim: 16.9
     penalties:
       satFat: 3.4
       freeSugar: 11.7
-      sodium: 4.5
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
@@ -244,6 +236,6 @@ updatedAt: "2026-12-22"
 
 1. Mix the red and green cabbage and carrots in a large bowl.
 2. Add the cilantro, jalapeño, spring onion and pumpkin seeds and toss to spread them through.
-3. Whisk the lemon juice, honey, garlic, cayenne and salt in a small bowl.
-4. Pour the dressing over the slaw and toss until everything is coated. Taste, adjust the lemon, honey, cayenne or salt, and serve.
+3. Whisk the lemon juice, honey, garlic and cayenne in a small bowl.
+4. Pour the dressing over the slaw and toss until everything is coated. Taste, adjust the lemon, honey, cayenne, and serve.
 5. Use less jalapeño and cayenne for a milder slaw.

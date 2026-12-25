@@ -99,16 +99,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¼ tsp ground black pepper
     group: Pantry staples
     quantity: 0.25
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 70.1
     fiber_g: 11
     sugar_g: 7.6
-    sodium_mg: 652
+    sodium_mg: 80
     availableCarb_g: 59.1
   glycemic:
     gi: 46
@@ -141,25 +131,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
     score: 7
     band: high
-    nrf: 46.9
-    nr: 55.9
-    lim: 9
+    nrf: 53.1
+    nr: 55.8
+    lim: 2.7
     penalties:
       satFat: 1.8
       freeSugar: 0.1
-      sodium: 7.1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -237,5 +227,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat 1 tbsp olive oil in a large pan, add the crushed garlic and fry until fragrant. Stir in the finely chopped onion and the tomato purée.
-2. Add the diced courgette and tomatoes, the sliced mushrooms and the baby spinach. Toss well, then add the pasta and about 700 ml water. Season with salt and pepper. Cover and cook over medium heat for 10–15 minutes, stirring now and then, until the pasta is tender and most of the water has evaporated into a thick sauce.
+2. Add the diced courgette and tomatoes, the sliced mushrooms and the baby spinach. Toss well, then add the pasta and about 700 ml water. Season with pepper. Cover and cook over medium heat for 10–15 minutes, stirring now and then, until the pasta is tender and most of the water has evaporated into a thick sauce.
 3. Finally drizzle with the remaining 1 tbsp olive oil and serve straight away.

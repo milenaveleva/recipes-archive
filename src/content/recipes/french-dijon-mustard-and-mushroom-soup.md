@@ -110,16 +110,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 13.7
     fiber_g: 2.3
     sugar_g: 6
-    sodium_mg: 913
+    sodium_mg: 875
     availableCarb_g: 11.4
   glycemic:
     gi: 32
@@ -174,13 +164,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.1
+    nrf: 24.8
     nr: 46.5
-    lim: 22.4
+    lim: 21.7
     penalties:
       satFat: 5.2
       freeSugar: 0.5
-      sodium: 16.7
+      sodium: 16
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -260,10 +250,10 @@ createdAt: "2026-12-22"
 
 1. Clean the mushrooms and cut them into thick slices. Peel and finely chop the shallots and garlic. Strip the leaves from the thyme.
 2. Heat the olive oil in a deep pot. Add the shallots and cook over medium heat for about 3–4 minutes until translucent. Add the garlic and fry for 1 more minute until fragrant.
-3. Add the sliced mushrooms and the thyme. Season with salt and pepper, then fry over higher heat for 6–8 minutes until the mushrooms are golden brown and their liquid has evaporated.
+3. Add the sliced mushrooms and the thyme. Season with pepper, then fry over higher heat for 6–8 minutes until the mushrooms are golden brown and their liquid has evaporated.
 4. Pour in 100 ml of the vegetable stock with the lemon juice and let it bubble briskly for 2 minutes, scraping up the browned bits from the bottom of the pot.
 5. Pour in the rest of the hot vegetable stock and stir in the Dijon mustard. Simmer gently over low heat for 10–12 minutes so the flavours come together.
-6. Lower the heat, pour in the plant-based cooking cream and simmer for another 2–3 minutes, stirring slowly, until the soup is velvety and creamy. Taste and adjust with a little more salt or pepper if needed.
+6. Lower the heat, pour in the plant-based cooking cream and simmer for another 2–3 minutes, stirring slowly, until the soup is velvety and creamy. Taste and adjust with pepper if needed.
 7. Ladle the hot soup into deep bowls and sprinkle with freshly chopped parsley. Serve with crusty whole-wheat bread or toast.
 8. For a fuller flavour, mix the chestnut mushrooms with wild mushrooms such as porcini or chanterelles.
 9. The soup keeps for 2 days in the fridge in an airtight container. Reheat it slowly without boiling.

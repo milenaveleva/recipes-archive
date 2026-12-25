@@ -100,16 +100,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp black pepper
     group: Ingredients
     quantity: 0.5
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 67.7
     fiber_g: 8.5
     sugar_g: 5
-    sodium_mg: 1381
+    sodium_mg: 808
     availableCarb_g: 59.2
   glycemic:
     gi: 55
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.5
+    nrf: 27.4
     nr: 40.5
-    lim: 17
+    lim: 13.1
     penalties:
       satFat: 7.5
       freeSugar: 0.1
-      sodium: 9.4
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -249,10 +239,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring the vegetable stock to the boil in a saucepan with a pinch of salt. Add the bulgur, stir, then turn the heat to the lowest setting, cover and cook for 10–12 minutes, until the bulgur has absorbed all the liquid. Take off the heat, fluff the grains with a fork and leave to cool completely.
+1. Bring the vegetable stock to the boil in a saucepan. Add the bulgur, stir, then turn the heat to the lowest setting, cover and cook for 10–12 minutes, until the bulgur has absorbed all the liquid. Take off the heat, fluff the grains with a fork and leave to cool completely.
 2. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes, stirring constantly, until golden and fragrant. Set aside on a plate to cool.
 3. Wash the cherry tomatoes and halve them. Drain the mini mozzarella balls (halve them if they are larger).
-4. Put the cooled bulgur in a large salad bowl. Stir in the basil pesto, half of the extra virgin olive oil and the lemon juice, then season with salt and freshly ground black pepper to taste.
+4. Put the cooled bulgur in a large salad bowl. Stir in the basil pesto, half of the extra virgin olive oil and the lemon juice, then season with freshly ground black pepper to taste.
 5. Fold in the halved cherry tomatoes, mini mozzarella, fresh rocket and the torn fresh basil leaves. Drizzle with the remaining olive oil, sprinkle the golden toasted pine nuts on top and serve straight away or chilled.
 6. To make it more filling, add some chopped sun-dried tomatoes or pitted kalamata olives.
 7. It keeps for 2 days in an airtight container in the fridge, so it is perfect for a meal-prep lunch or a picnic.

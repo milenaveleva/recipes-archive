@@ -127,15 +127,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 371
@@ -146,7 +137,7 @@ nutrition:
     carbs_g: 45.5
     fiber_g: 7.2
     sugar_g: 6.4
-    sodium_mg: 629
+    sodium_mg: 57
     availableCarb_g: 37.1
   glycemic:
     gi: 63
@@ -157,26 +148,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.5
-    nr: 48.6
-    lim: 11.1
+    nrf: 44.1
+    nr: 48.5
+    lim: 4.4
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 7.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -259,4 +250,4 @@ createdAt: "2026-12-22"
 
 1. Pour hot water over the dried mushrooms and leave them to soften. Peel the potatoes and root vegetables (carrot, celeriac, parsley root) and cut them into cubes. Finely chop the onion. Heat the olive oil in a pot, add the onion and cook until translucent. Then sprinkle in the flour and make a light roux.
 2. Pour water or stock over the roux, stir thoroughly and bring to the boil. Add the diced potatoes, the vegetables, the drained mushrooms and the ground caraway. Cook until the vegetables and potatoes are tender, about 15–20 minutes.
-3. At the end, add the crushed garlic and the dried marjoram (rub it between your palms a little to release its aroma). Season the soup with salt and pepper. Finally stir in the chopped fresh parsley and serve.
+3. At the end, add the crushed garlic and the dried marjoram (rub it between your palms a little to release its aroma). Season the soup with pepper. Finally stir in the chopped fresh parsley and serve.

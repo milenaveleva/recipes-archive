@@ -51,16 +51,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 2 tsp salt
-    group: Seasoning
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Seasoning
     quantity: 1
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 108
     fiber_g: 15.7
     sugar_g: 6.5
-    sodium_mg: 1193
+    sodium_mg: 49
     availableCarb_g: 92.2
   glycemic:
     gi: 69
@@ -121,26 +111,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.3
+    nrf: 41.6
     nr: 44
-    lim: 9.7
+    lim: 2.3
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 7.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -213,7 +203,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes, cut into even cubes and put them in a pan. Add just enough water to cover and 1 teaspoon of salt. Boil for about 20 minutes until tender.
+1. Peel the potatoes, cut into even cubes and put them in a pan. Add just enough water to cover. Boil for about 20 minutes until tender.
 2. When the potatoes are tender, do not drain them! Keeping the pan on the heat, mash them thoroughly in their own cooking water with a potato masher. Gradually, in several additions, work in the whole-wheat flour with a wooden spoon, stirring constantly and vigorously over low heat for another 4–5 minutes, until you have a thick, glossy mixture that is hard to stir.
 3. Heat the olive oil in a frying pan. Cook the finely chopped onions slowly over medium heat until golden and caramelised. Take off the heat, sprinkle with the paprika and black pepper and stir well.
 4. Preheat the oven to 200 °C (180 °C fan). Grease a baking tray or ovenproof dish with half of the spiced onion oil. Dip a tablespoon into the hot onion oil and scoop large dumplings from the potato mixture straight into the tray, side by side.

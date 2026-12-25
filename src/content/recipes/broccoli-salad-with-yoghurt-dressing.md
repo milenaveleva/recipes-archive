@@ -123,14 +123,6 @@ ingredients:
     fdcId: 83170365
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Dressing
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Dressing
     item: black pepper
@@ -149,7 +141,7 @@ nutrition:
     carbs_g: 17.1
     fiber_g: 4.6
     sugar_g: 10.2
-    sodium_mg: 269
+    sodium_mg: 221
     availableCarb_g: 12.5
   glycemic:
     gi: 50
@@ -160,8 +152,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 35
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.77
@@ -173,13 +165,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 121.2
+    nrf: 122.6
     nr: 142.4
-    lim: 21.1
+    lim: 19.8
     penalties:
       satFat: 6.1
       freeSugar: 7.4
-      sodium: 7.6
+      sodium: 6.2
     coverage: 0.75
     energySources:
       - name: "walnuts"
@@ -258,6 +250,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Bring a large pot of water to the boil, drop in the broccoli florets for 1–2 minutes, then drain and run them under cold water. Tip into a large salad bowl to cool.
-2. While the broccoli cools, whisk the yoghurt, vinegar, honey, mustard, salt and pepper together in a jug.
+2. While the broccoli cools, whisk the yoghurt, vinegar, honey, mustard and pepper together in a jug.
 3. Add the spinach, capsicum, sun-dried tomatoes, feta, walnuts and spring onion greens to the bowl, pour over the dressing and toss gently until everything is lightly coated.
 4. A few spoonfuls of canned lentils or chickpeas turn it into a light meal.

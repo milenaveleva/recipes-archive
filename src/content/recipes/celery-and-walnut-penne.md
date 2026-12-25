@@ -79,16 +79,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Ingredients
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 67.8
     fiber_g: 11.5
     sugar_g: 4.9
-    sodium_mg: 1692
+    sodium_mg: 548
     availableCarb_g: 55.1
   glycemic:
     gi: 49
@@ -141,25 +131,25 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 7
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 14.3
-    nr: 29.5
-    lim: 15.1
+    score: 3
+    band: low
+    nrf: 20.5
+    nr: 29.4
+    lim: 8.9
     penalties:
       satFat: 5.9
       freeSugar: 0.1
-      sodium: 9.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -241,12 +231,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring plenty of water to the boil in a large pan for the pasta and add a teaspoon of salt.
+1. Bring plenty of water to the boil in a large pan for the pasta.
 2. Wash the celery stalks, trim the ends and slice them thinly, about half a centimetre thick. Set the tender inner celery leaves aside for garnish. Peel the garlic cloves and slice them thinly.
 3. Toast the roughly chopped walnuts in a dry pan over medium heat for 2–3 minutes until fragrant, then tip them into a small bowl to cool.
 4. When the water is at a rolling boil, add the penne and cook it al dente, 1 minute less than the packet says (about 9–10 minutes). Before draining, scoop out 150–200 ml of the starchy cooking water.
 5. Meanwhile, heat the olive oil in the pan. Add the sliced garlic and the pinch of chilli flakes and fry for half a minute until fragrant, taking care not to burn them.
-6. Add the sliced celery, season with a pinch of salt and freshly ground black pepper, and fry over higher heat for 4–5 minutes, until nicely browned but still crunchy.
+6. Add the sliced celery, season with a pinch of freshly ground black pepper, and fry over higher heat for 4–5 minutes, until nicely browned but still crunchy.
 7. Add the drained hot penne straight to the pan with the celery. Pour in 100 ml of the pasta water, grate in the zest of the organic lemon and squeeze in a little lemon juice. Toss over medium heat for 1–2 minutes, shaking the pan, so the starchy water and olive oil form a silky emulsion on the pasta.
 8. Take the pan off the heat and sprinkle with the freshly grated pecorino, the toasted walnuts, the finely chopped parsley and the reserved celery leaves. Toss well and serve straight away, piping hot, with extra pecorino on top.
 9. Don't throw away the celery leaves: they are tender and give the pasta a wonderfully fresh, herby finish.

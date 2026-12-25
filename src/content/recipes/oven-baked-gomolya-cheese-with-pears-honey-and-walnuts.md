@@ -91,16 +91,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch fine salt
-    group: Spices and butter
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Spices and butter
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 87.8
     fiber_g: 12.4
     sugar_g: 39.1
-    sodium_mg: 1509
+    sodium_mg: 1433
     availableCarb_g: 71.8
   glycemic:
     gi: 51
@@ -133,7 +123,7 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 0.63
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7
+    nrf: 7.3
     nr: 31.3
-    lim: 24.3
+    lim: 24
     penalties:
       satFat: 12.3
       freeSugar: 6
-      sodium: 6.1
+      sodium: 5.8
     coverage: 0.63
     energySources:
       - name: "gomolya cheese"
@@ -231,7 +221,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C (top and bottom heat, or grill). Wash the pears, halve them, remove the cores and cut them into thin wedges or slices.
 2. Cut the gomolya cheese into rounds or slices 1.5–2 cm thick. Toast the walnuts in a dry frying pan for 1–2 minutes until fragrant, then chop them coarsely.
-3. Grease an ovenproof ceramic dish or baking tin with half of the olive oil. Arrange the pear slices in it, sprinkle with the thyme and a pinch of salt, then lay the cheese slices on top.
+3. Grease an ovenproof ceramic dish or baking tin with half of the olive oil. Arrange the pear slices in it, sprinkle with the thyme, then lay the cheese slices on top.
 4. Dot the cheese with the remaining olive oil, sprinkle with a touch of sweet paprika and freshly ground black pepper, then drizzle with half of the honey.
 5. Bake in the oven preheated to 200 °C for 12–15 minutes, until the edges and top of the cheese are golden and bubbling, the inside is creamy and melted, and the pears have caramelised.
 6. Meanwhile, toast the sourdough slices in a dry pan or toaster until crisp and golden.

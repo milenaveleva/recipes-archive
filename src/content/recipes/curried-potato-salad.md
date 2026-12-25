@@ -87,16 +87,6 @@ ingredients:
     fdcId: 169410
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 2 tbsp water
     quantity: 2
     unit: tbsp
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 93.8
     fiber_g: 15
     sugar_g: 7.6
-    sodium_mg: 616
+    sodium_mg: 44
     availableCarb_g: 78.8
   glycemic:
     gi: 72
@@ -128,26 +118,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 56.8
-    nr: 63.7
-    lim: 6.8
+    nrf: 61.9
+    nr: 63.6
+    lim: 1.8
     penalties:
       satFat: 1.2
       freeSugar: 0.2
-      sodium: 5.5
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "baby potatoes"
@@ -170,7 +160,7 @@ nutrition:
     phosphorus: 34
     magnesium: 33
     folate: 30
-    iron: 29
+    iron: 28
     pantothenicAcid: 27
     zinc: 25
     riboflavin: 23
@@ -225,6 +215,6 @@ updatedAt: "2026-12-22"
 1. Steam the potatoes over boiling water for 15–20 minutes until tender, then let them cool completely.
 2. Steam the peas for 3–5 minutes until bright green, plunge them into iced water for 2–3 minutes and drain.
 3. Toss the cold potatoes, peas, green onions and cilantro together in a large bowl.
-4. Whisk the curry powder, garlic powder, lemon juice, salt and tahini, adding the water gradually until the dressing is smooth and pourable.
+4. Whisk the curry powder, garlic powder, lemon juice and tahini, adding the water gradually until the dressing is smooth and pourable.
 5. Pour the dressing over the salad and toss to coat. Serve straight away or keep chilled.
 6. For a fat-free version, skip the tahini and the water.

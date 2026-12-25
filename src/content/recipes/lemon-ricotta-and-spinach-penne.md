@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pantry and spices
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 67.1
     fiber_g: 8.9
     sugar_g: 2.9
-    sodium_mg: 840
+    sodium_mg: 268
     availableCarb_g: 58.2
   glycemic:
     gi: 46
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
+    nrf: 39.3
     nr: 48.7
-    lim: 14.1
+    lim: 9.4
     penalties:
       satFat: 7.2
       freeSugar: 0.1
-      sodium: 6.9
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -233,10 +223,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil for the pasta. When it is boiling hard, salt it well, add the penne and cook for 1 minute less than the packet says, so it stays al dente. Before draining, scoop out and set aside a mugful (about 150 ml) of the starchy cooking water.
+1. Bring a large pot of water to the boil for the pasta. When it is boiling hard, add the penne and cook for 1 minute less than the packet says, so it stays al dente. Before draining, scoop out and set aside a mugful (about 150 ml) of the starchy cooking water.
 2. Peel the garlic and slice it thinly. Wash the lemon in hot water, dry it, finely grate the zest and squeeze the juice.
 3. Heat the olive oil over medium heat in a deep, wide frying pan. Add the sliced garlic and the chilli flakes and fry gently for 1 minute until fragrant, taking care it doesn't burn.
 4. Add the spinach in batches and wilt for 1–2 minutes until collapsed but still bright green. Turn the heat to low and stir in the ricotta, the lemon zest, 2 tablespoons of lemon juice and a ladleful of the reserved hot pasta water.
-5. Toss the drained hot penne into the sauce. Sprinkle with the freshly grated parmesan, season with salt and black pepper, and toss vigorously so the silky ricotta sauce coats every piece. Serve straight away with more black pepper and parmesan on top.
+5. Toss the drained hot penne into the sauce. Sprinkle with the freshly grated parmesan, season with black pepper, and toss vigorously so the silky ricotta sauce coats every piece. Serve straight away with more black pepper and parmesan on top.
 6. The starchy pasta water is the secret: with the ricotta and parmesan it forms a creamy, velvety emulsion instead of letting the pasta dry out.
 7. Scatter with pine nuts or walnuts lightly toasted in a dry pan for a pleasant crunch.

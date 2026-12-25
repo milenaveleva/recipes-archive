@@ -119,16 +119,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 112.8
     fiber_g: 12.4
     sugar_g: 13.3
-    sodium_mg: 804
+    sodium_mg: 232
     availableCarb_g: 100.4
   glycemic:
     gi: 53
@@ -180,25 +170,25 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.7
+    nrf: 26.3
     nr: 34.7
-    lim: 12
+    lim: 8.4
     penalties:
       satFat: 6.9
       freeSugar: 0
-      sodium: 5.1
+      sodium: 1.5
     coverage: 0.92
     energySources:
       - name: "brown basmati rice"
@@ -211,7 +201,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 156
-    copper: 88
+    copper: 87
     niacin: 52
     magnesium: 43
     iron: 42
@@ -284,9 +274,9 @@ createdAt: "2026-12-22"
 2. Finely dice the onion, crush the garlic cloves and grate the fresh ginger. Drain the chickpeas and rinse well with cold water. Halve the cooked, peeled chestnuts or cut them into larger pieces.
 3. Heat the olive oil in a heavy-based pan or deep frying pan over medium heat. Add the chopped onion and sweat for 5–6 minutes until translucent and lightly golden. Stir in the crushed garlic and grated ginger and fry for another minute until fragrant.
 4. Sprinkle the ground cumin, turmeric and garam masala over the aromatic base. Fry the spices for about 30 seconds, stirring constantly, to release their essential oils, but take care they do not burn.
-5. Pour the chopped tomatoes and the creamy coconut milk over the spiced base. Mix well, then bring the sauce to the boil. Season with the salt.
+5. Pour the chopped tomatoes and the creamy coconut milk over the spiced base. Mix well, then bring the sauce to the boil.
 6. Add the drained chickpeas and the prepared chestnuts to the sauce. Lower the heat and simmer, covered, for 15–20 minutes, until the sauce thickens and the flavours come together. The sweet chestnuts soften beautifully and enrich the spicy sauce.
-7. Meanwhile make the side: rinse the basmati rice under cold running water until the water runs clear, then cook in twice its volume of lightly salted water for 10–12 minutes. Take off the heat, leave to rest covered for a few minutes, then fluff up with a fork.
-8. Take the curry off the heat, taste and adjust with salt or fresh herbs if needed. Divide the steaming basmati rice between deep plates and ladle the rich chestnut and chickpea curry alongside. Sprinkle with freshly chopped coriander and serve with fresh lime wedges, so everyone can squeeze over a little refreshing acidity.
+7. Meanwhile make the side: rinse the basmati rice under cold running water until the water runs clear, then cook in twice its volume of water for 10–12 minutes. Take off the heat, leave to rest covered for a few minutes, then fluff up with a fork.
+8. Take the curry off the heat, taste and adjust with fresh herbs if needed. Divide the steaming basmati rice between deep plates and ladle the rich chestnut and chickpea curry alongside. Sprinkle with freshly chopped coriander and serve with fresh lime wedges, so everyone can squeeze over a little refreshing acidity.
 9. It is worth toasting the chestnuts briefly in a dry frying pan for 2–3 minutes first, which gives the creamy curry an even more intense, nutty aroma.
 10. Leftovers kept in a closed container in the fridge taste even better the next day, as the spices fully permeate the chickpeas and chestnuts. When reheating, add a little water or coconut milk if it has thickened too much.

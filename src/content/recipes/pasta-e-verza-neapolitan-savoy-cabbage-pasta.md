@@ -72,16 +72,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Seasoning and serving
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Seasoning and serving
     quantity: 1
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 67.5
     fiber_g: 11.4
     sugar_g: 5.1
-    sodium_mg: 786
+    sodium_mg: 214
     availableCarb_g: 55.9
   glycemic:
     gi: 48
@@ -113,26 +103,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
+    nrf: 37.4
     nr: 43.8
-    lim: 11.4
+    lim: 6.4
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 6.9
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -212,9 +202,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Remove any damaged outer leaves from the savoy cabbage, quarter the head and cut out the thick core, then slice the leaves into thin strips about a finger wide. Peel and thinly slice the garlic.
-2. Bring a large pot of plenty of water to the boil for the pasta and salt it well.
+2. Bring a large pot of plenty of water to the boil for the pasta.
 3. Heat the olive oil in a deep, wide frying pan over medium heat. Add the sliced garlic and the chilli flakes and fry for about 1 minute until fragrant, taking care it doesn't burn.
-4. Add the cabbage strips to the pan, sprinkle with a little salt and stir well, then cover and braise for 8–10 minutes, stirring now and then, until the cabbage has collapsed and is pleasantly tender. If needed, add 2–3 tablespoons of the pasta water.
+4. Add the cabbage strips to the pan and stir well, then cover and braise for 8–10 minutes, stirring now and then, until the cabbage has collapsed and is pleasantly tender. If needed, add 2–3 tablespoons of the pasta water.
 5. Meanwhile, cook the penne in the boiling water until al dente, according to the packet (about 9–11 minutes). Before draining, scoop out a mugful (about 150 ml) of the starchy cooking water.
 6. Tip the drained hot pasta straight into the pan with the cabbage. Add about 80–100 ml of the pasta water and toss over high heat, stirring and shaking constantly, for 1–2 minutes until the starchy water and olive oil form a glossy, creamy emulsion.
 7. Take the pan off the heat, sprinkle with the freshly grated parmesan and freshly ground black pepper, and toss well so the cheese melts and coats the pasta. Serve immediately in deep plates, topped with extra parmesan and a few drops of good olive oil.

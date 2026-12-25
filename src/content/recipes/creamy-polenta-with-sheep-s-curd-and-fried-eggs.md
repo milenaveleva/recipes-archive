@@ -96,16 +96,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 67.5
     fiber_g: 6.7
     sugar_g: 6.7
-    sodium_mg: 1592
+    sodium_mg: 1516
     availableCarb_g: 60.7
   glycemic:
     gi: 58
@@ -156,7 +146,7 @@ nutrition:
     measuredGiPct: 17
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -168,13 +158,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.5
+    nrf: 9.9
     nr: 28.9
-    lim: 19.4
+    lim: 19
     penalties:
       satFat: 10.3
       freeSugar: 0
-      sodium: 9.1
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -254,10 +244,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring the water and milk to the boil in a medium saucepan with a pinch of salt. When it starts to simmer, sprinkle in the cornmeal in a thin stream, whisking constantly so no lumps form.
+1. Bring the water and milk to the boil in a medium saucepan. When it starts to simmer, sprinkle in the cornmeal in a thin stream, whisking constantly so no lumps form.
 2. Turn the heat to the lowest setting and cook the polenta for 8–10 minutes, stirring constantly, until thick and completely soft. Take off the heat and stir in the olive oil, half the sour cream (about 40 g) and a pinch of freshly ground black pepper.
 3. Divide the hot, soft polenta between two bowls and crumble the sheep's curd over it so it melts into the polenta in the heat. Spoon over the remaining sour cream.
-4. Heat the olive oil in a frying pan and carefully crack in the 2 eggs. Fry over medium heat for 2–3 minutes until the whites have set but the yolks are still runny. Sprinkle the tops with a touch of salt and paprika to taste.
+4. Heat the olive oil in a frying pan and carefully crack in the 2 eggs. Fry over medium heat for 2–3 minutes until the whites have set but the yolks are still runny. Sprinkle the tops with paprika to taste.
 5. Place the fried eggs on top of the polenta, scatter with the finely sliced spring onion and serve straight away, piping hot.
 6. For an even silkier texture, soak the cornmeal in the milk for 10 minutes before cooking, so it cooks more evenly and faster.
 7. For a heartier topping, fry some oyster mushrooms with smoked paprika in a little olive oil and pile them on top.

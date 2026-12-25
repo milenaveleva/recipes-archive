@@ -106,16 +106,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tbsp salt
-    group: Soup
-    quantity: 1
-    unit: tbsp
-    item: salt
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 25 g ricotta (about 1.5 tbsp)
     group: To serve
     quantity: 25
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 22.3
     fiber_g: 3.2
     sugar_g: 8.9
-    sodium_mg: 1819
+    sodium_mg: 103
     availableCarb_g: 19
   glycemic:
     gi: 55
@@ -167,26 +157,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 2
-    band: poor
-    nrf: 12.6
-    nr: 36.8
-    lim: 24.2
+    score: 4
+    band: low
+    nrf: 29.2
+    nr: 36.7
+    lim: 7.5
     penalties:
       satFat: 6.5
       freeSugar: 0
-      sodium: 17.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -259,7 +249,7 @@ createdAt: "2026-12-22"
 
 1. Peel the onion and the ginger and chop them roughly. Cut the carrots and the potato into small cubes.
 2. In a saucepan, heat 5 tablespoons of the olive oil over a medium heat and sweat the onion until translucent. Add the carrots, potato and ginger and fry for 5 minutes, stirring now and then.
-3. Season with salt and pepper, then pour in the oat milk and 400 ml water. Stir well and simmer over a low heat for 20–25 minutes, stirring occasionally, until the vegetables are tender.
+3. Season with pepper, then pour in the oat milk and 400 ml water. Stir well and simmer over a low heat for 20–25 minutes, stirring occasionally, until the vegetables are tender.
 4. Add the extra virgin olive oil and the remaining olive oil, then blend the soup with a stick blender until silky smooth.
 5. To serve, top each portion with a spoonful of ricotta, sprinkle with fresh chives and pepper, and finish with a drizzle of extra virgin olive oil.
 6. You will need a stick blender to get a perfectly silky texture.

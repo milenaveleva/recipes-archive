@@ -83,15 +83,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 45 g dark chocolate chips
     quantity: 45
     unit: g
@@ -146,7 +137,7 @@ nutrition:
     carbs_g: 17
     fiber_g: 3.4
     sugar_g: 8.6
-    sodium_mg: 98
+    sodium_mg: 26
     availableCarb_g: 12.6
   glycemic:
     gi: 54
@@ -158,7 +149,7 @@ nutrition:
     measuredGiPct: 72
   nutriScore:
     grade: D
-    points: 15
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -169,13 +160,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
-    nr: 37.2
-    lim: 18.8
+    nrf: 19.8
+    nr: 37.1
+    lim: 17.3
     penalties:
       satFat: 11.4
       freeSugar: 5.4
-      sodium: 2
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "shredded coconut"
@@ -243,7 +234,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 190 °C and line a large baking tray with baking paper.
-2. In a large bowl, whisk the oats, coconut, almond flour, hemp seeds, pumpkin seeds, flaxseed, cinnamon, baking powder and salt, then stir through the chocolate chips and chopped ginger.
+2. In a large bowl, whisk the oats, coconut, almond flour, hemp seeds, pumpkin seeds, flaxseed, cinnamon and baking powder, then stir through the chocolate chips and chopped ginger.
 3. In a smaller bowl, beat the mashed banana with the olive oil and honey, then pour it into the dry mix and stir until there are no dry pockets.
 4. With damp hands, take scoops of about 60 ml of the mixture and pat each into a round about 5 cm wide. They hold their shape in the oven, so they can sit close together on one tray; rinse your hands whenever the mixture starts to cling.
 5. Bake for 17–19 minutes, until the bases are golden and the tops are colouring. Leave them on the tray for 5 minutes, then cool fully on a rack.

@@ -84,13 +84,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 372
@@ -101,7 +94,7 @@ nutrition:
     carbs_g: 61.7
     fiber_g: 5.5
     sugar_g: 17.8
-    sodium_mg: 117
+    sodium_mg: 79
     availableCarb_g: 56.2
   glycemic:
     gi: 67
@@ -124,13 +117,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
+    nrf: 17.2
     nr: 27.7
-    lim: 11
+    lim: 10.6
     penalties:
       satFat: 2.2
       freeSugar: 7.4
-      sodium: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -202,7 +195,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, whisk the eggs with the oat milk using a hand whisk, add the olive oil and the salt, then gradually whisk in the flour until the batter is free of lumps. Let it rest for at least an hour.
+1. In a bowl, whisk the eggs with the oat milk using a hand whisk, add the olive oil, then gradually whisk in the flour until the batter is free of lumps. Let it rest for at least an hour.
 2. Brush a non-stick frying pan thinly with oil and heat it over medium heat. Pour a little batter into the pan with a ladle and swirl it around so it spreads evenly. Cook the crêpes golden brown on both sides.
 3. Put the finished crêpes on a plate, spread them with jam, roll them up and drizzle with honey.
 4. Brush the pan with a pastry brush so the fat spreads evenly and the crêpes don't get too greasy. If the batter sticks, drizzle a little oil under the edges. For the best result, use a dedicated crêpe pan.

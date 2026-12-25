@@ -73,15 +73,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 147
@@ -92,7 +83,7 @@ nutrition:
     carbs_g: 24.3
     fiber_g: 3.2
     sugar_g: 2.6
-    sodium_mg: 205
+    sodium_mg: 15
     availableCarb_g: 21.2
   glycemic:
     gi: 69
@@ -103,25 +94,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.7
+    nrf: 27.3
     nr: 32
-    lim: 10.3
+    lim: 4.6
     penalties:
       satFat: 1.9
       freeSugar: 2.3
-      sodium: 6.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"

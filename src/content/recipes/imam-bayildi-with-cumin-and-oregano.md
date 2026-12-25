@@ -109,16 +109,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 37.1
     fiber_g: 13.1
     sugar_g: 20.4
-    sodium_mg: 593
+    sodium_mg: 20
     availableCarb_g: 23.6
   glycemic:
     gi: 21
@@ -160,25 +150,25 @@ nutrition:
     measuredGiPct: 6
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.5
+    score: 7
+    band: high
+    nrf: 50.1
     nr: 55.4
-    lim: 11.9
+    lim: 5.2
     penalties:
       satFat: 4.2
       freeSugar: 0.8
-      sodium: 6.9
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -259,9 +249,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the aubergines and peel them lengthways in stripes (peel one strip, leave the next), then, leaving the stalks on, cut a deep slit lengthways down the middle so that the base and ends stay whole.
-2. Salt the insides of the aubergines lightly and leave for 15 minutes to release any bitter juices, then pat thoroughly dry with kitchen paper.
+2. Leave for 15 minutes to release any bitter juices, then pat thoroughly dry with kitchen paper.
 3. Cut the onions into thin half-moons, slice the garlic and dice the tomatoes. Heat half of the olive oil in a frying pan.
-4. Add the onions and cook over medium heat for 8-10 minutes until completely soft and lightly caramelised. Then stir in the garlic, the diced tomatoes, the dried oregano, ground cumin, honey, salt and pepper.
+4. Add the onions and cook over medium heat for 8-10 minutes until completely soft and lightly caramelised. Then stir in the garlic, the diced tomatoes, the dried oregano, ground cumin, honey and pepper.
 5. Cook the ragout for another 6-8 minutes, until the tomatoes release their juice and it thickens slightly. Off the heat, stir in half of the finely chopped fresh parsley.
 6. Preheat the oven to 180 °C. Place the aubergines in an ovenproof dish, slit side up, and gently open the slits into boat shapes.
 7. Fill the aubergines generously with the fragrant tomato and onion filling, drizzle the tops and the dish with the remaining olive oil, then pour about 50 ml water into the bottom of the dish.

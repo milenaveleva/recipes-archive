@@ -93,15 +93,6 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 40 g flaked almonds
     quantity: 40
     unit: g
@@ -120,7 +111,7 @@ nutrition:
     carbs_g: 25.9
     fiber_g: 6
     sugar_g: 8.6
-    sodium_mg: 1162
+    sodium_mg: 590
     availableCarb_g: 18.1
   glycemic:
     gi: 53
@@ -131,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 7
     band: high
-    nrf: 52.4
-    nr: 73.2
-    lim: 20.8
+    nrf: 60.4
+    nr: 73.1
+    lim: 12.8
     penalties:
       satFat: 4.2
       freeSugar: 0.3
-      sodium: 16.4
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -165,7 +156,7 @@ nutrition:
     vitC: 66
     vitK: 62
     vitE: 47
-    manganese: 43
+    manganese: 42
     copper: 38
     vitB6: 29
     folate: 26
@@ -234,7 +225,7 @@ createdAt: "2026-12-22"
 
 1. Wash the leeks thoroughly and slice them into rings, break the cauliflower into small florets and chop the garlic finely.
 2. In a large pot, heat the olive oil over medium heat, then add the sliced leeks and the garlic. Sweat them gently over low heat for 5–6 minutes until soft without letting them colour.
-3. Add the cauliflower florets and the fresh thyme, then pour in the hot vegetable stock. Season with salt and a little ground white pepper and bring to the boil. Cover and simmer over low heat for about 15–18 minutes, until the cauliflower is completely soft.
+3. Add the cauliflower florets and the fresh thyme, then pour in the hot vegetable stock. Season with a little ground white pepper and bring to the boil. Cover and simmer over low heat for about 15–18 minutes, until the cauliflower is completely soft.
 4. Meanwhile, toast the flaked almonds in a dry frying pan over medium heat until golden and fragrant, then set aside to cool.
 5. When the vegetables are soft, take the pot off the heat (remove the woody thyme stalks) and blend with a stick blender until completely silky and creamy. Pour in the cream, season with freshly grated or ground nutmeg, then return to the heat and simmer for 1–2 more minutes.
 6. Ladle the hot velouté into deep bowls, drizzle with a few drops of extra virgin olive oil if you like, and scatter generously with the toasted almonds.

@@ -54,17 +54,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Chickpea crumbs
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 large head cauliflower
     group: Cauliflower
     quantity: 1
@@ -94,17 +83,6 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
-    cooking: baked
-  - raw: 1 tsp sea salt (optional)
-    group: Cauliflower
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: baked
   - raw: 120 g mixed leafy greens, to serve
     group: Cauliflower
@@ -198,17 +176,6 @@ ingredients:
     fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp sea salt (optional)
-    group: Mushroom gravy
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 460
@@ -219,7 +186,7 @@ nutrition:
     carbs_g: 93.5
     fiber_g: 14.9
     sugar_g: 13.5
-    sodium_mg: 1720
+    sodium_mg: 575
     availableCarb_g: 75.6
   glycemic:
     gi: 53
@@ -231,25 +198,25 @@ nutrition:
     measuredGiPct: 34
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 7
     band: high
-    nrf: 49.7
-    nr: 67
-    lim: 17.3
+    nrf: 60.4
+    nr: 66.9
+    lim: 6.4
     penalties:
       satFat: 0.6
       freeSugar: 0.4
-      sodium: 16.2
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -333,14 +300,14 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 180°C (350°F) and line a large baking sheet with baking paper.
 2. Pulse the soaked chickpeas in a food processor until coarse, not pasty. Spread on the sheet and bake for 15–25 minutes until dry to the touch.
-3. Return them to the processor with the garlic powder, thyme, paprika and salt and pulse into fine crumbs. Spread out again and bake for 10–15 minutes more until fully dry, watching closely. Cool, then tip into a shallow bowl.
+3. Return them to the processor with the garlic powder, thyme and paprika and pulse into fine crumbs. Spread out again and bake for 10–15 minutes more until fully dry, watching closely. Cool, then tip into a shallow bowl.
 4. Raise the oven to 220°C (430°F). Line a baking sheet and set a wire rack on top so the steaks crisp on all sides.
 5. Trim the cauliflower and cut it into thick steaks, keeping any loose florets. Steam everything for 3–4 minutes to soften slightly.
-6. Whisk the cassava flour, water and salt into a batter thick enough to coat lightly, thinning with a little water if needed.
+6. Whisk the cassava flour and water into a batter thick enough to coat lightly, thinning with a little water if needed.
 7. Dip each piece of cauliflower in the batter, let the excess drip off, then press it into the crumbs on both sides and set it on the rack.
 8. Bake for 25–35 minutes until golden, crisp and tender when pierced.
 9. Meanwhile make the gravy: cook the onion, mushrooms and garlic powder in a large non-stick pan over medium-high heat for 8–10 minutes until soft, adding a splash of water if they stick. Pour in the broth and coconut aminos and bring to a simmer.
-10. Whisk the arrowroot into the cold almond milk, pour it into the pan while stirring, and cook over lower heat for 4–5 minutes until thickened. Season with salt.
+10. Whisk the arrowroot into the cold almond milk, pour it into the pan while stirring, and cook over lower heat for 4–5 minutes until thickened.
 11. Plate the greens, lay the cauliflower steaks on top, spoon over the gravy and finish with parsley.
 12. Two drained cans of chickpeas can stand in for the soaked dry ones.
 13. For a fat-free gravy, use extra broth in place of the almond milk.

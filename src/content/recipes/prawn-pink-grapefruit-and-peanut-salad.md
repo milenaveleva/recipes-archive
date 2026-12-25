@@ -223,7 +223,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Drop the prawns into a pan of simmering salted water for 2–3 minutes, until pink and just firm, then drain and let them cool.
+1. Drop the prawns into a pan of simmering water for 2–3 minutes, until pink and just firm, then drain and let them cool.
 2. Put the prawns, grapefruit, chilli, mint, coriander, cucumber, coconut and peanuts in a large bowl.
 3. Stir the honey into the lime juice and fish sauce until dissolved.
 4. Pour the dressing over the salad, toss gently, pile onto a platter and serve straight away.

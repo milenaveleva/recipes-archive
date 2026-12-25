@@ -73,16 +73,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: Batter
     quantity: 0.5
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 37.8
     fiber_g: 5.4
     sugar_g: 2.3
-    sodium_mg: 914
+    sodium_mg: 876
     availableCarb_g: 32.4
   glycemic:
     gi: 65
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.5
+    nrf: 18.9
     nr: 36.9
-    lim: 18.4
+    lim: 18.1
     penalties:
       satFat: 9.2
       freeSugar: 0
-      sodium: 9.2
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -239,12 +229,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the olive oil in a small pan or the microwave, then leave it to cool slightly.
-2. In a bowl, mix the flour, baking powder, salt and freshly ground black pepper.
+2. In a bowl, mix the flour, baking powder and freshly ground black pepper.
 3. In another bowl, whisk the eggs with the milk and the olive oil, then crumble in the sheep's curd cheese.
 4. Pour the wet mixture into the dry ingredients and stir with a spatula into a thick, lump-free waffle batter.
 5. Preheat the waffle iron to medium-high.
 6. Spoon some batter into the waffle iron (about 2–3 tablespoons per waffle), close and cook for 4–5 minutes until golden and crisp.
 7. Meanwhile, finely chop the dill and slice the spring onions, then stir half of the dill into the cold sour cream.
 8. Serve the hot, crisp waffles spread with the dill sour cream and sprinkled with the spring onions and the remaining dill.
-9. Sheep's curd cheese is naturally salty, so season the batter sparingly: a pinch of salt is plenty.
-10. For a spicier finish, sprinkle a little sweet or smoked paprika over the waffles before serving.
+9. For a spicier finish, sprinkle a little sweet or smoked paprika over the waffles before serving.

@@ -148,16 +148,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 605
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 16
     fiber_g: 1.8
     sugar_g: 6.7
-    sodium_mg: 2336
+    sodium_mg: 2260
     availableCarb_g: 14.3
   glycemic:
     gi: 29
@@ -192,13 +182,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.1
+    nrf: 10.6
     nr: 40.1
-    lim: 30
+    lim: 29.4
     penalties:
       satFat: 13
       freeSugar: 0.2
-      sodium: 16.8
+      sodium: 16.3
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -265,8 +255,8 @@ createdAt: "2026-12-22"
 
 1. Peel the shallots and cut them into thin half-moons. Heat the oil in a saucepan, add the shallots and fry until golden brown, stirring now and then so they do not burn.
 2. Cut the galangal, chili and lemongrass into smaller pieces and add them to the shallots with the tomato paste. Fry for about 1 minute, stirring constantly. Pour in the broth and the coconut milk and add the kaffir lime leaves. Bring to the boil, then turn the heat down to the minimum and cook until the sauce has reduced by half and turned creamy.
-3. Cut the cod fillet into portions and salt all sides well.
+3. Cut the cod fillet into portions all sides well.
 4. Heat oil in a frying pan and lay the fish in skin side down. For the first few seconds press it down with your fingers so it does not curl up. Fry until the skin is golden brown and crisp.
 5. Turn the fillets over and add the olive oil to the pan. Cook for about 1 more minute (depending on the thickness of the fillet), basting the fish with the hot oil. When it is done, take it out of the pan.
 6. Place the fish in the middle of the plate. Enrich the sauce with the finger lime pearls and pour it around the fish. Garnish with rice crisps (rice paper fried in hot oil) and herb oil if you like.
-7. For the herb oil, blend 30 g fresh herbs (such as coriander) with 100 ml oil and a pinch of salt, then strain.
+7. For the herb oil, blend 30 g fresh herbs (such as coriander) with 100 ml oil, then strain.

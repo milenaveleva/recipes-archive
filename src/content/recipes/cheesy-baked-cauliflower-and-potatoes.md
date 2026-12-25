@@ -72,16 +72,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 15
     fiber_g: 3.4
     sugar_g: 3
-    sodium_mg: 248
+    sodium_mg: 210
     availableCarb_g: 10.4
   glycemic:
     gi: 51
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.8
+    nrf: 38.6
     nr: 62.8
-    lim: 25
+    lim: 24.3
     penalties:
       satFat: 20.3
       freeSugar: 0
-      sodium: 4.7
+      sodium: 4
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -209,7 +199,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 195-200 °C and have ready a baking dish of about 30 × 25 cm.
 2. While the oven heats, prepare the vegetables: break the cauliflower into small florets, and peel the potatoes and cut them into small dice. Coarsely grate the mozzarella.
-3. In a bowl, mix half of the cauliflower florets, half of the diced potato, the grated mozzarella, the cream cheese, paprika, ground caraway, salt and pepper. Blend with a stick blender until almost completely smooth.
+3. In a bowl, mix half of the cauliflower florets, half of the diced potato, the grated mozzarella, the cream cheese, paprika, ground caraway and pepper. Blend with a stick blender until almost completely smooth.
 4. Pour the creamy mixture into the baking dish, add the remaining whole florets and potato dice, and toss well. Bake in the preheated oven for 35-40 minutes, until the vegetables are tender and the top is golden brown.
 5. Take it out of the oven, let it cool for a few minutes, then divide into 4 portions and serve warm.
 6. Sprinkle with fresh parsley or chives when serving for a fresher flavour.

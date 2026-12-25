@@ -1,6 +1,6 @@
 ---
 title: Baked Potato Slices with Garlic Olive Oil
-description: Thin potato slices baked until tender and golden, salted well and served with a fresh garlic olive oil for spooning over at the table.
+description: Thin potato slices baked until tender and golden and served with a fresh garlic olive oil for spooning over at the table.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12325_1777209157954_roasted-potatoes-with-garlic-butter_05e0d807.jpg
 source:
   name: kifli.hu
@@ -44,16 +44,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 448
@@ -64,7 +54,7 @@ nutrition:
     carbs_g: 44.1
     fiber_g: 5.3
     sugar_g: 2.1
-    sodium_mg: 54
+    sodium_mg: 16
     availableCarb_g: 38.8
   glycemic:
     gi: 78
@@ -88,13 +78,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.9
+    nrf: 29.3
     nr: 34
-    lim: 5
+    lim: 4.6
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -167,9 +157,9 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C.
 2. Cut the potatoes into slices about 4 mm thick. Lay them side by side on a baking tray lined with baking paper and bake in the preheated oven for about 18 minutes, until tender. Turn the slices halfway through.
-3. Tip the baked potatoes into a bowl, salt them well and serve with the freshly made garlic oil.
+3. Tip the baked potatoes into a bowl and serve with the freshly made garlic oil.
 4. Pour the olive oil into a small bowl.
-5. Halve the garlic lengthways and remove the green germ (this makes it easier to digest). Crush or grate the garlic, then add it to the oil. Season with salt and mix well.
+5. Halve the garlic lengthways and remove the green germ (this makes it easier to digest). Crush or grate the garlic, then add it to the oil. Mix well.
 6. The baking time depends on the season and the potato variety; check for tenderness with a fork.
 7. This dish is traditionally eaten with the hands: guests spoon the garlic oil onto the hot potato slices to taste.
 8. Removing the garlic germ helps prevent heartburn and makes the dish lighter.

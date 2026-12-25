@@ -160,16 +160,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 697
@@ -180,7 +170,7 @@ nutrition:
     carbs_g: 78.8
     fiber_g: 3.9
     sugar_g: 53.8
-    sodium_mg: 404
+    sodium_mg: 118
     availableCarb_g: 74.9
   glycemic:
     gi: 62
@@ -192,7 +182,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: D
-    points: 16
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -203,13 +193,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.1
+    nrf: -3.3
     nr: 20.7
-    lim: 25.8
+    lim: 24
     penalties:
       satFat: 8.5
       freeSugar: 14.7
-      sodium: 2.5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "honey"
@@ -264,7 +254,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -283,6 +272,6 @@ createdAt: "2026-12-22"
 2. Lay the rounds on two baking trays lined with baking paper and prick them all over with a fork so they do not rise. Bake in an oven preheated to 170°C for 6-8 minutes. Let the gingerbread layers cool completely before filling.
 3. For the cream, beat the honey and the vanilla with the olive oil until smooth. Add the mascarpone and mix until smooth. Whip 200 ml of the plant-based whipping cream to stiff peaks and fold it gently into the mascarpone cream a little at a time (the cream should not be too soft, so you may not need all of it).
 4. Spread the cooled gingerbread layers with the mascarpone cream, stack them, and spread a thin layer around the outside as well. Chill the cake for a few hours so the layers soften, the cream sets and the flavours come together.
-5. For the caramel, heat the remaining 400 ml of plant-based whipping cream until it just starts to boil, then take it off the heat. Cook the honey in a pan, stirring, until it turns a light caramel colour, then take it off the heat and add the hot cream and the salt and stir (the caramel firms up a little from the hot cream but melts again as it cooks). Return it to the heat and cook for 10-15 minutes, stirring constantly, until thick but still pourable.
+5. For the caramel, heat the remaining 400 ml of plant-based whipping cream until it just starts to boil, then take it off the heat. Cook the honey in a pan, stirring, until it turns a light caramel colour, then take it off the heat and add the hot cream and stir (the caramel firms up a little from the hot cream but melts again as it cooks). Return it to the heat and cook for 10-15 minutes, stirring constantly, until thick but still pourable.
 6. Let the caramel cool to room temperature. Take the chilled cake out of the fridge and pour the cooled salted caramel over it. Return it to the fridge for a little while so the caramel sets.
 7. The gingerbread dough lines follow the Kifli Séf gingerbread recipe that the original points to.

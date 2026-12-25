@@ -85,15 +85,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 80.2
     fiber_g: 13.9
     sugar_g: 11.7
-    sodium_mg: 371
+    sodium_mg: 180
     availableCarb_g: 66.2
   glycemic:
     gi: 42
@@ -130,20 +121,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 5
     band: moderate
-    nrf: 34
+    nrf: 35
     nr: 42.1
-    lim: 8.1
+    lim: 7.2
     penalties:
       satFat: 6.3
       freeSugar: 0
-      sodium: 1.8
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -222,7 +213,7 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. First bring salted water to the boil in a large pot over high heat. While it heats, rinse and pat the salmon dry, remove the skin and cut the fish into 1 × 1 cm cubes. Peel and chop the onion.
+1. First bring water to the boil in a large pot over high heat. While it heats, rinse and pat the salmon dry, remove the skin and cut the fish into 1 × 1 cm cubes. Peel and chop the onion.
 2. As soon as the water boils, add the pasta and cook for 14–15 minutes over high heat. Drain after cooking.
-3. Heat a frying pan with the olive oil over medium heat. Add the finely chopped onion and sweat for 4–5 minutes. Then add the salmon, season with salt and pepper, and fry together for another 2–3 minutes (still over medium heat).
+3. Heat a frying pan with the olive oil over medium heat. Add the finely chopped onion and sweat for 4–5 minutes. Then add the salmon, season with pepper, and fry together for another 2–3 minutes (still over medium heat).
 4. Pour in the plant-based cooking cream, add the cream cheese and cook until the sauce thickens (about 4–5 minutes). Finally stir in the peas, parsley and pasta, turn off the heat and serve.

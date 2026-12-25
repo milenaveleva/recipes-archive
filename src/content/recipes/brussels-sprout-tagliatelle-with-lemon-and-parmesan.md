@@ -84,16 +84,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Staples and spices
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Staples and spices
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 70
     fiber_g: 12.3
     sugar_g: 5.9
-    sodium_mg: 738
+    sodium_mg: 156
     availableCarb_g: 57.6
   glycemic:
     gi: 47
@@ -134,26 +124,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 48.3
+    nrf: 53.1
     nr: 58.8
-    lim: 10.5
+    lim: 5.7
     penalties:
       satFat: 4.2
       freeSugar: 0.1
-      sodium: 6.1
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -235,10 +225,10 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation and cooking the pasta:** Bring a large pot of plenty of water to the boil, then salt it generously with the fine salt. Wash the Brussels sprouts, remove the outer leaves, cut off the stems, then halve or quarter them to an even size. Cut the garlic into thin slices, grate the zest of the organic lemon and squeeze out its juice.
+1. **Preparation and cooking the pasta:** Bring a large pot of plenty of water to the boil. Wash the Brussels sprouts, remove the outer leaves, cut off the stems, then halve or quarter them to an even size. Cut the garlic into thin slices, grate the zest of the organic lemon and squeeze out its juice.
 2. Add the tagliatelle to the boiling water and cook it 2 minutes less than the packet says, until al dente. Before draining, scoop out and set aside 1-2 ladlefuls of starchy cooking water for the sauce.
 3. **Searing the sprouts and making the sauce:** In a wide frying pan, heat the extra virgin olive oil and half of the remaining olive oil over medium-high heat. Place the Brussels sprouts cut side down in the pan and fry for 4-5 minutes without moving them until they develop a deep golden-brown, caramelised crust.
-4. Turn the sprouts, add the thinly sliced garlic and the pinch of chili flakes. Fry for another 1-2 minutes over low heat, taking care that the garlic does not burn but only becomes fragrant. Season with salt and pepper to taste.
+4. Turn the sprouts, add the thinly sliced garlic and the pinch of chili flakes. Fry for another 1-2 minutes over low heat, taking care that the garlic does not burn but only becomes fragrant. Season with pepper to taste.
 5. **Assembly and serving:** Add the drained tagliatelle, the remaining olive oil, the grated lemon zest, 1-2 tablespoons of lemon juice and 1 ladle of the reserved pasta water to the seared sprouts. Toss and shake the pan over high heat for 1-2 minutes until the oil and the starchy cooking water form a glossy, silky emulsion on the pasta.
 6. Take the pan off the heat, sprinkle in half of the freshly grated Parmesan and mix. Serve immediately in deep bowls, topped with the remaining Parmesan, a few drops of fresh lemon juice and freshly ground black pepper.
 7. Caramelising the sprouts is key: the crust browned at high heat adds a sweet, nutty aroma to the vegetable and completely removes any bitter aftertaste.

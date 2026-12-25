@@ -71,16 +71,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: For roasting and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: For roasting and seasoning
     quantity: 0.5
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 64.5
     fiber_g: 9
     sugar_g: 15.2
-    sodium_mg: 591
+    sodium_mg: 19
     availableCarb_g: 54.7
   glycemic:
     gi: 64
@@ -112,26 +102,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.6
+    nrf: 44.4
     nr: 46.7
-    lim: 9.2
+    lim: 2.3
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 7.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -212,7 +202,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C (top and bottom heat). Wash and peel the potatoes, then cut them into even wedges or cubes of about 2–3 cm.
 2. Wash and core the apples and cut them into wedges the same size as the potatoes. Peel the red onions and cut them into thick wedges or half-rings. Lightly crush the garlic cloves with the flat of a knife and strip the leaves from the rosemary sprigs.
 3. Grease a large roasting tin with half of the olive oil. Add the potatoes, apples and red onion, then the crushed garlic and the rosemary.
-4. Drizzle the rest of the olive oil over the vegetables, season evenly with salt and freshly ground black pepper and toss well with your hands or a wooden spoon so the oil and seasoning coat every piece. Spread out in a single layer.
+4. Drizzle the rest of the olive oil over the vegetables, season evenly with freshly ground black pepper and toss well with your hands or a wooden spoon so the oil and seasoning coat every piece. Spread out in a single layer.
 5. Roast in the preheated oven for about 40–45 minutes, until the potatoes are golden and crisp outside and soft inside and the apple and onion are nicely caramelised. Turn the vegetables carefully with a spatula halfway through. Serve hot, on its own as a vegetable dish or as a side.
 6. Choose a firm, tart autumn apple (such as Jonagold or Granny Smith): it holds its shape while roasting and contrasts nicely with the potatoes.
 7. For more flavour, scatter a few toasted walnuts or a little crumbled feta over the top for the last 10 minutes.

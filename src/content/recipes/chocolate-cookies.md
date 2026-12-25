@@ -73,16 +73,6 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.5
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 83
@@ -93,7 +83,7 @@ nutrition:
     carbs_g: 11.2
     fiber_g: 1.3
     sugar_g: 4.7
-    sodium_mg: 52
+    sodium_mg: 45
     availableCarb_g: 9.9
   glycemic:
     gi: 65
@@ -116,13 +106,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.2
+    nrf: 10.6
     nr: 28.4
-    lim: 18.2
+    lim: 17.8
     penalties:
       satFat: 4.4
       freeSugar: 11
-      sodium: 2.7
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -165,7 +155,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -180,7 +169,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the olive oil with the eggs and the honey. In a separate bowl, mix the flour, cocoa, baking powder, baking soda and salt.
+1. Mix the olive oil with the eggs and the honey. In a separate bowl, mix the flour, cocoa, baking powder and baking soda.
 2. Add the dry ingredients to the wet mixture and stir until everything comes together into a thick dough.
 3. Cover the bowl with cling film and chill for an hour.
 4. Once the dough has rested, preheat the oven to 180 °C and line a baking tray with baking paper.

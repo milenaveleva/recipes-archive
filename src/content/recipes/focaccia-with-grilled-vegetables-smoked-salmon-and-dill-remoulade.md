@@ -104,15 +104,6 @@ ingredients:
     fdcId: 96122410
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch freshly ground black pepper
     quantity: 1
     unit: pinch
@@ -132,7 +123,7 @@ nutrition:
     carbs_g: 50.3
     fiber_g: 7.9
     sugar_g: 9.8
-    sodium_mg: 2499
+    sodium_mg: 2346
     availableCarb_g: 42
   glycemic:
     gi: 57
@@ -144,7 +135,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +147,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.8
+    nrf: 25.8
     nr: 46
-    lim: 21.2
+    lim: 20.2
     penalties:
       satFat: 4.1
       freeSugar: 1.4
-      sodium: 15.6
+      sodium: 14.7
     coverage: 0.7
     energySources:
       - name: "whole-wheat focaccia"
@@ -238,9 +229,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the courgette lengthways into slices 0.5 cm thick. Cut the pepper into strips 0.5 cm wide. Slice the aubergine.
-2. Heat 2 tablespoons of olive oil in a frying pan over a medium heat. Add the courgette, pepper and aubergine and fry for 1 minute on each side. Lift them out of the pan, drain on kitchen paper and season with salt and pepper.
+2. Heat 2 tablespoons of olive oil in a frying pan over a medium heat. Add the courgette, pepper and aubergine and fry for 1 minute on each side. Lift them out of the pan, drain on kitchen paper and season with pepper.
 3. Split the focaccia in half horizontally and toast both sides in a dry frying pan.
-4. Mix the crème fraîche with the finely chopped dill and the smoked paprika. Season with salt and pepper. Spread this rémoulade over the inside of the toasted focaccia.
+4. Mix the crème fraîche with the finely chopped dill and the smoked paprika. Season with pepper. Spread this rémoulade over the inside of the toasted focaccia.
 5. Arrange the grilled vegetables on the bottom half, then lay the smoked salmon slices on top. Drizzle with the remaining olive oil, season with pepper and cover with the top half of the focaccia.
 6. You can also cook the vegetables in a griddle pan for the characteristic stripes.
 7. The fried vegetables are drained on kitchen paper; about half of the frying oil is counted.

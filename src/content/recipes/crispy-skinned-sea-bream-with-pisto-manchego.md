@@ -77,16 +77,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Main ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Main ingredients
     quantity: 1
@@ -125,7 +115,7 @@ nutrition:
     carbs_g: 33.5
     fiber_g: 7.7
     sugar_g: 18.3
-    sodium_mg: 1638
+    sodium_mg: 494
     availableCarb_g: 25.1
   glycemic:
     gi: 12
@@ -137,25 +127,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 60.2
-    nr: 76.7
-    lim: 16.5
+    nrf: 68.3
+    nr: 76.6
+    lim: 8.3
     penalties:
       satFat: 4.6
       freeSugar: 0.2
-      sodium: 11.7
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "sea bream fillets"
@@ -171,11 +161,11 @@ nutrition:
     vitC: 153
     niacin: 116
     vitB6: 93
-    copper: 57
     vitE: 56
+    copper: 56
     phosphorus: 52
     potassium: 46
-    manganese: 44
+    manganese: 43
     vitK: 35
     thiamin: 35
     riboflavin: 35
@@ -238,8 +228,8 @@ createdAt: "2026-12-22"
 
 1. Finely dice the onion and crush or finely chop the garlic. Wash the kapia pepper and courgette and cut them into even 1–1.5 cm cubes.
 2. Heat 2 tbsp olive oil in a large frying pan over medium heat. Add the onion and pepper and cook for 6–8 minutes, until they soften and begin to caramelise.
-3. Add the courgette and garlic and fry for another 4–5 minutes. Stir in the chopped tomatoes and the crumbled thyme, and season with ½ tsp salt and ½ tsp black pepper. Cover and simmer over low heat for 12–15 minutes, until it cooks down into a thick, rich ragout.
-4. Pat the skin of the fillets very dry with kitchen paper, then score the skin lightly 2–3 times with a sharp knife so the fillets do not curl. Season both sides with the remaining salt and pepper.
+3. Add the courgette and garlic and fry for another 4–5 minutes. Stir in the chopped tomatoes and the crumbled thyme, and season with ½ tsp black pepper. Cover and simmer over low heat for 12–15 minutes, until it cooks down into a thick, rich ragout.
+4. Pat the skin of the fillets very dry with kitchen paper, then score the skin lightly 2–3 times with a sharp knife so the fillets do not curl. Season both sides with the pepper.
 5. Heat the remaining 1 tbsp olive oil in a non-stick pan over medium-high heat. Lay the fillets in skin side down and press them gently with a spatula for the first 30 seconds. Fry for 3–4 minutes until the skin is golden and crisp.
 6. Carefully turn the fillets and cook for another 1–2 minutes, until just cooked through but still juicy. Take off the heat and squeeze over some lemon juice.
 7. Spoon the warm pisto onto the middle of the plates, lay the crispy fish on top and serve with lemon wedges.

@@ -115,16 +115,6 @@ ingredients:
     fdcId: 170187
     matchConfidence: medium
     cooking: baked
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 303
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 55.1
     fiber_g: 6
     sugar_g: 22.2
-    sodium_mg: 354
+    sodium_mg: 227
     availableCarb_g: 49.1
   glycemic:
     gi: 57
@@ -147,7 +137,7 @@ nutrition:
     measuredGiPct: 44
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -159,13 +149,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.9
+    nrf: 25.7
     nr: 40.9
-    lim: 17
+    lim: 15.2
     penalties:
       satFat: 1.6
       freeSugar: 10.3
-      sodium: 5.1
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
@@ -241,7 +231,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190°C and grease a baking tin.
-2. In a bowl, mix the oat flour, baking powder, cinnamon and salt. In another bowl, combine the wet ingredients: the grated carrot, almond milk, honey, vanilla and ground ginger.
+2. In a bowl, mix the oat flour, baking powder and cinnamon. In another bowl, combine the wet ingredients: the grated carrot, almond milk, honey, vanilla and ground ginger.
 3. Pour the wet mixture into the dry ingredients and mix thoroughly. Spread the mixture into the prepared tin and level it with the back of a spoon. Press the oats down a little so they are well submerged in the milk. Scatter the walnuts and raisins over the top and press them in gently too.
 4. Bake uncovered for about 35 minutes, until the edges are lightly golden. When you take it out of the oven the oats may still look a little soft or wet, but they will set as they cool.
 5. Leave to cool for 5–10 minutes before serving. Once completely cool, it slices easily into squares.

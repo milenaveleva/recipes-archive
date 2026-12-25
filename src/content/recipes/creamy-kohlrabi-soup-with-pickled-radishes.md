@@ -150,16 +150,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: For the soup and the pickle
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: For the soup and the pickle
     quantity: 1
@@ -246,7 +236,7 @@ nutrition:
     carbs_g: 32.1
     fiber_g: 6.9
     sugar_g: 12.5
-    sodium_mg: 935
+    sodium_mg: 897
     availableCarb_g: 24.6
   glycemic:
     gi: 40
@@ -270,13 +260,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68.7
+    nrf: 69.3
     nr: 88.3
-    lim: 19.6
+    lim: 19
     penalties:
       satFat: 3.6
       freeSugar: 1.5
-      sodium: 14.4
+      sodium: 13.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -358,11 +348,11 @@ createdAt: "2026-12-22"
 
 1. Heat the olive oil in a saucepan. Peel and finely chop the onion and add it to the pan with the thyme. Fry for about 1 minute.
 2. Add the peeled and diced kohlrabi and parsley root. Fry for another minute, stirring occasionally.
-3. Pour in the stock and add the caraway, salt and pepper. Cook the soup until the vegetables are completely tender.
+3. Pour in the stock and add the caraway and pepper. Cook the soup until the vegetables are completely tender.
 4. When the vegetables are soft, add the plant-based cream and the fresh parsley. Cook for 1 more minute.
 5. Blend the soup with a stick blender until creamy, then pass it through a fine sieve. Finally, season it with the strained vinegar infusion.
 6. In a small saucepan, combine part of the red wine vinegar (about 25 ml), a bay leaf and the crushed garlic. Bring to the boil, then take off the heat and leave to stand for 5 minutes. Strain this into the soup.
-7. For the pickle, pour the remaining red wine vinegar (100 ml) into another pan with 50 ml water, the honey, a bay leaf, salt and pepper. Bring to the boil, then let it cool to room temperature.
+7. For the pickle, pour the remaining red wine vinegar (100 ml) into another pan with 50 ml water, the honey, a bay leaf and pepper. Bring to the boil, then let it cool to room temperature.
 8. Slice the radishes paper-thin, put them into the cooled pickling liquid and leave them for at least 2 hours (ideally overnight). Drain before serving.
 9. Cut the bread slices into rectangles and toast them golden in a frying pan with the 1 tsp olive oil.
 10. Spread the toasted bread with Greek yogurt and pile the pickled radish slices on top. Garnish with fresh oregano. Serve the soup with the toasts.

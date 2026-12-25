@@ -42,15 +42,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 egg
     quantity: 1
     item: egg
@@ -124,7 +115,7 @@ nutrition:
     carbs_g: 84.7
     fiber_g: 6.4
     sugar_g: 11.5
-    sodium_mg: 391
+    sodium_mg: 238
     availableCarb_g: 78.2
   glycemic:
     gi: 64
@@ -135,8 +126,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.97
@@ -147,13 +138,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
+    nrf: 43.4
     nr: 50.7
-    lim: 8.5
+    lim: 7.2
     penalties:
       satFat: 2.9
       freeSugar: 2.3
-      sodium: 3.3
+      sodium: 2
     coverage: 0.54
     energySources:
       - name: "short-grain brown rice"
@@ -232,8 +223,8 @@ createdAt: "2026-12-22"
 
 1. Rinse the rice and put it in a small pan. Pour over twice its volume of water, spread it out evenly, cover and bring to the boil.
 2. When the water boils, turn the heat to the lowest setting and simmer for 30–35 minutes, until tender. Then turn off the heat and leave to steam, covered, for another 5 minutes.
-3. Add the rice vinegar, the honey and a pinch of salt to the hot rice and fold together gently. Spread it out on a plate and chill to cool.
-4. In a small bowl, beat the egg with a pinch of salt. Heat a teaspoon of oil in a non-stick frying pan, pour in the egg and cook a small square omelette. Set aside to cool.
+3. Add the rice vinegar and the honey to the hot rice and fold together gently. Spread it out on a plate and chill to cool.
+4. In a small bowl, beat the egg. Heat a teaspoon of oil in a non-stick frying pan, pour in the egg and cook a small square omelette. Set aside to cool.
 5. Slice the cucumber into thin rounds and cut the carrot into thin strips.
 6. Lay one nori sheet on a chopping board with one corner pointing towards you (diamond shape). Shape half of the rice into a square in the middle, then layer the filling on top: first the Greek yogurt, then the spinach leaves, the omelette, the cucumber, the corn and the carrot. Close with the remaining rice.
 7. Cut a square from the second nori sheet just large enough to cover the filling and lay it on top of the rice. Brush the edges of the large bottom sheet with a little rice vinegar, then fold the four corners tightly over the sandwich.

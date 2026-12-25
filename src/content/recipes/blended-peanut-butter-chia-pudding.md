@@ -58,15 +58,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 262
@@ -77,7 +68,7 @@ nutrition:
     carbs_g: 25.8
     fiber_g: 4.7
     sugar_g: 19
-    sodium_mg: 198
+    sodium_mg: 55
     availableCarb_g: 21
   glycemic:
     gi: 57
@@ -89,24 +80,24 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 9.1
+    nrf: 11.5
     nr: 30.3
-    lim: 21.2
+    lim: 18.8
     penalties:
       satFat: 5.3
       freeSugar: 12.6
-      sodium: 3.3
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "natural peanut butter"

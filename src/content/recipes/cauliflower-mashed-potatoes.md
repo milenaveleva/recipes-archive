@@ -48,15 +48,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 227
@@ -67,7 +58,7 @@ nutrition:
     carbs_g: 47.8
     fiber_g: 11.1
     sugar_g: 8.6
-    sodium_mg: 319
+    sodium_mg: 33
     availableCarb_g: 31.7
   glycemic:
     gi: 68
@@ -84,20 +75,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 140.9
+    nrf: 146.3
     nr: 147.8
-    lim: 6.9
+    lim: 1.4
     penalties:
       satFat: 0.8
       freeSugar: 0
-      sodium: 6.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -175,5 +166,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the cauliflower, potatoes and garlic for 10–15 minutes until very tender, then drain well.
-2. Process with the olive oil and salt until smooth.
+2. Process with the olive oil until smooth.
 3. Serve hot, ideally with mushroom gravy.

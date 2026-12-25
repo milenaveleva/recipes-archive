@@ -79,16 +79,6 @@ ingredients:
     fdcId: 170419
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -109,7 +99,7 @@ nutrition:
     carbs_g: 65.5
     fiber_g: 9.4
     sugar_g: 4.1
-    sodium_mg: 351
+    sodium_mg: 313
     availableCarb_g: 55.9
   glycemic:
     gi: 48
@@ -132,13 +122,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.9
+    nrf: 39.2
     nr: 47.7
-    lim: 8.8
+    lim: 8.4
     penalties:
       satFat: 5.4
       freeSugar: 0.1
-      sodium: 3.3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -211,9 +201,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring plenty of water to the boil in a medium saucepan for the pasta. When it boils, salt it, add the spaghetti and cook for 8-12 minutes until al dente.
-2. While the pasta cooks, grate the lemon zest into a medium bowl, then squeeze in the juice. Grate the parmesan finely and add it to the bowl with the olive oil, salt and pepper, then mix well.
+1. Bring plenty of water to the boil in a medium saucepan for the pasta. When it boils, add the spaghetti and cook for 8-12 minutes until al dente.
+2. While the pasta cooks, grate the lemon zest into a medium bowl, then squeeze in the juice. Grate the parmesan finely and add it to the bowl with the olive oil and pepper, then mix well.
 3. About 2 minutes before the end of the pasta cooking time, add the broccoli florets to the water. Before draining, set aside a mugful (about 250 ml) of the pasta cooking water. Drain the pasta and broccoli and return them to the pan.
 4. Add the parmesan mixture and the frozen peas to the pasta and toss. Gradually pour in some of the reserved cooking water until you have a silky sauce (you will not need all of it).
-5. Finally season with salt and pepper and serve immediately.
+5. Finally season with pepper and serve immediately.
 6. For an even creamier result, sprinkle with extra parmesan and drizzle with a little fresh olive oil when serving.

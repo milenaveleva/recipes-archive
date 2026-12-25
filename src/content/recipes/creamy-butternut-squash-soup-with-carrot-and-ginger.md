@@ -110,16 +110,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 281
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 32.7
     fiber_g: 5.6
     sugar_g: 7.9
-    sodium_mg: 518
+    sodium_mg: 480
     availableCarb_g: 27.1
   glycemic:
     gi: 46
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 92.5
+    nrf: 93.1
     nr: 109.5
-    lim: 17
+    lim: 16.4
     penalties:
       satFat: 8.8
       freeSugar: 0.2
-      sodium: 8
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "butternut squash"
@@ -239,5 +229,5 @@ createdAt: "2026-12-22"
 
 1. Peel and slice the carrots. Peel the squash, cut it into cubes and divide it into two portions (about 500 g and 200 g). Slice the garlic and finely grate the ginger. Heat 2 tbsp olive oil in a pan, add all the carrots and the larger portion of squash (500 g) and fry over medium heat for 7 minutes. Add the garlic and ginger and fry for another 3 minutes. Pour in the stock and coconut milk, cover and simmer for 15–20 minutes until the squash is tender.
 2. Meanwhile, in another pan, fry the remaining 200 g squash in 1 tbsp olive oil over medium heat for 3 minutes, then add 300 ml water, cover and cook for 10 minutes until tender.
-3. Blend the squash cooked with coconut milk until smooth with a stick blender. Season with salt and pepper, stir in the separately cooked squash cubes, sprinkle with chopped coriander and serve. Garnish with cashews.
+3. Blend the squash cooked with coconut milk until smooth with a stick blender. Season with pepper, stir in the separately cooked squash cubes, sprinkle with chopped coriander and serve. Garnish with cashews.
 4. Toast the cashews lightly in a dry pan before serving for a deeper flavour.

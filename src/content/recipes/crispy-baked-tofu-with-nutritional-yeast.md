@@ -50,15 +50,6 @@ ingredients:
     fdcId: 169698
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -76,7 +67,7 @@ nutrition:
     carbs_g: 4.8
     fiber_g: 2.3
     sugar_g: 1.1
-    sodium_mg: 300
+    sodium_mg: 14
     availableCarb_g: 2.5
   glycemic:
     gi: 35
@@ -88,25 +79,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63
+    nrf: 70.5
     nr: 75.4
-    lim: 12.4
+    lim: 4.8
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 7.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -174,7 +165,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 220 °C and line a rimmed baking tray with baking paper.
 2. Pat the tofu dry. Either slice the block into three thinner slabs and cut those into 1 cm cubes, or tear it by hand into rough 1–2 cm pieces for more craggy, crisp edges.
-3. Toss the tofu with the oil in a bowl. Stir the nutritional yeast, cornstarch, salt and pepper together separately, scatter them over and toss with your hands until no dry powder is left.
+3. Toss the tofu with the oil in a bowl. Stir the nutritional yeast, cornstarch and pepper together separately, scatter them over and toss with your hands until no dry powder is left.
 4. Spread the pieces over the tray with space around each one so air can circulate.
 5. Roast for 20 minutes, turn the pieces, and roast for another 10–20 minutes until deep golden and crisp; smaller or drier pieces are done sooner.
 6. Leftovers keep in the fridge for 3–4 days and are good cold or reheated. Dividing the tray into 2 portions instead of 4 makes a more filling main.

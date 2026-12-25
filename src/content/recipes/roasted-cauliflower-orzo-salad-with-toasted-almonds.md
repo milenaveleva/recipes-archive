@@ -83,16 +83,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Dressing
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 80.4
     fiber_g: 13.4
     sugar_g: 14
-    sodium_mg: 761
+    sodium_mg: 188
     availableCarb_g: 64.9
   glycemic:
     gi: 50
@@ -153,7 +143,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 0.97
@@ -165,13 +155,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
-    nr: 57.5
-    lim: 9.3
+    nrf: 52.2
+    nr: 57.4
+    lim: 5.3
     penalties:
       satFat: 3.9
       freeSugar: 0.1
-      sodium: 5.3
+      sodium: 1.3
     coverage: 0.97
     energySources:
       - name: "whole-wheat orzo"
@@ -253,10 +243,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 200 °C (180 °C fan). Break the cauliflower into small bite-sized florets and toss with 2 tablespoons of the olive oil, the crushed garlic, a pinch of chilli flakes, salt and freshly ground black pepper. Spread out on a tray lined with baking paper and roast for 25–30 minutes until caramelised and golden at the edges.
-2. Meanwhile bring a pan of salted water to the boil and cook the orzo as the packet directs, about 9–10 minutes, until al dente. Drain, rinse with lukewarm water and drain well.
+1. Heat the oven to 200 °C (180 °C fan). Break the cauliflower into small bite-sized florets and toss with 2 tablespoons of the olive oil, the crushed garlic, a pinch of chilli flakes and freshly ground black pepper. Spread out on a tray lined with baking paper and roast for 25–30 minutes until caramelised and golden at the edges.
+2. Meanwhile bring a pan of water to the boil and cook the orzo as the packet directs, about 9–10 minutes, until al dente. Drain, rinse with lukewarm water and drain well.
 3. Toast the flaked almonds in a dry frying pan over medium heat for 2–3 minutes, shaking constantly, until fragrant and golden. Tip them straight into a small bowl so they do not burn in the hot pan.
-4. In a small bowl, whisk the remaining olive oil with the lemon juice, the finely grated lemon zest and a pinch of salt and pepper into a smooth emulsion.
+4. In a small bowl, whisk the remaining olive oil with the lemon juice, the finely grated lemon zest and a pinch of pepper into a smooth emulsion.
 5. In a large salad bowl, toss the drained orzo with the still-warm spiced cauliflower, the sun-dried tomatoes cut into strips and the rocket. Pour over the lemon dressing and mix gently so every bite is coated.
 6. Pile onto plates and top with the toasted almonds and shavings of parmesan. Best served warm or at room temperature.
 7. It makes a great packed lunch the next day; if you make it ahead, add the rocket and almonds just before eating so they stay fresh and crunchy.

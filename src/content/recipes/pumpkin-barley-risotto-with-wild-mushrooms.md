@@ -111,16 +111,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 74.7
     fiber_g: 9
     sugar_g: 6.9
-    sodium_mg: 1278
+    sodium_mg: 705
     availableCarb_g: 65.7
   glycemic:
     gi: 55
@@ -153,25 +143,25 @@ nutrition:
     measuredGiPct: 9
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
-    band: low
-    nrf: 28.2
-    nr: 43.1
-    lim: 14.9
+    score: 5
+    band: moderate
+    nrf: 32.8
+    nr: 43
+    lim: 10.3
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 10.3
+      sodium: 5.7
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -255,7 +245,7 @@ createdAt: "2026-12-22"
 
 1. Peel and deseed the pumpkin and cut into 1.5–2 cm cubes. Heat the vegetable stock in a small pan and keep it warm over low heat. Finely chop the onion and garlic; clean and slice the wild mushrooms.
 2. Toast the pumpkin seeds in a dry wide frying pan for 2–3 minutes until fragrant and lightly popping, then set aside for serving.
-3. Heat 1 tablespoon of olive oil in the same pan, add the sliced mushrooms and fry for 4–5 minutes until golden, seasoning with salt, pepper and half the thyme, then set aside.
+3. Heat 1 tablespoon of olive oil in the same pan, add the sliced mushrooms and fry for 4–5 minutes until golden, seasoning with pepper and half the thyme, then set aside.
 4. Heat half of the remaining olive oil in a heavy-based pan. Cook the chopped onion for 3–4 minutes until translucent, then add the garlic and pumpkin cubes and stir well for 2 minutes.
 5. Add the rinsed, drained barley and the remaining thyme. Toast the grains for 1–2 minutes until glossy.
 6. Add the hot stock a ladleful at a time, as for a classic risotto. Cook over medium heat, stirring often, for 35–40 minutes until the barley is tender but still pleasantly chewy and the pumpkin has turned creamy.

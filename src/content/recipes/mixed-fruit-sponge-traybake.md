@@ -226,7 +226,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Separate the eggs and whisk the whites to stiff peaks.
-2. Beat the olive oil in a food processor, then add the honey, the lemon zest, a little salt and the egg yolks one at a time, mixing for 1 minute after each.
+2. Beat the olive oil in a food processor, then add the honey, the lemon zest and the egg yolks one at a time, mixing for 1 minute after each.
 3. Sift the flour with the baking powder and work it into the oil mixture in 2-3 batches.
 4. Finally, gently fold in the whisked egg whites.
 5. Toss the fruit with 1 tablespoon of flour so it does not sink into the batter.

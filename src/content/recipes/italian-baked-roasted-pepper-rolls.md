@@ -107,16 +107,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -156,7 +146,7 @@ nutrition:
     carbs_g: 42.4
     fiber_g: 7.1
     sugar_g: 13.1
-    sodium_mg: 1442
+    sodium_mg: 869
     availableCarb_g: 33.3
   glycemic:
     gi: 47
@@ -167,26 +157,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 61
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 9
     band: excellent
-    nrf: 91.9
-    nr: 117.7
-    lim: 25.7
+    nrf: 97.4
+    nr: 117.6
+    lim: 20.3
     penalties:
       satFat: 11
       freeSugar: 0.9
-      sodium: 13.8
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -270,9 +260,9 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C. Wash the peppers, halve them lengthways and remove the seeds and ribs. Lay the halves cut side down on a baking tray lined with baking paper and roast for about 15–20 minutes, until the skins blister and char slightly.
 2. Take the peppers out of the oven, put them in a bowl and cover with film for 10 minutes so the steam loosens the skins, then carefully peel off the thin skin. Cut each pepper half lengthways into 2–3 wide strips.
-3. In a bowl, mix the breadcrumbs, the chopped olives, the rinsed and chopped capers, the crushed garlic, half the grated Parmesan, the dried oregano and half the chopped basil. Season with a little salt and black pepper and mix in 1 tablespoon of olive oil.
+3. In a bowl, mix the breadcrumbs, the chopped olives, the rinsed and chopped capers, the crushed garlic, half the grated Parmesan, the dried oregano and half the chopped basil. Season with a little black pepper and mix in 1 tablespoon of olive oil.
 4. Spoon some of the seasoned crumb filling onto the bottom third of each roasted pepper strip, add a small piece of mozzarella and roll up tightly.
-5. Spread the chopped tomatoes over the bottom of a medium ovenproof dish and season with salt, pepper, a pinch of oregano and 1 tablespoon of olive oil. Arrange the pepper rolls seam side down on the tomato sauce, snugly side by side.
+5. Spread the chopped tomatoes over the bottom of a medium ovenproof dish and season with pepper, a pinch of oregano and 1 tablespoon of olive oil. Arrange the pepper rolls seam side down on the tomato sauce, snugly side by side.
 6. Tear the remaining mozzarella over the rolls, sprinkle with the remaining Parmesan, drizzle with the rest of the olive oil and bake at 190 °C for 20–25 minutes, until the cheese is golden and bubbling. Scatter with fresh basil leaves before serving and serve with whole-wheat bread.
 7. To save time, you can leave the skins on if you choose thin-skinned kapia peppers; then simply soften the strips in a pan or on a grill for a few minutes.
 8. Toasted pine nuts make the filling even more characterful.

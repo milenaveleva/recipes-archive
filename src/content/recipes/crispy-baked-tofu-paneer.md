@@ -24,15 +24,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -94,7 +85,7 @@ nutrition:
     carbs_g: 17.4
     fiber_g: 4.3
     sugar_g: 1.9
-    sodium_mg: 380
+    sodium_mg: 94
     availableCarb_g: 13.1
   glycemic:
     gi: 43
@@ -106,25 +97,25 @@ nutrition:
     measuredGiPct: 39
   nutriScore:
     grade: A
-    points: -4
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 58.8
+    nrf: 64.9
     nr: 70.4
-    lim: 11.7
+    lim: 5.5
     penalties:
       satFat: 3
       freeSugar: 0.5
-      sodium: 8.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -192,7 +183,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 220 °C and line a baking tray with baking paper.
-2. Set out three shallow bowls: arrowroot mixed with half the salt and some pepper in the first, the almond milk in the second, and the breadcrumbs, nutritional yeast, garam masala, the rest of the salt and more pepper in the third.
+2. Set out three shallow bowls: arrowroot mixed with half the some pepper in the first, the almond milk in the second, and the breadcrumbs, nutritional yeast, garam masala and the more pepper in the third.
 3. Halve the tofu block into two squares, split each square through the middle into two thinner slabs, then cut every slab corner to corner to give 8 triangles.
 4. Coat each triangle in the arrowroot, dip it in the almond milk, then press it into the crumb mixture and lay it on the tray.
 5. Bake for 15 minutes, turn the pieces carefully and bake for another 12–14 minutes until crisp on both sides and slightly puffed.

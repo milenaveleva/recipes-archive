@@ -54,16 +54,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 250 g ricotta
     group: Filling and frying
     quantity: 250
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 77.6
     fiber_g: 11.2
     sugar_g: 1.2
-    sodium_mg: 941
+    sodium_mg: 369
     availableCarb_g: 66.4
   glycemic:
     gi: 66
@@ -144,25 +134,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.8
+    nrf: 27
     nr: 37.9
-    lim: 14.1
+    lim: 10.8
     penalties:
       satFat: 8.6
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir the yeast and honey into the lukewarm water and leave for 5 minutes until lightly frothy.
-2. Sift the flour into a large bowl, mix in the salt, then pour in the yeasted water. Knead into a smooth, elastic dough in about 8–10 minutes.
+2. Sift the flour into a large bowl, then pour in the yeasted water. Knead into a smooth, elastic dough in about 8–10 minutes.
 3. Shape the dough into a ball, place it in a lightly oiled bowl, cover with a tea towel and leave somewhere warm for 60 minutes until doubled in size.
 4. In a bowl, mix the soft ricotta, the chopped mozzarella and the finely grated parmesan. Season with a pinch of ground black pepper and the finely torn fresh basil leaves.
 5. Divide the risen dough into 4 equal pieces. On a floured surface, stretch or roll each into a thin circle about 18–20 cm across.

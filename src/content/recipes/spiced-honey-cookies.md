@@ -65,15 +65,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground cinnamon
     quantity: 1
     unit: tsp
@@ -111,7 +102,7 @@ nutrition:
     carbs_g: 16.5
     fiber_g: 0.5
     sugar_g: 8.2
-    sodium_mg: 66
+    sodium_mg: 28
     availableCarb_g: 16
   glycemic:
     gi: 63
@@ -122,8 +113,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -135,13 +126,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.9
+    nrf: -4.4
     nr: 15.1
-    lim: 20.9
+    lim: 19.4
     penalties:
       satFat: 3.4
       freeSugar: 14.9
-      sodium: 2.6
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -184,7 +175,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -202,7 +192,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Whisk the oil, both measures of honey and the egg together in a large bowl until smooth.
-2. Add the flour, baking powder, salt and spices and stir until it comes together as a dough. Cover and chill for at least an hour, until firm.
+2. Add the flour, baking powder and spices and stir until it comes together as a dough. Cover and chill for at least an hour, until firm.
 3. Heat the oven to 180 °C and line a large baking tray with baking paper.
 4. Roll the dough into 30 walnut-sized balls and space them about 5 cm apart on the tray; leave them unflattened, as they spread in the oven.
 5. Bake for about 10 minutes, until the tops start to crack. Let them firm up on the tray for a few minutes, then move to a rack to cool.

@@ -82,16 +82,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Dressing
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Dressing
     item: black pepper
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 7.6
     fiber_g: 2.8
     sugar_g: 4.2
-    sodium_mg: 218
+    sodium_mg: 75
     availableCarb_g: 4.9
   glycemic:
     gi: 30
@@ -122,25 +112,25 @@ nutrition:
     measuredGiPct: 53
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
     band: excellent
-    nrf: 129.8
+    nrf: 139.3
     nr: 150.3
-    lim: 20.5
+    lim: 11
     penalties:
       satFat: 3.7
       freeSugar: 2.2
-      sodium: 14.6
+      sodium: 5
     coverage: 1
     energySources:
       - name: "sunflower seeds"
@@ -202,6 +192,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the yoghurt, mustard, vinegar, honey, salt and a few grinds of pepper together in a large bowl, then taste and add more mustard or salt if you like.
+1. Whisk the yoghurt, mustard, vinegar, honey and a few grinds of pepper together in a large bowl, then taste and add more mustard if you like.
 2. Add the cabbage, carrot and sunflower seeds and toss until everything is evenly coated in the dressing.
 3. Covered in the fridge, the slaw stays crisp for 3–4 days.

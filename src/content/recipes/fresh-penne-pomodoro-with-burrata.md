@@ -120,15 +120,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 1161
@@ -139,7 +130,7 @@ nutrition:
     carbs_g: 82.7
     fiber_g: 12.7
     sugar_g: 12.6
-    sodium_mg: 722
+    sodium_mg: 569
     availableCarb_g: 70
   glycemic:
     gi: 42
@@ -163,13 +154,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.5
+    nrf: 21.1
     nr: 33.8
-    lim: 13.3
+    lim: 12.7
     penalties:
       satFat: 10.6
       freeSugar: 0
-      sodium: 2.7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -252,9 +243,9 @@ createdAt: "2026-11-22"
 ## Method
 
 1. Fry the finely chopped onion in a frying pan in a little olive oil with the crushed garlic and freshly ground pepper until golden brown.
-2. Add the chopped tomatoes and the fresh basil, season with salt, and cook slowly over medium heat for about 30 minutes. Blend the finished sauce with a stick blender into a smooth cream.
+2. Add the chopped tomatoes and the fresh basil and cook slowly over medium heat for about 30 minutes. Blend the finished sauce with a stick blender into a smooth cream.
 3. Add the halved cherry tomatoes and the extra virgin olive oil to the sauce and cook for another 15 minutes, until the tomatoes are soft and the sauce is silky.
-4. Meanwhile, cook the penne in plenty of salted water according to the packet until "al dente" (firm to the bite). Drain and toss it straight into the tomato sauce. Heat together briefly so the flavours meld.
+4. Meanwhile, cook the penne in water according to the packet until "al dente" (firm to the bite). Drain and toss it straight into the tomato sauce. Heat together briefly so the flavours meld.
 5. To serve, place the burrata on top of the pasta and gently tear it open so the creamy centre runs out. Drizzle with a little olive oil, sprinkle with fresh rocket and garnish with Parmesan shavings.
 6. Burrata tastes best when taken out of the fridge 15-20 minutes before serving so it is at room temperature.
 7. The recipe is for a single serving. The source cooks the sauce with butter, which is replaced here by extra virgin olive oil.

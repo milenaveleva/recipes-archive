@@ -131,16 +131,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
-  - raw: 1 pinch salt
-    group: Wok sauce and frying
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 756
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 78.8
     fiber_g: 5.9
     sugar_g: 5.1
-    sodium_mg: 1040
+    sodium_mg: 963
     availableCarb_g: 72.8
   glycemic:
     gi: 61
@@ -175,13 +165,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.7
+    nrf: 31.1
     nr: 39.6
-    lim: 9
+    lim: 8.5
     penalties:
       satFat: 2.3
       freeSugar: 0.7
-      sodium: 6
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -262,7 +252,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the jasmine rice thoroughly under cold running water, then cook it covered over low heat in twice its volume of lightly salted water for 12–15 minutes until tender. Take off the heat and leave to rest, covered.
+1. Rinse the jasmine rice thoroughly under cold running water, then cook it covered over low heat in twice its volume of water for 12–15 minutes until tender. Take off the heat and leave to rest, covered.
 2. Rinse the cod fillet, pat it thoroughly dry with paper towels and cut it into large bite-sized cubes of about 3–4 cm.
 3. Peel the ginger with the edge of a spoon and cut it into fine matchsticks. Finely chop the garlic, clean the mushrooms and cut them into thick slices, and cut the spring onions into 3 cm lengths, keeping the white and green parts separate.
 4. In a small bowl, mix the wok sauce: stir the soy sauce, oyster sauce and honey with 2 tablespoons of water until smooth.

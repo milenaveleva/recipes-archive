@@ -161,14 +161,6 @@ ingredients:
     fdcId: 9000124
     matchConfidence: medium
     cooking: baked
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -187,7 +179,7 @@ nutrition:
     carbs_g: 54.2
     fiber_g: 16.7
     sugar_g: 19.7
-    sodium_mg: 551
+    sodium_mg: 264
     availableCarb_g: 37.1
   glycemic:
     gi: 38
@@ -204,20 +196,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 6
     band: moderate
-    nrf: 42
+    nrf: 44.8
     nr: 52.3
-    lim: 10.3
+    lim: 7.5
     penalties:
       satFat: 4.8
       freeSugar: 0.1
-      sodium: 5.3
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -304,7 +296,7 @@ createdAt: "2026-12-22"
 2. Put the aubergine shells on a baking tray, brush with 2 tablespoons of the olive oil and bake for about 20 minutes, until tender.
 3. Meanwhile, put the bulgur in a bowl and pour over the hot vegetable broth, topping up with hot water until the bulgur is covered. Cover and leave for 10–15 minutes, until it is tender and has absorbed the liquid.
 4. Heat the remaining 2 tablespoons of olive oil in a frying pan and soften the onion and garlic until translucent. Add the chopped aubergine flesh, thyme, oregano and chilli flakes. Fry for 5 minutes.
-5. Stir in the chopped tomatoes, season with salt and pepper and cook for 5–7 minutes, until slightly thickened.
+5. Stir in the chopped tomatoes, season with pepper and cook for 5–7 minutes, until slightly thickened.
 6. Fold the softened bulgur into the tomato and aubergine mixture. Add the pumpkin seed oil, keeping a little back for serving, and mix well.
 7. Spoon the filling into the roasted aubergine shells, then sprinkle with the breadcrumbs and grated cheese. Bake for another 10–15 minutes, until golden on top.
 8. Scatter with fresh basil and grated lemon zest. Drizzle with a little more pumpkin seed oil before serving.

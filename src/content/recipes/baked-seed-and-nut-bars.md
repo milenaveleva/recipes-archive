@@ -77,15 +77,6 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: raw
-  - raw: salt, 1 pinch
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 156
@@ -96,7 +87,7 @@ nutrition:
     carbs_g: 13.8
     fiber_g: 2.5
     sugar_g: 8.1
-    sodium_mg: 6
+    sodium_mg: 1
     availableCarb_g: 11.3
   glycemic:
     gi: 51
@@ -119,13 +110,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
+    nrf: 32.7
     nr: 45.8
-    lim: 13.3
+    lim: 13.2
     penalties:
       satFat: 4.2
       freeSugar: 8.9
-      sodium: 0.2
+      sodium: 0
     coverage: 1
     energySources:
       - name: "unsalted almonds"
@@ -195,5 +186,5 @@ createdAt: "2026-11-14"
 
 1. Line a 24 x 33 cm baking tray with baking paper, spray with a little cooking spray and set aside.
 2. Preheat the oven to 160 °C. Spread the almonds, pumpkin seeds and quinoa on a flat baking tray and toast until lightly browned, about 15 minutes. Then transfer to a large mixing bowl. Add the frozen cranberries (thawed and patted dry) and pistachios.
-3. In a medium saucepan, start warming the honey and salt, whisking as you go. Let it boil for about 3 minutes. Immediately pour the syrup into the mixing bowl and stir quickly so the nuts and seeds are evenly coated.
+3. In a medium saucepan and start warming the honey, whisking as you go. Let it boil for about 3 minutes. Immediately pour the syrup into the mixing bowl and stir quickly so the nuts and seeds are evenly coated.
 4. Press the mixture into the prepared tin. Let it cool completely (about 20 minutes), then cut into 30 squares.

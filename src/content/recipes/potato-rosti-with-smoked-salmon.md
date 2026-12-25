@@ -72,15 +72,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -100,7 +91,7 @@ nutrition:
     carbs_g: 115.6
     fiber_g: 14.3
     sugar_g: 10
-    sodium_mg: 2102
+    sodium_mg: 1949
     availableCarb_g: 101.3
   glycemic:
     gi: 72
@@ -124,13 +115,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29
+    nrf: 29.6
     nr: 40.9
-    lim: 11.9
+    lim: 11.3
     penalties:
       satFat: 4
       freeSugar: 0.3
-      sodium: 7.6
+      sodium: 7
     coverage: 0.85
     energySources:
       - name: "extra virgin olive oil"
@@ -206,7 +197,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Coarsely grate the potatoes, put them in a clean tea towel and squeeze out as much liquid as you can.
-2. Put the squeezed potato in a bowl, pour over 1½ tbsp of the olive oil, season with salt and freshly ground black pepper and mix well.
+2. Put the squeezed potato in a bowl, pour over 1½ tbsp of the olive oil, season with freshly ground black pepper and mix well.
 3. Heat the remaining olive oil in a large frying pan. Add the grated potato and spread it into one large, even cake. Press it down gently with a spatula so it holds together, tidy the edges, then fry over medium heat for 8–10 minutes until the underside is golden and crisp.
 4. Carefully turn the rösti over (add a little more oil if needed) and fry the other side for another 8–10 minutes, so the potato cooks through and the cake stays in one piece.
 5. Slide the crisp rösti onto a plate, spread it generously with the cold sour cream and lay the smoked salmon slices on top. Garnish with thin half-rings of red onion and fresh dill, then serve warm, drizzled with fresh lemon juice.

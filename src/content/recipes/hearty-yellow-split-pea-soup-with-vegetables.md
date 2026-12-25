@@ -82,16 +82,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 l water
     quantity: 1
     unit: l
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 58.8
     fiber_g: 9.8
     sugar_g: 4.9
-    sodium_mg: 603
+    sodium_mg: 31
     availableCarb_g: 49
   glycemic:
     gi: 47
@@ -124,25 +114,25 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.1
+    score: 7
+    band: high
+    nrf: 50.7
     nr: 52.1
-    lim: 9.1
+    lim: 1.4
     penalties:
       satFat: 1
       freeSugar: 0
-      sodium: 8.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "yellow split peas"
@@ -222,7 +212,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel and finely chop the onion and garlic. Peel the carrots and cut them into 1 cm cubes; do the same with the potatoes. Pick over the split peas and rinse them well in a sieve.
-2. Heat the oil in a pot and quickly fry the carrots. When they turn golden in places, add the onion, garlic, a large pinch of salt, the oregano and freshly ground pepper to taste. Stir for a minute, until the onion softens and the aromas fill the kitchen.
+2. Heat the oil in a pot and quickly fry the carrots. When they turn golden in places, add the onion, garlic, the oregano and freshly ground pepper to taste. Stir for a minute, until the onion softens and the aromas fill the kitchen.
 3. Pour in 1 litre of water, add half of the split peas and the potatoes and bring to the boil. Cook over moderate heat, uncovered or half covered, for about 30 minutes.
-4. Add the remaining split peas and cook for another 30–40 minutes, until all the peas are soft. Taste and season again with salt and pepper if needed.
+4. Add the remaining split peas and cook for another 30–40 minutes, until all the peas are soft. Taste and season again with pepper if needed.
 5. Serve with toasted bread croutons or a spoonful of plant-based sour cream for an even creamier soup.

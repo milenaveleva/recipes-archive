@@ -100,15 +100,6 @@ ingredients:
     fdcId: 9000131
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 406
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 32.1
     fiber_g: 2.4
     sugar_g: 4.3
-    sodium_mg: 810
+    sodium_mg: 238
     availableCarb_g: 29.6
   glycemic:
     gi: 32
@@ -131,7 +122,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -141,15 +132,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
-    nr: 38.6
-    lim: 13
+    nrf: 31.7
+    nr: 38.5
+    lim: 6.9
     penalties:
       satFat: 3.4
       freeSugar: 0.9
-      sodium: 8.7
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "tortilla chips"
@@ -219,8 +210,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the sea bass fillet into small, even cubes (about 1–1.5 cm), put them in a bowl and season with salt.
+1. Cut the sea bass fillet into small, even cubes (about 1–1.5 cm), put them in a bowl.
 2. Pour over the freshly squeezed lime and lemon juice; the fish should be fully submerged. Cover and chill for 20–25 minutes, until the fish turns opaque and is 'cooked' by the acid.
 3. Slice the red onion into thin half-moons, finely chop the chilli and cut the cucumber into small dice.
 4. Pour off half of the lime juice from the fish, then add the onion, chilli, cucumber and chopped coriander. Drizzle with the olive oil, add the honey and toss gently.
-5. Taste and adjust with more lime, salt or chilli as you like. Serve straight away with tortilla chips or toasted bread, fresh coriander and lime wedges.
+5. Taste and adjust with more lime, chilli as you like. Serve straight away with tortilla chips or toasted bread, fresh coriander and lime wedges.

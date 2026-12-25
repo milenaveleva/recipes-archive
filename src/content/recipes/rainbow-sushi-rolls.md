@@ -53,16 +53,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: ⅓ tsp salt
-    group: Rice and seasoning
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 nori sheet
     group: Filling and topping
     quantity: 1
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 51.1
     fiber_g: 2.9
     sugar_g: 23.1
-    sodium_mg: 474
+    sodium_mg: 92
     availableCarb_g: 48.2
   glycemic:
     gi: 56
@@ -154,25 +144,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.7
+    nrf: 26.6
     nr: 39.2
-    lim: 16.5
+    lim: 12.5
     penalties:
       satFat: 3.3
       freeSugar: 8.3
-      sodium: 4.9
+      sodium: 1
     coverage: 0.76
     energySources:
       - name: "short-grain brown rice"
@@ -193,8 +183,8 @@ nutrition:
     pantothenicAcid: 28
     magnesium: 24
     riboflavin: 21
-    copper: 20
     thiamin: 19
+    copper: 19
     vitC: 18
     vitE: 17
     potassium: 16
@@ -250,7 +240,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the rice under cold water until the water runs almost clear. Add the water, cover and bring to the boil. Once boiling, turn the heat down to the minimum and cook without lifting the lid until tender (brown rice needs about 35–40 minutes; add a splash more water if it dries out). Take off the heat and leave to rest for another 10 minutes.
-2. Meanwhile, make the seasoning: mix the rice vinegar, honey and salt in a small pan and warm briefly until dissolved, then leave to cool slightly.
+2. Meanwhile, make the seasoning: mix the rice vinegar and honey in a small pan and warm briefly until dissolved, then leave to cool slightly.
 3. Put the warm rice in a bowl and gently fold in the seasoning. Leave for 5 minutes, then cool to room temperature, stirring now and then. The rice should be pleasantly sticky and hold its shape, with the grains still separate.
 4. Slice the salmon and tuna thinly. Cut the cucumber, avocado and mango into thin strips, and cut a few thin, flat slices of avocado and mango for the top of the rolls.
 5. Lay half a nori sheet, rough side up, on a bamboo mat covered with cling film. Spread a thin, even layer of rice over it. Flip it over so the rice faces down and the nori is on top.

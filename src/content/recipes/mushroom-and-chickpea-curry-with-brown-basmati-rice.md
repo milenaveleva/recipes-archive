@@ -120,16 +120,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 94.8
     fiber_g: 10.8
     sugar_g: 8.9
-    sodium_mg: 700
+    sodium_mg: 118
     availableCarb_g: 84
   glycemic:
     gi: 59
@@ -179,26 +169,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 2
-    band: poor
-    nrf: 20
+    score: 3
+    band: low
+    nrf: 24.1
     nr: 32.6
-    lim: 12.5
+    lim: 8.4
     penalties:
       satFat: 7.5
       freeSugar: 0.1
-      sodium: 4.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -282,11 +272,11 @@ createdAt: "2026-11-14"
 
 1. **Preparation:** Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. Wash the brown button mushrooms and cut them into quarters or thicker wedges. Peel the onion, garlic and ginger. Chop the onion finely and grate the garlic and ginger.
-3. Bring the brown basmati rice to the boil in about 2-2.25 times its volume of lightly salted water, then cook covered over low heat for 30-40 minutes until it has absorbed all the water. Take off the heat and leave covered to steam for 10 minutes until serving.
+3. Bring the brown basmati rice to the boil in about 2-2.25 times its volume of water, then cook covered over low heat for 30-40 minutes until it has absorbed all the water. Take off the heat and leave covered to steam for 10 minutes until serving.
 4. **Cooking:** In a large, deep frying pan, heat 2 tbsp olive oil. Add the cut mushrooms and fry over high heat for 4-5 minutes until nicely golden brown. Transfer to a plate and set aside.
 5. In the fat left in the pan, fry the finely chopped onion for 4-5 minutes until soft and translucent. Add the grated garlic and ginger and fry for another minute to release the aromatic oils.
 6. Sprinkle in the spices: the curry powder, ground turmeric and ground cumin. Fry for 30-40 seconds, stirring constantly, taking care not to burn them.
-7. Pour in the chopped tomatoes and the creamy coconut milk, then stir in the cooked chickpeas and the previously browned mushrooms. Season with 1 tsp fine salt.
+7. Pour in the chopped tomatoes and the creamy coconut milk, then stir in the cooked chickpeas and the previously browned mushrooms.
 8. Bring the stew to the boil, then reduce the heat and simmer covered for 12-15 minutes until the flavours meld, the mushrooms are silky-soft and the sauce has thickened pleasantly.
 9. **Serving:** Turn off the heat and squeeze the fresh lime juice into the curry. Serve on a bed of hot brown basmati rice, sprinkled generously with chopped fresh coriander.
 10. It is worth browning the mushrooms quickly over high heat at the start; this way they keep their firm texture and rich, juicy flavour in the curry.

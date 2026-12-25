@@ -89,16 +89,6 @@ ingredients:
     fdcId: 95577573
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 255
@@ -109,7 +99,7 @@ nutrition:
     carbs_g: 28.7
     fiber_g: 5.3
     sugar_g: 10.3
-    sodium_mg: 68
+    sodium_mg: 53
     availableCarb_g: 23.4
   glycemic:
     gi: 56
@@ -126,19 +116,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.6
+    nrf: 24.9
     nr: 38.1
-    lim: 13.5
+    lim: 13.2
     penalties:
       satFat: 6.5
       freeSugar: 5.9
-      sodium: 1.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -208,7 +198,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour and honey with the salt. Add the olive oil, 1 egg yolk and 1–2 tbsp ice-cold water and quickly knead into a firm dough.
+1. Mix the flour and honey. Add the olive oil, 1 egg yolk and 1–2 tbsp ice-cold water and quickly knead into a firm dough.
 2. Press the dough into a 24 cm tart tin (ideally loose-based), covering the sides too. Freeze for 30 minutes. Before baking, line the pastry with baking paper and fill with baking beans or ceramic weights. Bake in a 170 °C fan oven for 15 minutes, then remove the weights with the paper and bake for 5 more minutes. Leave the base to cool a little.
 3. Whisk the ricotta smooth with the remaining egg white, the 2 remaining eggs, the honey and the oat milk. Pour onto the part-baked base and bake in a 160 °C fan oven for 15 minutes.
 4. Meanwhile chop the pistachios finely and toast them briefly in a dry frying pan.

@@ -58,15 +58,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     fdcId: 9000144
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ½ tsp ground cinnamon
     quantity: 0.5
     unit: tsp
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 16.7
     fiber_g: 2.8
     sugar_g: 12.4
-    sodium_mg: 70
+    sodium_mg: 57
     availableCarb_g: 13.9
   glycemic:
     gi: 44
@@ -125,7 +116,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +127,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
+    nrf: 36.1
     nr: 42.7
-    lim: 6.9
+    lim: 6.5
     penalties:
       satFat: 4.5
       freeSugar: 0.7
-      sodium: 1.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "Medjool dates"
@@ -211,7 +202,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Pulse the walnuts, pumpkin seeds and hemp hearts in a food processor until finely ground.
-2. Add the protein powder, beet powder, salt and cinnamon and pulse to combine.
+2. Add the protein powder, beet powder and cinnamon and pulse to combine.
 3. Add the dates and vanilla and process until the mixture clumps together when pressed; add a teaspoon of water if it is too dry.
 4. Roll into 12 balls, flatten each into a cookie on a lined tray and chill for 20 minutes to firm up.
 5. If you like, melt the dark chocolate and drizzle it over the cookies, then chill until set. Keep them in the fridge.

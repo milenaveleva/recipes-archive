@@ -43,15 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 tbsp matcha powder
     quantity: 1
     unit: tbsp
@@ -90,7 +81,7 @@ nutrition:
     carbs_g: 25.7
     fiber_g: 1.8
     sugar_g: 13.5
-    sodium_mg: 127
+    sodium_mg: 51
     availableCarb_g: 24
   glycemic:
     gi: 67
@@ -102,24 +93,24 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.6
-    nr: 57.8
-    lim: 20.1
+    nrf: 40.4
+    nr: 57.7
+    lim: 17.4
     penalties:
       satFat: 0.9
       freeSugar: 14.6
-      sodium: 4.6
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "oat milk"
@@ -136,8 +127,8 @@ nutrition:
     folate: 17
     magnesium: 16
     iron: 12
-    copper: 12
     vitE: 11
+    copper: 11
   processing:
     minimallyProcessedPct: 54.5
     ultraProcessedPct: 45.5
@@ -185,7 +176,7 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Whisk the oat milk, agar, honey and salt in a small saucepan and bring to a low boil over medium heat, whisking all the time. Take off the heat.
+1. Whisk the oat milk, agar and honey in a small saucepan and bring to a low boil over medium heat, whisking all the time. Take off the heat.
 2. Sift the matcha into a cup and whisk it with the hot water until smooth. Whisk it into the milk with the vanilla.
 3. Fill gummy-bear moulds with a pipette or small spoon, tapping out any air bubbles. For two-tone gummies, add the matcha to only half of the milk.
 4. Chill for about 15 minutes until set, then pop the gummies out of the moulds.

@@ -1,6 +1,6 @@
 ---
 title: Creamy Beetroot and Tofu Spread
-description: Cooked beetroot and plain tofu blended into a vivid pink sandwich spread with lemon juice, salt and pepper.
+description: Cooked beetroot and plain tofu blended into a vivid pink sandwich spread with lemon juice and pepper.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12982_1777238279702_beetroot-and-tofu-spread_85fd0fae.jpg
 source:
   name: kifli.hu
@@ -52,16 +52,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 200
@@ -72,7 +62,7 @@ nutrition:
     carbs_g: 11.2
     fiber_g: 4.8
     sugar_g: 6.8
-    sodium_mg: 110
+    sodium_mg: 72
     availableCarb_g: 6.4
   glycemic:
     gi: 38
@@ -89,19 +79,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 83.6
+    nrf: 84.4
     nr: 89.9
-    lim: 6.4
+    lim: 5.5
     penalties:
       satFat: 3.7
       freeSugar: 0.3
-      sodium: 2.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "plain firm tofu"
@@ -165,5 +155,5 @@ updatedAt: "2026-12-22"
 
 1. Finely grate the cooked beetroot.
 2. Crumble the plain tofu or cut it into small cubes, then mix it with the grated beetroot. For the best result, blend with a stick blender for a silkier texture.
-3. Season the spread with freshly squeezed lemon juice, salt and black pepper to taste. Mix well and let the flavours meld in the fridge for a little while before serving.
+3. Season the spread with freshly squeezed lemon juice and black pepper to taste. Mix well and let the flavours meld in the fridge for a little while before serving.
 4. Serve with whole-wheat toast or fresh vegetable sticks.

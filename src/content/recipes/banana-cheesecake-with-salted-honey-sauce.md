@@ -128,16 +128,6 @@ ingredients:
     fdcId: 170187
     matchConfidence: medium
     cooking: baked
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 65 ml water
     quantity: 65
     unit: ml
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 64.6
     fiber_g: 3.8
     sugar_g: 47.4
-    sodium_mg: 101
+    sodium_mg: 71
     availableCarb_g: 60.9
   glycemic:
     gi: 57
@@ -181,13 +171,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2
+    nrf: -1.7
     nr: 20.3
-    lim: 22.3
+    lim: 22
     penalties:
       satFat: 7.6
       freeSugar: 13.8
-      sodium: 0.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "honey"
@@ -258,9 +248,9 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 165 °C. Line a 24 cm springform tin with baking paper and wrap the base and sides well on the outside with several layers of foil so no water gets in during the water bath.
 2. Grind the biscuits finely, mix with 4 tbsp olive oil and press into the base of the tin with the bottom of a glass. Bake for 10 minutes, then take out and leave to cool.
 3. Push the quark through a sieve or blitz it in a food processor until completely smooth. Purée 450 g of the bananas.
-4. Mix the quark with the eggs and 150 g honey, then add the banana purée. Sift in the flour, the starch and a pinch of salt. Mix only briefly so not too much air gets in.
+4. Mix the quark with the eggs and 150 g honey, then add the banana purée. Sift in the flour and the starch. Mix only briefly so not too much air gets in.
 5. Pour the filling over the biscuit base, smooth it, then cover with foil so it does not touch the filling. Put the tin in a deep baking tray and pour in enough hot water to come halfway up the tin.
 6. Bake at 150 °C (no fan) for about 75 minutes. It is ready when the top is set but still springy to the touch. Leave to cool in the oven with the door ajar.
-7. For the sauce, heat 220 g honey with about 65 ml water in a saucepan until it turns a deep golden colour (do not stir). Take off the heat, add the remaining 2½ tbsp olive oil and the cream, then return to the heat and cook until thickened. Stir in the second pinch of salt. Pour over the cake.
+7. For the sauce, heat 220 g honey with about 65 ml water in a saucepan until it turns a deep golden colour (do not stir). Take off the heat, add the remaining 2½ tbsp olive oil and the cream, then return to the heat and cook until thickened. Pour over the cake.
 8. To decorate, toast the walnuts, then toss them in the 36 g honey. Slice the remaining 150 g banana and toss the slices in the remaining 22 g honey. Decorate the cake and chill it well before serving (ideally overnight).
 9. The water bath helps the cheesecake bake evenly and stops the top from cracking.

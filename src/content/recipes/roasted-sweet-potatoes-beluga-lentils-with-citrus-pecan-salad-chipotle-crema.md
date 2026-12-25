@@ -50,13 +50,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 2 oranges, peeled and roughly chopped
     quantity: 2
     item: oranges
@@ -127,7 +120,7 @@ nutrition:
     carbs_g: 83.8
     fiber_g: 19.8
     sugar_g: 20.7
-    sodium_mg: 351
+    sodium_mg: 160
     availableCarb_g: 63.7
   glycemic:
     gi: 42
@@ -151,13 +144,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.9
+    nrf: 51.1
     nr: 56.7
-    lim: 6.7
+    lim: 5.6
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 2.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -240,8 +233,8 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Heat the oven to 220°C. Toss the sweet potato wedges with 2 tablespoons of the olive oil and a pinch of salt, spread them on a baking tray and roast for 20–25 minutes, turning once, until tender and browned.
-2. Meanwhile, cover the lentils with plenty of water, bring to the boil and simmer for 20–25 minutes, until tender but still holding their shape. Drain and season with a little salt.
-3. Stir the yogurt, chipotle and garlic together with a pinch of salt to make the crema; thin it with a splash of water if needed.
-4. Finely chop the tender cilantro stems. Toss the oranges, cilantro leaves and stems and pecans with the remaining olive oil and a pinch of salt.
+1. Heat the oven to 220°C. Toss the sweet potato wedges with 2 tablespoons of the olive oil, spread them on a baking tray and roast for 20–25 minutes, turning once, until tender and browned.
+2. Meanwhile, cover the lentils with plenty of water, bring to the boil and simmer for 20–25 minutes, until tender but still holding their shape. Drain.
+3. Stir the yogurt, chipotle and garlic together to make the crema; thin it with a splash of water if needed.
+4. Finely chop the tender cilantro stems. Toss the oranges, cilantro leaves and stems and pecans with the remaining olive oil.
 5. Divide the lentils between plates, top with the sweet potatoes and the citrus salad, crumble over the herb cheese and drizzle with the chipotle crema.

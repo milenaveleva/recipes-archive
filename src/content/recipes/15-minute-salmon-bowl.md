@@ -155,15 +155,6 @@ ingredients:
     fdcId: 170005
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: ¼ tsp black pepper
     quantity: 0.25
     unit: tsp
@@ -183,7 +174,7 @@ nutrition:
     carbs_g: 76.3
     fiber_g: 8.1
     sugar_g: 7.8
-    sodium_mg: 926
+    sodium_mg: 640
     availableCarb_g: 68.2
   glycemic:
     gi: 64
@@ -194,26 +185,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
     score: 4
     band: low
-    nrf: 29.5
+    nrf: 31.6
     nr: 39.8
-    lim: 10.3
+    lim: 8.2
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 6.8
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -295,7 +286,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Cook the brown rice in plenty of boiling salted water until tender; drain.
+1. Cook the brown rice in plenty of boiling water until tender; drain.
 2. Heat the olive oil in a large frying pan over medium-high heat. Sear the salmon for 3 minutes on each side, or until golden brown. When done, remove from the pan and set aside.
 3. In a large bowl, mix together all the seasonings.
 4. Add the salmon and gently toss so it doesn't break up.

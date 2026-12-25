@@ -65,16 +65,6 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp garlic powder
     group: Dressing
     quantity: 1
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 13.7
     fiber_g: 4
     sugar_g: 3.4
-    sodium_mg: 1000
+    sodium_mg: 427
     availableCarb_g: 9.7
   glycemic:
     gi: 24
@@ -164,8 +154,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 15
   nutriScore:
-    grade: C
-    points: 9
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.5
+    nrf: 57.8
     nr: 74.9
-    lim: 26.4
+    lim: 17
     penalties:
       satFat: 8.5
       freeSugar: 1.5
-      sodium: 16.3
+      sodium: 7
     coverage: 0.92
     energySources:
       - name: "smoked tofu"
@@ -260,7 +250,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the lemon juice, hemp seeds, nutritional yeast, water, mustard, salt, garlic powder, honey and a good grind of pepper for 1–2 minutes until creamy. Adjust the salt and pepper.
+1. Blend the lemon juice, hemp seeds, nutritional yeast, water, mustard, garlic powder, honey and a good grind of pepper for 1–2 minutes until creamy. Adjust the pepper.
 2. Put the kale in a large bowl with a spoonful of the dressing and squeeze and rub it with your hands until the leaves darken, soften and shrink to roughly half their volume.
 3. Warm the olive oil in a non-stick frying pan over a medium heat and fry the tofu cubes for 3–4 minutes, turning once or twice, until golden and hot.
 4. Toss the kale with the rest of the dressing, scatter the tofu and vegan parmesan on top and serve.

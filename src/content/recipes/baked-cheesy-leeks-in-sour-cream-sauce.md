@@ -91,15 +91,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -138,7 +129,7 @@ nutrition:
     carbs_g: 33.2
     fiber_g: 4.8
     sugar_g: 7.2
-    sodium_mg: 1228
+    sodium_mg: 646
     availableCarb_g: 28.3
   glycemic:
     gi: 63
@@ -149,8 +140,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 26
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -162,13 +153,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 58.3
-    lim: 26
+    nrf: 39.4
+    nr: 58.2
+    lim: 18.8
     penalties:
       satFat: 10.6
       freeSugar: 0.3
-      sodium: 15
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -181,7 +172,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 101
-    manganese: 60
+    manganese: 59
     copper: 35
     calcium: 33
     vitA: 26
@@ -249,9 +240,9 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparing and braising the leeks:** Preheat the oven to 200 °C (top and bottom heat). Wash the leeks thoroughly, also between the layers, remove the damaged outer leaves and the root end, then cut into 8-10 cm pieces.
-2. Bring the vegetable broth to the boil in a wide pan with a pinch of salt. Add the leek pieces, cover and simmer for 8-10 minutes until slightly softened but still holding together nicely. Lift out with a slotted spoon and drain, and set the remaining vegetable broth aside.
+2. Bring the vegetable broth to the boil in a wide pan. Add the leek pieces, cover and simmer for 8-10 minutes until slightly softened but still holding together nicely. Lift out with a slotted spoon and drain, and set the remaining vegetable broth aside.
 3. **Silky sauce and assembly:** Warm 15 g of olive oil in a small saucepan, add the flour and cook until light blond, about 1 minute. Gradually pour in the reserved warm vegetable broth and whisk until smooth, thick and lump-free.
-4. Take off the heat and stir in the plant-based sour cream, crushed garlic, sweet paprika, salt, freshly ground black pepper and a pinch of ground nutmeg. Taste; it should be pleasantly full, creamy and harmoniously spiced.
+4. Take off the heat and stir in the plant-based sour cream, crushed garlic, sweet paprika, freshly ground black pepper and a pinch of ground nutmeg. Taste; it should be pleasantly full, creamy and harmoniously spiced.
 5. Grease a medium ovenproof dish with the remaining 7 g of olive oil. Lay the drained leeks tightly side by side in it, then pour the rich spiced plant-based sour cream sauce evenly over them.
 6. **Baking and serving:** In a small bowl mix the grated trappista cheese with the breadcrumbs and sprinkle evenly over the leeks coated in sauce. This crumbly cheese layer gives the wonderful crisp golden crust.
 7. Place in the preheated oven and bake for 20-25 minutes until the cheese has fully melted, the sauce bubbles at the edges and the top is a beautiful golden brown.

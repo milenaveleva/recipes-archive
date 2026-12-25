@@ -59,15 +59,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: ⅛ tsp salt
-    quantity: 0.125
-    unit: tsp
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 27 g rolled oats
     quantity: 27
     unit: g
@@ -95,7 +86,7 @@ nutrition:
     carbs_g: 71.1
     fiber_g: 17
     sugar_g: 35.8
-    sodium_mg: 451
+    sodium_mg: 146
     availableCarb_g: 54
   glycemic:
     gi: 50
@@ -106,25 +97,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
+    nrf: 43.3
     nr: 46.5
-    lim: 5.8
+    lim: 3.2
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 3.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "Medjool dates"
@@ -197,7 +188,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the almond milk with one of the dates, the almond butter, vanilla, cinnamon and salt until mostly smooth; a few flecks of date are fine.
+1. Blend the almond milk with one of the dates, the almond butter, vanilla and cinnamon until mostly smooth; a few flecks of date are fine.
 2. Chop the second date. Pour the date milk into a jar, add the chopped date, oats and chia seeds, stir well, close the lid and refrigerate for at least 4 hours.
 3. Eat cold, or warm it in a small pan over a medium heat, or in the microwave in short bursts, until steaming.
 4. Use 240 ml milk if you plan to heat it in the morning.

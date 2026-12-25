@@ -89,15 +89,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ¾ tsp ground black pepper
     quantity: 0.75
     unit: tsp
@@ -117,7 +108,7 @@ nutrition:
     carbs_g: 67
     fiber_g: 9.5
     sugar_g: 5.7
-    sodium_mg: 555
+    sodium_mg: 174
     availableCarb_g: 57.5
   glycemic:
     gi: 42
@@ -129,25 +120,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 4
     band: low
-    nrf: 28
+    nrf: 29.8
     nr: 42.7
-    lim: 14.7
+    lim: 12.9
     penalties:
       satFat: 12
       freeSugar: 0
-      sodium: 2.6
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -230,10 +221,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and cooking:** Cook the pasta in lightly salted boiling water. The cooking time depends on the type of pasta: fresh pasta takes 2-3 minutes, while dried pasta usually needs 12-20 minutes.
+1. **Preparation and cooking:** Cook the pasta in boiling water. The cooking time depends on the type of pasta: fresh pasta takes 2-3 minutes, while dried pasta usually needs 12-20 minutes.
 2. While the pasta cooks, finely chop the onion, crush the garlic and wash the spinach in cold water. If the spinach leaves are too large, chop them roughly. Chop the dill as well.
 3. Preheat the oven to 180 °C. Heat a large pan over medium heat, then place the salmon fillets in it skin side down. Cook for about 2 minutes, then carefully turn them over and cook the other side for another 1.5 minutes.
 4. Remove the salmon from the pan and place it in a heatproof dish (about 20x30 cm). In the same pan, heat the olive oil, add the chopped onion and sauté for about 1 minute. Then lower the heat, stir in the garlic and immediately add the spinach as well. Cook together for 4 minutes over low heat.
-5. Pour the coconut milk over the contents of the pan, season with salt and pepper, and simmer for 3 minutes. Pour the resulting sauce over the salmon fillets in the heatproof dish. Place the dish in the preheated oven and bake at 170-180 °C for 7-8 minutes.
+5. Pour the coconut milk over the contents of the pan, season with pepper, and simmer for 3 minutes. Pour the resulting sauce over the salmon fillets in the heatproof dish. Place the dish in the preheated oven and bake at 170-180 °C for 7-8 minutes.
 6. Serve the baked salmon with the cooked pasta and sprinkle the top with the fresh chopped dill.
 7. For an even more intense flavour, add a little freshly grated ginger or lime juice to the sauce.

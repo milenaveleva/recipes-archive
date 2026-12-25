@@ -55,16 +55,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: For the mashed potato
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     group: For the mashed potato
     item: black pepper
@@ -177,16 +167,6 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp salt
-    group: For the vegetable filling
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 452
@@ -197,7 +177,7 @@ nutrition:
     carbs_g: 82.5
     fiber_g: 11.3
     sugar_g: 11.4
-    sodium_mg: 1240
+    sodium_mg: 381
     availableCarb_g: 70.4
   glycemic:
     gi: 71
@@ -208,26 +188,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 54
-    nr: 67.7
-    lim: 13.7
+    nrf: 62.2
+    nr: 67.6
+    lim: 5.5
     penalties:
       satFat: 1.7
       freeSugar: 0.1
-      sodium: 11.9
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -256,7 +236,6 @@ nutrition:
     folate: 16
     riboflavin: 15
     zinc: 14
-    calcium: 10
   processing:
     minimallyProcessedPct: 92.9
     ultraProcessedPct: 6.2
@@ -313,6 +292,6 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 220°C and lightly oil a 2.5-litre baking dish or casserole. Put the peeled, chopped potatoes in a large pot and add enough water to cover them by about 5 cm. Bring to the boil, then lower the heat and cook for about 30 minutes, until the potatoes are very soft.
 2. Meanwhile, make the vegetable filling. Slice the onion, chop the garlic and put them in a frying pan with the olive oil. Cook over low heat for 5–7 minutes to soften. Then add the diced carrots, parsley root and celery. Cook over medium-low heat for another 15 minutes, until the vegetables are tender.
 3. When the potatoes are cooked, drain them and return them to the pot. Add the olive oil, the oat milk and the seasonings, then mash until smooth. Set aside.
-4. In a small bowl, whisk together the vegetable broth, thyme and flour until smooth. Pour this over the vegetables in the pan and mix well. Season with salt and pepper, then cook for another 5–10 minutes, until thickened. Taste and adjust the seasoning if needed.
+4. In a small bowl, whisk together the vegetable broth, thyme and flour until smooth. Pour this over the vegetables in the pan and mix well. Season with pepper, then cook for another 5–10 minutes, until thickened. Taste and adjust the seasoning if needed.
 5. Spoon the vegetable mixture into the base of the prepared dish. Spread the mashed potato over it and sprinkle with paprika, ground pepper and thyme. Bake at 220°C for about 35 minutes, until the top is golden brown and the edges slightly crisp.
 6. Let it cool for at least 10 minutes before serving, as the inside will be very hot. Serve with your favourite vegan gravy or another sauce.

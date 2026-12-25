@@ -80,16 +80,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: For frying and seasoning
     quantity: 1
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 10.9
     fiber_g: 3.2
     sugar_g: 6.9
-    sodium_mg: 419
+    sodium_mg: 343
     availableCarb_g: 7.6
   glycemic:
     gi: 14
@@ -127,20 +117,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 38
+    nrf: 38.5
     nr: 47.9
-    lim: 9.9
+    lim: 9.4
     penalties:
       satFat: 7.1
       freeSugar: 0.1
-      sodium: 2.7
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -223,11 +213,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the salmon fillets dry with kitchen paper, then season both sides lightly with salt and pepper. Squeeze the lemon juice and grate the zest. Thinly slice the garlic and finely chop the fresh parsley.
+1. Pat the salmon fillets dry with kitchen paper, then season both sides lightly with pepper. Squeeze the lemon juice and grate the zest. Thinly slice the garlic and finely chop the fresh parsley.
 2. Cut the zucchini into long, thin noodles with a spiraliser or a vegetable peeler.
 3. Heat 1 tablespoon of olive oil in a large frying pan over medium-high heat. Add the salmon (skin side down if it has skin) and fry for 3–4 minutes until a golden crust forms, then turn and fry for another 2–3 minutes. Lift onto a plate to rest.
 4. Put the olive oil, the sliced garlic and the drained capers in the same pan. Fry for 1 minute until the garlic is fragrant, then pour in the fresh lemon juice and add the grated zest. Let it bubble for 1–2 minutes until slightly thickened, then stir in half of the chopped parsley.
-5. In another pan, toss the zucchini noodles in the remaining 1 tablespoon of olive oil with a pinch of salt for just 1–2 minutes, so they stay crisp.
+5. In another pan, toss the zucchini noodles in the remaining 1 tablespoon of olive oil for just 1–2 minutes, so they stay crisp.
 6. Divide the zucchini noodles between plates, place the salmon on top and spoon over plenty of the lemon and caper pan sauce. Sprinkle with the remaining parsley and serve straight away.
 7. Do not cook the zucchini noodles for too long, so they stay crisp and fresh. Without a spiraliser, a simple vegetable peeler makes wide ribbons.
 8. Do not overcook the salmon: the centre should stay slightly pink and juicy.

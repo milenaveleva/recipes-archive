@@ -100,16 +100,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Dough and apple filling
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 lemon (zest and a little juice)
     group: Dough and apple filling
     quantity: 1
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 98.5
     fiber_g: 13.3
     sugar_g: 28.5
-    sodium_mg: 99
+    sodium_mg: 74
     availableCarb_g: 84.1
   glycemic:
     gi: 63
@@ -170,13 +160,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
+    nrf: 23.4
     nr: 30.4
-    lim: 7.2
+    lim: 7
     penalties:
       satFat: 2.2
       freeSugar: 4.3
-      sodium: 0.7
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -255,7 +245,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir 1 teaspoon of the honey into the lukewarm oat milk, crumble in the fresh yeast and leave it in a warm place for 10–15 minutes to foam.
-2. Sift the flour into a large bowl and add 40 g of the honey, the pinch of salt, the grated lemon zest, 1 whole egg, the foamy yeast mixture and 4 tbsp of the olive oil. Knead into a soft, elastic, glossy dough.
+2. Sift the flour into a large bowl and add 40 g of the honey, the grated lemon zest, 1 whole egg, the foamy yeast mixture and 4 tbsp of the olive oil. Knead into a soft, elastic, glossy dough.
 3. Cover the dough with a clean tea towel and leave it to rise in a warm place for about 45–50 minutes, until doubled.
 4. Meanwhile make the filling: peel and core the apples and grate them coarsely (or cut into small dice). Heat 1 tbsp of the olive oil in a frying pan, add the apple, the remaining 30 g honey, the cinnamon and a little lemon juice. Cook over medium heat for 6–8 minutes until the liquid has evaporated, then stir in the breadcrumbs. Leave to cool completely.
 5. Turn the risen dough out onto a lightly floured surface and roll it into a rectangle about 1–1.5 cm thick. Cut into 12 equal squares.

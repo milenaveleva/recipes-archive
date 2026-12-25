@@ -181,16 +181,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Basics
     quantity: 1
@@ -211,7 +201,7 @@ nutrition:
     carbs_g: 56
     fiber_g: 8.1
     sugar_g: 14.8
-    sodium_mg: 954
+    sodium_mg: 381
     availableCarb_g: 47
   glycemic:
     gi: 59
@@ -223,25 +213,25 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 8
     band: high
-    nrf: 71.7
-    nr: 86.4
-    lim: 14.6
+    nrf: 77.7
+    nr: 86.3
+    lim: 8.7
     penalties:
       satFat: 2.9
       freeSugar: 1.7
-      sodium: 10
+      sodium: 4
     coverage: 1
     energySources:
       - name: "whole-wheat bread rolls"
@@ -254,7 +244,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 112
-    manganese: 77
+    manganese: 76
     vitK: 66
     vitE: 56
     copper: 51
@@ -329,12 +319,12 @@ createdAt: "2026-12-22"
 
 1. Peel the pumpkin, carrots, parsley root and celeriac and cut them into small cubes. Finely chop the onion and garlic.
 2. Heat 2 tablespoons of oil in a large pot, add the honey and caramelise it gently over low heat until light golden. Add the chopped onion and cook until translucent.
-3. Add the diced carrot, parsley root and celeriac and fry for a few minutes, then stir in the garlic and the pumpkin cubes. Season with salt and pepper and add the bay leaves.
+3. Add the diced carrot, parsley root and celeriac and fry for a few minutes, then stir in the garlic and the pumpkin cubes. Season with pepper and add the bay leaves.
 4. Pour in just enough water to cover the vegetables (about 500–600 ml). Cover and cook over medium heat for about 20–25 minutes, until all the vegetables are completely tender.
 5. Fish out the bay leaves. Blend the vegetables with a stick blender into a completely smooth, creamy sauce.
 6. Stir in the mustard, the plant-based sour cream and freshly squeezed lemon juice to taste. Simmer for another 2 minutes over low heat until the sauce comes together silkily.
 7. Cut the bread rolls into 1 cm cubes and toast them in 1 tablespoon of oil (or in the oven) until crisp and golden. Add the finely chopped parsley to the toasted bread cubes.
-8. In a bowl, mix the eggs with the oat milk, a little salt and the whole-wheat flour. Fold in the toasted bread cubes and leave the mixture to rest for 10 minutes.
-9. With wet hands, shape walnut-sized or larger dumplings and cook them in lightly salted, gently simmering water for about 8–10 minutes, until they float to the surface. Drain and serve with the hot, creamy pumpkin vadas sauce.
+8. In a bowl, mix the eggs with the oat milk and the whole-wheat flour. Fold in the toasted bread cubes and leave the mixture to rest for 10 minutes.
+9. With wet hands, shape walnut-sized or larger dumplings and cook them in gently simmering water for about 8–10 minutes, until they float to the surface. Drain and serve with the hot, creamy pumpkin vadas sauce.
 10. For a deeper, more caramelised flavour, roast the vegetables at 200 °C for 30 minutes instead of simmering them before blending them into the sauce.
 11. Slightly stale rolls, or even leftover milk loaf, are perfect for the dumplings.

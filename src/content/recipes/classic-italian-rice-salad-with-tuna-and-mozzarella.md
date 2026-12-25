@@ -89,16 +89,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 68.7
     fiber_g: 5.4
     sugar_g: 3.6
-    sodium_mg: 884
+    sodium_mg: 311
     availableCarb_g: 63.3
   glycemic:
     gi: 66
@@ -141,25 +131,25 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 3
     band: low
-    nrf: 20.4
+    nrf: 25
     nr: 33.7
-    lim: 13.3
+    lim: 8.7
     penalties:
       satFat: 6
       freeSugar: 0.1
-      sodium: 7.1
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -234,9 +224,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the rice in plenty of boiling salted water until al dente, according to the packet. Add the peas to the cooking water for the last 2–3 minutes. Drain, rinse with cold water to stop the cooking, then drain well and leave to cool to room temperature.
+1. Cook the rice in plenty of boiling water until al dente, according to the packet. Add the peas to the cooking water for the last 2–3 minutes. Drain, rinse with cold water to stop the cooking, then drain well and leave to cool to room temperature.
 2. Meanwhile prepare the other ingredients: halve or quarter the cherry tomatoes, dice the mozzarella, slice the olives into rings, and drain the tuna and flake it gently with a fork.
-3. In a large salad bowl, whisk the extra virgin olive oil with the freshly squeezed lemon juice, the salt and freshly ground black pepper.
+3. In a large salad bowl, whisk the extra virgin olive oil with the freshly squeezed lemon juice and the freshly ground black pepper.
 4. Add the cooled rice and peas, the tuna, the diced mozzarella, the cherry tomatoes and the sliced olives. Toss gently so every grain of rice is coated in the dressing.
 5. Tear the fresh basil leaves over the top and serve straight away at room temperature, or chill for 20–30 minutes so the flavours come together even more.
 6. The secret of a good insalata di riso is not to overcook the rice; it should stay separate and al dente. Rinse it with cold water straight after cooking to remove the excess starch.

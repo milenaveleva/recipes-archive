@@ -1,6 +1,6 @@
 ---
 title: Refreshing Mango Smoothie
-description: Spinach and mango blended with coconut water, lime and mint, with a pinch of sea salt.
+description: Spinach and mango blended with coconut water, lime and mint.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10259_1775308959864_refreshing-mango-and-spinach-smoothie_000e433b.png
 source:
   name: kifli.hu
@@ -62,16 +62,6 @@ ingredients:
     fdcId: 170174
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 113
@@ -82,7 +72,7 @@ nutrition:
     carbs_g: 24.9
     fiber_g: 5.8
     sugar_g: 17.7
-    sodium_mg: 453
+    sodium_mg: 301
     availableCarb_g: 17.5
   glycemic:
     gi: 35
@@ -94,7 +84,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: beverage
     version: "2023"
     coverage: 1
@@ -105,13 +95,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 156.6
-    nr: 192.7
-    lim: 36.1
+    nrf: 162.4
+    nr: 192.6
+    lim: 30.2
     penalties:
       satFat: 2.4
       freeSugar: 16.2
-      sodium: 17.5
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "mango"
@@ -125,8 +115,8 @@ nutrition:
   micronutrients:
     vitK: 244
     vitC: 63
-    manganese: 41
     folate: 40
+    manganese: 40
     vitA: 36
     copper: 31
     magnesium: 28

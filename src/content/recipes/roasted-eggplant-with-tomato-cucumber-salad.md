@@ -65,14 +65,6 @@ ingredients:
     fdcId: 169228
     matchConfidence: high
     cooking: baked
-  - raw: sea salt, to taste
-    group: Eggplants
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     group: Eggplants
     item: black pepper
@@ -160,7 +152,7 @@ nutrition:
     carbs_g: 50.9
     fiber_g: 20.6
     sugar_g: 25.7
-    sodium_mg: 242
+    sodium_mg: 51
     availableCarb_g: 29.7
   glycemic:
     gi: 17
@@ -177,20 +169,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
     score: 9
     band: excellent
-    nrf: 99.6
+    nrf: 102.1
     nr: 106.1
-    lim: 6.5
+    lim: 3.9
     penalties:
       satFat: 2.8
       freeSugar: 0.4
-      sodium: 3.2
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "tahini, to serve"
@@ -273,7 +265,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 190°C (375°F).
 2. Stir the lemon juice, cumin, coriander and chili flakes together in a small bowl.
-3. Lay the eggplant halves cut side up on a baking tray and cut a criss-cross pattern into the flesh. Season with salt and pepper and brush the spiced lemon over the top.
+3. Lay the eggplant halves cut side up on a baking tray and cut a criss-cross pattern into the flesh. Season with pepper and brush the spiced lemon over the top.
 4. Roast for 30–40 minutes, until a fork slides easily into the flesh.
 5. While they roast, toss the tomatoes, cucumber, red onion, mint, parsley and lemon juice in a bowl and season to taste.
 6. Spoon the salad over the hot eggplants, scatter with a little more parsley and serve, with a spoonful of tahini on each if you like.

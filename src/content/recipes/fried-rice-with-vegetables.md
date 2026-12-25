@@ -132,13 +132,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 457
@@ -149,7 +142,7 @@ nutrition:
     carbs_g: 70.6
     fiber_g: 5.4
     sugar_g: 4.6
-    sodium_mg: 1077
+    sodium_mg: 1039
     availableCarb_g: 65.1
   glycemic:
     gi: 67
@@ -173,13 +166,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.6
+    nrf: 26.9
     nr: 39.8
-    lim: 13.2
+    lim: 12.9
     penalties:
       satFat: 3
       freeSugar: 0
-      sodium: 10.3
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -261,4 +254,4 @@ createdAt: "2026-12-22"
 
 1. Cook the rice from dry according to the packet instructions; day-old rice works best for fried rice. Finely chop the shallots and the garlic. Clean the carrots and the pak choi and cut them into thin, long (julienne) strips. Cut the spring onions into short pieces.
 2. Heat a frying pan, add the sesame oil, the shallots and the garlic and fry until translucent. Add the eggs, cook briefly and stir, then add the cooked rice, the fish sauce and the soy sauce and fry for 5 minutes, until the rice browns.
-3. Add the carrots, the pak choi and the spring onions at the end and fry for another 2 minutes. Season with salt and pepper. Garnish the fried rice with sesame seeds and coriander.
+3. Add the carrots, the pak choi and the spring onions at the end and fry for another 2 minutes. Season with pepper. Garnish the fried rice with sesame seeds and coriander.

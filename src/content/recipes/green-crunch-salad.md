@@ -136,14 +136,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Creamy avocado dressing
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, freshly ground, to taste (optional)
     group: Creamy avocado dressing
     item: black pepper, freshly ground, to taste
@@ -162,7 +154,7 @@ nutrition:
     carbs_g: 41.9
     fiber_g: 11.7
     sugar_g: 23.7
-    sodium_mg: 264
+    sodium_mg: 73
     availableCarb_g: 29.6
   glycemic:
     gi: 43
@@ -179,20 +171,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 7
     band: high
-    nrf: 54.4
+    nrf: 56.2
     nr: 71.6
-    lim: 17.3
+    lim: 15.4
     penalties:
       satFat: 6.2
       freeSugar: 8.4
-      sodium: 2.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "ripe Hass avocados"
@@ -277,7 +269,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Put the romaine, arugula, spinach, cucumber, celery and scallions in a large bowl, add the pumpkin seeds and toss lightly.
-2. Blend the avocado flesh, lemon juice, garlic, mustard powder, water and honey until thick and creamy. Season with salt and pepper, if you like.
+2. Blend the avocado flesh, lemon juice, garlic, mustard powder, water and honey until thick and creamy. Season with pepper, if you like.
 3. Pour the dressing over the salad, toss until every leaf is coated and serve at once.
 4. Use ripe avocados that give slightly when pressed; overripe ones taste fermented and underripe ones make a grainy dressing.
 5. To prepare ahead, keep the dressing and the chopped salad apart in the fridge and combine just before serving.

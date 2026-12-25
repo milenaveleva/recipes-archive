@@ -98,15 +98,6 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 662
@@ -117,7 +108,7 @@ nutrition:
     carbs_g: 105.4
     fiber_g: 14.3
     sugar_g: 5.6
-    sodium_mg: 186
+    sodium_mg: 110
     availableCarb_g: 91.1
   glycemic:
     gi: 76
@@ -134,20 +125,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
+    nrf: 44.9
     nr: 48.2
-    lim: 3.8
+    lim: 3.3
     penalties:
       satFat: 2.4
       freeSugar: 0.2
-      sodium: 1.2
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -229,6 +220,6 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C and set the rack in the middle.
 2. Scrub the potatoes well under cold water and pat dry. Lay each potato between two wooden spoons (or chopsticks) and cut into slices about 1 mm thick; the spoons stop you cutting all the way through, so the potato stays in one piece. Place the potatoes in a baking dish.
-3. Cut the tops off the garlic heads with a sharp knife. In a small bowl mix the olive oil with the potato seasoning. Season the potatoes with salt and the freshly ground red pepper. Brush the potatoes and the garlic with the seasoned oil (keep a little back for later). Tuck the rosemary sprigs between the potatoes.
+3. Cut the tops off the garlic heads with a sharp knife. In a small bowl mix the olive oil with the potato seasoning. Season the potatoes with the freshly ground red pepper. Brush the potatoes and the garlic with the seasoned oil (keep a little back for later). Tuck the rosemary sprigs between the potatoes.
 4. Roast in the preheated oven until the potatoes are tender and crisp outside. After 30 minutes take them out, brush with the remaining seasoned oil, sprinkle with the breadcrumbs and panko, and return to the oven for another 20–30 minutes. Watch that they turn golden and crisp without burning.
-5. After roasting, sprinkle with a little more salt and freshly ground pepper and grate over the lemon zest. Serve hot.
+5. After roasting, sprinkle with a little more freshly ground pepper and grate over the lemon zest. Serve hot.

@@ -108,16 +108,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Dressing and flavourings
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and flavourings
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 74.5
     fiber_g: 17
     sugar_g: 14.8
-    sodium_mg: 116
+    sodium_mg: 40
     availableCarb_g: 57.4
   glycemic:
     gi: 30
@@ -182,13 +172,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46
+    nrf: 46.5
     nr: 50.3
-    lim: 4.3
+    lim: 3.8
     penalties:
       satFat: 3.4
       freeSugar: 0.2
-      sodium: 0.8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -275,7 +265,7 @@ createdAt: "2026-12-22"
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 3. Drain the white beans and chickpeas, rinse them well under cold water and leave to drip. In a small frying pan, warm the pulses for 2–3 minutes with 1 tablespoon of olive oil and the ground cumin so the flavours open up, then take off the heat and leave to cool to lukewarm.
-4. In a small bowl, mix the tahini, freshly squeezed lemon juice, crushed garlic, the rest of the extra virgin olive oil, a pinch of salt and black pepper. If the dressing is too thick, add 1–2 tablespoons of cold water until it is silky and creamy.
+4. In a small bowl, mix the tahini, freshly squeezed lemon juice, crushed garlic, the rest of the extra virgin olive oil and a pinch of black pepper. If the dressing is too thick, add 1–2 tablespoons of cold water until it is silky and creamy.
 5. Halve or quarter the cherry tomatoes, dice the cucumber and slice the red onion thinly. Finely chop the fresh parsley and mint leaves.
 6. In a large salad bowl, combine the warm spiced pulses with the chopped vegetables and half of the herbs. Pour over the tahini-lemon dressing and toss gently.
 7. Before serving, sprinkle with the rest of the fresh parsley and mint. Serve lukewarm or at room temperature, with fresh pita.

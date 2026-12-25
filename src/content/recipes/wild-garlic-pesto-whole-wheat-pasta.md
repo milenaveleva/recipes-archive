@@ -137,13 +137,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 1152
@@ -154,7 +147,7 @@ nutrition:
     carbs_g: 75.6
     fiber_g: 10.3
     sugar_g: 6.4
-    sodium_mg: 1587
+    sodium_mg: 1301
     availableCarb_g: 65.3
   glycemic:
     gi: 45
@@ -165,8 +158,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -178,13 +171,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
-    nr: 36.1
-    lim: 14.4
+    nrf: 22.7
+    nr: 36
+    lim: 13.4
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 6
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"

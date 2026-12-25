@@ -237,7 +237,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse and drain the shrimp. Finely chop the shallots and garlic. Slice the spring onions, keeping the white and green parts separate. Cook the brown jasmine rice in twice its volume of lightly salted water until tender, then keep warm under a lid. Slice the cucumber into thin rounds.
+1. Rinse and drain the shrimp. Finely chop the shallots and garlic. Slice the spring onions, keeping the white and green parts separate. Cook the brown jasmine rice in twice its volume of water until tender, then keep warm under a lid. Slice the cucumber into thin rounds.
 2. Heat the sunflower oil with the honey in a heavy frying pan over medium heat. Stir constantly until it bubbles and turns a deep amber colour (about 1–2 minutes).
 3. Add the chopped shallots, garlic and the white parts of the spring onions. Fry quickly for 30–40 seconds until fragrant.
 4. Add the shrimp and toss them in the caramelised onion base for 1–2 minutes until they turn pink.

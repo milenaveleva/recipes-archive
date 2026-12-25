@@ -95,27 +95,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1/2 tsp salt, for the sauce
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    note: for the sauce
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
-  - raw: 1 tbsp salt, for the cooking water
-    quantity: 1
-    unit: tbsp
-    item: salt
-    note: for the cooking water
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: boiled
   - raw: 1.5 l water, for cooking the vegetables
     quantity: 1.5
     unit: l
@@ -145,7 +124,7 @@ nutrition:
     carbs_g: 49.9
     fiber_g: 7.4
     sugar_g: 13.1
-    sodium_mg: 877
+    sodium_mg: 304
     availableCarb_g: 40.7
   glycemic:
     gi: 62
@@ -156,8 +135,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -167,15 +146,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.4
+    nrf: 42.5
     nr: 50.8
-    lim: 12.5
+    lim: 8.3
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 6.4
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -260,12 +239,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C.
-2. Bring 1.5 litres of water to the boil with a tablespoon of salt. Add the cauliflower florets to the boiling water and cook for 6–7 minutes, depending on their size. Lift them out and plunge them straight into a bowl of iced water.
+2. Bring 1.5 litres of water to the boil. Add the cauliflower florets to the boiling water and cook for 6–7 minutes, depending on their size. Lift them out and plunge them straight into a bowl of iced water.
 3. Add the broccoli florets to the same boiling water and cook for 5–6 minutes. Take the cauliflower out of the iced water and put the broccoli in its place. Leave to cool for 5 minutes, then drain the vegetables in a sieve.
 4. Peel the onion and cut it in half.
-5. Pour the milk into a pan, season with salt and pepper, and add the halved onion and the nutmeg. Bring to the boil and simmer for 3 minutes.
+5. Pour the milk into a pan, season with pepper, and add the halved onion and the nutmeg. Bring to the boil and simmer for 3 minutes.
 6. In another pan, heat the olive oil over a medium heat. Sprinkle in the flour and stir for 2 minutes to make a light roux.
-7. Remove the onion from the milk, then pour the milk into the roux, stirring constantly. Season with salt to taste and cook for 2 minutes over a low heat. Finally, blend with a stick blender into a silky béchamel sauce.
+7. Remove the onion from the milk, then pour the milk into the roux, stirring constantly. Cook for 2 minutes over a low heat. Finally, blend with a stick blender into a silky béchamel sauce.
 8. Arrange the cooked cauliflower and broccoli in an ovenproof dish, pour over the béchamel and sprinkle with the grated Parmesan. Bake in the preheated oven for 5 minutes until the cheese has melted and browned.
 9. Plunging the vegetables into iced water (blanching) helps keep their bright colour and crunch.
 10. Sprinkle with fresh parsley when serving.

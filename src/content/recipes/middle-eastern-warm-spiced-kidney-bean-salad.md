@@ -89,16 +89,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Toasting and seasoning
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Toasting and seasoning
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 46.2
     fiber_g: 11.3
     sugar_g: 10.4
-    sodium_mg: 1482
+    sodium_mg: 1406
     availableCarb_g: 34.8
   glycemic:
     gi: 30
@@ -165,20 +155,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 5
     band: moderate
-    nrf: 32
+    nrf: 32.6
     nr: 55.6
-    lim: 23.6
+    lim: 23
     penalties:
       satFat: 11.7
       freeSugar: 0.2
-      sodium: 11.6
+      sodium: 11
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -266,7 +256,7 @@ createdAt: "2026-12-22"
 2. Wash the cherry tomatoes and halve them. Cut the cucumber lengthways into quarters, then into bite-sized pieces. Slice the red onion into fine half-moons and finely chop the garlic.
 3. Rinse the fresh parsley and mint, drain them well, then chop them.
 4. Tip the kidney beans into a sieve, rinse thoroughly under cold water and leave to drain completely.
-5. Heat 1 tablespoon of the olive oil in a frying pan. Add the drained beans, the chopped garlic and the ground cumin. Season with salt and pepper to taste and toast over medium heat for 4–5 minutes, until the spices become fragrant and the beans are warmed through. Take off the heat and leave to cool until lukewarm.
+5. Heat 1 tablespoon of the olive oil in a frying pan. Add the drained beans, the chopped garlic and the ground cumin. Season with pepper to taste and toast over medium heat for 4–5 minutes, until the spices become fragrant and the beans are warmed through. Take off the heat and leave to cool until lukewarm.
 6. In a large salad bowl, mix the prepared cucumber, cherry tomatoes, red onion and two thirds of the chopped herbs.
 7. Fold in the lukewarm spiced beans. Drizzle with the remaining olive oil and the freshly squeezed lemon juice, then toss gently.
 8. Divide the salad between bowls, crumble the creamy feta over the top and sprinkle with the reserved fresh parsley and mint. Serve warm or lukewarm.

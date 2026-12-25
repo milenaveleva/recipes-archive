@@ -92,16 +92,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 72.4
     fiber_g: 8.9
     sugar_g: 6.2
-    sodium_mg: 785
+    sodium_mg: 204
     availableCarb_g: 63.4
   glycemic:
     gi: 52
@@ -133,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,15 +134,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
+    nrf: 30.1
     nr: 36.3
-    lim: 10.6
+    lim: 6.2
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 5.9
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -166,7 +156,7 @@ nutrition:
   micronutrients:
     manganese: 125
     selenium: 121
-    copper: 57
+    copper: 56
     vitK: 40
     vitE: 34
     phosphorus: 31
@@ -233,9 +223,9 @@ createdAt: "2026-11-22"
 ## Method
 
 1. **Prep:** Wash the leeks thoroughly to remove any soil between the layers, then cut them into thin rounds. Peel the garlic cloves and chop them finely. Grate the zest of the organic lemon and squeeze out 1 tablespoon of its juice from it. Grate the Parmesan finely.
-2. **Cook and assemble:** Bring plenty of water to the boil in a large pot, add a little salt, then cook the penne al dente (1–2 minutes less than the packet time). Before draining, set aside 1–2 ladlefuls of starchy cooking water.
-3. In a deep frying pan over medium heat, warm together the 2 tablespoons of olive oil and half of the extra olive oil (15 g). Add the sliced leeks and a pinch of salt and sweat over low heat for 8–10 minutes, until the leeks are completely soft and silky with a sweet aroma. Add the garlic and fry for another 1 minute, taking care that it does not brown.
-4. Pour the plant-based cooking cream and 1 ladleful of cooking water into the pan and simmer over low heat for 2 minutes, until the sauce thickens creamily. Season with the lemon zest, 1 tablespoon of lemon juice, freshly ground black pepper and a little more salt if needed.
+2. **Cook and assemble:** Bring plenty of water to the boil in a large pot, then cook the penne al dente (1–2 minutes less than the packet time). Before draining, set aside 1–2 ladlefuls of starchy cooking water.
+3. In a deep frying pan over medium heat, warm together the 2 tablespoons of olive oil and half of the extra olive oil (15 g). Add the sliced leeks and sweat over low heat for 8–10 minutes, until the leeks are completely soft and silky with a sweet aroma. Add the garlic and fry for another 1 minute, taking care that it does not brown.
+4. Pour the plant-based cooking cream and 1 ladleful of cooking water into the pan and simmer over low heat for 2 minutes, until the sauce thickens creamily. Season with the lemon zest, 1 tablespoon of lemon juice and freshly ground black pepper if needed.
 5. Toss the cooked penne and the remaining extra olive oil (15 g) into the silky leek sauce. Turn off the heat, sprinkle in most of the grated Parmesan and toss energetically until the sauce coats the pasta as a glossy emulsion. If needed, add a little more pasta water for the perfect juicy texture.
 6. Serve the hot pasta in deep plates, topped with the remaining Parmesan, freshly ground black pepper and a little extra lemon zest.
 7. Always cook leeks slowly and patiently: in a mixture of oil and a little extra olive oil, the natural sugar of the vegetable caramelises beautifully without burning.

@@ -119,16 +119,6 @@ ingredients:
     fdcId: 84003239
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 720
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 82.1
     fiber_g: 10.1
     sugar_g: 12.2
-    sodium_mg: 947
+    sodium_mg: 871
     availableCarb_g: 72
   glycemic:
     gi: 51
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
-    nr: 49
-    lim: 8.5
+    nrf: 41
+    nr: 48.9
+    lim: 8
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 5.7
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "couscous"
@@ -249,8 +239,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Take the swordfish steaks out of the fridge 30 minutes before cooking so they come to room temperature. Pat them dry, then season both sides with salt and freshly ground pepper.
-2. For the sauce, chop the onion finely and slice the garlic. Cut the larger capers into smaller pieces (leave the small ones whole) and halve the olives. Heat a little oil in a frying pan and sweat the onion and garlic over medium heat until translucent. When the edges of the onion start to brown, add the peeled tomatoes, the capers and the olives. Season with salt and oregano. Simmer gently for about 10 minutes.
+1. Take the swordfish steaks out of the fridge 30 minutes before cooking so they come to room temperature. Pat them dry, then season both sides with freshly ground pepper.
+2. For the sauce, chop the onion finely and slice the garlic. Cut the larger capers into smaller pieces (leave the small ones whole) and halve the olives. Heat a little oil in a frying pan and sweat the onion and garlic over medium heat until translucent. When the edges of the onion start to brown, add the peeled tomatoes, the capers and the olives. Season with oregano. Simmer gently for about 10 minutes.
 3. Prepare the couscous according to the packet instructions. You can add a pinch of ground nutmeg to the cooking water for extra aroma.
 4. Heat a little oil in another frying pan over medium heat. Lay in the swordfish steaks and fry for 2–3 minutes per side, depending on their thickness. Take care not to overcook them or the fish will dry out (just like tuna).
 5. Serve immediately with the tomato sauce, a slice of lemon and a sprinkling of freshly chopped parsley.

@@ -100,15 +100,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 329
@@ -119,7 +110,7 @@ nutrition:
     carbs_g: 45.4
     fiber_g: 6.2
     sugar_g: 3.9
-    sodium_mg: 198
+    sodium_mg: 160
     availableCarb_g: 39.1
   glycemic:
     gi: 65
@@ -131,7 +122,7 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +134,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.4
+    nrf: 50.9
     nr: 54.8
-    lim: 4.4
+    lim: 3.9
     penalties:
       satFat: 1.8
       freeSugar: 0
-      sodium: 2.6
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -228,7 +219,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Finely grate the potatoes and carrot into a large bowl. Grate the zucchini more coarsely, salt it and leave it to release its juice. Meanwhile, crush the garlic and finely chop the onion.
-2. Squeeze the potato, zucchini and carrot thoroughly to get rid of the excess moisture. Mix them with the egg, tuna, flour, onion and garlic, then season with salt and pepper.
+1. Finely grate the potatoes and carrot into a large bowl. Grate the zucchini more coarsely and leave it to release its juice. Meanwhile, crush the garlic and finely chop the onion.
+2. Squeeze the potato, zucchini and carrot thoroughly to get rid of the excess moisture. Mix them with the egg, tuna, flour, onion and garlic, then season with pepper.
 3. Heat the oil in a non-stick frying pan. Shape the mixture into small patties (about 12 in total) and fry over a medium heat for 1–2 minutes on each side, until golden brown.
 4. Serve with a dip of plant-based sour cream and fresh herbs.

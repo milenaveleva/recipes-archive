@@ -65,16 +65,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Dough and cheese filling
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 150 g trappista cheese, grated
     group: Dough and cheese filling
     quantity: 150
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 56.7
     fiber_g: 8.1
     sugar_g: 2.3
-    sodium_mg: 1078
+    sodium_mg: 506
     availableCarb_g: 48.6
   glycemic:
     gi: 67
@@ -147,7 +137,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 15
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -159,13 +149,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.9
+    nrf: 19.8
     nr: 34.8
-    lim: 18.9
+    lim: 15
     penalties:
       satFat: 11.5
       freeSugar: 0
-      sodium: 7.4
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -246,7 +236,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl mix the whole-wheat flour, baking powder and salt. Add the yogurt and 1 tablespoon of the olive oil and knead for 3–4 minutes into a smooth, elastic dough. Leave to rest at room temperature for 10 minutes.
+1. In a bowl mix the whole-wheat flour and baking powder. Add the yogurt and 1 tablespoon of the olive oil and knead for 3–4 minutes into a smooth, elastic dough. Leave to rest at room temperature for 10 minutes.
 2. Meanwhile grate the trappista and the mozzarella, mix them in a small bowl and divide into 4 equal portions.
 3. Divide the rested dough into 4 equal pieces. On a floured surface roll each one into a disc about 15 cm across.
 4. Pile a portion of the cheese in the middle of each disc, gather the edges together in the centre and pinch them closed like a little bundle. Turn it seam side down and gently roll it back out into a flat disc about 5 mm thick.

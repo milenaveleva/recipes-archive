@@ -90,16 +90,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Vegetable spread
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Vegetable spread
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 32.3
     fiber_g: 5.9
     sugar_g: 7.3
-    sodium_mg: 384
+    sodium_mg: 345
     availableCarb_g: 25.5
   glycemic:
     gi: 60
@@ -159,8 +149,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -172,13 +162,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.1
+    nrf: 61.7
     nr: 72
-    lim: 10.9
+    lim: 10.3
     penalties:
       satFat: 4.3
       freeSugar: 1
-      sodium: 5.6
+      sodium: 5
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
@@ -261,10 +251,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. If the vegetables are left over from Sunday's soup, take them out of the fridge and drain them well. If you are using fresh vegetables, cook the peeled carrots, parsley root and celeriac until tender in lightly salted water or vegetable stock.
+1. If the vegetables are left over from Sunday's soup, take them out of the fridge and drain them well. If you are using fresh vegetables, cook the peeled carrots, parsley root and celeriac until tender in water or vegetable stock.
 2. Peel the hard-boiled eggs and chop them roughly. Crush the garlic.
 3. Put the drained cooked vegetables, the boiled eggs, olive oil, plant-based sour cream, mustard and crushed garlic into a food processor or mixing bowl.
-4. Season with salt and pepper to taste, then blend with the food processor or a stick blender into a smooth, silky but pleasantly thick spread. Taste, and add another drop of mustard or a pinch of salt if needed.
+4. Season with pepper to taste, then blend with the food processor or a stick blender into a smooth, silky but pleasantly thick spread. Taste, and add another drop of mustard if needed.
 5. Spoon the finished vegetable pâté into a bowl and cover it. Chill it for at least 15–20 minutes before serving, so the flavours come together and it firms slightly.
 6. Toast the sourdough slices in a frying pan or toaster until golden and crisp.
 7. Spread the warm toast generously with the cool vegetable pâté and sprinkle with finely chopped fresh parsley and a hint of sweet paprika.

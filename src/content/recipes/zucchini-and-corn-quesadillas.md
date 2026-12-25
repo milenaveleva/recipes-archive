@@ -69,16 +69,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: For frying and seasoning
     quantity: 1
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 66.1
     fiber_g: 14
     sugar_g: 14.2
-    sodium_mg: 2229
+    sodium_mg: 1085
     availableCarb_g: 52.1
   glycemic:
     gi: 54
@@ -120,25 +110,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 10
+    points: 4
     category: general
     version: "2023"
     coverage: 0.88
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 2
-    band: poor
-    nrf: 16.1
-    nr: 42.2
-    lim: 26.1
+    score: 3
+    band: low
+    nrf: 22
+    nr: 42.1
+    lim: 20.2
     penalties:
-      satFat: 14.1
+      satFat: 14.2
       freeSugar: 0.4
-      sodium: 11.6
+      sodium: 5.7
     coverage: 0.88
     energySources:
       - name: "cheddar"
@@ -214,9 +204,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the zucchini and grate it on the coarse side of a grater. Sprinkle with a little salt, leave for 5 minutes, then squeeze out the excess moisture thoroughly.
+1. Wash the zucchini and grate it on the coarse side of a grater. Leave for 5 minutes, then squeeze out the excess moisture thoroughly.
 2. Dice the red onion finely. Grate the cheddar.
-3. In a bowl, toss the squeezed zucchini, the corn, the chopped red onion and half of the grated cheddar. Season with salt and freshly ground black pepper.
+3. In a bowl, toss the squeezed zucchini, the corn, the chopped red onion and half of the grated cheddar. Season with freshly ground black pepper.
 4. Lay the tortillas on a clean work surface. Spread the vegetable and cheese filling over one half of each tortilla, sprinkle with the remaining cheddar, then fold the other half over into a half-moon.
 5. Heat a little olive oil in a large frying pan over a medium heat. Put in the filled quesadillas and cook for 2–3 minutes per side, until the tortillas are golden and crisp and the cheese has melted completely.
 6. Cut the quesadillas into triangles and serve with cool sour cream.

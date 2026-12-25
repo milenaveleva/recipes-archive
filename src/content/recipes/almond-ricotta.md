@@ -23,15 +23,6 @@ ingredients:
     fdcId: 170567
     matchConfidence: medium
     cooking: raw
-  - raw: 1½ tsp salt
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9.1
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1.5 l water
     quantity: 1.5
     unit: l
@@ -61,7 +52,7 @@ nutrition:
     carbs_g: 7.4
     fiber_g: 4.1
     sugar_g: 1.6
-    sodium_mg: 434
+    sodium_mg: 0
     availableCarb_g: 3.3
   glycemic:
     gi: 10
@@ -72,25 +63,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 18
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.2
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 53.2
+    nrf: 63.1
     nr: 66.5
-    lim: 13.4
+    lim: 3.4
     penalties:
       satFat: 3.3
       freeSugar: 0.2
-      sodium: 10
+      sodium: 0
     coverage: 1
     energySources:
       - name: "almonds"
@@ -146,7 +137,7 @@ createdAt: "2026-11-29"
 
 1. If the almonds have skins, blanch them for 1 minute, cool in iced water and slip off the skins.
 2. Soak the almonds in hot water for 20 minutes, or in cold water for at least 2 hours, then drain.
-3. Blend the almonds with the salt and the 1.5 l water until completely smooth, then squeeze the mixture through a nut-milk bag or cheesecloth.
+3. Blend the almonds with the 1.5 l water until completely smooth, then squeeze the mixture through a nut-milk bag or cheesecloth.
 4. Heat the almond milk in a pan to a gentle simmer, without letting it boil, and keep it there for 5–10 minutes, stirring all the time.
 5. Take the pan off the heat, gently stir in the lemon juice and leave to cool for about 2 hours, until curds form.
 6. Tip the curds into a cheesecloth-lined sieve, put a light weight on top and leave for about 1 hour to drain. Press into a mould if you want a firmer ricotta, and keep chilled.

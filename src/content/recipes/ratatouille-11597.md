@@ -86,16 +86,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 23.5
     fiber_g: 7.6
     sugar_g: 14.4
-    sodium_mg: 57
+    sodium_mg: 19
     availableCarb_g: 15.7
   glycemic:
     gi: 17
@@ -140,13 +130,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 66.5
+    nrf: 66.9
     nr: 73.1
-    lim: 6.7
+    lim: 6.2
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 0.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -229,5 +219,5 @@ createdAt: "2026-12-22"
 4. Add the peppers, cover and cook over low heat for 5 minutes. Then stir in the tomatoes and cook, covered, for another 5 minutes. Finally add the garlic and thyme and cook, covered, for 5 more minutes.
 5. Remove the lid, raise the heat and cook off all the excess liquid in the pan, then take it off the heat.
 6. Heat 4 tablespoons of olive oil in a frying pan over high heat and fry the zucchini for 5 minutes until golden. Tip it into a sieve so the excess oil drains off.
-7. Pour another 4 tablespoons of olive oil into the pan and fry the aubergine golden in 5 minutes too. Drain it as well. Finally, fold the fried zucchini and aubergine into the other vegetables in the saucepan, season with salt and pepper, and serve warm.
+7. Pour another 4 tablespoons of olive oil into the pan and fry the aubergine golden in 5 minutes too. Drain it as well. Finally, fold the fried zucchini and aubergine into the other vegetables in the saucepan, season with pepper, and serve warm.
 8. Ratatouille is even better the next day, reheated, because the flavours have had time to meld. It is an excellent accompaniment to grilled fish.

@@ -92,16 +92,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 422
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 22.6
     fiber_g: 3.4
     sugar_g: 5.6
-    sodium_mg: 1257
+    sodium_mg: 685
     availableCarb_g: 19.1
   glycemic:
     gi: 46
@@ -123,25 +113,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 58
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38
+    nrf: 43.8
     nr: 56.3
-    lim: 18.3
+    lim: 12.4
     penalties:
       satFat: 5.4
       freeSugar: 0
-      sodium: 13
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -165,8 +155,8 @@ nutrition:
     phosphorus: 26
     pantothenicAcid: 22
     vitC: 21
-    potassium: 21
     riboflavin: 20
+    potassium: 20
     manganese: 20
     thiamin: 18
     folate: 18
@@ -220,7 +210,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the carrots and slice them into thin rounds. Peel the potatoes and cut them into small cubes. Slice the leek into thin rings.
-2. Heat the olive oil in a large pan over medium heat. Add the carrots, potatoes and leek and fry for 4–5 minutes. Pour in the fish stock, season with salt and pepper, and bring to the boil. Turn the heat down and simmer for 13–15 minutes, until the vegetables are tender.
+2. Heat the olive oil in a large pan over medium heat. Add the carrots, potatoes and leek and fry for 4–5 minutes. Pour in the fish stock, season with pepper, and bring to the boil. Turn the heat down and simmer for 13–15 minutes, until the vegetables are tender.
 3. Meanwhile, chop the dill finely and cut the salmon into cubes of about 2 × 2 cm.
 4. When the cooking time is up, add the cream, the salmon cubes and the dill to the soup. Cook for another 3–4 minutes over medium heat, until the salmon is cooked through.
 5. Turn off the heat, ladle the soup into bowls and serve fresh.

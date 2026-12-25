@@ -45,16 +45,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt
-    group: Crust
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 250 g apple, roughly diced
     group: Filling
     quantity: 250
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 33.9
     fiber_g: 3.6
     sugar_g: 28.6
-    sodium_mg: 49
+    sodium_mg: 1
     availableCarb_g: 30
   glycemic:
     gi: 47
@@ -171,13 +161,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.4
+    nrf: 15.7
     nr: 25.7
-    lim: 11.4
+    lim: 10
     penalties:
       satFat: 1.9
       freeSugar: 8.1
-      sodium: 1.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "pitted dates"
@@ -244,7 +234,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Crust: pulse the walnuts, the 2 cups of dates, the rosemary (keep a pinch back) and the salt in a food processor until the mixture sticks together.
+1. Crust: pulse the walnuts, the 2 cups of dates, the rosemary (keep a pinch back) in a food processor until the mixture sticks together.
 2. Line a 12-hole mini muffin tin with cling film and press the crust into each hole to form little cups. Cover and freeze while you make the filling.
 3. Filling: pulse the roughly diced apple with the remaining dates, half the lemon juice, the ginger and the cinnamon until combined, then stir in the finely diced apple. Spoon into the crust cups.
 4. Topping: blend the coconut meat with the rest of the lemon juice until smooth.

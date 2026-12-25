@@ -76,15 +76,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 6 small squares vegan dark chocolate (30 g)
     quantity: 6
     unit: small
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 31.7
     fiber_g: 4.4
     sugar_g: 11.5
-    sodium_mg: 93
+    sodium_mg: 68
     availableCarb_g: 27.2
   glycemic:
     gi: 64
@@ -125,8 +116,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -137,13 +128,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.3
+    nrf: 18.8
     nr: 34.1
-    lim: 15.8
+    lim: 15.4
     penalties:
       satFat: 5.7
       freeSugar: 8.4
-      sodium: 1.7
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -208,6 +199,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and lightly grease 6 muffin tins with olive oil, or line them with paper cases.
-2. In a large bowl mix the dry ingredients: the flour, baking powder and cocoa powder, making sure there are no lumps. Then pour in the soy milk, the olive oil, the honey and the salt and stir until smooth.
+2. In a large bowl mix the dry ingredients: the flour, baking powder and cocoa powder, making sure there are no lumps. Then pour in the soy milk, the olive oil and the honey and stir until smooth.
 3. Spoon the batter into the tins, leaving about 2 cm below the rim. Now for the chocolate magic: press a square of vegan chocolate into the centre of each muffin.
 4. Bake for exactly 8 minutes, until the tops start to brown. Take them out of the oven and let them rest for 3–4 minutes before serving. Serve with fresh berries.

@@ -95,15 +95,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -132,7 +123,7 @@ nutrition:
     carbs_g: 2.6
     fiber_g: 1.3
     sugar_g: 0.6
-    sodium_mg: 111
+    sodium_mg: 16
     availableCarb_g: 1.3
   glycemic:
     gi: 19
@@ -143,26 +134,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 23
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 0.9
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.8
-    nr: 56
-    lim: 19.2
+    nrf: 44
+    nr: 55.9
+    lim: 11.9
     penalties:
       satFat: 10.6
       freeSugar: 0.1
-      sodium: 8.5
+      sodium: 1.2
     coverage: 0.9
     energySources:
       - name: "avocado"
@@ -223,6 +214,6 @@ createdAt: "2026-12-22"
 
 1. Let the cream cheese soften at room temperature while you chop everything else.
 2. Beat the cream cheese until smooth, then fold in the avocado, spinach, spring onion greens, coriander, green pepper, oil, tomato and lime juice.
-3. Season with the salt, pepper and as much chilli as you like.
+3. Season with the pepper and as much chilli as you like.
 4. A few quick pulses in a food processor chops and mixes everything in one go.
 5. Press cling film onto the surface before chilling to stop it browning; it also freezes well in portions.

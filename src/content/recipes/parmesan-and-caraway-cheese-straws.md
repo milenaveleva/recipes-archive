@@ -1,6 +1,6 @@
 ---
 title: Parmesan and Caraway Cheese Straws
-description: Crisp, crumbly cheese straws made with Parmesan and brushed with egg, then sprinkled with whole caraway seeds and coarse salt.
+description: Crisp, crumbly cheese straws made with Parmesan and brushed with egg, then sprinkled with whole caraway seeds.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_12876_1777233797472_parmesan-cheese-straws-with-cumin_803d9dfd.jpg
 source:
   name: kifli.hu
@@ -76,25 +76,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp coarse salt, for sprinkling
-    quantity: 1
-    unit: tsp
-    item: coarse salt
-    note: for sprinkling
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp caraway seeds, for sprinkling
     quantity: 1
     unit: tsp
@@ -115,7 +96,7 @@ nutrition:
     carbs_g: 9.7
     fiber_g: 1.4
     sugar_g: 0.2
-    sodium_mg: 460
+    sodium_mg: 216
     availableCarb_g: 8.4
   glycemic:
     gi: 66
@@ -126,25 +107,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: E
-    points: 26
+    grade: D
+    points: 17
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 14.4
+    score: 3
+    band: low
+    nrf: 21.6
     nr: 35.7
-    lim: 21.3
+    lim: 14.1
     penalties:
       satFat: 7.8
       freeSugar: 0
-      sodium: 13.5
+      sodium: 6.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -158,7 +139,7 @@ nutrition:
   micronutrients:
     phosphorus: 22
     manganese: 19
-    calcium: 17
+    calcium: 16
     selenium: 11
   processing:
     minimallyProcessedPct: 82.9
@@ -206,8 +187,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Knead the flour, olive oil, oat milk, one egg yolk, salt, grated Parmesan and baking powder into a smooth dough. Wrap in cling film and rest in the fridge for at least 1 hour.
+1. Knead the flour, olive oil, oat milk, one egg yolk, grated Parmesan and baking powder into a smooth dough. Wrap in cling film and rest in the fridge for at least 1 hour.
 2. After resting, let the dough soften a little, then roll it out into a rectangle on a floured surface.
 3. Cut the dough into sticks of whatever size you like and lay them on a baking tray lined with baking paper.
-4. Brush the tops with the remaining egg yolk and sprinkle with caraway seeds and coarse salt (and extra cheese if you like). Bake in a preheated oven at 200 °C for about 12 minutes, until golden and crisp.
+4. Brush the tops with the remaining egg yolk and sprinkle with caraway seeds (and extra cheese if you like). Bake in a preheated oven at 200 °C for about 12 minutes, until golden and crisp.
 5. Make the dough the evening before for an even more crumbly result.

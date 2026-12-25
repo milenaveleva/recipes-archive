@@ -86,17 +86,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt, for the pasta water
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    note: for the pasta water
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 503
@@ -107,7 +96,7 @@ nutrition:
     carbs_g: 65.9
     fiber_g: 9.6
     sugar_g: 6.9
-    sodium_mg: 814
+    sodium_mg: 775
     availableCarb_g: 56.4
   glycemic:
     gi: 47
@@ -128,15 +117,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26
+    nrf: 26.3
     nr: 40.2
-    lim: 14.3
+    lim: 13.9
     penalties:
       satFat: 7.2
       freeSugar: 0.1
-      sodium: 7
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -215,6 +204,6 @@ createdAt: "2026-12-22"
 3. Push the tomatoes to the edges of the dish and put the feta in the middle in one piece.
 4. Drizzle the feta with the remaining 1 tbsp olive oil.
 5. Bake for about 30 minutes, until the feta has softened and the tomatoes are nicely roasted.
-6. Meanwhile cook the pasta in salted water according to the packet instructions.
+6. Meanwhile cook the pasta in water according to the packet instructions.
 7. Take the dish out of the oven and crush the cheese and tomatoes with a fork, then stir until creamy. Add the cooked pasta, toss well and finish with fresh basil leaves.
 8. Use a good-quality, authentic Greek feta for the creamiest result.

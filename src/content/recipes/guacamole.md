@@ -69,15 +69,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 135
@@ -88,7 +79,7 @@ nutrition:
     carbs_g: 8.3
     fiber_g: 4.2
     sugar_g: 2.2
-    sodium_mg: 43
+    sodium_mg: 5
     availableCarb_g: 4.1
   glycemic:
     gi: 34
@@ -112,13 +103,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 52.4
-    lim: 9.5
+    nrf: 44.1
+    nr: 52.3
+    lim: 8.3
     penalties:
       satFat: 8
       freeSugar: 0.1
-      sodium: 1.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "avocados"
@@ -189,6 +180,6 @@ createdAt: "2026-11-14"
 
 1. Cut around the avocados along the pit, then separate the halves with a twisting motion. Remove the pit and spoon the flesh out of the skin into a bowl.
 2. Squeeze the lime juice over the avocado to keep its vibrant colour. Add the crushed garlic, then mash with a fork to a rustic or creamy consistency, as you like.
-3. Halve the jalapeño, remove the seeds and chop it finely. Cut the shallot and the tomato (with its core and seeds removed) into small dice. Mix the vegetables into the avocado, and finally season with salt and freshly ground pepper.
+3. Halve the jalapeño, remove the seeds and chop it finely. Cut the shallot and the tomato (with its core and seeds removed) into small dice. Mix the vegetables into the avocado, and finally season with freshly ground pepper.
 4. If you don't like heat, you can replace the jalapeño with bell pepper.
 5. Guacamole is best when it rests in the fridge for 30 minutes before serving so the flavours blend.

@@ -93,15 +93,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -131,7 +122,7 @@ nutrition:
     carbs_g: 72.6
     fiber_g: 8.8
     sugar_g: 5.4
-    sodium_mg: 864
+    sodium_mg: 282
     availableCarb_g: 63.8
   glycemic:
     gi: 48
@@ -142,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.8
+    nrf: 27.3
     nr: 36.2
-    lim: 13.4
+    lim: 8.9
     penalties:
       satFat: 6.6
       freeSugar: 0.1
-      sodium: 6.8
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -243,9 +234,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and cooking the pasta:** Bring plenty of lightly salted water to a boil in a large pot. When it is boiling, add the dry penne and cook it 1 minute less than the package instructions so it stays pleasantly 'al dente'. Before draining, scoop out at least 150 ml of the cooking water for the sauce.
+1. **Preparation and cooking the pasta:** Bring plenty of water to a boil in a large pot. When it is boiling, add the dry penne and cook it 1 minute less than the package instructions so it stays pleasantly 'al dente'. Before draining, scoop out at least 150 ml of the cooking water for the sauce.
 2. Meanwhile, prepare the vegetables: clean the cremini mushrooms and cut them into neat wedges or thicker slices. Halve the leek lengthwise, wash thoroughly between the layers, then slice into half-moons. Finely chop the garlic.
-3. **Browning the vegetables and making the creamy ragù:** In a large, deep pan, heat the extra virgin olive oil over medium-high heat. Add the sliced mushrooms and brown them for 4-5 minutes until golden. Only salt and pepper them at the end of browning, so the mushrooms get a nice browned crust instead of releasing liquid.
+3. **Browning the vegetables and making the creamy ragù:** In a large, deep pan, heat the extra virgin olive oil over medium-high heat. Add the sliced mushrooms and brown them for 4-5 minutes until golden. Season them with pepper at the end of browning.
 4. Add the sliced leek, finely chopped garlic and the picked fresh thyme leaves to the pan. Cook for another 3-4 minutes until the leek is soft, sweet and translucent.
 5. Lower the heat, add the ricotta and two thirds of the reserved pasta water. Stir thoroughly until the ricotta coats the vegetables with the hot pasta water, forming a creamy, silky emulsion. Stir in two thirds of the finely grated Parmesan as well.
 6. **Assembly and serving:** Pour the drained penne straight into the pan with the creamy sauce. Toss thoroughly over high heat for half a minute so every ridge of the pasta absorbs the flavours. If the sauce seems thick, add a little more cooking water.

@@ -246,5 +246,5 @@ createdAt: "2026-11-29"
 1. Warm the olive oil in a soup pot and sauté the onion and garlic until translucent.
 2. Add the broccoli and zucchini and cook for a few minutes, stirring.
 3. Add the kale, spinach and broth, stir, cover and simmer for 15 minutes until the vegetables are tender.
-4. Add the nutritional yeast and coconut milk and blend until smooth, in a blender or with a stick blender. Season with salt and pepper.
+4. Add the nutritional yeast and coconut milk and blend until smooth, in a blender or with a stick blender. Season with pepper.
 5. Serve garnished with dill and a swirl of coconut milk.

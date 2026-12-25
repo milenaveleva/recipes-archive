@@ -168,13 +168,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -192,7 +185,7 @@ nutrition:
     carbs_g: 74
     fiber_g: 11.9
     sugar_g: 9.2
-    sodium_mg: 642
+    sodium_mg: 451
     availableCarb_g: 62
   glycemic:
     gi: 42
@@ -216,13 +209,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.5
+    nrf: 50.4
     nr: 57.8
-    lim: 8.3
+    lim: 7.3
     penalties:
       satFat: 4.6
       freeSugar: 0.5
-      sodium: 3.2
+      sodium: 2.3
     coverage: 0.89
     energySources:
       - name: "salmon fillets"
@@ -308,6 +301,6 @@ createdAt: "2026-12-22"
 1. Put the quinoa in a saucepan with just enough stock to cover it, bring to the boil, then simmer gently until the grains are tender and the liquid is absorbed. Spread it out in a large bowl to cool completely.
 2. Toast the cumin, coriander seeds and turmeric in a dry pan over a medium heat until they just begin to smoke, then tip them out.
 3. Heat a grill pan or barbecue and char the eggplant, green pepper and zucchini until soft and marked, then dice them.
-4. Add the charred vegetables, toasted spices, 2 tbsp olive oil, ginger, coriander, chives, spring onion greens and 80 ml lemon juice to the quinoa, season with salt and pepper and toss gently.
+4. Add the charred vegetables, toasted spices, 2 tbsp olive oil, ginger, coriander, chives, spring onion greens and 80 ml lemon juice to the quinoa, season with pepper and toss gently.
 5. Brush the salmon with the remaining 1 tbsp olive oil and grill over a medium heat for about 3 minutes a side.
 6. Divide the quinoa between two plates, set the salmon on top and squeeze over the remaining lemon juice.

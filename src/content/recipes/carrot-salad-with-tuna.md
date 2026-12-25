@@ -139,16 +139,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 354
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 40.9
     fiber_g: 6.9
     sugar_g: 21.4
-    sodium_mg: 492
+    sodium_mg: 416
     availableCarb_g: 33.2
   glycemic:
     gi: 39
@@ -183,13 +173,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 111.7
+    nrf: 112.6
     nr: 121.6
-    lim: 9.9
+    lim: 8.9
     penalties:
       satFat: 3
       freeSugar: 0.8
-      sodium: 6
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "peanuts"
@@ -270,7 +260,7 @@ createdAt: "2026-12-22"
 2. Toast the peanuts in a dry frying pan until golden, then chop them roughly.
 3. Drain the tuna thoroughly, then break it into smaller pieces in a bowl.
 4. Coarsely grate the carrots. Cut the pepper into thin strips and the spring onions into fine rings.
-5. Put the vegetables into a bowl, season with salt and pepper and mix. Press them lightly so they release a little juice.
+5. Put the vegetables into a bowl, season with pepper and mix. Press them lightly so they release a little juice.
 6. In a small bowl, stir the yogurt, ground ginger and soy sauce together until smooth.
 7. Add the lemon juice, raisins, croutons and half of the chopped peanuts to the vegetables and toss well.
 8. To serve, pile the tuna on top, sprinkle with the remaining peanuts and drizzle with the dressing.

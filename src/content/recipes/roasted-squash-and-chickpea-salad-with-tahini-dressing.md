@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3 tbsp lukewarm water
     group: Ingredients
     quantity: 3
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 53.4
     fiber_g: 11
     sugar_g: 12.8
-    sodium_mg: 777
+    sodium_mg: 739
     availableCarb_g: 42.5
   glycemic:
     gi: 44
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.7
+    nrf: 55
     nr: 69.1
-    lim: 14.4
+    lim: 14.1
     penalties:
       satFat: 7.8
       freeSugar: 0.1
-      sodium: 6.5
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -240,9 +230,9 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 200 °C (180 °C fan). Peel and deseed the squash and cut it into bite-sized cubes of about 2 cm. Rinse and drain the chickpeas well, then pat them dry with paper towels.
-3. Put the squash cubes and chickpeas on a baking tray. Drizzle with half of the olive oil, sprinkle with the ground cumin and a pinch of salt, and toss well.
+3. Put the squash cubes and chickpeas on a baking tray. Drizzle with half of the olive oil, sprinkle with the ground cumin, and toss well.
 4. Roast in the preheated oven for 25–30 minutes, until the squash is tender and lightly caramelised and the chickpeas are crisp.
-5. While the vegetables roast, make the tahini dressing: in a small bowl, whisk the tahini with the freshly squeezed lemon juice, the remaining olive oil, a pinch of salt and 2–3 tablespoons of lukewarm water until creamy and smooth.
+5. While the vegetables roast, make the tahini dressing: in a small bowl, whisk the tahini with the freshly squeezed lemon juice, the remaining olive oil and 2–3 tablespoons of lukewarm water until creamy and smooth.
 6. Remove the pomegranate seeds. Spread the baby spinach over a large bowl or platter as a bed, then pile the slightly cooled roasted squash and crisp chickpeas on top.
 7. Crumble the feta over the top, scatter with the pomegranate seeds and drizzle generously with the lemon-tahini dressing. Serve immediately.
 8. To remove pomegranate seeds easily, hold the halved fruit cut side down in your palm over a bowl and tap the skin firmly with a wooden spoon.

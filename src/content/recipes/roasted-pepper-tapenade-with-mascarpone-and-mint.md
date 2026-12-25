@@ -103,17 +103,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt (to taste)
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    note: to taste
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 532
@@ -124,7 +113,7 @@ nutrition:
     carbs_g: 35
     fiber_g: 5.4
     sugar_g: 13.1
-    sodium_mg: 230
+    sodium_mg: 191
     availableCarb_g: 28.4
   glycemic:
     gi: 44
@@ -148,13 +137,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.6
+    nrf: 84.9
     nr: 97.4
-    lim: 12.9
+    lim: 12.5
     penalties:
       satFat: 10.4
       freeSugar: 0.6
-      sodium: 1.9
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -234,9 +223,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 250 °C.
-2. Wash the peppers and pat them dry, then brush them all over with the olive oil for roasting and season with salt and pepper. Place them on a baking tray and roast in the preheated oven for 15 minutes.
+2. Wash the peppers and pat them dry, then brush them all over with the olive oil for roasting and season with pepper. Place them on a baking tray and roast in the preheated oven for 15 minutes.
 3. Meanwhile, peel the garlic, halve it lengthways, remove the green germ and chop finely. Finely chop 6 of the mint leaves for the dressing and set the rest aside for serving.
 4. Pour the extra virgin olive oil into a bowl, stir in the chopped garlic and the 6 chopped mint leaves, and set aside.
 5. Put the roasted peppers in a bowl, cover tightly with cling film and leave to steam for 5 minutes. Then peel off the skins with a knife. Cut off the tops, halve the peppers lengthways and remove the seeds. Rinse the flesh well under cold water, dry it, then cut it into roughly 0.5 cm dice.
-6. Add the diced peppers to the prepared dressing, season with salt and pepper to taste, and mix well.
+6. Add the diced peppers to the prepared dressing, season with pepper to taste, and mix well.
 7. Toast the ciabatta slices in a dry frying pan over a medium heat. Pile the pepper tapenade onto each slice, add a spoonful of mascarpone, garnish with the remaining fresh mint and finish with freshly ground pepper.

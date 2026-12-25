@@ -59,15 +59,6 @@ ingredients:
     fdcId: 169741
     matchConfidence: medium
     cooking: baked
-  - raw: 1/2 tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp baking powder
     quantity: 1
     unit: tsp
@@ -115,7 +106,7 @@ nutrition:
     carbs_g: 93.4
     fiber_g: 7.1
     sugar_g: 47.7
-    sodium_mg: 414
+    sodium_mg: 128
     availableCarb_g: 86.3
   glycemic:
     gi: 58
@@ -127,7 +118,7 @@ nutrition:
     measuredGiPct: 61
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -138,13 +129,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.9
+    nrf: 8.4
     nr: 25.3
-    lim: 19.4
+    lim: 16.9
     penalties:
       satFat: 1.5
       freeSugar: 14.3
-      sodium: 3.7
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
@@ -219,6 +210,6 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 180°C (350°F) and line a 23 × 13 cm (9 × 5 in) loaf tin with parchment.
 2. Mash the bananas well in a bowl, then stir in the honey, vanilla and almond milk.
-3. In a second bowl, whisk the oat flour, salt, baking powder and baking soda until there are no lumps. Add the banana mixture and fold together just until even, then fold in the blueberries with a few light strokes.
+3. In a second bowl, whisk the oat flour, baking powder and baking soda until there are no lumps. Add the banana mixture and fold together just until even, then fold in the blueberries with a few light strokes.
 4. Scrape the batter into the tin, scatter with walnuts if using, and bake for 40 minutes. Switch off the oven and leave the loaf inside for another 10 minutes.
 5. Cool completely in the tin before slicing.

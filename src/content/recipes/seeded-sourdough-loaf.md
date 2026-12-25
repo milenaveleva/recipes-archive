@@ -82,16 +82,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 2 tsp sea salt
-    group: Pantry staples
-    quantity: 2
-    unit: tsp
-    item: sea salt
-    grams: 10
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 182
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 28
     fiber_g: 4.9
     sugar_g: 0.3
-    sodium_mg: 321
+    sodium_mg: 3
     availableCarb_g: 23.1
   glycemic:
     gi: 70
@@ -113,25 +103,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.4
+    score: 5
+    band: moderate
+    nrf: 38.9
     nr: 41
-    lim: 9.7
+    lim: 2
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 7.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -179,7 +169,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -194,7 +183,7 @@ createdAt: "2026-12-22"
 
 1. Feed the starter 8 hours before you start kneading: mix 15 g starter with 50 g whole-wheat flour and 50 g water at room temperature (about 24°C).
 2. Autolyse: mix 280 g of the water with all the flour. It needs no real working, but no dry flour should remain in the bowl.
-3. Knead: add the salt, the starter and the remaining 20 g water, and knead by hand or machine until the dough is smooth.
+3. Knead: add the starter and the remaining 20 g water, and knead by hand or machine until the dough is smooth.
 4. Add the seeds: rest the dough for 20 minutes, then add all the seeds at once and fold the dough over with wet hands. The seeds will not be evenly spread yet; don't worry.
 5. Fold: over the next 2–2½ hours, fold the dough three more times with wet hands, stretching the edges well. It gets more elastic with every fold. When it has roughly doubled and shows bubbles, it is time to shape and proof.
 6. Pre-shape and shape: turn the dough onto the counter, form a ball and let it rest for 20 minutes. Flip it, pat it out a little, stretch two sides and fold them over like a book. Place it seam-side down in an oiled loaf tin.

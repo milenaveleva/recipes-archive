@@ -80,16 +80,6 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Kaiserschmarrn base
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 500 g plums
     group: Cinnamon plums and serving
     quantity: 500
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 65.3
     fiber_g: 5.5
     sugar_g: 26.4
-    sodium_mg: 121
+    sodium_mg: 83
     availableCarb_g: 58.1
   glycemic:
     gi: 63
@@ -151,13 +141,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.5
+    nrf: 18.8
     nr: 27.8
-    lim: 9.3
+    lim: 9
     penalties:
       satFat: 3.4
       freeSugar: 4.8
-      sodium: 1.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat semolina"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the semolina, the flour and a pinch of salt, then pour in the milk. Stir well and leave at room temperature for 20–30 minutes so the semolina swells and softens.
+1. In a bowl, mix the semolina and the flour, then pour in the milk. Stir well and leave at room temperature for 20–30 minutes so the semolina swells and softens.
 2. Separate the eggs. Beat the yolks with 23 g of the 38 g honey and the finely grated zest of the washed lemon, then fold into the swollen semolina mixture. Whisk the egg whites to stiff peaks and gently fold them in with a wooden spoon or spatula to lighten the batter.
 3. Wash, halve and stone the plums. In a wide pan, heat 1 tbsp of the olive oil, then drizzle over the rest of the 38 g honey and the ground cinnamon.
 4. Add the plum halves to the spiced oil and cook over medium heat, shaking the pan, for 4–5 minutes until lightly caramelised and juicy but still holding their shape. Take off the heat and keep warm.

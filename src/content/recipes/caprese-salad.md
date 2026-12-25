@@ -49,15 +49,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -77,7 +68,7 @@ nutrition:
     carbs_g: 7.2
     fiber_g: 2.3
     sugar_g: 4.6
-    sodium_mg: 980
+    sodium_mg: 503
     availableCarb_g: 4.9
   glycemic:
     gi: 11
@@ -89,25 +80,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 10
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
     score: 2
     band: poor
-    nrf: 14.4
+    nrf: 18.1
     nr: 40.4
-    lim: 26
+    lim: 22.2
     penalties:
       satFat: 18.3
       freeSugar: 0
-      sodium: 7.7
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "buffalo mozzarella balls"
@@ -179,6 +170,6 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Cut the tomatoes into thin slices, and halve or quarter any cherry tomatoes.
-2. Season them lightly with salt and pepper.
+2. Season them lightly with pepper.
 3. To serve, pile the tomatoes into a bowl with the mozzarella in the middle, drizzle generously with good olive oil and scatter with fresh basil leaves.
 4. If you like, add a few drops of wine vinegar or lemon juice and use other fresh herbs. A few sun-dried tomatoes make a nice, more characterful addition. With a slice of whole-wheat sourdough toast it also works as a main course.

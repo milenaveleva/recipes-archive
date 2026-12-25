@@ -181,16 +181,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 459
@@ -201,7 +191,7 @@ nutrition:
     carbs_g: 75.4
     fiber_g: 15.2
     sugar_g: 16.6
-    sodium_mg: 1073
+    sodium_mg: 1035
     availableCarb_g: 59
   glycemic:
     gi: 39
@@ -225,13 +215,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.1
+    nrf: 78.4
     nr: 91.5
-    lim: 13.4
+    lim: 13
     penalties:
       satFat: 2.9
       freeSugar: 0.3
-      sodium: 10.2
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -315,7 +305,7 @@ createdAt: "2026-12-22"
 
 1. The day before, soak the kidney beans in plenty of cold water. Next day, drain, cover with fresh water and simmer for about 1 hour until tender, then drain and rinse.
 2. Prepare the vegetables: peel the onion and chop it finely. Slice the garlic thinly. Peel the carrots, celeriac and squash. Slice the carrots into rounds, dice the celeriac and cut the squash into larger cubes. Trim the green beans and cut them into pieces about 1 cm long.
-3. Heat the olive oil in a large pan and cook the onion until translucent. Add the garlic and fry briefly until fragrant. Add the carrots, celeriac and squash. Fry together briefly, then stir in the oregano, thyme and bay leaves. Season with salt and pepper.
+3. Heat the olive oil in a large pan and cook the onion until translucent. Add the garlic and fry briefly until fragrant. Add the carrots, celeriac and squash. Fry together briefly, then stir in the oregano, thyme and bay leaves. Season with pepper.
 4. Pour in the vegetable stock and add the chopped peeled tomatoes. Cover and simmer over low heat for about 20 minutes.
 5. After 20 minutes, add 200 ml water, the pasta and the green beans. Cook until the pasta is tender (about 10 minutes).
 6. Turn off the heat and stir in the tomato purée and the cooked kidney beans. Leave for a few minutes so the flavours meld and the beans warm through. Adjust the seasoning if needed. Serve sprinkled with fresh basil and grated Parmesan.

@@ -160,16 +160,6 @@ ingredients:
     fdcId: 81006019
     matchConfidence: medium
     cooking: raw
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -190,7 +180,7 @@ nutrition:
     carbs_g: 13.1
     fiber_g: 4.7
     sugar_g: 4.7
-    sodium_mg: 395
+    sodium_mg: 319
     availableCarb_g: 8.4
   glycemic:
     gi: 26
@@ -202,25 +192,25 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
+    nrf: 43.5
     nr: 53
-    lim: 10.3
+    lim: 9.5
     penalties:
       satFat: 6.3
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -303,8 +293,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First make the pesto. Take 150 g peas and let them thaw at room temperature. In a tall container combine the peas, the parmesan, 2 crushed garlic cloves, the fresh basil, the mint and 3½ tbsp olive oil. Blend smooth with a stick blender. Stir in 1 tbsp lemon juice and season with salt to taste. Set aside.
-2. Season the fish fillets with salt and pepper and drizzle with the remaining lemon juice. In a frying pan heat 1 tbsp olive oil with ¾ tbsp more. Fry the fish until golden, about 3–4 minutes per side. Take off the heat, put a tablespoon of pesto on each fillet, cover and let the pesto warm through.
-3. Peel and slice the remaining 3 garlic cloves. Fry the garlic in ¾ tbsp olive oil until golden, add the remaining 150 g peas and stir-fry over high heat for a few minutes. The peas should stay crunchy and bright green. Season with salt and pepper.
+1. First make the pesto. Take 150 g peas and let them thaw at room temperature. In a tall container combine the peas, the parmesan, 2 crushed garlic cloves, the fresh basil, the mint and 3½ tbsp olive oil. Blend smooth with a stick blender. Stir in 1 tbsp lemon juice. Set aside.
+2. Season the fish fillets with pepper and drizzle with the remaining lemon juice. In a frying pan heat 1 tbsp olive oil with ¾ tbsp more. Fry the fish until golden, about 3–4 minutes per side. Take off the heat, put a tablespoon of pesto on each fillet, cover and let the pesto warm through.
+3. Peel and slice the remaining 3 garlic cloves. Fry the garlic in ¾ tbsp olive oil until golden, add the remaining 150 g peas and stir-fry over high heat for a few minutes. The peas should stay crunchy and bright green. Season with pepper.
 4. Serve the pesto-topped fish with the sautéed peas and garnish with fresh pea shoots.
 5. Use any leftover pesto with pasta or on toast.

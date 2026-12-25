@@ -43,16 +43,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 165 ml lukewarm water
     group: Dough
     quantity: 165
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 68
     fiber_g: 12.8
     sugar_g: 7.9
-    sodium_mg: 46
+    sodium_mg: 8
     availableCarb_g: 54.4
   glycemic:
     gi: 64
@@ -151,13 +141,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.4
+    nrf: 62.8
     nr: 65.2
-    lim: 2.8
+    lim: 2.4
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -236,8 +226,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Wash the aubergine and kapia peppers and cut them into long, finger-thick strips. Peel the red onions and slice them into thin wedges; crush the garlic cloves.
-2. Spread the vegetables on a lined baking tray, drizzle with 1½ tbsp olive oil, sprinkle with the thyme, salt and black pepper and roast for 15–20 minutes, until softened and lightly caramelised.
-3. In a mixing bowl combine the flour with the yeast and a pinch of salt. Add about 160–170 ml lukewarm water and 1½ tbsp olive oil.
+2. Spread the vegetables on a lined baking tray, drizzle with 1½ tbsp olive oil, sprinkle with the thyme and black pepper and roast for 15–20 minutes, until softened and lightly caramelised.
+3. In a mixing bowl combine the flour with the yeast. Add about 160–170 ml lukewarm water and 1½ tbsp olive oil.
 4. Knead into a smooth, elastic dough for 8–10 minutes, then cover with a clean tea towel and leave in a warm place for 40–50 minutes, until doubled.
 5. On a floured surface roll the risen dough out into a thin oval or rectangle about 5 mm thick and transfer it carefully to a lined baking tray.
 6. Arrange the roasted aubergine, pepper and onion strips on top and drizzle with the remaining olive oil.

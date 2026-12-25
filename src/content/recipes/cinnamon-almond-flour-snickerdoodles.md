@@ -75,15 +75,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 37 g honey, for glazing
     quantity: 37
     unit: g
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 16.4
     fiber_g: 2.6
     sugar_g: 10.7
-    sodium_mg: 58
+    sodium_mg: 10
     availableCarb_g: 13.8
   glycemic:
     gi: 53
@@ -115,7 +106,7 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -126,13 +117,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.2
+    nrf: 27.1
     nr: 38.9
-    lim: 12.7
+    lim: 11.8
     penalties:
       satFat: 3.8
       freeSugar: 7.8
-      sodium: 1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -196,7 +187,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 175 °C and line a rimmed baking tray with baking paper. Put 1 tsp of the cinnamon in a saucer.
 2. Beat the olive oil, 105 g honey and vanilla together in a mixing bowl.
-3. Add the almond flour, arrowroot, the remaining 1 tsp cinnamon, baking powder and salt and beat until a soft dough comes together.
+3. Add the almond flour, arrowroot, the remaining 1 tsp cinnamon and baking powder and beat until a soft dough comes together.
 4. Roll 2 tbsp portions of dough into balls, set them on the tray and press each down to about 1 cm thick. Brush the tops thinly with the glazing honey and dust them with the reserved cinnamon.
 5. Bake for 14–16 minutes, until the bases are golden and the tops feel dry but still very soft. Let them cool completely on the tray.
 6. Leave them uncovered for the first day so they stay soft rather than soggy, then cover loosely.

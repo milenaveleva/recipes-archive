@@ -41,15 +41,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp sea salt
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 4 cups puffed brown rice cereal
     quantity: 4
     unit: cups
@@ -69,7 +60,7 @@ nutrition:
     carbs_g: 26.7
     fiber_g: 0.8
     sugar_g: 15.6
-    sodium_mg: 67
+    sodium_mg: 4
     availableCarb_g: 25.9
   glycemic:
     gi: 53
@@ -81,24 +72,24 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: E
-    points: 20
+    points: 19
     category: general
     version: "2023"
     coverage: 0.59
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -16.5
+    nrf: -15.2
     nr: 16.6
-    lim: 33.1
+    lim: 31.7
     penalties:
       satFat: 4.7
-      freeSugar: 26.9
-      sodium: 1.5
+      freeSugar: 27
+      sodium: 0.1
     coverage: 0.59
     energySources:
       - name: "raw cashew butter"
@@ -139,7 +130,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -153,7 +143,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Line a 23 cm square dish with parchment.
-2. In a large bowl, stir the honey, cashew butter, vanilla and salt together until smooth.
+2. In a large bowl, stir the honey, cashew butter and vanilla together until smooth.
 3. Add the puffed rice and fold with a spatula until every grain is coated.
 4. Tip the mixture into the dish and press it down firmly into an even layer.
 5. Chill for at least 1 hour, until firm, then lift out and cut into 9 bars. Keep them in the fridge.

@@ -102,16 +102,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Soup base
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Soup base
     quantity: 1
@@ -161,7 +151,7 @@ nutrition:
     carbs_g: 54.1
     fiber_g: 5.1
     sugar_g: 7.3
-    sodium_mg: 1672
+    sodium_mg: 1100
     availableCarb_g: 49
   glycemic:
     gi: 60
@@ -173,25 +163,25 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 36
-    lim: 21.7
+    nrf: 18.6
+    nr: 35.9
+    lim: 17.3
     penalties:
       satFat: 8.7
       freeSugar: 0.2
-      sodium: 12.8
+      sodium: 8.4
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -276,7 +266,7 @@ createdAt: "2026-12-22"
 
 1. Wash the leeks thoroughly and slice them into thin rings. Clean and slice the cremini mushrooms. Finely chop the garlic.
 2. Heat the olive oil in a heavy-based pot or saucepan. Add the sliced leeks and cook over medium heat for 8–10 minutes until soft and lightly golden.
-3. Add the mushrooms and garlic. Fry over higher heat for 5–6 minutes, until the mushrooms release their juices and then take on a nice brown colour. Season with salt and pepper and add the fresh thyme.
+3. Add the mushrooms and garlic. Fry over higher heat for 5–6 minutes, until the mushrooms release their juices and then take on a nice brown colour. Season with pepper and add the fresh thyme.
 4. Pour the broth over the browned mushrooms and boil for 2–3 minutes until it reduces.
 5. Add the hot vegetable broth, cover and simmer gently for 15 minutes so the flavours come together perfectly.
 6. Take the soup off the heat and pour in the cooking cream. For a creamier texture, blend a third of it with a stick blender, so the soup is silky but still has plenty of mushroom pieces.

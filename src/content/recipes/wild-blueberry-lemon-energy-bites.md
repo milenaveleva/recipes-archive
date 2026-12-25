@@ -65,15 +65,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp alcohol-free vanilla extract
     quantity: 1
     unit: tsp
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 16.3
     fiber_g: 3.6
     sugar_g: 10.6
-    sodium_mg: 57
+    sodium_mg: 10
     availableCarb_g: 12.7
   glycemic:
     gi: 57
@@ -104,8 +95,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 34
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -116,13 +107,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.8
+    nrf: 50.8
     nr: 69.6
-    lim: 20.8
+    lim: 18.8
     penalties:
       satFat: 18.3
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 0.4
     coverage: 0.56
     energySources:
       - name: "shredded coconut"

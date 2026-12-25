@@ -75,16 +75,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 372
@@ -95,7 +85,7 @@ nutrition:
     carbs_g: 17.3
     fiber_g: 5.9
     sugar_g: 7.8
-    sodium_mg: 780
+    sodium_mg: 207
     availableCarb_g: 7.9
   glycemic:
     gi: 10
@@ -107,25 +97,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64.3
+    nrf: 71
     nr: 80.9
-    lim: 16.6
+    lim: 9.9
     penalties:
       satFat: 7.5
       freeSugar: 0
-      sodium: 9.1
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "eggs"
@@ -210,9 +200,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Break the cauliflower into small florets and cook them in lightly salted boiling water until tender. Let the cooked cauliflower cool, then chop it into small pieces.
-2. Chop the onion finely. Crack the eggs into a bowl, beat them with the cream using a fork, and season with salt and freshly ground black pepper.
+1. Break the cauliflower into small florets and cook them in boiling water until tender. Let the cooked cauliflower cool, then chop it into small pieces.
+2. Chop the onion finely. Crack the eggs into a bowl, beat them with the cream using a fork, and season with freshly ground black pepper.
 3. Heat the olive oil in a frying pan over medium heat, add the onion and cook, stirring often, until translucent. Add the cauliflower, pour the egg mixture over it, turn the heat down and stir continuously until the eggs set.
 4. Serve with boiled potatoes sprinkled with fresh chives or parsley.
-5. Salt the cauliflower cooking water well; it brings out the flavour of the vegetable.
-6. The eggs cook quickly: do not overcook them in the pan so they stay juicy.
+5. The eggs cook quickly: do not overcook them in the pan so they stay juicy.

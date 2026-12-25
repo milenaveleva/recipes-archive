@@ -93,16 +93,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Seasoning and pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Seasoning and pantry
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 38.1
     fiber_g: 5.9
     sugar_g: 4.7
-    sodium_mg: 1982
+    sodium_mg: 1905
     availableCarb_g: 32.1
   glycemic:
     gi: 55
@@ -147,13 +137,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.2
+    nrf: 14.7
     nr: 40.3
-    lim: 26.1
+    lim: 25.6
     penalties:
       satFat: 12.2
       freeSugar: 0.9
-      sodium: 13
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "sheep's curd cheese"
@@ -228,7 +218,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the sheep's curd cheese and the sour cream until smooth with a pinch of salt and some freshly ground black pepper. Stir in half of the finely chopped spring onion greens.
+1. In a bowl, mix the sheep's curd cheese and the sour cream until smooth with a pinch of some freshly ground black pepper. Stir in half of the finely chopped spring onion greens.
 2. Heat half of the olive oil in a frying pan and toast the 4 slices of milk bread on both sides until golden and crisp.
 3. Bring a small pan of water to the boil, add the vinegar, then turn the heat down to a gentle simmer. Stir the water with a spoon to make a gentle whirlpool and slide in the 4 cracked eggs one at a time. Cook for exactly 3–3½ minutes until the whites have set but the yolks are still perfectly runny, then lift out carefully with a slotted spoon.
 4. Warm the remaining olive oil, stir in the paprika and take off the heat.

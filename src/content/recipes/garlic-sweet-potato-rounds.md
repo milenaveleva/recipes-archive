@@ -42,13 +42,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: baked
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 15 g parsley, fresh, roughly chopped
     quantity: 15
     unit: g
@@ -68,7 +61,7 @@ nutrition:
     carbs_g: 55.7
     fiber_g: 5.4
     sugar_g: 11.9
-    sodium_mg: 286
+    sodium_mg: 95
     availableCarb_g: 50.3
   glycemic:
     gi: 46
@@ -79,8 +72,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -92,13 +85,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 87.8
+    nrf: 91.1
     nr: 93.5
-    lim: 5.7
+    lim: 2.4
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 4.9
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -170,5 +163,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the sweet potato rounds in a covered steamer over boiling water for 15–20 minutes until tender, then let them cool enough to handle.
-2. Heat the oven grill to high and line a tray with parchment. Set the rounds on it and press each one down lightly with a fork or the base of a glass. Brush with the olive oil and sprinkle with garlic powder and salt, if using.
+2. Heat the oven grill to high and line a tray with parchment. Set the rounds on it and press each one down lightly with a fork or the base of a glass. Brush with the olive oil and sprinkle with garlic powder.
 3. Grill for about 15 minutes until golden and crisp at the edges, top with the parsley and serve hot.

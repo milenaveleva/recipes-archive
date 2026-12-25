@@ -97,13 +97,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -121,7 +114,7 @@ nutrition:
     carbs_g: 36
     fiber_g: 5.7
     sugar_g: 1.2
-    sodium_mg: 589
+    sodium_mg: 398
     availableCarb_g: 30.2
   glycemic:
     gi: 64
@@ -132,8 +125,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -145,13 +138,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.7
+    nrf: 23.2
     nr: 37
-    lim: 16.3
+    lim: 13.8
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 7.8
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
@@ -231,7 +224,7 @@ createdAt: "2026-11-14"
 1. Clean the mushrooms but do not soak them in water.
 2. Cut the mushroom caps into slices or wedges.
 3. Put the olive oil in a pan and sauté the finely chopped onion and crushed garlic.
-4. Add the mushrooms, season with salt and pepper, and cook until all their liquid has cooked off.
+4. Add the mushrooms, season with pepper, and cook until all their liquid has cooked off.
 5. Season with a few drops of balsamic vinegar and fresh thyme.
 6. Pile the mushroom ragout on the toast and sprinkle generously with cheddar.
 7. Put under the grill or in a hot oven until the cheese melts.

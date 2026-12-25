@@ -100,16 +100,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Cooking and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Cooking and seasoning
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 31.6
     fiber_g: 5.8
     sugar_g: 7.7
-    sodium_mg: 1016
+    sodium_mg: 444
     availableCarb_g: 20.3
   glycemic:
     gi: 17
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.9
+    nrf: 41.2
     nr: 50.5
-    lim: 15.6
+    lim: 9.3
     penalties:
       satFat: 4.4
       freeSugar: 0.1
-      sodium: 11.1
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "celeriac roots"
@@ -249,12 +239,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 190 °C (fan). Peel the celeriac thoroughly, then cut it into handsome slices (steaks) about 2–2.5 cm thick. Season both sides lightly with salt and pepper.
+1. Preheat the oven to 190 °C (fan). Peel the celeriac thoroughly, then cut it into handsome slices (steaks) about 2–2.5 cm thick. Season both sides lightly with pepper.
 2. In an ovenproof frying pan, heat 2 tablespoons of the sunflower oil and 1½ tablespoons of the olive oil. Add the celeriac slices and sear over medium-high heat until golden brown on both sides (about 3–4 minutes per side). Add half the crushed garlic and the thyme, then baste the steaks with the sizzling seasoned oil.
 3. Pour 100 ml of warm vegetable stock under the celeriac, then transfer the pan to the preheated oven (or move everything to a baking tray) and roast for 25–30 minutes until the celeriac is meltingly tender inside and caramelised outside.
 4. While the celeriac roasts, clean and slice the cremini mushrooms. Finely chop the onion.
 5. In another frying pan, heat the remaining tablespoon of sunflower oil and 1½ tablespoons of olive oil. Add the chopped onion and soften for 3–4 minutes until translucent. Add the remaining crushed garlic and the sliced mushrooms. Fry over high heat until the mushrooms release their liquid, it evaporates, and they take on a nice brown colour.
-6. Pour in the remaining 150 ml of vegetable stock and the plant-based cooking cream. Season with salt and pepper to taste, bring to the boil, then simmer gently for 5–6 minutes until reduced to a silky sauce.
+6. Pour in the remaining 150 ml of vegetable stock and the plant-based cooking cream. Season with pepper to taste, bring to the boil, then simmer gently for 5–6 minutes until reduced to a silky sauce.
 7. Place the hot, tender celeriac steaks on plates, spoon over the rich, creamy mushroom sauce and sprinkle with freshly chopped parsley.
 8. For a deeper, woodland flavour, soak a few dried porcini in the stock alongside the cremini.
 9. The celeriac steak is a satisfying main on its own, but a light green salad or a potato mash goes beautifully with it.

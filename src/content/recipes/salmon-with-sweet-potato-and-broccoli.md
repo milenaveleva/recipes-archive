@@ -94,15 +94,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 429
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 24.6
     fiber_g: 3.6
     sugar_g: 6.1
-    sodium_mg: 243
+    sodium_mg: 205
     availableCarb_g: 20.7
   glycemic:
     gi: 31
@@ -125,7 +116,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +127,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.6
+    nrf: 51
     nr: 63.2
-    lim: 12.6
+    lim: 12.2
     penalties:
       satFat: 10.1
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -224,7 +215,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Preheat the oven to 180-185 °C. Prepare a roughly 20 × 30 cm baking tray or dish and line it with baking paper.
-2. Peel the sweet potato and cut it into thin slices. Break the broccoli into florets and cut half of the lemon into thin rounds. Warm the olive oil in a small saucepan over low heat (about 1-2 minutes). Put the sweet potato and lemon slices and the broccoli florets in the tray, sprinkle with salt, pepper and ground chilli, pour over the warm olive oil and toss thoroughly. Lay the salmon fillets on top of the vegetable mixture and season them with salt and pepper as well. Slide the tray into the oven and bake for 20-25 minutes at 180-185 °C.
+2. Peel the sweet potato and cut it into thin slices. Break the broccoli into florets and cut half of the lemon into thin rounds. Warm the olive oil in a small saucepan over low heat (about 1-2 minutes). Put the sweet potato and lemon slices and the broccoli florets in the tray, sprinkle with pepper and ground chilli, pour over the warm olive oil and toss thoroughly. Lay the salmon fillets on top of the vegetable mixture and season them with pepper as well. Slide the tray into the oven and bake for 20-25 minutes at 180-185 °C.
 3. While the salmon bakes, roughly chop the parsley and crumble the cream cheese.
 4. When the salmon and vegetables are done, take the tray out of the oven. Sprinkle the top with the crumbled cheese and fresh parsley and serve immediately.
 5. Cut the other half of the lemon into wedges and serve it with the salmon, so everyone can squeeze more fresh lemon juice over the fish to taste.

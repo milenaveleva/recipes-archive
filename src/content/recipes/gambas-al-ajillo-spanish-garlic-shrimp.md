@@ -59,13 +59,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: ground black pepper, to taste
     item: ground black pepper
     note: to taste
@@ -83,7 +76,7 @@ nutrition:
     carbs_g: 1.9
     fiber_g: 0.4
     sugar_g: 0.2
-    sodium_mg: 341
+    sodium_mg: 151
     availableCarb_g: 1.5
   glycemic:
     gi: 48
@@ -94,8 +87,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -105,15 +98,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.5
+    nrf: 26.7
     nr: 34.1
-    lim: 9.6
+    lim: 7.3
     penalties:
       satFat: 5.5
       freeSugar: 0
-      sodium: 4
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -181,5 +174,5 @@ createdAt: "2026-11-14"
 1. If using raw shrimp, peel them (you can leave the tail on for easier serving) and remove the vein. If using pre-cooked shrimp, simply rinse and pat dry.
 2. Peel the garlic and slice it thinly. Cut the chilli into thin rings (if you prefer it less spicy, remove the seeds or use less).
 3. Heat the olive oil in a large pan over medium heat. Add the garlic slices and chilli and fry until the garlic just begins to turn golden. Watch it constantly, as garlic burns easily and turns bitter!
-4. As soon as the garlic is golden, add the shrimp and season with salt and pepper. If using raw shrimp, cook about 2–3 minutes per side until pink and firm. If using pre-cooked shrimp, just heat them for 1 minute on each side in the seasoned oil.
+4. As soon as the garlic is golden, add the shrimp and season with pepper. If using raw shrimp, cook about 2–3 minutes per side until pink and firm. If using pre-cooked shrimp, just heat them for 1 minute on each side in the seasoned oil.
 5. Serve immediately, sprinkled generously with freshly chopped parsley. Offer fresh whole-wheat baguette alongside for dipping in the delicious oil!

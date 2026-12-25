@@ -89,15 +89,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -117,7 +108,7 @@ nutrition:
     carbs_g: 11.3
     fiber_g: 4
     sugar_g: 4.4
-    sodium_mg: 284
+    sodium_mg: 245
     availableCarb_g: 7.2
   glycemic:
     gi: 14
@@ -141,13 +132,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.2
+    nrf: 26.9
     nr: 40.2
-    lim: 13.9
+    lim: 13.3
     penalties:
       satFat: 8.7
       freeSugar: 0.2
-      sodium: 5
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "ripe avocados"
@@ -230,6 +221,6 @@ createdAt: "2026-12-22"
 3. Squeeze the lime and peel the garlic clove.
 4. Put the avocado, cucumber, Greek yogurt, garlic, dill and mint into a blender.
 5. Pour in the cold vegetable stock, the olive oil and the lime juice.
-6. Season with salt and black pepper and blend until completely smooth and creamy.
+6. Season with black pepper and blend until completely smooth and creamy.
 7. Chill in the fridge for at least 30 minutes. Serve garnished with fresh dill, diced cucumber and a few drops of olive oil.
 8. For an even more refreshing soup, drop a few ice cubes into the bowls just before serving.

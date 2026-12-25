@@ -79,15 +79,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1/2 tsp ground black pepper
     quantity: 0.5
     unit: tsp
@@ -107,7 +98,7 @@ nutrition:
     carbs_g: 6.4
     fiber_g: 1.2
     sugar_g: 0.7
-    sodium_mg: 1391
+    sodium_mg: 247
     availableCarb_g: 5.2
   glycemic:
     gi: 39
@@ -118,26 +109,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 49
   nutriScore:
-    grade: D
-    points: 11
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 26.3
-    nr: 45.2
-    lim: 18.9
+    score: 5
+    band: moderate
+    nrf: 36.9
+    nr: 45.1
+    lim: 8.2
     penalties:
       satFat: 5.8
       freeSugar: 0.1
-      sodium: 13
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole trout, cleaned"
@@ -217,7 +208,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the cleaned, gutted trout well in cold water, then pat them completely dry inside and out with kitchen paper. Make 2–3 shallow diagonal cuts on both sides.
-2. Season the fish inside and out with the salt and pepper, then turn them lightly in the flour and gently shake off the excess.
+2. Season the fish inside and out with the pepper, then turn them lightly in the flour and gently shake off the excess.
 3. Heat 3 tablespoons of the olive oil in a wide, heavy frying pan over medium heat. Lay in the trout and fry for about 4–5 minutes per side, until the skin is golden brown and crisp. Carefully lift the fish onto a warmed platter and keep warm.
 4. Add the remaining 1 tablespoon of olive oil to the oil left in the pan. Add the thinly sliced garlic and fry over low-medium heat for about 1 minute until fragrant and pale golden (do not let it burn).
 5. Pour the broth into the pan and bubble it over high heat for 2–3 minutes until the sauce thickens slightly. Take off the heat and stir in the finely chopped parsley.

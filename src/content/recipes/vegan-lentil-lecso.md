@@ -78,16 +78,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Ingredients
     quantity: 0.5
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 59.7
     fiber_g: 12
     sugar_g: 17.7
-    sodium_mg: 1168
+    sodium_mg: 23
     availableCarb_g: 47.7
   glycemic:
     gi: 24
@@ -130,25 +120,25 @@ nutrition:
     measuredGiPct: 44
   nutriScore:
     grade: A
-    points: -4
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 9
     band: excellent
-    nrf: 87.9
+    nrf: 99.8
     nr: 102.8
-    lim: 15
+    lim: 2.9
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 12.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "lentils"
@@ -231,7 +221,7 @@ createdAt: "2026-12-22"
 2. Prepare the vegetables: dice the onions finely, crush the garlic and cut the wax peppers and tomatoes into medium pieces. Drain the lentils and rinse them in cold water.
 3. Heat the olive oil in a deep frying pan or saucepan. Add the diced onions and soften over medium heat for about 5 minutes until translucent, then stir in the crushed garlic.
 4. Move the pan off the heat, sprinkle in the sweet paprika and stir well. Add the sliced peppers and tomatoes straight away so the paprika doesn't burn.
-5. Return to the heat and season with salt and ground black pepper. Cook covered over medium heat for about 15 minutes until the vegetables are soft and have released their juices.
+5. Return to the heat and season with ground black pepper. Cook covered over medium heat for about 15 minutes until the vegetables are soft and have released their juices.
 6. Stir the drained lentils into the lecsó and simmer for another 3–5 minutes so the flavours come together.
 7. Serve warm, sprinkled with freshly chopped parsley, with fresh sourdough bread if you like.
 8. For a smokier flavour, replace half of the sweet paprika with smoked paprika.

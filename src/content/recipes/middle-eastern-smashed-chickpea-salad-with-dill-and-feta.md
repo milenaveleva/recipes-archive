@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch fine salt
-    group: Tahini dressing
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Tahini dressing
     quantity: 1
@@ -175,7 +165,7 @@ nutrition:
     carbs_g: 61.5
     fiber_g: 10.2
     sugar_g: 10
-    sodium_mg: 964
+    sodium_mg: 926
     availableCarb_g: 51.3
   glycemic:
     gi: 46
@@ -199,13 +189,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.7
+    nrf: 27
     nr: 41.6
-    lim: 14.8
+    lim: 14.6
     penalties:
       satFat: 7.1
       freeSugar: 0.7
-      sodium: 7
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-wheat pita breads"
@@ -293,7 +283,7 @@ createdAt: "2026-11-14"
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. **Preparation and toasting:** Toast the pine nuts in a dry pan over medium heat for 2–3 minutes until golden, then set aside to cool.
 3. Tip the cooked chickpeas into a large mixing bowl, then roughly smash them with a fork or potato masher, leaving some whole beans in for a rustic texture.
-4. **Making the dressing:** In a small bowl, mix the tahini, freshly squeezed lemon juice, crushed garlic, extra virgin olive oil, ground cumin, salt and ground black pepper. If too thick, add 1–2 tablespoons of cold water until you get a silky, creamy dressing.
+4. **Making the dressing:** In a small bowl, mix the tahini, freshly squeezed lemon juice, crushed garlic, extra virgin olive oil, ground cumin and ground black pepper. If too thick, add 1–2 tablespoons of cold water until you get a silky, creamy dressing.
 5. **Assembly and serving:** To the smashed chickpeas, add the diced cucumber, the halved cherry tomatoes, the thinly sliced red onion, and the finely chopped fresh dill and parsley.
 6. Pour over the silky tahini dressing and fold gently so the smashed chickpeas soak up all the flavours.
 7. Crumble the creamy feta on top and sprinkle with the toasted pine nuts. Serve immediately with warm, lightly toasted pita.

@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 15 g honey
     group: To serve
     quantity: 15
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 54.4
     fiber_g: 7.1
     sugar_g: 24.4
-    sodium_mg: 176
+    sodium_mg: 157
     availableCarb_g: 45.7
   glycemic:
     gi: 61
@@ -160,13 +150,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.2
+    nrf: 16.4
     nr: 30.3
-    lim: 14.1
+    lim: 13.9
     penalties:
       satFat: 3.8
       freeSugar: 8.2
-      sodium: 2.1
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -243,7 +233,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C (top and bottom heat). Line a medium baking tin (about 20 × 30 cm) with baking paper.
 2. Wash, peel and quarter the pears and remove the cores. Cut half of them into small dice (these go into the batter) and slice the other half into neat wedges for the top. Sprinkle the pear wedges with the cinnamon.
 3. In a mixing bowl, whisk the olive oil with the 135 g honey and the vanilla extract until smooth. Add the eggs one at a time, mixing each in until smooth.
-4. In another bowl, toss together the flour, cocoa powder, baking powder and a pinch of salt.
+4. In another bowl, toss together the flour, cocoa powder and baking powder.
 5. Add the dry mixture and the milk alternately, in several portions, to the egg mixture, stirring to a smooth, lump-free batter.
 6. Gently fold the diced pear into the batter, then spread it in the tin. Cover the top closely with the cinnamon pear wedges.
 7. Bake in the preheated oven for 30–35 minutes (check with a skewer). Leave to cool until lukewarm, then drizzle with the 15 g honey before slicing.

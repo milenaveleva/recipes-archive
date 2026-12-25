@@ -70,16 +70,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Seasoning and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 386
@@ -90,7 +80,7 @@ nutrition:
     carbs_g: 26.1
     fiber_g: 5.3
     sugar_g: 8.3
-    sodium_mg: 792
+    sodium_mg: 219
     availableCarb_g: 20.8
   glycemic:
     gi: 52
@@ -101,8 +91,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 66
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -114,13 +104,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.1
+    nrf: 38.5
     nr: 47.4
-    lim: 15.3
+    lim: 8.9
     penalties:
       satFat: 5.7
       freeSugar: 0.7
-      sodium: 8.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -137,7 +127,7 @@ nutrition:
     vitC: 38
     selenium: 32
     vitK: 31
-    copper: 29
+    copper: 28
     thiamin: 21
     niacin: 20
     vitB6: 20
@@ -203,7 +193,7 @@ createdAt: "2026-12-22"
 1. Put the eggs in cold water, bring to the boil and cook for 9–10 minutes from boiling until hard. Rinse under cold water, peel and cut into small cubes.
 2. Wash the tomatoes, cut out the cores and cut into large pieces. Remove the crust from the bread and tear the crumb into bite-sized pieces.
 3. Put the chopped tomatoes in a powerful blender with the peeled garlic clove and blend until completely smooth and liquid.
-4. Add the torn bread, the white wine vinegar and the salt. Leave for 5 minutes so the bread soaks up the tomato juice, then blend on high for 2 minutes until creamy.
+4. Add the torn bread and the white wine vinegar. Leave for 5 minutes so the bread soaks up the tomato juice, then blend on high for 2 minutes until creamy.
 5. Switch the blender to low–medium and slowly pour in the extra virgin olive oil in a thin, steady stream until you have a silky, orange-red, velvety emulsion. If needed, pass it through a fine sieve for a perfectly smooth texture.
 6. Pour the salmorejo into a bowl, cover and chill for at least 1–2 hours, so it is well chilled and the flavours come together.
 7. Ladle into chilled bowls, sprinkle with the chopped boiled egg and finish with a few drops of extra virgin olive oil.

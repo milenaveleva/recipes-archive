@@ -108,14 +108,6 @@ ingredients:
     fdcId: 9000109
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Dip
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 150 g potato, diced
     group: Flatbreads
     quantity: 150
@@ -167,7 +159,7 @@ nutrition:
     carbs_g: 31.3
     fiber_g: 4.1
     sugar_g: 7.9
-    sodium_mg: 139
+    sodium_mg: 44
     availableCarb_g: 27.2
   glycemic:
     gi: 61
@@ -184,20 +176,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 8
     band: high
-    nrf: 78.3
+    nrf: 81.5
     nr: 86.5
-    lim: 8.2
+    lim: 5.1
     penalties:
       satFat: 0.4
       freeSugar: 3.2
-      sodium: 4.6
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -267,7 +259,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Halve the tomatoes and grate the cut sides on a box grater set over a bowl, stopping at the skins, which you discard.
-2. Stir the onion, tomato paste, herbs, chili, lemon zest and juice, honey, paprika, chipotle and salt into the tomato pulp. Chill for at least an hour so the flavours develop.
+2. Stir the onion, tomato paste, herbs, chili, lemon zest and juice, honey, paprika and chipotle into the tomato pulp. Chill for at least an hour so the flavours develop.
 3. For the flatbreads, steam the diced potato for 10–15 minutes until soft, then mash it smooth in a large bowl. Add the baking powder and cassava flour and knead to a soft dough that is neither sticky nor wet, adding a little more flour if needed.
 4. Divide the dough into pieces and roll each out 3–5 mm thick on a lightly floured surface. If it cracks, knead in a few drops of warm water.
 5. Cook the flatbreads in a hot non-stick skillet for 3–4 minutes per side until browned in spots.

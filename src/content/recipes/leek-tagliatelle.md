@@ -67,15 +67,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -104,7 +95,7 @@ nutrition:
     carbs_g: 71
     fiber_g: 8.9
     sugar_g: 5.3
-    sodium_mg: 303
+    sodium_mg: 265
     availableCarb_g: 62
   glycemic:
     gi: 53
@@ -128,13 +119,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.1
+    nrf: 29.4
     nr: 36.1
-    lim: 7
+    lim: 6.7
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -215,10 +206,10 @@ createdAt: "2026-11-22"
 ## Method
 
 1. **Prep and vegetables:** Wash the leeks thoroughly between the layers, then cut them into thin rounds. Peel the fresh garlic cloves and crush or chop them finely. Chop the parsley finely.
-2. Bring plenty of water to the boil in a large pot for the pasta and add a pinch of salt.
-3. **Caramelise and make the sauce:** In a deep frying pan over low to medium heat, warm together the 30 ml of olive oil and half of the extra olive oil (15 g). Add the sliced leeks, a pinch of salt and black pepper, then sweat and caramelise slowly under a lid for 12–14 minutes, until sweet, soft and buttery.
+2. Bring plenty of water to the boil in a large pot for the pasta.
+3. **Caramelise and make the sauce:** In a deep frying pan over low to medium heat, warm together the 30 ml of olive oil and half of the extra olive oil (15 g). Add the sliced leeks and a pinch of black pepper, then sweat and caramelise slowly under a lid for 12–14 minutes, until sweet, soft and buttery.
 4. Add the chopped garlic and fry for another 1 minute, until fragrant. Then pour in the vegetable broth with a squeeze of lemon and simmer for 2 minutes, so that the flavours come together.
-5. **Cook the pasta and assemble:** Meanwhile, cook the tagliatelle in the rolling salted water until al dente (about 1–2 minutes less than the packet time). Before draining, scoop out 150–200 ml of the starchy cooking water.
+5. **Cook the pasta and assemble:** Meanwhile, cook the tagliatelle in the rolling water until al dente (about 1–2 minutes less than the packet time). Before draining, scoop out 150–200 ml of the starchy cooking water.
 6. Toss the drained tagliatelle directly into the leek base in the pan. Add the remaining extra olive oil (15 g), the finely grated Parmesan and a little cooking water. Mix and toss vigorously for 1–2 minutes, so that a silky, creamy emulsion coats the strands.
 7. Take off the heat and sprinkle with the chopped fresh parsley and freshly ground black pepper. Serve immediately in warm deep plates, topped with a little extra grated Parmesan.
 8. The key to the silky texture is the starchy pasta water, olive oil and Parmesan quickly mixed together in the hot pan, which creates an authentic Italian sauce even without cream.

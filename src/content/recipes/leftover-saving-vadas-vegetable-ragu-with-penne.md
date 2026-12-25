@@ -126,16 +126,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pasta and sauce
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Pasta and sauce
     quantity: 1
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 81
     fiber_g: 11.9
     sugar_g: 12
-    sodium_mg: 960
+    sodium_mg: 388
     availableCarb_g: 68.2
   glycemic:
     gi: 48
@@ -177,26 +167,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 7
     band: high
-    nrf: 49.1
+    nrf: 54.5
     nr: 60.8
-    lim: 11.7
+    lim: 6.3
     penalties:
       satFat: 1.4
       freeSugar: 1.2
-      sodium: 9.2
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -272,10 +262,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the carrots, parsley root and celeriac (leftover cooked vegetables from a vegetable soup are ideal) into smaller pieces; if they are raw, simmer them in the vegetable broth until soft first. Peel and finely dice the onion. Put a large pot of salted water on to boil for the pasta.
+1. Cut the carrots, parsley root and celeriac (leftover cooked vegetables from a vegetable soup are ideal) into smaller pieces; if they are raw, simmer them in the vegetable broth until soft first. Peel and finely dice the onion. Put a large pot of water on to boil for the pasta.
 2. Heat the sunflower oil in a deep frying pan over medium heat. Add the honey and caramelise it gently to a golden colour in 1–2 minutes. Add the diced onion and cook in the caramel for 3–4 minutes until translucent.
-3. Add the penne to the rapidly boiling salted water and cook until al dente according to the packet.
-4. Add the chopped carrots, parsley root and celeriac to the caramelised onion. Stir in the mustard, add the bay leaves and pour in the vegetable broth. Season with the salt and pepper and simmer for 5 minutes.
+3. Add the penne to the rapidly boiling water and cook until al dente according to the packet.
+4. Add the chopped carrots, parsley root and celeriac to the caramelised onion. Stir in the mustard, add the bay leaves and pour in the vegetable broth. Season with the pepper and simmer for 5 minutes.
 5. Take the pan off the heat and remove the bay leaves. Add the sour cream and the juice of the lemon (1–2 tablespoons to taste). Blend the sauce with a stick blender until completely smooth and velvety. Taste and adjust with a little more lemon juice or mustard for the perfect sweet-and-tangy vadas flavour.
 6. Toss the drained hot penne straight into the silky vadas sauce so it coats the pasta evenly.
 7. Serve hot in deep plates, sprinkled generously with finely chopped fresh parsley, with an extra spoonful of cold sour cream if you like.

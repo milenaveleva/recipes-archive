@@ -120,13 +120,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -144,7 +137,7 @@ nutrition:
     carbs_g: 9.2
     fiber_g: 4.6
     sugar_g: 2.6
-    sodium_mg: 604
+    sodium_mg: 413
     availableCarb_g: 4.7
   glycemic:
     gi: 19
@@ -168,13 +161,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.1
+    nrf: 63.1
     nr: 71.6
-    lim: 10.6
+    lim: 8.5
     penalties:
       satFat: 4
       freeSugar: 0.2
-      sodium: 6.4
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "king prawns (or shrimp)"
@@ -193,7 +186,7 @@ nutrition:
     vitE: 33
     folate: 33
     magnesium: 30
-    potassium: 28
+    potassium: 27
     vitA: 26
     pantothenicAcid: 24
     vitC: 18
@@ -255,8 +248,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Sauté the raw shrimp in a little olive oil and garlic for 3–4 minutes until pink and cooked through, then add fresh herbs, salt, pepper and a few drops of lemon juice. Set aside.
-2. For the sauce, mix together the Greek yogurt, ketchup, Tabasco, Worcestershire sauce and Dijon mustard, and season to taste with salt, pepper and citrus juice.
+1. Sauté the raw shrimp in a little olive oil and garlic for 3–4 minutes until pink and cooked through, then add fresh herbs, pepper and a few drops of lemon juice. Set aside.
+2. For the sauce, mix together the Greek yogurt, ketchup, Tabasco, Worcestershire sauce and Dijon mustard, and season to taste with pepper and citrus juice.
 3. Peel the avocados, cut them into wedges and sprinkle with citrus juice to keep them green.
 4. Wash the lettuce and separate it into leaves.
 5. To serve, spoon some sauce into the bottom of a glass, add a layer of avocado, a few lettuce leaves, a little more sauce, then the shrimp. Serve as a starter with a lime or lemon wedge and a little extra sauce on the side.

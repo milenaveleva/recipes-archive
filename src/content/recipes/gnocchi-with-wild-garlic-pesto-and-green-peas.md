@@ -95,16 +95,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 718
@@ -115,7 +105,7 @@ nutrition:
     carbs_g: 110
     fiber_g: 12
     sugar_g: 14
-    sodium_mg: 964
+    sodium_mg: 888
     availableCarb_g: 98
   glycemic:
     gi: 57
@@ -137,15 +127,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
+    score: 3
+    band: low
+    nrf: 20.8
     nr: 29.8
-    lim: 9.5
+    lim: 9
     penalties:
       satFat: 3.6
       freeSugar: 0
-      sodium: 5.8
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -222,8 +212,8 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Making the pesto:** Wash the wild garlic thoroughly and tear it into smaller pieces. Put the wild garlic, the finely grated Pecorino, the olive oil, the lemon juice and the hazelnuts (ground hazelnuts can be used too) into a tall container. Season with salt to taste, then blend with a stick blender into a smooth pesto. Store any leftover pesto in an airtight jar covered with olive oil (to prevent oxidation) in the fridge for up to a month.
-2. **Cooking the gnocchi and peas:** In a frying pan, in a little olive oil, quickly fry the frozen peas for about 5 minutes. Season with salt and pepper. Cook the gnocchi according to the packet instructions (the cooking time depends on whether you use fresh or dried gnocchi). Toss the cooked gnocchi with 4 tablespoons of the pesto and the fried peas. When serving, sprinkle with grated Pecorino.
+1. **Making the pesto:** Wash the wild garlic thoroughly and tear it into smaller pieces. Put the wild garlic, the finely grated Pecorino, the olive oil, the lemon juice and the hazelnuts (ground hazelnuts can be used too) into a tall container. Blend with a stick blender into a smooth pesto. Store any leftover pesto in an airtight jar covered with olive oil (to prevent oxidation) in the fridge for up to a month.
+2. **Cooking the gnocchi and peas:** In a frying pan, in a little olive oil, quickly fry the frozen peas for about 5 minutes. Season with pepper. Cook the gnocchi according to the packet instructions (the cooking time depends on whether you use fresh or dried gnocchi). Toss the cooked gnocchi with 4 tablespoons of the pesto and the fried peas. When serving, sprinkle with grated Pecorino.
 3. **Serving and storage tips:** The pesto can be frozen; in that case store it in a plastic container and do not pour extra oil over it. This pesto is excellent with pasta and risotto, spread on toast with a boiled egg, or even to flavour baked potatoes.
 4. If you have no Pecorino, you can use Parmesan or Grana Padano for the pesto too.
 5. Toast the hazelnuts in a dry frying pan before serving for an even more intense flavour.

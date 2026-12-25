@@ -125,15 +125,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 486
@@ -144,7 +135,7 @@ nutrition:
     carbs_g: 67.7
     fiber_g: 9.5
     sugar_g: 6.7
-    sodium_mg: 549
+    sodium_mg: 510
     availableCarb_g: 58.2
   glycemic:
     gi: 46
@@ -168,13 +159,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
+    nrf: 37.6
     nr: 46.8
-    lim: 9.5
+    lim: 9.1
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 4.9
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -259,6 +250,6 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Bring salted water to the boil in a large pot, add the pasta and cook for 15–16 minutes over high heat until it reaches the desired texture. Drain when done.
-2. Meanwhile, heat the olive oil in a large frying pan over medium heat. Add the diced onion, the finely chopped garlic and the fresh tomato and fry for 2–3 minutes. Then lower the heat, add the drained tuna, the canned chopped tomatoes, the lemon juice, salt, pepper, oregano and the grated Parmesan. Cook for about 10 minutes, stirring occasionally.
+1. Bring water to the boil in a large pot, add the pasta and cook for 15–16 minutes over high heat until it reaches the desired texture. Drain when done.
+2. Meanwhile, heat the olive oil in a large frying pan over medium heat. Add the diced onion, the finely chopped garlic and the fresh tomato and fry for 2–3 minutes. Then lower the heat, add the drained tuna, the canned chopped tomatoes, the lemon juice, pepper, oregano and the grated Parmesan. Cook for about 10 minutes, stirring occasionally.
 3. Take the pan off the heat, add the cooked pasta and toss thoroughly. Divide the pasta among plates, sprinkle with fresh chives and torn mozzarella, and serve.

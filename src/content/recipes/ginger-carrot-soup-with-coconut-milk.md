@@ -78,15 +78,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 158
@@ -97,7 +88,7 @@ nutrition:
     carbs_g: 15.4
     fiber_g: 3.2
     sugar_g: 7.2
-    sodium_mg: 507
+    sodium_mg: 469
     availableCarb_g: 12.2
   glycemic:
     gi: 30
@@ -121,13 +112,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.4
+    nrf: 50.4
     nr: 76.9
-    lim: 27.5
+    lim: 26.4
     penalties:
       satFat: 13.1
       freeSugar: 0.4
-      sodium: 14
+      sodium: 12.9
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -188,6 +179,6 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Peel the onions and cut them into larger pieces. Peel the carrots and slice them into thin rounds. Peel the ginger and chop it roughly.
-2. Heat the olive oil in a large pot over medium heat. Add the onion, carrot and ginger and sauté together for 6-7 minutes. Pour in the vegetable broth and coconut milk, season with salt and pepper, and bring to the boil. Once boiling, reduce the heat and cook for 20-21 minutes until the vegetables are tender.
+2. Heat the olive oil in a large pot over medium heat. Add the onion, carrot and ginger and sauté together for 6-7 minutes. Pour in the vegetable broth and coconut milk, season with pepper, and bring to the boil. Once boiling, reduce the heat and cook for 20-21 minutes until the vegetables are tender.
 3. After cooking, turn off the heat and blend the soup until creamy with an immersion blender. Serve warm.
 4. Garnish with a little coconut milk, fresh coriander or toasted pumpkin seeds for an even richer experience.

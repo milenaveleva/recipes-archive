@@ -108,16 +108,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Seasoning and dressing
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 82.6
     fiber_g: 14.8
     sugar_g: 14.4
-    sodium_mg: 1473
+    sodium_mg: 329
     availableCarb_g: 67.7
   glycemic:
     gi: 53
@@ -149,26 +139,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.4
-    nr: 38.3
-    lim: 12.9
+    nrf: 31.2
+    nr: 38.2
+    lim: 7
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 7.6
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -180,7 +170,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 116
+    manganese: 115
     copper: 92
     vitK: 83
     phosphorus: 44
@@ -255,10 +245,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the bulgur in a saucepan, pour over twice its volume of hot, lightly salted water (or vegetable stock), bring to the boil, then turn the heat down and simmer covered for about 12–14 minutes until it has absorbed the liquid. Take off the heat, fluff the grains with a fork and leave to cool to room temperature.
+1. Put the bulgur in a saucepan, pour over twice its volume of hot water (or vegetable stock), bring to the boil, then turn the heat down and simmer covered for about 12–14 minutes until it has absorbed the liquid. Take off the heat, fluff the grains with a fork and leave to cool to room temperature.
 2. Toast the walnuts in a dry frying pan over low heat for 2–3 minutes until golden and fragrant, then tip onto a chopping board and chop roughly.
-3. Wash the aubergine and cut into 1.5–2 cm cubes. Heat 2 tablespoons of the olive oil in a large frying pan, add the aubergine and fry over medium-high heat for 8–10 minutes until golden on all sides and creamy-soft. Add the crushed garlic for the last minute, season with a pinch of salt and freshly ground black pepper, then take off the heat.
-4. In a small bowl, whisk the remaining 2 tablespoons of olive oil with the balsamic vinegar and a pinch of salt and pepper into a smooth dressing.
+3. Wash the aubergine and cut into 1.5–2 cm cubes. Heat 2 tablespoons of the olive oil in a large frying pan, add the aubergine and fry over medium-high heat for 8–10 minutes until golden on all sides and creamy-soft. Add the crushed garlic for the last minute, season with a pinch of freshly ground black pepper, then take off the heat.
+4. In a small bowl, whisk the remaining 2 tablespoons of olive oil with the balsamic vinegar and a pinch of pepper into a smooth dressing.
 5. In a large salad bowl, toss the cooled bulgur with the garlicky fried aubergine, the halved cherry tomatoes and half the rocket. Drizzle with the balsamic dressing and mix gently so the flavours come together.
 6. Before serving, pile the salad into deep plates, top with the remaining rocket, scatter with the toasted walnuts and fresh basil leaves and shave over plenty of parmesan.
 7. The salad is also great cold the next day for lunch or a picnic, as the bulgur soaks up even more of the balsamic and herb flavours.

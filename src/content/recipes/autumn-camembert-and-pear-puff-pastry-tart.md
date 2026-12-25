@@ -112,16 +112,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 238
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 20.9
     fiber_g: 3.4
     sugar_g: 9.7
-    sodium_mg: 177
+    sodium_mg: 164
     availableCarb_g: 16.3
   glycemic:
     gi: 49
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.2
+    nrf: 9.5
     nr: 30
-    lim: 20.8
+    lim: 20.5
     penalties:
       satFat: 15.1
       freeSugar: 2.4
-      sodium: 3.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -224,7 +214,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Roll out the puff pastry, or use a ready-rolled sheet. Beat the egg with a pinch of salt and brush it over the whole surface of the pastry.
+1. Roll out the puff pastry, or use a ready-rolled sheet. Beat the egg and brush it over the whole surface of the pastry.
 2. With a knife, carefully score a border about 1 cm in from the edges of the pastry (do not cut all the way through). Sprinkle the edges with sesame seeds.
 3. Cut the camembert and the cored pears into thin slices. Arrange the cheese and pear slices alternately on the inner part of the pastry. When done, drizzle with the honey, then sprinkle with the crushed pink pepper, dried cranberries and sliced almonds.
 4. Bake in an oven preheated to 180 °C for 30-35 minutes. Scatter the fresh thyme leaves over it for the last 5 minutes. It is best warm and crisp, but it is also delicious cold.

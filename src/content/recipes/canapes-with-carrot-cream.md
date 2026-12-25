@@ -61,16 +61,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Carrot cream
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 4 slices whole-wheat toast bread
     group: To serve
     quantity: 4
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 30.4
     fiber_g: 5.3
     sugar_g: 8.6
-    sodium_mg: 468
+    sodium_mg: 392
     availableCarb_g: 25.2
   glycemic:
     gi: 52
@@ -132,13 +122,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32
+    nrf: 32.8
     nr: 53.6
-    lim: 21.6
+    lim: 20.8
     penalties:
       satFat: 15.4
       freeSugar: 0.9
-      sodium: 5.2
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "cream cheese"
@@ -213,7 +203,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the carrots and grate them finely. In a bowl, mix the grated carrot with the cream cheese, quark and lemon juice. Season to taste with salt and freshly ground black pepper.
+1. Peel the carrots and grate them finely. In a bowl, mix the grated carrot with the cream cheese, quark and lemon juice. Season to taste with freshly ground black pepper.
 2. Cut rounds from the bread slices with a cookie cutter or a glass, and spread them generously with the carrot cream.
 3. Decorate the canapés with sesame seeds and small pieces of lemon slice for freshness. Serve straight away.
 4. Don't throw away the bread trimmings: dry them and grind them into breadcrumbs, or turn them into croutons for soup.

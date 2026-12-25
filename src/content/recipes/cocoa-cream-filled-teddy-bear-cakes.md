@@ -132,16 +132,6 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 107
@@ -152,7 +142,7 @@ nutrition:
     carbs_g: 11.7
     fiber_g: 1.5
     sugar_g: 4.1
-    sodium_mg: 42
+    sodium_mg: 34
     availableCarb_g: 10.2
   glycemic:
     gi: 57
@@ -164,7 +154,7 @@ nutrition:
     measuredGiPct: 46
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -175,13 +165,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.8
+    nrf: 19.2
     nr: 30.7
-    lim: 11.9
+    lim: 11.6
     penalties:
       satFat: 4.6
       freeSugar: 5.6
-      sodium: 1.7
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -241,7 +231,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 170 °C and grease the teddy-bear cake mould with a little of the oil (about 10 ml). In a small bowl, beat the egg yolks with 40 g honey until pale. Once the mixture lightens, slowly add the remaining 60 ml oil, beating until fully combined. In another bowl, whisk the egg whites with a pinch of salt to stiff peaks.
+1. Preheat the oven to 170 °C and grease the teddy-bear cake mould with a little of the oil (about 10 ml). In a small bowl, beat the egg yolks with 40 g honey until pale. Once the mixture lightens, slowly add the remaining 60 ml oil, beating until fully combined. In another bowl, whisk the egg whites to stiff peaks.
 2. Pour the yolk mixture into a larger bowl and stir in the oat milk. Sift in the spelt flour with the baking powder, mix, then gently fold in the beaten egg whites.
 3. Take about 3 tbsp of the pale batter into a small bowl and mix in 5 g cocoa powder to make a dark batter. Leave both batters to rest on the worktop for about 10 minutes so that not too many bubbles form in the bears during baking.
 4. Fill the ears and paws of the moulds with the dark batter. Once all of these are filled, fill the rest of each mould about three-quarters full with the pale batter.

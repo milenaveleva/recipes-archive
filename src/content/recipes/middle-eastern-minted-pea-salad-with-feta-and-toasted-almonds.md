@@ -107,16 +107,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 79.6
     fiber_g: 18.5
     sugar_g: 20.1
-    sodium_mg: 2779
+    sodium_mg: 1635
     availableCarb_g: 61
   glycemic:
     gi: 44
@@ -166,26 +156,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 54.8
-    lim: 21.6
+    nrf: 38.4
+    nr: 54.7
+    lim: 16.3
     penalties:
       satFat: 8.3
       freeSugar: 0.5
-      sodium: 12.8
+      sodium: 7.5
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
@@ -271,9 +261,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Toast the flaked almonds in a dry frying pan over medium heat for 2–3 minutes until fragrant and pale golden, then tip into a small bowl to cool.
-2. Bring a pan of lightly salted water to the boil. Add the frozen peas and blanch for exactly 2 minutes so they stay bright green and pleasantly crisp. Drain, rinse straight away under ice-cold water to keep their colour and freshness, then drain well.
+2. Bring a pan of water to the boil. Add the frozen peas and blanch for exactly 2 minutes so they stay bright green and pleasantly crisp. Drain, rinse straight away under ice-cold water to keep their colour and freshness, then drain well.
 3. Quarter the cucumber lengthways, then dice it. Finely dice the red onion or slice it into thin half-moons. Wash, dry and roughly chop the mint leaves and parsley.
-4. In a small bowl, whisk the olive oil with the freshly squeezed lemon juice, the crushed garlic, the ground cumin, the salt and the freshly ground black pepper until smooth.
+4. In a small bowl, whisk the olive oil with the freshly squeezed lemon juice, the crushed garlic, the ground cumin and the freshly ground black pepper until smooth.
 5. In a large mixing bowl, toss the blanched peas with the diced cucumber, red onion, mint and parsley. Pour over the spiced lemon and olive oil dressing and mix well.
 6. Pile the salad onto a platter or plates, crumble the creamy feta over the top and scatter with the crisp toasted almonds. Serve straight away with warm toasted pita.
 7. The ice bath is key when blanching the peas: it keeps them emerald green and crisp-sweet.

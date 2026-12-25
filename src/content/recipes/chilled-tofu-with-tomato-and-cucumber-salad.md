@@ -74,15 +74,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -100,7 +91,7 @@ nutrition:
     carbs_g: 16.2
     fiber_g: 3.7
     sugar_g: 6.8
-    sodium_mg: 609
+    sodium_mg: 37
     availableCarb_g: 12.4
   glycemic:
     gi: 10
@@ -112,25 +103,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -6
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 8
-    band: high
-    nrf: 84.7
-    nr: 97
-    lim: 12.2
+    score: 9
+    band: excellent
+    nrf: 91.2
+    nr: 96.9
+    lim: 5.7
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 7
+      sodium: 0.4
     coverage: 0.45
     energySources:
       - name: "medium-firm tofu"
@@ -146,7 +137,7 @@ nutrition:
     iron: 97
     manganese: 88
     calcium: 81
-    copper: 74
+    copper: 73
     vitC: 56
     selenium: 46
     magnesium: 29
@@ -206,6 +197,6 @@ createdAt: "2026-12-22"
 
 1. Ease the tofu out of its pack onto a piece of kitchen paper and let it drain while you make the salad.
 2. Halve the tomatoes and dice them with the cucumber, then put both in a small bowl.
-3. Add the parsley and mint, spoon over the olive oil and lime juice, season with the salt and some pepper and stir.
+3. Add the parsley and mint, spoon over the olive oil and lime juice, season with the some pepper and stir.
 4. Slice the tofu on a plate, season it lightly and pile the salad and its juices on top.
 5. Garlic-infused olive oil in place of half the olive oil adds a savoury note.

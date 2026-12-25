@@ -79,15 +79,6 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 205
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 8.2
     fiber_g: 2.1
     sugar_g: 4.9
-    sodium_mg: 299
+    sodium_mg: 13
     availableCarb_g: 6.1
   glycemic:
     gi: 34
@@ -109,25 +100,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 72
   nutriScore:
-    grade: E
-    points: 22
+    grade: D
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.2
+    nrf: 40.2
     nr: 51.8
-    lim: 17.7
+    lim: 11.6
     penalties:
       satFat: 7.1
       freeSugar: 4.3
-      sodium: 6.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
@@ -174,7 +165,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -194,4 +184,4 @@ updatedAt: "2026-12-22"
 1. Heat the oven to 160°C (325°F). Warm the oil in an ovenproof skillet over medium-high heat and toast the pumpkin seeds for 3–5 minutes until lightly golden.
 2. Stir the honey, smoked paprika, cumin, cayenne and coconut aminos together in a small bowl. Take the skillet off the heat and stir the mixture through the seeds.
 3. Roast in the oven for 20–30 minutes, stirring now and then so they do not scorch, until a seed bitten in half is crisp right through.
-4. Tip the seeds onto a parchment-lined tray, sprinkle with salt while hot and let them cool.
+4. Tip the seeds onto a parchment-lined tray and let them cool.

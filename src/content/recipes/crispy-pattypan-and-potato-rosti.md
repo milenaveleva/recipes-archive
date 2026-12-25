@@ -47,16 +47,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Rösti
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp black pepper
     group: Rösti
     quantity: 0.5
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 26
     fiber_g: 4.6
     sugar_g: 3.8
-    sodium_mg: 632
+    sodium_mg: 60
     availableCarb_g: 21.4
   glycemic:
     gi: 62
@@ -128,26 +118,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.9
-    nr: 58.8
-    lim: 13.9
+    score: 7
+    band: high
+    nrf: 53.8
+    nr: 58.7
+    lim: 4.9
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 9.9
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -226,8 +216,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash and peel the pattypan and the potatoes, then grate them coarsely. Salt lightly, leave for 10 minutes, then squeeze out the excess liquid thoroughly.
+1. Wash and peel the pattypan and the potatoes, then grate them coarsely. Leave for 10 minutes, then squeeze out the excess liquid thoroughly.
 2. Add the beaten eggs and the flour and season with freshly ground black pepper. Mix the batter well.
 3. Heat the sunflower oil in a frying pan. Shape medium-sized pancakes from the mixture and fry over a medium heat for 3–4 minutes per side, until golden and crisp. Drain on kitchen paper.
-4. For the dip, mix the sour cream with the finely chopped dill, the crushed garlic and a pinch of salt to taste. Serve the hot, crisp rösti with the cold dip.
+4. For the dip, mix the sour cream with the finely chopped dill and the crushed garlic. Serve the hot, crisp rösti with the cold dip.
 5. For an even crisper rösti, wrap the grated vegetables in a tea towel and squeeze them completely dry before frying.

@@ -89,16 +89,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    group: Filling
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp toasted sesame oil
     group: Filling
     quantity: 1
@@ -180,7 +170,7 @@ nutrition:
     carbs_g: 23.6
     fiber_g: 4
     sugar_g: 3.7
-    sodium_mg: 308
+    sodium_mg: 269
     availableCarb_g: 19.6
   glycemic:
     gi: 39
@@ -203,13 +193,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.8
+    nrf: 64.4
     nr: 73.8
-    lim: 10
+    lim: 9.4
     penalties:
       satFat: 3.5
       freeSugar: 1.3
-      sodium: 5.2
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "extra firm tofu"
@@ -284,8 +274,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rub the kale ribbons with the olive oil, lime juice and a little salt in a bowl until they wilt slightly.
-2. Lay the tofu sticks on a plate, drizzle with the sesame oil, season lightly with salt and turn them so they are evenly coated.
+1. Rub the kale ribbons with the olive oil and lime juice in a bowl until they wilt slightly.
+2. Lay the tofu sticks on a plate, drizzle with the sesame oil and turn them so they are evenly coated.
 3. Set out the cucumber, mint and coriander in separate piles so everything is within reach.
 4. Stir the lime juice, water, rice vinegar, soy sauce, honey and chilli together and divide the sauce between four small dipping bowls.
 5. Fill a wide shallow dish with just-boiled water. Dip one wrapper at a time for about a minute until pliable, lift it out, let it drip and lay it on a board.

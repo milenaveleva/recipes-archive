@@ -143,16 +143,6 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 402
@@ -163,7 +153,7 @@ nutrition:
     carbs_g: 30
     fiber_g: 3.2
     sugar_g: 9.7
-    sodium_mg: 98
+    sodium_mg: 83
     availableCarb_g: 26.8
   glycemic:
     gi: 65
@@ -175,7 +165,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -186,13 +176,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8.1
+    nrf: 8.3
     nr: 24.6
-    lim: 16.5
+    lim: 16.4
     penalties:
       satFat: 11.5
       freeSugar: 3.9
-      sodium: 1.1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -263,7 +253,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 170°C. Line the bottom of a loaf tin with baking paper and grease the sides with oil. Mix the 90 g honey with the olive oil and the rapeseed oil until smooth, then work in the eggs. In a separate bowl mix the flour, baking powder, vanilla and salt. Add this dry mixture to the oil base together with the milk and stir into a smooth, thick batter.
+1. Preheat the oven to 170°C. Line the bottom of a loaf tin with baking paper and grease the sides with oil. Mix the 90 g honey with the olive oil and the rapeseed oil until smooth, then work in the eggs. In a separate bowl mix the flour, baking powder and vanilla. Add this dry mixture to the oil base together with the milk and stir into a smooth, thick batter.
 2. Pour the batter into the prepared tin and bake for about 50 minutes. Leave the cake in the tin for a few minutes, then turn it out and cool completely on a rack.
 3. Mix the mascarpone with the teaspoon of honey, the matcha powder and the vanilla until you have a smooth, thick cream. Spread it over the cooled cake, then decorate with sliced fresh strawberries.
 4. A cup of green tea goes well with a slice, for the full matcha experience.

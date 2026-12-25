@@ -1,6 +1,6 @@
 ---
 title: Salted Crescent Rolls (Kifli)
-description: Classic Hungarian crescent rolls with a soft yeast dough, topped with coarse salt, caraway or sesame and baked golden.
+description: Classic Hungarian crescent rolls with a soft yeast dough, topped with caraway or sesame and baked golden.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10459_1775306600132_salted-crescent-rolls-with-caraway-and-sesame_38d6942b.png
 source:
   name: kifli.hu
@@ -63,16 +63,6 @@ ingredients:
     fdcId: 169412
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tsp salt
-    group: Pantry staples
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp caraway seeds, for the top
     group: Pantry staples
     quantity: 1
@@ -94,7 +84,7 @@ nutrition:
     carbs_g: 45.4
     fiber_g: 7.1
     sugar_g: 0.3
-    sodium_mg: 434
+    sodium_mg: 5
     availableCarb_g: 38.3
   glycemic:
     gi: 70
@@ -105,25 +95,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 6
+    grade: A
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 25.7
-    nr: 34.1
-    lim: 8.4
+    score: 5
+    band: moderate
+    nrf: 32.1
+    nr: 34
+    lim: 2
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 6.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -172,7 +162,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -185,9 +174,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Sift the flour into a large bowl (or the bowl of a stand mixer) and mix in the salt. Add 180 ml lukewarm water, the plant-based sour cream and the olive oil, and crumble in the yeast. Knead by hand or machine.
+1. Sift the flour into a large bowl (or the bowl of a stand mixer). Add 180 ml lukewarm water, the plant-based sour cream and the olive oil, and crumble in the yeast. Knead by hand or machine.
 2. When the dough has come together and no longer sticks, cover and leave at room temperature for 45-50 minutes until doubled. (If the dough is too sticky, add a little more flour.)
 3. Turn the risen dough onto a floured surface, knead lightly by hand and divide into 8 equal pieces. Shape each into a ball, cover with a tea towel and rest for 10 minutes.
 4. On a lightly floured surface, shape each piece into a crescent and place on a tray lined with baking paper. Cover with a tea towel and leave to rise for 25-30 minutes.
-5. Before baking, spritz the risen rolls with water and sprinkle with coarse salt, caraway seeds or sesame seeds to taste. Bake in an oven preheated to 200°C for 20-25 minutes until golden brown.
+5. Before baking, spritz the risen rolls with water and sprinkle with caraway seeds or sesame seeds to taste. Bake in an oven preheated to 200°C for 20-25 minutes until golden brown.
 6. Spritz the baked rolls with water again and leave to cool on a rack.

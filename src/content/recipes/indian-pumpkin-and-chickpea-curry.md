@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 95.9
     fiber_g: 9.4
     sugar_g: 13.2
-    sodium_mg: 777
+    sodium_mg: 205
     availableCarb_g: 86.5
   glycemic:
     gi: 59
@@ -179,26 +169,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.9
+    nrf: 42.1
     nr: 51.5
-    lim: 13.7
+    lim: 9.4
     penalties:
       satFat: 7.8
       freeSugar: 0
-      sodium: 5.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -283,10 +273,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel the onion, garlic and ginger. Finely dice the onion and grate the garlic and ginger. Peel the pumpkin (unless it is Hokkaido) and cut it into cubes of about 2 cm. Rinse and drain the chickpeas.
-3. Cook the basmati rice from dry in twice its volume of lightly salted water until tender, then leave it to rest, covered.
+3. Cook the basmati rice from dry in twice its volume of water until tender, then leave it to rest, covered.
 4. Heat the olive oil in a large frying pan or saucepan. Add the diced onion and cook over medium heat for 4–5 minutes until translucent. Stir in the grated garlic and ginger and fry for 1 minute until fragrant.
 5. Sprinkle in the spices: the garam masala, ground turmeric and ground cumin. Fry for 30 seconds, stirring constantly, to release their aromas.
-6. Add the pumpkin cubes, drained chickpeas, chopped tomatoes and coconut milk. Season with salt and stir well.
+6. Add the pumpkin cubes, drained chickpeas, chopped tomatoes and coconut milk. Stir well.
 7. Bring to the boil, then reduce the heat, cover and simmer over low to medium heat for about 18–20 minutes, until the pumpkin is completely tender and the sauce has thickened to a silky consistency.
 8. Take the curry off the heat and squeeze in the lime juice to balance the flavours. Serve with the warm basmati rice, sprinkled generously with freshly chopped coriander.
 9. If you use Hokkaido pumpkin, there is no need to peel it: the skin softens completely as it cooks.

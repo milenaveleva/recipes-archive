@@ -48,15 +48,6 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -85,7 +76,7 @@ nutrition:
     carbs_g: 35.4
     fiber_g: 4.1
     sugar_g: 1.8
-    sodium_mg: 620
+    sodium_mg: 48
     availableCarb_g: 31.3
   glycemic:
     gi: 76
@@ -96,26 +87,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: C
-    points: 6
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33
-    nr: 47.3
-    lim: 14.3
+    nrf: 42.8
+    nr: 47.2
+    lim: 4.4
     penalties:
       satFat: 3.6
       freeSugar: 0
-      sodium: 10.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -130,7 +121,7 @@ nutrition:
     vitB6: 34
     vitC: 31
     copper: 25
-    manganese: 23
+    manganese: 22
     pantothenicAcid: 17
     potassium: 17
     vitK: 16
@@ -186,7 +177,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel and coarsely grate the potatoes. Working a handful at a time, squeeze out as much liquid as you can and drop the shreds into a large bowl. Do this just before cooking so the potato does not discolour.
-2. Beat the eggs and add them to the potato with the spring onion greens, rice flour, salt and pepper. Mix well.
+2. Beat the eggs and add them to the potato with the spring onion greens, rice flour and pepper. Mix well.
 3. Heat about ½ tbsp of the oil in a large non-stick frying pan over a medium-high heat.
 4. Shape a couple of tablespoons of the mixture into a flat cake in your hands, squeezing out any extra liquid, lay it in the pan and press it thin with a spatula. Repeat to fill the pan.
 5. Fry for 3–4 minutes a side until deep golden, then cook the rest in batches, adding oil as needed.

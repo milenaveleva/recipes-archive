@@ -131,20 +131,6 @@ ingredients:
     fdcId: 170162
     matchConfidence: high
     cooking: raw
-  - raw: salt, a few pinches
-    item: salt
-    note: a few pinches
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 312
@@ -155,7 +141,7 @@ nutrition:
     carbs_g: 44.6
     fiber_g: 12
     sugar_g: 12.5
-    sodium_mg: 757
+    sodium_mg: 376
     availableCarb_g: 32.6
   glycemic:
     gi: 47
@@ -167,25 +153,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
-    band: high
-    nrf: 83.5
+    score: 9
+    band: excellent
+    nrf: 88.8
     nr: 96.7
-    lim: 13.2
+    lim: 7.9
     penalties:
       satFat: 2.5
       freeSugar: 0.2
-      sodium: 10.6
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "frozen green peas"
@@ -269,7 +255,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Chop the red onion and start sweating it in a little olive oil. When it has taken some colour, fry the finely chopped garlic with it until fragrant.
-2. Add the frozen peas and the peeled, diced potatoes. Pour in the broth, season with salt to taste and cook until soft.
-3. While the soup is cooking, peel the sweet potato, cut it into small cubes and spread on a baking tray lined with baking paper. Peel off the outer 1–2 small leaves of the Brussels sprouts and halve them. Place them cut side down next to the sweet potato cubes. Drizzle with olive oil, season with salt and roast in an oven preheated to 180 °C for 15–20 minutes.
+2. Add the frozen peas and the peeled, diced potatoes. Pour in the broth and cook until soft.
+3. While the soup is cooking, peel the sweet potato, cut it into small cubes and spread on a baking tray lined with baking paper. Peel off the outer 1–2 small leaves of the Brussels sprouts and halve them. Place them cut side down next to the sweet potato cubes. Drizzle with olive oil and roast in an oven preheated to 180 °C for 15–20 minutes.
 4. Blend the finished soup in a blender until creamy.
 5. Serve topped with some of the roasted vegetables, a few mint leaves and a little chopped nuts.

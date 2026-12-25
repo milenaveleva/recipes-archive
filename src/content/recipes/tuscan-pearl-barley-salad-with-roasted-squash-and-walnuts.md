@@ -81,16 +81,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 54.8
     fiber_g: 7.4
     sugar_g: 4.8
-    sodium_mg: 199
+    sodium_mg: 161
     availableCarb_g: 47.4
   glycemic:
     gi: 56
@@ -134,13 +124,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.2
+    nrf: 52.5
     nr: 58.8
-    lim: 6.6
+    lim: 6.2
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "pearl barley"
@@ -219,10 +209,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel and deseed the squash and cut it into 2 cm cubes. Toss with 1 tablespoon of the olive oil and a pinch of salt and pepper, spread out on a tray lined with baking paper, and roast for 25–30 minutes until browned outside and creamy inside.
-2. Rinse the pearl barley thoroughly under cold running water. Put it in a pan with three times its volume of lightly salted water and bring to the boil. Cover and cook over low heat for 25–30 minutes until pleasantly al dente. Drain and let it cool to lukewarm.
+1. Preheat the oven to 200 °C. Peel and deseed the squash and cut it into 2 cm cubes. Toss with 1 tablespoon of the olive oil and a pinch of pepper, spread out on a tray lined with baking paper, and roast for 25–30 minutes until browned outside and creamy inside.
+2. Rinse the pearl barley thoroughly under cold running water. Put it in a pan with three times its volume of water and bring to the boil. Cover and cook over low heat for 25–30 minutes until pleasantly al dente. Drain and let it cool to lukewarm.
 3. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant and golden. Take off the heat, let them cool, then chop roughly.
-4. In a small bowl, whisk the remaining olive oil with the balsamic vinegar, a little salt and freshly ground black pepper into a smooth emulsion.
+4. In a small bowl, whisk the remaining olive oil with the balsamic vinegar and a little freshly ground black pepper into a smooth emulsion.
 5. In a large salad bowl, combine the still-warm barley, the roasted squash and the fresh rocket. Drizzle with the balsamic dressing and toss gently so the squash doesn't break up.
 6. Divide the salad between plates and scatter with the toasted walnuts and thinly shaved parmesan. It is best lukewarm.
 7. You can roast the squash ahead: straight from the fridge, lukewarm or at room temperature, it still goes beautifully with the barley.

@@ -112,16 +112,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dressing and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Dressing and spices
     quantity: 1
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 49
     fiber_g: 8.6
     sugar_g: 6.9
-    sodium_mg: 1321
+    sodium_mg: 749
     availableCarb_g: 40.5
   glycemic:
     gi: 41
@@ -165,25 +155,25 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
-    band: low
-    nrf: 30.2
+    score: 5
+    band: moderate
+    nrf: 34.7
     nr: 49.1
-    lim: 18.8
+    lim: 14.3
     penalties:
       satFat: 8.3
       freeSugar: 0.1
-      sodium: 10.5
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -210,7 +200,7 @@ nutrition:
     folate: 26
     vitB12: 26
     iron: 25
-    calcium: 22
+    calcium: 21
     potassium: 19
     vitE: 18
     niacin: 16
@@ -271,9 +261,9 @@ createdAt: "2026-12-22"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 200 °C and line a baking tray with baking paper. Peel the sweet potatoes and cut them into bite-sized cubes of about 2 cm.
-3. Toss the sweet potato cubes with 2 tablespoons of olive oil, ½ teaspoon of ground cumin, ½ teaspoon of salt and a pinch of pepper, spread them on the tray and roast for 25 minutes until golden and tender.
+3. Toss the sweet potato cubes with 2 tablespoons of olive oil, ½ teaspoon of ground cumin and a pinch of pepper, spread them on the tray and roast for 25 minutes until golden and tender.
 4. Toast the pumpkin seeds in a small dry frying pan over medium heat for 2–3 minutes until fragrant, then set aside to cool.
-5. In a small bowl, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, 2 tablespoons of olive oil, the remaining ½ teaspoon of cumin, ½ teaspoon of salt and 2–3 tablespoons of lukewarm water into a creamy, silky dressing.
+5. In a small bowl, whisk the tahini with the freshly squeezed lemon juice, the crushed garlic, 2 tablespoons of olive oil, the remaining ½ teaspoon of cumin and 2–3 tablespoons of lukewarm water into a creamy, silky dressing.
 6. Rinse the black beans in a sieve under cold water and drain well. Put them in a large mixing bowl with the slightly cooled roasted sweet potato and the finely chopped parsley.
 7. Drizzle the salad with the creamy tahini dressing and toss gently, then crumble the feta over the top and sprinkle with the toasted pumpkin seeds.
 8. The lemon juice may thicken the tahini at first, but a few tablespoons of lukewarm water make it perfectly creamy.

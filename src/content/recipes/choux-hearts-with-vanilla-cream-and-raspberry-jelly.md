@@ -64,16 +64,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: ¾ tsp salt
-    group: Choux pastry
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 135 ml water
     group: Choux pastry
     quantity: 135
@@ -235,7 +225,7 @@ nutrition:
     carbs_g: 27.8
     fiber_g: 2.4
     sugar_g: 14.4
-    sodium_mg: 122
+    sodium_mg: 36
     availableCarb_g: 25.4
   glycemic:
     gi: 61
@@ -247,24 +237,24 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 9.2
-    nr: 26.5
-    lim: 17.3
+    nrf: 10.8
+    nr: 26.4
+    lim: 15.6
     penalties:
       satFat: 4.1
       freeSugar: 10.8
-      sodium: 2.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -330,7 +320,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Line baking trays with baking paper and draw hearts on the paper using a template, leaving plenty of space between them as the pastry puffs up a lot in the oven.
-2. In a saucepan over medium heat bring the water (135 ml), 120 ml oat milk, 5½ tbsp olive oil, 15 g honey and the salt to the boil, stirring now and then. As soon as it boils, take it off the heat and quickly stir in the flour. Return to the heat and stir vigorously until the mixture comes together into a smooth, glossy dough that leaves the sides of the pan. Keep stirring for about 2 more minutes, until a thin white film forms on the bottom of the pan.
+2. In a saucepan over medium heat bring the water (135 ml), 120 ml oat milk, 5½ tbsp olive oil and 15 g honey to the boil, stirring now and then. As soon as it boils, take it off the heat and quickly stir in the flour. Return to the heat and stir vigorously until the mixture comes together into a smooth, glossy dough that leaves the sides of the pan. Keep stirring for about 2 more minutes, until a thin white film forms on the bottom of the pan.
 3. Immediately transfer the dough to the bowl of a stand mixer and beat on low speed for a few minutes to cool it. When the bowl is warm but no longer hot, beat in the 5 eggs one at a time, mixing thoroughly after each. The finished dough should be smooth, glossy and hold its shape. If it is not yet fully cool, cover with cling film and chill briefly.
 4. Fill a piping bag fitted with a star or plain nozzle with the dough and pipe hearts along the templates on the lined trays.
 5. Heat the oven to 180 °C (top and bottom heat). Bake the hearts one tray at a time for 30–35 minutes, until golden brown. Do not open the oven while they bake! Leave to cool completely on a rack.

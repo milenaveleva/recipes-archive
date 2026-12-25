@@ -135,13 +135,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 4 g cilantro, fresh, to serve
     quantity: 4
     unit: g
@@ -187,7 +180,7 @@ nutrition:
     carbs_g: 65.4
     fiber_g: 15.8
     sugar_g: 12
-    sodium_mg: 375
+    sodium_mg: 184
     availableCarb_g: 49.6
   glycemic:
     gi: 37
@@ -211,13 +204,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 88.6
+    nrf: 90.8
     nr: 95.7
-    lim: 7.1
+    lim: 5
     penalties:
       satFat: 2.7
       freeSugar: 0.1
-      sodium: 4.3
+      sodium: 2.1
     coverage: 0.82
     energySources:
       - name: "black beans"
@@ -231,7 +224,7 @@ nutrition:
   micronutrients:
     vitA: 81
     copper: 73
-    manganese: 49
+    manganese: 48
     folate: 45
     vitC: 42
     thiamin: 39
@@ -306,7 +299,7 @@ updatedAt: "2026-12-22"
 2. Cook the onion in a large dry pot over medium heat for 4–5 minutes until translucent, adding a splash of water if it starts to catch.
 3. Add the garlic and squash and cook, stirring, for 8–10 minutes, until the squash begins to soften.
 4. Stir in the chili powder, oregano, cumin, coriander, smoked paprika and cayenne and cook for 1–2 minutes until fragrant.
-5. Add the beans, tomatoes, tomato paste and water. Simmer, stirring now and then, for 30–35 minutes until the squash is tender, thinning with more water if needed. Season with salt.
+5. Add the beans, tomatoes, tomato paste and water. Simmer, stirring now and then, for 30–35 minutes until the squash is tender, thinning with more water if needed.
 6. Ladle into bowls and top with cilantro, spring onion, avocado and a lime wedge.
 7. Fresh tomatoes work too: peel about 550 g, dice them and simmer for 10 minutes before adding.
 8. Serve with warm potato tortillas.

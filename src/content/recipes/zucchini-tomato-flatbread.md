@@ -115,17 +115,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    group: Potato-cannellini cheese
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 5 ml lemon juice, freshly squeezed
     group: Potato-cannellini cheese
     quantity: 5
@@ -198,17 +187,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Flatbread
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 445
@@ -219,7 +197,7 @@ nutrition:
     carbs_g: 105.6
     fiber_g: 10.8
     sugar_g: 7.6
-    sodium_mg: 896
+    sodium_mg: 38
     availableCarb_g: 94.8
   glycemic:
     gi: 67
@@ -230,26 +208,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 32
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.5
+    score: 7
+    band: high
+    nrf: 50.9
     nr: 51.5
-    lim: 9
+    lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0
-      sodium: 8.8
+      sodium: 0.4
     coverage: 0.96
     energySources:
       - name: "cassava flour"
@@ -268,7 +246,7 @@ nutrition:
     potassium: 31
     magnesium: 24
     thiamin: 21
-    iron: 21
+    iron: 20
     niacin: 19
     phosphorus: 18
     vitA: 17
@@ -328,8 +306,8 @@ updatedAt: "2026-12-22"
 
 1. Soak the cannellini beans overnight, then drain and simmer in fresh water for about 1 hour until tender. Drain.
 2. Heat the oven to 180°C (350°F). Spread the halved tomatoes on a baking tray and roast for 20–25 minutes until slightly shrunken and golden at the edges.
-3. For the flatbread, steam the 300 g potatoes for 15–20 minutes until soft. Let them cool until you can handle them, mash until smooth, then knead in the cassava flour, potato starch, ½ tsp each onion and garlic powder and the salt, if using, to a soft, smooth dough. Add a little more starch if it is sticky.
-4. For the cheese, steam the 75 g potato and the carrot for 15–20 minutes until tender, then blend with the cooked beans, 1 tsp each onion and garlic powder, paprika, salt (if using), lemon juice and water until smooth.
+3. For the flatbread, steam the 300 g potatoes for 15–20 minutes until soft. Let them cool until you can handle them, mash until smooth, then knead in the cassava flour, potato starch, ½ tsp each onion and garlic powder, to a soft, smooth dough. Add a little more starch if it is sticky.
+4. For the cheese, steam the 75 g potato and the carrot for 15–20 minutes until tender, then blend with the cooked beans, 1 tsp each onion and garlic powder, paprika, lemon juice and water until smooth.
 5. Turn the oven up to 200°C (400°F) and line a large baking tray with baking paper. Press the dough out on it to about 5 mm thick.
 6. Spread the cheese over the dough, arrange the zucchini, red onion and roasted tomatoes on top and sprinkle with the oregano.
 7. Bake for 25–35 minutes until browned at the edges, then cut and serve.

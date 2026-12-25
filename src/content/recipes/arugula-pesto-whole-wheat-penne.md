@@ -81,15 +81,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp fine salt
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¾ tsp ground black pepper
     quantity: 0.75
     unit: tsp
@@ -109,7 +100,7 @@ nutrition:
     carbs_g: 63.5
     fiber_g: 9
     sugar_g: 3.7
-    sodium_mg: 867
+    sodium_mg: 390
     availableCarb_g: 54.5
   glycemic:
     gi: 49
@@ -121,25 +112,25 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 2
-    band: poor
-    nrf: 19.8
-    nr: 31.7
-    lim: 11.9
+    score: 3
+    band: low
+    nrf: 23.1
+    nr: 31.6
+    lim: 8.6
     penalties:
       satFat: 5.8
       freeSugar: 0.1
-      sodium: 6
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -220,9 +211,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Put a large pot of water on to boil and, when it is bubbling, salt it generously. Add the penne and cook it 1 minute less than the package time so it stays perfectly al dente. Before draining, scoop out a mugful (about 150 ml) of the starchy cooking water, as it is key to making the pesto creamy.
+1. Put a large pot of water on to boil. Add the penne and cook it 1 minute less than the package time so it stays perfectly al dente. Before draining, scoop out a mugful (about 150 ml) of the starchy cooking water, as it is key to making the pesto creamy.
 2. Toast the walnuts in a dry pan over medium heat for 2–3 minutes until fragrant, then tip them onto a cutting board and let cool.
-3. Make the pesto: into a food processor put three quarters of the washed, dried arugula, most of the cooled toasted walnuts, the crushed garlic clove, the grated Parmesan and the grated pecorino. Add 1 teaspoon of freshly squeezed lemon juice, salt and pepper. Start pulsing, drizzling in the extra virgin olive oil in a thin stream, until you get a silky, creamy paste.
+3. Make the pesto: into a food processor put three quarters of the washed, dried arugula, most of the cooled toasted walnuts, the crushed garlic clove, the grated Parmesan and the grated pecorino. Add 1 teaspoon of freshly squeezed lemon juice and pepper. Start pulsing, drizzling in the extra virgin olive oil in a thin stream, until you get a silky, creamy paste.
 4. Return the drained hot penne to the warm pot and immediately stir in the fresh arugula pesto. Add 3–4 tablespoons of warm pasta water and toss energetically so the pesto and cooking water form a silky, glossy emulsion that coats the penne perfectly.
 5. Serve the pasta immediately in deep plates. Sprinkle the top with the reserved toasted walnut pieces, the remaining fresh arugula leaves, a little freshly grated Parmesan and finely grated lemon zest.
 6. Never heat arugula in a pan over a flame, as it loses its bright green colour and can turn bitter. Always toss it with the hot pasta and cooking water off the heat for a silky texture.

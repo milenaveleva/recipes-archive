@@ -77,16 +77,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 77
@@ -97,7 +87,7 @@ nutrition:
     carbs_g: 11
     fiber_g: 2.9
     sugar_g: 7.9
-    sodium_mg: 90
+    sodium_mg: 52
     availableCarb_g: 8.1
   glycemic:
     gi: 42
@@ -109,24 +99,24 @@ nutrition:
     measuredGiPct: 51
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 99.7
+    nrf: 101.8
     nr: 118
-    lim: 18.3
+    lim: 16.1
     penalties:
       satFat: 2.5
       freeSugar: 10.7
-      sodium: 5.1
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -184,7 +174,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Quarter the cabbage and remove the core. Slice it into thin strips, then squeeze it well with your hands so it softens a little. Finely chop the parsley.
-2. In a small bowl, mix the vinegar, oil and honey until the honey has fully dissolved. Season with salt and pepper, then add the chopped parsley.
+2. In a small bowl, mix the vinegar, oil and honey until the honey has fully dissolved. Season with pepper, then add the chopped parsley.
 3. In a large salad bowl, toss the sliced cabbage with the grated horseradish and the dressing. Leave in the fridge for at least 2 hours before serving so the flavours can meld. Stir again before eating.
 4. For an even more intense flavour, use freshly grated horseradish instead of jarred.
 5. The salad is even better the next day, so it is worth making ahead.

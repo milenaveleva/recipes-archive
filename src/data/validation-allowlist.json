@@ -3,5 +3,40 @@
     "slug": "apricot-popsicles",
     "code": "KCAL_PER_SERVING",
     "reason": "Fruit-juice ice pops: about 13 kcal each is the real value."
+  },
+  {
+    "slug": "fermented-sour-pickles-kovaszos-uborka",
+    "code": "SALT",
+    "reason": "Lacto-fermented pickles: the salt brine is what makes the fermentation safe."
+  },
+  {
+    "slug": "sauerkraut-with-apple-and-horseradish",
+    "code": "SALT",
+    "reason": "Lacto-fermented sauerkraut: the salt is what makes the fermentation safe."
+  },
+  {
+    "slug": "salt-preserved-lemons",
+    "code": "SALT",
+    "reason": "Salt-preserved lemons: the salt is the preservative."
+  },
+  {
+    "slug": "gravlax-cured-salmon",
+    "code": "SALT",
+    "reason": "A raw-fish cure: the salt is what cures the salmon safely."
+  },
+  {
+    "slug": "beetroot-cured-gravlax-with-creamy-mustard-potatoes",
+    "code": "SALT",
+    "reason": "A raw-fish cure: the salt is what cures the salmon safely."
+  },
+  {
+    "slug": "salt-crust-baked-sea-bass",
+    "code": "SALT",
+    "reason": "The salt crust the title names is the cooking vessel, mostly not eaten."
+  },
+  {
+    "slug": "salt-crusted-gilthead-sea-bream-with-roast-new-potatoes",
+    "code": "SALT",
+    "reason": "The salt crust the title names is the cooking vessel, mostly not eaten."
   }
 ]

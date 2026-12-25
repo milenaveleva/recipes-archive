@@ -133,13 +133,6 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -157,7 +150,7 @@ nutrition:
     carbs_g: 25
     fiber_g: 2.3
     sugar_g: 4.3
-    sodium_mg: 228
+    sodium_mg: 180
     availableCarb_g: 22.3
   glycemic:
     gi: 49
@@ -169,7 +162,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -181,13 +174,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.7
+    nrf: 76.8
     nr: 84.8
-    lim: 9.1
+    lim: 7.9
     penalties:
       satFat: 3.1
       freeSugar: 0.3
-      sodium: 5.7
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "hulled millet"
@@ -252,8 +245,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the millet in a saucepan with the stock and a pinch of salt, cover and bring to a rolling boil over a medium-high heat. Lower the heat and simmer for 15–20 minutes, until the liquid is absorbed.
+1. Put the millet in a saucepan with the stock, cover and bring to a rolling boil over a medium-high heat. Lower the heat and simmer for 15–20 minutes, until the liquid is absorbed.
 2. Take it off the heat and leave it covered for 10 minutes to turn fluffy, then spread it out in a large salad bowl to cool.
 3. Meanwhile dice the tomatoes, red pepper and cucumber, roughly chop the rocket and finely chop the parsley, basil and spring onion greens.
 4. Add the vegetables and herbs to the millet, pour over both oils, the lemon juice and zest, season with pepper and toss well.
-5. Taste, adjust the salt and lemon, and keep chilled until serving.
+5. Taste, adjust the lemon, and keep chilled until serving.

@@ -66,15 +66,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 tbsp apple cider vinegar
     quantity: 1
     unit: tbsp
@@ -149,7 +140,7 @@ nutrition:
     carbs_g: 2.8
     fiber_g: 0.6
     sugar_g: 0.4
-    sodium_mg: 102
+    sodium_mg: 24
     availableCarb_g: 2.2
   glycemic:
     gi: 58
@@ -160,26 +151,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: C
-    points: 5
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 6
-    band: moderate
-    nrf: 41
-    nr: 67.5
-    lim: 26.5
+    score: 7
+    band: high
+    nrf: 58.8
+    nr: 67.4
+    lim: 8.6
     penalties:
       satFat: 2.8
       freeSugar: 0.2
-      sodium: 23.5
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -237,6 +228,6 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Put the potatoes, carrot, onion and cashews in a saucepan, cover with water and boil for about 15 minutes, until the potatoes are soft. Drain.
-2. Tip the vegetables and cashews into a blender with the jalapeños, lemon juice, salt, vinegar, cayenne, paprika, garlic powder, onion powder, nutritional yeast and the cup of water.
-3. Blend until completely smooth, adding a splash more water for a thinner sauce. Taste and adjust the salt.
+2. Tip the vegetables and cashews into a blender with the jalapeños, lemon juice, vinegar, cayenne, paprika, garlic powder, onion powder, nutritional yeast and the cup of water.
+3. Blend until completely smooth, adding a splash more water for a thinner sauce.
 4. Serve warm over nachos, vegetables or pasta. It keeps in a sealed jar in the fridge for about 5 days.

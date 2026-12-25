@@ -100,15 +100,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -146,7 +137,7 @@ nutrition:
     carbs_g: 52.7
     fiber_g: 6.2
     sugar_g: 7.3
-    sodium_mg: 1556
+    sodium_mg: 974
     availableCarb_g: 44.3
   glycemic:
     gi: 54
@@ -158,25 +149,25 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
-    nr: 38.6
-    lim: 19
+    score: 3
+    band: low
+    nrf: 25.4
+    nr: 38.5
+    lim: 13.1
     penalties:
       satFat: 3.2
       freeSugar: 0.2
-      sodium: 15.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -257,10 +248,10 @@ createdAt: "2026-11-14"
 
 1. **Preparation and sautéing the vegetables:** Peel the celeriac and cut it into 1.5-2 cm cubes. Chop the shallots and garlic finely. Clean the cremini mushrooms: cut half of them (250 g) into thicker slices for serving, and dice the other half for the base of the soup.
 2. In a heavy-bottomed pot, heat 15 g extra virgin olive oil and 1 tablespoon olive oil. Add the chopped shallots and the diced mushrooms. Sauté over medium heat for 5-6 minutes until the onion is soft and the mushrooms take on a little colour. Stir in the garlic and thyme, then sauté for another minute.
-3. **Cooking and making it silky (velouté):** Pour in the vegetable broth with a squeeze of lemon juice and boil over high heat for 2 minutes until slightly reduced. Add the diced celeriac, then pour in the vegetable broth. Season with salt and pepper to taste.
+3. **Cooking and making it silky (velouté):** Pour in the vegetable broth with a squeeze of lemon juice and boil over high heat for 2 minutes until slightly reduced. Add the diced celeriac, then pour in the vegetable broth. Season with pepper to taste.
 4. Bring to the boil, then reduce the heat to low and simmer covered for about 20 minutes until the celeriac is completely soft.
-5. Take the soup off the heat and blend with a hand blender until completely creamy, with a silky velouté texture. Stir in the cream, then return it to the heat and bring together for 1-2 minutes. Taste and, if needed, season with a little more salt and pepper.
-6. **Mushroom garnish and serving:** In a frying pan, heat the remaining 15 g extra virgin olive oil and 1 tablespoon olive oil. Over high heat, sear the reserved 250 g sliced mushrooms until golden brown, 4-5 minutes. Season with salt and pepper only at the end of frying and sprinkle with finely chopped fresh parsley.
+5. Take the soup off the heat and blend with a hand blender until completely creamy, with a silky velouté texture. Stir in the cream, then return it to the heat and bring together for 1-2 minutes. Taste and, if needed, season with a little more pepper.
+6. **Mushroom garnish and serving:** In a frying pan, heat the remaining 15 g extra virgin olive oil and 1 tablespoon olive oil. Over high heat, sear the reserved 250 g sliced mushrooms until golden brown, 4-5 minutes. Season with pepper only at the end of frying and sprinkle with finely chopped fresh parsley.
 7. Slice the baguette and toast it crisp in a dry frying pan or toaster. Ladle the warm, creamy velouté into bowls, pile the seared parsley mushroom slices on top and serve with fresh, crusty baguette.
 8. Celeriac and mushrooms make a perfect pair: the natural starch and nutty aroma of the celeriac give the French velouté a rich, velvety texture without any added flour.
 9. Always make the seared mushroom garnish right before serving, so the mushrooms keep their crunchy texture and don't go soggy on top of the soup.

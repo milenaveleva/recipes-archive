@@ -102,16 +102,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 87.7
     fiber_g: 10.4
     sugar_g: 9
-    sodium_mg: 1467
+    sodium_mg: 323
     availableCarb_g: 77.3
   glycemic:
     gi: 55
@@ -144,25 +134,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
+    score: 3
+    band: low
+    nrf: 25
     nr: 32.1
-    lim: 12.5
+    lim: 7.1
     penalties:
       satFat: 5.5
       freeSugar: 0
-      sodium: 7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -185,7 +175,7 @@ nutrition:
     zinc: 49
     vitE: 47
     vitB6: 47
-    magnesium: 47
+    magnesium: 46
     thiamin: 43
     calcium: 32
     iron: 31
@@ -244,10 +234,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring 800 ml water to the boil with 1 tsp salt. Pour in the cornmeal in a slow, steady stream, whisking constantly so no lumps form.
+1. Bring 800 ml water to the boil. Pour in the cornmeal in a slow, steady stream, whisking constantly so no lumps form.
 2. Cook over low heat, stirring often, for 10–12 minutes until the polenta is very thick and pulls away from the sides of the pan. Stir in 1 tbsp olive oil, spread it about 1.5 cm thick in a small lined tray and leave to cool and set completely.
 3. Toast the pine nuts in a dry pan for 1–2 minutes until golden, taking care they do not burn, then tip them into a small bowl.
-4. In the same pan heat 2 tbsp olive oil. Add the cleaned, quartered mushrooms and the crushed garlic and fry over high heat for 5–6 minutes until golden. Season with salt and freshly ground black pepper and take off the heat.
+4. In the same pan heat 2 tbsp olive oil. Add the cleaned, quartered mushrooms and the crushed garlic and fry over high heat for 5–6 minutes until golden. Season with freshly ground black pepper and take off the heat.
 5. Cut the set polenta into 2–3 cm cubes. Heat 1½ tbsp olive oil in a wide pan and fry the cubes for 6–8 minutes, turning, until crisp and golden on all sides.
 6. Arrange the washed, drained rocket in a large bowl or on plates. Pile on the warm polenta cubes and the mushrooms, drizzle with the balsamic vinegar and the remaining olive oil, then scatter over the Parmesan shavings and toasted pine nuts. Serve straight away.
 7. Cook the polenta the evening before and chill it on a tray; the next day it only needs cubing and frying.

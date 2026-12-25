@@ -80,15 +80,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: freshly cracked black pepper, to taste
     item: freshly cracked black pepper
     note: to taste
@@ -136,7 +127,7 @@ nutrition:
     carbs_g: 17.6
     fiber_g: 4.2
     sugar_g: 10.4
-    sodium_mg: 409
+    sodium_mg: 28
     availableCarb_g: 13
   glycemic:
     gi: 22
@@ -148,25 +139,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 9
     band: excellent
-    nrf: 123.3
-    nr: 141.4
-    lim: 18.1
+    nrf: 136.9
+    nr: 141.3
+    lim: 4.3
     penalties:
       satFat: 3.1
       freeSugar: 0.2
-      sodium: 14.8
+      sodium: 1
     coverage: 1
     energySources:
       - name: "ripe tomatoes"
@@ -241,7 +232,7 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Put the cucumber, tomatoes, bell pepper, garlic, celery, onion, lemon juice, vinegar, salt and pepper in a blender.
+1. Put the cucumber, tomatoes, bell pepper, garlic, celery, onion, lemon juice, vinegar and pepper in a blender.
 2. Blend until smooth, or pulse for a chunkier soup.
 3. Stir in the parsley and basil, then chill for at least 1 hour.
 4. Serve cold with a drizzle of olive oil and a few more herbs.

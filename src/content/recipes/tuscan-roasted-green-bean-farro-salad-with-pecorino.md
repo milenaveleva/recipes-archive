@@ -98,16 +98,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp fine salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1/2 tsp ground black pepper
     group: Dressing and seasoning
     quantity: 0.5
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 78
     fiber_g: 12
     sugar_g: 16.5
-    sodium_mg: 988
+    sodium_mg: 416
     availableCarb_g: 66.1
   glycemic:
     gi: 60
@@ -139,26 +129,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
+    nrf: 38.6
     nr: 46.8
-    lim: 12.3
+    lim: 8.1
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 7.1
+      sodium: 3
     coverage: 1
     energySources:
       - name: "farro"
@@ -237,11 +227,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the farro, then cook it in boiling, lightly salted water until al dente, about 20–25 minutes. When it is tender but still pleasantly chewy, drain it and let it cool slightly.
+1. Rinse the farro, then cook it in boiling water until al dente, about 20–25 minutes. When it is tender but still pleasantly chewy, drain it and let it cool slightly.
 2. Toast the flaked almonds in a dry frying pan over low heat until golden, 2–3 minutes, then tip them straight onto a small plate so they don't burn.
 3. Trim the green beans and cut them into 3–4 cm pieces (frozen beans can go in as they are). Heat 1 tablespoon of the olive oil in a frying pan over medium-high heat.
-4. Add the green beans, season with salt and pepper, and fry for 6–8 minutes until bright green and lightly caramelised. At the end add the thinly sliced sun-dried tomatoes, toss for 1 minute, then take the pan off the heat.
-5. In a small bowl, mix the remaining 3 tablespoons of olive oil with the crushed garlic, the freshly squeezed juice and finely grated zest of the lemon, and the salt and pepper.
+4. Add the green beans, season with pepper, and fry for 6–8 minutes until bright green and lightly caramelised. At the end add the thinly sliced sun-dried tomatoes, toss for 1 minute, then take the pan off the heat.
+5. In a small bowl, mix the remaining 3 tablespoons of olive oil with the crushed garlic, the freshly squeezed juice and finely grated zest of the lemon, and the pepper.
 6. In a large salad bowl, toss the warm farro with the roasted green beans, the sun-dried tomatoes and the dressing. Fold in the fresh rocket, then scatter over the toasted almonds and the thinly shaved pecorino. Serve warm.
 7. For a smokier, more intense flavour, roast the green beans in a griddle pan or in an oven preheated to 220 °C for 12–15 minutes.
 8. Parmesan or Grana Padano works just as well as pecorino; for a vegan version, swap the cheese for toasted pine nuts or nutritional yeast flakes.

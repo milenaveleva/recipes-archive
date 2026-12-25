@@ -76,16 +76,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
-  - raw: ¾ tsp salt, to taste
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    note: to taste
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1½ tsp ground cumin
     quantity: 1.5
     unit: tsp
@@ -105,7 +95,7 @@ nutrition:
     carbs_g: 39.1
     fiber_g: 9.3
     sugar_g: 6.8
-    sodium_mg: 988
+    sodium_mg: 34
     availableCarb_g: 29.7
   glycemic:
     gi: 38
@@ -116,26 +106,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 4
-    band: low
-    nrf: 30.6
-    nr: 44.2
-    lim: 13.6
+    score: 5
+    band: moderate
+    nrf: 39.1
+    nr: 44.1
+    lim: 5
     penalties:
       satFat: 4.6
       freeSugar: 0.1
-      sodium: 8.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -147,7 +137,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 98
+    manganese: 97
     copper: 85
     folate: 66
     vitA: 52
@@ -216,5 +206,5 @@ createdAt: "2026-11-14"
 
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain, keeping 120 ml of the cooking liquid.
 2. Blend all the ingredients, including the reserved chickpea cooking liquid, in a high-powered blender into a smooth, airy hummus.
-3. Taste at the end and adjust with more lemon, garlic or salt if needed.
+3. Taste at the end and adjust with more lemon, garlic if needed.
 4. Serve with bread or as a dip with vegetables.

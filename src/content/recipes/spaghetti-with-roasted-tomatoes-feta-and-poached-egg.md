@@ -104,16 +104,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Main ingredients
     quantity: 1
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 61.4
     fiber_g: 8.3
     sugar_g: 3.6
-    sodium_mg: 373
+    sodium_mg: 322
     availableCarb_g: 53.2
   glycemic:
     gi: 49
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.1
+    nrf: 30.6
     nr: 38.9
-    lim: 8.8
+    lim: 8.3
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 3.8
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -242,8 +232,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C and line a small baking dish (about 10 × 10 cm) with baking paper. Put the cherry tomatoes and the feta in the dish, drizzle with the olive oil and sprinkle with the dried herbs. Mix and roast at 180–190 °C for about 30–35 minutes. After 10 minutes of roasting, put the pasta water on.
-2. Bring a large pot of salted water to the boil. Add the spaghetti and cook for about 12 minutes, or as the packet directs.
-3. Meanwhile, poach the eggs. Bring a medium pan of water to the boil with the vinegar and a little salt. Crack the eggs one at a time into small glasses or cups. When the water starts to boil, stir a whirlpool into it with a spoon and gently slide the first egg into the centre; the whirlpool helps the white wrap around the yolk. Cook over medium heat for about 2 minutes, then lift out with a slotted spoon. Repeat with the other eggs.
+2. Bring a large pot of water to the boil. Add the spaghetti and cook for about 12 minutes, or as the packet directs.
+3. Meanwhile, poach the eggs. Bring a medium pan of water to the boil with the vinegar. Crack the eggs one at a time into small glasses or cups. When the water starts to boil, stir a whirlpool into it with a spoon and gently slide the first egg into the centre; the whirlpool helps the white wrap around the yolk. Cook over medium heat for about 2 minutes, then lift out with a slotted spoon. Repeat with the other eggs.
 4. When the pasta is cooked, drain it and divide it between 3 bowls. Add some of the roasted tomatoes and feta to each, mix, and top each with a poached egg. Sprinkle with finely chopped fresh basil and serve at once.
 5. If poaching seems too fiddly, soft-boil the eggs instead.
 6. The poached egg is best with a runny yolk, which makes a creamy sauce for the pasta.

@@ -43,16 +43,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pancake batter
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 3 tbsp sunflower oil
     group: Pancake batter
     quantity: 3
@@ -165,7 +155,7 @@ nutrition:
     carbs_g: 63.3
     fiber_g: 11.8
     sugar_g: 8.8
-    sodium_mg: 675
+    sodium_mg: 103
     availableCarb_g: 51.5
   glycemic:
     gi: 54
@@ -177,25 +167,25 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 7
     band: high
-    nrf: 47.2
-    nr: 56.2
-    lim: 9
+    nrf: 52.5
+    nr: 56.1
+    lim: 3.7
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 6.3
+      sodium: 1
     coverage: 0.96
     energySources:
       - name: "whole-wheat flour"
@@ -279,10 +269,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, whisk the flour, eggs, oat milk, a pinch of salt and 1 tablespoon of oil into a smooth batter. Let it rest for 10–15 minutes so it becomes silky.
+1. In a bowl, whisk the flour, eggs, oat milk and 1 tablespoon of oil into a smooth batter. Let it rest for 10–15 minutes so it becomes silky.
 2. Heat a pancake pan, brush it thinly with oil and fry 8–10 thin, golden pancakes, turning them once. Set aside.
 3. In a frying pan, soften the finely chopped onion and the diced wax pepper in the remaining 2 tablespoons of oil. Add the crushed garlic and the diced tomato and fry for 2–3 minutes.
-4. Take the pan off the heat, sprinkle in the paprika and stir, then add the cleaned mushrooms cut into small pieces. Season with salt and black pepper, add about 100 ml water and cook covered for 10 minutes, until the mushrooms are tender and have released plenty of juice.
+4. Take the pan off the heat, sprinkle in the paprika and stir, then add the cleaned mushrooms cut into small pieces. Season with black pepper, add about 100 ml water and cook covered for 10 minutes, until the mushrooms are tender and have released plenty of juice.
 5. Strain the mushrooms over a bowl so that all the paprika cooking juice is kept. Chop the mushrooms finer for the filling. Stir 250 g of the sour cream into the reserved juice and simmer for 1–2 minutes into a smooth, creamy sauce. Mix 2–3 tablespoons of the sauce into the drained chopped mushrooms to keep the filling juicy.
 6. Fill the pancakes with the paprika mushroom filling: pile filling along one edge, fold in the sides and roll up tightly. Lay the rolls side by side in an oiled baking dish.
 7. Pour the hot sour-cream paprika sauce evenly over the pancakes. Bake in an oven preheated to 180 °C for 15–20 minutes, until the sauce bubbles and browns at the edges.

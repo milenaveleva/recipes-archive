@@ -109,16 +109,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Spices and oil
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 25.8
     fiber_g: 5.8
     sugar_g: 13.8
-    sodium_mg: 2225
+    sodium_mg: 1081
     availableCarb_g: 17.4
   glycemic:
     gi: 12
@@ -150,8 +140,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -161,15 +151,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 130.6
-    nr: 159.8
-    lim: 29.2
+    nrf: 142.1
+    nr: 159.7
+    lim: 17.6
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 22.6
+      sodium: 11
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -254,7 +244,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C. Wash the kápia peppers, halve them lengthways and carefully remove the seeds, leaving the stalks on for a nicer presentation.
 2. Drain the tuna, quarter the cherry tomatoes and finely chop the olives and capers. Crush the garlic and finely chop the parsley.
-3. In a bowl, mix the drained tuna, chopped cherry tomatoes, olives, capers, crushed garlic and half of the chopped parsley. Season with the dried oregano, a little salt, freshly ground black pepper and 1 tablespoon of the olive oil.
+3. In a bowl, mix the drained tuna, chopped cherry tomatoes, olives, capers, crushed garlic and half of the chopped parsley. Season with the dried oregano, a little freshly ground black pepper and 1 tablespoon of the olive oil.
 4. Place the pepper boats in a baking tray lined with baking paper. Fill them evenly with the tuna filling, sprinkle with the grated parmesan and drizzle the tops with the remaining olive oil.
 5. Roast at 200 °C for about 25 minutes, until the peppers are soft and the parmesan on top is golden and crisp. Sprinkle with the remaining fresh parsley before serving.
 6. For a more filling dish, stir 2 tablespoons of cooked quinoa or couscous into the filling.

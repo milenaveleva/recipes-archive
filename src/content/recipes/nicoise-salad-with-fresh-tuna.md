@@ -141,16 +141,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Pantry staples
     quantity: 1
@@ -171,7 +161,7 @@ nutrition:
     carbs_g: 48.9
     fiber_g: 10.2
     sugar_g: 12.7
-    sodium_mg: 861
+    sodium_mg: 784
     availableCarb_g: 39.1
   glycemic:
     gi: 40
@@ -195,13 +185,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.7
+    nrf: 60.1
     nr: 70.9
-    lim: 11.2
+    lim: 10.8
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 4.6
+      sodium: 4.2
     coverage: 0.8
     energySources:
       - name: "fresh tuna fillet"
@@ -281,11 +271,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. **Preparing and cooking:** Wash the potatoes thoroughly and boil them in their skins in lightly salted water until tender. Once cooled, peel them and cut into slices about 2 cm thick.
+1. **Preparing and cooking:** Wash the potatoes thoroughly and boil them in their skins in water until tender. Once cooled, peel them and cut into slices about 2 cm thick.
 2. Hard-boil the eggs (about 9–10 minutes), then cool them in cold water, peel and cut into wedges.
-3. Trim the green beans, halve them and cook them in boiling, lightly salted water for about 4 minutes until crisp-tender. Then plunge them straight into iced water so they keep their bright colour, and drain.
-4. **The tuna and assembling:** Season the tuna fillet with salt and pepper on all sides. Heat a little of the olive oil in a frying pan and sear the tuna quickly on each side, about 10–15 seconds per side, so the outside forms a crust but the inside stays raw. Let it rest before slicing, then cut into 0.5 cm slices.
+3. Trim the green beans, halve them and cook them in boiling water for about 4 minutes until crisp-tender. Then plunge them straight into iced water so they keep their bright colour, and drain.
+4. **The tuna and assembling:** Season the tuna fillet with pepper on all sides. Heat a little of the olive oil in a frying pan and sear the tuna quickly on each side, about 10–15 seconds per side, so the outside forms a crust but the inside stays raw. Let it rest before slicing, then cut into 0.5 cm slices.
 5. Halve the cherry tomatoes, cut the pepper and cucumber into bite-sized pieces, and slice the onion thinly.
-6. For the dressing, whisk the remaining olive oil, the mustard, lemon juice, salt and pepper thoroughly in a small bowl.
+6. For the dressing, whisk the remaining olive oil, the mustard, lemon juice and pepper thoroughly in a small bowl.
 7. Arrange the potatoes, green beans, fresh vegetables, olives, capers and anchovies in a large bowl. Drizzle with the dressing and toss gently, then lay the tuna slices and egg wedges on top. Serve immediately.
 8. Do not overcook the tuna or it will dry out. A Niçoise salad is at its best when the centre of the fish stays nicely pink.

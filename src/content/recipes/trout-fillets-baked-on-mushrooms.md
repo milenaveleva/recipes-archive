@@ -98,16 +98,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Pantry staples
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 551
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 7.1
     fiber_g: 2.5
     sugar_g: 1.8
-    sodium_mg: 181
+    sodium_mg: 86
     availableCarb_g: 4.6
   glycemic:
     gi: 15
@@ -140,15 +130,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 4
-    band: low
-    nrf: 31.5
+    score: 5
+    band: moderate
+    nrf: 32.3
     nr: 38.9
-    lim: 7.4
+    lim: 6.6
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 1.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -232,4 +222,4 @@ createdAt: "2026-12-22"
 
 1. Heat the olive oil in a saucepan, add the finely chopped garlic, the chopped parsley and the lemon juice, bring to the boil and set aside.
 2. Wash the button mushrooms and cut them into thick slices. Remove the stems from the shiitake, wash the caps and cut them into larger pieces. Slice the spring onions into thin strips.
-3. Grease a baking dish with olive oil, pile in the mushrooms and spring onion and toss, scatter the shiitake over, line the trout fillets up on top, season with salt, drizzle with the garlic olive oil sauce, top with lemon slices and bake in an oven preheated to 190°C for 30 minutes.
+3. Grease a baking dish with olive oil, pile in the mushrooms and spring onion and toss, scatter the shiitake over, line the trout fillets up on top, drizzle with the garlic olive oil sauce, top with lemon slices and bake in an oven preheated to 190°C for 30 minutes.

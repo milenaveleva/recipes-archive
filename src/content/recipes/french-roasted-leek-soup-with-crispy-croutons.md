@@ -103,16 +103,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: For cooking and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: For cooking and seasoning
     quantity: 1
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 68.9
     fiber_g: 7.1
     sugar_g: 8.3
-    sodium_mg: 1483
+    sodium_mg: 901
     availableCarb_g: 61.7
   glycemic:
     gi: 69
@@ -153,25 +143,25 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.2
+    nrf: 29.9
     nr: 40.6
-    lim: 15.4
+    lim: 10.6
     penalties:
       satFat: 3
       freeSugar: 0.2
-      sodium: 12.2
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -253,12 +243,12 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation and roasting the vegetables:** Preheat the oven to 200 °C (180 °C fan). Wash the leeks thoroughly of any soil trapped between the layers, then cut the white and light green parts into thick rounds about 2 cm. Peel the potatoes and cut them into 1.5 cm cubes.
-2. Spread the sliced leeks, the whole unpeeled garlic cloves and the potato cubes on a baking tray lined with baking paper. Drizzle with the extra virgin olive oil, sprinkle with the thyme, salt and freshly ground black pepper, then toss thoroughly.
+2. Spread the sliced leeks, the whole unpeeled garlic cloves and the potato cubes on a baking tray lined with baking paper. Drizzle with the extra virgin olive oil, sprinkle with the thyme and freshly ground black pepper, then toss thoroughly.
 3. Roast in the oven for 25-30 minutes until the edges of the leeks caramelise to a beautiful golden brown and the potatoes and garlic are completely soft.
 4. **Cooking and smoothing:** Transfer the roasted vegetables to a deep pot. Squeeze the roasted garlic cloves out of their skins straight into the pot.
 5. Put the pot over medium heat, pour in the first 100 ml of vegetable broth with a squeeze of lemon juice and boil for 2-3 minutes until the intense flavours dissolve. Then pour in the rest of the warm vegetable broth.
 6. Bring to a boil, then simmer gently for another 8-10 minutes so the flavours meld perfectly.
-7. Take off the heat, add the olive oil and the cream, then blend with a hand blender until completely velvety and smooth. Taste and, if needed, adjust with more salt and pepper.
+7. Take off the heat, add the olive oil and the cream, then blend with a hand blender until completely velvety and smooth. Taste and, if needed, adjust with more pepper.
 8. **Making the croutons and serving:** While the soup rests, cut the baguette into thin slices or bite-sized cubes. Fry in a pan in a few drops of olive oil until crispy and golden brown.
 9. Ladle the steaming cream soup into bowls, drizzle a few drops of extra virgin olive oil or cream on top and sprinkle with the crispy golden baguette croutons.
 10. Caramelising leeks in the oven is a modern twist on the classic French technique: the natural sugars in the vegetable gain a deep, sweet aroma from browning, which makes the soup taste much fuller and richer than if you simply sweated them.

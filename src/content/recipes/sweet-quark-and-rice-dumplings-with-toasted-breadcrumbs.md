@@ -79,16 +79,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Quark and rice dumplings
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 2¾ tbsp extra virgin olive oil
     group: Toasted breadcrumbs and to serve
     quantity: 2.75
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 93.9
     fiber_g: 7.4
     sugar_g: 25.5
-    sodium_mg: 379
+    sodium_mg: 341
     availableCarb_g: 86.5
   glycemic:
     gi: 66
@@ -160,13 +150,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.5
+    nrf: 14.7
     nr: 28.8
-    lim: 14.3
+    lim: 14.1
     penalties:
       satFat: 5.2
       freeSugar: 6.7
-      sodium: 2.4
+      sodium: 2.2
     coverage: 0.72
     energySources:
       - name: "whole-wheat breadcrumbs"
@@ -224,7 +214,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -239,11 +228,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in plenty of lightly salted water until tender, about 30 minutes, drain well and let it cool completely (leftover cooked rice works too). Loosen it with a fork in a bowl.
-2. Add the crumbled quark, the two egg yolks, 60 g honey, a pinch of salt, the finely grated lemon zest, the semolina and the flour. Mix well, then leave for 15–20 minutes so the semolina swells.
+1. Cook the brown rice in plenty of water until tender, about 30 minutes, drain well and let it cool completely (leftover cooked rice works too). Loosen it with a fork in a bowl.
+2. Add the crumbled quark, the two egg yolks, 60 g honey, the finely grated lemon zest, the semolina and the flour. Mix well, then leave for 15–20 minutes so the semolina swells.
 3. Whisk the egg whites to stiff peaks and fold them gently into the rested rice and quark mixture so the dumplings stay soft and light.
 4. Heat the olive oil in a wide frying pan, add the breadcrumbs and toast over medium heat, stirring constantly, until evenly golden and fragrant. Take off the heat.
-5. Bring a large pot of lightly salted water to the boil. With wet hands, shape walnut- to ping-pong-ball-sized dumplings and lower them into the gently boiling water. Once they float, cook for another 3–4 minutes on low heat.
+5. Bring a large pot of water to the boil. With wet hands, shape walnut- to ping-pong-ball-sized dumplings and lower them into the gently boiling water. Once they float, cook for another 3–4 minutes on low heat.
 6. Lift the dumplings out with a slotted spoon, drain them and roll them straight away in the warm toasted breadcrumbs until coated all over.
 7. Serve hot, drizzled with honey, with the cool plant-based sour cream alongside.
 8. If the rice is very dry, add a spoonful of plant-based sour cream to the mixture so it is easier to shape.

@@ -49,13 +49,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -73,7 +66,7 @@ nutrition:
     carbs_g: 25
     fiber_g: 6
     sugar_g: 5.1
-    sodium_mg: 443
+    sodium_mg: 61
     availableCarb_g: 18.9
   glycemic:
     gi: 25
@@ -84,26 +77,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
-    band: moderate
-    nrf: 39.4
+    score: 7
+    band: high
+    nrf: 46.6
     nr: 52.6
-    lim: 13.2
+    lim: 6
     penalties:
       satFat: 4.6
       freeSugar: 0.3
-      sodium: 8.4
+      sodium: 1.2
     coverage: 0.74
     energySources:
       - name: "olive oil"
@@ -166,5 +159,5 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Cut the savoy cabbage into thin strips and fry in a pan drizzled with olive oil for a few minutes.
-2. Add the lemon juice and zest, salt and pepper to taste.
+2. Add the lemon juice and zest and pepper to taste.
 3. Stir in the cooked chestnuts and serve as a side with fish.

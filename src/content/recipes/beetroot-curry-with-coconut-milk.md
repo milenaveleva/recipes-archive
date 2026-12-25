@@ -141,15 +141,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 200 ml water
     quantity: 200
     unit: ml
@@ -170,7 +161,7 @@ nutrition:
     carbs_g: 22.4
     fiber_g: 6.9
     sugar_g: 13.9
-    sodium_mg: 711
+    sodium_mg: 139
     availableCarb_g: 15.5
   glycemic:
     gi: 58
@@ -181,26 +172,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 20.8
-    nr: 41.4
-    lim: 20.6
+    nrf: 27.7
+    nr: 41.3
+    lim: 13.6
     penalties:
       satFat: 11.9
       freeSugar: 0
-      sodium: 8.7
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -212,7 +203,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 59
+    manganese: 58
     vitE: 48
     folate: 36
     copper: 28
@@ -277,8 +268,8 @@ createdAt: "2026-12-22"
 
 1. Clean the beetroot and cut it into strips about 0.5 cm thick. Put them in a bowl and set aside.
 2. Finely chop the red onion, the onion, the garlic, the ginger and the tomato.
-3. In a small bowl, mix the salt, cardamom, cloves, cinnamon, ground coriander and curry powder. In another bowl, mix 200 ml water with the coconut milk.
+3. In a small bowl, mix the cardamom, cloves, cinnamon, ground coriander and curry powder. In another bowl, mix 200 ml water with the coconut milk.
 4. Heat the sunflower oil and the olive oil in a pan, add both onions and fry for 1 minute, stirring constantly. Lower the heat, add the garlic, ginger and tomato, and fry for another half minute.
 5. Add the beetroot and fry for 1 minute, stirring. Sprinkle over the spice mix and fry for another minute to release the aromas.
 6. Pour in the coconut milk and water, stir and bring to the boil. Turn the heat to low and simmer for 6–8 minutes, stirring occasionally, or until the beetroot is tender.
-7. Take off the heat, taste and add more salt if needed. Finally, stir in the finely chopped fresh coriander. Serve with brown rice or wholemeal naan.
+7. Take off the heat. Finally, stir in the finely chopped fresh coriander. Serve with brown rice or wholemeal naan.

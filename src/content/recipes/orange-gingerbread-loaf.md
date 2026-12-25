@@ -49,15 +49,6 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground ginger
     quantity: 1
     unit: tsp
@@ -135,7 +126,7 @@ nutrition:
     carbs_g: 29.6
     fiber_g: 4.1
     sugar_g: 14.9
-    sodium_mg: 275
+    sodium_mg: 179
     availableCarb_g: 25.4
   glycemic:
     gi: 54
@@ -147,7 +138,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 9
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -157,15 +148,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
+    score: 5
+    band: moderate
+    nrf: 33.2
     nr: 48.1
-    lim: 16.5
+    lim: 15
     penalties:
       satFat: 3.1
       freeSugar: 9
-      sodium: 4.3
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -234,7 +225,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C. Oil a loaf tin and line the base with baking paper.
-2. Sift the quinoa flour, baking soda, salt and ginger into a large bowl, then stir in the almond flour.
+2. Sift the quinoa flour, baking soda and ginger into a large bowl, then stir in the almond flour.
 3. Add the eggs, yoghurt, pumpkin, orange juice and zest, all the honey and the oil and mix thoroughly.
 4. Pour into the tin and bake for 45–50 minutes, until a skewer pushed into the middle comes out clean.
 5. Leave it to cool completely in the tin before turning it out and slicing.

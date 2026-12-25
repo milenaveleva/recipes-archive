@@ -39,15 +39,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: juiced
-  - raw: pinch of sea salt
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 953
@@ -58,7 +49,7 @@ nutrition:
     carbs_g: 54.2
     fiber_g: 19
     sugar_g: 27.6
-    sodium_mg: 211
+    sodium_mg: 59
     availableCarb_g: 35.2
   glycemic:
     gi: 30
@@ -81,13 +72,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.8
+    nrf: 54.5
     nr: 62.2
-    lim: 8.4
+    lim: 7.7
     penalties:
       satFat: 3
       freeSugar: 4.4
-      sodium: 1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "raw almonds"
@@ -141,7 +132,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

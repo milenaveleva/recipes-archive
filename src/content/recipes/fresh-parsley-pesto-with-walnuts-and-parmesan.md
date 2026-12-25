@@ -67,15 +67,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 283
@@ -86,7 +77,7 @@ nutrition:
     carbs_g: 2.4
     fiber_g: 0.9
     sugar_g: 0.5
-    sodium_mg: 172
+    sodium_mg: 133
     availableCarb_g: 1.5
   glycemic:
     gi: 19
@@ -97,26 +88,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 2
     band: poor
-    nrf: 16.5
+    nrf: 17.1
     nr: 27.7
-    lim: 11.2
+    lim: 10.6
     penalties:
       satFat: 8.5
       freeSugar: 0.1
-      sodium: 2.6
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -185,5 +176,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Pick the parsley leaves from the stalks. Put the parsley, walnuts, peeled garlic and grated Parmesan into a food processor and blend as finely as possible.
-2. Finally add the olive oil and lemon juice. Blend again until smooth, then season with a little salt to taste.
+2. Finally add the olive oil and lemon juice. Blend again until smooth.
 3. The pesto is excellent spread on whole-grain sourdough bread or with salmon: spread a tablespoon of pesto on a salmon fillet and bake at 200 °C for 12 minutes.

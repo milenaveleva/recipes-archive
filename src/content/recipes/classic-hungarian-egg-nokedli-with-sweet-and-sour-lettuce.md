@@ -42,16 +42,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Egg nokedli
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 180 ml cold water (for the dough)
     group: Egg nokedli
     quantity: 180
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 58.3
     fiber_g: 8.7
     sugar_g: 3.9
-    sodium_mg: 720
+    sodium_mg: 148
     availableCarb_g: 49.5
   glycemic:
     gi: 67
@@ -139,8 +129,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -149,15 +139,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 29.8
+    score: 5
+    band: moderate
+    nrf: 34.5
     nr: 41.3
-    lim: 11.5
+    lim: 6.8
     penalties:
       satFat: 4.6
       freeSugar: 1
-      sodium: 6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -173,7 +163,7 @@ nutrition:
     selenium: 89
     vitK: 66
     choline: 50
-    copper: 48
+    copper: 47
     riboflavin: 44
     phosphorus: 39
     pantothenicAcid: 35
@@ -238,11 +228,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Separate the lettuce into leaves, wash them well in cold water, then drain or dry them in a salad spinner.
-2. In a bowl, stir 300 ml cold water with the vinegar, the honey and a pinch of salt until the honey dissolves. Toss the crisp lettuce leaves in it and chill in the fridge so the flavours come together.
-3. Bring a large pot of generously salted water to the boil. In a bowl, mix 2 of the eggs with the flour, 1 teaspoon salt and about 150–180 ml cold water. Stir with a wooden spoon only until it comes together; it does not need to be smooth, which keeps the nokedli light.
+2. In a bowl, stir 300 ml cold water with the vinegar and the honey until the honey dissolves. Toss the crisp lettuce leaves in it and chill in the fridge so the flavours come together.
+3. Bring a large pot of water to the boil. In a bowl, mix 2 of the eggs with the flour and about 150–180 ml cold water. Stir with a wooden spoon only until it comes together; it does not need to be smooth, which keeps the nokedli light.
 4. When the water is at a rolling boil, press the batter into it in batches through a nokedli maker. Once the dumplings float to the surface, cook for another 1–2 minutes, then lift them out with a slotted spoon and drain well.
 5. Heat the olive oil in a large frying pan over medium heat. Add the freshly cooked nokedli and toss for 2–3 minutes until hot through and coated in the oil.
-6. Beat the remaining 6 eggs with a pinch of salt in a small bowl and pour them straight over the hot nokedli. Stir gently and continuously over low heat for just 1–2 minutes, until the egg coats the dumplings softly and creamily; do not let it dry out.
+6. Beat the remaining 6 eggs in a small bowl and pour them straight over the hot nokedli. Stir gently and continuously over low heat for just 1–2 minutes, until the egg coats the dumplings softly and creamily; do not let it dry out.
 7. Sprinkle with finely chopped chives and serve straight away, piping hot, with the ice-cold, crisp lettuce salad on the side.
 8. The secret of good egg nokedli is keeping it soft: take the pan off the heat while the egg still looks slightly creamy, because it keeps setting in the heat of the dumplings, even on the plate.
 9. For extra light, airy nokedli, mix the batter with sparkling mineral water instead of still water.

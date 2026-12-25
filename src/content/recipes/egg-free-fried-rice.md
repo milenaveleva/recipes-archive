@@ -1,6 +1,6 @@
 ---
 title: Egg-Free Fried Rice
-description: Brown rice stir-fried with onion, ginger, carrot and peas, with turmeric-tinted potato flakes and black salt standing in for scrambled egg.
+description: Brown rice stir-fried with onion, ginger, carrot and peas, with turmeric-tinted potato flakes standing in for scrambled egg.
 imageUrl: https://www.medicalmedium.com/blog-images-optimised/egg-fried-rice.jpg
 imageAlt: Egg-Free Fried Rice
 source:
@@ -68,16 +68,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: ¼ tsp black salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: black salt
-    note: optional
-    grams: 1.3
-    milliliters: 1.23223
-    fdcId: 9000159
-    matchConfidence: high
-    cooking: fried
   - raw: ¼ cup water
     quantity: 0.25
     unit: cup
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 86.7
     fiber_g: 7.1
     sugar_g: 9.5
-    sodium_mg: 510
+    sodium_mg: 345
     availableCarb_g: 79.6
   glycemic:
     gi: 65
@@ -156,15 +146,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 30.4
+    score: 5
+    band: moderate
+    nrf: 32.2
     nr: 37.4
-    lim: 7
+    lim: 5.2
     penalties:
       satFat: 0.7
       freeSugar: 0.8
-      sodium: 5.4
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "brown rice"
@@ -246,7 +236,7 @@ updatedAt: "2026-12-22"
 
 1. Rinse the rice and simmer it in plenty of water for 30–35 minutes until tender. Drain and spread out to cool.
 2. Heat a large non-stick pan over medium-high heat and cook the onion for 3–5 minutes until soft and lightly browned, adding a splash of water if it sticks.
-3. Add the garlic, ginger and carrot and cook for 2–3 minutes. Add the potato flakes, turmeric, black salt and water and stir for 3–4 minutes until the flakes look like soft scrambled egg.
+3. Add the garlic, ginger and carrot and cook for 2–3 minutes. Add the potato flakes, turmeric and water and stir for 3–4 minutes until the flakes look like soft scrambled egg.
 4. Add the rice, peas and coconut aminos and fry over high heat for 3–4 minutes, stirring often, until lightly toasted.
 5. Stir through the spring onion and serve.
 6. Cooked quinoa or raw cauliflower rice can replace the brown rice.

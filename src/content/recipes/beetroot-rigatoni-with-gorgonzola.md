@@ -80,16 +80,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pantry and spices
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 70.9
     fiber_g: 11.2
     sugar_g: 9.4
-    sodium_mg: 1085
+    sodium_mg: 513
     availableCarb_g: 59.7
   glycemic:
     gi: 51
@@ -132,7 +122,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -142,15 +132,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 2
-    band: poor
-    nrf: 17.4
-    nr: 32.4
-    lim: 14.9
+    score: 3
+    band: low
+    nrf: 21.2
+    nr: 32.3
+    lim: 11.2
     penalties:
       satFat: 7.8
       freeSugar: 0
-      sodium: 7.1
+      sodium: 3.3
     coverage: 0.9
     energySources:
       - name: "whole-wheat rigatoni"
@@ -233,8 +223,8 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Put a large pot of water on to boil for the pasta. When it boils, add 1 teaspoon of fine salt. Add the rigatoni and cook for 1 minute less than the packet time, so it stays firm and al dente. Before draining, scoop out and set aside at least 150–200 ml of the starchy cooking water.
-2. Cut the cooked beetroot into cubes and put it in a food processor or blender. Add the peeled garlic cloves, 2 tablespoons of the olive oil, a pinch of salt and pepper and the thyme leaves picked from the sprigs. Add a ladleful (about 100 ml) of the hot pasta water and blend into a completely smooth, velvety purée.
+1. Put a large pot of water on to boil for the pasta. When it boils. Add the rigatoni and cook for 1 minute less than the packet time, so it stays firm and al dente. Before draining, scoop out and set aside at least 150–200 ml of the starchy cooking water.
+2. Cut the cooked beetroot into cubes and put it in a food processor or blender. Add the peeled garlic cloves, 2 tablespoons of the olive oil and a pinch of pepper and the thyme leaves picked from the sprigs. Add a ladleful (about 100 ml) of the hot pasta water and blend into a completely smooth, velvety purée.
 3. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant and lightly browned. Let them cool, then chop roughly.
 4. Heat the remaining tablespoon of olive oil in a deep, wide frying pan, then pour in the ruby beetroot cream. Bring gently to a simmer over low heat.
 5. Crumble in half of the gorgonzola and add the freshly grated Parmesan. Stir until the cheese melts into a silky sauce with the beetroot cream.

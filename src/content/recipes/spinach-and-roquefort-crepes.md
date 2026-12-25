@@ -129,16 +129,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 54.2
     fiber_g: 9.3
     sugar_g: 6.1
-    sodium_mg: 1149
+    sodium_mg: 1073
     availableCarb_g: 44.9
   glycemic:
     gi: 61
@@ -183,13 +173,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.1
+    nrf: 47.6
     nr: 65.9
-    lim: 18.9
+    lim: 18.3
     penalties:
       satFat: 10.4
       freeSugar: 0
-      sodium: 8.5
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -276,7 +266,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl mix the flour, oat milk, eggs, a pinch of nutmeg, a pinch of salt and most of the 2¼ tbsp olive oil, keeping a little back for the pan. Whisk by hand or with a mixer until smooth. Heat a non-stick frying pan over medium heat, brush it with a little olive oil and pour in a ladleful of batter. Swirl it to spread evenly over the pan. Cook for about 1 minute, then flip and cook the other side until golden. Repeat until the batter is used up; it makes 8 crêpes.
-2. Finely chop the shallots; wash and chop the spinach. Clean and slice the mushrooms. Soften the shallots in the ¾ tbsp olive oil until translucent, add the mushrooms and the fresh thyme and fry until tender. Add the spinach in batches and wait for it to wilt. Then stir in the crushed garlic and the remaining nutmeg, season with salt and pepper and cook together for another 5 minutes. If the mushrooms and spinach release water, pour it off.
+1. In a bowl mix the flour, oat milk, eggs, a pinch of nutmeg and most of the 2¼ tbsp olive oil, keeping a little back for the pan. Whisk by hand or with a mixer until smooth. Heat a non-stick frying pan over medium heat, brush it with a little olive oil and pour in a ladleful of batter. Swirl it to spread evenly over the pan. Cook for about 1 minute, then flip and cook the other side until golden. Repeat until the batter is used up; it makes 8 crêpes.
+2. Finely chop the shallots; wash and chop the spinach. Clean and slice the mushrooms. Soften the shallots in the ¾ tbsp olive oil until translucent, add the mushrooms and the fresh thyme and fry until tender. Add the spinach in batches and wait for it to wilt. Then stir in the crushed garlic and the remaining nutmeg, season with pepper and cook together for another 5 minutes. If the mushrooms and spinach release water, pour it off.
 3. Pile some of the spinach and mushroom mixture onto each crêpe and scatter with crumbled Roquefort. Fold the crêpes into quarters and serve warm, two per person.
 4. Instead of Roquefort you can use another blue cheese, such as Gorgonzola, for a milder flavour.

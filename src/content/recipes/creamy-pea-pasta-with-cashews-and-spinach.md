@@ -96,15 +96,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 481
@@ -115,7 +106,7 @@ nutrition:
     carbs_g: 74.5
     fiber_g: 10.6
     sugar_g: 7.2
-    sodium_mg: 79
+    sodium_mg: 41
     availableCarb_g: 63.9
   glycemic:
     gi: 50
@@ -139,13 +130,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.4
+    nrf: 34.7
     nr: 37.2
-    lim: 2.8
+    lim: 2.4
     penalties:
       satFat: 2
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -226,7 +217,7 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. First put the pasta on: bring plenty of water to the boil in a large pot. Salt it, add the pasta and cook over medium heat for the time given on the packet (about 14–15 minutes) until al dente.
-2. Meanwhile, peel and roughly chop the garlic. Heat 2 tablespoons of oil in a frying pan, add the garlic and fry over medium heat for 2–3 minutes. Then add the baby spinach, 50 g of the peas and about half a ladle of the pasta cooking water. Cook for 2–3 minutes, then take off the heat. Put the mixture in a blender, add the cashews, the oat milk, the nutritional yeast flakes, salt and pepper and blend until completely smooth.
+1. First put the pasta on: bring plenty of water to the boil in a large pot. Add the pasta and cook over medium heat for the time given on the packet (about 14–15 minutes) until al dente.
+2. Meanwhile, peel and roughly chop the garlic. Heat 2 tablespoons of oil in a frying pan, add the garlic and fry over medium heat for 2–3 minutes. Then add the baby spinach, 50 g of the peas and about half a ladle of the pasta cooking water. Cook for 2–3 minutes, then take off the heat. Put the mixture in a blender, add the cashews, the oat milk, the nutritional yeast flakes and pepper and blend until completely smooth.
 3. When the pasta is cooked, drain it and return it to the pot. Add the remaining peas and the blended sauce. Mix thoroughly, divide into 4 portions and serve warm.
 4. Before serving you can garnish with fresh herbs or a little extra nutritional yeast for an even more intense flavour.

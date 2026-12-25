@@ -46,17 +46,6 @@ ingredients:
     fdcId: 170005
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    group: Pancakes
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¼ tsp Chinese five-spice powder (optional)
     group: Pancakes
     quantity: 0.25
@@ -130,7 +119,7 @@ nutrition:
     carbs_g: 135.8
     fiber_g: 12.8
     sugar_g: 31.3
-    sodium_mg: 341
+    sodium_mg: 55
     availableCarb_g: 123
   glycemic:
     gi: 71
@@ -147,20 +136,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.5
+    nrf: 40.7
     nr: 50.6
-    lim: 12.1
+    lim: 9.9
     penalties:
       satFat: 0.2
       freeSugar: 9.3
-      sodium: 2.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -237,7 +226,7 @@ updatedAt: "2026-12-22"
 
 1. Steam the potatoes over boiling water, covered, for 20–25 minutes until tender, then tip them into a large bowl.
 2. Mash until smooth, then knead in the cassava flour, adding a little more if needed, until the dough no longer sticks.
-3. Knead in the scallions, salt and five-spice.
+3. Knead in the scallions and five-spice.
 4. Divide the dough into 3 balls. Roll each between two sheets of parchment into a round, pressing any cracks back together.
 5. Cook one at a time in a large dry non-stick ceramic pan over high heat for 4–6 minutes per side, until browned in patches.
 6. Whisk the honey, lemon juice, garlic powder and chili powder together for the dipping sauce.

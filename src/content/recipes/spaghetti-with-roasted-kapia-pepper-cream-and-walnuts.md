@@ -81,16 +81,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 71.8
     fiber_g: 10.3
     sugar_g: 8.9
-    sodium_mg: 722
+    sodium_mg: 150
     availableCarb_g: 60.1
   glycemic:
     gi: 46
@@ -132,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 7
     band: high
-    nrf: 59.9
+    nrf: 64.1
     nr: 69.4
-    lim: 9.5
+    lim: 5.3
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 5.2
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -236,8 +226,8 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 220 °C (or switch on the grill). Wash and dry the kapia peppers and place them on a baking tray lined with baking paper. Roast for 15–18 minutes, until the skins are blackened and blistered. Put them in a bowl, cover with film for 5 minutes, then peel off the skins easily and remove the stalks and seeds.
 2. Toast the walnuts in a dry frying pan over low heat for 2–3 minutes until golden, taking care they do not burn. Set aside a third of them, roughly chopped, for serving.
-3. Put the roasted pepper flesh in a blender or food processor. Add the peeled garlic, the larger part of the walnuts, the olive oil, half the grated Parmesan, the chilli flakes, the salt and freshly ground black pepper. Blend into a creamy, silky sauce.
-4. Bring a large pot of salted water to the boil and cook the spaghetti al dente according to the packet. Before draining, scoop out a small mug (about 100–150 ml) of the cooking water.
+3. Put the roasted pepper flesh in a blender or food processor. Add the peeled garlic, the larger part of the walnuts, the olive oil, half the grated Parmesan, the chilli flakes and the freshly ground black pepper. Blend into a creamy, silky sauce.
+4. Bring a large pot of water to the boil and cook the spaghetti al dente according to the packet. Before draining, scoop out a small mug (about 100–150 ml) of the cooking water.
 5. Warm the pepper cream in a deep frying pan. Add the drained hot spaghetti and gradually add 50–100 ml of the starchy cooking water. Toss well over medium heat for 1–2 minutes, until the glossy, creamy sauce coats the pasta beautifully.
 6. Divide the pasta between deep plates. Sprinkle with the remaining Parmesan and the reserved toasted walnuts and garnish with fresh basil leaves. Serve straight away.
 7. The starch in the pasta water helps the roasted pepper and walnut sauce emulsify and coat the spaghetti like velvet.

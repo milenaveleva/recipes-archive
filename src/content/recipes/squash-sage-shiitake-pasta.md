@@ -99,15 +99,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: fried
-  - raw: 2 tsp sea salt
-    quantity: 2
-    unit: tsp
-    item: sea salt
-    grams: 12.2
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp cracked black pepper
     quantity: 1
     unit: tsp
@@ -153,7 +144,7 @@ nutrition:
     carbs_g: 83.3
     fiber_g: 13.4
     sugar_g: 10.2
-    sodium_mg: 1179
+    sodium_mg: 15
     availableCarb_g: 69.9
   glycemic:
     gi: 50
@@ -164,26 +155,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 51.1
-    nr: 63.9
-    lim: 12.7
+    nrf: 61.5
+    nr: 63.8
+    lim: 2.3
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 10.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -262,10 +253,10 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Heat the oven to 180°C. Lay the squash halves cut side up on a baking tray, brush with a little of the olive oil, season and roast for about 55 minutes, until soft. Let it cool slightly, then scoop out the flesh.
-2. Cook the pasta in salted boiling water as the packet directs, keeping a ladle of the cooking water.
+2. Cook the pasta in boiling water as the packet directs, keeping a ladle of the cooking water.
 3. Blitz the onion, garlic, chilli, sun-dried tomatoes and sage in a blender until fine, or chop them very small.
-4. Heat a little olive oil in a large non-stick pan over medium heat and fry the onion mixture with a pinch of the salt for 3–4 minutes.
+4. Heat a little olive oil in a large non-stick pan over medium heat and fry the onion mixture for 3–4 minutes.
 5. Add the shiitake and smoked paprika and fry for 3–4 minutes more, until the mushrooms are golden and crisp at the edges.
 6. Pour in the balsamic vinegar to lift the bits from the pan, add the squash and black pepper and cook for 4 minutes, letting the squash colour a little.
-7. Loosen with the reserved pasta water, add the pasta and toss until coated. Season with the remaining salt to taste.
+7. Loosen with the reserved pasta water, add the pasta and toss until coated.
 8. For crispy sage, fry the extra leaves in the last of the olive oil for a minute or two until crisp. Serve the pasta topped with pumpkin seeds and crispy sage.

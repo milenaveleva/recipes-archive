@@ -99,16 +99,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 15.4
     fiber_g: 2.2
     sugar_g: 2.9
-    sodium_mg: 937
+    sodium_mg: 365
     availableCarb_g: 13.1
   glycemic:
     gi: 46
@@ -141,25 +131,25 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 48.9
+    nrf: 55.9
     nr: 63.4
-    lim: 14.6
+    lim: 7.5
     penalties:
       satFat: 2.6
       freeSugar: 0.4
-      sodium: 11.6
+      sodium: 4.5
     coverage: 1
     energySources:
       - name: "hake fillets"
@@ -233,10 +223,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 190 °C. Rinse the thawed hake fillets, pat them thoroughly dry with kitchen paper, then season both sides lightly with salt and pepper.
+1. Preheat the oven to 190 °C. Rinse the thawed hake fillets, pat them thoroughly dry with kitchen paper, then season both sides lightly with pepper.
 2. Halve the leek lengthwise, wash it and slice it thinly. Finely chop the garlic and the parsley. Roughly chop the prawns.
 3. Heat 2 tbsp olive oil in a frying pan. Add the leek and garlic and cook over medium heat for 5–6 minutes, until soft and translucent.
-4. Add the chopped prawns and half of the parsley and fry together for 2 minutes, until the prawns turn pink. Stir in the breadcrumbs, season lightly with salt and pepper, and take off the heat.
+4. Add the chopped prawns and half of the parsley and fry together for 2 minutes, until the prawns turn pink. Stir in the breadcrumbs, season lightly with pepper, and take off the heat.
 5. Grease a baking dish with 1 tbsp olive oil. Lay in half of the hake fillets, spread the leek and prawn stuffing evenly over them, then cover with the remaining fillets.
 6. Pour the broth into the dish around the fish and sprinkle the tops with the remaining parsley.
 7. Bake in the preheated oven at 190 °C for 18–20 minutes, until the hake is cooked through and flaky. Serve hot, spooned with the pan juices, with boiled potatoes or a salad.

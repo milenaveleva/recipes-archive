@@ -68,15 +68,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 675
@@ -87,7 +78,7 @@ nutrition:
     carbs_g: 94.5
     fiber_g: 6
     sugar_g: 8.1
-    sodium_mg: 917
+    sodium_mg: 840
     availableCarb_g: 88.5
   glycemic:
     gi: 59
@@ -98,8 +89,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -109,15 +100,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.4
+    nrf: 8.9
     nr: 18.8
-    lim: 10.4
+    lim: 9.9
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 5.9
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "gnocchi"
@@ -182,8 +173,8 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil, salt it generously and set it over the heat. Wash the sage leaves; cut the larger ones into smaller pieces and leave the smaller ones whole.
-2. When the water is nearly boiling, heat a frying pan. Add the olive oil together with the sage and warm for a few minutes, stirring occasionally, until the sage turns crisp and the oil becomes fragrant. Then add the crushed garlic, salt and pepper and fry for one more minute.
+1. Bring a large pot of water to the boil and set it over the heat. Wash the sage leaves; cut the larger ones into smaller pieces and leave the smaller ones whole.
+2. When the water is nearly boiling, heat a frying pan. Add the olive oil together with the sage and warm for a few minutes, stirring occasionally, until the sage turns crisp and the oil becomes fragrant. Then add the crushed garlic and pepper and fry for one more minute.
 3. As soon as the water boils, add the gnocchi. When they float to the surface, lift them out immediately and place them straight into the pan with the oil sauce. Sprinkle over half of the finely grated Parmesan and toss gently. The sauce should be glossy and silky; if it is too thick, add a little of the gnocchi cooking water.
 4. Serve immediately, sprinkled with the remaining Parmesan and garnished with the crisp sage leaves.
 5. Do not leave the sage in the hot oil unattended, as it burns easily. Once the sage is crisp and the oil smells fragrant, it is done!

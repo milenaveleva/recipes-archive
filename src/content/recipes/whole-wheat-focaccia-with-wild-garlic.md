@@ -95,15 +95,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 1/3 tsp salt
-    quantity: 1.333
-    unit: tsp
-    item: salt
-    grams: 8
-    milliliters: 6.570250359999999
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 316
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 52.7
     fiber_g: 8.3
     sugar_g: 3.6
-    sodium_mg: 572
+    sodium_mg: 63
     availableCarb_g: 44.5
   glycemic:
     gi: 69
@@ -125,26 +116,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 4
-    band: low
-    nrf: 28.4
+    score: 5
+    band: moderate
+    nrf: 35.4
     nr: 38.5
-    lim: 10.1
+    lim: 3.1
     penalties:
       satFat: 1.7
       freeSugar: 0.6
-      sodium: 7.9
+      sodium: 0.9
     coverage: 0.95
     energySources:
       - name: "whole-wheat flour"
@@ -160,7 +151,7 @@ nutrition:
     thiamin: 28
     niacin: 25
     magnesium: 25
-    zinc: 23
+    zinc: 22
     phosphorus: 21
     iron: 18
     vitK: 15
@@ -222,7 +213,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Weigh out the flour and take 30 g of it. Mix this with 100 ml of the lukewarm water, the yeast and the honey. Cover and leave in a warm place until the starter is frothy.
-2. In a bowl, mix the remaining flour, 250 ml water and the frothy starter. Knead with the dough hook of a stand mixer on speed 2 for 5 minutes. Then add the salt and knead for another 5 minutes. The dough will be quite soft. Cover with a tea towel and leave to rise in a warm place for 45 minutes.
+2. In a bowl, mix the remaining flour, 250 ml water and the frothy starter. Knead with the dough hook of a stand mixer on speed 2 for 5 minutes. Knead for another 5 minutes. The dough will be quite soft. Cover with a tea towel and leave to rise in a warm place for 45 minutes.
 3. After rising, stir the dough with a wooden spoon, cover again and leave to rise for another 45 minutes. Meanwhile, wash and finely chop the wild garlic.
 4. Line a baking tray (about 34 × 24 cm) with baking paper. Tip in the dough and spread it evenly over the whole surface. Cover with a tea towel and leave to rise one last time for 45 minutes.
 5. At the 20th minute of this rise, switch the oven on to 250 °C top and bottom heat and let it preheat for 25 minutes.

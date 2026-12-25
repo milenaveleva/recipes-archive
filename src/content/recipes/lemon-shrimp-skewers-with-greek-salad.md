@@ -107,16 +107,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Marinade and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Marinade and seasoning
     quantity: 1
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 28.7
     fiber_g: 7.5
     sugar_g: 15.3
-    sodium_mg: 3185
+    sodium_mg: 2041
     availableCarb_g: 21.2
   glycemic:
     gi: 15
@@ -156,7 +146,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -166,15 +156,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
-    score: 3
-    band: low
-    nrf: 25.4
-    nr: 56.6
-    lim: 31.1
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 56.5
+    lim: 24.5
     penalties:
       satFat: 11
       freeSugar: 1.7
-      sodium: 18.5
+      sodium: 11.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -258,7 +248,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the wooden skewers in cold water for at least 15 minutes so they don't burn on the grill. Clean and rinse the shrimp, then pat them dry thoroughly with kitchen paper.
-2. In a bowl, mix the crushed garlic, the grated zest of the lemon and the juice of half of it, the dried oregano, 2 tablespoons of olive oil and a pinch of salt and black pepper. Toss the shrimp in it and leave for 10–15 minutes.
+2. In a bowl, mix the crushed garlic, the grated zest of the lemon and the juice of half of it, the dried oregano, 2 tablespoons of olive oil and a pinch of black pepper. Toss the shrimp in it and leave for 10–15 minutes.
 3. Cut the cucumber into half-moons, halve the cherry tomatoes and slice the red onion thinly.
 4. In a salad bowl, mix the vegetables with the olives. Drizzle with the remaining 2 tablespoons of olive oil and the remaining lemon juice, then crumble the feta over and sprinkle with a little oregano.
 5. Thread the marinated shrimp onto the soaked skewers (about 4–5 per skewer).

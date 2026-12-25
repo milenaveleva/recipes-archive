@@ -102,15 +102,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 620
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 24.3
     fiber_g: 5
     sugar_g: 10.3
-    sodium_mg: 914
+    sodium_mg: 838
     availableCarb_g: 19.3
   glycemic:
     gi: 23
@@ -145,13 +136,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
+    nrf: 36
     nr: 50.5
-    lim: 15.1
+    lim: 14.5
     penalties:
       satFat: 8.7
       freeSugar: 0
-      sodium: 6.4
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "eggs"
@@ -235,10 +226,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Hard-boil the eggs (about 10 minutes), cool them in cold water and peel them.
-2. Make the garlic-ginger paste: put the garlic, the peeled ginger, 1 tablespoon of the oil and a pinch of salt in a small food processor or mortar and blend until creamy. Kept sealed in the fridge, this paste lasts for weeks, so it is worth making more.
+2. Make the garlic-ginger paste: put the garlic, the peeled ginger and 1 tablespoon of the oil in a small food processor or mortar and blend until creamy. Kept sealed in the fridge, this paste lasts for weeks, so it is worth making more.
 3. Fry the finely chopped onion with 2 tablespoons of the garlic-ginger paste and 1 tablespoon of oil for 3–4 minutes, until golden.
 4. Add the chopped tomatoes and 50 g of the tikka paste and cook down together.
-5. Pour in the coconut milk and the water and season with salt to taste.
+5. Pour in the coconut milk and the water.
 6. In another pan, heat the remaining oil, add the remaining 10 g tikka paste and the peeled hard-boiled eggs. Fry until the eggs form a crisp crust (until the whites brown slightly).
 7. Halve the eggs and arrange them on top of the sauce.
 8. Garnish with fresh coriander and serve with brown basmati rice or whole-wheat naan.

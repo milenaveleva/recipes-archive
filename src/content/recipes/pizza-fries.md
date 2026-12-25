@@ -55,17 +55,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Fries
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 button mushrooms, very thinly sliced (optional)
     group: Fries
     quantity: 2
@@ -150,17 +139,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    group: Marinara
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 cup small cauliflower florets
     group: Cheese sauce
     quantity: 1
@@ -189,17 +167,6 @@ ingredients:
     grams: 6.9
     milliliters: 14.7868
     fdcId: 171327
-    matchConfidence: medium
-    cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    group: Cheese sauce
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 15 ml fresh lemon juice
@@ -234,7 +201,7 @@ nutrition:
     carbs_g: 97.3
     fiber_g: 13.3
     sugar_g: 10.2
-    sodium_mg: 1649
+    sodium_mg: 218
     availableCarb_g: 83.3
   glycemic:
     gi: 72
@@ -245,26 +212,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.81
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 59.1
-    nr: 76
-    lim: 16.8
+    nrf: 73.3
+    nr: 75.9
+    lim: 2.6
     penalties:
       satFat: 0.4
       freeSugar: 0.1
-      sodium: 16.4
+      sodium: 2.2
     coverage: 0.81
     energySources:
       - name: "potatoes"
@@ -345,8 +312,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line a large baking tray with parchment.
-2. Toss the crinkle-cut potatoes with the oregano, garlic powder, paprika and salt (if using), spread them out in one layer and bake for 30 to 35 minutes, turning once, until crisp and golden.
-3. Meanwhile, stir the diced tomatoes, torn basil, oregano, grated garlic and salt together for the marinara.
-4. For the cheese sauce, steam the cauliflower and potato over a few centimetres of water for 10 to 15 minutes, until soft. Blend them with the onion powder, lemon juice and salt until smooth, adding a splash of water if needed.
+2. Toss the crinkle-cut potatoes with the oregano, garlic powder and paprika, spread them out in one layer and bake for 30 to 35 minutes, turning once, until crisp and golden.
+3. Meanwhile, stir the diced tomatoes, torn basil, oregano and grated garlic together for the marinara.
+4. For the cheese sauce, steam the cauliflower and potato over a few centimetres of water for 10 to 15 minutes, until soft. Blend them with the onion powder and lemon juice until smooth, adding a splash of water if needed.
 5. Pile the fries into a baking dish, spread the marinara thinly over them and scatter with the tomato slices, mushrooms (if using), red onion and olives (if using). Spoon the cheese sauce over the top.
 6. Bake for another 5 to 7 minutes, until heated through, then scatter with fresh basil and serve.

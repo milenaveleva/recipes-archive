@@ -50,15 +50,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 77
@@ -69,7 +60,7 @@ nutrition:
     carbs_g: 0.2
     fiber_g: 0
     sugar_g: 0
-    sodium_mg: 8
+    sodium_mg: 0
     availableCarb_g: 0.1
   glycemic:
     gi: 72
@@ -93,13 +84,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4
+    nrf: 4.4
     nr: 12.2
-    lim: 8.2
+    lim: 7.7
     penalties:
       satFat: 7.7
       freeSugar: 0
-      sodium: 0.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -154,6 +145,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the fresh basil leaves and chop them finely, then crush the garlic cloves.
-2. Add the chopped basil, the crushed garlic and a pinch of salt to the olive oil in a bowl. Stir well until the seasonings are evenly distributed.
+2. Add the chopped basil and the crushed garlic to the olive oil in a bowl. Stir well until the seasonings are evenly distributed.
 3. Put it in the fridge so the flavours can come together. Serve with fresh baguette or your favourite bread.
 4. It goes very well with grilled vegetables too.

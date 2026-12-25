@@ -110,16 +110,6 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 348
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 47.2
     fiber_g: 5.8
     sugar_g: 17
-    sodium_mg: 35
+    sodium_mg: 16
     availableCarb_g: 40.7
   glycemic:
     gi: 58
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.7
+    nrf: 16.9
     nr: 24.8
-    lim: 8.1
+    lim: 7.8
     penalties:
       satFat: 3.3
       freeSugar: 4.3
-      sodium: 0.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -228,7 +218,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the flour, olive oil, egg and a pinch of salt, then knead into a smooth dough. Wrap in cling film and chill for 30 minutes.
+1. In a large bowl, mix the flour, olive oil and egg, then knead into a smooth dough. Wrap in cling film and chill for 30 minutes.
 2. Meanwhile, make the apple filling: wash and core the apples and cut them into thin slices (you can leave the skin on). Put the apple slices in a bowl, add the honey, cornstarch, cinnamon and lemon juice and toss well.
 3. Preheat the oven to 170 °C. Prepare a pie dish about 24 cm across and line it with baking paper (or lay the paper on the worktop if shaping it free-form).
 4. Take the dough out of the fridge, unwrap it and roll it out on the baking paper into a round about 3-4 mm thick. Lift the dough with the paper into the dish.

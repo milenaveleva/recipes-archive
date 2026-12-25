@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Pantry staples
     quantity: 0.5
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 63.9
     fiber_g: 8.3
     sugar_g: 2.8
-    sodium_mg: 629
+    sodium_mg: 57
     availableCarb_g: 55.7
   glycemic:
     gi: 75
@@ -123,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
+    nrf: 37.4
     nr: 41.3
-    lim: 9.1
+    lim: 4
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 5.7
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -226,6 +216,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel and wash the potatoes, then grate them on the large holes of a grater. If they release a lot of liquid, gently squeeze it out.
-2. Add the eggs, flour, oat milk, crushed garlic, salt, pepper and crumbled marjoram to the grated potatoes. Mix thoroughly until you have a thick batter with the consistency of dumpling dough.
+2. Add the eggs, flour, oat milk, crushed garlic, pepper and crumbled marjoram to the grated potatoes. Mix thoroughly until you have a thick batter with the consistency of dumpling dough.
 3. Heat the olive oil in a frying pan. When it is hot, drop spoonfuls of the batter into the pan and flatten them into round pancakes with the back of the spoon.
 4. Fry the rösti over medium heat until golden and crisp on both sides (about 3–4 minutes per side). Lift the finished pancakes onto paper towels to drain the excess oil. They are best served with plant-based sour cream.

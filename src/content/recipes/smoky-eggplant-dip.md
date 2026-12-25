@@ -59,13 +59,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: medium
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -101,7 +94,7 @@ nutrition:
     carbs_g: 6.4
     fiber_g: 3.1
     sugar_g: 3.2
-    sodium_mg: 53
+    sodium_mg: 5
     availableCarb_g: 3.3
   glycemic:
     gi: 17
@@ -118,20 +111,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 6
-    band: moderate
-    nrf: 44.2
+    score: 7
+    band: high
+    nrf: 47.2
     nr: 52.5
-    lim: 8.3
+    lim: 5.2
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 3.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "eggplant"
@@ -192,7 +185,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 200 °C and line a large tray with baking paper. Prick the whole eggplant all over with a fork and roast for 35–40 minutes, until completely soft. Leave to cool.
 2. Halve the eggplant lengthways, scoop the flesh onto a board, chop it roughly and put it in a bowl.
-3. Add the lemon juice, tahini, cumin, 1 tablespoon of the garlic-infused oil, salt and pepper and mash everything together well.
+3. Add the lemon juice, tahini, cumin, 1 tablespoon of the garlic-infused oil and pepper and mash everything together well.
 4. Spoon into a serving bowl, drizzle with the remaining oil and finish with the smoked paprika and coriander.
 5. It keeps covered in the fridge for up to two days.
 6. Add fresh red chilli for heat, and serve with vegetable sticks, toast or flatbread.

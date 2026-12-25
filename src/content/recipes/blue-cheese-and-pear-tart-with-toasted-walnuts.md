@@ -236,7 +236,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Grind half of the walnuts (50 g) in a food processor. Add the flour and a big pinch of salt and mix.
+1. Grind half of the walnuts (50 g) in a food processor. Add the flour and mix.
 2. Add most of the olive oil and one egg yolk and mix only until the dough just comes together. (If it is dry, add 1 tbsp ice-cold water.)
 3. Flatten into a disc, wrap in baking paper and chill in the fridge for at least 30 minutes.
 4. Preheat the oven to 180°C. Heat a little of the olive oil in a frying pan and cook the shallots, the sage and the spinach stalks for 5–8 minutes, until soft and caramelised.

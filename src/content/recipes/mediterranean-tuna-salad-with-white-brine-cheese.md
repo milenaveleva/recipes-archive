@@ -101,16 +101,6 @@ ingredients:
     fdcId: 87000108
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 11.4
     fiber_g: 2.2
     sugar_g: 6.1
-    sodium_mg: 483
+    sodium_mg: 445
     availableCarb_g: 8.7
   glycemic:
     gi: 10
@@ -143,7 +133,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 84.3
+    nrf: 85.1
     nr: 103.6
-    lim: 19.4
+    lim: 18.5
     penalties:
       satFat: 7.9
       freeSugar: 0.3
-      sodium: 11.1
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -233,7 +223,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the Dijon mustard, olive oil, freshly squeezed lemon juice and the tuna with its liquid. Season with salt and pepper to taste.
+1. In a large bowl, mix the Dijon mustard, olive oil, freshly squeezed lemon juice and the tuna with its liquid. Season with pepper to taste.
 2. Peel the onion and slice it into thin rings. Seed the red pepper, then dice it finely together with the cucumber and tomato. Add all the chopped vegetables to the tuna base and toss well.
 3. Divide the salad between four plates, crumble the white cheese over the top and serve.
 4. Serve with fresh whole-wheat baguette or pita.

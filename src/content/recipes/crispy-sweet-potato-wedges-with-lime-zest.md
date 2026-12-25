@@ -68,16 +68,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -98,7 +88,7 @@ nutrition:
     carbs_g: 82.7
     fiber_g: 8.1
     sugar_g: 16.4
-    sodium_mg: 200
+    sodium_mg: 124
     availableCarb_g: 74.6
   glycemic:
     gi: 47
@@ -122,13 +112,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 68
+    nrf: 68.7
     nr: 71.2
-    lim: 3.1
+    lim: 2.4
     penalties:
       satFat: 1.2
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -209,6 +199,6 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 215-220 °C and line a baking tray with baking paper.
 2. Wash and peel the sweet potatoes and cut them into slices about 2 cm thick, then cut these into wedges 1.5-2 cm wide.
-3. In a bowl, toss the wedges with the oil, cornstarch, grated lime zest, paprika, and salt and pepper to taste, then spread them out on the tray.
+3. In a bowl, toss the wedges with the oil, cornstarch, grated lime zest, paprika, and pepper to taste, then spread them out on the tray.
 4. Bake for 25-30 minutes at 215-220 °C, turning the wedges halfway through.
 5. Serve straight from the oven, drizzled with fresh lime juice just before serving.

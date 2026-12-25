@@ -115,16 +115,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Spices and fat
     quantity: 1
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 60.4
     fiber_g: 11.5
     sugar_g: 6.8
-    sodium_mg: 1175
+    sodium_mg: 603
     availableCarb_g: 48.9
   glycemic:
     gi: 31
@@ -167,7 +157,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 0.97
@@ -179,13 +169,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 46.9
+    nrf: 53
     nr: 61.6
-    lim: 14.8
+    lim: 8.6
     penalties:
       satFat: 1.8
       freeSugar: 0.2
-      sodium: 12.7
+      sodium: 6.5
     coverage: 0.97
     energySources:
       - name: "red lentils"
@@ -262,10 +252,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the red lentils thoroughly in a sieve under cold running water, then drain. Finely chop the onion and garlic. Peel the carrots and slice them into thin rounds. Wash the wax pepper and tomato, remove the seeds and core, and cut into small dice.
-2. Heat the olive oil in a deep frying pan or heavy-based pot over medium heat. Add the finely chopped onion with a pinch of salt and sweat for 4–5 minutes until translucent and pale golden.
+2. Heat the olive oil in a deep frying pan or heavy-based pot over medium heat. Add the finely chopped onion and sweat for 4–5 minutes until translucent and pale golden.
 3. Add the diced pepper, tomato, crushed garlic and sliced carrots and fry together for another 3–4 minutes until the vegetables release their juices and become fragrant.
 4. Take the pot off the heat, sprinkle in the sweet paprika and ground caraway and stir quickly so the paprika doesn't burn. Immediately pour in half of the warm vegetable broth.
-5. Return to the heat, add the rinsed lentils, season with salt and pepper and pour in the rest of the broth. Bring to the boil, then lower the heat and simmer half-covered for 15–20 minutes, until the lentils and carrot are tender and the sauce has thickened slightly.
+5. Return to the heat, add the rinsed lentils, season with pepper and pour in the rest of the broth. Bring to the boil, then lower the heat and simmer half-covered for 15–20 minutes, until the lentils and carrot are tender and the sauce has thickened slightly.
 6. Put the plant-based sour cream in a small bowl, stir in 1–2 ladles of the hot lentil sauce until smooth, then pour this back into the pot in a thin stream, stirring all the time. Simmer for another 2 minutes until creamy and silky.
 7. Take off the heat and sprinkle with finely chopped fresh parsley. Serve as a one-pot meal with fresh whole-grain bread.
 8. Red lentils need no soaking and turn tender in just 15–20 minutes, thickening the stew naturally.

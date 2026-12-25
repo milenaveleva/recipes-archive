@@ -69,16 +69,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 287
@@ -89,7 +79,7 @@ nutrition:
     carbs_g: 41.5
     fiber_g: 5.9
     sugar_g: 31.2
-    sodium_mg: 448
+    sodium_mg: 67
     availableCarb_g: 35.7
   glycemic:
     gi: 42
@@ -101,25 +91,25 @@ nutrition:
     measuredGiPct: 58
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 6
-    band: moderate
-    nrf: 45
-    nr: 69.5
-    lim: 24.4
+    score: 7
+    band: high
+    nrf: 50.8
+    nr: 69.4
+    lim: 18.6
     penalties:
       satFat: 3.3
       freeSugar: 14.3
-      sodium: 6.8
+      sodium: 1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -187,6 +177,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Remove the outer leaves of the cabbage, then cut it in half. Cut the halves into quarters and cut out the core. Slice the cleaned cabbage (about 1.5 kg) into fine strips.
-2. Finely chop the onion. In a saucepan over high heat, heat about three quarters of the olive oil, add the onion and sweat it. Add the caraway and fry the onion, stirring often, until light golden. Add the cabbage and stir, then push the cabbage aside so that part of the bottom of the pan is visible. Pour the honey there and stir it briefly in the oil. As soon as it starts to caramelise, mix it thoroughly into the cabbage. Add the salt, pour in the vinegar and mix well. Cover, turn the heat to the lowest setting and braise until the cabbage is tender, stirring now and then and covering again.
+2. Finely chop the onion. In a saucepan over high heat, heat about three quarters of the olive oil, add the onion and sweat it. Add the caraway and fry the onion, stirring often, until light golden. Add the cabbage and stir, then push the cabbage aside so that part of the bottom of the pan is visible. Pour the honey there and stir it briefly in the oil. As soon as it starts to caramelise, mix it thoroughly into the cabbage. Pour in the vinegar and mix well. Cover, turn the heat to the lowest setting and braise until the cabbage is tender, stirring now and then and covering again.
 3. Once the cabbage is tender, remove the lid, raise the heat and fry for another 3 minutes, stirring constantly. Take it off the heat and stir in the remaining olive oil, which flavours the cabbage and gives it a gloss.
 4. The braised cabbage tastes even better the next day, once the flavours have settled.

@@ -135,16 +135,6 @@ ingredients:
     fdcId: 84009190
     matchConfidence: high
     cooking: baked
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 1115
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 70.4
     fiber_g: 18.4
     sugar_g: 44.8
-    sodium_mg: 2579
+    sodium_mg: 2274
     availableCarb_g: 52
   glycemic:
     gi: 11
@@ -167,7 +157,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -179,13 +169,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.4
+    nrf: 72.6
     nr: 96.7
-    lim: 25.3
+    lim: 24.1
     penalties:
       satFat: 15.2
       freeSugar: 0
-      sodium: 10.1
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -269,6 +259,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 200 °C (top and bottom heat). Wash the courgettes, trim the ends and grate them finely. Salt them with half the salt and squeeze out as much water as possible (a clean tea towel helps). Add the eggs, the crushed garlic, the oregano and the parmesan, season with half the pepper and mix well. Line a baking tray with baking paper and shape the mixture into a round about 25 cm across. Bake for 20 minutes.
-2. Meanwhile make the tomato sauce. Finely chop the onion and soften it in the olive oil until golden. Add the chopped tomatoes and the remaining salt and pepper and simmer for about 10 minutes until thickened. Blend until smooth and stir in half the basil, torn.
+1. Heat the oven to 200 °C (top and bottom heat). Wash the courgettes, trim the ends and grate them finely. Squeeze out as much water as possible (a clean tea towel helps). Add the eggs, the crushed garlic, the oregano and the parmesan, season with half the pepper and mix well. Line a baking tray with baking paper and shape the mixture into a round about 25 cm across. Bake for 20 minutes.
+2. Meanwhile make the tomato sauce. Finely chop the onion and soften it in the olive oil until golden. Add the chopped tomatoes and the pepper and simmer for about 10 minutes until thickened. Blend until smooth and stir in half the basil, torn.
 3. After 20 minutes the base will be golden and firm. Spread the tomato sauce over it, then add the mozzarella slices, the halved cherry tomatoes and the pepper strips. Bake for another 15 minutes. Serve scattered with the remaining fresh basil.

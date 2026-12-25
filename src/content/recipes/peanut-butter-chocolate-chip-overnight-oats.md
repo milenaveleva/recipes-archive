@@ -61,15 +61,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 27 g rolled oats
     quantity: 27
     unit: g
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 60.3
     fiber_g: 13.9
     sugar_g: 26
-    sodium_mg: 353
+    sodium_mg: 200
     availableCarb_g: 46.4
   glycemic:
     gi: 55
@@ -125,7 +116,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +127,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
+    nrf: 22.7
     nr: 36.8
-    lim: 15.2
+    lim: 14.1
     penalties:
       satFat: 6.1
       freeSugar: 6.6
-      sodium: 2.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "natural peanut butter"
@@ -217,6 +208,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the almond milk, peanut butter, honey, almond extract, cinnamon and salt until smooth, using a small blender or a stick blender.
+1. Blend the almond milk, peanut butter, honey, almond extract and cinnamon until smooth, using a small blender or a stick blender.
 2. Put the oats, chia seeds, chocolate chips and walnuts in a 500 ml jar.
 3. Pour in the peanut milk and stir well, wait a minute, then stir again so the chia does not clump. Cover and refrigerate overnight.

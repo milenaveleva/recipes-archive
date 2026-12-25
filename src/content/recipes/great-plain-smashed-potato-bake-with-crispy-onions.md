@@ -61,16 +61,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 54.8
     fiber_g: 8.2
     sugar_g: 5.9
-    sodium_mg: 613
+    sodium_mg: 41
     availableCarb_g: 46.7
   glycemic:
     gi: 68
@@ -131,26 +121,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.5
+    score: 7
+    band: high
+    nrf: 52
     nr: 55.3
-    lim: 9.9
+    lim: 3.3
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 7.1
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -228,9 +218,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash, peel and cut the potatoes into even cubes. Put them in lightly salted cold water, bring to the boil and cook for about 15–20 minutes until tender. Drain and let the steam evaporate a little.
+1. Wash, peel and cut the potatoes into even cubes. Put them in cold water, bring to the boil and cook for about 15–20 minutes until tender. Drain and let the steam evaporate a little.
 2. Finely chop the onions and crush the garlic. Heat the olive oil in a frying pan, add the chopped onions and fry over medium heat for about 8–10 minutes until golden and sweet.
-3. Stir the crushed garlic into the fried onions, take the pan off the heat, then mix in the sweet paprika, ground caraway, fine salt and freshly ground black pepper.
+3. Stir the crushed garlic into the fried onions, take the pan off the heat, then mix in the sweet paprika, ground caraway and freshly ground black pepper.
 4. Gently smash the drained potatoes with a potato masher or fork into a rustic mash (small pieces can stay), then fold them thoroughly through the spiced onions and oil.
 5. Preheat the oven to 200 °C (180 °C fan). Lightly oil a baking tin or ovenproof dish with a little of the onion oil, then spread the onion potatoes in it evenly. Make waves on top with the back of a spoon so it gets even crispier.
 6. Bake in the preheated oven for about 25–30 minutes, until the edges and top have a crisp golden-brown crust.

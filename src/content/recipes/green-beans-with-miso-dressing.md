@@ -65,17 +65,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt, for the cooking water
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    note: for the cooking water
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 82
@@ -86,7 +75,7 @@ nutrition:
     carbs_g: 14
     fiber_g: 2.6
     sugar_g: 6.5
-    sodium_mg: 624
+    sodium_mg: 586
     availableCarb_g: 11.4
   glycemic:
     gi: 44
@@ -109,13 +98,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.4
+    nrf: 13.4
     nr: 54
-    lim: 42.6
+    lim: 40.5
     penalties:
       satFat: 1.2
       freeSugar: 8.4
-      sodium: 33
+      sodium: 30.9
     coverage: 1
     energySources:
       - name: "mirin"
@@ -128,7 +117,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 24
-    copper: 13
+    copper: 12
     manganese: 11
   processing:
     minimallyProcessedPct: 25.9
@@ -158,7 +147,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -172,6 +160,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the green beans in lightly salted boiling water and cook uncovered just until they are still firm, crunchy and bright green. In Japan properly cooked green beans should keep their shape and not bend. Cool them straight away in cold water or over a bowl of ice so they keep their fresh green colour. Drain and cut into pieces about 4 cm long.
+1. Put the green beans in boiling water and cook uncovered just until they are still firm, crunchy and bright green. In Japan properly cooked green beans should keep their shape and not bend. Cool them straight away in cold water or over a bowl of ice so they keep their fresh green colour. Drain and cut into pieces about 4 cm long.
 2. In a bowl mix the miso paste, mirin and mustard, then add the grated lemon zest. Add the beans and toss thoroughly so the dressing coats them all over.
 3. Sprinkle with a few sesame seeds when serving for an even more authentic touch.

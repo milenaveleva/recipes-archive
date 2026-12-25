@@ -130,16 +130,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: fried
-  - raw: 3 tsp salt
-    group: Pantry staples
-    quantity: 3
-    unit: tsp
-    item: salt
-    grams: 18
-    milliliters: 14.78676
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 750 ml boiling water
     group: Pantry staples
     quantity: 750
@@ -161,7 +151,7 @@ nutrition:
     carbs_g: 24.4
     fiber_g: 6.8
     sugar_g: 5.2
-    sodium_mg: 1741
+    sodium_mg: 25
     availableCarb_g: 17.2
   glycemic:
     gi: 37
@@ -172,26 +162,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 27
   nutriScore:
-    grade: C
-    points: 6
+    grade: A
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
-    score: 2
-    band: poor
-    nrf: 14.5
-    nr: 48.9
-    lim: 34.4
+    score: 6
+    band: moderate
+    nrf: 43.8
+    nr: 48.7
+    lim: 4.9
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 29.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -204,8 +194,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 41
-    manganese: 34
     niacin: 33
+    manganese: 33
     riboflavin: 32
     vitK: 27
     pantothenicAcid: 23
@@ -273,6 +263,6 @@ createdAt: "2026-12-22"
 
 1. Peel and press the garlic. Finely chop the onions. Trim the tough ends of the oyster mushroom stalks, then slice the mushrooms into wide strips. Tie the thyme, parsley and basil tightly together with kitchen string.
 2. Heat the olive oil in a saucepan over medium heat, add the onions and fry until golden, stirring now and then. Add the garlic and stir. Add the mushrooms and stir again. Add the caraway, the sweet and hot paprika and stir again. Sprinkle in the flour and toast for 1 minute.
-3. Add the herb bundle, pour in 750 ml of boiling water, season with salt and pepper and bring to the boil. Turn the heat down to a third and simmer for 14 minutes. Add the marjoram and cook for another 2 minutes. Remove the herb bundle and add more salt if needed.
+3. Add the herb bundle, pour in 750 ml of boiling water, season with pepper and bring to the boil. Turn the heat down to a third and simmer for 14 minutes. Add the marjoram and cook for another 2 minutes. Remove the herb bundle.
 4. The soup is best served with fresh bread.
 5. Two tablespoons of fresh marjoram can be replaced with one tablespoon of dried.

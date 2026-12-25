@@ -118,16 +118,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 673
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 72.7
     fiber_g: 3.1
     sugar_g: 41.3
-    sodium_mg: 355
+    sodium_mg: 317
     availableCarb_g: 69.6
   glycemic:
     gi: 55
@@ -161,13 +151,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.9
+    nrf: 3.2
     nr: 21.2
-    lim: 18.3
+    lim: 18
     penalties:
       satFat: 8.5
       freeSugar: 7.4
-      sodium: 2.3
+      sodium: 2
     coverage: 1
     energySources:
       - name: "quark"
@@ -222,7 +212,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -239,7 +228,7 @@ createdAt: "2026-12-22"
 
 1. Wash the grapes thoroughly, pick them off the stems and drain. Halve any large ones (remove the pips, or use crisp seedless grapes). Finely grate the lemon zest.
 2. Mash the quark with a fork in a large bowl. Mix in the plant-based sour cream, the egg yolks (keep the whites in a clean bowl), the honey, vanilla extract, lemon zest and the whole-wheat semolina, which soaks up the excess moisture from the quark and grapes.
-3. Whisk the egg whites with a pinch of salt to stiff peaks, then gently fold them into the quark cream so the filling stays soft and airy.
+3. Whisk the egg whites to stiff peaks, then gently fold them into the quark cream so the filling stays soft and airy.
 4. Preheat the oven to 180 °C (top and bottom heat). Spread a clean tea towel on the work surface.
 5. Lay the first filo sheet on the tea towel and brush it thinly with olive oil. Lay the second and then the third sheet on top, brushing each layer with oil. Use the remaining 3 sheets the same way for the second roll.
 6. Spread half of the quark cream over the bottom third of the pastry, leaving a 2–3 cm border at the edges, and scatter half of the grapes evenly over it. Fold in the two sides so the filling cannot run out, then roll up the strudel tightly with the help of the tea towel. Make the second roll the same way.

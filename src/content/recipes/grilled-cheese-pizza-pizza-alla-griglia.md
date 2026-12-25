@@ -53,16 +53,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: grilled
-  - raw: 1 tsp salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: grilled
   - raw: 2 tbsp extra virgin olive oil
     group: Dough
     quantity: 2
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 123
     fiber_g: 18.4
     sugar_g: 4.6
-    sodium_mg: 2255
+    sodium_mg: 1111
     availableCarb_g: 104.6
   glycemic:
     gi: 61
@@ -162,25 +152,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 14
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 3
     band: low
-    nrf: 20.5
-    nr: 40.1
-    lim: 19.6
+    nrf: 24.4
+    nr: 40
+    lim: 15.6
     penalties:
       satFat: 11.5
       freeSugar: 0.3
-      sodium: 7.8
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -197,7 +187,7 @@ nutrition:
     selenium: 98
     copper: 92
     riboflavin: 90
-    zinc: 89
+    zinc: 88
     thiamin: 84
     calcium: 78
     vitB12: 71
@@ -257,9 +247,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a small bowl, mix the lukewarm water with the honey and the yeast and leave for 5 minutes until it starts to foam.
-2. Weigh the flour and salt into a larger bowl. Add the yeast mixture and 1 tbsp of the olive oil.
+2. Weigh the flour into a larger bowl. Add the yeast mixture and 1 tbsp of the olive oil.
 3. Knead the dough for 8–10 minutes until smooth, elastic and glossy. Shape it into 2 equal balls, brush them thinly with olive oil, cover with a tea towel and leave to rise at room temperature for 45–60 minutes until doubled in size.
-4. Prepare the toppings: mix the passata with the dried oregano, a pinch of salt and the black pepper. Tear or grate the mozzarella into small pieces and finely grate the Parmesan.
+4. Prepare the toppings: mix the passata with the dried oregano and a pinch of the black pepper. Tear or grate the mozzarella into small pieces and finely grate the Parmesan.
 5. Heat a barbecue or a heavy cast-iron griddle pan to medium-high. On a lightly floured surface, stretch the risen dough balls into thin oval bases.
 6. Brush the top of each base with the remaining olive oil and lay it oiled side down on the hot grill or pan. Cook for 2–3 minutes until grill marks form and the top starts to bubble.
 7. Turn the base over with a spatula. Immediately spread the grilled side thinly with the seasoned tomato sauce, spoon on the ricotta, then sprinkle generously with the mozzarella and Parmesan.

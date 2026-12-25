@@ -45,16 +45,6 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 177
@@ -65,7 +55,7 @@ nutrition:
     carbs_g: 30.4
     fiber_g: 3.7
     sugar_g: 5
-    sodium_mg: 101
+    sodium_mg: 24
     availableCarb_g: 25.8
   glycemic:
     gi: 74
@@ -82,19 +72,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 66.9
+    nrf: 68.8
     nr: 80.4
-    lim: 13.5
+    lim: 11.6
     penalties:
       satFat: 11
       freeSugar: 0
-      sodium: 2.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -109,8 +99,8 @@ nutrition:
     vitC: 53
     potassium: 20
     vitB6: 17
-    copper: 17
     magnesium: 16
+    copper: 16
     iron: 14
     manganese: 13
     vitE: 12
@@ -157,7 +147,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes and parsley root and cut them into cubes of the same size. Put them in a saucepan, pour over just enough hot water to cover, salt, and cook covered until soft.
+1. Peel the potatoes and parsley root and cut them into cubes of the same size. Put them in a saucepan, pour over just enough hot water to cover, and cook covered until soft.
 2. When the vegetables are soft, drain off the water, leaving a little behind to make puréeing easier.
 3. Pour in the coconut milk and blend with a stick blender or in a blender until completely smooth and creamy. Serve warm.
 4. Garnish with fresh parsley leaves or a few toasted coconut chips for extra texture.

@@ -86,15 +86,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 273
@@ -105,7 +96,7 @@ nutrition:
     carbs_g: 19.8
     fiber_g: 5.8
     sugar_g: 6.6
-    sodium_mg: 170
+    sodium_mg: 94
     availableCarb_g: 14
   glycemic:
     gi: 13
@@ -129,13 +120,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 75.1
-    nr: 83.3
-    lim: 8.2
+    nrf: 76.3
+    nr: 83.2
+    lim: 7
     penalties:
       satFat: 4.3
       freeSugar: 1.2
-      sodium: 2.7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "avocado"
@@ -211,5 +202,5 @@ createdAt: "2026-11-14"
 1. Rinse the fish fillet thoroughly, pat dry and remove the skin if necessary. Cut the flesh into even cubes of about 1-2 cm.
 2. Squeeze the juice of the limes and lemon. In a glass bowl pour the citrus juice over the fish cubes so that it covers them completely. Cover with plastic wrap and refrigerate for 30 minutes. The acidic juice "cooks" the fish in the meantime.
 3. While the fish marinates, prepare the vegetables: dice the tomato and cucumber. Halve the avocado, remove the stone and skin, and dice it too. Chop the red onion and the seeded jalapeño very finely. Chop the fresh cilantro.
-4. After resting, mix the vegetables with the fish. Salt to taste, then gently toss everything together with the marinade. Serve immediately.
+4. After resting, mix the vegetables with the fish. Gently toss everything together with the marinade. Serve immediately.
 5. Serve with crunchy tortilla chips for the perfect texture.

@@ -98,16 +98,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: baked
-  - raw: ¾ tsp fine salt
-    group: Spices and fat
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¾ tsp ground black pepper
     group: Spices and fat
     quantity: 0.75
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 47.1
     fiber_g: 8
     sugar_g: 6.3
-    sodium_mg: 1221
+    sodium_mg: 745
     availableCarb_g: 34.6
   glycemic:
     gi: 46
@@ -169,26 +159,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 56
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
+    nrf: 39
     nr: 55.1
-    lim: 19.7
+    lim: 16
     penalties:
       satFat: 10.2
       freeSugar: 0
-      sodium: 9.5
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "Trappista cheese"
@@ -271,10 +261,10 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation and parboiling the vegetables:** Peel the potatoes and celeriac thoroughly. Cut the potatoes and celeriac into even rounds or slices about half a centimetre thick.
-2. In a large saucepan, bring lightly salted water to the boil, then add the celeriac slices and potatoes. Parboil them for about 8-10 minutes until slightly softened but not falling apart. Drain and let them steam off for a moment.
+2. In a large saucepan, bring water to the boil, then add the celeriac slices and potatoes. Parboil them for about 8-10 minutes until slightly softened but not falling apart. Drain and let them steam off for a moment.
 3. Meanwhile, chop the onion finely and crush the garlic. In a frying pan, heat 20 ml sunflower oil and cook the onion until translucent, adding the crushed garlic and 3 g sweet paprika at the end.
-4. **Making the topping and layering:** In a bowl, mix the 350 g plant-based sour cream with the 3 whole eggs, 1 g ground nutmeg, the fine salt and ground black pepper. Stir until completely smooth and creamy.
-5. Grease a medium baking tray or ovenproof dish well with half of the olive oil. Lay down the first layer of parboiled potatoes and celeriac, salt lightly, then spread half of the onion mixture over it.
+4. **Making the topping and layering:** In a bowl, mix the 350 g plant-based sour cream with the 3 whole eggs, 1 g ground nutmeg and the ground black pepper. Stir until completely smooth and creamy.
+5. Grease a medium baking tray or ovenproof dish well with half of the olive oil. Lay down the first layer of parboiled potatoes and celeriac, then spread half of the onion mixture over it.
 6. Drizzle with part of the spiced plant-based sour cream mixture and sprinkle with a third of the grated Trappista cheese. Repeat the layering with the remaining vegetables and onion, and finish the top with the remaining plant-based sour cream mixture, a drizzle of the remaining olive oil and plenty of Trappista cheese.
 7. **Baking and serving:** Place the dish in an oven preheated to 190 °C and bake with top and bottom heat for about 35-40 minutes until the cheese on top is golden and bubbling and the vegetables are tender.
 8. Remove from the oven and let the casserole rest for 10 minutes so the slices can be cut neatly. Sprinkle with the finely chopped fresh parsley before serving.

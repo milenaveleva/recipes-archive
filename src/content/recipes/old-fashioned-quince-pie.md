@@ -70,16 +70,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Shortcrust pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1.5 kg quinces
     group: Quince filling
     quantity: 1.5
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 96.2
     fiber_g: 15.4
     sugar_g: 38.8
-    sodium_mg: 162
+    sodium_mg: 143
     availableCarb_g: 80.9
   glycemic:
     gi: 64
@@ -171,13 +161,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
+    nrf: 22.1
     nr: 33.6
-    lim: 11.6
+    lim: 11.4
     penalties:
       satFat: 3.1
       freeSugar: 7.4
-      sodium: 1.1
+      sodium: 1
     coverage: 0.99
     energySources:
       - name: "whole-wheat flour"
@@ -251,7 +241,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the flour with the baking powder, the first 113 g honey and a pinch of salt, then quickly rub in the olive oil.
+1. In a bowl, mix the flour with the baking powder and the first 113 g honey, then quickly rub in the olive oil.
 2. Add 1 whole egg, 1 egg yolk (keep the white for brushing) and the sour cream, and quickly knead into a smooth, supple dough. Divide into two equal parts, wrap in film and chill for 30 minutes.
 3. Wash the quinces well, rub off the fuzzy layer, quarter them, remove the cores, then grate them on the coarse side of a grater.
 4. Put the grated quince in a pan, add the juice and grated zest of the lemon, the second 113 g honey, the vanilla extract and the cinnamon. Cook over medium heat for 10–15 minutes, until it softens and the excess moisture has evaporated, then leave to cool completely.

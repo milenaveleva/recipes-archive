@@ -172,14 +172,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 500 ml water
     group: Pantry staples
     quantity: 500
@@ -201,7 +193,7 @@ nutrition:
     carbs_g: 47.1
     fiber_g: 9.9
     sugar_g: 11.4
-    sodium_mg: 541
+    sodium_mg: 350
     availableCarb_g: 37.2
   glycemic:
     gi: 36
@@ -225,13 +217,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.8
+    nrf: 50.3
     nr: 59.7
-    lim: 11.9
+    lim: 9.4
     penalties:
       satFat: 3.3
       freeSugar: 1.4
-      sodium: 7.2
+      sodium: 4.7
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
@@ -249,8 +241,8 @@ nutrition:
     folate: 26
     iron: 23
     vitB6: 21
-    potassium: 20
     magnesium: 19
+    potassium: 19
     thiamin: 18
     phosphorus: 17
     zinc: 16
@@ -315,4 +307,4 @@ createdAt: "2026-12-22"
 3. Fry the base: heat the oil in a pot over medium heat. Add the green pepper, onion and fresh chilli. Fry for 3 minutes. Lower the heat, add the cayenne, the sweet paprika and the cinnamon stick. Stir and cook for 2 minutes.
 4. Build the flavours: add the tomato paste and cook for 1 minute. Stir in the cumin and oregano, then add the garlic and cook for 30 seconds.
 5. Deglaze: pour in the vegetable broth, bring to the boil and let it bubble for 2 minutes.
-6. Cook: add the diced tomatoes, the corn, both kinds of beans, salt, pepper, the honey, the vinegar and 500 ml water. Stir well. Bring to the boil, lower the heat and simmer gently for 4 minutes so the flavours come together. Remove the cinnamon stick before serving.
+6. Cook: add the diced tomatoes, the corn, both kinds of beans, pepper, the honey, the vinegar and 500 ml water. Stir well. Bring to the boil, lower the heat and simmer gently for 4 minutes so the flavours come together. Remove the cinnamon stick before serving.

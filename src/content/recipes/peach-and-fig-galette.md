@@ -88,16 +88,6 @@ ingredients:
     fdcId: 81007015
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 276
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 36.7
     fiber_g: 5
     sugar_g: 11.4
-    sodium_mg: 33
+    sodium_mg: 7
     availableCarb_g: 31.4
   glycemic:
     gi: 67
@@ -131,13 +121,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.2
+    nrf: 25.6
     nr: 31.3
-    lim: 6.1
+    lim: 5.7
     penalties:
       satFat: 3.5
       freeSugar: 2.1
-      sodium: 0.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -187,7 +177,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

@@ -93,16 +93,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 354
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 33.2
     fiber_g: 2
     sugar_g: 19.5
-    sodium_mg: 46
+    sodium_mg: 31
     availableCarb_g: 31.2
   glycemic:
     gi: 62
@@ -136,13 +126,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.5
+    nrf: 3.7
     nr: 20
-    lim: 16.6
+    lim: 16.4
     penalties:
       satFat: 5.1
       freeSugar: 10.9
-      sodium: 0.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -201,7 +191,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the pastry, quickly knead the flour, 4½ tbsp olive oil, 60 g honey, 1 egg and a pinch of salt into a smooth dough. Shape into a ball, wrap in cling film and chill for half an hour.
+1. For the pastry, quickly knead the flour, 4½ tbsp olive oil, 60 g honey and 1 egg into a smooth dough. Shape into a ball, wrap in cling film and chill for half an hour.
 2. Roll out the chilled pastry and line a 23 cm tart tin. Cover with baking paper, fill with baking beans and bake in a 160 °C fan oven for 15 minutes. Remove the beans and bake for 5–10 more minutes, then leave to cool.
 3. Roughly chop the coriander. In a saucepan, mix the 3 eggs with 170 g honey and the lemon juice. Thicken over low heat, stirring constantly (to about 75 °C). Take off the heat, strain through a sieve and leave to cool a little.
 4. Whisk the remaining olive oil until light, then work in the lemon mixture a spoonful at a time. Chill the cream for about an hour to set, then fill the pastry case with it. Smooth the top and decorate with fresh coriander leaves.

@@ -92,15 +92,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -129,7 +120,7 @@ nutrition:
     carbs_g: 10
     fiber_g: 1.8
     sugar_g: 5.6
-    sodium_mg: 1631
+    sodium_mg: 1059
     availableCarb_g: 7
   glycemic:
     gi: 12
@@ -140,8 +131,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -153,13 +144,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.2
+    nrf: 60.7
     nr: 86.9
-    lim: 32.8
+    lim: 26.2
     penalties:
       satFat: 14.1
       freeSugar: 0
-      sodium: 18.6
+      sodium: 12.1
     coverage: 0.95
     energySources:
       - name: "eggs"
@@ -185,7 +176,7 @@ nutrition:
     zinc: 24
     folate: 20
     vitK: 19
-    copper: 19
+    copper: 18
     iron: 13
     manganese: 13
     thiamin: 11
@@ -240,7 +231,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (fan). Wash the peppers, halve them, remove the seeds and stalks and cut into thin strips or rings. Crush the garlic and slice the olives.
 2. Heat 1 tablespoon of olive oil in a frying pan. Add the peppers and garlic and cook over medium heat for 5–7 minutes until the peppers soften and turn sweet. Take off the heat and leave to cool slightly.
-3. In a large bowl, whisk the 6 eggs with the plant-based cooking cream. Season with the salt and pepper and stir in half of the finely grated Parmesan. Go easy on the salt, as the feta and olives are salty too.
+3. In a large bowl, whisk the 6 eggs with the plant-based cooking cream. Season with the pepper and stir in half of the finely grated Parmesan.
 4. Grease a medium ceramic or glass baking dish with the remaining 1 tablespoon of olive oil. Spread the peppers and sliced olives over the bottom, crumble the feta evenly over them, then pour in the egg mixture. Sprinkle with the remaining Parmesan.
 5. Bake at 180 °C for 22–25 minutes until the egg is fully set and the top is golden and lightly browned.
 6. Take the frittata out of the oven and leave to rest for 5–10 minutes so it slices cleanly. Scatter with fresh basil leaves and serve in wedges, warm or cold.

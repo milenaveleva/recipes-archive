@@ -58,15 +58,6 @@ ingredients:
     fdcId: 173475
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 4 tbsp extra virgin olive oil
     group: Dressing
     quantity: 4
@@ -107,7 +98,7 @@ nutrition:
     carbs_g: 23.2
     fiber_g: 6.3
     sugar_g: 11.1
-    sodium_mg: 193
+    sodium_mg: 50
     availableCarb_g: 16.9
   glycemic:
     gi: 47
@@ -118,25 +109,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 35.7
+    nrf: 37.6
     nr: 42.8
-    lim: 7.1
+    lim: 5.2
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 2.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -214,5 +205,5 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat the oven to 200 °C. Pat the chickpeas dry, spread them on a lined tray and roast for 25–30 minutes, shaking the tray once, until crisp; let them cool.
 3. Shake the olive oil, balsamic vinegar and mustard together in a jar.
-4. Put the kale in a large bowl with 2 tablespoons of the dressing and the salt and rub it into the leaves with your hands until they soften, darken and shrink by about a third.
+4. Put the kale in a large bowl with 2 tablespoons of the dressing and rub it into the leaves with your hands until they soften, darken and shrink by about a third.
 5. Add the blueberries, pecans, roasted chickpeas and mint, toss, and serve with the rest of the dressing on the side.

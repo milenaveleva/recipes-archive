@@ -127,15 +127,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 224
@@ -146,7 +137,7 @@ nutrition:
     carbs_g: 35.1
     fiber_g: 3.3
     sugar_g: 13.5
-    sodium_mg: 20
+    sodium_mg: 12
     availableCarb_g: 31.8
   glycemic:
     gi: 66
@@ -169,13 +160,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
+    nrf: 15.8
     nr: 29.6
-    lim: 13.9
+    lim: 13.7
     penalties:
       satFat: 2.5
       freeSugar: 11
-      sodium: 0.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -244,7 +235,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Get the dough ingredients ready. Stir the 70 g honey and the yeast into 250 ml of the lukewarm oat milk and leave until it froths. Weigh the flour into a bowl and add the egg, 4½ tbsp of the olive oil, the salt and the yeasted milk. Knead into a smooth, elastic dough. Cover and leave to rise in a warm place for about an hour.
+1. Get the dough ingredients ready. Stir the 70 g honey and the yeast into 250 ml of the lukewarm oat milk and leave until it froths. Weigh the flour into a bowl and add the egg, 4½ tbsp of the olive oil and the yeasted milk. Knead into a smooth, elastic dough. Cover and leave to rise in a warm place for about an hour.
 2. Meanwhile make the filling: mix the pumpkin purée with the remaining olive oil, the 80 g honey and the gingerbread spice.
 3. Roll the risen dough out into a rectangle. Spread it with the pumpkin filling, scatter with the almonds, roll it up and cut it into 18 slices. Set them on a tray lined with baking paper and leave to rise for another 15–20 minutes, then bake at 180 °C for 30–40 minutes until golden brown.
 4. For the glaze, stir the 120 g honey with the remaining 2 tbsp oat milk and the lemon juice until smooth. Drizzle it over the rolls while they are still warm.

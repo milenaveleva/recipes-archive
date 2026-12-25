@@ -83,16 +83,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1.5 tsp fine salt
-    group: Seasoning
-    quantity: 1.5
-    unit: tsp
-    item: fine salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 vine tomatoes
     group: Toppings and serving
     quantity: 2
@@ -164,7 +154,7 @@ nutrition:
     carbs_g: 94.9
     fiber_g: 12.8
     sugar_g: 5.2
-    sodium_mg: 1435
+    sodium_mg: 577
     availableCarb_g: 82.2
   glycemic:
     gi: 52
@@ -175,8 +165,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.76
@@ -186,15 +176,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
+    score: 3
+    band: low
+    nrf: 25.8
     nr: 35.9
-    lim: 15.7
+    lim: 10.1
     penalties:
       satFat: 6.3
       freeSugar: 0
-      sodium: 9.3
+      sodium: 3.7
     coverage: 0.76
     energySources:
       - name: "masa harina"
@@ -220,8 +210,8 @@ nutrition:
     folate: 23
     calcium: 22
     vitB12: 21
-    potassium: 19
     vitE: 18
+    potassium: 18
     niacin: 16
     pantothenicAcid: 12
     selenium: 12
@@ -278,9 +268,9 @@ createdAt: "2026-12-22"
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat 2 tablespoons of the olive oil in a heavy frying pan over medium heat. Add the finely chopped onion and cook for 3–4 minutes until translucent. Add the finely chopped garlic and cook for 1 more minute until fragrant.
-3. Add the rinsed and drained black beans, the ground cumin and half of the salt. Pour in about 80–100 ml lukewarm water, then mash the beans thoroughly with a potato masher or fork while simmering for 5–6 minutes, until you have a thick, creamy bean purée (frijoles refritos). Turn off the heat and keep warm.
-4. Make the fresh salsa: finely dice the tomatoes, the halved and deseeded jalapeño and half of the red onion. Mix them in a bowl with finely chopped fresh coriander, the juice of half the lime and a pinch of salt. Cut the remaining red onion into thin rings for serving.
-5. In a bowl, mix the masa harina with the remaining salt. Gradually add about 300–330 ml lukewarm water and knead into a soft, pliable dough that neither sticks to your hands nor cracks. Divide it into 8 equal balls and cover with a clean tea towel for 5–10 minutes.
+3. Add the rinsed and drained black beans and the ground cumin. Pour in about 80–100 ml lukewarm water, then mash the beans thoroughly with a potato masher or fork while simmering for 5–6 minutes, until you have a thick, creamy bean purée (frijoles refritos). Turn off the heat and keep warm.
+4. Make the fresh salsa: finely dice the tomatoes, the halved and deseeded jalapeño and half of the red onion. Mix them in a bowl with finely chopped fresh coriander and the juice of half the lime. Cut the remaining red onion into thin rings for serving.
+5. In a bowl, mix the masa harina. Gradually add about 300–330 ml lukewarm water and knead into a soft, pliable dough that neither sticks to your hands nor cracks. Divide it into 8 equal balls and cover with a clean tea towel for 5–10 minutes.
 6. One at a time, flatten the balls between two sheets of baking paper into rounds about 10–12 cm across and 6–8 mm thick. Heat a dry frying pan over medium-high heat and cook the cakes dry for 1½–2 minutes on one side, then turn and cook the other side for 1–1½ minutes, until cooked through but still pliable.
 7. Take the cakes out of the pan and, while they are hot (mind the steam; you can use a tea towel or kitchen paper), pinch up the edges all round with your fingers into a rim and pinch the middle lightly in a few places. This characteristic pinching (pellizcada) makes the rim that stops the topping running off.
 8. Put the pan back on the heat and warm the remaining 2 tablespoons of olive oil. Lay in the pinched picaditas rim side up and fry over medium heat for 2–3 minutes, until the undersides are crisp and golden. Meanwhile spoon a little of the hot oil into the hollows too.

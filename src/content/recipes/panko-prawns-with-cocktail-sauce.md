@@ -148,16 +148,6 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 371
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 31.5
     fiber_g: 2.5
     sugar_g: 3.3
-    sodium_mg: 370
+    sodium_mg: 332
     availableCarb_g: 28.9
   glycemic:
     gi: 57
@@ -191,13 +181,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.3
-    nr: 35.8
-    lim: 9.4
+    nrf: 26.8
+    nr: 35.7
+    lim: 9
     penalties:
       satFat: 4
       freeSugar: 1.1
-      sodium: 4.3
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "vegetable oil"
@@ -276,7 +266,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Clean the prawns: remove the heads, shells and legs, but leave the last segment of the tail on. With a sharp knife make a shallow cut along the back and remove the dark vein. Do the same on the belly side. Rinse the prawns well, then drain and sprinkle with 1 tablespoon of lemon juice.
-2. Toss the prawns first in the cornstarch, then in the salted egg yolks, and finally in the panko. Fry them in hot oil until golden brown.
-3. For the sauce, mix the sour cream, Greek yogurt, ketchup, orange juice and 1 tablespoon of lemon juice. Season with salt and white pepper.
+2. Toss the prawns first in the cornstarch, then in the egg yolks, and finally in the panko. Fry them in hot oil until golden brown.
+3. For the sauce, mix the sour cream, Greek yogurt, ketchup, orange juice and 1 tablespoon of lemon juice. Season with white pepper.
 4. Serve the prawns drizzled with lemon juice, with the chilled cocktail sauce.
 5. For an even crispier result, make sure the oil is hot enough before you add the prawns.

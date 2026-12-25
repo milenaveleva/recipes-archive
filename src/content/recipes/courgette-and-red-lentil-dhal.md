@@ -129,16 +129,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side and to serve
     quantity: 320
@@ -192,7 +182,7 @@ nutrition:
     carbs_g: 115.4
     fiber_g: 13.3
     sugar_g: 9.9
-    sodium_mg: 776
+    sodium_mg: 204
     availableCarb_g: 102.1
   glycemic:
     gi: 52
@@ -204,25 +194,25 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
+    nrf: 36.1
     nr: 42
-    lim: 9.5
+    lim: 5.9
     penalties:
       satFat: 4.6
       freeSugar: 0
-      sodium: 4.9
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -304,10 +294,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the red lentils thoroughly in cold water in a sieve, then drain. Quarter the courgette lengthwise, then cut into 1 cm pieces. Finely chop the onion, garlic and ginger.
-2. Cook the brown basmati rice in twice its volume of lightly salted water, covered, over low heat until tender (brown rice needs about 30–35 minutes), then leave it covered to steam.
+2. Cook the brown basmati rice in twice its volume of water, covered, over low heat until tender (brown rice needs about 30–35 minutes), then leave it covered to steam.
 3. Heat the oil in a large saucepan over medium heat. Add the chopped onion and fry for 3–4 minutes until translucent. Stir in the crushed garlic and grated ginger and fry for another minute until fragrant.
 4. Sprinkle over the turmeric, ground cumin and garam masala. Fry the spices for 30 seconds, stirring constantly, so they release their full aroma.
-5. Add the rinsed lentils, diced courgette, canned tomatoes and coconut milk. Pour in about 200 ml of water, season with salt and mix well. Bring to the boil, then turn the heat down low, cover and simmer for 15–18 minutes, until the lentils and courgette are tender and the sauce has thickened creamily.
-6. Taste the dhal and adjust the salt if needed. Divide the steaming brown basmati rice between plates, ladle over a generous portion of creamy courgette dhal, then top with freshly chopped coriander and a sprinkle of fresh lime juice.
+5. Add the rinsed lentils, diced courgette, canned tomatoes and coconut milk. Pour in about 200 ml of water and mix well. Bring to the boil, then turn the heat down low, cover and simmer for 15–18 minutes, until the lentils and courgette are tender and the sauce has thickened creamily.
+6. Divide the steaming brown basmati rice between plates, ladle over a generous portion of creamy courgette dhal, then top with freshly chopped coriander and a sprinkle of fresh lime juice.
 7. To make it even heartier, toss in a handful of fresh baby spinach for the last 2 minutes of cooking.
 8. The flavours of the dhal deepen by the next day: it keeps for 3–4 days in a closed box in the fridge, and a little water or coconut milk brings back its creamy texture when reheating.

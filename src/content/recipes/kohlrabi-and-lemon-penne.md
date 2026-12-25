@@ -89,16 +89,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 68
     fiber_g: 10.2
     sugar_g: 6.2
-    sodium_mg: 749
+    sodium_mg: 177
     availableCarb_g: 57.6
   glycemic:
     gi: 47
@@ -140,26 +130,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.4
-    nr: 49.3
-    lim: 10.9
+    nrf: 43.5
+    nr: 49.2
+    lim: 5.7
     penalties:
       satFat: 4.1
       freeSugar: 0
-      sodium: 6.8
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -172,7 +162,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 120
-    manganese: 114
+    manganese: 113
     vitC: 70
     copper: 60
     vitK: 59
@@ -242,9 +232,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the kohlrabi and cut into thin matchsticks (julienne). Slice the garlic thinly, finely grate the zest of the lemon and squeeze the juice. Finely chop the parsley.
-2. Bring a large pot of generously salted water to the boil. Add the penne and cook until al dente (1 minute less than the packet says). Before draining, scoop out about 150 ml of the starchy pasta water.
+2. Bring a large pot of water to the boil. Add the penne and cook until al dente (1 minute less than the packet says). Before draining, scoop out about 150 ml of the starchy pasta water.
 3. Heat the 2 tablespoons olive oil in a large, deep frying pan over medium heat. Add the kohlrabi and fry for 4–5 minutes until it softens a little but is still pleasantly crunchy. Add the sliced garlic and the chilli flakes and fry for another minute, taking care the garlic does not burn.
-4. Pour about 100 ml of the reserved pasta water into the pan, add the remaining olive oil and bring to the boil so it forms a creamy emulsion. Season with a little more salt and freshly ground black pepper to taste.
+4. Pour about 100 ml of the reserved pasta water into the pan, add the remaining olive oil and bring to the boil so it forms a creamy emulsion. Season with a little more freshly ground black pepper to taste.
 5. Toss the drained penne into the hot pan with the grated lemon zest and 1 tablespoon freshly squeezed lemon juice. Turn off the heat, sprinkle with the finely grated Parmesan and the parsley, and toss vigorously so the sauce coats the pasta creamily. Serve at once, piping hot.
 6. Do not cook the kohlrabi too soft: it is at its best when it keeps its natural sweetness and a light crunch.
 7. The starchy pasta water is essential for a silky, restaurant-quality sauce, so never pour it all down the drain.

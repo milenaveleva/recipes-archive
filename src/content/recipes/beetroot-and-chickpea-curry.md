@@ -119,16 +119,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 97.7
     fiber_g: 11.3
     sugar_g: 17
-    sodium_mg: 849
+    sodium_mg: 277
     availableCarb_g: 86.4
   glycemic:
     gi: 59
@@ -178,26 +168,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.2
+    nrf: 29.2
     nr: 38.9
-    lim: 13.8
+    lim: 9.7
     penalties:
       satFat: 7.6
       freeSugar: 0.1
-      sodium: 6.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -280,10 +270,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel the beetroot and cut it into small cubes of about 1 cm. Finely chop the onion, garlic and fresh ginger. Drain the chickpeas and rinse them well under cold water.
-3. Cook the rice in twice its volume of lightly salted water until tender (about 25–30 minutes for brown rice), then leave it to rest covered.
+3. Cook the rice in twice its volume of water until tender (about 25–30 minutes for brown rice), then leave it to rest covered.
 4. Heat the olive oil in a deep frying pan or saucepan over medium heat. Add the onion and cook for 3–4 minutes until translucent. Stir in the crushed garlic and grated ginger and fry for 1 more minute until fragrant.
 5. Sprinkle the garam masala, cumin and turmeric over the onion base. Stir constantly for half a minute so the spices release their aroma, taking care that they do not burn.
-6. Add the diced beetroot and the rinsed chickpeas. Pour in the chopped tomatoes and the creamy coconut milk. Season with salt and stir well.
+6. Add the diced beetroot and the rinsed chickpeas. Pour in the chopped tomatoes and the creamy coconut milk. Stir well.
 7. Bring the curry to the boil, then lower the heat to low-medium. Cover and simmer for about 20–25 minutes, until the beetroot is tender and the sauce has thickened nicely. Add a little water if it gets too thick.
 8. Take the curry off the heat and squeeze in fresh lime juice to taste. Serve warm with the fragrant basmati rice, scattered generously with freshly chopped coriander.
 9. For a quicker version use pre-cooked beetroot; this cuts the cooking time to about 10 minutes.

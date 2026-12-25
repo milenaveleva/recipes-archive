@@ -118,16 +118,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 133.9
     fiber_g: 15.2
     sugar_g: 13.2
-    sodium_mg: 823
+    sodium_mg: 251
     availableCarb_g: 118.7
   glycemic:
     gi: 51
@@ -159,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.48
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
+    nrf: 39
     nr: 46.3
-    lim: 10.4
+    lim: 7.3
     penalties:
       satFat: 5.9
       freeSugar: 0
-      sodium: 4.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -264,11 +254,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the rice thoroughly in cold water, then cook covered over low heat in twice its volume of lightly salted water until tender. Take off the heat and leave covered to steam.
+1. Rinse the rice thoroughly in cold water, then cook covered over low heat in twice its volume of water until tender. Take off the heat and leave covered to steam.
 2. Peel the onion, garlic and ginger. Finely dice the onion and grate the garlic and ginger. Peel the sweet potato and cut into 1.5–2 cm cubes. Rinse the brown lentils in a sieve.
 3. Heat the olive oil in a deep frying pan or saucepan. Add the chopped onion and cook over medium heat for 4–5 minutes until translucent. Stir in the grated garlic and ginger and fry for 1 minute until fragrant.
 4. Sprinkle in the curry powder and cumin. Fry for half a minute, stirring, so the spices open up in the warm oil.
-5. Add the diced sweet potato, the brown lentils, the chopped tomatoes and half the coconut milk (the other half goes in at the end for extra creaminess). Season with the salt and stir well.
+5. Add the diced sweet potato, the brown lentils, the chopped tomatoes and half the coconut milk (the other half goes in at the end for extra creaminess). Stir well.
 6. Bring to the boil, then lower the heat and simmer covered for about 25–30 minutes until the sweet potato and lentils are tender. Then pour in the remaining coconut milk and boil for 2 more minutes.
 7. Turn off the heat and stir the baby spinach into the hot curry; the leaves wilt in the hot sauce within a minute. Serve the silky curry with the warm basmati rice.
 8. For extra freshness, squeeze over a little lime juice or scatter with chopped fresh coriander when serving.

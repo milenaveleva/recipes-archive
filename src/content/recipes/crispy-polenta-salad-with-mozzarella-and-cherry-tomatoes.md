@@ -83,16 +83,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 83.8
     fiber_g: 11
     sugar_g: 9.1
-    sodium_mg: 525
+    sodium_mg: 449
     availableCarb_g: 72.7
   glycemic:
     gi: 56
@@ -157,13 +147,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.3
+    nrf: 29.7
     nr: 41.3
-    lim: 12
+    lim: 11.6
     penalties:
       satFat: 9.1
       freeSugar: 0
-      sodium: 2.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal"
@@ -241,11 +231,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring 700 ml water to the boil with a pinch of salt. Pour in the cornmeal in a thin stream, stirring constantly, then cook over low heat, stirring often, for 10–12 minutes until thick.
+1. Bring 700 ml water to the boil. Pour in the cornmeal in a thin stream, stirring constantly, then cook over low heat, stirring often, for 10–12 minutes until thick.
 2. Spread the polenta 1.5–2 cm thick in a lined tray or flat dish. Let it cool and set completely (20–25 minutes, or 10 minutes in the fridge), then cut into 2 × 2 cm cubes.
 3. Heat 1½ tbsp olive oil in a large pan over medium-high heat. Fry the polenta cubes for 6–8 minutes, turning carefully, until golden and crisp on all sides. Lift them onto kitchen paper.
 4. Meanwhile wash and drain the rocket, halve or quarter the cherry tomatoes, and tear or dice the mozzarella.
-5. In a small bowl whisk the remaining olive oil with the balsamic vinegar, a pinch of salt and freshly ground black pepper.
+5. In a small bowl whisk the remaining olive oil with the balsamic vinegar and a pinch of freshly ground black pepper.
 6. Arrange the rocket in a large bowl, scatter over the tomatoes and mozzarella, then fold in the crisp polenta cubes. Drizzle with the dressing and finish with basil leaves and Parmesan shavings. Serve immediately, while the polenta is still crisp.
 7. Cook the polenta the evening before and let it set in the fridge, so the salad takes just 15 minutes the next day.
 8. For a smokier flavour, crisp the polenta cubes in a griddle pan or in a 220 °C fan oven with a drizzle of olive oil.

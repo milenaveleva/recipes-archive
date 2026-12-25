@@ -94,14 +94,6 @@ ingredients:
     fdcId: 169703
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    group: Fried rice
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: black pepper, to taste
     group: Fried rice
     item: black pepper
@@ -150,7 +142,7 @@ nutrition:
     carbs_g: 74.7
     fiber_g: 10.8
     sugar_g: 5.1
-    sodium_mg: 548
+    sodium_mg: 453
     availableCarb_g: 63.9
   glycemic:
     gi: 65
@@ -174,13 +166,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.7
+    nrf: 58.4
     nr: 64.6
-    lim: 6.8
+    lim: 6.1
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 4.2
+      sodium: 3.4
     coverage: 0.99
     energySources:
       - name: "brown rice"
@@ -196,7 +188,7 @@ nutrition:
     vitC: 104
     copper: 71
     selenium: 54
-    calcium: 51
+    calcium: 50
     thiamin: 48
     magnesium: 44
     niacin: 40
@@ -255,10 +247,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in plenty of boiling salted water until tender; drain.
+1. Cook the brown rice in plenty of boiling water until tender; drain.
 2. Stir the sesame oil, soy sauce and chilli sauce together in a small bowl and set it aside.
 3. Heat half the oil in a large non-stick frying pan or wok over a medium-high heat and fry the crumbled tofu for 6–7 minutes, stirring only now and then, until browned in patches and chewy.
 4. Lower the heat to medium, add the ginger and stir for 30 seconds, then season the tofu with the tablespoon of soy sauce and some pepper.
-5. Add the peas, broccoli and spring onion greens and stir-fry for 2–3 minutes, until the greens wilt and the broccoli turns bright and glossy. Season with salt and pepper and tip everything into a bowl.
+5. Add the peas, broccoli and spring onion greens and stir-fry for 2–3 minutes, until the greens wilt and the broccoli turns bright and glossy. Season with pepper and tip everything into a bowl.
 6. Put the pan back over a medium heat with the rest of the oil and fry the rice for 1–2 minutes until hot.
 7. Turn off the heat, return the tofu and vegetables to the pan, pour in the sauce and stir until everything is coated.

@@ -57,13 +57,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -91,7 +84,7 @@ nutrition:
     carbs_g: 13.1
     fiber_g: 2.8
     sugar_g: 6.7
-    sodium_mg: 201
+    sodium_mg: 11
     availableCarb_g: 10.2
   glycemic:
     gi: 17
@@ -108,20 +101,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 141.2
-    nr: 157.8
-    lim: 16.6
+    nrf: 155.6
+    nr: 157.7
+    lim: 2.2
     penalties:
       satFat: 1.1
       freeSugar: 0.2
-      sodium: 15.3
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "English cucumber"
@@ -190,5 +183,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Spiralise the cucumber or cut it into ribbons with a peeler, and divide between two bowls.
-2. Pulse the tomatoes, garlic, basil, pepper flakes, salt and pepper in a food processor just until you have a chunky sauce.
+2. Pulse the tomatoes, garlic, basil, pepper flakes and pepper in a food processor just until you have a chunky sauce.
 3. Spoon the sauce over the cucumber, add a few more basil leaves and a squeeze of lemon, and serve.

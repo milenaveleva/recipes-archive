@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 359
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 32
     fiber_g: 8.8
     sugar_g: 22.4
-    sodium_mg: 284
+    sodium_mg: 246
     availableCarb_g: 22.8
   glycemic:
     gi: 48
@@ -162,13 +152,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.8
+    nrf: 45.3
     nr: 62.2
-    lim: 17.4
+    lim: 16.9
     penalties:
       satFat: 8.3
       freeSugar: 5.7
-      sodium: 3.4
+      sodium: 3
     coverage: 1
     energySources:
       - name: "pecans"
@@ -246,8 +236,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the curly kale thoroughly, remove the tough stalks and tear it into smaller pieces. Blanch in lightly salted boiling water for about 1 minute, then plunge straight into cold or iced water to stop the cooking and keep its colour.
-2. Make the dressing: in a small bowl, mix the red wine vinegar, 1 tsp honey, the olive oil and the mustard. Season with salt and pepper to taste.
+1. Wash the curly kale thoroughly, remove the tough stalks and tear it into smaller pieces. Blanch in boiling water for about 1 minute, then plunge straight into cold or iced water to stop the cooking and keep its colour.
+2. Make the dressing: in a small bowl, mix the red wine vinegar, 1 tsp honey, the olive oil and the mustard. Season with pepper to taste.
 3. Core the apple and dice it. Scrape the seeds out of the pomegranate and break the goat cheese into pieces. Toast the pecans in a frying pan with the 2 tbsp honey until it coats the nuts. Take care not to let it burn, or it turns bitter.
 4. Toss the drained kale with the dressing, then serve topped with the apple, the pomegranate seeds, the glazed pecans and the goat cheese.
 5. Walnuts work instead of pecans if that is what you have.

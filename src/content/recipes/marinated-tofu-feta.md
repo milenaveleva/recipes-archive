@@ -69,15 +69,6 @@ ingredients:
     fdcId: 82011009
     matchConfidence: high
     cooking: raw
-  - raw: 1¼ tsp salt
-    quantity: 1.25
-    unit: tsp
-    item: salt
-    grams: 7.5
-    milliliters: 6.161149999999999
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp dried oregano
     quantity: 1
     unit: tsp
@@ -106,7 +97,7 @@ nutrition:
     carbs_g: 2.8
     fiber_g: 1.7
     sugar_g: 0.9
-    sodium_mg: 487
+    sodium_mg: 10
     availableCarb_g: 1.1
   glycemic:
     gi: 18
@@ -118,25 +109,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.1
-    nr: 67
-    lim: 21.9
+    score: 7
+    band: high
+    nrf: 61
+    nr: 66.9
+    lim: 5.8
     penalties:
       satFat: 5.2
       freeSugar: 0.3
-      sodium: 16.4
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -196,6 +187,6 @@ createdAt: "2026-12-22"
 1. Before juicing the lemons, pare off two strips of peel.
 2. Drain the tofu, wrap it in kitchen paper and press gently to soak up the surface water.
 3. Cut it into cubes of about 1 cm, or break it into small chunks of a similar size.
-4. In a 1 litre jar or lidded container, stir together the vinegar, lemon juice, lemon peel, olive oil, nutritional yeast, salt, oregano and chilli flakes.
+4. In a 1 litre jar or lidded container, stir together the vinegar, lemon juice, lemon peel, olive oil, nutritional yeast, oregano and chilli flakes.
 5. Add the tofu, close the lid and turn the container gently so every piece is coated.
 6. Refrigerate for at least 12 hours, turning it once or twice a day. The flavour deepens with time, and it keeps for up to a week.

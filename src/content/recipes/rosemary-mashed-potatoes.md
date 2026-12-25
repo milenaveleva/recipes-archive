@@ -53,13 +53,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste (optional)
     item: black pepper, to taste
     note: optional
@@ -87,7 +80,7 @@ nutrition:
     carbs_g: 79.6
     fiber_g: 9.9
     sugar_g: 3.9
-    sodium_mg: 217
+    sodium_mg: 26
     availableCarb_g: 69.8
   glycemic:
     gi: 78
@@ -104,20 +97,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
     score: 7
     band: high
-    nrf: 59.4
-    nr: 62.4
-    lim: 3
+    nrf: 61.7
+    nr: 62.3
+    lim: 0.6
     penalties:
       satFat: 0.2
       freeSugar: 0.1
-      sodium: 2.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "Yukon Gold potatoes"
@@ -191,7 +184,7 @@ updatedAt: "2026-12-22"
 
 1. Steam the potatoes, covered, over about 5 cm of water for 15–20 minutes until a fork slides in easily.
 2. Tip them into a large bowl and mash, adding the water a little at a time until the mash is as smooth and loose as you like.
-3. Stir in the rosemary and lemon juice, if using, and season with salt and pepper.
+3. Stir in the rosemary and lemon juice, if using, and season with pepper.
 4. Serve sprinkled with paprika.
 5. Light coconut milk, unsweetened oat milk or almond milk can replace the water for a creamier mash.
 6. Use cayenne instead of paprika for a little heat.

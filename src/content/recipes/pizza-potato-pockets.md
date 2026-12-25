@@ -79,16 +79,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
-  - raw: ½ tsp sea salt
-    group: Potato dough
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ¼ tsp black pepper
     group: Potato dough
     quantity: 0.25
@@ -148,16 +138,6 @@ ingredients:
     milliliters: 5
     fdcId: 167747
     matchConfidence: high
-    cooking: raw
-  - raw: ½ tsp sea salt
-    group: Cheese sauce
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: raw
   - raw: 60 ml water
     group: Cheese sauce
@@ -221,26 +201,26 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: fried
-  - raw: sea salt and black pepper, to taste
+  - raw: black pepper, to taste
     group: Pizza sauce
-    item: sea salt and black pepper
+    item: black pepper
     note: to taste
-    grams: 1
-    fdcId: 94402918
+    grams: 0.5
+    fdcId: 170931
     matchConfidence: medium
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 232
-    energyKj: 972
+    energyKcal: 233
+    energyKj: 973
     protein_g: 6.1
     fat_g: 0.4
     satFat_g: 0.1
     carbs_g: 54
-    fiber_g: 6.4
+    fiber_g: 6.5
     sugar_g: 7.3
-    sodium_mg: 701
-    availableCarb_g: 47.5
+    sodium_mg: 33
+    availableCarb_g: 47.6
   glycemic:
     gi: 73
     gl: 34
@@ -250,26 +230,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 72
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.21
+    aromaticAdjustment: -0.22
   balance:
     score: 7
     band: high
-    nrf: 53.7
+    nrf: 66.2
     nr: 69.2
-    lim: 15.5
+    lim: 3
     penalties:
       satFat: 0.2
       freeSugar: 2.1
-      sodium: 13.1
+      sodium: 0.6
     coverage: 0.97
     energySources:
       - name: "potatoes"
@@ -285,9 +265,9 @@ nutrition:
     vitB6: 42
     copper: 42
     potassium: 27
-    manganese: 22
+    manganese: 23
     niacin: 20
-    iron: 18
+    iron: 19
     magnesium: 16
     vitK: 14
     thiamin: 14
@@ -342,8 +322,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam all five potatoes, whole, over a few centimetres of water for 45 to 60 minutes, until soft. Let them cool for 10 to 15 minutes and set one aside for the sauce.
-2. Mash the other four in a wide bowl, then work in the salt, pepper, potato starch, tapioca flour, oregano and basil until you have a soft dough that does not stick to your fingers; add a few drops of warm water if it is dry or a little more tapioca flour if it is wet.
-3. For the cheese sauce, dice the reserved potato and blend it with the garlic powder, onion powder, paprika, lemon juice, salt and water until smooth.
-4. Stir the tomato paste, oregano, thyme, honey, water, salt and pepper together for the pizza sauce.
+2. Mash the other four in a wide bowl, then work in the pepper, potato starch, tapioca flour, oregano and basil until you have a soft dough that does not stick to your fingers; add a few drops of warm water if it is dry or a little more tapioca flour if it is wet.
+3. For the cheese sauce, dice the reserved potato and blend it with the garlic powder, onion powder, paprika, lemon juice and water until smooth.
+4. Stir the tomato paste, oregano, thyme, honey, water and pepper together for the pizza sauce.
 5. Roll a portion of the dough into a ball, flatten it and press a hollow into the middle. Add a couple of teaspoons of each sauce, fold the dough over and smooth the seams. Repeat with the rest.
 6. Cook the pockets in a non-stick pan over medium-low heat for 5 to 10 minutes per side, until golden and crisp. For extra crunch, finish them in the oven at 180°C (350°F) for 20 minutes.

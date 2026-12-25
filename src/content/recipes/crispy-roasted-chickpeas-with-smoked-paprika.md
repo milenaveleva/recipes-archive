@@ -46,16 +46,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 163
@@ -66,7 +56,7 @@ nutrition:
     carbs_g: 17.3
     fiber_g: 3.5
     sugar_g: 2.9
-    sodium_mg: 45
+    sodium_mg: 7
     availableCarb_g: 13.8
   glycemic:
     gi: 38
@@ -83,19 +73,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
+    nrf: 35.2
     nr: 38
-    lim: 3.8
+    lim: 2.8
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 1.2
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -136,7 +126,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -152,7 +141,7 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer for 60-90 minutes until tender. Drain.
 2. Preheat the oven to 210 °C. Line a baking tray with baking paper.
 3. Rinse the chickpeas well with cold water, then pat them completely dry with kitchen paper. This step is key to making them crisp!
-4. Put the dry chickpeas in a bowl, add the smoked paprika, oil and salt, and toss well so that the spices coat every chickpea.
+4. Put the dry chickpeas in a bowl, add the smoked paprika and oil, and toss well so that the spices coat every chickpea.
 5. Spread the spiced chickpeas evenly on the prepared tray. Roast at 200-210 °C for 20-30 minutes until golden and crisp. Shake the tray once halfway through.
 6. After roasting, let them cool for 4-5 minutes; this is when they become really crunchy. Serve on their own as a snack, or use them as a topping for your favourite dishes.
 7. Dry the chickpeas really thoroughly, otherwise they will steam instead of roasting and will not become crisp.

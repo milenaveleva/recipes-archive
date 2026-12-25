@@ -100,15 +100,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 50 ml water
     quantity: 50
     unit: ml
@@ -129,7 +120,7 @@ nutrition:
     carbs_g: 64.6
     fiber_g: 10.4
     sugar_g: 31.5
-    sodium_mg: 1865
+    sodium_mg: 1293
     availableCarb_g: 49.9
   glycemic:
     gi: 55
@@ -140,8 +131,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 61
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -153,13 +144,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.4
+    nrf: 65.3
     nr: 92.8
-    lim: 34.4
+    lim: 27.5
     penalties:
       satFat: 4.3
       freeSugar: 7.7
-      sodium: 22.4
+      sodium: 15.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -243,8 +234,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C, fan setting.
-2. Break the cauliflower into florets and salt them lightly.
-3. In a large bowl, mix the yogurt with the paprika, oregano, salt and flour. Add about 50 ml of water and stir until smooth and fairly thick.
+2. Break the cauliflower into florets.
+3. In a large bowl, mix the yogurt with the paprika, oregano and flour. Add about 50 ml of water and stir until smooth and fairly thick.
 4. Add the florets to the bowl and toss well so the batter coats them everywhere.
 5. Line a baking tray with baking paper and spread the cauliflower on it so the pieces don't touch. Bake for 20–25 minutes, until golden and crisp.
 6. Meanwhile make the glaze: mix the sweet chilli sauce, soy sauce, crushed garlic, grated ginger and honey.

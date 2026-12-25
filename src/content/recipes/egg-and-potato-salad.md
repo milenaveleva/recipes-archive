@@ -70,16 +70,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 398
@@ -90,7 +80,7 @@ nutrition:
     carbs_g: 23.8
     fiber_g: 2.8
     sugar_g: 5.7
-    sodium_mg: 460
+    sodium_mg: 384
     availableCarb_g: 21
   glycemic:
     gi: 42
@@ -114,13 +104,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
+    nrf: 35.6
     nr: 48.8
-    lim: 14
+    lim: 13.2
     penalties:
       satFat: 9
       freeSugar: 0
-      sodium: 5
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -195,7 +185,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Boil the potatoes in their skins in lightly salted water until tender, then let them cool completely. Hard-boil the eggs (about 9–10 minutes), then put them in cold water and peel.
+1. Boil the potatoes in their skins in water until tender, then let them cool completely. Hard-boil the eggs (about 9–10 minutes), then put them in cold water and peel.
 2. Peel the cooled potatoes, then cut them into roughly 1 cm cubes together with the eggs. Trim the spring onion and slice it finely.
-3. In a bowl, gently toss the diced egg, potato and spring onion with the Greek yogurt and mustard. Season with salt and pepper. Before serving, let it rest in the fridge for at least an hour so the flavours meld.
+3. In a bowl, gently toss the diced egg, potato and spring onion with the Greek yogurt and mustard. Season with pepper. Before serving, let it rest in the fridge for at least an hour so the flavours meld.
 4. Finely chopped chives or fresh parsley make the salad even fresher.

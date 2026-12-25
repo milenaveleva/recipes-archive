@@ -52,16 +52,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 195
@@ -72,7 +62,7 @@ nutrition:
     carbs_g: 15.4
     fiber_g: 6.6
     sugar_g: 6.2
-    sodium_mg: 403
+    sodium_mg: 21
     availableCarb_g: 4.5
   glycemic:
     gi: 10
@@ -84,24 +74,24 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 122
-    nr: 135
-    lim: 12.9
+    nrf: 130.5
+    nr: 134.9
+    lim: 4.4
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -119,7 +109,7 @@ nutrition:
     vitB6: 31
     choline: 24
     manganese: 22
-    potassium: 20
+    potassium: 19
     riboflavin: 14
     copper: 14
     thiamin: 12
@@ -177,6 +167,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Break the cauliflower into florets. Halve or quarter the larger pieces so they are all roughly the same size and cook evenly.
-2. In a bowl, mix the oil with the smoked paprika, ground cumin and salt. Add the florets to the spiced oil and toss well so every piece is coated.
+2. In a bowl, mix the oil with the smoked paprika and ground cumin. Add the florets to the spiced oil and toss well so every piece is coated.
 3. Spread the cauliflower in a single layer on a lined baking tray or grill tray. Cook on a hot grill or in a 200 °C oven for 10–15 minutes, until tender and starting to brown at the edges, turning once or twice.
 4. Serve with a fresh herb yogurt or a garlic dip for a fuller dish.

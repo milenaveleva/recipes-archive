@@ -76,15 +76,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 572
@@ -95,7 +86,7 @@ nutrition:
     carbs_g: 36.4
     fiber_g: 7.2
     sugar_g: 8.5
-    sodium_mg: 980
+    sodium_mg: 904
     availableCarb_g: 29.2
   glycemic:
     gi: 46
@@ -118,13 +109,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.5
+    nrf: 17.1
     nr: 43.4
-    lim: 26.8
+    lim: 26.2
     penalties:
       satFat: 19.1
       freeSugar: 0.3
-      sodium: 7.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "plain cream cheese"
@@ -199,7 +190,7 @@ createdAt: "2026-12-22"
 
 1. Warm the olive oil in a frying pan and sauté the grated carrots.
 2. Put the sautéed and cooled carrots into a bowl, add the grated Parmesan and the cream cheese and mix well.
-3. Season with salt to taste and add a few drops of lemon juice.
+3. Add a few drops of lemon juice.
 4. Spread the cream over the two tortillas (not quite to the edge, so they roll easily), lay the cucumber sticks in the middle and roll up tightly.
 5. Cut the rolled tortillas into even bite-sized pieces.
 6. The pinwheels make a great snack at home or on the go.

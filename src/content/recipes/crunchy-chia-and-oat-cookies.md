@@ -88,16 +88,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3 tbsp water
     quantity: 3
     unit: tbsp
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 27.2
     fiber_g: 3.1
     sugar_g: 8.9
-    sodium_mg: 119
+    sodium_mg: 106
     availableCarb_g: 24.1
   glycemic:
     gi: 63
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.8
+    nrf: 11.1
     nr: 25.2
-    lim: 14.4
+    lim: 14.1
     penalties:
       satFat: 3.2
       freeSugar: 8.6
-      sodium: 2.6
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -214,7 +204,7 @@ createdAt: "2026-12-22"
 
 1. Measure the chia seeds into a small bowl, add 3 tbsp water, stir and leave to swell at room temperature for at least an hour, until it turns to a gel. Stir again before use.
 2. Whisk the olive oil and honey together until well combined and slightly thickened.
-3. In another bowl, mix the flour, baking soda, salt and dried thyme, then add the oats. Mix the soaked chia seeds with the lemon juice and add them to the oil and honey mixture a spoonful at a time. Finally, gently fold in the dry ingredients.
+3. In another bowl, mix the flour, baking soda and dried thyme, then add the oats. Mix the soaked chia seeds with the lemon juice and add them to the oil and honey mixture a spoonful at a time. Finally, gently fold in the dry ingredients.
 4. Preheat the oven to 190 °C and line two baking trays with baking paper. Divide the dough into 12 equal portions. Shape them into balls the size of a ping-pong ball and place them well apart on the trays (about 10 × 10 cm apart). Flatten the balls to about 1–1.5 cm thick with the back of a wet spoon.
 5. Bake the cookies for 13–14 minutes, until the edges are lightly golden. They may still look soft when they come out, but they firm up as they cool. Move them straight onto a rack to cool so they stay crisp. Store in an airtight tin, and serve with a cup of black tea.
 6. To bake two trays at once, use the fan setting at 170 °C and swap the trays after 10 minutes.

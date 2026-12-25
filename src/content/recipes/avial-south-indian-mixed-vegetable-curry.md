@@ -129,15 +129,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 40 g plain yoghurt
     quantity: 40
     unit: g
@@ -165,7 +156,7 @@ nutrition:
     carbs_g: 30.7
     fiber_g: 10.5
     sugar_g: 6.3
-    sodium_mg: 1189
+    sodium_mg: 44
     availableCarb_g: 20.2
   glycemic:
     gi: 55
@@ -176,26 +167,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 55
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 0.67
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 2
-    band: poor
-    nrf: 11.8
-    nr: 48.6
-    lim: 36.7
+    score: 3
+    band: low
+    nrf: 23.5
+    nr: 48.5
+    lim: 25
     penalties:
       satFat: 24.5
       freeSugar: 0
-      sodium: 12.2
+      sodium: 0.5
     coverage: 0.86
     energySources:
       - name: "fresh coconut"
@@ -210,7 +201,7 @@ nutrition:
     vitC: 76
     manganese: 52
     copper: 42
-    potassium: 19
+    potassium: 18
     iron: 17
     vitE: 16
     vitK: 16
@@ -272,9 +263,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Grind the coconut, one green chilli and the cumin seeds to a fine paste, adding a spoonful of water if needed.
-2. Cut the vegetables into finger-length pieces and boil them in salted water until just softening, then drain.
+2. Cut the vegetables into finger-length pieces and boil them in water until just softening, then drain.
 3. Heat half the olive oil in a pan, add the vegetables, coconut paste, turmeric and about 60 ml water, and cook for 5 minutes.
-4. Stir in the yoghurt with about 125 ml water, check the salt, cover and cook for a minute more. Turn off the heat and keep covered.
+4. Stir in the yoghurt with about 125 ml water, cover and cook for a minute more. Turn off the heat and keep covered.
 5. For the tempering, heat the remaining olive oil in a small pan, add the mustard seeds, curry leaves, dried chilli and the second green chilli, and take it off the heat as soon as the seeds start to pop.
 6. Pour the tempering over the curry, stir gently and serve.
 7. Carrot or green plantain pieces can be added with the other vegetables.

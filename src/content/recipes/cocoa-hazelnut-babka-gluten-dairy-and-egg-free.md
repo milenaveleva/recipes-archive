@@ -44,16 +44,6 @@ ingredients:
     fdcId: 175043
     matchConfidence: high
     cooking: baked
-  - raw: ¾ tsp Himalayan salt
-    group: For the dough
-    quantity: 0.75
-    unit: tsp
-    item: Himalayan salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 25 g honey
     group: For the dough
     quantity: 25
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 128.8
     fiber_g: 11
     sugar_g: 34
-    sodium_mg: 964
+    sodium_mg: 106
     availableCarb_g: 117.8
   glycemic:
     gi: 58
@@ -181,24 +171,24 @@ nutrition:
     measuredGiPct: 27
   nutriScore:
     grade: C
-    points: 10
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 9.5
+    nrf: 13.9
     nr: 26
-    lim: 16.5
+    lim: 12
     penalties:
       satFat: 3.9
       freeSugar: 7.5
-      sodium: 5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "gluten-free all-purpose flour blend"

@@ -63,16 +63,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 1½ tsp salt
-    group: Dough
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 150 g Gorgonzola
     group: Cheese filling
     quantity: 150
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 77.4
     fiber_g: 11.2
     sugar_g: 3.8
-    sodium_mg: 1367
+    sodium_mg: 509
     availableCarb_g: 66.2
   glycemic:
     gi: 68
@@ -133,24 +123,24 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 17
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 12
+    nrf: 16.8
     nr: 32.7
-    lim: 20.7
+    lim: 15.8
     penalties:
       satFat: 12.7
       freeSugar: 0.2
-      sodium: 7.8
+      sodium: 2.9
     coverage: 0.84
     energySources:
       - name: "whole-wheat flour"
@@ -169,7 +159,7 @@ nutrition:
     selenium: 48
     zinc: 43
     niacin: 41
-    magnesium: 38
+    magnesium: 37
     vitA: 31
     riboflavin: 31
     calcium: 30
@@ -230,7 +220,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large mixing bowl, combine the whole-wheat flour, the dry yeast, the honey and the salt.
+1. In a large mixing bowl, combine the whole-wheat flour, the dry yeast and the honey.
 2. Pour the lukewarm oat milk and the olive oil into the flour mixture (add 50–80 ml lukewarm water if needed to get a soft but elastic dough). Knead by hand or machine for 8–10 minutes, until the dough is smooth and no longer sticky.
 3. Shape it into a ball, place it in a lightly oiled bowl, cover with a clean tea towel and leave to rise in a warm place for about 45–60 minutes, until doubled.
 4. Turn the risen dough out onto a lightly floured work surface and roll it out evenly to about 5–7 mm thick.

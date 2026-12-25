@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 68.7
     fiber_g: 11
     sugar_g: 5.9
-    sodium_mg: 766
+    sodium_mg: 194
     availableCarb_g: 55.6
   glycemic:
     gi: 48
@@ -144,26 +134,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
+    nrf: 45.6
     nr: 51.4
-    lim: 10.2
+    lim: 5.9
     penalties:
       satFat: 4.4
       freeSugar: 0
-      sodium: 5.8
+      sodium: 1.5
     coverage: 0.97
     energySources:
       - name: "whole-wheat penne"
@@ -179,7 +169,7 @@ nutrition:
     selenium: 122
     vitK: 96
     vitC: 77
-    copper: 64
+    copper: 63
     vitE: 37
     phosphorus: 37
     niacin: 36
@@ -247,8 +237,8 @@ createdAt: "2026-12-22"
 
 1. Wash the cauliflower and break it into very small, bite-sized florets. Peel the garlic and slice it thinly. Finely chop the fresh parsley.
 2. In a dry, hot frying pan with no fat, toast the flaked almonds over medium heat for 2–3 minutes until golden and fragrant, taking care not to burn them. Tip them into a small bowl and set aside.
-3. Bring a large pot of plenty of water to the boil and salt it generously. Cook the penne from dry for 1–2 minutes less than the time on the packet, so it stays perfectly al dente. Before draining, set aside a mug (about 150 ml) of the starchy cooking water.
-4. Meanwhile, heat the olive oil in a deeper frying pan. Add the cauliflower florets, season with salt and pepper, and fry over medium-high heat for 8–10 minutes, until the edges are nicely caramelised and the florets have softened a little.
+3. Bring a large pot of plenty of water to the boil. Cook the penne from dry for 1–2 minutes less than the time on the packet, so it stays perfectly al dente. Before draining, set aside a mug (about 150 ml) of the starchy cooking water.
+4. Meanwhile, heat the olive oil in a deeper frying pan. Add the cauliflower florets, season with pepper, and fry over medium-high heat for 8–10 minutes, until the edges are nicely caramelised and the florets have softened a little.
 5. Add the sliced garlic and the chilli flakes to the cauliflower and fry for another minute until fragrant. Pour in a little of the reserved pasta water to make a juicy base.
 6. Toss the drained pasta into the pan with the cauliflower. Stir in the chopped parsley and half of the grated parmesan, adding a little more pasta water as needed so that a creamy emulsion coats the pasta.
 7. Serve in deep plates, sprinkled generously with the golden toasted almonds and the remaining grated parmesan, and drizzled with a few drops of good extra virgin olive oil.

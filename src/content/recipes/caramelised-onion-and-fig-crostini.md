@@ -33,16 +33,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: fried
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ whole-grain baguette, thinly sliced
     quantity: 0.5
     item: whole-grain baguette
@@ -119,17 +109,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt (optional)
-    group: Cauliflower ricotta (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 152
@@ -140,7 +119,7 @@ nutrition:
     carbs_g: 26.9
     fiber_g: 4
     sugar_g: 8.1
-    sodium_mg: 370
+    sodium_mg: 84
     availableCarb_g: 22.6
   glycemic:
     gi: 59
@@ -152,25 +131,25 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.6
-    nr: 50.3
-    lim: 12.7
+    nrf: 45.7
+    nr: 50.2
+    lim: 4.5
     penalties:
       satFat: 2
       freeSugar: 0.1
-      sodium: 10.6
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-grain baguette"
@@ -243,8 +222,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. If making the ricotta, soak the cashews in hot water for 1 hour.
-2. Put the onions, dried thyme and salt in a non-stick frying pan over medium heat and cook for 25–30 minutes, stirring often, until soft, sweet and deeply golden. Season to taste.
-3. Drain the cashews and blend them with the cauliflower, lemon zest, lemon juice, garlic powder, fresh thyme and salt until smooth and creamy.
+2. Put the onions and dried thyme in a non-stick frying pan over medium heat and cook for 25–30 minutes, stirring often, until soft, sweet and deeply golden. Season to taste.
+3. Drain the cashews and blend them with the cauliflower, lemon zest, lemon juice, garlic powder and fresh thyme until smooth and creamy.
 4. Toast the baguette slices until crisp and golden.
 5. Spread each toast with a little ricotta, pile on the onions, top with fig slices and serve.
 6. For a bread-free base, roast thin slices of 2–3 large potatoes at 200°C (400°F) for 25–30 minutes, turning once.

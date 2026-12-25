@@ -84,16 +84,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 530
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 65.5
     fiber_g: 8.3
     sugar_g: 3.3
-    sodium_mg: 669
+    sodium_mg: 97
     availableCarb_g: 57.2
   glycemic:
     gi: 75
@@ -115,26 +105,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
+    score: 5
+    band: moderate
+    nrf: 36.4
     nr: 41.2
-    lim: 9.4
+    lim: 4.8
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 5.5
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "floury potatoes"
@@ -156,9 +146,9 @@ nutrition:
     phosphorus: 28
     potassium: 27
     riboflavin: 25
-    iron: 25
     thiamin: 24
     niacin: 24
+    iron: 24
     magnesium: 24
     vitE: 22
     zinc: 21
@@ -219,7 +209,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the garlic and press it. Coarsely grate two thirds of the potatoes and finely grate the remaining third. Gently squeeze the grated potato to remove the excess water.
-2. Add the eggs, salt, pepper, garlic, marjoram, flour and oat milk. Mix the batter thoroughly.
+2. Add the eggs, pepper, garlic, marjoram, flour and oat milk. Mix the batter thoroughly.
 3. Heat the olive oil in a frying pan over medium heat. Ladle the batter into the pan and shape it into pancakes. Fry both sides until golden brown. Lower the heat if needed so they don't burn.
 4. If the batter is too thick, thin it with a little oat milk.
 5. Adjust the amount of garlic to taste, and taste the first pancake to check the seasoning.

@@ -224,7 +224,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the jasmine rice in cold water several times, then cook it in twice its volume of lightly salted water for about 12–15 minutes and keep it warm, covered.
+1. Rinse the jasmine rice in cold water several times, then cook it in twice its volume of water for about 12–15 minutes and keep it warm, covered.
 2. Clean the prawns: peel off the shells (you can leave the tail tips on for a nicer look), make a shallow cut along the back and remove the dark vein, then rinse under cold water and pat dry.
 3. Chop the garlic cloves and red chillies very finely. Finely chop the coriander leaves and tender stalks. Squeeze the juice of two limes and slice the third lime thinly.
 4. In a small bowl, stir the warm vegetable stock with the honey until it dissolves completely. Add the fresh lime juice and the fish sauce, then stir in the chopped garlic, the chilli and half of the coriander.

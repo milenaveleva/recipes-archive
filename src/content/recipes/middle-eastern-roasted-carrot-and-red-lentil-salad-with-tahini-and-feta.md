@@ -100,16 +100,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Tahini dressing and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Tahini dressing and spices
     quantity: 1
@@ -188,7 +178,7 @@ nutrition:
     carbs_g: 73.5
     fiber_g: 20.2
     sugar_g: 7.8
-    sodium_mg: 1379
+    sodium_mg: 807
     availableCarb_g: 53.2
   glycemic:
     gi: 33
@@ -200,7 +190,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -212,13 +202,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 55.7
-    lim: 13.6
+    nrf: 45.2
+    nr: 55.6
+    lim: 10.5
     penalties:
       satFat: 6.1
       freeSugar: 0.1
-      sodium: 7.4
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -303,10 +293,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the carrots and cut them into rounds or batons of about 1.5–2 cm. Toss with 1 tbsp olive oil, the ground cumin and a pinch of salt and pepper, then spread them out on a lined baking tray. Roast in an oven preheated to 200 °C for 20–25 minutes until the edges caramelise and they are tender.
-2. Meanwhile, rinse the red lentils well in cold water. Put them in a saucepan of plenty of boiling, lightly salted water and cook for exactly 8–10 minutes, until just tender but still firm and al dente (do not overcook them or they fall apart). Drain, rinse with cold water and leave to drain thoroughly.
+1. Peel the carrots and cut them into rounds or batons of about 1.5–2 cm. Toss with 1 tbsp olive oil, the ground cumin and a pinch of pepper, then spread them out on a lined baking tray. Roast in an oven preheated to 200 °C for 20–25 minutes until the edges caramelise and they are tender.
+2. Meanwhile, rinse the red lentils well in cold water. Put them in a saucepan of plenty of boiling water and cook for exactly 8–10 minutes, until just tender but still firm and al dente (do not overcook them or they fall apart). Drain, rinse with cold water and leave to drain thoroughly.
 3. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, then let them cool and chop roughly. Slice the red onion into thin half-moons and finely chop the parsley and mint.
-4. For the dressing, mix the tahini in a small bowl with the freshly squeezed lemon juice, the crushed garlic, the remaining 2 tbsp olive oil, salt and pepper. Add 2–3 tbsp cold water and whisk to a smooth, creamy, pourable sauce.
+4. For the dressing, mix the tahini in a small bowl with the freshly squeezed lemon juice, the crushed garlic, the remaining 2 tbsp olive oil and pepper. Add 2–3 tbsp cold water and whisk to a smooth, creamy, pourable sauce.
 5. Put the washed baby spinach, the drained lentils, the roasted spiced carrots and the red onion in a large salad bowl. Toss gently.
 6. Drizzle the salad with the creamy tahini dressing, crumble the feta over the top and scatter with the toasted walnuts, the ruby pomegranate seeds and the chopped parsley and mint. Serve lukewarm or at room temperature.
 7. Watch the lentils' cooking time closely: as soon as they are pleasantly tender (about 8–10 minutes), rinse them with cold water to stop the cooking, so they keep a perfect texture in the salad.

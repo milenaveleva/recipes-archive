@@ -60,15 +60,6 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: boiled
-  - raw: 3 tsp salt
-    quantity: 3
-    unit: tsp
-    item: salt
-    grams: 18
-    milliliters: 14.78676
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 3 tbsp garlic-infused olive oil
     quantity: 3
     unit: tbsp
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 6.2
     fiber_g: 0.7
     sugar_g: 5.4
-    sodium_mg: 173
+    sodium_mg: 1
     availableCarb_g: 5.5
   glycemic:
     gi: 50
@@ -109,25 +100,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 7.6
-    nr: 55.9
-    lim: 48.3
+    score: 4
+    band: low
+    nrf: 29.2
+    nr: 55.8
+    lim: 26.5
     penalties:
       satFat: 2.5
       freeSugar: 24
-      sodium: 21.9
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"

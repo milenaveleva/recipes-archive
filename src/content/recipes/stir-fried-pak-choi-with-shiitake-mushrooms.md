@@ -109,15 +109,6 @@ ingredients:
     fdcId: 169703
     matchConfidence: high
     cooking: boiled
-  - raw: salt, 1 pinch
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 379
@@ -128,7 +119,7 @@ nutrition:
     carbs_g: 68.8
     fiber_g: 6
     sugar_g: 3.4
-    sodium_mg: 814
+    sodium_mg: 776
     availableCarb_g: 62.9
   glycemic:
     gi: 67
@@ -152,13 +143,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.7
+    nrf: 38.1
     nr: 48.6
-    lim: 10.9
+    lim: 10.5
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 9.3
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -238,5 +229,5 @@ createdAt: "2026-11-14"
 1. Clean the mushrooms and cut them into smaller pieces. Wash the pak choi and halve it. Finely chop the garlic, ginger and chilli.
 2. Heat the sesame oil in a wok or frying pan, then stir-fry the garlic, ginger and chilli. Add the shiitake mushrooms and stir-fry for about 3 minutes, then add the halved pak choi.
 3. Pour in the soy sauce and season with fish sauce. Add 5 tablespoons of water (or stock) and simmer for 2–3 minutes, until the sauce thickens.
-4. Season with salt and pepper and garnish with sesame seeds. Serve with freshly cooked brown jasmine rice.
+4. Season with pepper and garnish with sesame seeds. Serve with freshly cooked brown jasmine rice.
 5. For an even more intense flavour, lightly toast the sesame seeds in a dry pan before serving.

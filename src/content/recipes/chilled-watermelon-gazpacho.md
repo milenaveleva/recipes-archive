@@ -68,16 +68,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Ingredients
     quantity: 1
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 26.9
     fiber_g: 2.5
     sugar_g: 19.4
-    sodium_mg: 505
+    sodium_mg: 467
     availableCarb_g: 23.4
   glycemic:
     gi: 43
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53
+    nrf: 53.6
     nr: 71.1
-    lim: 18.1
+    lim: 17.5
     penalties:
       satFat: 9.7
       freeSugar: 0.1
-      sodium: 8.3
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -220,8 +210,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the watermelon, remove the seeds if needed and cut into large cubes. Peel and dice the cucumber and the red pepper as well. Peel and chop the red onion.
-2. Put the watermelon, cucumber, pepper and red onion into a blender. Squeeze in the lime juice, pour in the olive oil and season with a pinch of salt and freshly ground black pepper.
-3. Blend until completely smooth and creamy. Taste and adjust with a little more lime or salt if needed.
+2. Put the watermelon, cucumber, pepper and red onion into a blender. Squeeze in the lime juice, pour in the olive oil and season with a pinch of freshly ground black pepper.
+3. Blend until completely smooth and creamy. Taste and adjust with a little more lime if needed.
 4. Chill the gazpacho in the fridge for at least 30–60 minutes so it gets really cold and the flavours come together.
 5. To serve, ladle the ice-cold soup into bowls. Crumble the feta on top, scatter with fresh mint leaves and finish with a few drops of olive oil.
 6. Serve with toasted whole-grain sourdough or garlic croutons.

@@ -184,7 +184,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 220 °C. Mix the polenta, parmesan and thyme in a large bowl.
-2. Boil the parsnips in salted water for about 6 minutes, until just tender, and drain well.
+2. Boil the parsnips in water for about 6 minutes, until just tender, and drain well.
 3. While they are still hot, toss them in the polenta mixture until coated.
 4. Warm the olive oil in a roasting tin on the hob, add the parsnips and turn them in the oil.
 5. Roast for about 30 minutes, turning them halfway, until golden and crisp.

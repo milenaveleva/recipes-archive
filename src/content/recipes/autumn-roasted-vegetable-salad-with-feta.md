@@ -127,16 +127,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 488
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 62
     fiber_g: 15.3
     sugar_g: 32.5
-    sodium_mg: 1059
+    sodium_mg: 982
     availableCarb_g: 44.5
   glycemic:
     gi: 31
@@ -171,13 +161,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 187.5
-    nr: 206.1
-    lim: 18.5
+    nrf: 188.2
+    nr: 206
+    lim: 17.8
     penalties:
       satFat: 9.1
       freeSugar: 0
-      sodium: 9.4
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -261,5 +251,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash and trim the vegetables well. Halve the zucchini lengthwise, then slice it. Halve the Hokkaido pumpkin, scoop out the seeds and cut it into strips about 1 cm wide. Halve the Brussels sprouts and quarter the peppers.
-2. Preheat the oven to 200 °C. Spread the vegetables on a baking tray lined with baking paper. Season with salt and pepper, drizzle with olive oil and roast for 25–30 minutes, until tender and lightly browned.
-3. Toss the roasted vegetables with the fresh rocket and the crumbled feta. Serve with a dip of sour cream, garlic granules, salt and pepper.
+2. Preheat the oven to 200 °C. Spread the vegetables on a baking tray lined with baking paper. Season with pepper, drizzle with olive oil and roast for 25–30 minutes, until tender and lightly browned.
+3. Toss the roasted vegetables with the fresh rocket and the crumbled feta. Serve with a dip of sour cream, garlic granules and pepper.

@@ -52,16 +52,6 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3 tbsp iced water
     group: Pastry
     quantity: 3
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 49.1
     fiber_g: 5.8
     sugar_g: 17.7
-    sodium_mg: 35
+    sodium_mg: 5
     availableCarb_g: 43.3
   glycemic:
     gi: 64
@@ -146,13 +136,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14
+    nrf: 14.3
     nr: 23.4
-    lim: 9.4
+    lim: 9.1
     penalties:
       satFat: 4.1
       freeSugar: 5
-      sodium: 0.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -219,7 +209,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a food processor, or by hand with two forks, mix the olive oil with the flour, honey and salt until it looks like fine crumbs.
+1. In a food processor, or by hand with two forks, mix the olive oil with the flour and honey until it looks like fine crumbs.
 2. Add the iced water and the egg yolk and quickly work into a smooth, slightly sticky dough; don't overwork it.
 3. Divide the dough into 5 equal pieces (about 60 g each) and chill for at least 45 minutes.
 4. Preheat the oven to 180 °C and line a large baking tray with baking paper.

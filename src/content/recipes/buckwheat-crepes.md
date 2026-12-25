@@ -43,15 +43,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 90 g buckwheat flour
     quantity: 90
     unit: g
@@ -87,7 +78,7 @@ nutrition:
     carbs_g: 9
     fiber_g: 0.5
     sugar_g: 0.7
-    sodium_mg: 97
+    sodium_mg: 21
     availableCarb_g: 8.5
   glycemic:
     gi: 63
@@ -98,25 +89,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 57
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18
+    score: 3
+    band: low
+    nrf: 22
     nr: 26.6
-    lim: 8.6
+    lim: 4.6
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 5.1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "canola oil"
@@ -176,7 +167,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the oat milk, water, eggs and salt in a blender and run it on low.
+1. Put the oat milk, water and eggs in a blender and run it on low.
 2. With the motor going, add both flours and then the oil, turn the speed up to high and blend for a minute.
 3. Pour the batter into a bowl, cover and chill for 1–2 hours.
 4. Heat a crepe pan or small non-stick frying pan over a medium heat and wipe it with a few drops of oil.

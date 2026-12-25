@@ -60,17 +60,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt, for the fish
-    group: Fish
-    quantity: 1
-    unit: pinch
-    item: salt
-    note: for the fish
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 750 g carrots
     group: Carrot purée
     quantity: 750
@@ -101,17 +90,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt, for the purée
-    group: Carrot purée
-    quantity: 1
-    unit: tsp
-    item: salt
-    note: for the purée
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 671
@@ -122,7 +100,7 @@ nutrition:
     carbs_g: 19.7
     fiber_g: 5.3
     sugar_g: 9.9
-    sodium_mg: 1346
+    sodium_mg: 736
     availableCarb_g: 14.4
   glycemic:
     gi: 25
@@ -134,25 +112,25 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 47.1
-    nr: 61.1
-    lim: 14
+    nrf: 51
+    nr: 61
+    lim: 10.1
     penalties:
       satFat: 5.2
       freeSugar: 0.1
-      sodium: 8.7
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -225,10 +203,10 @@ createdAt: "2026-12-22"
 
 1. In a non-stick frying pan, heat 2 tablespoons of the frying oil over a high heat. Lay the fish pieces in skin side down and press them gently with your fingers for about 10 seconds so the flesh doesn't curl up.
 2. Fry the fish like this for 1.5 minutes, then add the rest of the frying oil. Turn the heat down to medium and fry for another 1.5 minutes.
-3. Turn the fish over and add the basting oil and the thyme sprigs to the pan. Over a medium heat, keep spooning the hot oil over the fish for another 2 minutes. Season the finished fish with a pinch of salt and drizzle it with a little of the pan oil to serve.
-4. Peel the carrots and cut them into large chunks. Put them into a saucepan with the vegetable broth, the 11 tablespoons of olive oil and 1 teaspoon of salt, and bring to the boil. Turn the heat down and cook until the carrots are completely tender and the liquid has reduced to a syrupy consistency.
+3. Turn the fish over and add the basting oil and the thyme sprigs to the pan. Over a medium heat, keep spooning the hot oil over the fish for another 2 minutes. Drizzle it with a little of the pan oil to serve.
+4. Peel the carrots and cut them into large chunks. Put them into a saucepan with the vegetable broth and the 11 tablespoons of olive oil, and bring to the boil. Turn the heat down and cook until the carrots are completely tender and the liquid has reduced to a syrupy consistency.
 5. Blend everything thoroughly with a stick blender, then press it through a fine sieve into a clean pan for a perfectly silky texture.
-6. Season with more salt if needed, or thin it with a little warm vegetable broth if it is too thick.
+6. Thin it with a little warm vegetable broth if it is too thick.
 7. You can use water for the purée in place of broth, but the broth gives a deeper flavour.
 8. Serve on warmed plates so the fish and purée stay warm longer.
 9. About half of the frying and basting oil stays in the pan, so half is counted.

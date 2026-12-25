@@ -68,15 +68,6 @@ ingredients:
     fdcId: 173414
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp extra virgin olive oil
     quantity: 1
     unit: tsp
@@ -96,7 +87,7 @@ nutrition:
     carbs_g: 3
     fiber_g: 0.6
     sugar_g: 1.8
-    sodium_mg: 183
+    sodium_mg: 88
     availableCarb_g: 2.2
   glycemic:
     gi: 10
@@ -107,25 +98,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 78.1
+    nrf: 82.6
     nr: 98.8
-    lim: 20.7
+    lim: 16.1
     penalties:
       satFat: 11.9
       freeSugar: 0
-      sodium: 8.8
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -172,7 +163,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -187,7 +177,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C and oil a 12-hole muffin tray.
-2. Whisk the eggs in a large bowl, then stir in the chopped capsicum, tomato, basil and spring onion greens with the salt.
+2. Whisk the eggs in a large bowl, then stir in the chopped capsicum, tomato, basil and spring onion greens.
 3. Pour the mixture into the tray and scatter the cheese over the top.
 4. Bake for 25–30 minutes, until puffed and set.
 5. They freeze well; reheat for 30–60 seconds in the microwave.

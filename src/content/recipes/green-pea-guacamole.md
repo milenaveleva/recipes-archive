@@ -69,16 +69,6 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 60 g tomato, chopped
     quantity: 60
     unit: g
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 27.5
     fiber_g: 9.4
     sugar_g: 10.5
-    sodium_mg: 584
+    sodium_mg: 12
     availableCarb_g: 18.1
   glycemic:
     gi: 31
@@ -128,25 +118,25 @@ nutrition:
     measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -4
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 9
     band: excellent
-    nrf: 108.4
-    nr: 127.3
-    lim: 18.9
+    nrf: 125.6
+    nr: 127.2
+    lim: 1.5
     penalties:
       satFat: 0.5
       freeSugar: 0.7
-      sodium: 17.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "frozen green peas"
@@ -227,5 +217,5 @@ updatedAt: "2026-12-22"
 
 1. If the peas are frozen, thaw them in a sieve under warm running water.
 2. Steam the peas for 3 to 4 minutes until tender, then rinse under cold water until cool.
-3. Blitz the peas, lime juice, garlic, jalapeño, cumin, coriander and salt in a food processor for 1 to 2 minutes, until smooth.
+3. Blitz the peas, lime juice, garlic, jalapeño, cumin and coriander in a food processor for 1 to 2 minutes, until smooth.
 4. Scrape into a bowl and fold in the tomato, onion and cilantro. Serve now or chill until needed.

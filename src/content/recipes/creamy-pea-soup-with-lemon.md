@@ -67,15 +67,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 129
@@ -86,7 +77,7 @@ nutrition:
     carbs_g: 18.6
     fiber_g: 5.7
     sugar_g: 7.5
-    sodium_mg: 562
+    sodium_mg: 524
     availableCarb_g: 12.9
   glycemic:
     gi: 31
@@ -110,13 +101,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.9
+    nrf: 61.2
     nr: 81.2
-    lim: 21.3
+    lim: 20
     penalties:
       satFat: 1.5
       freeSugar: 0.9
-      sodium: 18.9
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "frozen green peas"
@@ -188,5 +179,5 @@ createdAt: "2026-12-22"
 
 1. First finely chop the onion and the garlic. Heat the oil in a medium saucepan and sweat the onion over low to medium heat until translucent (about 4 minutes).
 2. Add the garlic and fry for 1 more minute. Then add the peas, pour in the stock, bring to the boil and simmer for 15 minutes over low to medium heat.
-3. Finally, blend the soup smooth with a stick blender, season with salt and lemon juice, and serve.
+3. Finally, blend the soup smooth with a stick blender, season with lemon juice, and serve.
 4. Serve with toasted bread croutons or a little plant-based cooking cream for an even creamier soup.

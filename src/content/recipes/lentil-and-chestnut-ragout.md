@@ -108,16 +108,6 @@ ingredients:
     fdcId: 170938
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Spices and fat
     quantity: 1
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 113.3
     fiber_g: 17.7
     sugar_g: 14.7
-    sodium_mg: 1311
+    sodium_mg: 738
     availableCarb_g: 95.6
   glycemic:
     gi: 37
@@ -178,25 +168,25 @@ nutrition:
     measuredGiPct: 66
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.7
-    nr: 48.2
-    lim: 10.5
+    nrf: 41.4
+    nr: 48.1
+    lim: 6.8
     penalties:
       satFat: 1.3
       freeSugar: 0.6
-      sodium: 8.6
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -281,7 +271,7 @@ createdAt: "2026-12-22"
 1. Rinse the lentils well under cold water and drain. Finely chop the onion and crush the garlic. Peel the carrots and slice them into thin rounds. Halve the roasted chestnuts if needed, or leave them whole.
 2. Heat the olive oil in a deep pot. Add the chopped onion and cook over medium heat for 5–6 minutes until translucent. Add the garlic and sliced carrot and fry for another 2 minutes.
 3. Take the pot off the heat, sprinkle in the paprika, stir quickly, then immediately add the rinsed lentils and pour in the warm vegetable broth so the paprika does not turn bitter.
-4. Return the pot to the heat, add the bay leaves and thyme and season with salt and pepper. Cover and simmer gently over low heat for about 25–30 minutes, until the lentils and carrots are tender but not falling apart.
-5. When the lentils are almost tender, gently fold in the whole or halved chestnuts. Simmer together for another 6–8 minutes so the sweet, nutty chestnuts take on the spiced flavours and the ragout thickens. Adjust the seasoning with salt and freshly ground black pepper if needed.
+4. Return the pot to the heat, add the bay leaves and thyme and season with pepper. Cover and simmer gently over low heat for about 25–30 minutes, until the lentils and carrots are tender but not falling apart.
+5. When the lentils are almost tender, gently fold in the whole or halved chestnuts. Simmer together for another 6–8 minutes so the sweet, nutty chestnuts take on the spiced flavours and the ragout thickens. Adjust the seasoning with freshly ground black pepper if needed.
 6. Ladle the ragout into deep bowls, crown each with a spoonful of cool sour cream and scatter generously with finely chopped parsley. Serve with crusty whole-wheat bread.
 7. For an even richer flavour, fry 1 tablespoon of tomato purée or a little Dijon mustard with the onion base: it brings out the sweetness of the chestnuts.

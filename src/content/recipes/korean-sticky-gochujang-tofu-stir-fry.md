@@ -264,7 +264,7 @@ createdAt: "2026-11-14"
 1. **Preparation:** Drain the tofu, press the moisture out thoroughly with paper towels, then cut it into even 2 cm cubes.
 2. Toss the tofu cubes in 15 g of cornstarch so that every side is covered in a fine white coating; this ensures a perfectly crispy texture when frying.
 3. Make the spicy gochujang glaze: in a small bowl, mix the gochujang paste, soy sauce, honey, finely grated garlic and ginger, the remaining 5 g of cornstarch and 60 ml of water until you get a homogeneous, smooth sauce.
-4. Slice the spring onions diagonally, keeping the lower white stalks and the upper green leaves separate. Meanwhile, wash the rice and cook it in about 2-2.25 times its volume of lightly salted water for 35-45 minutes, then let it rest covered for 10 minutes.
+4. Slice the spring onions diagonally, keeping the lower white stalks and the upper green leaves separate. Meanwhile, wash the rice and cook it in about 2-2.25 times its volume of water for 35-45 minutes, then let it rest covered for 10 minutes.
 5. **Stir-frying in the wok:** Heat a wok or deep pan over high heat until smoking, then pour in 20 ml of sunflower oil.
 6. Add the cornstarch-coated tofu cubes and fry over high heat for 6-7 minutes, turning occasionally, until all sides are golden brown and super crispy. Remove the tofu to a plate.
 7. Pour the remaining 10 ml of oil into the wok, add the white parts of the spring onions, and stir-fry vigorously for 1 minute until the sweet, oniony aromas are released.

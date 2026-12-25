@@ -84,16 +84,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 100 g feta
     group: To serve
     quantity: 100
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 19.6
     fiber_g: 5.8
     sugar_g: 9.6
-    sodium_mg: 637
+    sodium_mg: 599
     availableCarb_g: 13.9
   glycemic:
     gi: 38
@@ -137,13 +127,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 95.9
+    nrf: 96.6
     nr: 118
-    lim: 22.1
+    lim: 21.4
     penalties:
       satFat: 10.6
       freeSugar: 0
-      sodium: 11.5
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -222,9 +212,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First bring a large pan of salted water to the boil and preheat the grill.
+1. First bring a large pan of water to the boil and preheat the grill.
 2. Wash the carrots, trim off the tops and halve them lengthways. Put them in the boiling water and cook over medium heat for 8–10 minutes, until still slightly crunchy.
 3. Cool the carrots straight away under cold water or in an ice bath. Then put them on the hot grill and cook for 8–9 minutes, turning at least once.
-4. Meanwhile, make the dressing: in a bowl, mix the thyme, all the olive oil, the lemon zest, salt and pepper.
+4. Meanwhile, make the dressing: in a bowl, mix the thyme, all the olive oil, the lemon zest and pepper.
 5. When the carrots are nicely browned, take them off the grill and toss them thoroughly in the dressing. Serve sprinkled with chopped chives and crumbled feta.
 6. Grilled carrots are an excellent side for roasts, but stand up on their own with a little extra feta scattered over.

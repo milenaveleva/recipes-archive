@@ -95,15 +95,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -123,7 +114,7 @@ nutrition:
     carbs_g: 71.9
     fiber_g: 10.6
     sugar_g: 8.4
-    sodium_mg: 48
+    sodium_mg: 10
     availableCarb_g: 60.7
   glycemic:
     gi: 46
@@ -147,13 +138,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 60.1
+    nrf: 60.5
     nr: 62.1
-    lim: 1.9
+    lim: 1.5
     penalties:
       satFat: 1.4
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -232,8 +223,8 @@ createdAt: "2026-11-22"
 ## Method
 
 1. Preheat the oven to 210–215 °C and prepare a roughly 30 cm × 25 cm baking tray.
-2. Deseed the red bell peppers, cut them into larger pieces and put them in the tray. Peel the onion, quarter it together with the tomatoes and add to the peppers. Peel the garlic, grate it finely and put it in the tray too. Finally sprinkle with the dried oregano, basil, salt and pepper, drizzle with the rapeseed oil and toss thoroughly. Bake in the preheated oven for 40–45 minutes.
-3. Meanwhile, cook the pasta: bring plenty of salted water to the boil in a large pot. When the water is boiling, add the whole-wheat pasta and cook for 14–15 minutes (or as stated on the packet) until al dente. Then drain.
+2. Deseed the red bell peppers, cut them into larger pieces and put them in the tray. Peel the onion, quarter it together with the tomatoes and add to the peppers. Peel the garlic, grate it finely and put it in the tray too. Finally sprinkle with the dried oregano, basil and pepper, drizzle with the rapeseed oil and toss thoroughly. Bake in the preheated oven for 40–45 minutes.
+3. Meanwhile, cook the pasta: bring water to the boil in a large pot. When the water is boiling, add the whole-wheat pasta and cook for 14–15 minutes (or as stated on the packet) until al dente. Then drain.
 4. When the vegetables are roasted, take the tray out of the oven. Put the roasted vegetables in a tall blender jug, add the fresh parsley and purée completely smooth with a stick blender.
 5. Mix the resulting pesto with the cooked pasta. Divide into 4 portions and serve immediately.
 6. When serving, you can sprinkle a little grated Parmesan or toasted pine nuts on top for an even more intense flavour.

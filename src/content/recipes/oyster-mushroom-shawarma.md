@@ -25,16 +25,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    group: Spice mix
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ¾ tsp ground black pepper
     group: Spice mix
     quantity: 0.75
@@ -155,14 +145,6 @@ ingredients:
     milliliters: 29.5736
     matchConfidence: none
     excludeFromNutrition: true
-    cooking: baked
-  - raw: salt, to taste
-    group: Marinade
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
     cooking: baked
   - raw: 12 large oyster mushroom clusters
     group: Mushrooms
@@ -307,7 +289,7 @@ nutrition:
     carbs_g: 83.7
     fiber_g: 13.6
     sugar_g: 24.2
-    sodium_mg: 736
+    sodium_mg: 354
     availableCarb_g: 69.5
   glycemic:
     gi: 47
@@ -319,7 +301,7 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -329,15 +311,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26
+    nrf: 28.4
     nr: 39
-    lim: 13
+    lim: 10.6
     penalties:
       satFat: 4
       freeSugar: 4.4
-      sodium: 4.6
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -423,8 +405,8 @@ createdAt: "2026-11-29"
 ## Method
 
 1. If using the chickpeas, soak them overnight, then simmer in fresh water for about 1 hour until tender, drain and cool.
-2. Mix all the spice-mix ingredients in a small bowl. Whisk the olive oil, lemon zest and juice, honey and the spice mix in a large bowl, and season with salt.
+2. Mix all the spice-mix ingredients in a small bowl. Whisk the olive oil, lemon zest and juice, honey and the spice mix in a large bowl.
 3. Heat the oven to 220 °C and line a baking tray. Tear the mushroom clusters into large pieces, toss them in the marinade and leave for 10 minutes.
 4. Spread the mushrooms on the tray, drizzle with the extra oil and roast for 25–30 minutes, turning halfway, until browned and crisp at the edges.
-5. Meanwhile toss the tomatoes, cucumber, red onion, parsley and chickpeas with the garlic, lemon juice, olive oil and a pinch of salt. Season the yogurt with a pinch of salt.
+5. Meanwhile toss the tomatoes, cucumber, red onion, parsley and chickpeas with the garlic, lemon juice and olive oil.
 6. Warm the pitas and fill them with the mushrooms, salad, yogurt, tahini and harissa.

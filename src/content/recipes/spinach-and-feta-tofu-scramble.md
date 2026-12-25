@@ -50,15 +50,6 @@ ingredients:
     fdcId: 82011009
     matchConfidence: high
     cooking: fried
-  - raw: ⅝ tsp salt
-    quantity: 0.625
-    unit: tsp
-    item: salt
-    grams: 3.8
-    milliliters: 3.0805749999999996
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground cumin
     quantity: 0.5
     unit: tsp
@@ -131,7 +122,7 @@ nutrition:
     carbs_g: 14.2
     fiber_g: 6.6
     sugar_g: 2.9
-    sodium_mg: 1062
+    sodium_mg: 337
     availableCarb_g: 7.6
   glycemic:
     gi: 21
@@ -143,25 +134,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 61.1
+    nrf: 68.5
     nr: 83.9
-    lim: 22.8
+    lim: 15.4
     penalties:
       satFat: 11.9
       freeSugar: 0
-      sodium: 10.8
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "extra firm tofu"
@@ -237,7 +228,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oil in a non-stick frying pan over a medium heat. Crumble in the tofu and add the spring onion greens, nutritional yeast, salt, cumin, turmeric, thyme and pepper.
+1. Heat the oil in a non-stick frying pan over a medium heat. Crumble in the tofu and add the spring onion greens, nutritional yeast, cumin, turmeric, thyme and pepper.
 2. Fry, stirring now and then, for 4–5 minutes, until hot and lightly golden in places.
 3. Add the spinach and the water and cook, stirring often, for about 2 minutes, until the spinach has collapsed and most of the water has gone.
 4. Turn off the heat, stir through the feta and serve with wholegrain toast.

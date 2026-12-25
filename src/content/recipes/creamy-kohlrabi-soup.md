@@ -90,13 +90,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: salt to taste
-    group: Pantry staples
-    item: salt to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 274
@@ -107,7 +100,7 @@ nutrition:
     carbs_g: 21
     fiber_g: 4.2
     sugar_g: 7.2
-    sodium_mg: 921
+    sodium_mg: 730
     availableCarb_g: 16.6
   glycemic:
     gi: 35
@@ -131,13 +124,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
+    nrf: 43.7
     nr: 60.3
-    lim: 19.6
+    lim: 16.6
     penalties:
       satFat: 4.6
       freeSugar: 0.4
-      sodium: 14.6
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -152,7 +145,7 @@ nutrition:
     vitC: 63
     copper: 33
     vitE: 30
-    manganese: 30
+    manganese: 29
     vitK: 27
     vitB6: 17
     thiamin: 13
@@ -209,8 +202,8 @@ createdAt: "2026-12-22"
 
 1. Peel the kohlrabi and grate it coarsely. Finely chop the onion.
 2. Heat the olive oil in a saucepan over medium heat, add the onion and sweat until translucent. Add the grated kohlrabi and fry for 3 minutes, stirring often. Sprinkle with the flour, lower the heat and toast for another minute, stirring constantly.
-3. Pour in the stock, bring to the boil, then turn the heat down. Add salt and freshly ground pepper and simmer uncovered for 10 minutes, stirring now and then. Add the nutmeg, stir and simmer gently for another 10 minutes.
-4. Pour in the plant-based cream, stir, bring to the boil and take off the heat after half a minute. Season with more salt if needed. Sprinkle with chopped fresh parsley to serve.
+3. Pour in the stock, bring to the boil, then turn the heat down. Add freshly ground pepper and simmer uncovered for 10 minutes, stirring now and then. Add the nutmeg, stir and simmer gently for another 10 minutes.
+4. Pour in the plant-based cream, stir, bring to the boil and take off the heat after half a minute. Sprinkle with chopped fresh parsley to serve.
 5. Use fresh kohlrabi, as older ones can be woody.
 6. Don't let the onion brown, as that changes the flavour of the soup.
 7. The soup can also be made without the cream; in that case use 1.2 l of stock.

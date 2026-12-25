@@ -119,16 +119,6 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 76.3
     fiber_g: 12.4
     sugar_g: 12
-    sodium_mg: 954
+    sodium_mg: 382
     availableCarb_g: 63.9
   glycemic:
     gi: 50
@@ -160,25 +150,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
+    nrf: 36.4
     nr: 44.9
-    lim: 12.7
+    lim: 8.5
     penalties:
       satFat: 5.7
       freeSugar: 0
-      sodium: 7
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -255,9 +245,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil, add a little salt and cook the orzo following the packet instructions until al dente (about 8-9 minutes). Drain, rinse under cold water to cool it at once, and drain well.
+1. Bring a large pot of water to the boil and cook the orzo following the packet instructions until al dente (about 8-9 minutes). Drain, rinse under cold water to cool it at once, and drain well.
 2. Toast the pine nuts in a dry frying pan over medium heat for 2-3 minutes until golden, shaking the pan constantly, then set aside to cool.
-3. Make the dressing in a large mixing bowl: whisk the olive oil, the white wine vinegar, the salt and freshly ground black pepper.
+3. Make the dressing in a large mixing bowl: whisk the olive oil, the white wine vinegar and the freshly ground black pepper.
 4. Halve the cherry tomatoes, cut the sun-dried tomatoes into strips, cut the marinated artichokes into bite-sized pieces and halve the olives. If you use mini mozzarella balls, drain them (or dice the mozzarella).
 5. Add the cooled orzo to the dressing in the bowl, then fold in the prepared vegetables, the artichokes, the olives and the mozzarella.
 6. Just before serving, gently fold in the fresh rocket and torn basil leaves, then sprinkle with the toasted pine nuts. Serve fresh, at room temperature or lightly chilled.

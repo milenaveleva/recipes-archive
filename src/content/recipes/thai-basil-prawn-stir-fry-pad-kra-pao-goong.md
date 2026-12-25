@@ -262,7 +262,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown jasmine rice in lightly salted water according to the packet until tender, then keep warm.
+1. Cook the brown jasmine rice in water according to the packet until tender, then keep warm.
 2. In a small bowl mix the oyster sauce, soy sauce, fish sauce, honey and 1 tablespoon of water.
 3. Chop the garlic and red chillies very finely (or crush them in a mortar). Rinse the prawns and pat them dry with kitchen paper.
 4. Heat 2 tablespoons of the oil in a frying pan over high heat. Crack in the eggs one at a time and fry them Thai-style: crisp and golden at the bottom and edges, with runny yolks. Lift out and keep warm.

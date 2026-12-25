@@ -118,15 +118,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1¾ tsp salt
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 2¼ tsp black pepper
     quantity: 2.25
     unit: tsp
@@ -146,7 +137,7 @@ nutrition:
     carbs_g: 21.3
     fiber_g: 3.3
     sugar_g: 6.4
-    sodium_mg: 2350
+    sodium_mg: 1396
     availableCarb_g: 17.9
   glycemic:
     gi: 31
@@ -158,7 +149,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -170,13 +161,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52
-    nr: 75.2
-    lim: 23.2
+    nrf: 60.4
+    nr: 75.1
+    lim: 14.8
     penalties:
       satFat: 2.3
       freeSugar: 0
-      sodium: 20.9
+      sodium: 12.4
     coverage: 1
     energySources:
       - name: "mixed sea fish"
@@ -263,11 +254,11 @@ createdAt: "2026-11-14"
 1. **Prepare the vegetables:** Finely chop the onion, leeks, garlic and tomatoes.
 2. **Sauté the vegetables:** Sauté the onion, leeks and garlic in olive oil.
 3. **Add the tomatoes:** Add the diced tomatoes and continue cooking for a few minutes.
-4. **Season:** Add the thyme, bay leaves, saffron, salt and pepper.
+4. **Season:** Add the thyme, bay leaves, saffron and pepper.
 5. **Add the broth and stock:** Pour in the vegetable broth with a squeeze of lemon juice, bring to the boil, then add the stock.
 6. **Simmer:** Cook over low heat for 30 minutes so the flavours meld.
 7. **Add the fish:** Add the mixed fish and cook for 10-15 minutes.
 8. **Add the seafood:** Add the mussels, shrimp and crab, then cook for another 5-7 minutes until everything is tender.
-9. **Season to taste:** Taste, and add salt and pepper if needed.
+9. **Season to taste:** Taste, and add pepper if needed.
 10. **Serve:** Sprinkle with fresh parsley and serve hot.
 11. Serve the bouillabaisse with toasted whole-wheat baguette spread with a garlicky yogurt sauce. Experiment with different seafood for more varied flavours.

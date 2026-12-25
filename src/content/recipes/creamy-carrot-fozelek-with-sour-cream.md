@@ -81,16 +81,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: ¾ tsp fine salt
-    group: Pantry and spices
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 31.8
     fiber_g: 8
     sugar_g: 12.2
-    sodium_mg: 1110
+    sodium_mg: 633
     availableCarb_g: 23.8
   glycemic:
     gi: 40
@@ -169,8 +159,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 76
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -182,13 +172,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 107.6
+    nrf: 116.1
     nr: 131.3
-    lim: 23.7
+    lim: 15.2
     penalties:
       satFat: 3.4
       freeSugar: 0.4
-      sodium: 19.9
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "carrots"
@@ -209,8 +199,8 @@ nutrition:
     magnesium: 22
     thiamin: 18
     niacin: 18
-    potassium: 18
     vitE: 17
+    potassium: 17
     phosphorus: 16
     riboflavin: 14
     zinc: 14
@@ -271,7 +261,7 @@ createdAt: "2026-11-14"
 1. **Preparation and toasting:** Peel the carrots and cut them into thin, even rounds. Chop the onion and garlic finely. Chop the parsley and get the pumpkin seeds ready.
 2. In a dry pan, toast the pumpkin seeds over medium heat for 2-3 minutes until they start to pop and smell fragrant. Pour them into a bowl and set aside for serving.
 3. **Cooking and thickening:** Heat the olive oil in a medium saucepan, then add the finely chopped onion. Sweat over low heat until translucent, 3-4 minutes, then stir in the chopped garlic for half a minute.
-4. Add the sliced carrots to the pan and fry for 2 minutes in the olive-oil base. Add salt, sprinkle in the ground caraway and black pepper, and add the bay leaves. Pour in the hot vegetable broth so that it just covers the carrots.
+4. Add the sliced carrots to the pan and fry for 2 minutes in the olive-oil base. Sprinkle in the ground caraway and black pepper, and add the bay leaves. Pour in the hot vegetable broth so that it just covers the carrots.
 5. Cook covered over medium heat for 12-15 minutes, until the carrots are tender but still slightly crisp. Take out a third of the cooked carrots into a small bowl, purée it smooth with a hand blender, then pour it back into the pot for a silkier texture.
 6. In a small bowl, stir the plant-based sour cream with the flour and a few tablespoons of hot cooking liquid until smooth, to temper it. Drizzle the mixture into the stew, stirring constantly, then simmer for 2-3 minutes until nicely thickened. Turn off the heat, fish out the bay leaves and season with the fresh lemon juice.
 7. **Serving:** Ladle the hot, creamy carrot stew into deep plates. Spoon a little extra plant-based sour cream on top and sprinkle generously with fresh parsley and the crisply toasted pumpkin seeds.

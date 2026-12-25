@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    group: Seasonings and flavourings
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: ¾ tsp ground black pepper
     group: Seasonings and flavourings
     quantity: 0.75
@@ -145,7 +135,7 @@ nutrition:
     carbs_g: 12.6
     fiber_g: 2.6
     sugar_g: 4.7
-    sodium_mg: 1270
+    sodium_mg: 794
     availableCarb_g: 10
   glycemic:
     gi: 27
@@ -156,8 +146,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -167,15 +157,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
-    nr: 66
-    lim: 34.6
+    score: 6
+    band: moderate
+    nrf: 41.9
+    nr: 65.9
+    lim: 24
     penalties:
       satFat: 5.9
       freeSugar: 0.4
-      sodium: 28.3
+      sodium: 17.7
     coverage: 1
     energySources:
       - name: "tofu"
@@ -192,7 +182,7 @@ nutrition:
     selenium: 32
     copper: 31
     pantothenicAcid: 23
-    calcium: 20
+    calcium: 19
     riboflavin: 18
     vitC: 17
     choline: 17
@@ -257,7 +247,7 @@ createdAt: "2026-11-14"
 
 1. **Preparation:** Cut the tofu into small cubes of about 1.5 cm and set aside. Wash the fresh tomatoes and dice them. Peel the garlic and fresh ginger and chop finely. Slice the spring onions into rings, keeping the white and green parts separate. Crack the eggs into a small bowl and beat lightly with a fork.
 2. **Cooking:** In a pot, heat a little vegetable oil over medium heat. Add the chopped ginger, garlic and the white part of the spring onion and fry for 1 minute until fragrant. Add the diced tomatoes and cook for 3-4 minutes until the tomatoes release their juice and break down slightly.
-3. Pour in the vegetable broth and soy sauce. Bring to the boil, then reduce to a simmer. Carefully slide the diced tofu into the soup, season with salt and pepper to taste, and cook over low heat for 5 minutes.
+3. Pour in the vegetable broth and soy sauce. Bring to the boil, then reduce to a simmer. Carefully slide the diced tofu into the soup, season with pepper to taste, and cook over low heat for 5 minutes.
 4. Mix the cornstarch with 2 tablespoons of cold water until lump-free, then pour it slowly into the simmering soup, stirring continuously. Let it thicken for 1 minute to get a pleasantly silky texture.
 5. **Finishing and serving:** Stir the soup in a circular motion to create a gentle whirlpool, then drizzle in the beaten egg in a thin stream. Leave it untouched for a few seconds so lovely egg ribbons form, then gently pull through with a wooden spoon. Turn off the heat, drizzle with the fragrant sesame oil, sprinkle with the reserved green spring onion rings, and serve hot.
 6. The secret of perfect egg ribbons: always add the starch to the soup before the egg, because the slightly thickened broth stops the egg strands from sinking and helps create a fluffy texture.

@@ -152,16 +152,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 577
@@ -172,7 +162,7 @@ nutrition:
     carbs_g: 75.5
     fiber_g: 8.7
     sugar_g: 8.9
-    sodium_mg: 1237
+    sodium_mg: 1199
     availableCarb_g: 66.6
   glycemic:
     gi: 50
@@ -196,13 +186,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.7
+    nrf: 19
     nr: 32
-    lim: 13.3
+    lim: 13
     penalties:
       satFat: 3.2
       freeSugar: 0.7
-      sodium: 9.3
+      sodium: 9
     coverage: 1
     energySources:
       - name: "whole-wheat egg noodles"
@@ -218,7 +208,7 @@ nutrition:
     vitK: 113
     copper: 49
     riboflavin: 46
-    manganese: 41
+    manganese: 40
     niacin: 37
     iron: 36
     vitB6: 35
@@ -281,6 +271,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Slice the spring onions into rings and the garlic thinly. Soften them in the sunflower oil in a saucepan. Add the chopped chili, the oyster mushrooms cut into smaller pieces and 2 tablespoons of gochujang. Fry briefly until fragrant.
-2. Add the kimchi and two-thirds of the Thai basil, then pour in 750 ml water. Season with salt and pepper and simmer, covered, over a low heat for about 20 minutes.
-3. Meanwhile fry the shiitake in the olive oil in a frying pan. Season with salt and pepper and set aside. Cook the noodles according to the packet instructions, then drain. Toss them with the sesame oil and the remaining 2 tablespoons of gochujang, then stir-fry them briefly in a hot pan.
+2. Add the kimchi and two-thirds of the Thai basil, then pour in 750 ml water. Season with pepper and simmer, covered, over a low heat for about 20 minutes.
+3. Meanwhile fry the shiitake in the olive oil in a frying pan. Season with pepper and set aside. Cook the noodles according to the packet instructions, then drain. Toss them with the sesame oil and the remaining 2 tablespoons of gochujang, then stir-fry them briefly in a hot pan.
 4. Serve the hot kimchi soup with the noodles and the fried mushrooms, garnished with fresh Thai basil.

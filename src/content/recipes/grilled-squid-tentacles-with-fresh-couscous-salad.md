@@ -80,18 +80,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt, for the cooking liquid
-    group: Squid
-    quantity: 1
-    unit: tsp
-    item: salt
-    note: for the cooking liquid
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: boiled
   - raw: 3 l water
     group: Squid
     quantity: 3
@@ -215,16 +203,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp salt
-    group: Salad
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Salad
     quantity: 1
@@ -245,7 +223,7 @@ nutrition:
     carbs_g: 85.6
     fiber_g: 8.7
     sugar_g: 12.6
-    sodium_mg: 525
+    sodium_mg: 239
     availableCarb_g: 76.4
   glycemic:
     gi: 52
@@ -262,20 +240,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 7
     band: high
-    nrf: 65
+    nrf: 66.9
     nr: 70.8
-    lim: 5.8
+    lim: 3.9
     penalties:
       satFat: 2.2
       freeSugar: 0.1
-      sodium: 3.4
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "couscous"
@@ -293,7 +271,7 @@ nutrition:
     vitK: 66
     riboflavin: 63
     vitB12: 59
-    manganese: 53
+    manganese: 52
     niacin: 46
     vitE: 44
     phosphorus: 41
@@ -356,10 +334,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the squid tentacles and the cleaned onion, carrot, parsley root and leek in a pot. Add 3 litres of water, the peppercorns, the allspice and 1 tsp salt. Simmer gently for about 1 hour, until the squid is completely tender.
+1. Put the squid tentacles and the cleaned onion, carrot, parsley root and leek in a pot. Add 3 litres of water, the peppercorns and the allspice. Simmer gently for about 1 hour, until the squid is completely tender.
 2. Pour 200 ml boiling water over the couscous, cover and leave to stand for a few minutes.
 3. Meanwhile prepare the salad. Dice the red onion, the peppers and the zucchini. Leave the olives whole and halve the cherry tomatoes.
 4. Heat 1 tbsp olive oil in a frying pan and sauté the vegetables for about 2 minutes.
-5. Pat the cooked tentacles dry, then sear them on all sides in a grill pan with a little olive oil. Cut into 1 cm pieces, add to the vegetables and season with the remaining salt and ground pepper.
+5. Pat the cooked tentacles dry, then sear them on all sides in a grill pan with a little olive oil. Cut into 1 cm pieces, add to the vegetables and season with the ground pepper.
 6. To serve, pile the couscous and the salad leaves on the plate, then top with the squid and vegetables. Drizzle with lemon juice and olive oil and sprinkle with parsley.
 7. The squid cooking liquid makes a good stock for a seafood risotto or soup later.

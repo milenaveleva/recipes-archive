@@ -55,17 +55,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    group: Cookies
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 4 tbsp extra virgin olive oil
     group: Cookies
     quantity: 4
@@ -146,7 +135,7 @@ nutrition:
     carbs_g: 87.5
     fiber_g: 6.8
     sugar_g: 43.4
-    sodium_mg: 210
+    sodium_mg: 67
     availableCarb_g: 80.7
   glycemic:
     gi: 58
@@ -158,7 +147,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 9
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -169,13 +158,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.6
+    nrf: 6.8
     nr: 23.1
-    lim: 17.5
+    lim: 16.3
     penalties:
       satFat: 2.6
       freeSugar: 13.2
-      sodium: 1.7
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -244,7 +233,7 @@ updatedAt: "2026-12-22"
 
 1. Roughly chop the frozen bananas and process them in a food processor until smooth and soft-serve-like, adding warm water a spoonful at a time only if the blades stick. Freeze in a covered container for 3–5 hours to firm up.
 2. Heat the oven to 180°C (350°F) and line a baking sheet with baking paper.
-3. Whisk the oats, oat flour, baking soda, baking powder and salt, if using, in one bowl.
+3. Whisk the oats, oat flour, baking soda and baking powder, if using, in one bowl.
 4. In another bowl, whisk the olive oil, honey and vanilla until smooth, then stir in the dry mixture. The dough will be sticky.
 5. Scoop portions onto the sheet and flatten each into a round disc with a fork or the base of a glass.
 6. Bake for 8–12 minutes, depending on thickness, then cool completely on a rack.

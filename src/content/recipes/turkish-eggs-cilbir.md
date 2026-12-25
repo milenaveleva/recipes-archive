@@ -94,15 +94,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -122,7 +113,7 @@ nutrition:
     carbs_g: 5.9
     fiber_g: 0.4
     sugar_g: 4.7
-    sodium_mg: 257
+    sodium_mg: 181
     availableCarb_g: 5.5
   glycemic:
     gi: 14
@@ -139,20 +130,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
-    band: poor
-    nrf: 20
-    nr: 32.3
-    lim: 12.3
+    score: 3
+    band: low
+    nrf: 20.7
+    nr: 32.2
+    lim: 11.5
     penalties:
       satFat: 9.7
       freeSugar: 0
-      sodium: 2.5
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -230,7 +221,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put a small pan of water on to boil for the poached eggs. Meanwhile make the yogurt base: mix the Greek yogurt with 1 tbsp of olive oil, salt, pepper and the finely chopped dill. Add the crushed garlic and mix well. Divide the yogurt between two bowls.
+1. Put a small pan of water on to boil for the poached eggs. Meanwhile make the yogurt base: mix the Greek yogurt with 1 tbsp of olive oil, pepper and the finely chopped dill. Add the crushed garlic and mix well. Divide the yogurt between two bowls.
 2. Poach the eggs. When the water is simmering, add the vinegar. Crack an egg into a small bowl. Stir a whirlpool into the water with a spoon, then gently pour the egg into the centre, close to the surface. Cook in simmering water for exactly 3 minutes so the yolk stays creamy. Repeat with the other eggs (it is best to make one at a time, or use two pans).
 3. Meanwhile make the chilli oil. Warm the remaining olive oil in a small frying pan. When it is hot, take it off the heat and stir in the smoked paprika and chilli flakes. Leave for 30 seconds so the flavours infuse.
 4. Place the warm poached eggs on the yogurt in the bowls, then drizzle with the spiced chilli oil. Garnish with fresh dill and serve immediately, ideally with fresh toast.

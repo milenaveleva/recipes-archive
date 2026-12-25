@@ -74,16 +74,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Pantry
     quantity: 0.5
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 13.1
     fiber_g: 1.6
     sugar_g: 2.8
-    sodium_mg: 569
+    sodium_mg: 378
     availableCarb_g: 11.4
   glycemic:
     gi: 51
@@ -115,8 +105,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 54
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -128,13 +118,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21
+    nrf: 23.7
     nr: 34.3
-    lim: 13.3
+    lim: 10.6
     penalties:
       satFat: 5.1
       freeSugar: 0.2
-      sodium: 8
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -209,7 +199,7 @@ createdAt: "2026-12-22"
 5. Stir the grated truffle into the roux and cook for another minute to release its aroma.
 6. Gradually pour in the vegetable broth and the plant-based cream, stirring constantly to get a smooth sauce with no lumps.
 7. Simmer the sauce over medium heat for about 10 minutes so the flavours come together, stirring now and then so it does not catch.
-8. Season with salt and pepper to taste. Go easy on the salt, as the truffle has its own natural savouriness.
+8. Season with pepper to taste.
 9. Before serving, pass the sauce through a fine sieve to remove any larger pieces and give it a perfectly silky texture.
 10. Serve the truffle sauce with roasted vegetables, pan-fried mushrooms or ravioli.
 11. For an even more special sauce, finish it with a little good-quality truffle oil.

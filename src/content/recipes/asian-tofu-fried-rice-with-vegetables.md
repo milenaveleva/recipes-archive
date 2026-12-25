@@ -250,7 +250,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparation:** Press the tofu thoroughly with paper towels and wipe it dry, then cut it into small cubes of about 1.5 cm.
-2. Peel the carrot and cut it into small cubes, slice the spring onions (set the green parts aside for serving), crush the garlic and finely grate the ginger. Beat the eggs in a small bowl with a fork and a pinch of salt.
+2. Peel the carrot and cut it into small cubes, slice the spring onions (set the green parts aside for serving), crush the garlic and finely grate the ginger. Beat the eggs in a small bowl with a fork.
 3. For fried rice, the best is leftover cold cooked rice from the day before (or freshly cooked rice spread out and cooled completely), so it stays loose and doesn't clump while frying.
 4. **Frying in the wok:** Heat a wok or heavy-bottomed pan over high heat until smoking. Pour in 1 tablespoon of sunflower oil, add the tofu cubes and fry for 4–5 minutes until all sides are golden and crispy. Remove to a plate.
 5. Pour a little more oil into the hot pan, add the beaten eggs and stir quickly for 30 seconds until they form a soft scramble, then set them aside next to the tofu.

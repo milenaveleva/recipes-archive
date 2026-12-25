@@ -58,15 +58,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 173
@@ -77,7 +68,7 @@ nutrition:
     carbs_g: 16.5
     fiber_g: 2.3
     sugar_g: 12.9
-    sodium_mg: 44
+    sodium_mg: 6
     availableCarb_g: 14.2
   glycemic:
     gi: 49
@@ -100,13 +91,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61.7
+    nrf: 62.7
     nr: 76.6
-    lim: 14.9
+    lim: 14
     penalties:
       satFat: 2.7
       freeSugar: 11.1
-      sodium: 1.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
@@ -157,7 +148,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -169,6 +159,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the water, strawberries, hemp seeds, honey, vanilla and salt on high for about 45 seconds until smooth.
+1. Blend the water, strawberries, hemp seeds, honey and vanilla on high for about 45 seconds until smooth.
 2. Pour into jars and refrigerate; give it a shake before pouring, as it separates on standing.
 3. It keeps for up to 4 days in the fridge, and leftovers can be frozen in ice-cube trays for smoothies.

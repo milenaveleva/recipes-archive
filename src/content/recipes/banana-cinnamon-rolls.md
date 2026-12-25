@@ -82,17 +82,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: medium
     cooking: raw
-  - raw: pinch of sea salt (optional)
-    group: Date paste
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    note: optional
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 120 ml water
     group: Date paste
     quantity: 120
@@ -136,7 +125,7 @@ nutrition:
     carbs_g: 25.8
     fiber_g: 3.1
     sugar_g: 17.9
-    sodium_mg: 18
+    sodium_mg: 1
     availableCarb_g: 22.7
   glycemic:
     gi: 49
@@ -160,13 +149,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.3
+    nrf: 21.9
     nr: 29.3
-    lim: 8
+    lim: 7.4
     penalties:
       satFat: 2.2
       freeSugar: 5.1
-      sodium: 0.6
+      sodium: 0
     coverage: 0.94
     energySources:
       - name: "Medjool dates"
@@ -236,7 +225,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 120°C (250°F), or set a dehydrator to 46°C (115°F), and line a baking tray with parchment.
 2. Cut each banana lengthwise into three long strips and lay them on the tray. Bake for about 2 hours (3–4 hours in a dehydrator), until pliable enough to roll without cracking.
-3. For the date paste, blend the dates, cinnamon, nutmeg, ginger, vanilla, salt and water until smooth, adding a little more water if needed. Set aside ½ cup of it for the caramel.
+3. For the date paste, blend the dates, cinnamon, nutmeg, ginger, vanilla and water until smooth, adding a little more water if needed. Set aside ½ cup of it for the caramel.
 4. Let the banana strips cool for 15 minutes, then turn them over, spread the paste on one side and roll each one up into a spiral. For larger rolls, wrap a second strip around the first.
 5. Return the rolls to the oven for 1½ hours (2–3 hours in the dehydrator).
 6. For the caramel, whisk the reserved ½ cup of date paste with the water and cashew butter into a smooth sauce. Drizzle it over the rolls, scatter the walnuts on top and serve while fresh.

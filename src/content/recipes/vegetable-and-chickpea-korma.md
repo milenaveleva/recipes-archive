@@ -117,16 +117,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 111.7
     fiber_g: 15.6
     sugar_g: 12.9
-    sodium_mg: 617
+    sodium_mg: 44
     availableCarb_g: 96.1
   glycemic:
     gi: 56
@@ -179,26 +169,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
+    nrf: 35.9
     nr: 42.5
-    lim: 9.7
+    lim: 6.5
     penalties:
       satFat: 6.3
       freeSugar: 0
-      sodium: 3.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -283,9 +273,9 @@ createdAt: "2026-12-22"
 2. Finely chop the onion, crush the garlic and finely grate the fresh ginger. Peel the carrots and cut them into half-moons.
 3. Toast half of the sliced almonds in a dry frying pan for a few minutes until golden and set aside for serving. Finely grind the other half in a food processor to thicken the sauce.
 4. Heat the oil in a deep frying pan or saucepan. Add the onion and cook over medium heat until translucent. Add the garlic, ginger, garam masala and turmeric and fry for 1 minute, stirring constantly, until fragrant.
-5. Stir in the ground almonds, then pour in the coconut milk and 100 ml water. Add the carrots and the salt. Simmer gently, covered, for 10 minutes until the carrots are tender-crisp.
+5. Stir in the ground almonds, then pour in the coconut milk and 100 ml water. Add the carrots. Simmer gently, covered, for 10 minutes until the carrots are tender-crisp.
 6. Add the cooked chickpeas and the frozen peas and cook for another 6–8 minutes until the korma sauce is creamy and thick and the flavours have come together.
-7. Meanwhile cook the brown basmati rice in twice its volume of lightly salted water for about 25 minutes until tender and fluffy, then leave covered to rest for a few minutes.
+7. Meanwhile cook the brown basmati rice in twice its volume of water for about 25 minutes until tender and fluffy, then leave covered to rest for a few minutes.
 8. Serve the fragrant korma with the steaming rice, scattered with the toasted almonds and finely chopped fresh coriander.
 9. For an even creamier result, stir 2 tablespoons of thick plain yogurt into the sauce off the heat at the end.
 10. Leftover korma keeps for 2–3 days in the fridge; the spices become even richer by the next day.

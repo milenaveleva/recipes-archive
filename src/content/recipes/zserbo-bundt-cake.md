@@ -101,16 +101,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 1645
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 149.2
     fiber_g: 15.7
     sugar_g: 76.7
-    sodium_mg: 381
+    sodium_mg: 343
     availableCarb_g: 133.5
   glycemic:
     gi: 60
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5
+    nrf: 5.1
     nr: 22.3
-    lim: 17.3
+    lim: 17.2
     penalties:
       satFat: 7.2
       freeSugar: 9.1
-      sodium: 1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -229,7 +219,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Start with the batter: mix the flour with the baking powder, the salt and 100 g of the ground walnuts.
+1. Start with the batter: mix the flour with the baking powder and 100 g of the ground walnuts.
 2. Beat the olive oil with the honey until light, mix in the eggs and then the flour and walnut mixture, fold it all together well and pour it into an oiled and floured bundt tin.
 3. Bake in an oven preheated to 170°C for 40-45 minutes. Baking times vary between ovens, so test with a skewer.
 4. For the filling, mix the remaining 100 g of ground walnuts with the apricot jam and the freshly squeezed juice and zest of the lemon, and fill the cooled bundt cake with it.

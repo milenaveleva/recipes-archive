@@ -103,13 +103,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 5
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 65
@@ -120,7 +113,7 @@ nutrition:
     carbs_g: 10.9
     fiber_g: 3.7
     sugar_g: 3.5
-    sodium_mg: 372
+    sodium_mg: 292
     availableCarb_g: 6.6
   glycemic:
     gi: 31
@@ -132,7 +125,7 @@ nutrition:
     measuredGiPct: 19
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -144,13 +137,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 179.2
+    nrf: 184.4
     nr: 206.7
-    lim: 27.5
+    lim: 22.3
     penalties:
       satFat: 2.3
       freeSugar: 0.5
-      sodium: 24.7
+      sodium: 19.4
     coverage: 1
     energySources:
       - name: "frozen broccoli"
@@ -225,4 +218,4 @@ createdAt: "2026-11-29"
 2. Add the frozen broccoli, keeping back about 450 g if you want some chunks in the finished soup, then pour in the vegetable broth.
 3. Bring to the boil, cover and simmer over low heat for about 60 minutes (or cook on the Instant Pot soup setting for about 45 minutes), until the vegetables are very soft.
 4. Stir in the nutritional yeast and pepper and blend to the texture you like. Add any reserved broccoli and let it cook in the heat of the soup for 10 minutes.
-5. Season with salt and serve. The soup keeps for 5 days in the fridge and freezes well.
+5. Serve. The soup keeps for 5 days in the fridge and freezes well.

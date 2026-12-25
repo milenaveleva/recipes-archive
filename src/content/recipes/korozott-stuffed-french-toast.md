@@ -109,16 +109,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: French toast
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: French toast
     quantity: 1
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 47.4
     fiber_g: 7
     sugar_g: 10.6
-    sodium_mg: 606
+    sodium_mg: 529
     availableCarb_g: 40.3
   glycemic:
     gi: 53
@@ -173,13 +163,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
+    nrf: 25.4
     nr: 37.5
-    lim: 12.5
+    lim: 12
     penalties:
       satFat: 8.4
       freeSugar: 0.8
-      sodium: 3.3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
@@ -263,9 +253,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. In a bowl, mash the quark with a fork together with the olive oil and the plant-based sour cream until creamy but still slightly lumpy.
-2. Add the sweet paprika, ground caraway and a pinch of salt and pepper, then fold in the finely chopped red onion and the chopped chives. Mix well and set aside for a few minutes so the flavours come together.
+2. Add the sweet paprika, ground caraway and a pinch of pepper, then fold in the finely chopped red onion and the chopped chives. Mix well and set aside for a few minutes so the flavours come together.
 3. Spread the körözött generously over two slices of sourdough bread, cover with the other two slices and press the sandwiches together gently.
-4. In a shallow dish, beat the eggs with the oat milk, a pinch of salt and freshly ground black pepper.
+4. In a shallow dish, beat the eggs with the oat milk and a pinch of freshly ground black pepper.
 5. Heat the sunflower oil in a frying pan over medium heat. Turn both sides of the filled sandwiches thoroughly in the beaten egg so they soak it up evenly.
 6. Place the sandwiches in the hot pan and fry for 3-4 minutes per side until golden and crisp, and the körözött filling inside is warm and silky. Serve at once with fresh vegetables.
 7. For a bolder flavour, replace part of the quark with juhtúró (Hungarian sheep's curd cheese).

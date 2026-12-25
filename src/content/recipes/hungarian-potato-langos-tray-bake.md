@@ -41,16 +41,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Potato dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3¾ tbsp extra virgin olive oil, for the tray and brushing
     group: For baking and topping
     quantity: 3.75
@@ -110,7 +100,7 @@ nutrition:
     carbs_g: 75.4
     fiber_g: 10.7
     sugar_g: 3.4
-    sodium_mg: 915
+    sodium_mg: 343
     availableCarb_g: 64.7
   glycemic:
     gi: 72
@@ -127,20 +117,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
     score: 4
     band: low
-    nrf: 26.3
+    nrf: 30.1
     nr: 40.6
-    lim: 14.3
+    lim: 10.5
     penalties:
       satFat: 8.2
       freeSugar: 0
-      sodium: 6.2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -221,12 +211,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash, peel and cut the potatoes into even cubes. Boil in lightly salted water for about 20 minutes until completely tender, then drain and mash smooth with a potato ricer while still warm. Leave to cool to lukewarm.
-2. Add the flour, the whole egg and the salt to the cooled mashed potato and work into a soft but shapeable dough by hand or with a wooden spoon. If the potato is on the wet side, add a little more flour.
+1. Wash, peel and cut the potatoes into even cubes. Boil in water for about 20 minutes until completely tender, then drain and mash smooth with a potato ricer while still warm. Leave to cool to lukewarm.
+2. Add the flour and the whole egg to the cooled mashed potato and work into a soft but shapeable dough by hand or with a wooden spoon. If the potato is on the wet side, add a little more flour.
 3. Preheat the oven to 200 °C (top and bottom heat). Brush a large baking tray thinly with half of the olive oil, or line it with baking paper and spread the oil over that.
 4. Roll or pat the dough out evenly on the tray with lightly oiled hands to about 1–1.5 cm thick, then brush the top with the remaining olive oil.
 5. Bake in the hot oven for 25–30 minutes until the top and edges are golden brown and crisp.
-6. While the lángos bakes, crush the garlic and stir it into the cold plant-based sour cream with a pinch of salt. Coarsely grate the cheese and slice the red onion into thin rings.
+6. While the lángos bakes, crush the garlic and stir it into the cold plant-based sour cream. Coarsely grate the cheese and slice the red onion into thin rings.
 7. As soon as the lángos comes out of the oven, spread it generously with the garlic cream, sprinkle with the grated cheese and finish with the crunchy red onion rings. Cut into squares and serve warm.
 8. Choose a floury, high-starch potato: it gives the softest crumb inside and the crispest crust.
 9. A handful of fresh chives makes a lovely extra topping.

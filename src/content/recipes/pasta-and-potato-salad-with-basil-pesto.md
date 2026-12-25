@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 473
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 73.3
     fiber_g: 9.6
     sugar_g: 4.5
-    sodium_mg: 157
+    sodium_mg: 80
     availableCarb_g: 63.7
   glycemic:
     gi: 51
@@ -145,13 +135,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 40.7
-    lim: 5.9
+    nrf: 35.4
+    nr: 40.6
+    lim: 5.2
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 1.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -228,6 +218,6 @@ createdAt: "2026-12-22"
 
 1. Wash the potatoes in their skins and quarter them. Put them in a large pot with enough water to cook the pasta and the green beans too, and bring to the boil. After about 5 minutes, add the pasta and cook over medium heat for another 10–12 minutes until done. Add the green beans one minute before the end. Drain and cool under cold running water.
 2. Put the eggs in a small pan, cover with water and cook over medium heat for 7–8 minutes. Cool them in cold water, peel and quarter.
-3. Meanwhile, blend the basil, cashews, coconut milk, salt and pepper smooth in a tall container. Keep the pesto in the fridge until everything else is ready.
-4. Put the potatoes, pasta and green beans in a large bowl and pour over the pesto. Season with salt, pepper and lemon juice and mix well. Serve with the quartered eggs.
+3. Meanwhile, blend the basil, cashews, coconut milk and pepper smooth in a tall container. Keep the pesto in the fridge until everything else is ready.
+4. Put the potatoes, pasta and green beans in a large bowl and pour over the pesto. Season with pepper and lemon juice and mix well. Serve with the quartered eggs.
 5. The pesto turns out even creamier if you soak the cashews in warm water for 15 minutes first.

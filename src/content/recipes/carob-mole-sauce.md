@@ -135,15 +135,6 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 198
@@ -154,7 +145,7 @@ nutrition:
     carbs_g: 26
     fiber_g: 7.3
     sugar_g: 12.2
-    sodium_mg: 1020
+    sodium_mg: 447
     availableCarb_g: 18.8
   glycemic:
     gi: 40
@@ -165,26 +156,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
-    score: 5
-    band: moderate
-    nrf: 38.9
-    nr: 66.8
-    lim: 27.9
+    score: 7
+    band: high
+    nrf: 51.4
+    nr: 66.7
+    lim: 15.4
     penalties:
       satFat: 4.8
       freeSugar: 0.7
-      sodium: 22.4
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -262,7 +253,7 @@ updatedAt: "2026-12-22"
 
 1. Cook the onion, garlic and jalapeño in a non-stick frying pan over medium-high heat for 3–5 minutes until soft, adding a little water if they stick.
 2. Add the spices, carob, tomato paste and peanut butter and stir for about 30 seconds until fragrant.
-3. Pour in the broth and almond milk, stir well and simmer for 5–10 minutes until thick. Season with salt.
+3. Pour in the broth and almond milk, stir well and simmer for 5–10 minutes until thick.
 4. Blend until completely smooth.
 5. Serve over brown rice or quinoa, or spoon into tacos and burritos. It keeps for up to a week in a sealed container in the fridge.
 6. Almond butter works in place of peanut butter.

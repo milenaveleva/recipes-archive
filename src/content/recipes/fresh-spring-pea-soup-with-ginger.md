@@ -84,15 +84,6 @@ ingredients:
     fdcId: 170567
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 259
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 35.4
     fiber_g: 11.7
     sugar_g: 13.5
-    sodium_mg: 1332
+    sodium_mg: 569
     availableCarb_g: 23.7
   glycemic:
     gi: 37
@@ -114,26 +105,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 62
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 64.3
-    nr: 88.8
-    lim: 24.5
+    nrf: 77
+    nr: 88.7
+    lim: 11.7
     penalties:
       satFat: 1.8
       freeSugar: 0.3
-      sodium: 22.3
+      sodium: 9.5
     coverage: 0.99
     energySources:
       - name: "frozen green peas"
@@ -210,6 +201,6 @@ createdAt: "2026-12-22"
 1. Finely chop the onion and slice the leek into rings. Peel the ginger and chop it finely too.
 2. Heat the oil in a saucepan and sweat the onion, leek and ginger until translucent.
 3. Add the peas and the vegetable broth. Bring to the boil, then simmer over a moderate heat for about 10 minutes.
-4. Pour the soup into a blender (or use a stick blender) and blend until completely smooth and creamy. Season with salt to taste.
+4. Pour the soup into a blender (or use a stick blender) and blend until completely smooth and creamy.
 5. To serve, top with fresh radish sprouts and chopped almonds.
 6. For an even creamier result, pass the soup through a fine sieve after blending.

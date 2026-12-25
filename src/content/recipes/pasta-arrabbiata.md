@@ -225,17 +225,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp sea salt (optional)
-    group: Arrabbiata sauce
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 460
@@ -246,7 +235,7 @@ nutrition:
     carbs_g: 100.1
     fiber_g: 11.1
     sugar_g: 19.4
-    sodium_mg: 1044
+    sodium_mg: 471
     availableCarb_g: 88.5
   glycemic:
     gi: 47
@@ -263,20 +252,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 7
     band: high
-    nrf: 59.2
+    nrf: 64.6
     nr: 70.4
-    lim: 11.3
+    lim: 5.9
     penalties:
       satFat: 0.3
       freeSugar: 1.1
-      sodium: 9.9
+      sodium: 4.5
     coverage: 0.71
     energySources:
       - name: "brown rice rotini"
@@ -363,7 +352,7 @@ updatedAt: "2026-12-22"
 1. Put the onion, pepper, celery, carrot, mushrooms and broth in a saucepan over medium heat. Bring to a light boil, then cover, turn the heat to low and simmer for 10 to 12 minutes, until everything is very soft.
 2. Stir in the garlic, onion and garlic powders, coriander, thyme, oregano, Italian herbs, chili flakes and cayenne. Cook for 3 minutes, stirring, and add a spoonful of water if the pan gets dry so the garlic does not brown.
 3. Add the crushed tomatoes, tomato paste, lemon juice, honey and parsley and stir well.
-4. Bring back to a gentle simmer and cook uncovered on low for 12 to 15 minutes so the sauce thickens. Turn off the heat and stir in the salt.
+4. Bring back to a gentle simmer and cook uncovered on low for 12 to 15 minutes so the sauce thickens. Turn off the heat.
 5. Meanwhile, boil the pasta in plenty of water until al dente and drain.
 6. Tip the pasta into the sauce and toss to coat, loosening with a little water if needed. Serve hot.
 7. Turn the chili flakes and cayenne up or down to taste.

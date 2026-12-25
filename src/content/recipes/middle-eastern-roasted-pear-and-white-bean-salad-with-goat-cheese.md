@@ -117,16 +117,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch fine salt
-    group: Dressing and spices
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Dressing and spices
     quantity: 1
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 110.9
     fiber_g: 25
     sugar_g: 42.9
-    sodium_mg: 448
+    sodium_mg: 371
     availableCarb_g: 82.2
   glycemic:
     gi: 40
@@ -171,13 +161,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.6
-    nr: 42.9
-    lim: 11.3
+    nrf: 31.9
+    nr: 42.8
+    lim: 10.9
     penalties:
       satFat: 7.8
       freeSugar: 1.6
-      sodium: 1.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "white beans"
@@ -264,7 +254,7 @@ createdAt: "2026-12-22"
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Wash the pears, cut them into wedges and remove the cores. Heat a tablespoon of the olive oil with a teaspoon of the honey in a frying pan, then fry the pear wedges over medium heat for 4–5 minutes until beautifully golden and caramelised. Lift them out of the pan.
 3. In the same pan, toast the walnuts dry for 1–2 minutes until fragrant, then chop them coarsely and set aside to cool.
-4. In a small bowl, whisk together the freshly squeezed lemon juice, the remaining olive oil and honey, the ground cumin, salt and freshly ground black pepper until emulsified.
+4. In a small bowl, whisk together the freshly squeezed lemon juice, the remaining olive oil and honey, the ground cumin and freshly ground black pepper until emulsified.
 5. Rinse the white beans well in a sieve under cold water and drain. Slice the red onion into thin half-moons. In a mixing bowl, toss the beans and onion with half of the dressing so the spices soak in.
 6. Spread the baby spinach over the base of a large salad bowl. Pile on the marinated beans and the caramelised pear wedges.
 7. Crumble the soft goat cheese over the top, scatter with the toasted walnuts and the ruby pomegranate seeds. Drizzle with the remaining cumin dressing and serve at once, while still warm.

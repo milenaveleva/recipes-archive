@@ -132,15 +132,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: baked
-  - raw: 1.5 tsp sea salt
-    quantity: 1.5
-    unit: tsp
-    item: sea salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 397
@@ -151,7 +142,7 @@ nutrition:
     carbs_g: 63.4
     fiber_g: 11.4
     sugar_g: 9.8
-    sodium_mg: 1686
+    sodium_mg: 828
     availableCarb_g: 51.2
   glycemic:
     gi: 30
@@ -163,25 +154,25 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
     band: high
-    nrf: 48.1
-    nr: 72
-    lim: 23.9
+    nrf: 57.5
+    nr: 71.9
+    lim: 14.4
     penalties:
       satFat: 4.9
       freeSugar: 0.5
-      sodium: 18.5
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "brown lentils"

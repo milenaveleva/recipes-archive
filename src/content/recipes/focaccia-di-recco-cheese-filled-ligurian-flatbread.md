@@ -63,26 +63,6 @@ ingredients:
     fdcId: 82019584
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
-  - raw: 1 pinch flaky salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: flaky salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 649
@@ -93,7 +73,7 @@ nutrition:
     carbs_g: 54.6
     fiber_g: 8
     sugar_g: 1.4
-    sodium_mg: 822
+    sodium_mg: 212
     availableCarb_g: 46.6
   glycemic:
     gi: 69
@@ -105,24 +85,24 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 17
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.1
+    nrf: 14.2
     nr: 29.9
-    lim: 19.8
+    lim: 15.7
     penalties:
       satFat: 14.3
       freeSugar: 0
-      sodium: 5.5
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -178,7 +158,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -191,13 +170,13 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the whole-wheat flour and the fine salt in a bowl. Add the lukewarm water and 2 tbsp of the olive oil and knead into a smooth, elastic dough for about 8–10 minutes.
+1. Mix the whole-wheat flour in a bowl. Add the lukewarm water and 2 tbsp of the olive oil and knead into a smooth, elastic dough for about 8–10 minutes.
 2. Shape the dough into a ball, brush it thinly with olive oil, cover with a clean tea towel and rest at room temperature for at least 30–45 minutes so the gluten relaxes.
 3. Preheat the oven to the highest setting (240–250 °C), fan or conventional. Lightly oil a large baking tray.
 4. Divide the rested dough into two equal pieces. Roll out the first on a lightly floured surface, then gently stretch it over the backs of your hands until paper-thin, almost translucent, and lay it in the prepared tray.
 5. Scatter the mozzarella, torn into small pieces, and teaspoons of creamy mascarpone evenly over the dough.
 6. Stretch the second piece of dough just as thin and lay it carefully over the cheese filling. Press and pinch the edges well together and trim off any overhang. Pinch or cut 4–5 small holes in the top layer so the steam can escape.
-7. Drizzle the top with the remaining olive oil, brush it evenly and sprinkle with the flaky salt.
+7. Drizzle the top with the remaining olive oil, brush it evenly.
 8. Bake in the hot oven for 8–12 minutes, until the top is golden, blistered and crisp and the cheese has fully melted inside. Serve hot, cut into slices.
 9. The secret of Focaccia di Recco is the paper-thin dough and the high oven temperature. A pizza stone or steel makes the base even crisper.
 10. The small holes in the top layer are essential: they let the steam escape so the dough stays crisp rather than soggy.

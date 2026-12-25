@@ -83,15 +83,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 353
@@ -102,7 +93,7 @@ nutrition:
     carbs_g: 39.9
     fiber_g: 7.3
     sugar_g: 10.1
-    sodium_mg: 119
+    sodium_mg: 4
     availableCarb_g: 32.6
   glycemic:
     gi: 57
@@ -113,25 +104,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 27
   nutriScore:
-    grade: C
-    points: 6
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 44.6
-    nr: 52.5
-    lim: 7.9
+    nrf: 46
+    nr: 52.4
+    lim: 6.5
     penalties:
       satFat: 2.7
       freeSugar: 3.7
-      sodium: 1.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "buckwheat groats"
@@ -204,7 +195,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 160 °C and line a rimmed baking tray with baking paper.
-2. Mash the banana in a large bowl, then whisk in the oil, honey, vanilla, cinnamon and salt until smooth.
+2. Mash the banana in a large bowl, then whisk in the oil, honey, vanilla and cinnamon until smooth.
 3. Stir in the buckwheat, almonds and sunflower seeds until everything is coated.
 4. Spread the mixture evenly over the tray and bake for 15 minutes, then stir, moving the edges into the middle so they don't scorch.
 5. Bake for another 15–25 minutes, checking from the 15-minute mark, until golden, dry and toasted.

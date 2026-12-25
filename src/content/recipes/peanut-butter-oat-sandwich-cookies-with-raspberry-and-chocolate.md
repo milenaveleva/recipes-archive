@@ -99,16 +99,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp salt
-    group: Cookies
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 120 g dark chocolate (70 g for the ganache, 50 g for the glaze)
     group: Ganache and glaze
     quantity: 120
@@ -186,7 +176,7 @@ nutrition:
     carbs_g: 22
     fiber_g: 2.9
     sugar_g: 11.7
-    sodium_mg: 101
+    sodium_mg: 44
     availableCarb_g: 19
   glycemic:
     gi: 57
@@ -198,7 +188,7 @@ nutrition:
     measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -209,13 +199,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.3
+    nrf: 10.4
     nr: 28.2
-    lim: 19
+    lim: 17.9
     penalties:
       satFat: 8.3
       freeSugar: 8.7
-      sodium: 1.9
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "peanut butter"
@@ -263,7 +253,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -280,7 +269,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour, baking soda, salt and cinnamon. In another bowl, beat the olive oil with 190 g peanut butter and the honey. Beat in the eggs one at a time, then work in the dry ingredients. Fold in the oats last.
+1. Mix the flour, baking soda and cinnamon. In another bowl, beat the olive oil with 190 g peanut butter and the honey. Beat in the eggs one at a time, then work in the dry ingredients. Fold in the oats last.
 2. Cover the dough with cling film and chill for at least an hour.
 3. Preheat the oven to 180 °C. Use a silicone muffin mould if you have one, otherwise line a baking tray with baking paper. Roll the dough into balls of about a heaped teaspoon each. Put them in the muffin cups or on the tray at least 5 cm apart. Press them down lightly with your fingers (don't flatten them completely) and bake for about 11 minutes. Leave on the tray for at least 10 minutes, then cool completely on a rack.
 4. Finely chop 70 g of the dark chocolate plus the other 30 g of chocolate and put them in a bowl with the remaining 20 g peanut butter. Bring the plant-based cream to the boil, pour it over the chocolate, leave for a minute, then stir until smooth. Chill until firm enough to hold its shape when piped.

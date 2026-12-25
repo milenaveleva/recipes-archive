@@ -137,16 +137,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 2 pinches salt
-    group: Honey caramel
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 120 g dark chocolate, chopped
     group: Chocolate frosting
     quantity: 120
@@ -205,7 +195,7 @@ nutrition:
     carbs_g: 49.7
     fiber_g: 4.7
     sugar_g: 30.2
-    sodium_mg: 148
+    sodium_mg: 126
     availableCarb_g: 45.1
   glycemic:
     gi: 60
@@ -228,13 +218,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.9
+    nrf: 6.1
     nr: 22.6
-    lim: 16.7
+    lim: 16.6
     penalties:
       satFat: 6.5
       freeSugar: 9.1
-      sodium: 1.1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -247,7 +237,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 55
-    copper: 51
+    copper: 50
     manganese: 48
     magnesium: 19
     vitK: 15
@@ -307,9 +297,9 @@ createdAt: "2026-12-22"
 5. For the honey caramel, put the 70 g honey in a high-sided pan and cook over a medium heat, without stirring, until it darkens to amber.
 6. Meanwhile warm the 80 ml plant-based cream in a bowl in the microwave.
 7. When the honey is amber, carefully and gradually stir in the warm cream. Take care, as the mixture can bubble up. Whisk until smooth and let it warm a little longer so it is completely even.
-8. Finally stir in the 2 tbsp olive oil and a pinch of salt, then chill.
+8. Finally stir in the 2 tbsp olive oil, then chill.
 9. Melt the chocolate over steaming water or in the microwave, then set aside to cool to room temperature.
-10. Whisk the 25 tbsp olive oil with the cocoa powder, the 200 g honey and the 200 ml plant-based cream until thick and glossy (about 1 minute). Add a pinch of salt.
+10. Whisk the 25 tbsp olive oil with the cocoa powder, the 200 g honey and the 200 ml plant-based cream until thick and glossy (about 1 minute).
 11. Fold in the melted chocolate with a spatula. The chocolate and the base should be at the same temperature, or the frosting can split.
 12. Hollow out a deep hole in the middle of each cooled cupcake (for example with a piping nozzle). Fill the holes with the cold caramel. Pipe the frosting on top with a star nozzle, starting from the centre.
 13. Take the cupcakes out of the fridge 30–60 minutes before eating, so the frosting softens and the flavours come through.

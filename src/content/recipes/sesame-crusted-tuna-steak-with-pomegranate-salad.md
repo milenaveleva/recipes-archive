@@ -172,16 +172,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Salad
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 429
@@ -192,7 +182,7 @@ nutrition:
     carbs_g: 17.8
     fiber_g: 3.5
     sugar_g: 12.2
-    sodium_mg: 396
+    sodium_mg: 358
     availableCarb_g: 14.3
   glycemic:
     gi: 38
@@ -216,13 +206,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.5
-    nr: 56.5
-    lim: 10.9
+    nrf: 45.9
+    nr: 56.4
+    lim: 10.5
     penalties:
       satFat: 2.9
       freeSugar: 4
-      sodium: 4
+      sodium: 3.6
     coverage: 0.97
     energySources:
       - name: "fresh tuna steaks"
@@ -307,7 +297,7 @@ createdAt: "2026-12-22"
 
 1. In a small pan mix the soy sauce, honey, grated ginger and crushed garlic. Let it reduce and thicken a little over a low heat, then take off the heat and leave to cool.
 2. Rinse the tuna steaks and pat dry, dip every side in the marinade, then press them firmly into the black sesame seeds. Chill for at least half an hour.
-3. Meanwhile make the dressing: in a small bowl mix the olive oil, honey, water and rice vinegar. Season with salt and pepper.
+3. Meanwhile make the dressing: in a small bowl mix the olive oil, honey, water and rice vinegar. Season with pepper.
 4. Sear the tuna in a frying pan or on a grill: cook each side briefly on a very hot surface for 1.5–2 minutes. The inside should stay nicely pink.
 5. Toss the salad leaves with the dressing, the radish sprouts and the pomegranate seeds. Serve with the sliced tuna, sprinkle with fresh coriander and drizzle with lemon juice.
 6. Do not overcook the tuna or it will dry out. Aim for rare or medium-rare, with a bright pink centre.

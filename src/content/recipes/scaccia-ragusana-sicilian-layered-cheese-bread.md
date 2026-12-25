@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: For the dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3 tbsp extra virgin olive oil
     group: For the dough
     quantity: 3
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 73.2
     fiber_g: 10.4
     sugar_g: 3.3
-    sodium_mg: 1052
+    sodium_mg: 480
     availableCarb_g: 62.9
   glycemic:
     gi: 62
@@ -152,26 +142,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 3
     band: low
-    nrf: 21.3
+    nrf: 24.7
     nr: 38.4
-    lim: 17.1
+    lim: 13.6
     penalties:
       satFat: 10.2
       freeSugar: 0.5
-      sodium: 6.4
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -196,8 +186,8 @@ nutrition:
     vitB12: 35
     vitA: 28
     vitB6: 23
-    iron: 23
     vitE: 22
+    iron: 22
     pantothenicAcid: 20
     vitK: 18
     folate: 18
@@ -231,7 +221,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -245,9 +234,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl mix the whole-wheat flour, the dried yeast, the salt and the honey. Pour in 180 ml lukewarm water and 2 tablespoons of the olive oil.
+1. In a bowl mix the whole-wheat flour, the dried yeast and the honey. Pour in 180 ml lukewarm water and 2 tablespoons of the olive oil.
 2. Knead for about 8 minutes into a smooth, elastic dough. Shape into a ball, cover and leave to rest at room temperature for 30–40 minutes.
-3. In one bowl mix the passata with the oregano, a pinch of salt and half of the remaining olive oil. In another bowl mix the ricotta with the finely chopped fresh basil and half of the Parmesan. Grate the mozzarella or cut it into small cubes.
+3. In one bowl mix the passata with the oregano and half of the remaining olive oil. In another bowl mix the ricotta with the finely chopped fresh basil and half of the Parmesan. Grate the mozzarella or cut it into small cubes.
 4. On a floured surface roll the dough out very thin, into a rectangle of about 30 × 40 cm (almost translucent).
 5. Spread the dough with the tomato sauce, spread the ricotta cream over it and scatter with the mozzarella and the rest of the Parmesan. Fold the two long sides into the middle so they overlap, spread a little more sauce and cheese on top, then fold lengthways again to close it into a flat, layered loaf.
 6. Preheat the oven to 220 °C. Place the filled dough on a lined baking tray, brush the top thinly with the last of the olive oil and prick it in several places with a fork so the steam can escape.

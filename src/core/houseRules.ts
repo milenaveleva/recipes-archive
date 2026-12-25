@@ -15,6 +15,9 @@
  *   - FORBIDDEN_WORDING [error]: "handful", "≈" conversion notes, substitution annotations
  *     ("in place of", "instead of", …), and "dried"/"uncooked" on a staple (the lists say "dry").
  *   - KITCHEN_EQUIPMENT [error]: baking paper, foil, cling film, string, jars listed as ingredients
+ *   - SALT [error]: a salt line (table, sea, kosher, flaky, rock, black salt, seasoned salts); the
+ *     house cooks without added salt (saltFree.ts). The fix drops the line, keeps the pepper of a
+ *     "salt and pepper" line, and takes the salt out of the method.
  *   - MEAT_SUGGESTION [error]: the method or tips suggest adding meat.
  *   - NOT_DRY_STAPLE [error]: a grain, pasta or pulse listed canned/cooked instead of as the
  *     dry record, its note just "dry" and its soaking and cooking a method step
@@ -38,6 +41,7 @@ import type { Issue, ValidatableIngredient, ValidatableRecipe } from './validate
 import { normalizeCourse } from './course';
 import { parseIngredientLine, estimateMetric } from './parse';
 import { canonicalUnit, classifyUnit } from './units';
+import { BLACK_PEPPER_ID, isSaltLine, pepperOfSaltLine, saltFreeStep } from './saltFree';
 
 export interface HouseIssue extends Issue {
   severity: 'error' | 'warn';
@@ -389,6 +393,7 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
     const why = forbiddenReason(item, food, ing.note);
     if (why) out.push({ severity: 'error', code: 'FORBIDDEN_INGREDIENT', ingredientIndex: idx, message: `${label(ing)}: ${why}` });
     if (isKitchenKit(item)) out.push({ severity: 'error', code: 'KITCHEN_EQUIPMENT', ingredientIndex: idx, message: `${label(ing)}: kitchen kit, not an ingredient; drop the line` });
+    if (isSaltLine({ raw: ing.raw, item, fdcId: ing.fdcId })) out.push({ severity: 'error', code: 'SALT', ingredientIndex: idx, message: `${label(ing)}: the house cooks without salt; drop the line` });
     for (const w of wordingProblems(ing)) out.push({ severity: 'error', code: 'FORBIDDEN_WORDING', ingredientIndex: idx, message: `${label(ing)}: ${w}` });
     const nd = notDryStaple(ing, food);
     if (nd) out.push({ severity: 'error', code: 'NOT_DRY_STAPLE', ingredientIndex: idx, message: `${label(ing)}: ${nd}` });
@@ -1231,7 +1236,7 @@ function dmOf(foodById: Map<number, FoodRecord> | undefined, id: number, fallbac
 export interface NormalizedLine extends NormalizableLine {
   /** Extra lines the fix adds right after this one (lemon juice with a wine swap). */
   extra?: NormalizableLine[];
-  /** The line is dropped (alcohol in a drink). */
+  /** The line is dropped (salt, alcohol in a drink). */
   drop?: boolean;
   /** A method step the fix needs ("Soak the chickpeas overnight…"). */
   step?: string;
@@ -1271,6 +1276,16 @@ export function normalizeIngredient(
 
   let p = parseIngredientLine(cur.raw);
   if (p.isGroupHeader || !p.item) return result();
+  // Salt goes; a "salt and pepper" line keeps its pepper.
+  if (isSaltLine({ raw: cur.raw, item: p.item, fdcId: cur.fdcId })) {
+    const pepper = pepperOfSaltLine(cur.raw);
+    if (!pepper) {
+      set({ drop: true }, 'no added salt');
+      return result();
+    }
+    set({ raw: pepper, fdcId: BLACK_PEPPER_ID, grams: /\bpinch\b/i.test(pepper) ? 0.1 : 0.5, proxyOk: undefined }, 'no added salt (the pepper stays)');
+    p = parseIngredientLine(cur.raw);
+  }
   const t = ingredientCore(p.item);
   const food = cur.fdcId != null ? c.foodById?.get(cur.fdcId) : undefined;
   const why = forbiddenReason(p.item, food, p.note);
@@ -1425,7 +1440,7 @@ export function stapleStep(name: string, rec: Pick<StapleRecord, 'legume'>, soak
     return `Soak the ${name} in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.`;
   }
   if (rec.legume) return `Simmer the ${name} in plenty of water until tender, about 20–30 minutes; drain.`;
-  return `Cook the ${name} in plenty of boiling salted water until tender; drain.`;
+  return `Cook the ${name} in plenty of boiling water until tender; drain.`;
 }
 
 /** Move a state word to the note: "dried chickpeas" → "chickpeas, dry"; "fresh basil" → "basil, fresh". */
@@ -1730,6 +1745,14 @@ export function normalizeRecipe(
       })
       .filter((s) => s.trim());
   }
+  // No step salts: salt leaves its lists, salted water is water, a salting-only step goes.
+  steps = steps
+    .map((s) => {
+      const out = saltFreeStep(s);
+      if (out !== s) changes.push(out ? `method: "${s.slice(0, 60)}${s.length > 60 ? '…' : ''}" without the salt` : `method: removed "${s.slice(0, 60)}${s.length > 60 ? '…' : ''}" (salting only)`);
+      return out;
+    })
+    .filter((s) => s.trim());
   const added = newSteps.filter((st) => !steps.some((s) => s.startsWith(st.slice(0, 30))));
   steps.unshift(...added);
   for (const st of added) changes.push(`method: added "${st.slice(0, 60)}…"`);

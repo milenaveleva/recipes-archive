@@ -161,16 +161,6 @@ ingredients:
     fdcId: 170926
     matchConfidence: medium
     cooking: baked
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 402
@@ -181,7 +171,7 @@ nutrition:
     carbs_g: 41.6
     fiber_g: 6.6
     sugar_g: 16.2
-    sodium_mg: 59
+    sodium_mg: 20
     availableCarb_g: 34.9
   glycemic:
     gi: 62
@@ -205,13 +195,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
+    nrf: 23.6
     nr: 32.6
-    lim: 9.5
+    lim: 9.1
     penalties:
       satFat: 3.5
       freeSugar: 5.4
-      sodium: 0.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -284,7 +274,7 @@ createdAt: "2026-12-22"
 1. First prepare the four fillings. For the apple filling, peel the apples and slice them thinly, or grate them on the coarse side of a grater if you prefer. Simmer them for a few minutes with the honey, cinnamon, cloves and lemon juice, then leave to cool. Once no longer warm, squeeze them out thoroughly so as little moisture as possible remains.
 2. For the poppy seed filling, put the ground poppy seeds with all their ingredients in a saucepan with 250 ml water and bring to the boil over medium heat, stirring constantly. Aim for a thick cream; the exact amount of liquid depends on the poppy seeds. It thickens further as it cools, so don't leave it on the heat too long. Leave this to cool too.
 3. For the walnut filling, simply mix the measured ingredients with 2 tablespoons of water in a bowl. It should be thick enough not to run out of the pastry during baking.
-4. For the dough, sift the flour into a bowl, add the olive oil, a pinch of salt and the honey, and quickly rub together into crumbs. Mix the egg yolks with a little lemon juice, pour into the flour mixture and knead into a dough. If it is reluctant to come together, add a little more lemon juice. Shape it into 5 equal balls, wrap them in cling film and rest in the fridge for at least half an hour.
+4. For the dough, sift the flour into a bowl, add the olive oil and the honey, and quickly rub together into crumbs. Mix the egg yolks with a little lemon juice, pour into the flour mixture and knead into a dough. If it is reluctant to come together, add a little more lemon juice. Shape it into 5 equal balls, wrap them in cling film and rest in the fridge for at least half an hour.
 5. Line the base of a 26 cm springform tin with baking paper and preheat the oven to 170°C. Roll the first ball of dough between two sheets of cling film into a thin round exactly the size of the tin. You can make this easier by trimming it around the tin after rolling. Use the rolling pin to lift the first sheet into the tin.
 6. Start layering the fillings. Spread the thick walnut and raisin filling over the first sheet of pastry, then cover with another thin sheet. Spread the poppy seed filling on this, then add the third sheet and spread it with plum jam. Roll out the fourth sheet, lay it on top and spread it with the drained, stewed apple. Finally close the cake with the fifth sheet of pastry.
 7. Brush the top sheet with an egg yolk beaten with a little water, then prick it with a fork so steam can escape during baking. Put the cake in the preheated oven and lower the temperature to 160°C. Bake for about 75 minutes. Because it is a tall cake, it turns out best baked slowly at a low temperature.

@@ -83,16 +83,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Staples
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 73.6
     fiber_g: 9.9
     sugar_g: 8.6
-    sodium_mg: 738
+    sodium_mg: 261
     availableCarb_g: 63.8
   glycemic:
     gi: 44
@@ -134,26 +124,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.4
+    nrf: 28.7
     nr: 35.5
-    lim: 10.1
+    lim: 6.8
     penalties:
       satFat: 4.9
       freeSugar: 0
-      sodium: 5.2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -235,10 +225,10 @@ createdAt: "2026-11-22"
 ## Method
 
 1. **Preparation and caramelising:** Peel the onions and cut them into thin slices. Crush the garlic cloves or chop them finely.
-2. In a large frying pan over low-medium heat, warm the two olive oils together. Add the sliced onions and a pinch of salt. Caramelise slowly, stirring occasionally, for 20-25 minutes until the onions are deep golden brown, silky and sweet.
+2. In a large frying pan over low-medium heat, warm the two olive oils together. Add the sliced onions. Caramelise slowly, stirring occasionally, for 20-25 minutes until the onions are deep golden brown, silky and sweet.
 3. Add the crushed garlic to the caramelised onions and fry for another 1-2 minutes until fragrant.
-4. **Cooking and tossing:** Meanwhile, bring plenty of salted water to the boil in a large pot and cook the pasta al dente (medium-firm) according to the packet instructions. Set aside about 150 ml of the pasta cooking water before draining.
-5. Pour the plant-based cooking cream over the caramelised onions in the pan and heat together for 2-3 minutes. Season with freshly ground black pepper and a little salt as needed.
+4. **Cooking and tossing:** Meanwhile, bring water to the boil in a large pot and cook the pasta al dente (medium-firm) according to the packet instructions. Set aside about 150 ml of the pasta cooking water before draining.
+5. Pour the plant-based cooking cream over the caramelised onions in the pan and heat together for 2-3 minutes. Season with freshly ground black pepper.
 6. Stir the grated Parmesan and the drained pasta into the sauce. If the sauce is too thick, add 50-100 ml of the reserved pasta water to get a perfectly creamy coating.
 7. Serve hot, sprinkled with freshly chopped parsley and a little more grated Parmesan.
 8. Do not rush the caramelising of the onions over high heat, because they will burn instead of browning. Slow, patient cooking brings out their natural sugars and sweet flavour.

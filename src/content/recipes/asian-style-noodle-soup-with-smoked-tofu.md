@@ -207,7 +207,7 @@ createdAt: "2026-12-22"
 
 1. Bring the vegetable broth to the boil.
 2. In another pan, boil the dried mushrooms in water; 4-5 minutes is enough for them to soften.
-3. Meanwhile, prepare the noodles: put them in a bowl, pour boiling water over them, salt, cover and leave for 3-4 minutes, then drain.
+3. Meanwhile, prepare the noodles: put them in a bowl, pour boiling water over them, cover and leave for 3-4 minutes, then drain.
 4. Slice the tofu and brown it on both sides in a frying pan with a little olive oil, 2-3 minutes.
 5. Cut the carrot into ribbons with a vegetable peeler.
 6. To serve, arrange the drained noodles, tofu, mushrooms and carrot in a bowl, then pour the broth over them. Garnish with lime, coriander and mixed sprouts.

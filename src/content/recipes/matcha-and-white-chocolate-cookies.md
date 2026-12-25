@@ -102,15 +102,6 @@ ingredients:
     fdcId: 167571
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 214
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 26.1
     fiber_g: 2
     sugar_g: 13.1
-    sodium_mg: 153
+    sodium_mg: 115
     availableCarb_g: 24
   glycemic:
     gi: 66
@@ -132,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 80
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -144,13 +135,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.9
+    nrf: -1.2
     nr: 19.7
-    lim: 21.6
+    lim: 20.9
     penalties:
       satFat: 6.5
       freeSugar: 12.1
-      sodium: 3.1
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -195,7 +186,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -210,6 +200,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 170 °C and line two large baking trays with baking paper. Mix the olive oil with the honey, the ground vanilla, the vanilla extract and the egg.
-2. In another bowl, mix the flour with the salt, baking powder and baking soda, then add the matcha powder. Work the dry ingredients into the oil mixture with a spatula; don't beat it, just stir gently. Finally fold in the chopped white chocolate or chocolate buttons.
+2. In another bowl, mix the flour with the baking powder and baking soda, then add the matcha powder. Work the dry ingredients into the oil mixture with a spatula; don't beat it, just stir gently. Finally fold in the chopped white chocolate or chocolate buttons.
 3. Use an ice-cream scoop to shape balls from the dough (it makes about 15). Place them on the trays with plenty of space between them, as they will spread. Decorate the tops with extra pieces of chocolate, then bake in the preheated oven for 10 minutes.
 4. The finished cookies should still be very soft, with the edges just turning golden; they may look underbaked, but they firm up as they cool. Leave them on the tray for 2 minutes, then move them to a rack to cool completely. They are also lovely served warm.

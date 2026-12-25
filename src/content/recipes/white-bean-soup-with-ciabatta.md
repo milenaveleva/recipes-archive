@@ -91,15 +91,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tsp salt
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1.5 tsp ground black pepper
     group: Pantry staples
     quantity: 1.5
@@ -131,7 +122,7 @@ nutrition:
     carbs_g: 48.7
     fiber_g: 10.4
     sugar_g: 6.7
-    sodium_mg: 1351
+    sodium_mg: 206
     availableCarb_g: 38.3
   glycemic:
     gi: 41
@@ -142,26 +133,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 79
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 37.2
-    lim: 17
+    score: 4
+    band: low
+    nrf: 30.2
+    nr: 37.1
+    lim: 6.9
     penalties:
       satFat: 4.6
       freeSugar: 0.5
-      sodium: 12
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -174,7 +165,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 76
-    copper: 47
+    copper: 46
     vitE: 31
     selenium: 28
     folate: 26
@@ -247,6 +238,6 @@ createdAt: "2026-12-22"
 1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Peel the onions and garlic and chop them finely, keeping one garlic clove whole for the bread. Drain and rinse the beans.
 3. Heat 3 tbsp of the olive oil in a saucepan over medium heat and sweat the onion and garlic until translucent, stirring often. Pour in the vinegar and let it cook off completely. Add the pepper and rosemary and stir.
-4. Pour in 650 ml of boiling water, add the beans, season with salt and cook for 8 minutes, stirring occasionally.
+4. Pour in 650 ml of boiling water, add the beans and cook for 8 minutes, stirring occasionally.
 5. Take off the heat, stir in the grated cheese, then blend until creamy with a stick blender. Finally stir in the rest of the olive oil, keeping a little back for drizzling.
 6. Halve the tomato. Toast the ciabatta slices on both sides in a dry frying pan, rub them with the whole garlic clove, then rub the cut side of the tomato into them. Serve with the soup, drizzled with a little olive oil in the bowl.

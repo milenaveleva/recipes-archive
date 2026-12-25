@@ -231,7 +231,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Toast the walnuts in a dry pan over low heat for a few minutes until fragrant.
-2. For the dressing, mix the honey into the mustard with a pinch of salt, then whisk in the oils a little at a time.
+2. For the dressing, mix the honey into the mustard, then whisk in the oils a little at a time.
 3. Trim the end of the endive and separate it into leaves.
 4. If the dressing is too thick, thin it with a spoonful of water or apple juice.
 5. Peel the pears, cut them into wedges and drizzle them straight away with the citrus juice so they do not brown.

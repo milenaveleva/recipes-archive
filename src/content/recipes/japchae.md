@@ -106,13 +106,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp sesame seeds, to serve (optional)
     quantity: 1
     unit: tsp
@@ -133,7 +126,7 @@ nutrition:
     carbs_g: 89.9
     fiber_g: 4.9
     sugar_g: 13.8
-    sodium_mg: 471
+    sodium_mg: 344
     availableCarb_g: 85
   glycemic:
     gi: 51
@@ -157,13 +150,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
+    nrf: 18.2
     nr: 26.5
-    lim: 9.7
+    lim: 8.2
     penalties:
       satFat: 0.2
       freeSugar: 4
-      sodium: 5.5
+      sodium: 4
     coverage: 0.44
     energySources:
       - name: "sweet potato noodles"
@@ -238,5 +231,5 @@ updatedAt: "2026-12-22"
 1. Cook the noodles according to the packet, then drain and rinse under cold water. Return them to the pot and snip through them a few times with scissors to shorten them.
 2. While the noodles cook, heat a large dry frying pan over medium-high heat and cook the onion and shiitake for 5–8 minutes until soft and browned, adding a splash of water if they stick.
 3. Add the garlic, carrot, zucchini and spring onion and cook for 3–4 minutes until the carrot softens.
-4. Add the noodles with the honey, coconut aminos, lime juice and a little salt, if using, and toss until everything is evenly coated.
+4. Add the noodles with the honey, coconut aminos and lime juice, if using, and toss until everything is evenly coated.
 5. Serve warm or cold, sprinkled with sesame seeds.

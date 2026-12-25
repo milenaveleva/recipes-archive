@@ -84,16 +84,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: For the soup
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: For the soup
     quantity: 1
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 33.2
     fiber_g: 4.4
     sugar_g: 10
-    sodium_mg: 1249
+    sodium_mg: 677
     availableCarb_g: 28.7
   glycemic:
     gi: 63
@@ -154,26 +144,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32
+    nrf: 39.6
     nr: 52.7
-    lim: 20.8
+    lim: 13.1
     penalties:
       satFat: 3.6
       freeSugar: 0.4
-      sodium: 16.8
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "leeks"
@@ -253,10 +243,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the white and light green parts of the leeks thoroughly to remove any soil between the layers, then slice them. Crush the garlic finely.
-2. Heat the olive oil in a deep saucepan over medium heat. Add the sliced leeks and garlic with a pinch of salt and cook slowly, covered, for about 10–12 minutes, until the leeks collapse and soften completely (do not let them brown; keep them pale).
+2. Heat the olive oil in a deep saucepan over medium heat. Add the sliced leeks and garlic and cook slowly, covered, for about 10–12 minutes, until the leeks collapse and soften completely (do not let them brown; keep them pale).
 3. Pour in the sparkling broth, bring to the boil and reduce over high heat for 2–3 minutes.
 4. Pour in the hot vegetable broth and simmer gently for another 15 minutes, until the leeks are meltingly soft.
-5. Take the soup off the heat and blend with a stick blender until perfectly smooth and velvety. Stir in the cream, season with the salt, freshly ground black pepper and a hint of ground nutmeg, then simmer for one more minute over low heat.
+5. Take the soup off the heat and blend with a stick blender until perfectly smooth and velvety. Stir in the cream, season with the freshly ground black pepper and a hint of ground nutmeg, then simmer for one more minute over low heat.
 6. In a dry pan without fat, toast the roughly chopped walnuts over medium heat for 2–3 minutes until fragrant and golden, then take off the heat.
 7. Ladle the hot soup into deep plates and sprinkle with the toasted walnuts and finely chopped fresh chives. Serve immediately.
 8. For an even silkier, restaurant-style texture, pass the blended soup through a fine sieve.

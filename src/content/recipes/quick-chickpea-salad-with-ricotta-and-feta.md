@@ -74,15 +74,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 197
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 16.7
     fiber_g: 2.7
     sugar_g: 2.7
-    sodium_mg: 395
+    sodium_mg: 370
     availableCarb_g: 14
   glycemic:
     gi: 32
@@ -105,7 +96,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -117,13 +108,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.4
+    nrf: 18.9
     nr: 41.7
-    lim: 23.4
+    lim: 22.8
     penalties:
       satFat: 14.6
       freeSugar: 0
-      sodium: 8.7
+      sodium: 8.2
     coverage: 1
     energySources:
       - name: "ricotta"
@@ -195,6 +186,6 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Drain the chickpeas and rinse them well. Finely grate the shallot and the feta and add them to the chickpeas.
-3. Roughly chop the fresh parsley and stir it into the salad with the ricotta, the nutritional yeast, salt and pepper.
+3. Roughly chop the fresh parsley and stir it into the salad with the ricotta, the nutritional yeast and pepper.
 4. For the flavours to come together, chill the salad briefly before serving. Serve on its own or with fresh bread.
 5. For an even creamier texture, mash some of the chickpeas with a fork before mixing.

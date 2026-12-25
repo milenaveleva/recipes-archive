@@ -79,15 +79,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 176
@@ -98,7 +89,7 @@ nutrition:
     carbs_g: 30.2
     fiber_g: 2.1
     sugar_g: 13.2
-    sodium_mg: 44
+    sodium_mg: 29
     availableCarb_g: 28.1
   glycemic:
     gi: 67
@@ -121,13 +112,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.1
+    nrf: 46.5
     nr: 62.4
-    lim: 16.2
+    lim: 15.9
     penalties:
       satFat: 2
       freeSugar: 13.2
-      sodium: 1.1
+      sodium: 0.7
     coverage: 0.79
     energySources:
       - name: "whole-wheat flour"
@@ -190,7 +181,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, whisk the eggs with the oat milk by hand, add the olive oil and the salt, then gradually stir in the flour until the batter is smooth. Leave it to rest for at least an hour.
+1. In a bowl, whisk the eggs with the oat milk by hand, add the olive oil, then gradually stir in the flour until the batter is smooth. Leave it to rest for at least an hour.
 2. Brush a non-stick frying pan thinly with oil and heat it over a medium heat. Pour a little batter into the pan with a ladle and swirl it round to spread it evenly. Fry the pancakes golden brown on both sides.
 3. Put the finished pancakes on a plate, spread them with the fruit spread, roll them up and drizzle the tops with honey.
 4. Brush the pan with a pastry brush so the fat spreads evenly and the pancakes don't get too greasy. A dedicated pancake pan gives the best results.

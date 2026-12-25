@@ -88,16 +88,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 76
     fiber_g: 9.8
     sugar_g: 9.9
-    sodium_mg: 761
+    sodium_mg: 189
     availableCarb_g: 65.9
   glycemic:
     gi: 56
@@ -148,26 +138,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
+    score: 5
+    band: moderate
+    nrf: 35.5
     nr: 45.7
-    lim: 13.9
+    lim: 10.2
     penalties:
       satFat: 8.9
       freeSugar: 0
-      sodium: 5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -193,7 +183,7 @@ nutrition:
     thiamin: 23
     vitE: 21
     folate: 18
-    calcium: 18
+    calcium: 17
     pantothenicAcid: 16
     vitB6: 16
     riboflavin: 15
@@ -246,10 +236,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the bulgur well in a fine sieve. Bring twice its volume of lightly salted water (about 500 ml) to the boil, add the bulgur and cook covered over gentle heat for 10–12 minutes until the grains are tender and have absorbed the liquid. Turn off the heat, leave covered to steam for another 5 minutes, then fluff with a fork and leave to cool to room temperature.
-2. Core the red pepper and cut it into 2 cm bite-sized pieces. Wash the zucchini, quarter it lengthways, then slice into finger-thick pieces. Heat a grill pan with a little of the olive oil and cook the vegetables over high heat for 4–5 minutes until nicely striped and charred but still crisp. Season lightly with salt and pepper.
+1. Rinse the bulgur well in a fine sieve. Bring twice its volume of water (about 500 ml) to the boil, add the bulgur and cook covered over gentle heat for 10–12 minutes until the grains are tender and have absorbed the liquid. Turn off the heat, leave covered to steam for another 5 minutes, then fluff with a fork and leave to cool to room temperature.
+2. Core the red pepper and cut it into 2 cm bite-sized pieces. Wash the zucchini, quarter it lengthways, then slice into finger-thick pieces. Heat a grill pan with a little of the olive oil and cook the vegetables over high heat for 4–5 minutes until nicely striped and charred but still crisp. Season lightly with pepper.
 3. Toast the pine nuts in a dry frying pan over low heat for 2–3 minutes until golden, taking care they do not burn. Set aside to cool.
-4. In a large mixing bowl, make the dressing: whisk the remaining olive oil with the freshly squeezed lemon juice, the salt and freshly ground black pepper.
+4. In a large mixing bowl, make the dressing: whisk the remaining olive oil with the freshly squeezed lemon juice and the freshly ground black pepper.
 5. Add the cooled bulgur, the grilled vegetables, the sliced sun-dried tomatoes and the rocket to the bowl. Toss gently so the lemony olive oil coats everything evenly.
 6. Divide the salad between deep plates. Top each portion with burrata (whole or rustically torn), then scatter with the toasted pine nuts and fresh basil leaves. Serve straight away at room temperature.
 7. Take the burrata out of the fridge half an hour before serving so it is at room temperature: the creamy stracciatella inside will be perfectly soft and rich.

@@ -127,15 +127,6 @@ ingredients:
     fdcId: 170182
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 100 ml plant-based whipping cream, whipped, to serve
     quantity: 100
     unit: ml
@@ -156,7 +147,7 @@ nutrition:
     carbs_g: 62.4
     fiber_g: 8.9
     sugar_g: 25.2
-    sodium_mg: 169
+    sodium_mg: 143
     availableCarb_g: 53.5
   glycemic:
     gi: 61
@@ -180,13 +171,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.4
+    nrf: 17.6
     nr: 29.9
-    lim: 12.4
+    lim: 12.2
     penalties:
       satFat: 3.6
       freeSugar: 7.5
-      sodium: 1.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -268,7 +259,7 @@ createdAt: "2026-12-22"
 
 1. First make the pumpkin purée. Wash the Hokkaido pumpkin, halve it and scoop out the seeds. Cut it into smaller pieces, place them on a tray lined with baking paper and roast in an oven preheated to 180 °C for about 30 minutes, until soft.
 2. Blend the roasted pumpkin with a stick blender until smooth.
-3. In a bowl, mix the flour, baking powder, a pinch of salt and the spices (cinnamon, ginger, nutmeg and cloves).
+3. In a bowl, mix the flour, baking powder and the spices (cinnamon, ginger, nutmeg and cloves).
 4. In another bowl, whisk the eggs with the honey until pale and foamy.
 5. Add the olive oil, the oat milk, the seeds scraped from the vanilla pod and the pumpkin purée. Gradually stir the dry ingredients into the wet mixture until you have a smooth batter.
 6. Finally fold in the chopped pecans and pour the batter into a loaf tin lined with baking paper.

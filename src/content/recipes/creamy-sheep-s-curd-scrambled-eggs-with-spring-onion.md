@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry and cooking
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Pantry and cooking
     quantity: 1
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 41.3
     fiber_g: 7
     sugar_g: 6.5
-    sodium_mg: 2045
+    sodium_mg: 1969
     availableCarb_g: 34.2
   glycemic:
     gi: 50
@@ -152,13 +142,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.3
+    nrf: 24.8
     nr: 51
-    lim: 26.7
+    lim: 26.3
     penalties:
       satFat: 14
       freeSugar: 0.8
-      sodium: 11.9
+      sodium: 11.4
     coverage: 0.85
     energySources:
       - name: "eggs"
@@ -235,10 +225,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Slice the spring onions into thin rings, keeping the white and green parts separate. In a small bowl, lightly mash the sheep's curd cheese with the sour cream using a fork to make it creamier.
-2. Crack the eggs into a bowl, add the sweet paprika, a pinch of ground caraway, a little freshly ground black pepper and, very carefully, a pinch of salt, keeping in mind that the sheep's curd is naturally salty. Beat loosely with a fork.
+2. Crack the eggs into a bowl, add the sweet paprika, a pinch of ground caraway and a little freshly ground black pepper. Beat loosely with a fork.
 3. Warm the olive oil in a medium frying pan over low heat. Add the white spring onion rings and soften them gently for 1 minute, without letting them colour.
 4. Pour in the seasoned eggs and, keeping the heat low, slowly and continuously draw a spatula across the bottom of the pan. When the eggs are half set but still soft and juicy, crumble in the creamy sheep's curd and half of the spring onion greens.
 5. Toss gently for another half minute, until the curd melts slightly and forms creamy marbled ribbons through the soft eggs. Take the pan off the heat straight away: the eggs reach their perfect juicy texture in the residual heat.
 6. Pile the creamy scrambled eggs onto warm plates, sprinkle with the reserved fresh spring onion rings and serve with the crisp toasted sourdough and the sliced fresh wax peppers.
-7. Sheep's curd cheese is distinctly salty and sharp, so season the eggs with only a token amount of salt so the balance is not lost.
-8. The secret of silky scrambled eggs is low heat: do not cook them dry, take them off the heat while they are still a little wobbly and creamy.
+7. The secret of silky scrambled eggs is low heat: do not cook them dry, take them off the heat while they are still a little wobbly and creamy.

@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Basics
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 41.7
     fiber_g: 4.1
     sugar_g: 3
-    sodium_mg: 1505
+    sodium_mg: 932
     availableCarb_g: 37.5
   glycemic:
     gi: 62
@@ -150,7 +140,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 6
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -160,15 +150,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 2.6
+    nrf: 10
     nr: 26.3
-    lim: 23.7
+    lim: 16.3
     penalties:
       satFat: 3.8
       freeSugar: 0.3
-      sodium: 19.6
+      sodium: 12.1
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -246,7 +236,7 @@ createdAt: "2026-12-22"
 
 1. Peel the garlic cloves and the onion and slice them thinly. Cut the baguette into slices 1-2 cm thick.
 2. In a medium pan, warm all the olive oil over low heat. Add the sliced garlic and onion and sweat them slowly for about 8-10 minutes until completely soft, taking care that they do not colour.
-3. Sprinkle the flour over the softened onion and cook, stirring, for 1 minute, then slowly pour in the vegetable broth. Add the fresh thyme sprigs, season with salt and pepper, and simmer gently for 15 minutes.
+3. Sprinkle the flour over the softened onion and cook, stirring, for 1 minute, then slowly pour in the vegetable broth. Add the fresh thyme sprigs, season with pepper, and simmer gently for 15 minutes.
 4. Separate the eggs. In a small bowl, mix the yolks with the white wine vinegar. Whisk in a ladle of the hot soup to temper them, then, with the pan already off the heat, pour the mixture back in while stirring constantly to give the soup a silky texture.
 5. Toast the baguette slices in a dry frying pan or in the oven until crisp. Ladle the hot soup into deep bowls, top with the toasted baguette, garnish with fresh thyme and serve at once.
 6. The secret of tourin is slow sweating: the garlic must not take on colour, so it stays mellow, sweetish and never bitter.

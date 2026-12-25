@@ -108,16 +108,6 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 100 ml water
     quantity: 100
     unit: ml
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 32.6
     fiber_g: 1.3
     sugar_g: 28.8
-    sodium_mg: 60
+    sodium_mg: 45
     availableCarb_g: 31.4
   glycemic:
     gi: 56
@@ -161,13 +151,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.2
+    nrf: 3.4
     nr: 33.2
-    lim: 30
+    lim: 29.7
     penalties:
       satFat: 5.3
       freeSugar: 23.6
-      sodium: 1.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "honey"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. The sponge is baked in a water bath, so a silicone mould works best. Line the base with baking paper. If you use a classic springform tin (20–23 cm), wrap the outside in several layers of foil so no water gets in.
-2. Separate the eggs. Whisk the yolks with 160 g honey for at least 5 minutes on high speed, until pale and thick. Finally mix in the sifted cocoa briefly. Whisk the whites with the salt to stiff peaks and gently fold them into the cocoa mixture a spoonful at a time.
+2. Separate the eggs. Whisk the yolks with 160 g honey for at least 5 minutes on high speed, until pale and thick. Finally mix in the sifted cocoa briefly. Whisk the whites to stiff peaks and gently fold them into the cocoa mixture a spoonful at a time.
 3. Pour the batter into the prepared mould, put it in a deep baking tray, pour hot water around it and bake at 170 °C (fan) for 35–40 minutes. Leave to cool in the mould. It rises while baking and sinks as it cools.
 4. Cook the lemon juice, the grated zest and half of the 150 g honey until combined. Whisk the 4 yolks with the rest of the 150 g honey until fluffy (5 minutes). Pour in the lemon syrup while whisking constantly.
 5. Put the mixture into a heavy-based saucepan, whisk in the agar and bring slowly to the boil over a low heat, stirring constantly. Let it simmer for 1 minute so the agar dissolves, then take off the heat.

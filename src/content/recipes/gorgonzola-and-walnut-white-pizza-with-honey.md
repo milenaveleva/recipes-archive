@@ -43,16 +43,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pizza dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 180 ml lukewarm water
     group: Pizza dough
     quantity: 180
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 121.1
     fiber_g: 18.3
     sugar_g: 11.2
-    sodium_mg: 1887
+    sodium_mg: 742
     availableCarb_g: 102.8
   glycemic:
     gi: 67
@@ -142,25 +132,25 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 17
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 11.5
+    nrf: 15.2
     nr: 31.3
-    lim: 19.8
+    lim: 16.1
     penalties:
       satFat: 12.5
       freeSugar: 1.3
-      sodium: 6
+      sodium: 2.4
     coverage: 0.84
     energySources:
       - name: "whole-wheat flour"
@@ -172,7 +162,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 265
+    manganese: 264
     copper: 114
     zinc: 84
     thiamin: 83
@@ -243,7 +233,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the whole-wheat flour with the dried yeast and salt. Add the 1½ tablespoons of extra virgin olive oil and gradually pour in about 180 ml of lukewarm water. Knead into a smooth, elastic dough.
+1. In a large bowl, mix the whole-wheat flour with the dried yeast. Add the 1½ tablespoons of extra virgin olive oil and gradually pour in about 180 ml of lukewarm water. Knead into a smooth, elastic dough.
 2. Shape the dough into a ball, cover with a tea towel and leave to rise in a warm place for 45–60 minutes, until doubled in size.
 3. Preheat the oven to 230 °C (fan or top and bottom heat, ideally with a pizza stone or a preheated baking tray).
 4. Divide the risen dough into two equal parts, then roll out on a floured surface or shape gently by hand into two thin pizza bases.

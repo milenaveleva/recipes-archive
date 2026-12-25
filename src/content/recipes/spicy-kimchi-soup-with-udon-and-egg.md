@@ -108,15 +108,6 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     proxyOk: true
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 445
@@ -127,7 +118,7 @@ nutrition:
     carbs_g: 58.1
     fiber_g: 12.1
     sugar_g: 6.8
-    sodium_mg: 1830
+    sodium_mg: 1754
     availableCarb_g: 46.1
   glycemic:
     gi: 46
@@ -151,13 +142,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.2
+    nrf: 49
     nr: 69.7
-    lim: 21.4
+    lim: 20.7
     penalties:
       satFat: 3.3
       freeSugar: 0.3
-      sodium: 17.9
+      sodium: 17.1
     coverage: 1
     energySources:
       - name: "whole-wheat udon noodles"
@@ -243,5 +234,5 @@ createdAt: "2026-12-22"
 2. Heat the oil in a pan, add the spring onions, garlic and carrot and fry for 2 minutes. Stir in the gochujang and fry briefly, then add the kimchi with its juice and pour in the broth. Simmer over a low heat for 15 minutes.
 3. Put the eggs in water and boil for exactly 5 minutes from when it comes to the boil (so the yolks stay soft). Pour off the hot water, cool them in cold water and peel.
 4. Cook the udon noodles according to the packet instructions, timing them to be ready with the soup. Divide the noodles between bowls.
-5. Add the fresh spinach to the soup and let it just wilt; season with salt if needed. Serve straight away: ladle the soup over the noodles, top with the halved eggs and sprinkle with the reserved spring onion and the sesame seeds.
+5. Add the fresh spinach to the soup and let it just wilt. Serve straight away: ladle the soup over the noodles, top with the halved eggs and sprinkle with the reserved spring onion and the sesame seeds.
 6. For a more filling bowl, add some diced tofu.

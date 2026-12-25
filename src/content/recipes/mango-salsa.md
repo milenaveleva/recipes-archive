@@ -103,13 +103,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste (optional)
     item: black pepper, to taste
     note: optional
@@ -127,7 +120,7 @@ nutrition:
     carbs_g: 92.6
     fiber_g: 22.1
     sugar_g: 62.8
-    sodium_mg: 418
+    sodium_mg: 37
     availableCarb_g: 70.5
   glycemic:
     gi: 38
@@ -144,20 +137,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
     score: 8
     band: high
-    nrf: 77.3
+    nrf: 79.7
     nr: 85.9
-    lim: 8.6
+    lim: 6.2
     penalties:
       satFat: 5.1
       freeSugar: 0.9
-      sodium: 2.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "diced avocado"
@@ -237,5 +230,5 @@ createdAt: "2026-11-26"
 ## Method
 
 1. Put everything in a medium bowl and stir gently until evenly mixed.
-2. Taste and adjust with salt, pepper or cayenne.
+2. Taste and adjust with pepper or cayenne.
 3. Serve with raw vegetables, whole-grain crackers or lettuce cups.

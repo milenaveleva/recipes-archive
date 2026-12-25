@@ -96,16 +96,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: raw
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 pinches black pepper
     group: Pantry staples
     quantity: 2
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 25.4
     fiber_g: 1.6
     sugar_g: 1.9
-    sodium_mg: 284
+    sodium_mg: 234
     availableCarb_g: 23.8
   glycemic:
     gi: 52
@@ -150,13 +140,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.9
+    nrf: 9.4
     nr: 21.2
-    lim: 12.3
+    lim: 11.7
     penalties:
       satFat: 9.2
       freeSugar: 0
-      sodium: 3.1
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "puff pastry"
@@ -230,7 +220,7 @@ createdAt: "2026-12-22"
 
 1. Peel the asparagus with a vegetable peeler, leaving the tips intact. Cut off the woody ends so all the spears are the same length.
 2. Unroll the puff pastry. If it is not pre-rolled, roll it out to about 1-2 mm thick. Cut it into rectangles about three times as wide as the asparagus spears and 2-3 cm longer.
-3. Lay an asparagus spear on the pastry so the tip sticks out. Brush one long side of the pastry with egg yolk. Fold the short bottom edge over the end of the spear, season with salt and pepper, then roll it up in the pastry. Repeat with every spear, then put them in the freezer for 10 minutes.
+3. Lay an asparagus spear on the pastry so the tip sticks out. Brush one long side of the pastry with egg yolk. Fold the short bottom edge over the end of the spear, season with pepper, then roll it up in the pastry. Repeat with every spear, then put them in the freezer for 10 minutes.
 4. Finally deep-fry the rolls in hot oil until golden brown.
-5. In a bowl, mix the Greek yogurt with the plant-based sour cream. Add the vinegar, the oat milk and the grated parmesan. Stir well, taste, and season with the remaining salt and pepper. Mix again thoroughly.
+5. In a bowl, mix the Greek yogurt with the plant-based sour cream. Add the vinegar, the oat milk and the grated parmesan. Stir well, taste, and season with the pepper. Mix again thoroughly.
 6. Do not throw away the woody ends of the asparagus: they make an excellent base for vegetable soup!

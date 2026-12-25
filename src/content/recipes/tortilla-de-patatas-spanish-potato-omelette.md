@@ -57,16 +57,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt, divided
-    quantity: 1
-    unit: tsp
-    item: salt
-    note: divided
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -86,7 +76,7 @@ nutrition:
     carbs_g: 29.3
     fiber_g: 3.6
     sugar_g: 2.6
-    sodium_mg: 671
+    sodium_mg: 99
     availableCarb_g: 25.6
   glycemic:
     gi: 71
@@ -97,26 +87,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.6
+    nrf: 46.1
     nr: 52.6
-    lim: 16
+    lim: 6.5
     penalties:
       satFat: 4.8
       freeSugar: 0
-      sodium: 11.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -133,8 +123,8 @@ nutrition:
     choline: 32
     vitC: 28
     riboflavin: 25
-    copper: 25
     pantothenicAcid: 24
+    copper: 24
     vitB12: 20
     vitE: 18
     phosphorus: 17
@@ -189,7 +179,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel the potatoes and the onion and cut them into slices about 3 mm thick. Spread them out on a tray lined with baking paper (keep the slices from overlapping too much), drizzle with a little oil, sprinkle with half a teaspoon of salt and roast for 15 minutes.
-2. Crack the eggs into a bowl, add the rest of the salt and the ground pepper, and beat. Add the roasted potato and onion and fold together gently.
+1. Preheat the oven to 200 °C. Peel the potatoes and the onion and cut them into slices about 3 mm thick. Spread them out on a tray lined with baking paper (keep the slices from overlapping too much), drizzle with a little oil and roast for 15 minutes.
+2. Crack the eggs into a bowl, add the ground pepper, and beat. Add the roasted potato and onion and fold together gently.
 3. Heat a tablespoon of oil in a non-stick frying pan. When it is hot enough, pour in the egg mixture and cook for 4 minutes. Then put a plate over the pan, turn it over in one confident movement so the tortilla lands on the plate, and slide it back into the pan to cook the other side. The cooking time depends on how thick the tortilla is (we used a 22 cm pan). It is ready when it springs back when pressed; if it is completely firm it may have dried out.
 4. Serve the tortilla warm as a main course with a fresh salad, or cold, cut into cubes, as tapas.

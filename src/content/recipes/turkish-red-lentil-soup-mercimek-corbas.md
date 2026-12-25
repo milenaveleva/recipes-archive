@@ -244,6 +244,6 @@ createdAt: "2026-11-29"
 1. Heat 3 tablespoons of the olive oil in a large pot over medium heat and cook the onion for about 4 minutes, until soft. Add two thirds of the garlic and cook for 1 minute more.
 2. Stir in the potato, carrots, tomato paste, cumin, coriander and 1 teaspoon of the Aleppo pepper and cook for 1–2 minutes.
 3. Add the lentils and water, bring to the boil, then cover partly and simmer for about 20 minutes, until the lentils and potato are very soft.
-4. Blend until smooth, adding a little hot water if it is too thick, and season with salt.
+4. Blend until smooth, adding a little hot water if it is too thick.
 5. Warm the remaining 2 tablespoons of olive oil in a small pan with the rest of the garlic and Aleppo pepper for about 30 seconds, until fragrant.
 6. Ladle the soup into bowls, drizzle with the spiced oil and serve with lemon wedges to squeeze over.

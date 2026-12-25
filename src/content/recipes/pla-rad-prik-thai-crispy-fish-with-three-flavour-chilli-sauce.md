@@ -231,7 +231,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the rice thoroughly in cold water, then cook it covered in twice its volume of lightly salted water until tender, and keep warm.
+1. Rinse the rice thoroughly in cold water, then cook it covered in twice its volume of water until tender, and keep warm.
 2. Pat the cod fillet completely dry with kitchen paper, cut into larger pieces, then dust both sides thinly with the cornstarch.
 3. Chop the garlic and red chillies very finely. Squeeze the juice from the limes.
 4. Heat the sunflower oil in a frying pan over medium-high heat. Add the cornstarch-coated cod and fry for 3–4 minutes on each side until golden and crisp. Lift out onto kitchen paper.

@@ -34,15 +34,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: pinch of salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 170 ml soy milk, unsweetened
     quantity: 170
     unit: ml
@@ -107,7 +98,7 @@ nutrition:
     carbs_g: 77.2
     fiber_g: 7.2
     sugar_g: 13.1
-    sodium_mg: 115
+    sodium_mg: 39
     availableCarb_g: 70
   glycemic:
     gi: 74
@@ -130,13 +121,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.3
+    nrf: 13
     nr: 27.8
-    lim: 15.4
+    lim: 14.8
     penalties:
       satFat: 12.1
       freeSugar: 2.3
-      sodium: 1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "hulled millet"
@@ -209,7 +200,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Toast the millet in a dry saucepan over a medium-high heat for 2–3 minutes, until it turns golden.
-2. Pour in the boiling water, add the salt, cover and cook on the lowest heat for 15–20 minutes, until the water is mostly absorbed and the grains are tender. Leave to stand, covered, for 5 minutes.
+2. Pour in the boiling water, cover and cook on the lowest heat for 15–20 minutes, until the water is mostly absorbed and the grains are tender. Leave to stand, covered, for 5 minutes.
 3. Stir in the soy milk until creamy, adding a little more if needed, then mix in the coconut and cinnamon.
 4. Divide between two bowls, top with banana and strawberries and drizzle with honey.
 5. To get ahead, cook the millet the night before and keep it in the fridge; in the morning break it up with a fork, add the milk and warm it in the microwave before adding the toppings.

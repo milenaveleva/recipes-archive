@@ -68,16 +68,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -95,7 +85,7 @@ nutrition:
     carbs_g: 17.7
     fiber_g: 8.2
     sugar_g: 8
-    sodium_mg: 407
+    sodium_mg: 121
     availableCarb_g: 9.3
   glycemic:
     gi: 14
@@ -107,7 +97,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -119,13 +109,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 153.5
+    nrf: 161.3
     nr: 168
-    lim: 14.5
+    lim: 6.7
     penalties:
       satFat: 2.7
       freeSugar: 0.7
-      sodium: 11.1
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "pine nuts"
@@ -200,7 +190,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 190°C (375°F) and line a baking tray with parchment.
-2. Lay the asparagus on the tray in one layer, brush with the oil and sprinkle with salt. Roast for 12 minutes, until just tender.
+2. Lay the asparagus on the tray in one layer, brush with the oil. Roast for 12 minutes, until just tender.
 3. Add the cherry tomatoes to the tray and roast for another 12–15 minutes, until their skins start to wrinkle.
 4. Share the greens between two plates and arrange the asparagus and tomatoes on top.
 5. Finish with pine nuts, a good squeeze of lemon and plenty of black pepper.

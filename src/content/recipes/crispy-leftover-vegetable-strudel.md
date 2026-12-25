@@ -97,16 +97,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 44.7
     fiber_g: 5.8
     sugar_g: 7.4
-    sodium_mg: 1255
+    sodium_mg: 683
     availableCarb_g: 38.9
   glycemic:
     gi: 45
@@ -149,7 +139,7 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -159,15 +149,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 4
-    band: low
-    nrf: 27.8
+    score: 5
+    band: moderate
+    nrf: 32.7
     nr: 49.3
-    lim: 21.6
+    lim: 16.6
     penalties:
       satFat: 10.7
       freeSugar: 0.1
-      sodium: 10.8
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat filo pastry"
@@ -246,7 +236,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190 °C. Finely chop the onion, coarsely grate the carrots and courgette or cut them into thin strips, and dice the mushrooms small.
-2. Heat 1 tablespoon of the olive oil in a large frying pan, add the chopped onion and sweat until translucent. Add the mushrooms, grated carrot and courgette. Season with the salt, black pepper and sweet paprika, then cook over medium heat for 8–10 minutes until the liquid released by the vegetables has completely evaporated. Take off the heat and leave to cool until lukewarm.
+2. Heat 1 tablespoon of the olive oil in a large frying pan, add the chopped onion and sweat until translucent. Add the mushrooms, grated carrot and courgette. Season with the black pepper and sweet paprika, then cook over medium heat for 8–10 minutes until the liquid released by the vegetables has completely evaporated. Take off the heat and leave to cool until lukewarm.
 3. Mix the plant-based sour cream, the grated cheese and 1 beaten egg into the cooled vegetables. Stir the filling together thoroughly.
 4. Spread one sheet of filo on a clean tea towel, brush it thinly with olive oil, then lay the next sheet on top. Repeat until 4–5 sheets are stacked. Spread the filling evenly over the bottom third of the sheets, fold in the sides, then roll the strudel up tightly with the help of the tea towel.
 5. Place the strudel seam side down on a baking tray lined with baking paper. Beat the second egg with a fork and brush it over the top and sides. Bake in the oven preheated to 190 °C for 25–30 minutes until golden brown and crisp. Leave to cool for 10 minutes before slicing.

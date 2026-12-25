@@ -72,16 +72,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and roasting
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1/2 tsp ground black pepper
     group: Seasoning and roasting
     quantity: 0.5
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 52.4
     fiber_g: 7.7
     sugar_g: 5.9
-    sodium_mg: 591
+    sodium_mg: 19
     availableCarb_g: 44.7
   glycemic:
     gi: 70
@@ -113,26 +103,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 91
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.3
+    nrf: 70.5
     nr: 73.6
-    lim: 10.3
+    lim: 3.1
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 7.5
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -155,7 +145,7 @@ nutrition:
     niacin: 21
     magnesium: 21
     pantothenicAcid: 20
-    iron: 17
+    iron: 16
     folate: 14
     phosphorus: 14
     vitK: 11
@@ -212,7 +202,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 200 °C (top and bottom heat). Wash the potatoes well (if the skins are thin you can leave them on) and cut them into even wedges. Deseed and peel the squash and cut it into pieces the same size as the potatoes.
 2. Peel the red onions and cut them into thick wedges so they caramelise rather than burn. Leave the garlic cloves in their skins: they turn creamy as they roast and keep their sweet aroma.
 3. Spread the olive oil over a large baking tray. Toss in the potato wedges, squash cubes, onion wedges and garlic cloves so every piece is coated in oil.
-4. Sprinkle evenly with the salt, the freshly ground black pepper and the thyme leaves picked from the stems. Make sure the vegetables lie in a single layer without overlapping too much, so they roast really crisp.
+4. Sprinkle evenly with the freshly ground black pepper and the thyme leaves picked from the stems. Make sure the vegetables lie in a single layer without overlapping too much, so they roast really crisp.
 5. Roast in the preheated oven for 35–40 minutes, until the potatoes and squash are golden and crisp outside and soft inside, turning the tray gently once halfway. Serve hot with a fresh green salad or pickles.
 6. For an even more rustic flavour, squeeze the roasted garlic out of its skin and spread it straight onto the potatoes as you eat.
 7. Don't crowd the tray: packed too tightly, the vegetables steam instead of crisping. Use two trays if needed.

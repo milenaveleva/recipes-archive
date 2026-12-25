@@ -98,16 +98,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 2 pinches salt
-    group: Pantry
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 524
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 25.1
     fiber_g: 3.1
     sugar_g: 19.9
-    sodium_mg: 783
+    sodium_mg: 706
     availableCarb_g: 21.7
   glycemic:
     gi: 44
@@ -140,15 +130,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.8
+    nrf: 26.4
     nr: 50.1
-    lim: 24.3
+    lim: 23.6
     penalties:
       satFat: 17.7
       freeSugar: 0
-      sodium: 6.5
+      sodium: 5.9
     coverage: 0.77
     energySources:
       - name: "extra virgin olive oil"
@@ -225,6 +215,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the melons and the halloumi into large cubes. Thread them alternately onto 4 skewers. Brush the skewers with a little olive oil and sprinkle with freshly ground pepper. Grill on a hot grill for about 2 minutes on each side, until the cheese is golden brown.
-2. At the same time, put the sugar snap peas on the grill. Drizzle them with a little olive oil, season with salt and pepper, and char them for a few minutes.
-3. For the dressing, blend the remaining olive oil (about 100 ml) with the fresh basil and the lemon juice. Season with salt and pepper to taste.
+2. At the same time, put the sugar snap peas on the grill. Drizzle them with a little olive oil, season with pepper, and char them for a few minutes.
+3. For the dressing, blend the remaining olive oil (about 100 ml) with the fresh basil and the lemon juice. Season with pepper to taste.
 4. To serve, lay the melon skewers on a bed of rocket with the grilled sugar snap peas, then drizzle everything with the fresh basil dressing.

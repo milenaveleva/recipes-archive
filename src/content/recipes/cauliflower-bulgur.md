@@ -98,16 +98,6 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 450 ml cold water
     quantity: 450
     unit: ml
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 71.2
     fiber_g: 8.5
     sugar_g: 8.8
-    sodium_mg: 678
+    sodium_mg: 106
     availableCarb_g: 61.8
   glycemic:
     gi: 57
@@ -139,25 +129,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 12
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.2
-    nr: 41.3
-    lim: 10.1
+    score: 5
+    band: moderate
+    nrf: 36.6
+    nr: 41.2
+    lim: 4.7
     penalties:
       satFat: 3.7
       freeSugar: 0
-      sodium: 6.4
+      sodium: 1
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -171,7 +161,7 @@ nutrition:
   micronutrients:
     vitK: 63
     manganese: 60
-    copper: 40
+    copper: 39
     selenium: 37
     vitC: 33
     choline: 32
@@ -243,7 +233,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Pulse the cauliflower in a food processor into coarse, rice-sized pieces. Lightly crush the coriander seeds in a mortar; they do not need to be finely ground, just enough to release their aroma.
-2. Put the bulgur, cauliflower, salt, crushed coriander, curry powder and raisins in a wide saucepan and mix well. Add the olive oil, pour in 450 ml cold water, then cover and bring to the boil.
+2. Put the bulgur, cauliflower, crushed coriander, curry powder and raisins in a wide saucepan and mix well. Add the olive oil, pour in 450 ml cold water, then cover and bring to the boil.
 3. Once boiling, cook over moderate heat for 3 minutes, then stir quickly and cover again. Turn the heat to the lowest setting (or off, if your pan has a heavy base) and leave to steam under the lid for another 15–20 minutes, until the bulgur is completely soft and has absorbed the water.
 4. Hard-boil the eggs. Fluff the bulgur with a fork and divide among plates. Serve with cold yogurt mixed with the chopped fresh herbs and the halved boiled eggs for a complete meal.
 5. For a more intense flavour, briefly toast the curry powder and coriander in the olive oil in the pan before adding the bulgur and water.

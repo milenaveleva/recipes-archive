@@ -63,16 +63,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: For cooking and seasoning
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: For cooking and seasoning
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 68.6
     fiber_g: 10.7
     sugar_g: 6.9
-    sodium_mg: 769
+    sodium_mg: 187
     availableCarb_g: 57.9
   glycemic:
     gi: 47
@@ -133,26 +123,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 31.7
-    nr: 43
-    lim: 11.2
+    score: 5
+    band: moderate
+    nrf: 36.9
+    nr: 42.9
+    lim: 6
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 6.9
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -232,10 +222,10 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation and cooking the pasta:** Bring a large pot of plenty of lightly salted water to the boil. Snip off both ends of the green beans and cut them into 3-4 cm pieces. Wash the cherry tomatoes and halve them, and cut the garlic cloves into thin slices.
+1. **Preparation and cooking the pasta:** Bring a large pot of plenty of water to the boil. Snip off both ends of the green beans and cut them into 3-4 cm pieces. Wash the cherry tomatoes and halve them, and cut the garlic cloves into thin slices.
 2. When the water is at a rolling boil, add the penne and the chopped green beans. Cook them together for about 9-10 minutes, until the pasta is pleasantly "al dente" and the beans stay bright green and crisp-tender. Before draining, scoop out 1 mug (about 150 ml) of starchy cooking water.
 3. **Making the garlicky vegetable base:** While the pasta cooks, heat the extra virgin olive oil in a wide, deep frying pan over medium heat. Add the thinly sliced garlic and the pinch of chili flakes and fry for 1 minute until you can gently smell it (take care not to brown it too dark).
-4. Add the halved cherry tomatoes to the pan, season with salt and pepper, and fry over medium-high heat for 3-4 minutes until the skins start to wrinkle and the tomatoes release a juicy sauce.
+4. Add the halved cherry tomatoes to the pan, season with pepper, and fry over medium-high heat for 3-4 minutes until the skins start to wrinkle and the tomatoes release a juicy sauce.
 5. **Tossing and serving:** Tip the drained hot penne and beans into the pan. Add about half a ladle of the reserved pasta water and half of the grated Parmesan, and toss, shaking the pan, for 1-2 minutes over low heat so that the starchy cooking water, the olive oil and the Parmesan form a silky sauce on the pasta.
 6. Take the pan off the heat and fold in the roughly torn fresh basil leaves. Serve immediately in deep plates, topped with the remaining freshly grated Parmesan and a little more fresh basil.
 7. Cooking the pasta and green beans together in one pot not only saves time and washing up, but also makes sure the beans finish at exactly the same time as the penne.

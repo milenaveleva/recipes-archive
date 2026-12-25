@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: For frying and seasoning
     quantity: 1
@@ -138,7 +128,7 @@ nutrition:
     carbs_g: 82.1
     fiber_g: 5.7
     sugar_g: 10.9
-    sodium_mg: 1176
+    sodium_mg: 1137
     availableCarb_g: 74.7
   glycemic:
     gi: 64
@@ -162,13 +152,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
+    nrf: 10.5
     nr: 24.8
-    lim: 14.5
+    lim: 14.3
     penalties:
       satFat: 7.6
       freeSugar: 0.2
-      sodium: 6.8
+      sodium: 6.5
     coverage: 0.66
     energySources:
       - name: "short-grain brown rice"
@@ -252,7 +242,7 @@ createdAt: "2026-12-22"
 4. Add the rice and toast for 1–2 minutes, stirring, until the edges of the grains turn translucent. Pour in the 100 ml broth and the lemon juice and let it evaporate completely.
 5. Add the hot broth one ladleful at a time, stirring constantly, adding the next ladle only when the rice has absorbed the previous one. Brown rice needs about 35–40 minutes to become creamy and al dente; add a little hot water if the broth runs out.
 6. For the last 5 minutes of cooking, stir in the diced pear so it softens slightly but stays fresh.
-7. Take the pan off the heat. Add the cubed gorgonzola, the grated parmesan and the remaining olive oil. Season with salt and freshly ground black pepper and beat vigorously (mantecatura) until silky and creamy. Cover and rest for 2 minutes.
+7. Take the pan off the heat. Add the cubed gorgonzola, the grated parmesan and the remaining olive oil. Season with freshly ground black pepper and beat vigorously (mantecatura) until silky and creamy. Cover and rest for 2 minutes.
 8. Serve in deep plates, topped with the toasted walnuts and a little more freshly ground pepper. Serve hot straight away.
 9. The secret of a good risotto is hot broth: cold liquid stalls the cooking and the rice will not release its starch evenly.
 10. For an extra flavour, finish each plate with a few drops of acacia honey or balsamic glaze.

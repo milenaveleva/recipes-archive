@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tsp ground black pepper
     group: Spices and fat
     quantity: 0.5
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 24.4
     fiber_g: 2.9
     sugar_g: 15.8
-    sodium_mg: 791
+    sodium_mg: 219
     availableCarb_g: 20.9
   glycemic:
     gi: 33
@@ -142,25 +132,25 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 4
-    band: low
-    nrf: 27.8
+    score: 5
+    band: moderate
+    nrf: 34.3
     nr: 44.1
-    lim: 16.3
+    lim: 9.8
     penalties:
       satFat: 3.9
       freeSugar: 3.4
-      sodium: 9.1
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "sea bass fillets"
@@ -186,9 +176,9 @@ nutrition:
     vitB12: 17
     niacin: 16
     manganese: 16
-    copper: 14
     vitC: 13
     potassium: 13
+    copper: 13
     vitA: 12
     iron: 10
   processing:
@@ -241,7 +231,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the sea bass fillets, dry them thoroughly with paper towels and lightly score the skin side. Season both sides with salt and freshly ground black pepper.
+1. Rinse the sea bass fillets, dry them thoroughly with paper towels and lightly score the skin side. Season both sides with freshly ground black pepper.
 2. Peel and core the apples and cut them into wedges. Wash the leek thoroughly and slice it into rings; slice the garlic cloves thinly.
 3. Heat 2 tablespoons (about 30 ml) of the olive oil in a deep, ovenproof frying pan. Place the fillets skin side down and fry over medium-high heat for 2–3 minutes, until the skin is crisp. Carefully turn them, fry for another minute, then transfer to a plate.
 4. Add the remaining tablespoon (about 15 ml) of olive oil to the same pan, then the leek and garlic. Cook over medium heat for 4–5 minutes until soft, then add the apple wedges and fry for another 2 minutes.

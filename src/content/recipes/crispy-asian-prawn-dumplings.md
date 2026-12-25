@@ -44,16 +44,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: steamed
-  - raw: 1 pinch salt
-    group: Dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: steamed
   - raw: 250 g peeled cocktail prawns
     group: Filling
     quantity: 250
@@ -208,7 +198,7 @@ nutrition:
     carbs_g: 41.7
     fiber_g: 4.4
     sugar_g: 6.9
-    sodium_mg: 1087
+    sodium_mg: 1062
     availableCarb_g: 37.2
   glycemic:
     gi: 62
@@ -232,13 +222,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.4
+    nrf: 19.7
     nr: 38.9
-    lim: 19.5
+    lim: 19.2
     penalties:
       satFat: 2.6
       freeSugar: 2.2
-      sodium: 14.7
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -316,7 +306,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the dough, mix the flour, cornstarch and salt, then slowly pour in the hot water. Knead into a firm, non-sticky dough. Leave to rest for 30 minutes.
+1. For the dough, mix the flour and cornstarch, then slowly pour in the hot water. Knead into a firm, non-sticky dough. Leave to rest for 30 minutes.
 2. Meanwhile, finely chop the Chinese cabbage. Heat a little oil in a frying pan and fry the sliced garlic, the sliced spring onions and half of the finely chopped chilli. When the garlic smells fragrant, add the cabbage and the prawns. Stir in 3 tablespoons of soy sauce, season with pepper, then take off the heat and set aside.
 3. In a small bowl make the dipping sauce: mix the remaining 8 tablespoons of soy sauce, the sweet chilli sauce, 1 tablespoon of sesame oil, a sliced spring onion, a little grated ginger and the rest of the chilli.
 4. Roll the dough out 1 mm thick. Cut out 8 cm rounds (a glass works too). Fill them with the prawn mixture, fold in half and press the edges together with your fingers. Fry them on all sides in a little oil in a non-stick pan until golden brown. Then pour a little water under them, cover and steam for 5 minutes.

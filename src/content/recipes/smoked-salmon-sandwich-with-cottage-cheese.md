@@ -82,16 +82,6 @@ ingredients:
     fdcId: 169387
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Main ingredients
     quantity: 1
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 58.6
     fiber_g: 5.6
     sugar_g: 6.1
-    sodium_mg: 1886
+    sodium_mg: 1734
     availableCarb_g: 53
   glycemic:
     gi: 58
@@ -124,7 +114,7 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +126,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.2
+    nrf: 18.8
     nr: 38.7
-    lim: 21.5
+    lim: 19.9
     penalties:
       satFat: 1.4
       freeSugar: 0.3
-      sodium: 19.8
+      sodium: 18.2
     coverage: 0.85
     energySources:
       - name: "whole-wheat baguette"
@@ -218,5 +208,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cut the whole-wheat baguette in half, then slice it open lengthways. In a small bowl, lightly break up the curds of the cottage cheese with a fork.
-2. Add the finely chopped chives, salt, pepper and chilli powder and mix well. Spread the mixture over the bottom half of the baguette. Lay the smoked salmon, red onion rings and fresh rocket on top, and close with the other half.
+2. Add the finely chopped chives, pepper and chilli powder and mix well. Spread the mixture over the bottom half of the baguette. Lay the smoked salmon, red onion rings and fresh rocket on top, and close with the other half.
 3. For a creamier spread, blend the cottage cheese smooth with a stick blender before adding the seasonings.

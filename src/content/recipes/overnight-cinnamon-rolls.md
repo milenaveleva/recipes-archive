@@ -74,15 +74,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: baked
-  - raw: 1 large pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: large
-    item: pinch salt
-    grams: 0.8
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 114
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 17.6
     fiber_g: 2.4
     sugar_g: 2.1
-    sodium_mg: 20
+    sodium_mg: 7
     availableCarb_g: 15.2
   glycemic:
     gi: 69
@@ -116,13 +107,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.5
+    nrf: 25
     nr: 30.6
-    lim: 6
+    lim: 5.6
     penalties:
       satFat: 2.3
       freeSugar: 3
-      sodium: 0.8
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -187,7 +178,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Crumble the yeast into a mug of the cold oat milk and leave it for a minute.
-2. Weigh the flour and salt into a bowl and mix them with a hand whisk. Stir the yeasted oat milk (the yeast may have settled), pour it into the flour, add the egg and about half of the honey, and start working the dough. When the mixture looks like coarse crumbs, add two thirds of the olive oil in two or three additions. Knead by hand or with a mixer until the dough is silky, smooth and no longer sticky: about 5 minutes by machine or 10 minutes by hand.
+2. Weigh the flour into a bowl and mix them with a hand whisk. Stir the yeasted oat milk (the yeast may have settled), pour it into the flour, add the egg and about half of the honey, and start working the dough. When the mixture looks like coarse crumbs, add two thirds of the olive oil in two or three additions. Knead by hand or with a mixer until the dough is silky, smooth and no longer sticky: about 5 minutes by machine or 10 minutes by hand.
 3. Make the filling: stir the remaining olive oil with the remaining honey and the cinnamon until well combined.
 4. Divide the dough in two. Roll each half into a rectangle of about 35 × 25 cm and spread it straight away with the cinnamon filling. Roll each one up from the long side. Lay the roll seam-side down, cut it in half, then into quarters, and finally cut each quarter into three equal pieces. Set the rolls cut-side up, evenly spaced, on a tray lined with baking paper (6 × 4 fit on a tray). Work quickly so the dough does not warm up too much.
 5. Cover the tray tightly with cling film and put it in the fridge overnight. The ideal temperature for the rise is about 5–6 °C, so the dough rises gently without over-proving. The timing is not critical: 8–12 hours is fine.

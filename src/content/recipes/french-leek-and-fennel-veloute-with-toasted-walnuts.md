@@ -82,16 +82,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Seasoning and fat
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning and fat
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 19.9
     fiber_g: 3.8
     sugar_g: 6.9
-    sodium_mg: 668
+    sodium_mg: 630
     availableCarb_g: 16.1
   glycemic:
     gi: 52
@@ -133,7 +123,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.8
+    nrf: 29.4
     nr: 43.9
-    lim: 15.1
+    lim: 14.5
     penalties:
       satFat: 4.5
       freeSugar: 0.4
-      sodium: 10.2
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -225,7 +215,7 @@ createdAt: "2026-12-22"
 
 1. Wash the leeks thoroughly and slice the white and light green parts into rings. Trim the fennel, setting aside the fine, anise-scented fronds for serving, and slice the bulb thinly.
 2. Heat the olive oil in a heavy-based pot. Add the leeks and fennel and sweat over medium heat for 8–10 minutes, until soft and fragrant but not coloured.
-3. Pour in 100 ml of the broth and the lemon juice and simmer for 2–3 minutes. Add the remaining hot vegetable broth, season with salt and pepper, cover and simmer gently over low heat for 15 minutes.
+3. Pour in 100 ml of the broth and the lemon juice and simmer for 2–3 minutes. Add the remaining hot vegetable broth, season with pepper, cover and simmer gently over low heat for 15 minutes.
 4. When the vegetables are completely soft, take the pot off the heat and blend the soup with a stick blender until velvety smooth. Stir in the plant-based cream, return to the heat and bring back to a simmer for a minute.
 5. Toast the roughly chopped walnuts in a dry pan until fragrant. Ladle the hot soup into deep plates, scatter with the crunchy walnuts and the reserved fennel fronds, and finish with a few drops of olive oil if you like.
 6. For an even silkier texture, pass the blended soup through a fine sieve.

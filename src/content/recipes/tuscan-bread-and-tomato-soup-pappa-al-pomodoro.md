@@ -84,16 +84,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -114,7 +104,7 @@ nutrition:
     carbs_g: 56.2
     fiber_g: 9.1
     sugar_g: 12.1
-    sodium_mg: 1196
+    sodium_mg: 1158
     availableCarb_g: 47.1
   glycemic:
     gi: 59
@@ -138,13 +128,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.6
+    nrf: 35.9
     nr: 52.6
-    lim: 17
+    lim: 16.6
     penalties:
       satFat: 3.1
       freeSugar: 1.9
-      sodium: 11.9
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
@@ -225,9 +215,9 @@ createdAt: "2026-12-22"
 
 1. Score a cross in the skin of each tomato, dip them in boiling water for a few seconds, then cool them in cold water so the skins slip off easily. Cut the tomatoes into small pieces.
 2. Heat 2 tablespoons of olive oil in a large pot over medium heat. Add the finely chopped onion and cook until translucent. Add the garlic and cook for another 1-2 minutes until fragrant.
-3. Add the tomatoes and cook for about 10 minutes, until they start to fall apart. Season with salt and pepper, and if the tomatoes are too sharp, add a drop of honey.
+3. Add the tomatoes and cook for about 10 minutes, until they start to fall apart. Season with pepper, and if the tomatoes are too sharp, add a drop of honey.
 4. Add the bread slices and stir well so the bread soaks up the tomato mixture.
 5. Pour in the vegetable broth gradually, depending on how thick you want the soup. Bring to the boil, then turn the heat down and simmer gently for 20-30 minutes, until the bread has completely broken down and the soup is creamy.
-6. Stir in the fresh basil and the remaining olive oil. Taste and add more salt and pepper if needed. Garnish with fresh basil leaves when serving.
+6. Stir in the fresh basil and the remaining olive oil. Taste and add more pepper if needed. Garnish with fresh basil leaves when serving.
 7. Stale rustic sourdough gives the best texture.
 8. The soup can be served with a little grated parmesan on top.

@@ -94,16 +94,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: ½ tsp sea salt
-    group: Peanut sauce
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 320 g quinoa, dry
     group: To serve
     quantity: 320
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 80.3
     fiber_g: 13.3
     sugar_g: 16.5
-    sodium_mg: 732
+    sodium_mg: 446
     availableCarb_g: 66.7
   glycemic:
     gi: 50
@@ -166,15 +156,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 6
-    band: moderate
-    nrf: 45
+    score: 7
+    band: high
+    nrf: 47.1
     nr: 55.5
-    lim: 10.5
+    lim: 8.4
     penalties:
       satFat: 3.4
       freeSugar: 1.7
-      sodium: 5.4
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -256,7 +246,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Heat the oven to 200°C and line a large baking sheet.
-2. Whisk the peanut butter, sriracha, coconut aminos, avocado oil, honey, ginger, warm water and salt until very smooth.
+2. Whisk the peanut butter, sriracha, coconut aminos, avocado oil, honey, ginger, warm water until very smooth.
 3. Lay the cabbage steaks on the sheet (about 6 should fit) and brush the sauce generously over both sides.
 4. Roast for 30–35 minutes, until golden brown and tender.
 5. Meanwhile rinse the quinoa and simmer it in twice its volume of water for about 15 minutes, until the water is absorbed.

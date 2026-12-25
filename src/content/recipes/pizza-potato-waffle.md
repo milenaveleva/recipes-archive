@@ -55,17 +55,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: steamed
-  - raw: ½ tsp sea salt (optional)
-    group: Waffle
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: steamed
   - raw: ½ cup tomato paste
     group: Tomato sauce
     quantity: 0.5
@@ -166,7 +155,7 @@ nutrition:
     carbs_g: 100
     fiber_g: 13.7
     sugar_g: 16.2
-    sodium_mg: 640
+    sodium_mg: 68
     availableCarb_g: 86.1
   glycemic:
     gi: 74
@@ -177,26 +166,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
     score: 8
     band: high
-    nrf: 73.3
-    nr: 82.2
-    lim: 8.8
+    nrf: 79
+    nr: 82.1
+    lim: 3.2
     penalties:
       satFat: 0.3
       freeSugar: 2.2
-      sodium: 6.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -209,7 +198,7 @@ nutrition:
     vitC: 121
     vitB6: 91
     copper: 89
-    potassium: 55
+    potassium: 54
     niacin: 45
     manganese: 44
     iron: 36
@@ -272,7 +261,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Steam the potatoes over boiling water, covered, for 15 to 20 minutes, until tender. Let them cool completely.
-2. Mash the potatoes with the garlic powder, onion powder, oregano and salt (if using) until there are no lumps.
+2. Mash the potatoes with the garlic powder, onion powder and oregano until there are no lumps.
 3. Heat a non-stick waffle iron on high, cover the plate with mashed potato, close and cook for 10 to 15 minutes, until crisp. Repeat with the rest.
 4. While the waffles cook, stir the tomato paste, oregano, thyme, honey and water together.
 5. Brown the mushrooms in a dry non-stick skillet over medium-high heat for 5 to 6 minutes, adding a splash of water if they stick.

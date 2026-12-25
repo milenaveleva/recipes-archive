@@ -45,16 +45,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dough
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: steamed
   - raw: 180 g plain firm tofu
     group: Filling
     quantity: 180
@@ -178,7 +168,7 @@ nutrition:
     carbs_g: 101.3
     fiber_g: 14.9
     sugar_g: 13.2
-    sodium_mg: 1169
+    sodium_mg: 1093
     availableCarb_g: 86.3
   glycemic:
     gi: 64
@@ -195,20 +185,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
     score: 5
     band: moderate
-    nrf: 34.9
+    nrf: 35.4
     nr: 46.5
-    lim: 11.5
+    lim: 11.1
     penalties:
       satFat: 1.9
       freeSugar: 2.4
-      sodium: 7.1
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -288,7 +278,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the dough, mix the flour with the cornstarch and salt. Carefully pour in 120–130 ml hot water and stir. Knead the dough thoroughly, wrap it in cling film and let it rest for 30 minutes.
+1. For the dough, mix the flour with the cornstarch. Carefully pour in 120–130 ml hot water and stir. Knead the dough thoroughly, wrap it in cling film and let it rest for 30 minutes.
 2. For the filling, crumble the tofu into small pieces with your hands. Finely chop the onion and spring onions. Crush the garlic, and peel and very finely chop the ginger. Heat the oil in a non-stick frying pan and fry the prepared ingredients. When they start to turn golden, add 1 tbsp of the soy sauce. Stir, then take off the heat. Fold the chopped coriander into the cooled mixture.
 3. Roll the dough out 1–2 mm thick, dusting it lightly with cornstarch so it does not stick. Cut out circles 8 cm across. Put a little filling in the middle of each circle and seal into the classic dumpling shape.
 4. Pour enough water into a steamer. When it starts to boil, set the dumplings on the steamer insert, cover and steam over a medium heat for 8 minutes.

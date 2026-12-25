@@ -63,16 +63,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 180 g fresh goat cheese
     group: Topping and garnish
     quantity: 180
@@ -147,7 +137,7 @@ nutrition:
     carbs_g: 84.6
     fiber_g: 12.3
     sugar_g: 17.6
-    sodium_mg: 755
+    sodium_mg: 183
     availableCarb_g: 72.3
   glycemic:
     gi: 66
@@ -158,8 +148,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 8
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -169,15 +159,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
+    score: 3
+    band: low
+    nrf: 23.4
     nr: 32.7
-    lim: 13.2
+    lim: 9.3
     penalties:
       satFat: 5
       freeSugar: 3
-      sodium: 5.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -190,7 +180,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 161
-    copper: 73
+    copper: 72
     thiamin: 48
     selenium: 39
     magnesium: 38
@@ -259,7 +249,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir the yeast and honey into the lukewarm water and leave for 5–10 minutes until a light foam forms on top.
-2. In a large bowl, mix the flour and salt. Pour in the activated yeast water and 1½ tablespoons of the olive oil. Knead into a smooth, elastic, slightly soft dough (about 8–10 minutes by hand or machine).
+2. In a large bowl, mix the flour. Pour in the activated yeast water and 1½ tablespoons of the olive oil. Knead into a smooth, elastic, slightly soft dough (about 8–10 minutes by hand or machine).
 3. Shape the dough into a ball, brush it thinly with olive oil, cover with a clean tea towel and leave to rise in a warm place for 45–60 minutes until doubled.
 4. Peel the red onion and slice into thin half-moons. Wash the figs, pat dry and cut into wedges or rounds. Roughly chop the walnuts and toast them lightly in a dry frying pan for 1–2 minutes until fragrant. Pick the rosemary leaves from the sprigs and chop finely.
 5. Preheat the oven to 230 °C (top and bottom heat or fan). Line a large baking tray with baking paper.

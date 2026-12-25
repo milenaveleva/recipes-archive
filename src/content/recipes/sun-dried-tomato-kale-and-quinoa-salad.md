@@ -123,16 +123,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt
-    group: Dressing
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ¼ tsp dried oregano
     group: Dressing
     quantity: 0.25
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 78.9
     fiber_g: 18.3
     sugar_g: 10.7
-    sodium_mg: 413
+    sodium_mg: 126
     availableCarb_g: 60.6
   glycemic:
     gi: 48
@@ -170,20 +160,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 7
     band: high
-    nrf: 64.8
+    nrf: 66.8
     nr: 71.4
-    lim: 6.6
+    lim: 4.6
     penalties:
       satFat: 3.6
       freeSugar: 0.2
-      sodium: 2.9
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -269,7 +259,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Rinse the quinoa and simmer it in twice its volume of water for about 15 minutes, until the water is absorbed. Fluff with a fork and leave to cool.
-2. Put the kale in a large bowl with a squeeze of the lemon juice and a pinch of the salt and massage it with your hands for a minute or two until it softens.
-3. Blend the sun-dried tomatoes, tahini, the rest of the lemon juice, the water, garlic, remaining salt and oregano until very smooth.
+2. Put the kale in a large bowl with a squeeze of the lemon juice and massage it with your hands for a minute or two until it softens.
+3. Blend the sun-dried tomatoes, tahini, the rest of the lemon juice, the water, garlic and oregano until very smooth.
 4. Add the quinoa, tomato, red onion and pistachios to the kale, pour over the dressing and toss well.
 5. Top with the avocado and serve.

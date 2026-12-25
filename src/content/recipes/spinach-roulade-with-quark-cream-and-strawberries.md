@@ -139,15 +139,6 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 889
@@ -158,7 +149,7 @@ nutrition:
     carbs_g: 75.9
     fiber_g: 7
     sugar_g: 37.5
-    sodium_mg: 258
+    sodium_mg: 220
     availableCarb_g: 68.9
   glycemic:
     gi: 60
@@ -181,13 +172,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.6
+    nrf: 16.8
     nr: 33.8
-    lim: 17.3
+    lim: 17.1
     penalties:
       satFat: 9.4
       freeSugar: 6.6
-      sodium: 1.3
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "full-fat quark"
@@ -268,7 +259,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 170 °C and line a baking tray of about 40 × 30 cm with baking paper. Put the spinach in a blender with the oil, the oat milk and the lemon juice, and blend to a smooth purée.
-2. Beat the eggs with the honey until pale and very fluffy (this takes several minutes). When the egg foam is ready, quickly stir in the spinach mixture. Mix the flour with the baking powder and salt, then fold it into the egg mixture gently with a spatula, using bottom-to-top movements.
+2. Beat the eggs with the honey until pale and very fluffy (this takes several minutes). When the egg foam is ready, quickly stir in the spinach mixture. Mix the flour with the baking powder, then fold it into the egg mixture gently with a spatula, using bottom-to-top movements.
 3. Pour the batter onto the prepared tray, smooth it out and bake in the preheated oven for about 20 minutes, or until the top is lightly golden. As soon as it comes out, turn the sponge out onto a clean tea towel and carefully peel off the baking paper. Roll up the hot sponge together with the tea towel from the shorter side and leave it to cool completely.
 4. While the sponge cools, make the cream. Beat the olive oil with the honey and vanilla, then add the quark and mix into a smooth, thick cream.
 5. Unroll the cooled sponge and spread it evenly with the cream (keep a little back for decoration). Roll it back up in the same direction as before.

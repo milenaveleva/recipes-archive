@@ -92,13 +92,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: a pinch of black pepper
     group: Ingredients
     item: a pinch of black pepper
@@ -116,7 +109,7 @@ nutrition:
     carbs_g: 25.5
     fiber_g: 1.5
     sugar_g: 1.3
-    sodium_mg: 209
+    sodium_mg: 171
     availableCarb_g: 23.9
   glycemic:
     gi: 55
@@ -140,13 +133,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.6
+    nrf: 13
     nr: 29.6
-    lim: 17.1
+    lim: 16.7
     penalties:
       satFat: 14.8
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
@@ -218,7 +211,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C and have a baking tray ready. Mix the passata with the dried oregano, a crushed garlic clove and a little salt. Slice the zucchini thinly with a knife or a mandoline.
+1. Preheat the oven to 200 °C and have a baking tray ready. Mix the passata with the dried oregano and a crushed garlic clove. Slice the zucchini thinly with a knife or a mandoline.
 2. Unroll the puff pastry together with its baking paper and spread the tomato sauce over it, leaving a border of about 1 cm free around the edge. Take the mozzarella out of its liquid, squeeze it lightly, tear it into small pieces and spread them evenly over the pastry. Lay the zucchini slices on top so they overlap slightly.
-3. Drizzle the zucchini with olive oil, brush it over the slices, then season with salt and pepper. Beat the egg in a small bowl and brush the edges of the tart with it.
+3. Drizzle the zucchini with olive oil, brush it over the slices, then season with pepper. Beat the egg in a small bowl and brush the edges of the tart with it.
 4. Bake in the preheated oven for 20 minutes, or until the edges are golden brown and crisp.

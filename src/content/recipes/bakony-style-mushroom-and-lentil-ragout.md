@@ -123,16 +123,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and thickening
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp black pepper
     group: Spices and thickening
     quantity: 1
@@ -163,7 +153,7 @@ nutrition:
     carbs_g: 63
     fiber_g: 11.3
     sugar_g: 6.5
-    sodium_mg: 1083
+    sodium_mg: 511
     availableCarb_g: 51.6
   glycemic:
     gi: 32
@@ -175,25 +165,25 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.8
-    nr: 54
-    lim: 13.2
+    score: 7
+    band: high
+    nrf: 46.8
+    nr: 53.9
+    lim: 7.2
     penalties:
       satFat: 1.6
       freeSugar: 0.2
-      sodium: 11.4
+      sodium: 5.4
     coverage: 0.97
     energySources:
       - name: "brown lentils"
@@ -273,7 +263,7 @@ createdAt: "2026-12-22"
 
 1. Rinse the lentils in cold water and drain well. Clean the cremini mushrooms and cut them into neat slices. Finely chop the onion, crush the garlic, and cut the wax pepper and the tomato into small dice.
 2. Heat the olive oil in a large pot over medium heat. Add the chopped onion, diced wax pepper and tomato and soften for 4–5 minutes until translucent and juicy. Add the crushed garlic and sliced mushrooms and fry over brisk heat for another 4–5 minutes until the mushrooms colour lightly.
-3. Take the pot off the heat, sprinkle in the sweet paprika and stir quickly. Add the rinsed lentils and the bay leaves, season with salt and pepper, then pour in the warm vegetable stock.
+3. Take the pot off the heat, sprinkle in the sweet paprika and stir quickly. Add the rinsed lentils and the bay leaves, season with pepper, then pour in the warm vegetable stock.
 4. Bring the ragout to the boil, then cover and simmer gently over low heat for about 25–30 minutes until the lentils are completely tender and the rich gravy has thickened.
 5. In a small bowl, stir the plant-based sour cream smooth with the whole-wheat flour and 1–2 ladles of the hot gravy to temper it. Pour the mixture into the pot in a thin stream and boil for 2–3 more minutes, stirring constantly, until the sauce is velvety smooth and creamy.
 6. Take off the heat, remove the bay leaves and scatter generously with finely chopped fresh parsley. Serve on its own as a one-pot meal, with fresh whole-grain sourdough bread or dumplings.

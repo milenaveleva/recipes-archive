@@ -70,13 +70,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -94,7 +87,7 @@ nutrition:
     carbs_g: 27.2
     fiber_g: 7
     sugar_g: 3.8
-    sodium_mg: 1141
+    sodium_mg: 1045
     availableCarb_g: 20.2
   glycemic:
     gi: 52
@@ -106,7 +99,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -118,13 +111,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
+    nrf: 14.1
     nr: 31.5
-    lim: 18.4
+    lim: 17.4
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 13.1
+      sodium: 12
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -187,6 +180,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Brush the bread with 1 tablespoon of the oil and toast it under a hot grill until lightly charred. Tear into bite-sized chunks.
-2. Combine the bread, tomatoes, olives and basil in a large bowl and season with salt and pepper.
-3. Whisk the rest of the oil with the balsamic vinegar and a little more salt and pepper.
+2. Combine the bread, tomatoes, olives and basil in a large bowl and season with pepper.
+3. Whisk the rest of the oil with the balsamic vinegar and a little more pepper.
 4. Pour the dressing over the salad, toss gently and serve.

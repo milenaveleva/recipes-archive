@@ -60,16 +60,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp freshly ground black pepper
     group: Pantry staples
     quantity: 1
@@ -90,7 +80,7 @@ nutrition:
     carbs_g: 14.7
     fiber_g: 7.2
     sugar_g: 8.1
-    sodium_mg: 293
+    sodium_mg: 7
     availableCarb_g: 7.3
   glycemic:
     gi: 18
@@ -102,25 +92,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 53.5
-    nr: 69.5
-    lim: 16
+    nrf: 65.5
+    nr: 69.4
+    lim: 3.9
     penalties:
       satFat: 3.5
       freeSugar: 0.2
-      sodium: 12.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "aubergines"
@@ -191,5 +181,5 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C.
 2. Put the aubergines on a baking tray and roast them in the preheated oven for about 40 minutes, until the skin is soft and wrinkled. Once roasted, halve them lengthways and carefully scoop out the flesh with a spoon. Let it cool completely, then chop it finely or mash it with a fork and put it in a bowl.
-3. Add the remaining ingredients: the tahini, lemon juice, crushed garlic, olive oil, salt and pepper. Mix well until creamy.
+3. Add the remaining ingredients: the tahini, lemon juice, crushed garlic, olive oil and pepper. Mix well until creamy.
 4. To serve, drizzle with a little more olive oil and sprinkle with fresh parsley.

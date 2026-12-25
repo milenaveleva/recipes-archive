@@ -73,16 +73,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp fine salt
-    group: Seasoning and pantry
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ¾ tsp ground black pepper
     group: Seasoning and pantry
     quantity: 0.75
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 69.9
     fiber_g: 11.7
     sugar_g: 7.3
-    sodium_mg: 635
+    sodium_mg: 158
     availableCarb_g: 58.2
   glycemic:
     gi: 46
@@ -123,26 +113,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37
+    nrf: 40.6
     nr: 45.9
-    lim: 8.9
+    lim: 5.3
     penalties:
       satFat: 4.1
       freeSugar: 0
-      sodium: 4.8
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "whole-wheat pasta (busiate or fusilli)"
@@ -154,7 +144,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 133
+    manganese: 132
     selenium: 120
     copper: 69
     vitE: 43
@@ -222,8 +212,8 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Prepare the pesto:** Put a large pot of generously salted water on to boil for the pasta. In a dry frying pan over medium heat, toast the almonds golden brown for about 2–3 minutes, until fragrant, then let them cool slightly.
-2. Halve the washed cherry tomatoes. In a small food processor (or mortar) put the toasted almonds, the peeled garlic cloves, the fresh basil leaves, a pinch of salt and ground black pepper. Chop coarsely.
+1. **Prepare the pesto:** Put a large pot of water on to boil for the pasta. In a dry frying pan over medium heat, toast the almonds golden brown for about 2–3 minutes, until fragrant, then let them cool slightly.
+2. Halve the washed cherry tomatoes. In a small food processor (or mortar) put the toasted almonds, the peeled garlic cloves, the fresh basil leaves and a pinch of ground black pepper. Chop coarsely.
 3. Add the halved cherry tomatoes and the 60 ml of extra virgin olive oil and pulse into a creamy but still slightly chunky pesto. Finally stir in half of the grated Parmesan.
 4. **Cook and assemble:** In the boiling water, cook the pasta for 1 minute less than the packet says, so that it stays perfectly al dente. Before draining, scoop out a small cup (about 50–80 ml) of the cooking water.
 5. Immediately tip the hot, drained pasta into a large bowl or pan and pour over the fresh, raw Sicilian tomato and almond pesto. Add a little warm cooking water and toss thoroughly, so that the sauce coats the pasta beautifully.

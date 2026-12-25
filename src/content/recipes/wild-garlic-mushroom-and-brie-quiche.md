@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp salt
-    group: Pantry staples
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 30 ml water
     group: Pantry staples
     quantity: 30
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 22
     fiber_g: 3
     sugar_g: 2
-    sodium_mg: 279
+    sodium_mg: 136
     availableCarb_g: 19
   glycemic:
     gi: 56
@@ -143,7 +133,7 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -155,13 +145,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.9
+    nrf: 22.5
     nr: 32.1
-    lim: 11.2
+    lim: 9.7
     penalties:
       satFat: 8
       freeSugar: 0.2
-      sodium: 3.1
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -241,11 +231,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the pastry, put the flour, salt and honey in a food processor. Pulse a few times to combine.
+1. For the pastry, put the flour and honey in a food processor. Pulse a few times to combine.
 2. Add the 6½ tablespoons of olive oil and process until the mixture looks like damp sand.
 3. Beat one egg with 1 tablespoon of water. With the machine running, drizzle it into the pastry. If it is too dry, add a little more water; if too wet, a little more flour. Shape into a disc, wrap in cling film and chill for 30 minutes.
 4. Preheat the oven to 200 °C. Roll the pastry out to about half a centimetre thick and press it into a 28 cm pie dish. Trim the excess edges.
-5. For the filling, beat the remaining 5 eggs with the cooking cream, salt and pepper in a bowl.
+5. For the filling, beat the remaining 5 eggs with the cooking cream and pepper in a bowl.
 6. Heat the 2 tablespoons of olive oil in a frying pan and sauté the sliced mushrooms and the chopped white and light green parts of the wild garlic (about 7–10 minutes), until the mushroom juices have evaporated.
 7. Pour the egg mixture into the pastry case. Spread the sautéed mushrooms and wild garlic evenly over it. Decorate the top with whole mushrooms, the remaining wild garlic and the diced brie.
 8. Bake for 30–35 minutes, until the quiche has risen and is golden brown.

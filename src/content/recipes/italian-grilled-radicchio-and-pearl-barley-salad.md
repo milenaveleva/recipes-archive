@@ -81,16 +81,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ¾ tsp ground black pepper
     group: Dressing and seasoning
     quantity: 0.75
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 68.3
     fiber_g: 7.4
     sugar_g: 7.3
-    sodium_mg: 763
+    sodium_mg: 190
     availableCarb_g: 61
   glycemic:
     gi: 58
@@ -122,26 +112,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 7
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
     score: 2
     band: poor
-    nrf: 11.4
+    nrf: 15.8
     nr: 24.7
-    lim: 13.3
+    lim: 8.9
     penalties:
       satFat: 6
       freeSugar: 1.5
-      sodium: 5.8
+      sodium: 1.4
     coverage: 0.92
     energySources:
       - name: "pearl barley"
@@ -218,9 +208,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the pearl barley under cold water, then cook it in plenty of lightly salted boiling water until tender but still chewy, about 25–30 minutes. Drain and let it cool until warm.
+1. Rinse the pearl barley under cold water, then cook it in plenty of boiling water until tender but still chewy, about 25–30 minutes. Drain and let it cool until warm.
 2. Toast the walnuts in a dry pan for a few minutes until fragrant, then set aside and chop roughly.
 3. Toss the radicchio leaves or wedges with a little olive oil and sear them in a hot griddle pan for 1–2 minutes, so the edges caramelise slightly and lose their raw bitterness. Cut into bite-sized pieces.
-4. In a small bowl whisk the remaining olive oil with the balsamic vinegar, honey, salt and freshly ground black pepper.
+4. In a small bowl whisk the remaining olive oil with the balsamic vinegar, honey and freshly ground black pepper.
 5. In a large salad bowl toss the warm barley with the grilled radicchio and the dressing. Crumble the gorgonzola on top, scatter with the toasted walnuts and serve warm or at room temperature.
 6. Grilling gives the radicchio a sweet, smoky note that contrasts beautifully with the salty, creamy gorgonzola and the tangy balsamic.

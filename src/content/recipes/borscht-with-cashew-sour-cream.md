@@ -104,13 +104,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 3 g dill, fresh, roughly chopped, to serve
     quantity: 3
     unit: g
@@ -161,14 +154,6 @@ ingredients:
     fdcId: 84005972
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Cashew sour cream
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 404
@@ -179,7 +164,7 @@ nutrition:
     carbs_g: 58.3
     fiber_g: 10.6
     sugar_g: 23.6
-    sodium_mg: 1456
+    sodium_mg: 1170
     availableCarb_g: 47.8
   glycemic:
     gi: 48
@@ -191,7 +176,7 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -203,13 +188,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
+    nrf: 45.8
     nr: 64.7
-    lim: 22
+    lim: 18.9
     penalties:
       satFat: 3.7
       freeSugar: 2.7
-      sodium: 15.7
+      sodium: 12.6
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -292,7 +277,7 @@ updatedAt: "2026-12-22"
 
 1. Put the beetroot, carrot and onion in a large non-stick pot over medium-high heat and cook, stirring, for 8–10 minutes until they start to soften. Add the garlic and potato and cook for 1 minute more.
 2. Pour in the broth, add the bay leaf and bring to the boil. Lower the heat and simmer uncovered for 20–25 minutes, adding the cabbage for the last 15 minutes, until all the vegetables are tender. Thin with more broth or water if you like.
-3. Take the pot off the heat, remove the bay leaf and stir in the lemon juice, honey and salt. Taste: the soup should be gently sweet and sour.
-4. For the cashew sour cream, blend the drained cashews with the water, lemon juice, mustard powder and salt until completely smooth, adding water as needed.
+3. Take the pot off the heat, remove the bay leaf and stir in the lemon juice and honey. Taste: the soup should be gently sweet and sour.
+4. For the cashew sour cream, blend the drained cashews with the water, lemon juice and mustard powder until completely smooth, adding water as needed.
 5. Serve the soup in bowls with a spoonful of cashew cream and plenty of dill.
 6. Parsley can replace the dill.

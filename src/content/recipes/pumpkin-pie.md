@@ -25,16 +25,6 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp salt
-    group: Pastry
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 5.5 tbsp extra virgin olive oil
     group: Pastry
     quantity: 5.5
@@ -159,7 +149,7 @@ nutrition:
     carbs_g: 41.2
     fiber_g: 1.4
     sugar_g: 25.4
-    sodium_mg: 85
+    sodium_mg: 28
     availableCarb_g: 39.7
   glycemic:
     gi: 63
@@ -183,13 +173,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.5
+    nrf: 15.3
     nr: 29.5
-    lim: 15
+    lim: 14.1
     penalties:
       satFat: 3.6
       freeSugar: 10.1
-      sodium: 1.2
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -236,7 +226,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -254,7 +243,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pastry: whisk the rice flour and salt in a large bowl, drizzle in the olive oil and rub it through with your fingertips until the mixture looks like fine crumbs.
+1. Pastry: whisk the rice flour in a large bowl, drizzle in the olive oil and rub it through with your fingertips until the mixture looks like fine crumbs.
 2. Stir in the iced water a tablespoon at a time with a wooden spoon, using only as much as you need for the crumbs to clump together.
 3. Gather the dough into a disc about 1 cm thick, wrap it and chill for at least 30 minutes (or up to 2 days).
 4. Roll the pastry out on a lightly floured surface to fit your pie tin and ease it in so the edges just hang over. Patch any cracks with trimmings from the overhang.

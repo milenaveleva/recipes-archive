@@ -107,15 +107,6 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 1
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -135,7 +126,7 @@ nutrition:
     carbs_g: 77.5
     fiber_g: 8.1
     sugar_g: 7.7
-    sodium_mg: 678
+    sodium_mg: 487
     availableCarb_g: 69.4
   glycemic:
     gi: 55
@@ -146,26 +137,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
     score: 4
     band: low
-    nrf: 30
+    nrf: 30.7
     nr: 37.6
-    lim: 7.6
+    lim: 6.9
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 2.7
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "salmon fillets"
@@ -244,8 +235,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. For the rice and peas, soften the onion in the oil, season with salt, sprinkle in the rice and after 1-2 minutes of toasting add the peas.
+1. For the rice and peas, soften the onion in the oil, sprinkle in the rice and after 1-2 minutes of toasting add the peas.
 2. Stir, pour in the broth and, once it boils, cook covered for 30-35 minutes (brown basmati needs about 2-2.25 times its volume of liquid; add a splash more if it dries out), then turn off the heat and leave the lid on for 10 minutes until serving.
-3. Rub the salmon with the lemon juice, salt and pepper and cook it in the olive oil in a pan on the grill over medium heat for about 10 minutes until done.
-4. For the sauce, fry the onion in olive oil, add the thyme, mustard and cream, season with salt and pepper and bring to a boil, then turn off the heat and stir in the fresh lemon juice. Then you are ready to serve.
+3. Rub the salmon with the lemon juice and pepper and cook it in the olive oil in a pan on the grill over medium heat for about 10 minutes until done.
+4. For the sauce, fry the onion in olive oil, add the thyme, mustard and cream, season with pepper and bring to a boil, then turn off the heat and stir in the fresh lemon juice. Then you are ready to serve.
 5. If salmon is on offer on the site, it is worth buying several pieces and freezing them in portions, so you can save money.

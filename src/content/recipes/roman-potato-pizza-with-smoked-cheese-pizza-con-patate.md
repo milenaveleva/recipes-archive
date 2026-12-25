@@ -54,16 +54,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 1¼ tsp salt
-    group: Pizza dough
-    quantity: 1.25
-    unit: tsp
-    item: salt
-    grams: 7.5
-    milliliters: 6.161149999999999
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 250 g waxy potatoes
     group: Topping and seasoning
     quantity: 250
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 153.5
     fiber_g: 23.1
     sugar_g: 3.6
-    sodium_mg: 2056
+    sodium_mg: 626
     availableCarb_g: 130.4
   glycemic:
     gi: 70
@@ -152,26 +142,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 9
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.5
+    nrf: 28.5
     nr: 39.2
-    lim: 15.7
+    lim: 10.8
     penalties:
       satFat: 8.4
       freeSugar: 0.2
-      sodium: 7.2
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -184,7 +174,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 291
-    copper: 110
+    copper: 109
     selenium: 98
     phosphorus: 93
     zinc: 90
@@ -257,10 +247,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir the yeast and the honey into the lukewarm water and leave for 5 minutes until lightly frothy.
-2. In a large mixing bowl, combine the whole-wheat flour with 5 g of the salt. Add the frothy yeast water and 10 ml of the olive oil and knead into a soft, elastic dough.
+2. In a large mixing bowl, combine the whole-wheat flour. Add the frothy yeast water and 10 ml of the olive oil and knead into a soft, elastic dough.
 3. Shape the dough into a ball, put it in an oiled bowl, cover with a damp tea towel and leave to rise at room temperature for 60 minutes, until doubled.
 4. Preheat the oven to 230 °C (top and bottom heat or fan). Scrub the potatoes and slice them paper-thin with a mandoline or sharp knife. Soak them in cold water for 10 minutes to remove excess starch, then pat completely dry with paper towels.
-5. Toss the potato slices with 10 ml of olive oil, the finely crushed garlic, the remaining 2 g of salt and the freshly ground black pepper.
+5. Toss the potato slices with 10 ml of olive oil, the finely crushed garlic and the freshly ground black pepper.
 6. Place the risen dough on a lightly oiled or paper-lined baking tray and press it out evenly with your fingertips into a rectangle or oval.
 7. Scatter the torn mozzarella and the strips of smoked parenica over the dough. Cover with the seasoned potato slices, slightly overlapping, then sprinkle with the fresh rosemary leaves and drizzle with the remaining 10 ml of olive oil.
 8. Bake on the lower-middle shelf of the hot oven for 15–18 minutes, until the base and edges are golden and crisp, the potato edges are browned and the smoked cheese has melted.

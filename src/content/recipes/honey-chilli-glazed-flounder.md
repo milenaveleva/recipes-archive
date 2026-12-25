@@ -111,15 +111,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 320
@@ -130,7 +121,7 @@ nutrition:
     carbs_g: 25.5
     fiber_g: 1.4
     sugar_g: 19.8
-    sodium_mg: 1367
+    sodium_mg: 1291
     availableCarb_g: 24
   glycemic:
     gi: 36
@@ -154,13 +145,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
+    nrf: 35.5
     nr: 66.7
-    lim: 32.3
+    lim: 31.2
     penalties:
       satFat: 2.3
       freeSugar: 11.4
-      sodium: 18.6
+      sodium: 17.6
     coverage: 1
     energySources:
       - name: "flounder fillets"
@@ -232,7 +223,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the fish fillets, pat them dry and season lightly with salt. In a small bowl, mix the honey, soy sauce, lemon juice, crushed garlic, finely chopped fresh chilli and chilli flakes into a glaze.
+1. Rinse the fish fillets, pat them dry. In a small bowl, mix the honey, soy sauce, lemon juice, crushed garlic, finely chopped fresh chilli and chilli flakes into a glaze.
 2. Heat the oil in a frying pan and quickly sear the fish (skin side down, if it has skin).
 3. Pour the glaze over the fish, add the lemon slices and cook for about 3 minutes on each side. Then lift the fish out of the pan.
 4. Stir the chopped parsley into the glaze left in the pan and let it bubble and reduce for a few minutes, until it is as thick as honey.

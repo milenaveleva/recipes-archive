@@ -51,11 +51,11 @@ ingredients:
     fdcId: 171327
     matchConfidence: medium
     cooking: baked
-  - raw: salt and black pepper, to taste
-    item: salt and black pepper
+  - raw: black pepper, to taste
+    item: black pepper
     note: to taste
-    grams: 1
-    fdcId: 94402918
+    grams: 0.5
+    fdcId: 170931
     matchConfidence: medium
     cooking: baked
   - raw: 320 g farro, dry
@@ -168,15 +168,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 507
-    energyKj: 2123
+    energyKcal: 508
+    energyKj: 2124
     protein_g: 21.9
     fat_g: 11.8
     satFat_g: 1.9
     carbs_g: 88.8
     fiber_g: 18.2
     sugar_g: 10.7
-    sodium_mg: 252
+    sodium_mg: 157
     availableCarb_g: 68.5
   glycemic:
     gi: 56
@@ -196,17 +196,17 @@ nutrition:
     score: -1.2
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.21
+    aromaticAdjustment: -0.23
   balance:
     score: 8
     band: high
-    nrf: 70.6
+    nrf: 71.4
     nr: 74.7
-    lim: 4.1
+    lim: 3.3
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 2.2
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "farro"
@@ -219,7 +219,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 246
-    manganese: 145
+    manganese: 146
     vitC: 106
     copper: 87
     folate: 56
@@ -292,8 +292,8 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Heat the oven to 200 °C and lightly oil a baking sheet. Toss the cauliflower with the paprika, garlic powder, onion powder, salt and pepper and roast for 20 minutes until tender.
+2. Heat the oven to 200 °C and lightly oil a baking sheet. Toss the cauliflower with the paprika, garlic powder, onion powder and pepper and roast for 20 minutes until tender.
 3. Meanwhile rinse the farro and simmer it in plenty of water for 25–30 minutes until tender, then drain.
-4. In the same pan used for the farro, heat a splash of water and cook the kale and garlic with a pinch of salt and pepper for about 5 minutes, until wilted.
+4. In the same pan used for the farro, heat a splash of water and cook the kale and garlic with a pinch of pepper for about 5 minutes, until wilted.
 5. For the pesto, blend the avocado, basil, spinach, lemon juice, garlic and walnuts until smooth, adding a couple of tablespoons of water if needed.
 6. Divide the farro, kale, beans, cauliflower and sauerkraut between four bowls, spoon over the avocado pesto and scatter with spring onions.

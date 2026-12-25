@@ -68,16 +68,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: raw
-  - raw: pinch of sea salt (optional)
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    note: optional
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 187
@@ -88,7 +78,7 @@ nutrition:
     carbs_g: 10.8
     fiber_g: 3.5
     sugar_g: 1.9
-    sodium_mg: 66
+    sodium_mg: 28
     availableCarb_g: 7.3
   glycemic:
     gi: 20
@@ -112,13 +102,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.8
+    nrf: 35.7
     nr: 42.1
-    lim: 7.3
+    lim: 6.4
     penalties:
       satFat: 5.6
       freeSugar: 0.2
-      sodium: 1.5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "tahini"
@@ -192,7 +182,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Put the zucchini, garlic, cumin, lemon juice and tahini in a blender and blend on high until completely smooth.
-2. Taste, then season with red pepper flakes and salt if you like.
+2. Taste, then season with red pepper flakes.
 3. Serve as a dip with raw vegetables, or spoon into romaine leaves with tomato, sprouts and spring onion and roll up.
 4. A few leaves of dill, basil or cilantro blended in change the character of the dip.
 5. Good dippers: cucumber, cauliflower, broccoli, asparagus, bell pepper or raw sweet potato sticks.

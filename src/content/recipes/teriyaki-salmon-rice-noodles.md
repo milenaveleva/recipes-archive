@@ -232,7 +232,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Soak the rice noodles in hot, lightly salted water as directed on the packet (about 5–7 minutes), then drain and rinse with cold water.
+1. Soak the rice noodles in hot water as directed on the packet (about 5–7 minutes), then drain and rinse with cold water.
 2. Cut the salmon fillet into bite-sized cubes. In a small bowl, mix the soy sauce, honey, grated ginger and finely crushed garlic.
 3. Heat the sesame oil in a large frying pan or wok over medium-high heat. Add the salmon cubes and brown them all over for 2–3 minutes, until they have a nice golden crust.
 4. Add the trimmed sugar snap peas and the thinly sliced white part of the spring onions to the salmon and stir-fry for another 1–2 minutes, so the vegetables stay crisp.

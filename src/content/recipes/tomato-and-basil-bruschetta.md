@@ -68,13 +68,6 @@ ingredients:
     fdcId: 94096830
     matchConfidence: medium
     cooking: grilled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -92,7 +85,7 @@ nutrition:
     carbs_g: 36.4
     fiber_g: 6.2
     sugar_g: 4
-    sodium_mg: 434
+    sodium_mg: 338
     availableCarb_g: 30.2
   glycemic:
     gi: 56
@@ -116,13 +109,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.6
+    nrf: 30
     nr: 39
-    lim: 10.4
+    lim: 9
     penalties:
       satFat: 3.8
       freeSugar: 0.3
-      sodium: 6.3
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "slices whole-grain spelt sourdough bread"
@@ -182,6 +175,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the tomato, basil, vinegar, honey and 1 tbsp of the oil in a bowl and season with salt and pepper.
+1. Mix the tomato, basil, vinegar, honey and 1 tbsp of the oil in a bowl and season with pepper.
 2. Heat the grill to medium-high, lay the bread on a baking tray and toast for 1–2 minutes a side until golden.
 3. Put the toast on plates, drizzle with the remaining oil, spoon the tomato mixture over and serve.

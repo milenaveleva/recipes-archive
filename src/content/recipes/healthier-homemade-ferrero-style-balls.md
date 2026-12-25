@@ -96,16 +96,6 @@ ingredients:
     fdcId: 170581
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 174
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 25.5
     fiber_g: 2
     sugar_g: 9.4
-    sodium_mg: 30
+    sodium_mg: 5
     availableCarb_g: 23.5
   glycemic:
     gi: 73
@@ -139,13 +129,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1
+    nrf: 1.6
     nr: 24.9
-    lim: 23.9
+    lim: 23.3
     penalties:
       satFat: 6.8
       freeSugar: 16.3
-      sodium: 0.7
+      sodium: 0.1
     coverage: 0.62
     energySources:
       - name: "cocoa puffed crispbreads"
@@ -188,7 +178,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Atkinson 2021 GI tables
@@ -205,8 +194,7 @@ createdAt: "2026-12-22"
 1. Crush the cocoa crispbreads by hand or in a bag until coarse (not completely powdered).
 2. Add the cocoa powder, the peanut butter and the honey.
 3. Add a teaspoon of vanilla extract.
-4. Add a pinch of salt; it brings out the sweet flavours.
-5. Mix together, and if the mixture is too dry add a very little almond milk, just enough for it to hold its shape.
-6. With wet hands shape small balls.
-7. Dip the balls in melted dark chocolate and sprinkle the tops with chopped hazelnuts.
-8. Chill in the fridge for 20 minutes to set completely.
+4. Mix together, and if the mixture is too dry add a very little almond milk, just enough for it to hold its shape.
+5. With wet hands shape small balls.
+6. Dip the balls in melted dark chocolate and sprinkle the tops with chopped hazelnuts.
+7. Chill in the fridge for 20 minutes to set completely.

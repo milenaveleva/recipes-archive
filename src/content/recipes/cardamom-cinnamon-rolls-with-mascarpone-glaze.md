@@ -73,16 +73,6 @@ ingredients:
     fdcId: 170919
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Dough and filling
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 60 g honey
     group: Dough and filling
     quantity: 60
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 73.4
     fiber_g: 9.6
     sugar_g: 16.7
-    sodium_mg: 51
+    sodium_mg: 26
     availableCarb_g: 63.8
   glycemic:
     gi: 67
@@ -154,13 +144,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.8
+    nrf: 14
     nr: 24.5
-    lim: 10.7
+    lim: 10.6
     penalties:
       satFat: 5.8
       freeSugar: 4.6
-      sodium: 0.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -237,7 +227,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the dried yeast in a small bowl with 1 teaspoon of the 38 g honey and 1 tablespoon of the flour. Add a little of the milk, warmed until lukewarm (about 50 ml of the 280 ml), stir, and leave in a warm place to activate for 10 minutes.
-2. When the yeast is active, mix the rest of the 38 g honey, the flour, the cardamom and the salt in a large bowl. Add half of the olive oil, the activated yeast and most of the lukewarm milk (about 200 ml, keeping 2 tablespoons back for the glaze).
+2. When the yeast is active, mix the rest of the 38 g honey, the flour and the cardamom in a large bowl. Add half of the olive oil, the activated yeast and most of the lukewarm milk (about 200 ml, keeping 2 tablespoons back for the glaze).
 3. Knead the dough by hand or in a stand mixer for at least 10 minutes. Well-worked dough is elastic, glossy, smooth and only slightly sticky.
 4. Cover the bowl with a clean tea towel and leave in a warm place for about 1 hour, until doubled in size. Give it another 20 minutes if needed.
 5. Meanwhile, make the cinnamon filling: mix the remaining olive oil with the 60 g honey and the ground cinnamon into a thick paste.

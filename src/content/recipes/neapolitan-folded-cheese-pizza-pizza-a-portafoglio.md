@@ -50,15 +50,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp extra virgin olive oil
     quantity: 2
     unit: tbsp
@@ -112,7 +103,7 @@ nutrition:
     carbs_g: 112
     fiber_g: 16.7
     sugar_g: 2.4
-    sodium_mg: 2098
+    sodium_mg: 953
     availableCarb_g: 95.3
   glycemic:
     gi: 66
@@ -124,24 +115,24 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 17
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.8
+    score: 3
+    band: low
+    nrf: 23.1
     nr: 37.7
-    lim: 19
+    lim: 14.5
     penalties:
       satFat: 10.7
       freeSugar: 0.2
-      sodium: 8.1
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -202,7 +193,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -215,7 +205,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the honey and the dried yeast into the lukewarm water and leave to activate for 5–10 minutes. In a large bowl, mix the whole-wheat flour with the salt, then pour in the yeasty water and half of the olive oil (1 tablespoon).
+1. Stir the honey and the dried yeast into the lukewarm water and leave to activate for 5–10 minutes. In a large bowl, mix the whole-wheat flour, then pour in the yeasty water and half of the olive oil (1 tablespoon).
 2. Knead the dough until smooth, elastic and glossy (about 8–10 minutes by hand). Lightly oil a bowl, put the ball of dough in it, cover with a tea towel and leave at room temperature to double in size, about 60 minutes.
 3. Preheat the oven to its highest setting (250 °C), top and bottom heat or fan. If you have a pizza stone or a baking tray, heat it in the oven too.
 4. Divide the risen dough into two equal pieces and, on a lightly floured surface, gently stretch each by hand into a round base, leaving a small rim.

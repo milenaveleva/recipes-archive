@@ -93,16 +93,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Cake
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp water
     group: Cake
     quantity: 2
@@ -155,7 +145,7 @@ nutrition:
     carbs_g: 39.9
     fiber_g: 4.8
     sugar_g: 10.5
-    sodium_mg: 155
+    sodium_mg: 116
     availableCarb_g: 35
   glycemic:
     gi: 58
@@ -178,13 +168,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.2
+    nrf: 23.8
     nr: 33.7
-    lim: 10.5
+    lim: 9.9
     penalties:
       satFat: 3.2
       freeSugar: 4.7
-      sodium: 2.7
+      sodium: 2
     coverage: 0.64
     energySources:
       - name: "whole-grain spelt flour"
@@ -249,7 +239,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and line a small baking tin (about 15 × 15 cm) with baking paper.
-2. In a medium bowl, mix the flour, baking powder, cardamom and a pinch of salt. Add the kefir, egg white, rapeseed oil, finely grated lemon zest, 2 tbsp water and the vanilla extract, and mix into a smooth batter.
+2. In a medium bowl, mix the flour, baking powder and cardamom. Add the kefir, egg white, rapeseed oil, finely grated lemon zest, 2 tbsp water and the vanilla extract, and mix into a smooth batter.
 3. Pour the batter into the prepared tin and bake at 170–180 °C for about 30–35 minutes.
 4. While the cake bakes, make the fruit sauce. In a small saucepan, bring the forest fruits to the boil with 2 tbsp water and the honey, then simmer over low to medium heat for about 5 minutes until thickened.
 5. Take the cake out of the oven and let it cool for at least 30 minutes. To serve, pour the warm fruit sauce over it.

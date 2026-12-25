@@ -34,16 +34,6 @@ ingredients:
     fdcId: 175042
     matchConfidence: high
     cooking: steamed
-  - raw: 1¾ tsp salt
-    group: Buns
-    quantity: 1.75
-    unit: tsp
-    item: salt
-    grams: 10
-    milliliters: 8.62561
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: steamed
   - raw: 150 ml lukewarm water
     group: Buns
     quantity: 150
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 45.6
     fiber_g: 7
     sugar_g: 0.7
-    sodium_mg: 520
+    sodium_mg: 43
     availableCarb_g: 38.6
   glycemic:
     gi: 69
@@ -132,24 +122,24 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: 0
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.9
+    score: 5
+    band: moderate
+    nrf: 39.2
     nr: 40.7
-    lim: 9.9
+    lim: 1.4
     penalties:
       satFat: 0.7
       freeSugar: 0
-      sodium: 9.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -165,8 +155,8 @@ nutrition:
     magnesium: 22
     zinc: 21
     phosphorus: 20
-    iron: 15
     vitB6: 14
+    iron: 14
     pantothenicAcid: 10
     folate: 10
   processing:
@@ -196,7 +186,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -211,7 +200,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heap the flour on the work surface and make a well in the middle. Add the salt, the crumbled fresh yeast and the lukewarm water.
+1. Heap the flour on the work surface and make a well in the middle. Add the crumbled fresh yeast and the lukewarm water.
 2. Work everything together thoroughly until you have a smooth, elastic dough. Leave to rise in a warm place.
 3. Shape the dough into 8 flat ovals and steam them for 10–15 minutes for the classic soft bao texture (or bake at 180 °C for 10–15 minutes).
 4. Cut each bun open so it stays joined at one end.

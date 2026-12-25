@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pan pizza dough
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 190 ml lukewarm water
     group: Pan pizza dough
     quantity: 190
@@ -154,7 +144,7 @@ nutrition:
     carbs_g: 119.5
     fiber_g: 18.1
     sugar_g: 6.1
-    sodium_mg: 2294
+    sodium_mg: 1149
     availableCarb_g: 101.4
   glycemic:
     gi: 63
@@ -166,25 +156,25 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: D
-    points: 14
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 2
-    band: poor
-    nrf: 18.5
+    score: 3
+    band: low
+    nrf: 22.3
     nr: 38.5
-    lim: 20
+    lim: 16.2
     penalties:
       satFat: 11.8
       freeSugar: 0.5
-      sodium: 7.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -245,7 +235,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -259,9 +248,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the flour, yeast, salt and honey. Add the lukewarm water and 1 tablespoon of olive oil and knead into a smooth, elastic dough. Cover and leave at room temperature for 40–50 minutes until doubled.
+1. In a bowl, mix the flour, yeast and honey. Add the lukewarm water and 1 tablespoon of olive oil and knead into a smooth, elastic dough. Cover and leave at room temperature for 40–50 minutes until doubled.
 2. Grease a 24–26 cm ovenproof frying pan generously with the remaining 2 tablespoons of olive oil. Put the risen dough in the pan and gently press it out to the edges with your fingertips so it fills the pan evenly. Cover and leave to rise for another 30 minutes in the pan.
-3. Preheat the oven to 230 °C. Season the passata with a pinch of salt and the dried oregano and spread it evenly over the risen dough, right to the edges.
+3. Preheat the oven to 230 °C. Season the passata with the dried oregano and spread it evenly over the risen dough, right to the edges.
 4. Sprinkle generously with the grated gouda and the torn mozzarella, then with the freshly grated Parmesan. Make sure cheese reaches the very edge of the dough: against the side of the pan it forms an irresistibly crisp, caramelised cheese crust.
 5. Put the pan on the lower-middle shelf of the oven and bake for 15–18 minutes until the base is golden and crisp and the cheeses on top are bubbling and browned.
 6. Take out of the oven, leave to cool in the pan for 3–4 minutes, then slide onto a board. Scatter with fresh basil leaves, cut into wedges and serve hot.

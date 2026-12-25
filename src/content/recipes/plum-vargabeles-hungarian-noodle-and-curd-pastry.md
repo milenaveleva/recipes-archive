@@ -128,16 +128,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pastry and plum layer
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 605
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 76.1
     fiber_g: 5.3
     sugar_g: 31.5
-    sodium_mg: 309
+    sodium_mg: 284
     availableCarb_g: 69.9
   glycemic:
     gi: 54
@@ -160,7 +150,7 @@ nutrition:
     measuredGiPct: 60
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -171,13 +161,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.9
+    nrf: 8.1
     nr: 24.4
-    lim: 16.5
+    lim: 16.3
     penalties:
       satFat: 6.9
       freeSugar: 7.4
-      sodium: 2.2
+      sodium: 2
     coverage: 1
     energySources:
       - name: "quark"
@@ -236,7 +226,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
@@ -254,7 +243,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the plums thoroughly, halve and stone them, then cut into wedges. Sprinkle with the vanilla extract and ground cinnamon and set aside so the flavours blend.
-2. Bring a pan of water to the boil with a pinch of salt. Add the whole-wheat vermicelli and cook for just 2–3 minutes so it stays half-firm (al dente). Drain and toss with 1 tablespoon of the olive oil so the strands do not stick together.
+2. Bring a pan of water to the boil. Add the whole-wheat vermicelli and cook for just 2–3 minutes so it stays half-firm (al dente). Drain and toss with 1 tablespoon of the olive oil so the strands do not stick together.
 3. Separate the eggs. Beat the yolks with the honey and the finely grated zest of the well-washed lemon until creamy.
 4. Add the sieved quark and the plant-based sour cream to the yolk mixture and stir until smooth. Fold in the oiled vermicelli.
 5. Whisk the egg whites to stiff peaks in a clean bowl, then fold them gently into the curd and noodle mixture so the foam does not collapse.
@@ -263,5 +252,5 @@ createdAt: "2026-12-22"
 8. Fold back the overhanging filo edges, then cover the top with the remaining 4 sheets of filo, brushing each thinly with olive oil. Brush the top sheet well with olive oil.
 9. Bake in the preheated oven for 35–40 minutes until golden and crisp. Leave to cool until lukewarm, then drizzle with honey and cut into squares.
 10. Do not cook the vermicelli fully soft: 2–3 minutes in rapidly boiling water is enough, as it finishes softening in the oven while soaking up the juices of the curd cream.
-11. Whisk the egg whites to stiff peaks with a pinch of salt, then fold them gently into the curd mixture so the pastry stays light and soft.
+11. Whisk the egg whites to stiff peaks, then fold them gently into the curd mixture so the pastry stays light and soft.
 12. Slice it while lukewarm so the layers hold together nicely.

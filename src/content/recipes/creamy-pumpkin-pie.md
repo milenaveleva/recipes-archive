@@ -92,16 +92,6 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: ⅓ tsp salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 332
@@ -112,7 +102,7 @@ nutrition:
     carbs_g: 42.1
     fiber_g: 1.3
     sugar_g: 23.8
-    sodium_mg: 199
+    sodium_mg: 104
     availableCarb_g: 40.7
   glycemic:
     gi: 58
@@ -124,7 +114,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +126,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.4
+    nrf: 15.6
     nr: 35.3
-    lim: 20.9
+    lim: 19.7
     penalties:
       satFat: 5.9
       freeSugar: 12.4
-      sodium: 2.6
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
@@ -216,7 +206,7 @@ createdAt: "2026-12-22"
 4. Roast for about 40 minutes until completely soft.
 5. Take it out of the oven, scoop the flesh from the skin, put it in a blender and blend until smooth. Add a little water if needed, but keep the purée thick.
 6. Turn the oven up to 220 °C.
-7. Blend or whisk the pumpkin purée, honey, plant cream, eggs, cinnamon, ginger, nutmeg and salt until completely smooth.
+7. Blend or whisk the pumpkin purée, honey, plant cream, eggs, cinnamon, ginger and nutmeg until completely smooth.
 8. Line a pie dish with the puff pastry.
 9. Pour the pumpkin mixture into the lined dish and bake for 15 minutes.
 10. After 15 minutes turn the oven down to 175 °C and bake for about another 40 minutes.

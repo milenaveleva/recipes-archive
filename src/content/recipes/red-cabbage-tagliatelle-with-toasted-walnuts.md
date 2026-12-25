@@ -92,16 +92,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Pantry
     quantity: 0.5
@@ -132,7 +122,7 @@ nutrition:
     carbs_g: 71
     fiber_g: 10.7
     sugar_g: 8.2
-    sodium_mg: 816
+    sodium_mg: 244
     availableCarb_g: 60.3
   glycemic:
     gi: 47
@@ -143,8 +133,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -154,15 +144,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 4
-    band: low
-    nrf: 28.5
+    score: 5
+    band: moderate
+    nrf: 32.5
     nr: 38.7
-    lim: 10.3
+    lim: 6.3
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 5.7
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
@@ -174,7 +164,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 141
+    manganese: 140
     selenium: 121
     copper: 71
     vitC: 54
@@ -249,8 +239,8 @@ createdAt: "2026-12-22"
 1. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant, then tip into a small bowl and chop roughly.
 2. Trim the red cabbage, cut out the core and slice the leaves into very thin strips. Thinly slice the garlic and finely chop the rosemary leaves.
 3. In a large frying pan, heat the 3 tablespoons of olive oil with half of the remaining olive oil. Add the sliced garlic and chopped rosemary and fry for 1 minute until fragrant.
-4. Add the shredded red cabbage, season with salt and pepper and fry-braise over medium heat for 8–10 minutes until it collapses and starts to caramelise lightly. Then add the balsamic vinegar, which gives the cabbage a deep purple colour and a pleasant sweet-sour note.
-5. Meanwhile, bring a large pot of plenty of salted water to the boil and cook the tagliatelle 1 minute less than the packet says, until al dente. Before draining, scoop out a mugful (about 200 ml) of the starchy cooking water.
+4. Add the shredded red cabbage, season with pepper and fry-braise over medium heat for 8–10 minutes until it collapses and starts to caramelise lightly. Then add the balsamic vinegar, which gives the cabbage a deep purple colour and a pleasant sweet-sour note.
+5. Meanwhile, bring a large pot of water to the boil and cook the tagliatelle 1 minute less than the packet says, until al dente. Before draining, scoop out a mugful (about 200 ml) of the starchy cooking water.
 6. Lift the cooked pasta straight into the pan with the caramelised cabbage. Add the rest of the olive oil and about 100–150 ml of the hot cooking water.
 7. Over medium heat, toss and stir constantly for 1–2 minutes (mantecatura) until the starchy water, oil and cabbage form a silky, glossy emulsion that coats every strand.
 8. Turn off the heat and stir in half of the freshly grated parmesan. Serve in warm bowls, scattered with the toasted walnuts, the remaining parmesan and a little freshly ground black pepper.

@@ -88,16 +88,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Thickening and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Thickening and seasoning
     quantity: 1
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 27.1
     fiber_g: 7.2
     sugar_g: 10.6
-    sodium_mg: 1006
+    sodium_mg: 434
     availableCarb_g: 19.5
   glycemic:
     gi: 31
@@ -140,7 +130,7 @@ nutrition:
     measuredGiPct: 37
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -152,13 +142,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 104
-    nr: 129
-    lim: 25
+    nrf: 116.4
+    nr: 128.9
+    lim: 12.5
     penalties:
       satFat: 2.8
       freeSugar: 0.3
-      sodium: 21.9
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "kohlrabi"
@@ -238,7 +228,7 @@ createdAt: "2026-12-22"
 
 1. Wash and peel the vegetables. Cut the kohlrabi and carrots into even 1.5 cm cubes or thin batons. Finely dice the onion and crush or grate the garlic.
 2. Heat the olive oil in a saucepan over medium heat, add the onion and cook for about 3–4 minutes until translucent. Stir in the garlic and cook for another half minute until fragrant.
-3. Add the kohlrabi and carrots, season with salt and pepper, and cook in the olive oil for 3–5 minutes, stirring, so the flavours come together and the vegetables caramelise slightly.
+3. Add the kohlrabi and carrots, season with pepper, and cook in the olive oil for 3–5 minutes, stirring, so the flavours come together and the vegetables caramelise slightly.
 4. Pour in enough hot vegetable broth (about 500 ml) to just cover the vegetables. Cover, turn the heat down and simmer gently for about 15–20 minutes until the vegetables are tender but still have a slight bite.
 5. For the thickening, whisk the sour cream and the flour in a small bowl until completely smooth. Stir in 1–2 ladlefuls of the hot cooking liquid to temper it, then pour it back into the pan in a thin stream, stirring constantly.
 6. Bring the főzelék to the boil over medium heat and cook for another 2–3 minutes so the flour cooks through and the sauce becomes silky and creamy. For an even creamier texture, blend a third of the vegetables with a stick blender.

@@ -123,16 +123,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 671
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 77.1
     fiber_g: 12.5
     sugar_g: 13
-    sodium_mg: 407
+    sodium_mg: 331
     availableCarb_g: 64.4
   glycemic:
     gi: 41
@@ -167,13 +157,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.9
+    nrf: 49.4
     nr: 56.2
-    lim: 7.3
+    lim: 6.8
     penalties:
       satFat: 3.6
       freeSugar: 1.1
-      sodium: 2.6
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -257,6 +247,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Chop the onion finely and slice the garlic, then soften them in a tablespoon of olive oil until translucent. Add the shrimp and fry for 8-10 minutes. When the shrimp are done, pour in the plant-based cooking cream and add the grated parmesan. Simmer over a low heat for 1-2 minutes until it comes together into a smooth sauce.
-2. Meanwhile bring a pan of salted water to the boil for the asparagus. Get a bowl of cold water ready (you can add ice cubes too). Snap off the woody ends of the asparagus and put the spears into the boiling water. Lower the heat and cook for 2-4 minutes depending on thickness; the asparagus should stay crisp. Then plunge it straight into the cold water, cut it into 2-3 cm pieces and stir it into the shrimp sauce.
-3. Finally cook the orzo according to the packet instructions. Drain and add it to the sauce straight away. Mix well and season with salt, pepper and chili flakes. Serve with fresh lemon.
+2. Meanwhile bring a pan of water to the boil for the asparagus. Get a bowl of cold water ready (you can add ice cubes too). Snap off the woody ends of the asparagus and put the spears into the boiling water. Lower the heat and cook for 2-4 minutes depending on thickness; the asparagus should stay crisp. Then plunge it straight into the cold water, cut it into 2-3 cm pieces and stir it into the shrimp sauce.
+3. Finally cook the orzo according to the packet instructions. Drain and add it to the sauce straight away. Mix well and season with pepper and chili flakes. Serve with fresh lemon.
 4. You can check that asparagus is fresh by snapping it: it should break with a crack. If it bends, it is no longer at its freshest.

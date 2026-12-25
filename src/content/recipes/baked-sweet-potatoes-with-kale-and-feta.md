@@ -57,16 +57,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 392
@@ -77,7 +67,7 @@ nutrition:
     carbs_g: 54.9
     fiber_g: 7.1
     sugar_g: 12
-    sodium_mg: 836
+    sodium_mg: 798
     availableCarb_g: 47.8
   glycemic:
     gi: 46
@@ -100,13 +90,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62
+    nrf: 62.4
     nr: 79.6
-    lim: 17.6
+    lim: 17.2
     penalties:
       satFat: 8.3
       freeSugar: 0
-      sodium: 9.3
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "sweet potatoes"
@@ -191,5 +181,5 @@ createdAt: "2026-12-22"
 
 1. Wash the sweet potatoes well in warm water and pat dry. Prick them all over with a fork and place on a lined baking tray. Bake in an oven heated to 200 °C until soft, about 45 minutes.
 2. While they bake, finely chop the kale and crumble the feta with a fork. Put both in a large bowl and mix with 2 tbsp olive oil.
-3. Take the baked sweet potatoes out of the oven and cut each one lengthways along the top so you can easily scoop out the inside. Add the scooped flesh to the feta and kale mixture, season with salt and pepper and mix well.
+3. Take the baked sweet potatoes out of the oven and cut each one lengthways along the top so you can easily scoop out the inside. Add the scooped flesh to the feta and kale mixture, season with pepper and mix well.
 4. Fill the sweet potato skins with the mixture and return them to the oven for another 10 minutes, so the flavours come together and the tops brown slightly.

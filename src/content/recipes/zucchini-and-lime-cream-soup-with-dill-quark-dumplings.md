@@ -118,16 +118,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: For frying and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: For frying and seasoning
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 21.6
     fiber_g: 3.7
     sugar_g: 10.2
-    sodium_mg: 1165
+    sodium_mg: 593
     availableCarb_g: 17.9
   glycemic:
     gi: 31
@@ -159,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 34
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 27
+    score: 5
+    band: moderate
+    nrf: 33.6
     nr: 50.1
-    lim: 23.1
+    lim: 16.5
     penalties:
       satFat: 9.4
       freeSugar: 0.2
-      sodium: 13.5
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "quark"
@@ -260,10 +250,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mash the quark with a fork in a bowl, then add the egg, the semolina, half of the finely chopped fresh dill and a pinch of salt. Mix well, then chill for 20 minutes so the semolina can swell.
-2. With slightly wet hands, shape the mixture into walnut-sized dumplings and simmer them in gently bubbling, lightly salted water for 5–6 minutes, until they rise to the surface. Lift them out with a slotted spoon and set aside.
+1. Mash the quark with a fork in a bowl, then add the egg, the semolina and half of the finely chopped fresh dill. Mix well, then chill for 20 minutes so the semolina can swell.
+2. With slightly wet hands, shape the mixture into walnut-sized dumplings and simmer them in gently bubbling water for 5–6 minutes, until they rise to the surface. Lift them out with a slotted spoon and set aside.
 3. Heat the olive oil in a saucepan. Add the finely chopped onion and the crushed garlic and sweat for 3–4 minutes until translucent.
-4. Wash the zucchini and cut into small cubes. Add to the pan, season with salt and pepper and sauté for 4–5 minutes. Pour in the hot vegetable stock, cover and simmer over medium heat for 10–12 minutes, until the zucchini is tender.
+4. Wash the zucchini and cut into small cubes. Add to the pan, season with pepper and sauté for 4–5 minutes. Pour in the hot vegetable stock, cover and simmer over medium heat for 10–12 minutes, until the zucchini is tender.
 5. Wash the lime, grate the zest and squeeze the juice. Add half of the zest, 1–2 tablespoons of fresh lime juice and the cooking cream to the soup. Blend with a stick blender until completely silky and creamy.
 6. Ladle the hot or lukewarm soup into deep plates and place the freshly cooked dill dumplings in the centre. Garnish with the remaining chopped dill and a few drops of olive oil or extra lime zest.
 7. In summer the soup can also be served chilled, which makes it even more refreshing on hot days.

@@ -42,16 +42,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tsp salt
-    group: Dough
-    quantity: 1.5
-    unit: tsp
-    item: salt
-    grams: 9
-    milliliters: 7.39338
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 7 g dried yeast
     group: Dough
     quantity: 7
@@ -232,7 +222,7 @@ nutrition:
     carbs_g: 35.3
     fiber_g: 4.5
     sugar_g: 7.3
-    sodium_mg: 309
+    sodium_mg: 22
     availableCarb_g: 30.8
   glycemic:
     gi: 67
@@ -243,26 +233,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 0.96
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 2
     band: poor
-    nrf: 15.3
+    nrf: 18.9
     nr: 26.8
-    lim: 11.5
+    lim: 7.9
     penalties:
       satFat: 4
       freeSugar: 3.7
-      sodium: 3.8
+      sodium: 0.3
     coverage: 0.96
     energySources:
       - name: "whole-wheat flour"
@@ -335,7 +325,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the dough, mix 230 g of the flour with the salt, honey, yeast, lemon zest and part of the spices (½ tsp cinnamon, ¼ tsp cloves and the ginger) in the bowl of a stand mixer. In a small pan, warm the oat milk, water and the dough olive oil to about 50 °C. Pour it into the flour mixture and stir until smooth. Add the eggs and the yolk, then gradually add the remaining flour. Knead for about 8–10 minutes until elastic. Finally work in the ground almonds. Shape into a ball, put it in a bowl greased with the sunflower oil, cover and leave to rise in a warm place for about an hour.
+1. For the dough, mix 230 g of the flour with the honey, yeast, lemon zest and part of the spices (½ tsp cinnamon, ¼ tsp cloves and the ginger) in the bowl of a stand mixer. In a small pan, warm the oat milk, water and the dough olive oil to about 50 °C. Pour it into the flour mixture and stir until smooth. Add the eggs and the yolk, then gradually add the remaining flour. Knead for about 8–10 minutes until elastic. Finally work in the ground almonds. Shape into a ball, put it in a bowl greased with the sunflower oil, cover and leave to rise in a warm place for about an hour.
 2. For the filling, mix the filling olive oil with the honey and the remaining spices (1 tsp cinnamon, ½ tsp cloves) in a bowl. Keep the ground walnuts separate for sprinkling.
 3. Roll the risen dough into a rectangle about 0.5–1 cm thick. Spread the filling evenly over it, leaving about 1 cm free at the edges. Sprinkle the whole surface with the ground walnuts. Fold the bottom third of the long side up to the middle, then fold the top third down over it. Go over it gently with a rolling pin. Cut the dough into 12 strips, then cut each strip lengthways into three thinner strands, leaving them joined at one end. Braid the strands, then roll each braid up into a knot and tuck the end underneath. Place the knots in a muffin tin lined with paper cases.
 4. Cover loosely with cling film and leave to rise in a warm place for another 30–40 minutes. Brush with beaten egg and bake in an oven preheated to 180 °C for about 25 minutes until golden brown.

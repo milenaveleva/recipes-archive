@@ -327,7 +327,7 @@ describe('per serving', () => {
 describe('exclusions + completeness + duplicates', () => {
   it('errors on a counted line with no food or no weight', () => {
     expect(lineIssues(line('1 pinch saffron', null, null)).errors).toEqual(['MISSING_MATCH', 'MISSING_GRAMS']);
-    expect(lineIssues(line('salt, to taste', 17, null, { excludeFromNutrition: true })).errors).toEqual([]);
+    expect(lineIssues(line('curry powder, to taste', 11, null, { excludeFromNutrition: true })).errors).toEqual([]);
   });
 
   it('errors on an fdcId missing from the food database', () => {

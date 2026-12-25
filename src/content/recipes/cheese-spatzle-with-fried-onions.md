@@ -84,17 +84,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt, plus salt for the cooking water
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    note: plus salt for the cooking water
-    grams: 2
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 1162
@@ -105,7 +94,7 @@ nutrition:
     carbs_g: 93.8
     fiber_g: 14
     sugar_g: 2.7
-    sodium_mg: 955
+    sodium_mg: 573
     availableCarb_g: 79.8
   glycemic:
     gi: 61
@@ -116,8 +105,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -127,15 +116,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
+    nrf: 27.5
     nr: 40.4
-    lim: 14.3
+    lim: 12.9
     penalties:
       satFat: 10.7
       freeSugar: 0
-      sodium: 3.6
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -217,8 +206,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil and salt it well (about 2 tablespoons of salt to 4 litres of water).
-2. In a bowl, mix the flour, eggs, nutmeg, salt and pepper into a smooth, elastic dough.
+1. Bring a large pot of water to the boil.
+2. In a bowl, mix the flour, eggs, nutmeg and pepper into a smooth, elastic dough.
 3. Press the dough through a spätzle maker or press into the boiling water in several batches. Cook each batch for about 2 minutes, until the spätzle rise to the surface.
 4. Lift them out with a slotted spoon into a bowl.
 5. Finely chop the onion and coarsely grate the cheese.

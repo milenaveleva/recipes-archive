@@ -267,7 +267,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the rice well, then cook it in twice its volume of lightly salted water, covered, for about 25 minutes until tender.
+1. Rinse the rice well, then cook it in twice its volume of water, covered, for about 25 minutes until tender.
 2. Pat the prawns dry with kitchen paper. Cut the onion into wedges and the pepper and peeled cucumber into bite-sized pieces. Finely chop the garlic and slice the spring onions diagonally.
 3. In a small bowl, mix the tomato paste, soy sauce, fish sauce, honey and 2–3 tablespoons of water until the honey dissolves.
 4. Heat a wok or deep frying pan until very hot with the sunflower oil. Add the garlic and fry for about 30 seconds until fragrant.

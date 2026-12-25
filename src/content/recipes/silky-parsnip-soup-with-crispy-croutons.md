@@ -83,18 +83,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt, for the stock
-    group: Stock
-    quantity: 1
-    unit: tsp
-    item: salt
-    note: for the stock
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.5
-    cooking: boiled
   - raw: 250 g parsnips
     group: Soup
     quantity: 250
@@ -151,16 +139,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Soup
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 2 slices whole-wheat sourdough bread
     group: To serve
     quantity: 2
@@ -198,7 +176,7 @@ nutrition:
     carbs_g: 48.3
     fiber_g: 9.9
     sugar_g: 11.4
-    sodium_mg: 1907
+    sodium_mg: 190
     availableCarb_g: 37.4
   glycemic:
     gi: 63
@@ -209,26 +187,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 6
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 0.98
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.9
-    nr: 66.3
-    lim: 32.4
+    score: 7
+    band: high
+    nrf: 60.8
+    nr: 66.2
+    lim: 5.4
     penalties:
       satFat: 1.6
       freeSugar: 0.8
-      sodium: 30
+      sodium: 3
     coverage: 0.98
     energySources:
       - name: "parsnips"
@@ -247,7 +225,7 @@ nutrition:
     vitB6: 26
     folate: 26
     niacin: 25
-    potassium: 23
+    potassium: 22
     thiamin: 21
     magnesium: 21
     phosphorus: 17
@@ -306,9 +284,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. For the stock, wash, peel and dice the carrots and parsley root. Peel the onion and cut it into quarters. Put one teaspoon of oil in a non-stick pot and fry the vegetables for 5 minutes. Pour in 2 litres of water, add the peppercorns, allspice and one teaspoon of salt, and simmer over low heat for 45 minutes. Strain the stock and measure out 1 litre for the soup. Keep the rest in the fridge or freeze it.
+1. For the stock, wash, peel and dice the carrots and parsley root. Peel the onion and cut it into quarters. Put one teaspoon of oil in a non-stick pot and fry the vegetables for 5 minutes. Pour in 2 litres of water, add the peppercorns and allspice, and simmer over low heat for 45 minutes. Strain the stock and measure out 1 litre for the soup. Keep the rest in the fridge or freeze it.
 2. Wash, peel and dice the parsnips. Finely chop the shallot. Peel and dice the potato.
-3. Put one teaspoon of oil in a pot, add the shallot and soften over low heat until translucent. Add the parsnips and keep frying. When the parsnips are translucent too, add the potato, pour in the stock and cook until the vegetables are tender, about 30 minutes. Add the remaining salt.
+3. Put one teaspoon of oil in a pot, add the shallot and soften over low heat until translucent. Add the parsnips and keep frying. When the parsnips are translucent too, add the potato, pour in the stock and cook until the vegetables are tender, about 30 minutes.
 4. Blend the soup thoroughly in a blender. A blender gives the creamiest, airiest texture, but a stick blender works too. Finally stir in the plant-based sour cream and season with a pinch of ground nutmeg.
 5. Cut the bread slices into cubes and toast them in a non-stick frying pan.
 6. Serve the soup sprinkled with the croutons, radish sprouts and fresh parsley leaves.

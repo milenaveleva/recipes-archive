@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 240 ml water
     quantity: 240
     unit: ml
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 77.9
     fiber_g: 8.4
     sugar_g: 6.7
-    sodium_mg: 96
+    sodium_mg: 20
     availableCarb_g: 69.5
   glycemic:
     gi: 59
@@ -153,15 +143,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 20
+    score: 3
+    band: low
+    nrf: 20.5
     nr: 24.8
-    lim: 4.8
+    lim: 4.4
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 0.5
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -239,6 +229,6 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat 2 tablespoons of the olive oil in a saucepan, add the couscous and toast it over medium heat for 1 minute, stirring constantly. Pour in 240 ml water and bring to the boil. Take off the heat, cover and leave for 5–7 minutes until the couscous has absorbed all the water. Fluff it with a fork so the grains separate, then leave to cool.
 3. Toast the sesame seeds in a dry frying pan. Quarter the cherry tomatoes. Roughly chop the basil.
-4. Put 50 g of the tomatoes in a bowl and mix with a pinch of salt and pepper, 1 teaspoon of the chopped basil and 1 tablespoon of the oil. Add the rocket and toss.
-5. In a larger bowl, combine the cooled couscous, the chickpeas, the remaining tomatoes, the toasted sesame, the remaining basil and the lemon juice. Mix well and season with salt and pepper to taste. Finally add the vinegar and the remaining olive oil and toss everything once more.
+4. Put 50 g of the tomatoes in a bowl and mix with a pinch of pepper, 1 teaspoon of the chopped basil and 1 tablespoon of the oil. Add the rocket and toss.
+5. In a larger bowl, combine the cooled couscous, the chickpeas, the remaining tomatoes, the toasted sesame, the remaining basil and the lemon juice. Mix well and season with pepper to taste. Finally add the vinegar and the remaining olive oil and toss everything once more.
 6. For more flavour, use vegetable stock instead of water for the couscous.

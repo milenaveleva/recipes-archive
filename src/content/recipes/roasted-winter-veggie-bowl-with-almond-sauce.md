@@ -121,12 +121,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: salt and freshly ground black pepper, to taste
+  - raw: freshly ground black pepper, to taste
     group: Roasted vegetables
-    item: salt and freshly ground black pepper
+    item: freshly ground black pepper
     note: to taste
-    grams: 1
-    fdcId: 94402918
+    grams: 0.5
+    fdcId: 170931
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp almond butter
@@ -180,28 +180,18 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
-  - raw: pinch of salt
-    group: Almond sauce
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
-    energyKcal: 767
-    energyKj: 3210
+    energyKcal: 768
+    energyKj: 3213
     protein_g: 31.4
     fat_g: 29.2
     satFat_g: 3.2
-    carbs_g: 107.6
-    fiber_g: 24
+    carbs_g: 107.8
+    fiber_g: 24.1
     sugar_g: 15.4
-    sodium_mg: 294
-    availableCarb_g: 83.6
+    sodium_mg: 27
+    availableCarb_g: 83.7
   glycemic:
     gi: 42
     gl: 35
@@ -217,20 +207,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.11
+    aromaticAdjustment: -0.14
   balance:
     score: 8
     band: high
-    nrf: 71.1
+    nrf: 72.7
     nr: 74.9
-    lim: 3.8
+    lim: 2.3
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 1.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "red quinoa"
@@ -242,11 +232,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 193
+    manganese: 195
     vitC: 150
     copper: 108
     folate: 93
-    vitK: 89
+    vitK: 90
     vitE: 69
     magnesium: 61
     pantothenicAcid: 55
@@ -256,7 +246,7 @@ nutrition:
     vitB6: 48
     vitA: 45
     potassium: 44
-    iron: 42
+    iron: 43
     zinc: 42
     niacin: 33
     calcium: 15
@@ -313,8 +303,8 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Heat the oven to 190°C. Toss all the vegetables with the olive oil and a good pinch of salt and pepper, spread them in a single layer on a baking tray and roast for 20–30 minutes, until tender and starting to brown.
+1. Heat the oven to 190°C. Toss all the vegetables with the olive oil and a good pinch of pepper, spread them in a single layer on a baking tray and roast for 20–30 minutes, until tender and starting to brown.
 2. Meanwhile, rinse the quinoa and simmer it in twice its volume of water or vegetable broth for about 15 minutes, until the liquid is absorbed; leave it covered for 5 minutes.
 3. In another pan, cover the lentils with water and simmer for 20–25 minutes, until tender but still firm. Drain.
-4. Whisk the almond butter, ginger, curry powder, cinnamon and salt with enough water to make a smooth, pourable sauce.
+4. Whisk the almond butter, ginger, curry powder and cinnamon with enough water to make a smooth, pourable sauce.
 5. Divide the quinoa and lentils between two bowls, pile the roasted vegetables on top and drizzle with the almond sauce.

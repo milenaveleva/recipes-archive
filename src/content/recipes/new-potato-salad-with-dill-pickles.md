@@ -89,16 +89,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dill and mustard dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Dill and mustard dressing
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 33.8
     fiber_g: 4.1
     sugar_g: 4.4
-    sodium_mg: 1566
+    sodium_mg: 994
     availableCarb_g: 29.7
   glycemic:
     gi: 67
@@ -130,8 +120,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -141,15 +131,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.7
+    nrf: 31.5
     nr: 52.1
-    lim: 30.4
+    lim: 20.5
     penalties:
       satFat: 3.4
       freeSugar: 0
-      sodium: 27.1
+      sodium: 17.2
     coverage: 1
     energySources:
       - name: "new potatoes"
@@ -171,8 +161,8 @@ nutrition:
     phosphorus: 14
     copper: 14
     thiamin: 13
-    iron: 12
     riboflavin: 11
+    iron: 11
   processing:
     minimallyProcessedPct: 90.1
     ultraProcessedPct: 6.7
@@ -220,9 +210,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the new potatoes well and scrub the skins, then boil them in salted water until tender, about 15–20 minutes. Drain and leave to cool to room temperature.
+1. Wash the new potatoes well and scrub the skins, then boil them in water until tender, about 15–20 minutes. Drain and leave to cool to room temperature.
 2. Cut the cooled potatoes and the crunchy pickles into bite-sized rounds or cubes. Slice the red onion into thin half-moons and chop the dill finely.
-3. In a small bowl, stir the sour cream, Greek yogurt, Dijon mustard and olive oil until smooth. Season with salt and freshly ground black pepper, then stir in half of the chopped dill.
+3. In a small bowl, stir the sour cream, Greek yogurt, Dijon mustard and olive oil until smooth. Season with freshly ground black pepper, then stir in half of the chopped dill.
 4. In a large salad bowl, toss the potatoes, pickles and red onion with the creamy dressing. Sprinkle the rest of the dill on top and chill for 20–30 minutes before serving so the flavours come together.
 5. For a sharper flavour, add 1–2 tablespoons of the pickle brine to the dressing.
 6. Great on its own as a cool summer lunch, and an excellent side for grilled fish.

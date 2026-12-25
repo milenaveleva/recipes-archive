@@ -146,16 +146,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -176,7 +166,7 @@ nutrition:
     carbs_g: 62.1
     fiber_g: 11.2
     sugar_g: 17.2
-    sodium_mg: 1441
+    sodium_mg: 1403
     availableCarb_g: 50.9
   glycemic:
     gi: 48
@@ -200,13 +190,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.8
+    nrf: 29.1
     nr: 48.8
-    lim: 20
+    lim: 19.7
     penalties:
       satFat: 5.8
       freeSugar: 2.4
-      sodium: 11.8
+      sodium: 11.4
     coverage: 0.89
     energySources:
       - name: "whole-wheat hamburger buns"
@@ -279,7 +269,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First make the dressing: put both mustards, the vinegar, the honey and the fresh dill in a chopper or blender and blend briefly. With the motor running, slowly pour in the olive oil until the dressing comes together. Season with salt and pepper, and keep it in the fridge until serving.
+1. First make the dressing: put both mustards, the vinegar, the honey and the fresh dill in a chopper or blender and blend briefly. With the motor running, slowly pour in the olive oil until the dressing comes together. Season with pepper, and keep it in the fridge until serving.
 2. Cook the patties in a hot frying pan, on a grill or in a preheated oven for 2-3 minutes on each side. Cooking them without oil is best, so the outside turns golden and crisp and the inside stays juicy. Put a slice of vegan cheese on each cooked patty and let it melt for a few minutes under a lid.
 3. Cut the buns in half and toast them in a dry frying pan. Spread the bottom halves with ketchup, add salad leaves and thin tomato slices, then the cheese-topped patty. Top with a few slices of gherkin, finely chopped white onion and a generous spoonful of the dill and mustard dressing. Close with the top of the bun and serve. Enjoy!
 4. Toast the buns just before serving so they stay crisp.

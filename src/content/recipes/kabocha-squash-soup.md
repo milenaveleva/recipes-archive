@@ -62,16 +62,6 @@ ingredients:
     fdcId: 170924
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp sea salt
-    group: Main ingredients
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 15 ml lime juice
     group: Main ingredients
     quantity: 15
@@ -91,16 +81,6 @@ ingredients:
     grams: 0.4
     milliliters: 1.23223
     fdcId: 170932
-    matchConfidence: medium
-    cooking: raw
-  - raw: ¼ tsp sea salt
-    group: Main ingredients
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: ½ cup water
@@ -124,7 +104,7 @@ nutrition:
     carbs_g: 71.1
     fiber_g: 12.1
     sugar_g: 25.9
-    sodium_mg: 1846
+    sodium_mg: 988
     availableCarb_g: 59.1
   glycemic:
     gi: 45
@@ -135,8 +115,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -148,13 +128,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 104.9
-    nr: 134.6
-    lim: 29.7
+    nrf: 118.1
+    nr: 134.5
+    lim: 16.4
     penalties:
       satFat: 0.5
       freeSugar: 0.6
-      sodium: 28.6
+      sodium: 15.3
     coverage: 1
     energySources:
       - name: "kabocha squash"
@@ -226,8 +206,8 @@ createdAt: "2026-11-26"
 
 1. Bring a large pot of water to a rolling boil, lower in the whole squash and boil for 10 minutes, turning it over halfway. Lift it out and let it cool.
 2. Peel the squash, halve it, scoop out the seeds and cut the flesh into cubes; you should have about 4 cups.
-3. Put the squash in a pot with the broth, onion, garlic, curry powder, ½ tsp salt and the lime juice. Bring to a boil, then keep at a brisk simmer, stirring often, for 15 to 20 minutes until the squash is soft.
-4. Blend everything until smooth, starting slowly with the lid vented, adding the water if the soup is too thick and the remaining salt to taste.
+3. Put the squash in a pot with the broth, onion, garlic, curry powder and the lime juice. Bring to a boil, then keep at a brisk simmer, stirring often, for 15 to 20 minutes until the squash is soft.
+4. Blend everything until smooth, starting slowly with the lid vented, adding the water if the soup is too thick.
 5. Serve warm, sprinkled with red pepper flakes if you like.
 6. Butternut squash, acorn squash or sweet potato work in place of kabocha; use about 6 cups cubed.
 7. Choose a low-sodium vegetable broth without added oil, or use water.

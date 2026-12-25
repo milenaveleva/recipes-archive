@@ -57,17 +57,6 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.2
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Banana syrup
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    eatenFraction: 0.2
-    cooking: boiled
   - raw: 60 ml espresso, brewed from coffee beans
     group: For the latte
     quantity: 60
@@ -111,7 +100,7 @@ nutrition:
     carbs_g: 27.2
     fiber_g: 0.2
     sugar_g: 21
-    sodium_mg: 62
+    sodium_mg: 47
     availableCarb_g: 26.9
   glycemic:
     gi: 63
@@ -134,13 +123,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.9
+    nrf: -19.4
     nr: 10.5
-    lim: 30.5
+    lim: 29.9
     penalties:
       satFat: 1
       freeSugar: 27.2
-      sodium: 2.2
+      sodium: 1.7
     coverage: 0.85
     energySources:
       - name: "honey"
@@ -199,7 +188,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First make the banana syrup: in a saucepan combine the honey, the water, the mashed ripe banana, the cinnamon and a pinch of salt.
+1. First make the banana syrup: in a saucepan combine the honey, the water, the mashed ripe banana and the cinnamon.
 2. Simmer for at least 10 minutes, until the honey has fully dissolved and the syrup has taken on the aromas.
 3. Strain the syrup through a fine sieve and leave it to cool to room temperature.
 4. Put as much syrup in the bottom of each glass as you like for sweetness (about 2 tablespoons).

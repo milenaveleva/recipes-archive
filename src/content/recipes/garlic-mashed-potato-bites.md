@@ -88,16 +88,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 95
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 21.8
     fiber_g: 11.3
     sugar_g: 0.7
-    sodium_mg: 114
+    sodium_mg: 18
     availableCarb_g: 10.5
   glycemic:
     gi: 62
@@ -120,25 +110,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -5
     category: general
     version: "2023"
     coverage: 0.25
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 8
     band: high
-    nrf: 80
+    nrf: 84.4
     nr: 85.7
-    lim: 5.7
+    lim: 1.3
     penalties:
       satFat: 0.5
       freeSugar: 0
-      sodium: 5.2
+      sodium: 0.8
     coverage: 0.25
     energySources:
       - name: "yellow potatoes"
@@ -210,7 +200,7 @@ updatedAt: "2026-12-22"
 1. Scrub the garlic bulbs, then steam them with the potatoes for 30 minutes. Mash the potatoes straight away, while hot, until very smooth.
 2. Halve the garlic bulbs across, squeeze the soft cloves out of their skins and mash them into the potato.
 3. Heat the oven to 200°C (400°F) and line a baking sheet with baking paper.
-4. Mix the warm mash with the broth, cassava flour, parsley, onion powder, garlic powder, thyme and salt until smooth.
+4. Mix the warm mash with the broth, cassava flour, parsley, onion powder, garlic powder and thyme until smooth.
 5. Scoop into 12 mounds on the sheet and shape them gently into balls.
 6. Bake for 30–35 minutes until set and golden underneath. Cool for 5 minutes before serving.
 7. Cassava flours vary by brand; if the bites spread, try another brand.

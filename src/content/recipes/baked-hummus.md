@@ -59,13 +59,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: freshly ground black pepper, to taste (optional)
     item: freshly ground black pepper, to taste
     note: optional
@@ -119,7 +112,7 @@ nutrition:
     carbs_g: 41.3
     fiber_g: 9.1
     sugar_g: 7.2
-    sodium_mg: 155
+    sodium_mg: 60
     availableCarb_g: 32.2
   glycemic:
     gi: 35
@@ -143,13 +136,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.2
+    nrf: 37.4
     nr: 41.2
-    lim: 5
+    lim: 3.8
     penalties:
       satFat: 2.8
       freeSugar: 0.3
-      sodium: 1.9
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -230,7 +223,7 @@ updatedAt: "2026-12-22"
 
 1. Soak the chickpeas overnight, then drain, cover with fresh water and simmer for 1–1½ hours until very tender. Drain.
 2. Heat the oven to 220°C (425°F).
-3. Blend the chickpeas, lemon juice, tahini, garlic and water in a high-speed blender until silky; add a splash more water if needed for a soft, spreadable texture that is not runny. Season with salt and pepper and pulse once more.
+3. Blend the chickpeas, lemon juice, tahini, garlic and water in a high-speed blender until silky; add a splash more water if needed for a soft, spreadable texture that is not runny. Season with pepper and pulse once more.
 4. Spread the hummus in a small ovenproof dish of about 20 × 15 cm and level the top.
 5. Press the olives lightly into the surface and scatter the tomatoes over. Bake for 15–18 minutes, until heated through and the tomatoes have softened.
 6. Scatter the pine nuts over and return to the oven for 2–3 minutes, watching closely, until just golden.

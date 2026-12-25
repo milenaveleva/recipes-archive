@@ -108,16 +108,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 116.4
     fiber_g: 15.4
     sugar_g: 21.7
-    sodium_mg: 980
+    sodium_mg: 408
     availableCarb_g: 100.3
   glycemic:
     gi: 52
@@ -160,7 +150,7 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -172,13 +162,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 56.8
+    nrf: 60.4
     nr: 65.1
-    lim: 8.3
+    lim: 4.7
     penalties:
       satFat: 2.1
       freeSugar: 0
-      sodium: 6.3
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -192,7 +182,7 @@ nutrition:
   micronutrients:
     manganese: 178
     vitC: 127
-    copper: 109
+    copper: 108
     niacin: 59
     vitE: 54
     thiamin: 52
@@ -265,10 +255,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Finely dice the onions, crush the garlic, and core the red peppers and slice them into finger-width strips. Drain the cooked chickpeas.
-3. Put the brown basmati rice on to cook in twice its volume of lightly salted water: once it boils, turn the heat right down and simmer, covered, until tender, then take off the heat and leave to rest, covered, for another 5 minutes.
+3. Put the brown basmati rice on to cook in twice its volume of water: once it boils, turn the heat right down and simmer, covered, until tender, then take off the heat and leave to rest, covered, for another 5 minutes.
 4. Heat the sunflower oil in a large, deep frying pan over medium heat. Add the diced onion and pepper strips and cook for 4–5 minutes until the onion is translucent and the pepper slightly browned. Stir in the crushed garlic, curry powder, ground cumin and turmeric, then fry for 1 minute, stirring constantly, to release the aromas.
-5. Pour in the canned chopped tomatoes, season with salt and bring to the boil. Add the drained chickpeas, cover and simmer over medium heat for 10–12 minutes so the flavours come together and the sauce thickens.
-6. Take the pan off the heat and carefully stir in the room-temperature Greek yogurt, a spoonful at a time, for a creamy, velvety texture. Taste and add salt if needed.
+5. Pour in the canned chopped tomatoes and bring to the boil. Add the drained chickpeas, cover and simmer over medium heat for 10–12 minutes so the flavours come together and the sauce thickens.
+6. Take the pan off the heat and carefully stir in the room-temperature Greek yogurt, a spoonful at a time, for a creamy, velvety texture.
 7. Spoon the hot basmati rice into deep plates, ladle the creamy chickpea tikka masala over it, and scatter generously with freshly chopped coriander.
 8. Always stir the yogurt into the hot sauce gradually and off the heat, so it does not split and the sauce stays perfectly silky.
 9. If you like heat, fry a little chopped fresh chilli or hot pepper with the onion.

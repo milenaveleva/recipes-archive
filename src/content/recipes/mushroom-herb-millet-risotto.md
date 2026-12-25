@@ -100,16 +100,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 347
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 69.5
     fiber_g: 5.4
     sugar_g: 5.1
-    sodium_mg: 1296
+    sodium_mg: 1010
     availableCarb_g: 64.1
   glycemic:
     gi: 71
@@ -132,7 +122,7 @@ nutrition:
     measuredGiPct: 85
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -144,13 +134,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.4
+    nrf: 31.9
     nr: 46
-    lim: 17.7
+    lim: 14.1
     penalties:
       satFat: 1
       freeSugar: 0.4
-      sodium: 16.3
+      sodium: 12.7
     coverage: 1
     energySources:
       - name: "millet"
@@ -235,5 +225,5 @@ updatedAt: "2026-12-22"
 1. Rinse the mushrooms well in warm water before slicing them.
 2. Cook the onion and mushrooms in a large nonstick pot over medium-high heat for 3–5 minutes until soft, then add the garlic for another 2–3 minutes and turn the heat down to medium-low.
 3. Stir in the millet, paprika, thyme, oregano and about a third of the broth. Cook for 17–20 minutes, stirring every few minutes and ladling in more broth whenever the pot looks dry, until the millet is tender and creamy.
-4. Stir in the parsley and the salt (if using) and serve hot.
+4. Stir in the parsley and serve hot.
 5. Basil can replace some or all of the parsley.

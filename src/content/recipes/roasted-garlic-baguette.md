@@ -76,16 +76,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -106,7 +96,7 @@ nutrition:
     carbs_g: 37.3
     fiber_g: 3.8
     sugar_g: 0.3
-    sodium_mg: 276
+    sodium_mg: 238
     availableCarb_g: 33.5
   glycemic:
     gi: 70
@@ -118,7 +108,7 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -130,13 +120,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.8
+    nrf: 14.2
     nr: 21
-    lim: 7.2
+    lim: 6.8
     penalties:
       satFat: 3.9
       freeSugar: 0
-      sodium: 3.4
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -211,7 +201,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 190 °C.
 2. Cut about 1 cm off the top of the two garlic heads, drizzle with 2 tablespoons of olive oil, wrap in foil and roast for 45–50 minutes at 195–200 °C.
 3. Take the garlic out and leave it to cool for at least 15 minutes. Leave the oven on.
-4. Make the garlic spread: squeeze the roasted garlic out of its skins into a small bowl and mash with a fork. Mix in the olive oil, the finely chopped parsley, salt and pepper. Crush in the remaining 3 fresh garlic cloves and work everything together well.
+4. Make the garlic spread: squeeze the roasted garlic out of its skins into a small bowl and mash with a fork. Mix in the olive oil, the finely chopped parsley and pepper. Crush in the remaining 3 fresh garlic cloves and work everything together well.
 5. Cut into the baguette every 2–3 cm without cutting all the way through, so the base stays in one piece. Fill the cuts with the garlic spread and brush the rest over the top of the baguette.
 6. Put the baguette on a baking tray lined with baking paper and bake for 10–12 minutes at 185–190 °C, until golden and crisp.
 7. Serve warm.

@@ -47,16 +47,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: ⅛ tsp salt
-    group: Porridge
-    quantity: 0.125
-    unit: tsp
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 2 tbsp almond butter
     group: Porridge
     quantity: 2
@@ -135,16 +125,6 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: fried
-  - raw: pinch of salt
-    group: Spiced pears
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 449
@@ -155,7 +135,7 @@ nutrition:
     carbs_g: 85.6
     fiber_g: 12.5
     sugar_g: 21
-    sodium_mg: 221
+    sodium_mg: 107
     availableCarb_g: 71.3
   glycemic:
     gi: 55
@@ -176,15 +156,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
-    nr: 39.1
-    lim: 7.2
+    score: 5
+    band: moderate
+    nrf: 33
+    nr: 39
+    lim: 6.1
     penalties:
       satFat: 1.4
       freeSugar: 3.7
-      sodium: 2.1
+      sodium: 1
     coverage: 1
     energySources:
       - name: "buckwheat groats"
@@ -258,6 +238,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Slice the pears and measure out everything for them first, since they cook alongside the porridge.
-2. Put the buckwheat, almond milk, water and salt in a medium saucepan and bring to the boil over medium heat. Turn the heat down a little and simmer for 15–20 minutes, stirring now and then, until the groats are soft and most of the liquid is taken up; add a splash more milk or water if it gets too thick.
-3. Meanwhile, put the pears, olive oil and honey in a non-stick frying pan over medium heat, cover and cook for 3 minutes. Uncover, add the cinnamon, cardamom, nutmeg and salt and simmer for 2–5 minutes until the pears are tender and the juices have thickened.
+2. Put the buckwheat, almond milk and water in a medium saucepan and bring to the boil over medium heat. Turn the heat down a little and simmer for 15–20 minutes, stirring now and then, until the groats are soft and most of the liquid is taken up; add a splash more milk or water if it gets too thick.
+3. Meanwhile, put the pears, olive oil and honey in a non-stick frying pan over medium heat, cover and cook for 3 minutes. Uncover, add the cinnamon, cardamom and nutmeg and simmer for 2–5 minutes until the pears are tender and the juices have thickened.
 4. Stir the cinnamon and almond butter into the porridge, divide between bowls and spoon the pears on top.

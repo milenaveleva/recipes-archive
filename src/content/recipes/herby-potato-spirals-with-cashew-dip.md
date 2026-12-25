@@ -53,16 +53,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp sea salt
-    group: Potato spirals
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 3 g chives, fresh, finely chopped, for serving
     group: Potato spirals
     quantity: 3
@@ -124,12 +114,12 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: sea salt and black pepper, to taste
+  - raw: black pepper, to taste
     group: Cashew dipping sauce
-    item: sea salt and black pepper
+    item: black pepper
     note: to taste
-    grams: 1
-    fdcId: 94402918
+    grams: 0.5
+    fdcId: 170931
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml water
@@ -145,16 +135,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 246
-    energyKj: 1031
+    energyKcal: 247
+    energyKj: 1033
     protein_g: 7.3
     fat_g: 8.2
     satFat_g: 1.5
     carbs_g: 39.7
     fiber_g: 6.2
     sugar_g: 3.1
-    sodium_mg: 682
-    availableCarb_g: 33.4
+    sodium_mg: 15
+    availableCarb_g: 33.5
   glycemic:
     gi: 67
     gl: 22
@@ -164,26 +154,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
-    aromaticAdjustment: -0.1
+    aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 54.7
+    nrf: 66.5
     nr: 70.2
-    lim: 15.4
+    lim: 3.7
     penalties:
       satFat: 3.1
       freeSugar: 0.3
-      sodium: 12
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "medium potatoes"
@@ -196,7 +186,7 @@ nutrition:
     copper: 69
     vitK: 56
     vitC: 40
-    manganese: 38
+    manganese: 39
     vitB6: 37
     iron: 35
     magnesium: 25
@@ -264,7 +254,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 190°C (375°F).
 2. Push a wooden skewer lengthways through each potato. Holding a sharp knife at an angle, turn the potato against the blade to cut one continuous spiral down its length, then gently spread the turns apart along the skewer.
-3. Mix the oregano, thyme, cayenne and salt on a flat tray, roll each skewered potato in it and sprinkle over more until well coated.
+3. Mix the oregano, thyme and cayenne on a flat tray, roll each skewered potato in it and sprinkle over more until well coated.
 4. Lay the skewers on a baking tray and bake for 35–40 minutes, turning halfway, until golden and cooked through.
-5. For the dip, blend the cashews, dill, chives, garlic, lemon juice, salt, pepper and water until smooth, adding more water if it is too thick.
+5. For the dip, blend the cashews, dill, chives, garlic, lemon juice, pepper and water until smooth, adding more water if it is too thick.
 6. Slide the potatoes off the skewers, sprinkle with chives and serve hot with the dip.

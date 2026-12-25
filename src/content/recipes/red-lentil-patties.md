@@ -111,16 +111,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 200 g plant-based sour cream, for the dip
     group: To serve
     quantity: 200
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 89.2
     fiber_g: 13.5
     sugar_g: 3.8
-    sodium_mg: 97
+    sodium_mg: 67
     availableCarb_g: 75.7
   glycemic:
     gi: 50
@@ -175,13 +165,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.3
+    nrf: 43.6
     nr: 45.8
-    lim: 2.4
+    lim: 2.2
     penalties:
       satFat: 1.6
       freeSugar: 0
-      sodium: 0.8
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "red lentils"
@@ -263,8 +253,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180–185 °C. Line a baking tray with baking paper.
-2. Rinse the red lentils and cook them in plenty of water for 10–12 minutes until soft, then drain and rinse with cold water. Boil the potatoes in their skins in salted water until tender.
-3. Put the cooked lentils in a large bowl and add the marjoram, both oils, salt, pepper, crushed garlic, grated carrot, eggs and onion. Blend everything smooth with a stick blender.
+2. Rinse the red lentils and cook them in plenty of water for 10–12 minutes until soft, then drain and rinse with cold water. Boil the potatoes in their skins in water until tender.
+3. Put the cooked lentils in a large bowl and add the marjoram, both oils, pepper, crushed garlic, grated carrot, eggs and onion. Blend everything smooth with a stick blender.
 4. Once the mixture is even, add the flour and mix thoroughly with a wooden spoon.
 5. Shape the mixture into 10 patties, put them on the prepared tray and bake for 20–25 minutes at 180–185 °C.
 6. Serve with the plant-based sour cream dip and the potatoes.

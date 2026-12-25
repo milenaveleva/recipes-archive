@@ -182,16 +182,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 588
@@ -202,7 +192,7 @@ nutrition:
     carbs_g: 93.2
     fiber_g: 5.2
     sugar_g: 27.4
-    sodium_mg: 1976
+    sodium_mg: 1518
     availableCarb_g: 87.9
   glycemic:
     gi: 51
@@ -214,25 +204,25 @@ nutrition:
     measuredGiPct: 23
   nutriScore:
     grade: C
-    points: 7
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 2
     band: poor
-    nrf: 10.3
+    nrf: 13.7
     nr: 33.6
-    lim: 23.3
+    lim: 19.9
     penalties:
       satFat: 2.6
       freeSugar: 6
-      sodium: 14.6
+      sodium: 11.2
     coverage: 1
     energySources:
       - name: "rice paper sheets"
@@ -258,8 +248,8 @@ nutrition:
     niacin: 11
     pantothenicAcid: 11
     vitB12: 11
-    iron: 11
     thiamin: 10
+    iron: 10
   processing:
     minimallyProcessedPct: 92.2
     ultraProcessedPct: 1.6
@@ -307,7 +297,7 @@ createdAt: "2026-12-22"
 
 1. In a bowl, mix the ketchup, grated cucumber, 1 tablespoon of grated carrot, 1 tablespoon of chopped coriander, the finely chopped chilli, the mint and the rice vinegar. Set aside in the fridge so the flavours can blend.
 2. Trim the ends of the courgette, halve it lengthways and scoop out the seeds with a spoon. Cut the flesh into 5 cm pieces, then into thin strips (julienne). Cut the rest of the carrots into thin 5 cm strips too. Halve the red onion and slice it thinly. Shred the cabbage finely.
-3. Put the cut vegetables in a bowl and add the soy sauce, oyster sauce, sesame oil, honey, salt and pepper. Work the vegetables well with your hands, then tip them into a colander and leave to drain for 8 minutes. Return the vegetables to the bowl.
+3. Put the cut vegetables in a bowl and add the soy sauce, oyster sauce, sesame oil, honey and pepper. Work the vegetables well with your hands, then tip them into a colander and leave to drain for 8 minutes. Return the vegetables to the bowl.
 4. Finely slice the spring onions, mix with the remaining 3 tablespoons of chopped coriander and add to the vegetable mixture.
 5. Wet two tea towels with cold water and wring them out. Have a bowl of cold water ready. Spread out one damp towel, dip two rice paper sheets (one on top of the other) briefly in the water, lay them on the towel and cover with the second damp towel. Leave for 3 minutes until soft.
 6. Place about 50 g of filling on the lower part of the rice paper. Fold in both sides, then roll it up tightly from the bottom. Repeat with the remaining ingredients.

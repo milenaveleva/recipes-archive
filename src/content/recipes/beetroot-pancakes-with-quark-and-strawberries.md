@@ -72,16 +72,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pancakes
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp rapeseed oil
     group: Pancakes
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 58.2
     fiber_g: 4.9
     sugar_g: 27.1
-    sodium_mg: 243
+    sodium_mg: 193
     availableCarb_g: 53.3
   glycemic:
     gi: 57
@@ -161,15 +151,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
+    score: 3
+    band: low
+    nrf: 20.7
     nr: 37.1
-    lim: 16.8
+    lim: 16.3
     penalties:
       satFat: 7.7
       freeSugar: 6.8
-      sodium: 2.3
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "semi-skimmed quark"
@@ -244,7 +234,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Dice the cooked beetroot and put it in a blender. Add the eggs, oat milk, 15 g honey, the salt and 1 tsp vanilla extract. Blend until smooth, then stir in the spelt flour.
+1. Dice the cooked beetroot and put it in a blender. Add the eggs, oat milk, 15 g honey and 1 tsp vanilla extract. Blend until smooth, then stir in the spelt flour.
 2. Brush a pancake pan with a little oil and heat it. Cook the pancakes over medium heat (it makes about 6).
 3. For the filling, mix the quark, the sour cream, 2 tbsp honey and the remaining 1 tsp vanilla extract.
 4. Fill the pancakes with the quark cream and serve with sliced fresh strawberries.

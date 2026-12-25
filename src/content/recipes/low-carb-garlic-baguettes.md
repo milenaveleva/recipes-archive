@@ -99,16 +99,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 208
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 9.6
     fiber_g: 6.8
     sugar_g: 1.6
-    sodium_mg: 153
+    sodium_mg: 128
     availableCarb_g: 2.8
   glycemic:
     gi: 25
@@ -131,7 +121,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 0.98
@@ -143,13 +133,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.4
+    nrf: 51.9
     nr: 65.6
-    lim: 14.2
+    lim: 13.7
     penalties:
       satFat: 11
       freeSugar: 0
-      sodium: 3.2
+      sodium: 2.7
     coverage: 0.98
     energySources:
       - name: "quark"
@@ -228,7 +218,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the quark, psyllium husk, eggs, seeds, baking powder and salt with half of the herb mix and half of the crushed garlic. Leave the mixture to rest for a few minutes.
+1. In a bowl, mix the quark, psyllium husk, eggs, seeds and baking powder with half of the herb mix and half of the crushed garlic. Leave the mixture to rest for a few minutes.
 2. If you have a baguette tin, fill it with the dough. If not, shape small baguettes on a baking tray lined with baking paper. Make two small cuts in the top of each baguette with a knife.
 3. Mix the remaining crushed garlic with the remaining herbes de Provence and spread it over the tops of the baguettes, into the cuts.
 4. Bake in an oven preheated to 180 °C for about 40 minutes, until golden brown and crisp.

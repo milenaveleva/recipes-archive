@@ -96,16 +96,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 334
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 29.9
     fiber_g: 4.7
     sugar_g: 17.5
-    sodium_mg: 246
+    sodium_mg: 231
     availableCarb_g: 25.2
   glycemic:
     gi: 49
@@ -139,13 +129,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.7
+    nrf: 36.9
     nr: 57
-    lim: 20.4
+    lim: 20.2
     penalties:
       satFat: 9.3
       freeSugar: 7.9
-      sodium: 3.2
+      sodium: 3
     coverage: 1
     energySources:
       - name: "ground almonds"
@@ -217,7 +207,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the carrots and grate them finely. Have a bowl and a tall container ready for the eggs. Separate the eggs: the yolks go into the bowl, the whites into the tall container.
-2. Preheat the oven to 170°C and line a round cake tin (about 22 cm) with baking paper. Add 90 g of the honey to the egg yolks and beat with a hand mixer until pale and doubled in volume. Mix in the grated carrots and the ground almonds, then sift in the spelt flour, the baking powder and a pinch of salt, and work the mixture together well. Whisk the egg whites to soft peaks, add the remaining 30 g of honey and whisk until stiff. Fold about a quarter of the whites gently into the carrot mixture to loosen it, then very gently fold in the rest.
+2. Preheat the oven to 170°C and line a round cake tin (about 22 cm) with baking paper. Add 90 g of the honey to the egg yolks and beat with a hand mixer until pale and doubled in volume. Mix in the grated carrots and the ground almonds, then sift in the spelt flour and the baking powder, and work the mixture together well. Whisk the egg whites to soft peaks, add the remaining 30 g of honey and whisk until stiff. Fold about a quarter of the whites gently into the carrot mixture to loosen it, then very gently fold in the rest.
 3. Pour the batter into the prepared tin and bake at 165-170°C for 55-60 minutes.
 4. Take the cake out and leave it to cool in the tin for about an hour.
 5. Meanwhile make the frosting: beat the cream cheese, the 40 g of honey and the quark together in a bowl until smooth.

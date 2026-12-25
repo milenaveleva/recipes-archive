@@ -45,16 +45,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 421
@@ -65,7 +55,7 @@ nutrition:
     carbs_g: 1.8
     fiber_g: 0.2
     sugar_g: 1.7
-    sodium_mg: 126
+    sodium_mg: 88
     availableCarb_g: 1.6
   glycemic:
     gi: 64
@@ -76,25 +66,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 19
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 24.1
+    nrf: 24.5
     nr: 31
-    lim: 6.9
+    lim: 6.5
     penalties:
       satFat: 5.6
       freeSugar: 0
-      sodium: 1.3
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -144,5 +134,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the Dijon mustard and balsamic vinegar into a tall, narrow container and blend well with a stick blender.
-2. While blending continuously, pour in the oil in a thin stream until you have a thick, smooth emulsion. Finally season with a pinch of salt, stir and chill before serving so the flavours meld.
+2. While blending continuously, pour in the oil in a thin stream until you have a thick, smooth emulsion. Stir and chill before serving so the flavours meld.
 3. The dressing keeps in a tightly closed jar in the fridge for up to a week. Shake before use!

@@ -72,16 +72,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Seasoning and frying
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Seasoning and frying
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 68.4
     fiber_g: 9.4
     sugar_g: 7.2
-    sodium_mg: 804
+    sodium_mg: 222
     availableCarb_g: 58.6
   glycemic:
     gi: 46
@@ -132,8 +122,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -143,15 +133,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.1
-    nr: 49.6
-    lim: 11.5
+    nrf: 43.1
+    nr: 49.5
+    lim: 6.4
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 7.1
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -235,8 +225,8 @@ createdAt: "2026-11-22"
 
 1. **Preparing and frying the vegetables:** Deseed the bell pepper and cut it into thin strips or bite-sized cubes. Clean and slice the cremini mushrooms, halve the cherry tomatoes and cut the garlic cloves into thin slices.
 2. Heat the extra virgin olive oil in a large frying pan. Add the sliced garlic, the pepper and the mushrooms. Fry over medium-high heat for 6–8 minutes, until the mushrooms turn golden brown and the pepper softens slightly but stays crunchy.
-3. Now add the halved cherry tomatoes to the pan, season with salt and pepper. Fry for another 3–4 minutes, until the tomato skins start to wrinkle and release their sweet juices, forming a saucy base.
-4. **Cooking the pasta, tossing and serving:** Meanwhile, bring plenty of water to the boil in a large pot, salt it well, and cook the penne for 1 minute less than the packet time, to al dente. Before draining, scoop out about 150 ml of starchy cooking water.
+3. Now add the halved cherry tomatoes to the pan, season with pepper. Fry for another 3–4 minutes, until the tomato skins start to wrinkle and release their sweet juices, forming a saucy base.
+4. **Cooking the pasta, tossing and serving:** Meanwhile, bring plenty of water to the boil in a large pot and cook the penne for 1 minute less than the packet time, to al dente. Before draining, scoop out about 150 ml of starchy cooking water.
 5. Tip the cooked penne straight into the pan of vegetables. Sprinkle with about 100 ml of the pasta water and toss intensely over high heat for 1–2 minutes, so that the starchy water and the olive oil form a silky, glossy emulsion on the pasta.
 6. Take off the heat, sprinkle over the roughly torn fresh basil leaves and half of the freshly grated Parmesan. Mix gently, then serve immediately in deep plates, garnished with the remaining Parmesan and extra basil.
 7. The pan should be big enough that the vegetables fry and do not steam – the intense frying of the mushrooms and pepper gives Ortolana its authentic, full flavour.

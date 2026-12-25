@@ -95,13 +95,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: salt to taste
-    group: Pantry staples
-    item: salt to taste
-    grams: 1.5
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 544
@@ -112,7 +105,7 @@ nutrition:
     carbs_g: 71.8
     fiber_g: 3.5
     sugar_g: 5.3
-    sodium_mg: 1401
+    sodium_mg: 1258
     availableCarb_g: 68.3
   glycemic:
     gi: 65
@@ -136,13 +129,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.7
+    nrf: 24.8
     nr: 41
-    lim: 17.3
+    lim: 16.2
     penalties:
       satFat: 5.8
       freeSugar: 0.3
-      sodium: 11.2
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -226,4 +219,4 @@ createdAt: "2026-12-22"
 2. Peel and finely chop the onion. Peel and chop the garlic. Finely grate the Parmesan.
 3. Heat the sunflower oil in a large frying pan over medium heat. Add the onion and sweat for 2–3 minutes. Add the garlic and fry for another 30–60 seconds. Add the rice and toast it for 2–3 minutes until the grains turn glassy.
 4. Add the stock to the rice in 5 portions: pour in about a fifth, cook over medium heat until the liquid is almost fully absorbed, then add the next portion. Brown rice needs a little longer than white, so keep adding stock until the grains are tender. Mix the last portion of stock with the pumpkin purée, pour it into the pan and cook for 3–4 minutes until the risotto thickens.
-5. Take the pan off the heat and add the olive oil and the grated Parmesan. Stir until everything melts into a creamy whole with the rice. Season with lemon juice and salt, then divide into 4 portions and serve.
+5. Take the pan off the heat and add the olive oil and the grated Parmesan. Stir until everything melts into a creamy whole with the rice. Season with lemon juice, then divide into 4 portions and serve.

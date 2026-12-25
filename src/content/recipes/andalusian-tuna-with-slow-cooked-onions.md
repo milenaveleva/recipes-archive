@@ -100,16 +100,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 9.6
     fiber_g: 1.8
     sugar_g: 3.9
-    sodium_mg: 740
+    sodium_mg: 168
     availableCarb_g: 7.8
   glycemic:
     gi: 14
@@ -152,25 +142,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 7
     band: high
-    nrf: 54
+    nrf: 60.5
     nr: 67.6
-    lim: 13.7
+    lim: 7.1
     penalties:
       satFat: 5
       freeSugar: 0.1
-      sodium: 8.5
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "fresh bluefin tuna"
@@ -251,10 +241,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the tuna, pat it dry with kitchen paper, then cut it into bite-sized cubes of about 3–4 cm. Season with a pinch of salt and freshly ground black pepper.
+1. Rinse the tuna, pat it dry with kitchen paper, then cut it into bite-sized cubes of about 3–4 cm. Season with a pinch of freshly ground black pepper.
 2. Peel the onions and slice them into thin half-moons. Peel the garlic cloves and slice them thinly.
 3. Heat 2 tablespoons of the olive oil in a large frying pan over medium-high heat. Add the tuna cubes and sear for just 1–1.5 minutes on each side, until they form a crust but stay juicy inside. Lift the tuna onto a plate and set aside.
-4. Add the remaining 2 tablespoons of olive oil to the same pan and lower the heat to medium. Add the sliced onions, garlic, bay leaves and dried oregano. Season with salt and cook slowly for 15–20 minutes, until the onions are completely soft, sweet and golden brown.
+4. Add the remaining 2 tablespoons of olive oil to the same pan and lower the heat to medium. Add the sliced onions, garlic, bay leaves and dried oregano. Cook slowly for 15–20 minutes, until the onions are completely soft, sweet and golden brown.
 5. Pour in the vegetable stock, lemon juice and white wine vinegar. Boil over a higher heat for 2–3 minutes until you have a silky, aromatic sauce.
 6. Return the seared tuna cubes to the pan with any juices they have released. Gently fold them into the onion ragù and warm over low heat for another 1–2 minutes so the flavours meld, without letting the fish dry out. Remove the bay leaves.
 7. Sprinkle with freshly chopped parsley. Serve warm with crusty whole-grain bread or roast potatoes to mop up the wonderful onion sauce.

@@ -49,15 +49,6 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp sea salt
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ¼ cup raw honey
     quantity: 0.25
     unit: cup
@@ -95,7 +86,7 @@ nutrition:
     carbs_g: 11.3
     fiber_g: 1.7
     sugar_g: 6.5
-    sodium_mg: 47
+    sodium_mg: 11
     availableCarb_g: 9.6
   glycemic:
     gi: 57
@@ -106,25 +97,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 14.5
+    nrf: 17.3
     nr: 36.7
-    lim: 22.2
+    lim: 19.4
     penalties:
       satFat: 1.3
       freeSugar: 17.3
-      sodium: 3.6
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "raw honey"
@@ -190,7 +181,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 190°C (375°F) and line a mini muffin tin with 16 paper cases.
 2. Grind the chia seeds to a fine powder in a dry blender.
-3. Add the banana, oat flour, baking powder, salt, honey and lemon juice and blend into a smooth batter.
+3. Add the banana, oat flour, baking powder, honey and lemon juice and blend into a smooth batter.
 4. Pour into a bowl and stir in the frozen blueberries.
 5. Spoon a heaped tablespoon of batter into each case and bake for about 20 minutes, until the tops are golden and a toothpick comes out clean.
 6. Let them cool before eating; they set further as they cool.

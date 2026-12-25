@@ -76,15 +76,6 @@ ingredients:
     fdcId: 81017044
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 90
@@ -95,7 +86,7 @@ nutrition:
     carbs_g: 5.2
     fiber_g: 1.5
     sugar_g: 1.7
-    sodium_mg: 265
+    sodium_mg: 74
     availableCarb_g: 3.6
   glycemic:
     gi: 33
@@ -107,25 +98,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 7
     band: high
-    nrf: 47.1
+    nrf: 56.3
     nr: 65.3
-    lim: 18.2
+    lim: 9
     penalties:
       satFat: 4.9
       freeSugar: 0.6
-      sodium: 12.7
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -140,8 +131,8 @@ nutrition:
     manganese: 20
     thiamin: 19
     copper: 16
-    calcium: 14
     selenium: 14
+    calcium: 13
     pantothenicAcid: 12
   processing:
     minimallyProcessedPct: 39.9
@@ -192,6 +183,6 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Warm the olive oil in a frying pan over medium heat and cook the onion for about 4 minutes, until soft. Add the garlic for another minute.
-2. Crumble the tofu into a food processor and add the onion and garlic, lemon juice, nutritional yeast, miso and salt.
-3. Pulse until creamy but still with a little texture, like ricotta. Taste and adjust the salt and lemon.
+2. Crumble the tofu into a food processor and add the onion and garlic, lemon juice, nutritional yeast and miso.
+3. Pulse until creamy but still with a little texture, like ricotta. Taste and adjust the lemon.
 4. Use it anywhere you would use ricotta: in lasagne, stuffed pasta shells or on toast.

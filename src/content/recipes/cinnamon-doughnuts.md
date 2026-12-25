@@ -86,15 +86,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 191
@@ -105,7 +96,7 @@ nutrition:
     carbs_g: 31.2
     fiber_g: 2.3
     sugar_g: 14.8
-    sodium_mg: 193
+    sodium_mg: 168
     availableCarb_g: 28.9
   glycemic:
     gi: 61
@@ -117,7 +108,7 @@ nutrition:
     measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -128,13 +119,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.1
+    nrf: 0.5
     nr: 21.3
-    lim: 21.4
+    lim: 20.8
     penalties:
       satFat: 2.6
       freeSugar: 14.4
-      sodium: 4.4
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -196,7 +187,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and have a non-stick doughnut tin ready.
-2. In a medium bowl, mix the olive oil with the lemon juice and the oat milk. Add the flour, 50 g of the honey, the baking powder, baking soda, 1 teaspoon of the cinnamon and a pinch of salt and mix to a smooth batter. Fill the doughnut tin with the batter.
+2. In a medium bowl, mix the olive oil with the lemon juice and the oat milk. Add the flour, 50 g of the honey, the baking powder, baking soda and 1 teaspoon of the cinnamon and mix to a smooth batter. Fill the doughnut tin with the batter.
 3. Bake the doughnuts at 180 °C for 10–12 minutes, until golden. Meanwhile, in a shallow bowl, stir the remaining 50 g honey with the remaining teaspoon of cinnamon.
 4. Brush the doughnuts with the cinnamon honey while still warm, then let them cool for about 30 minutes before serving.
 5. No doughnut tin? Use a muffin tin and put a small ball of crumpled baking paper in the centre of each cup to get the hole.

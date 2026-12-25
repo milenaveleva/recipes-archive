@@ -87,15 +87,6 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tsp salt
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12.2
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 tsp sriracha (optional)
     quantity: 1
     unit: tsp
@@ -126,7 +117,7 @@ nutrition:
     carbs_g: 9.1
     fiber_g: 1.5
     sugar_g: 1.7
-    sodium_mg: 409
+    sodium_mg: 21
     availableCarb_g: 7.6
   glycemic:
     gi: 26
@@ -137,26 +128,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 83
   nutriScore:
-    grade: E
-    points: 25
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 2
-    band: poor
-    nrf: 18.8
-    nr: 38.2
-    lim: 19.3
+    score: 4
+    band: low
+    nrf: 30.7
+    nr: 38.1
+    lim: 7.4
     penalties:
       satFat: 6.5
       freeSugar: 0.2
-      sodium: 12.6
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "raw cashews"
@@ -217,6 +208,6 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Cover the cashews with 720 ml of just-boiled water and leave to soak for 15–20 minutes, then drain.
-2. Blend the cashews with the remaining 240 ml fresh water, the lemon juice, nutritional yeast, spices, salt and the sriracha and turmeric if using, until completely smooth.
+2. Blend the cashews with the remaining 240 ml fresh water, the lemon juice, nutritional yeast, spices and the sriracha and turmeric if using, until completely smooth.
 3. Pour into a saucepan and warm over medium-low heat for about 5 minutes, stirring, until it thickens. Thin with a splash of water to the consistency you like.
 4. Serve warm with tortilla chips or over steamed vegetables.

@@ -56,16 +56,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Crispy spiced lentils
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Crispy spiced lentils
     quantity: 1
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 71.7
     fiber_g: 15.5
     sugar_g: 13
-    sodium_mg: 2620
+    sodium_mg: 1456
     availableCarb_g: 56.2
   glycemic:
     gi: 34
@@ -178,26 +168,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.7
-    nr: 44.2
-    lim: 21.4
+    nrf: 28.1
+    nr: 44.1
+    lim: 16
     penalties:
       satFat: 9
       freeSugar: 0.1
-      sodium: 12.3
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -282,8 +272,8 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Roasting the lentils until crispy:** Rinse the lentils and simmer in plenty of water for 20–25 minutes until just tender, then drain thoroughly. Preheat the oven to 200 °C (180 °C fan). Spread the cooked lentils on paper towels and blot off as much moisture as possible - this is the secret to truly crispy lentils when roasted.
-2. Line a baking tray with parchment paper. Toss the dried lentils with 30 ml of extra virgin olive oil, the smoked paprika, ground cumin, half a teaspoon of salt and the freshly ground black pepper. Spread evenly in a single layer on the tray and roast for 20-25 minutes until golden brown, fragrant and pleasantly crisp. Shake the tray once halfway through. Take out and let cool for a few minutes.
-3. **Preparing the tahini dressing and fresh vegetables:** For the tahini dressing, whisk the tahini in a small bowl with the crushed garlic, the lemon juice, the remaining 30 ml of extra virgin olive oil and half a teaspoon of salt. Add 2-3 tablespoons of cold water and whisk until you have a creamy, pale, softly pourable dressing.
+2. Line a baking tray with parchment paper. Toss the dried lentils with 30 ml of extra virgin olive oil, the smoked paprika, ground cumin and the freshly ground black pepper. Spread evenly in a single layer on the tray and roast for 20-25 minutes until golden brown, fragrant and pleasantly crisp. Shake the tray once halfway through. Take out and let cool for a few minutes.
+3. **Preparing the tahini dressing and fresh vegetables:** For the tahini dressing, whisk the tahini in a small bowl with the crushed garlic, the lemon juice and the remaining 30 ml of extra virgin olive oil. Add 2-3 tablespoons of cold water and whisk until you have a creamy, pale, softly pourable dressing.
 4. Cut the cucumber into small cubes and the red onion into thin half-moons or fine dice. Wash and drain the fresh spinach and mint, and finely chop the mint leaves. Halve the pomegranate and remove the juicy seeds.
 5. **Assembly and serving:** In a large salad bowl, mix the fresh spinach, diced cucumber, red onion and chopped fresh mint. Drizzle with half of the silky tahini dressing and toss gently.
 6. To serve, pile the fresh salad base into deep plates. Scatter the still-warm crispy spiced roasted lentils on top, crumble over the creamy feta and sprinkle generously with ruby-red pomegranate seeds. Finally drizzle with the remaining tahini dressing and serve immediately.

@@ -85,15 +85,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 364
@@ -104,7 +95,7 @@ nutrition:
     carbs_g: 39.2
     fiber_g: 5.3
     sugar_g: 2.8
-    sodium_mg: 301
+    sodium_mg: 263
     availableCarb_g: 33.9
   glycemic:
     gi: 46
@@ -127,13 +118,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
+    nrf: 24.5
     nr: 40.1
-    lim: 16.1
+    lim: 15.6
     penalties:
       satFat: 12.5
       freeSugar: 0
-      sodium: 3.6
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -203,7 +194,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Bring 2 litres of water to the boil in a large pan for the pasta. Meanwhile, wash and halve the cherry tomatoes. Dice the mozzarella and roughly chop the basil. Put everything in a large bowl.
-2. When the water boils, salt it, add the pasta and cook over medium heat for 10–13 minutes (or as long as the packet says).
-3. Drain the cooked pasta, cool it under cold water, then add it to the other ingredients in the bowl together with the Greek yogurt, the plant-based sour cream, salt and pepper. Mix well and chill in the fridge for at least 45 minutes so the flavours come together.
+2. When the water boils, add the pasta and cook over medium heat for 10–13 minutes (or as long as the packet says).
+3. Drain the cooked pasta, cool it under cold water, then add it to the other ingredients in the bowl together with the Greek yogurt, the plant-based sour cream and pepper. Mix well and chill in the fridge for at least 45 minutes so the flavours come together.
 4. Take the chilled pasta salad out of the fridge, divide into portions and serve garnished with fresh basil.
 5. The salad is even better with a drizzle of extra virgin olive oil just before serving.

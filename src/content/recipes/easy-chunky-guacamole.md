@@ -57,15 +57,6 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ½ small red onion, finely diced
     quantity: 0.5
     unit: small
@@ -104,7 +95,7 @@ nutrition:
     carbs_g: 7.5
     fiber_g: 4.2
     sugar_g: 1.9
-    sodium_mg: 201
+    sodium_mg: 10
     availableCarb_g: 3.4
   glycemic:
     gi: 21
@@ -116,25 +107,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.2
+    nrf: 45.4
     nr: 54
-    lim: 14.8
+    lim: 8.6
     penalties:
       satFat: 8.1
       freeSugar: 0.1
-      sodium: 6.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "avocados"
@@ -207,5 +198,5 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Halve and stone the avocados, scoop the flesh into a bowl and mash roughly with a fork, leaving it chunky.
-2. Stir in the lime juice, garlic, cumin, chilli powder and salt.
-3. Fold in the onion, tomato and chives, taste for salt and lime, and serve straight away.
+2. Stir in the lime juice, garlic, cumin and chilli powder.
+3. Fold in the onion, tomato and chives, taste for lime, and serve straight away.

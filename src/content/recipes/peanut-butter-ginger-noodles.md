@@ -130,15 +130,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ¼ tsp black pepper
     quantity: 0.25
     unit: tsp
@@ -158,7 +149,7 @@ nutrition:
     carbs_g: 80.2
     fiber_g: 13.3
     sugar_g: 10.7
-    sodium_mg: 492
+    sodium_mg: 349
     availableCarb_g: 66.2
   glycemic:
     gi: 46
@@ -170,7 +161,7 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -182,13 +173,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.3
+    nrf: 68.4
     nr: 74.8
-    lim: 7.5
+    lim: 6.4
     penalties:
       satFat: 3.4
       freeSugar: 0.1
-      sodium: 4
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -269,6 +260,6 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Put the lime zest and juice, soy sauce, sesame oil, peanut butter, ginger, garlic, a little water, the salt and the pepper in a blender. Close it tightly and blend until a smooth sauce.
+1. Put the lime zest and juice, soy sauce, sesame oil, peanut butter, ginger, garlic, a little water and the pepper in a blender. Close it tightly and blend until a smooth sauce.
 2. Cook the pasta according to the package instructions, adding the broccoli florets for the last five minutes. When done, drain.
 3. Put the pasta and broccoli in a large bowl, then add the carrots, red bell pepper, spring onions and chopped basil. Pour over the peanut ginger sauce and toss well so everything is coated.

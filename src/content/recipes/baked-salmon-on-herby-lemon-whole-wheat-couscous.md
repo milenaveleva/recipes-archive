@@ -78,15 +78,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -106,7 +97,7 @@ nutrition:
     carbs_g: 63.2
     fiber_g: 4.2
     sugar_g: 2.6
-    sodium_mg: 356
+    sodium_mg: 102
     availableCarb_g: 59
   glycemic:
     gi: 58
@@ -118,7 +109,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -130,13 +121,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.8
+    nrf: 30.5
     nr: 35.4
-    lim: 6.5
+    lim: 4.8
     penalties:
       satFat: 4
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -217,5 +208,5 @@ createdAt: "2026-11-14"
 ## Method
 
 1. First preheat the oven to 180–185 °C and prepare a baking dish (20 x 30 cm).
-2. Prepare the couscous according to the package instructions. When it is ready, add the mint, parsley, lemon zest and juice, basil, cream, salt and pepper. Mix together, then pour it all into the baking dish.
+2. Prepare the couscous according to the package instructions. When it is ready, add the mint, parsley, lemon zest and juice, basil, cream and pepper. Mix together, then pour it all into the baking dish.
 3. Place the salmon fillets on the couscous skin side up, put the dish in the preheated oven and bake for 15–17 minutes.

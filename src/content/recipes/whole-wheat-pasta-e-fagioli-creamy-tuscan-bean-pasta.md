@@ -110,16 +110,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -149,7 +139,7 @@ nutrition:
     carbs_g: 87.6
     fiber_g: 14.1
     sugar_g: 7.3
-    sodium_mg: 1304
+    sodium_mg: 722
     availableCarb_g: 73.4
   glycemic:
     gi: 44
@@ -160,26 +150,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 41.5
-    lim: 13.9
+    score: 5
+    band: moderate
+    nrf: 32
+    nr: 41.4
+    lim: 9.4
     penalties:
       satFat: 3.6
       freeSugar: 0.2
-      sodium: 10.1
+      sodium: 5.6
     coverage: 1
     energySources:
       - name: "whole-wheat short pasta"
@@ -265,7 +255,7 @@ createdAt: "2026-11-14"
 1. **Preparation:** Soak the dried white beans in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
 2. Finely chop the onion, carrot and celery (the classic Italian soffritto base). Chop the garlic cloves and rosemary leaves. Mash half of the cooked white beans with a fork or in a chopper until creamy for a silky sauce.
 3. **Cooking:** Heat the extra virgin olive oil in a deep pan or pot. Add the chopped vegetables (onion, carrot, celery) and the garlic and cook over medium heat for 4–5 minutes until soft. Add the tomato paste and finely chopped rosemary and cook for 1 minute until fragrant.
-4. Stir in the mashed and whole white beans, then pour in the warm vegetable broth. Season with salt and freshly ground black pepper. Bring to a boil, then add the dry pasta.
+4. Stir in the mashed and whole white beans, then pour in the warm vegetable broth. Season with freshly ground black pepper. Bring to a boil, then add the dry pasta.
 5. Cook over medium heat, stirring often like a risotto, for 12–14 minutes (whole-wheat pasta takes a little longer) until the pasta is al dente and the starch forms a creamy sauce with the bean puree. If it gets too thick, add a little more broth or water.
 6. **Serving:** Remove from the heat, stir in half of the freshly grated Parmesan, drizzle with a little more extra virgin olive oil, then sprinkle with the remaining Parmesan and rosemary and serve immediately, hot.
 7. Mashing half the beans is the secret of the especially creamy sauce without adding any cream or extra fat.

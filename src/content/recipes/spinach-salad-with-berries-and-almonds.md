@@ -97,14 +97,6 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Dressing
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 164
@@ -115,7 +107,7 @@ nutrition:
     carbs_g: 13.6
     fiber_g: 3.8
     sugar_g: 7.5
-    sodium_mg: 151
+    sodium_mg: 55
     availableCarb_g: 9.8
   glycemic:
     gi: 41
@@ -127,7 +119,7 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -138,13 +130,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 80.8
+    nrf: 83.3
     nr: 88.9
-    lim: 8.1
+    lim: 5.6
     penalties:
       satFat: 4.1
       freeSugar: 0
-      sodium: 4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -212,5 +204,5 @@ createdAt: "2026-12-22"
 
 1. Tear the spinach into forkable pieces and dice the strawberries and cucumber to roughly blueberry size so everything mixes evenly.
 2. Put the spinach, berries, cucumber, almonds and mint into a large bowl.
-3. Whisk the olive oil, balsamic vinegar, mustard and a pinch of salt together. Toss the salad with the dressing just before serving, or pass it separately if you expect leftovers, which keep better undressed.
+3. Whisk the olive oil, balsamic vinegar and mustard together. Toss the salad with the dressing just before serving, or pass it separately if you expect leftovers, which keep better undressed.
 4. With some baked tofu or roasted chickpeas alongside it makes a main course for two.

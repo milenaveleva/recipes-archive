@@ -123,16 +123,6 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 547
@@ -143,7 +133,7 @@ nutrition:
     carbs_g: 89.9
     fiber_g: 9.4
     sugar_g: 22.4
-    sodium_mg: 133
+    sodium_mg: 95
     availableCarb_g: 80.4
   glycemic:
     gi: 66
@@ -166,13 +156,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.9
+    nrf: 24.2
     nr: 31.2
-    lim: 7.3
+    lim: 7
     penalties:
       satFat: 3.6
       freeSugar: 2.7
-      sodium: 1.1
+      sodium: 0.8
     coverage: 0.91
     energySources:
       - name: "whole-wheat flour"
@@ -249,7 +239,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Sift both flours into a large bowl. In a small bowl, stir the yeast with the honey until it turns into a runny paste. Add a tablespoon of the weighed flour, mix, then pour in 100 ml of lukewarm oat milk. Leave the starter to bubble up for 5–10 minutes.
-2. Pour the remaining oat milk and the beaten egg into the flour. If the batter will rise overnight, the milk should not be warm; if it will rise quickly at room temperature, it should be at body temperature. Add half of the olive oil, the salt, the mace, the lemon zest and the starter. Whisk with a hand whisk into a smooth, thin batter. Cover and let it rise, either overnight in the fridge at 4 °C or on the counter at room temperature for 30–60 minutes, until doubled in volume.
+2. Pour the remaining oat milk and the beaten egg into the flour. If the batter will rise overnight, the milk should not be warm; if it will rise quickly at room temperature, it should be at body temperature. Add half of the olive oil, the mace, the lemon zest and the starter. Whisk with a hand whisk into a smooth, thin batter. Cover and let it rise, either overnight in the fridge at 4 °C or on the counter at room temperature for 30–60 minutes, until doubled in volume.
 3. Whisk the risen batter again. If it came out of the fridge, let it rest for 5–10 minutes.
 4. Heat a non-stick frying pan or lívance pan over medium-high heat. Brush it with a little of the remaining olive oil, then pour in the batter (about 1 cm deep). Cook until bubbles form on the surface; when the top has set, turn the pancakes over and cook the other side until golden brown. Each lívance takes about 3–4 minutes in total.
 5. Serve the lívance with the plum purée, grated quark and plant-based sour cream.

@@ -97,16 +97,6 @@ ingredients:
     fdcId: 2258590
     matchConfidence: high
     cooking: baked
-  - raw: 2 pinches salt
-    group: Pantry staples
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 580
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 13.3
     fiber_g: 2.8
     sugar_g: 4.4
-    sodium_mg: 189
+    sodium_mg: 112
     availableCarb_g: 9.7
   glycemic:
     gi: 30
@@ -134,20 +124,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 53.8
+    nrf: 54.3
     nr: 60.5
-    lim: 6.7
+    lim: 6.2
     penalties:
       satFat: 5.3
       freeSugar: 0
-      sodium: 1.4
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "carp fillets"
@@ -224,9 +214,9 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C.
 2. Wash the peppers and pat them dry. Halve them lengthways and remove the cores and seeds. Heat a dry frying pan and sear the peppers, cut side down first. Then transfer them to a baking tray and finish them in the oven for 10 minutes.
-3. Salt the carp fillets on all sides. In a bowl, mix the flour with 1 tablespoon of the paprika and turn the fish in it. Shake off the excess flour.
+3. In a bowl, mix the flour with 1 tablespoon of the paprika and turn the fish in it. Shake off the excess flour.
 4. Heat the 4.5 tablespoons of olive oil in a frying pan over medium heat and fry the fillets for 1 minute on each side. Transfer them to an ovenproof dish and finish them in the 180 °C oven for 7 minutes.
 5. Finely chop the onion. Heat the remaining 2 tablespoons of olive oil in a frying pan over medium heat, add the onion and fry for 1.5 minutes, stirring constantly. Turn down the heat, add the remaining teaspoon of paprika and fry for another half minute with the onion.
-6. Pour in the cream, bring to the boil, then turn the heat to the lowest setting and cook for 2 minutes. Strain the sauce through a fine sieve into a small pan, season with salt and stir. To serve, spoon the sauce over the roasted peppers and the fish.
+6. Pour in the cream, bring to the boil, then turn the heat to the lowest setting and cook for 2 minutes. Strain the sauce through a fine sieve into a small pan and stir. To serve, spoon the sauce over the roasted peppers and the fish.
 7. A few drops of lemon juice lift the sauce.
 8. Roast potatoes go well on the side.

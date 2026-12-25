@@ -68,15 +68,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 22 ml lemon juice
     quantity: 22
     unit: ml
@@ -115,7 +106,7 @@ nutrition:
     carbs_g: 12.5
     fiber_g: 4.3
     sugar_g: 6.2
-    sodium_mg: 594
+    sodium_mg: 21
     availableCarb_g: 6.1
   glycemic:
     gi: 38
@@ -127,25 +118,25 @@ nutrition:
     measuredGiPct: 48
   nutriScore:
     grade: A
-    points: 0
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 10
     band: excellent
-    nrf: 151
-    nr: 208
-    lim: 57
+    nrf: 194.4
+    nr: 207.7
+    lim: 13.3
     penalties:
       satFat: 1.1
       freeSugar: 10.6
-      sodium: 45.3
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "head cauliflower"
@@ -219,7 +210,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F) and set a small dish half-filled with water on the floor of the oven to keep it humid.
 2. Turn the cauliflower over and trim off the thick stalk, leaving the core intact.
-3. Whisk the curry powder, paprika, garlic powder, chili powder, honey, salt, lemon juice and water in a small bowl and adjust to taste.
+3. Whisk the curry powder, paprika, garlic powder, chili powder, honey, lemon juice and water in a small bowl and adjust to taste.
 4. With the cauliflower still upside down, pour about three-quarters of the marinade into the base and shake it so the liquid runs between the florets. Turn it right side up and brush the rest over the outside.
 5. Set it in a baking dish and roast for 35–50 minutes, depending on size, until a knife slides easily into the centre.
 6. Transfer to a platter, scatter with cilantro and serve.

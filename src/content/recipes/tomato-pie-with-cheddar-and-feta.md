@@ -133,16 +133,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: baked
-  - raw: ½ tsp salt
-    group: Pastry
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Filling
     quantity: 1
@@ -163,7 +153,7 @@ nutrition:
     carbs_g: 27.1
     fiber_g: 4.4
     sugar_g: 2
-    sodium_mg: 644
+    sodium_mg: 453
     availableCarb_g: 22.7
   glycemic:
     gi: 60
@@ -175,24 +165,24 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.4
+    score: 3
+    band: low
+    nrf: 20.4
     nr: 35.6
-    lim: 17.2
+    lim: 15.2
     penalties:
       satFat: 10.2
       freeSugar: 0
-      sodium: 7
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -270,9 +260,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Have a 26 cm pie dish ready.
-2. Tip the flour onto a board and make a well in the middle. Add the egg yolk, the olive oil, half the salt and 4 tbsp cold water. Quickly bring together into a dough. Wrap in cling film and chill for 30 minutes.
+2. Tip the flour onto a board and make a well in the middle. Add the egg yolk, the olive oil and 4 tbsp cold water. Quickly bring together into a dough. Wrap in cling film and chill for 30 minutes.
 3. Preheat the oven to 180 °C. Grease the pie dish with olive oil.
 4. Roll the pastry into a circle about 30 cm across. Carefully roll it around the rolling pin and lift it into the dish. Trim the edges, prick the base several times with a fork and blind-bake for 15 minutes.
-5. For the filling, mix the plant-based sour cream, the egg white, the whole egg and the grated cheddar. Season with the remaining salt and the pepper. Slice the tomatoes.
+5. For the filling, mix the plant-based sour cream, the egg white, the whole egg and the grated cheddar. Season with the pepper. Slice the tomatoes.
 6. Take the part-baked base out of the oven, pour in the filling and arrange the tomato slices on top. Return to the oven and bake for another 50 minutes, or until golden on top.
 7. Crumble the feta over the baked pie and decorate with fresh basil leaves.

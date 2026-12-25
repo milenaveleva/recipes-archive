@@ -53,16 +53,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt
-    group: Fries
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 large potato, diced
     group: Nacho cheese sauce
     quantity: 1
@@ -122,16 +112,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp sea salt
-    group: Nacho cheese sauce
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper
     group: Nacho cheese sauce
     quantity: 0.5
@@ -163,7 +143,7 @@ nutrition:
     carbs_g: 72.3
     fiber_g: 8.2
     sugar_g: 4.5
-    sodium_mg: 1760
+    sodium_mg: 43
     availableCarb_g: 64.1
   glycemic:
     gi: 73
@@ -174,26 +154,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 7
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.6
-    nr: 67.1
-    lim: 24.6
+    score: 7
+    band: high
+    nrf: 66
+    nr: 67
+    lim: 1
     penalties:
       satFat: 0.3
       freeSugar: 0.1
-      sodium: 24.1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -263,7 +243,7 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 200 °C. Cut the potatoes into thick fries and toss them with the paprika, garlic powder, oregano and salt.
+1. Heat the oven to 200 °C. Cut the potatoes into thick fries and toss them with the paprika, garlic powder and oregano.
 2. Spread the fries out on a parchment-lined tray so they do not touch and bake for 20–25 minutes, turning them halfway, until browned.
 3. Meanwhile steam the diced potato and carrot over a few centimetres of water for 25–30 minutes until very soft. Keep a little of the water.
-4. Blend the potato and carrot with the turmeric, garlic powder, cayenne, lemon juice, salt, pepper and the reserved water until silky, and serve it in a bowl alongside the fries.
+4. Blend the potato and carrot with the turmeric, garlic powder, cayenne, lemon juice, pepper and the reserved water until silky, and serve it in a bowl alongside the fries.

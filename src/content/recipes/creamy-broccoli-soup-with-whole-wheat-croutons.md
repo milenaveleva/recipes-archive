@@ -88,16 +88,6 @@ ingredients:
     fdcId: 87003709
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 179
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 20.7
     fiber_g: 4.7
     sugar_g: 4.8
-    sodium_mg: 629
+    sodium_mg: 591
     availableCarb_g: 15.6
   glycemic:
     gi: 35
@@ -132,13 +122,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 87
+    nrf: 87.9
     nr: 107.6
-    lim: 20.6
+    lim: 19.7
     penalties:
       satFat: 4.4
       freeSugar: 0.9
-      sodium: 15.3
+      sodium: 14.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -217,6 +207,6 @@ createdAt: "2026-12-22"
 
 1. Peel and finely chop the onion. Heat 2 tablespoons of olive oil in a pot, add the onion and sweat it over medium heat for about 5 minutes. Meanwhile crush the garlic, add it to the onion and fry for another minute.
 2. Pour the vegetable broth into the pot, add the broccoli florets and cook over medium heat for 10–15 minutes, until the broccoli is tender.
-3. Season the soup with salt and pepper, then take it off the heat. Crack in the egg and immediately blend everything with a stick blender until silky and creamy.
+3. Season the soup with pepper, then take it off the heat. Crack in the egg and immediately blend everything with a stick blender until silky and creamy.
 4. For the croutons, cut the whole-wheat bread into cubes. Toast the cubes in a dry frying pan over medium heat until golden and crisp (about 8–10 minutes).
 5. Serve the soup warm, topped with the freshly toasted croutons.

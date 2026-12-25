@@ -164,16 +164,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     proxyOk: true
-  - raw: ⅓ tsp sea salt
-    group: Pantry staples
-    quantity: 0.333
-    unit: tsp
-    item: sea salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 351
@@ -184,7 +174,7 @@ nutrition:
     carbs_g: 34.6
     fiber_g: 2.3
     sugar_g: 21.4
-    sodium_mg: 154
+    sodium_mg: 90
     availableCarb_g: 32.4
   glycemic:
     gi: 58
@@ -196,7 +186,7 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -207,13 +197,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.2
+    nrf: 5
     nr: 24.7
-    lim: 20.5
+    lim: 19.7
     penalties:
       satFat: 8
       freeSugar: 10.5
-      sodium: 1.9
+      sodium: 1.1
     coverage: 0.99
     energySources:
       - name: "walnut roll"
@@ -283,7 +273,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. For the custard, bring the oat milk to the boil in a large pan over medium heat. Meanwhile whisk the cornflour, honey, vanilla and eggs in a large bowl until smooth. Pour the hot milk onto the egg mixture and mix thoroughly. Pour it back into the pan and cook, stirring constantly, until thick.
-2. Divide the custard between two bowls. Stir the chopped dark chocolate and sea salt into one until the chocolate melts. Stir the mascarpone into the other until smooth. Press cling film onto the surface of both so no skin forms, and chill for a few hours.
+2. Divide the custard between two bowls. Stir the chopped dark chocolate into one until the chocolate melts. Stir the mascarpone into the other until smooth. Press cling film onto the surface of both so no skin forms, and chill for a few hours.
 3. To assemble, cut the walnut roll into 2 cm slices. Mix the hot coffee with the marzipan balls. Quickly dip one side of each slice in the coffee mixture and line the sides of a trifle bowl with them. Break the remaining slices into smaller pieces and fill the bottom of the bowl. Drizzle with the rest of the coffee mixture.
 4. Spread the mascarpone custard on top, scatter a layer of crushed biscuits, then add the chocolate custard. Chill the trifle for a few hours or overnight.
 5. When ready to serve, mix the 10 g honey and the espresso powder in a small bowl with 2 tbsp hot water. Pour it into the plant-based whipping cream and whip to soft peaks. Pile the cream on top of the trifle and sprinkle with grated chocolate.

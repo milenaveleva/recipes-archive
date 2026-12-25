@@ -86,15 +86,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp fine salt
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 80.7
     fiber_g: 12.9
     sugar_g: 3.5
-    sodium_mg: 840
+    sodium_mg: 258
     availableCarb_g: 67.8
   glycemic:
     gi: 46
@@ -125,26 +116,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
+    nrf: 30.1
     nr: 36.4
-    lim: 10.8
+    lim: 6.3
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 6.5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -226,10 +217,10 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Soak the dried white beans in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
-2. **Preparation and cooking the pasta:** Bring plenty of water to the boil in a large pot and add salt (the pasta water should be pleasantly salty, like sea water). When it boils, add the penne and cook until al dente, 1-2 minutes less than the time on the package. Before draining, scoop out 1-1.5 cups of the cooking water for the silky emulsion.
+2. **Preparation and cooking the pasta:** Bring plenty of water to the boil in a large pot. When it boils, add the penne and cook until al dente, 1-2 minutes less than the time on the package. Before draining, scoop out 1-1.5 cups of the cooking water for the silky emulsion.
 3. Peel the garlic cloves and slice them into thin slivers. Wash the fresh sage leaves, then gently pat dry.
 4. **Making the sage and bean sauce:** In a deep, wide pan heat the extra virgin olive oil over medium heat. When it shimmers, add the whole sage leaves and fry for about 1-2 minutes until crisp and they flavour the fat wonderfully. With tongs take out a few nice leaves for serving.
-5. Add the thinly sliced garlic to the fat left in the pan and fry gently for half a minute, taking care it does not burn and turn bitter. Then add the cooked white beans. With a wooden spoon or fork gently mash about a third of the beans, so they form a creamy, thick base. Season with salt and freshly ground black pepper.
+5. Add the thinly sliced garlic to the fat left in the pan and fry gently for half a minute, taking care it does not burn and turn bitter. Then add the cooked white beans. With a wooden spoon or fork gently mash about a third of the beans, so they form a creamy, thick base. Season with freshly ground black pepper.
 6. **Assembly and serving:** Pour about 100-150 ml of the reserved hot pasta water into the pan and simmer together with the bean base for 1 minute. Add the cooked penne directly to the pan. Stir vigorously and shake the pan until the starchy cooking water, fat and mashed beans form a silky, creamy coating on the pasta.
 7. Take the pan off the heat. Stir in half of the freshly grated Parmesan and a little fresh organic lemon juice, which gives the rich flavours perfect freshness. Divide the pasta among deep plates, sprinkle with the remaining Parmesan and the reserved crisp sage leaves, and finish with a few drops of extra virgin olive oil.
 8. The great secret of Tuscan pasta is the pasta water: its starch emulsifies perfectly with the olive oil and the slightly mashed beans, so you get an irresistibly silky sauce without cream.

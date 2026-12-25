@@ -105,16 +105,6 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Batter and fruit layer
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ tbsp honey
     group: Batter and fruit layer
     quantity: 0.5
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 45.1
     fiber_g: 4.8
     sugar_g: 20.6
-    sodium_mg: 170
+    sodium_mg: 151
     availableCarb_g: 39.3
   glycemic:
     gi: 65
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.4
+    nrf: 17.6
     nr: 30.8
-    lim: 13.4
+    lim: 13.2
     penalties:
       satFat: 3.4
       freeSugar: 7.7
-      sodium: 2.2
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -221,7 +211,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -239,7 +228,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat) and line a medium baking tin (about 20 × 30 cm) with baking paper.
 2. Wash and stone the plums and cut them into quarters or thick slices. In a small bowl, mix the ground cinnamon with 2 tbsp of the honey (taken from the 150 g).
-3. Whisk the olive oil with the remaining honey, the vanilla extract and a pinch of salt until smooth.
+3. Whisk the olive oil with the remaining honey and the vanilla extract until smooth.
 4. Add the eggs one at a time, mixing well after each, then fold in the sour cream and the finely grated lemon zest.
 5. Mix the whole-wheat flour with the baking powder, sift it into the wet ingredients and fold with a spatula or wooden spoon into a smooth, creamy batter.
 6. Spread the batter in the prepared tin. Cover the top closely with the plum wedges cut side up and drizzle evenly with the cinnamon honey.

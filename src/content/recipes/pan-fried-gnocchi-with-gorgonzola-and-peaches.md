@@ -80,15 +80,6 @@ ingredients:
     fdcId: 169387
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -108,7 +99,7 @@ nutrition:
     carbs_g: 115.8
     fiber_g: 8.5
     sugar_g: 27.8
-    sodium_mg: 1204
+    sodium_mg: 1127
     availableCarb_g: 106.8
   glycemic:
     gi: 59
@@ -132,13 +123,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14
+    nrf: 14.4
     nr: 28.9
-    lim: 14.8
+    lim: 14.5
     penalties:
       satFat: 8
       freeSugar: 1.3
-      sodium: 5.5
+      sodium: 5.2
     coverage: 0.91
     energySources:
       - name: "potato gnocchi"
@@ -214,6 +205,6 @@ createdAt: "2026-12-22"
 1. Toast the flaked almonds in a dry frying pan over a medium heat for 1–2 minutes until golden, then set aside.
 2. Heat the olive oil in the same pan. Add the gnocchi and the sage leaves and fry over a medium-high heat for 6–8 minutes until golden and crisp.
 3. Cut the peaches into wedges. When the gnocchi are browned, stir in the peach wedges, drizzle with the honey and fry together for 1–2 minutes so the peaches caramelise slightly.
-4. Crumble over the gorgonzola and toss gently so the cheese starts to soften and turn creamy. Season with salt and freshly ground black pepper.
+4. Crumble over the gorgonzola and toss gently so the cheese starts to soften and turn creamy. Season with freshly ground black pepper.
 5. Serve on a bed of fresh rocket, sprinkled with the toasted almonds, hot and straight away.
 6. For an extra layer of flavour, finish with a few drops of balsamic glaze.

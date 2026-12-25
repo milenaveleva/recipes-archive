@@ -61,16 +61,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: 2½ tsp salt
-    group: Pantry staples
-    quantity: 2.5
-    unit: tsp
-    item: salt
-    grams: 14
-    milliliters: 12.322299999999998
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 140
@@ -81,7 +71,7 @@ nutrition:
     carbs_g: 26.8
     fiber_g: 4.1
     sugar_g: 0.2
-    sodium_mg: 335
+    sodium_mg: 1
     availableCarb_g: 22.8
   glycemic:
     gi: 70
@@ -92,25 +82,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 9
+    grade: A
+    points: -7
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 28
+    score: 5
+    band: moderate
+    nrf: 38.4
     nr: 39
-    lim: 11
+    lim: 0.6
     penalties:
       satFat: 0.6
       freeSugar: 0
-      sodium: 10.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -120,7 +110,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 59
+    manganese: 58
     copper: 19
     selenium: 16
     thiamin: 13
@@ -175,7 +165,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the starter with the lukewarm water, then add the sifted flours and the salt. Knead into a smooth, elastic dough that is only slightly sticky.
+1. Mix the starter with the lukewarm water, then add the sifted flours. Knead into a smooth, elastic dough that is only slightly sticky.
 2. Put the dough in a bowl, dust it with a little flour, cover with a tea towel and leave to rise in a warm place for 2.5 hours. Fold the dough in half every 50 minutes to aerate it.
 3. Cut the wild garlic into smaller pieces. Turn the risen dough out onto a floured surface, stretch it into a flat round, scatter over the wild garlic and roll it up like a Swiss roll. Fold the ends under and place the loaf in a well-floured proving basket. Cover and leave to rise in a warm place for about 2 hours until doubled in size. (You can also leave it in the fridge overnight in a plastic bag.)
 4. Before baking, preheat the oven with a lidded cast-iron pot inside to 260°C for half an hour. When it is thoroughly hot, turn the loaf out onto a floured peel, quickly score the top and slide it into the hot pot, whose base you have dusted with coarse flour. Spray the loaf with a little water and cover quickly. Lower the temperature to 230°C and bake covered for 20 minutes, then remove the lid, reduce the heat to 200°C and bake for another 20 minutes. Turn off the oven and leave the bread inside for 10 more minutes.

@@ -87,16 +87,6 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp fine salt
-    group: For the stew
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For the stew
     quantity: 1
@@ -146,7 +136,7 @@ nutrition:
     carbs_g: 26
     fiber_g: 10.4
     sugar_g: 13
-    sodium_mg: 771
+    sodium_mg: 199
     availableCarb_g: 15.4
   glycemic:
     gi: 19
@@ -158,7 +148,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 0.93
@@ -168,15 +158,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 8
-    band: high
-    nrf: 81.5
-    nr: 100.2
-    lim: 18.7
+    score: 9
+    band: excellent
+    nrf: 92.8
+    nr: 100.1
+    lim: 7.3
     penalties:
       satFat: 3.3
       freeSugar: 0.1
-      sodium: 15.3
+      sodium: 3.9
     coverage: 0.93
     energySources:
       - name: "sunflower oil"
@@ -191,7 +181,7 @@ nutrition:
     vitC: 66
     vitK: 49
     vitE: 42
-    manganese: 36
+    manganese: 35
     copper: 33
     vitB6: 21
     potassium: 19
@@ -253,12 +243,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the vegetables. Cut the eggplant into roughly 2 × 2 cm cubes, salt lightly and leave for 10–15 minutes to release any bitter juices, then pat thoroughly dry with kitchen paper.
+1. Wash the vegetables. Cut the eggplant into roughly 2 × 2 cm cubes and leave for 10–15 minutes to release any bitter juices, then pat thoroughly dry with kitchen paper.
 2. Finely chop the onions and garlic. Dice the wax peppers and tomatoes.
 3. Heat the sunflower oil in a heavy-based saucepan or deep frying pan, add the onions and cook over medium heat for about 5–7 minutes until translucent.
 4. Add the crushed garlic and the peppers and fry for 2–3 more minutes. Stir in the tomatoes and cook until you have a thick, juicy base.
 5. Take the pan off the heat, sprinkle in the sweet paprika, the ground caraway and the freshly ground black pepper. Stir quickly, then add a little (about 50 ml) of the vegetable stock so the paprika doesn't burn.
-6. Return to the heat, add the drained eggplant cubes and toss them well in the paprika base, then pour in the rest of the stock. Simmer covered over low heat for 15–20 minutes until the eggplant is meltingly soft but not falling apart and a thick, silky sauce has formed. Add a little more salt if needed.
+6. Return to the heat, add the drained eggplant cubes and toss them well in the paprika base, then pour in the rest of the stock. Simmer covered over low heat for 15–20 minutes until the eggplant is meltingly soft but not falling apart and a thick, silky sauce has formed.
 7. Serve hot with whole-wheat nokedli or crusty whole-grain sourdough bread, topped with a spoonful of cold plant-based sour cream and plenty of finely chopped fresh parsley.
 8. There is no need to peel the eggplant: the skin gives the stew a pleasant texture and keeps the cubes from falling apart during the slow simmer.
 9. For an even richer flavour, cook a pinch of smoked paprika or a slice of hot pepper into the base.

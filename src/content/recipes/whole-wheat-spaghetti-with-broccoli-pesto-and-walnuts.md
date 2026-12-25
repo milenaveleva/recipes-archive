@@ -101,15 +101,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 505
@@ -120,7 +111,7 @@ nutrition:
     carbs_g: 66.9
     fiber_g: 10.4
     sugar_g: 4
-    sodium_mg: 181
+    sodium_mg: 150
     availableCarb_g: 56.1
   glycemic:
     gi: 48
@@ -144,13 +135,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
+    nrf: 43.4
     nr: 48.5
-    lim: 5.4
+    lim: 5.1
     penalties:
       satFat: 3.8
       freeSugar: 0.1
-      sodium: 1.6
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -232,8 +223,8 @@ createdAt: "2026-11-22"
 ## Method
 
 1. First wash the broccoli, then separate the florets from the stalk. Chop the florets into small pieces, and peel and dice the stalk into smaller cubes.
-2. Bring water to the boil in a large pot, salt it, then add the spaghetti. Cook over medium heat for about 10 minutes (or as long as the packet says) until al dente.
-3. While the pasta cooks, make the pesto: put the peeled garlic in a food processor with the grated Parmesan, walnuts, olive oil, baby spinach, basil, lemon juice, the diced broccoli stalk, salt, pepper and half of the broccoli florets. Blend until creamy, then taste and add more salt and pepper if needed.
+2. Bring water to the boil in a large pot, then add the spaghetti. Cook over medium heat for about 10 minutes (or as long as the packet says) until al dente.
+3. While the pasta cooks, make the pesto: put the peeled garlic in a food processor with the grated Parmesan, walnuts, olive oil, baby spinach, basil, lemon juice, the diced broccoli stalk, pepper and half of the broccoli florets. Blend until creamy, then taste and add more pepper if needed.
 4. When there are only 1-2 minutes of cooking time left, add the remaining broccoli florets to the water and cook them with the spaghetti for the remaining time.
 5. Finally, drain the pasta together with the broccoli, toss with the prepared pesto, divide among 5 plates and serve fresh.
 6. Toast the walnuts in a dry frying pan before serving for an even more intense flavour.

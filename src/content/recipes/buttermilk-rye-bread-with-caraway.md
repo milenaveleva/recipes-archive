@@ -68,16 +68,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tbsp salt
-    group: Pantry staples
-    quantity: 1.5
-    unit: tbsp
-    item: salt
-    grams: 25
-    milliliters: 22.1802
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 161
@@ -88,7 +78,7 @@ nutrition:
     carbs_g: 32
     fiber_g: 5.5
     sugar_g: 2.4
-    sodium_mg: 453
+    sodium_mg: 55
     availableCarb_g: 26.5
   glycemic:
     gi: 66
@@ -99,25 +89,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 57
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.9
+    score: 5
+    band: moderate
+    nrf: 38.6
     nr: 41.3
-    lim: 13.4
+    lim: 2.7
     penalties:
       satFat: 1.2
       freeSugar: 0
-      sodium: 12.2
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -164,7 +154,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -178,7 +167,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pour the room-temperature buttermilk into a bowl, then add all the other ingredients (the flours, yeast, vinegar, caraway and salt).
+1. Pour the room-temperature buttermilk into a bowl, then add all the other ingredients.
 2. Mix, then knead the dough in a stand mixer for about 10 minutes until smooth and elastic. Turn the dough out onto a floured surface, dust it lightly with flour, cover with a tea towel or cling film and leave to rest for 45 minutes.
 3. Preheat the oven to 250 °C. Dust a baking tray lightly with flour.
 4. Divide the risen dough in two and shape each half into a loaf on the floured surface. Place them smooth side down (seam side up) in proving baskets or bowls lightly dusted with rye flour and leave to rise for another 50 minutes.

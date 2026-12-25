@@ -102,15 +102,6 @@ ingredients:
     fdcId: 170184
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 242
@@ -121,7 +112,7 @@ nutrition:
     carbs_g: 33.2
     fiber_g: 3.7
     sugar_g: 8.1
-    sodium_mg: 27
+    sodium_mg: 17
     availableCarb_g: 29.5
   glycemic:
     gi: 62
@@ -144,13 +135,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
+    nrf: 15.9
     nr: 25.3
-    lim: 9.5
+    lim: 9.4
     penalties:
       satFat: 3.2
       freeSugar: 5.9
-      sodium: 0.5
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -218,7 +209,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. First make the starter: mix 100 ml of the lukewarm oat milk with the crumbled yeast and 50 g of the spelt flour. Cover and leave for 15 minutes, until the yeast is working and the mixture has doubled.
-2. Pour the remaining 150 ml oat milk into the bowl of a stand mixer and add the starter, the remaining 300 g spelt flour, the whole-wheat flour, one egg, 50 g of the honey and the salt. Knead on the lowest speed for 5 minutes. Then add 3¾ tbsp of the olive oil a little at a time. When it is fully absorbed, switch to a higher speed and knead for another 5–10 minutes, until the dough comes away from the sides of the bowl and is no longer sticky. Shape into a ball, return it to the bowl, cover with a tea towel and leave to rise in a warm place for 1 hour.
+2. Pour the remaining 150 ml oat milk into the bowl of a stand mixer and add the starter, the remaining 300 g spelt flour, the whole-wheat flour, one egg and 50 g of the honey. Knead on the lowest speed for 5 minutes. Then add 3¾ tbsp of the olive oil a little at a time. When it is fully absorbed, switch to a higher speed and knead for another 5–10 minutes, until the dough comes away from the sides of the bowl and is no longer sticky. Shape into a ball, return it to the bowl, cover with a tea towel and leave to rise in a warm place for 1 hour.
 3. For the filling, mix the remaining 4½ tbsp olive oil, the remaining 80 g honey, the cinnamon and the cardamom in a bowl. It should be easy to spread but not runny.
 4. Turn the risen dough onto a floured surface and roll it out into a rectangle of about 60 × 30 cm. Spread the filling evenly over it. Fold one third of the dough into the middle, then fold the other third over it (like a letter). Cut the dough into strips about 2 cm wide and 20 cm long. Twist each strip into a spiral, then roll it up into a knot or swirl and tuck the end underneath. Place the knots on baking trays lined with baking paper (you will need two trays). Cover and leave to rise for another 30 minutes.
 5. Meanwhile preheat the oven to 170 °C (fan).

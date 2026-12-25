@@ -99,15 +99,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 2 pinches salt
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 pinches black pepper
     quantity: 2
     unit: pinches
@@ -127,7 +118,7 @@ nutrition:
     carbs_g: 18.4
     fiber_g: 2.5
     sugar_g: 3.4
-    sodium_mg: 208
+    sodium_mg: 157
     availableCarb_g: 16
   glycemic:
     gi: 46
@@ -139,7 +130,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -151,13 +142,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.9
+    nrf: 15.8
     nr: 32.3
-    lim: 17.4
+    lim: 16.5
     penalties:
       satFat: 13.8
       freeSugar: 0.1
-      sodium: 3.5
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "quick oats"
@@ -232,8 +223,8 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Have a blender ready. Peel the garlic and put it in the blender with the beetroot, oats, baking powder, eggs, rapeseed oil and a pinch each of salt and pepper. Blend until smooth. Heat a medium non-stick frying pan over a medium heat.
+1. Have a blender ready. Peel the garlic and put it in the blender with the beetroot, oats, baking powder, eggs, rapeseed oil and a pinch of pepper. Blend until smooth. Heat a medium non-stick frying pan over a medium heat.
 2. Pour a sixth of the batter into the hot pan and cook for 1–2 minutes per side, until the pancake is done. Repeat with the rest of the batter.
-3. Meanwhile, in a small bowl, mix the quark, cream cheese and lemon juice. Finely chop the chives, add them to the filling and season with the remaining salt and pepper.
+3. Meanwhile, in a small bowl, mix the quark, cream cheese and lemon juice. Finely chop the chives, add them to the filling and season with the pepper.
 4. Spread the filling evenly over the cooked pancakes, roll them up and cut them into thick slices (each pancake gives about 6 bites). Serve straight away.
 5. Serve with a fresh salad or smoked salmon for an even richer bite.

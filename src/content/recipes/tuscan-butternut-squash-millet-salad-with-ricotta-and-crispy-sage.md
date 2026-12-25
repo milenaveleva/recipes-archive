@@ -102,16 +102,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Pantry and dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry and dressing
     quantity: 1
@@ -150,7 +140,7 @@ nutrition:
     carbs_g: 79.6
     fiber_g: 5.8
     sugar_g: 9.4
-    sodium_mg: 628
+    sodium_mg: 55
     availableCarb_g: 73.8
   glycemic:
     gi: 71
@@ -161,26 +151,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 5
     band: moderate
-    nrf: 34.5
+    nrf: 38.7
     nr: 45.4
-    lim: 10.9
+    lim: 6.7
     penalties:
       satFat: 4.8
       freeSugar: 1.5
-      sodium: 4.6
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "millet"
@@ -262,8 +252,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C. Peel and deseed the butternut squash, then cut into bite-sized cubes of about 1.5–2 cm.
-2. Toss the squash cubes with 2 tablespoons extra virgin olive oil, half of the salt and freshly ground black pepper, then spread out on a baking tray lined with baking paper. Roast for 25–30 minutes until golden and caramelised.
-3. Rinse the millet thoroughly with hot water in a fine sieve to avoid any bitterness. Put it in a pan with twice its volume of water (about 450 ml), the remaining salt and one crushed garlic clove. Bring to the boil, then cook covered over low heat for 15 minutes until it has absorbed all the liquid. Turn off the heat, leave to steam, covered, for another 5 minutes, then fluff up with a fork.
+2. Toss the squash cubes with 2 tablespoons extra virgin olive oil and half of the freshly ground black pepper, then spread out on a baking tray lined with baking paper. Roast for 25–30 minutes until golden and caramelised.
+3. Rinse the millet thoroughly with hot water in a fine sieve to avoid any bitterness. Put it in a pan with twice its volume of water (about 450 ml) and one crushed garlic clove. Bring to the boil, then cook covered over low heat for 15 minutes until it has absorbed all the liquid. Turn off the heat, leave to steam, covered, for another 5 minutes, then fluff up with a fork.
 4. Heat 1 tablespoon extra virgin olive oil in a frying pan. Add the fresh sage leaves and fry over medium heat for 1–2 minutes until crisp, taking care they do not burn. Lift out onto kitchen paper. In the same pan, dry-toast the pumpkin seeds until they start to pop.
 5. In a small bowl, mix the dressing: 1 tablespoon extra virgin olive oil, the balsamic vinegar, the honey and the finely crushed second garlic clove.
 6. In a large salad bowl, mix the warm millet with the roasted squash, the fresh rocket and the balsamic dressing. Spoon the fresh, creamy ricotta on top, then scatter with the toasted pumpkin seeds and crisp sage leaves. Serve warm!

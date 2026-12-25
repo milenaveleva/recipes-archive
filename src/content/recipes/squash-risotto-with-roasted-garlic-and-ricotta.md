@@ -133,16 +133,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 545
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 80.2
     fiber_g: 4.1
     sugar_g: 8
-    sodium_mg: 1059
+    sodium_mg: 1021
     availableCarb_g: 76
   glycemic:
     gi: 63
@@ -177,13 +167,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.4
+    nrf: 35.7
     nr: 49.7
-    lim: 14.4
+    lim: 14.1
     penalties:
       satFat: 5.7
       freeSugar: 0.2
-      sodium: 8.4
+      sodium: 8.1
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -267,7 +257,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C.
 2. Wash the squash, cut it into large pieces and put them in a roasting tin.
 3. Peel the garlic and add it to the tin next to the squash.
-4. Drizzle with 1 tablespoon of olive oil, season with salt and pepper and roast for 20–30 minutes, until the squash is completely soft.
+4. Drizzle with 1 tablespoon of olive oil, season with pepper and roast for 20–30 minutes, until the squash is completely soft.
 5. Heat the broth in a saucepan.
 6. Meanwhile heat the remaining 1 tablespoon of olive oil in a deep frying pan. Peel the onion and chop it finely.
 7. Soften the onion, then add the rice and toast it until translucent.
@@ -276,6 +266,6 @@ createdAt: "2026-12-22"
 10. Add the hot broth to the rice gradually, only as much as just covers it each time. When the rice has absorbed the liquid, add the next ladleful. Keep going until the rice is al dente; brown rice takes about 40 minutes.
 11. Blend the roasted squash and garlic with the ricotta and the plant cream until you have a creamy purée.
 12. Stir the squash purée into the cooked rice.
-13. Add the finely grated Parmesan, stir, and season with salt and pepper to taste.
+13. Add the finely grated Parmesan, stir, and season with pepper to taste.
 14. The risotto should be soft and loose, spreading gently on the plate.
 15. The secret of a perfect risotto is constant stirring and adding the broth gradually, which makes it really creamy.

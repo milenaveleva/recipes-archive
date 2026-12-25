@@ -86,15 +86,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -114,7 +105,7 @@ nutrition:
     carbs_g: 73.3
     fiber_g: 3.9
     sugar_g: 6.9
-    sodium_mg: 1758
+    sodium_mg: 1682
     availableCarb_g: 69.4
   glycemic:
     gi: 57
@@ -138,13 +129,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.3
+    nrf: 24.7
     nr: 40
-    lim: 15.7
+    lim: 15.2
     penalties:
       satFat: 5.4
       freeSugar: 0.4
-      sodium: 9.8
+      sodium: 9.4
     coverage: 1
     energySources:
       - name: "salmon fillet"
@@ -221,6 +212,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Finely chop the onion and soften it in a little oil until translucent. Add the rice and toast it briefly. Pour in about a third of the stock and, stirring constantly, wait until the rice has absorbed the liquid; then keep adding the remaining stock a ladle at a time until the rice is tender but still slightly al dente (brown arborio takes about 40 minutes).
-2. Skin the salmon and cut it into cubes of about 1.5 cm. Salt lightly, then fry in a non-stick frying pan until golden on all sides.
-3. When the rice is ready, stir in the grated Grana Padano and the finely chopped dill. The risotto should be creamy and slightly loose; if it is too thick, add a little more stock. Add a squeeze of lemon juice and season with salt and pepper.
+2. Skin the salmon and cut it into cubes of about 1.5 cm. Fry in a non-stick frying pan until golden on all sides.
+3. When the rice is ready, stir in the grated Grana Padano and the finely chopped dill. The risotto should be creamy and slightly loose; if it is too thick, add a little more stock. Add a squeeze of lemon juice and season with pepper.
 4. Serve the risotto topped with the fried salmon cubes and sprigs of fresh dill.

@@ -114,16 +114,6 @@ ingredients:
     fdcId: 170591
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 616
@@ -134,7 +124,7 @@ nutrition:
     carbs_g: 46.6
     fiber_g: 10.3
     sugar_g: 22.3
-    sodium_mg: 933
+    sodium_mg: 361
     availableCarb_g: 36.3
   glycemic:
     gi: 25
@@ -146,7 +136,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -158,13 +148,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.4
+    nrf: 36.5
     nr: 45
-    lim: 12.6
+    lim: 8.5
     penalties:
       satFat: 6
       freeSugar: 0
-      sodium: 6.6
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -244,6 +234,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 170 °C (with the grill function if possible). Wash the squash, halve them lengthways and scoop out the seeds with a spoon. Brush the insides with about 2 tablespoons of olive oil, season with salt, sprinkle a pinch of nutmeg and a few crushed pink peppercorns over each half, and lay a sprig of rosemary on each. Place on a tray lined with baking paper and roast for about 45–50 minutes, depending on size.
+1. Preheat the oven to 170 °C (with the grill function if possible). Wash the squash, halve them lengthways and scoop out the seeds with a spoon. Brush the insides with about 2 tablespoons of olive oil, sprinkle a pinch of nutmeg and a few crushed pink peppercorns over each half, and lay a sprig of rosemary on each. Place on a tray lined with baking paper and roast for about 45–50 minutes, depending on size.
 2. Meanwhile make the pesto. Put the sun-dried tomatoes, the remaining olive oil, the grated Parmesan, the garlic and the pine nuts in a food processor and blend until smooth. Keep a few pine nuts whole for garnish.
 3. The squash is done when its flesh separates into spaghetti-like strands when pulled gently with a fork. Remove the rosemary sprigs and loosen the flesh with a fork. Put 50 g of crème fraîche on each half and return to the oven for 5 more minutes. Finally stir gently, add the pesto and serve warm.

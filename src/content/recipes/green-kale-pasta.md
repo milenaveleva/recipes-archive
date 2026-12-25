@@ -63,16 +63,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Sauce
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 320 g whole-wheat pasta, dry
     group: To serve
     quantity: 320
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 65.2
     fiber_g: 11.4
     sugar_g: 3.3
-    sodium_mg: 604
+    sodium_mg: 31
     availableCarb_g: 53.8
   glycemic:
     gi: 49
@@ -116,24 +106,24 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 58.2
-    lim: 8.4
+    nrf: 56.4
+    nr: 58.1
+    lim: 1.7
     penalties:
       satFat: 1.2
       freeSugar: 0.1
-      sodium: 7.1
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -211,10 +201,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a big pot of water to the boil and salt it. Drop in the kale for 2 minutes, then lift it out with tongs, let it drip and put it straight into a blender.
+1. Bring a big pot of water to the boil. Drop in the kale for 2 minutes, then lift it out with tongs, let it drip and put it straight into a blender.
 2. Return the water to a rolling boil and cook the pasta as the packet directs.
-3. Add the hemp hearts, nutritional yeast, mint, lemon juice and salt to the blender with the kale.
-4. Just before the pasta is ready, scoop out a mugful of its cooking water. Pour about a third of it into the blender and blend on high for about a minute until completely smooth. Taste and sharpen with more lemon, salt or nutritional yeast; it should taste punchy.
+3. Add the hemp hearts, nutritional yeast, mint and lemon juice to the blender with the kale.
+4. Just before the pasta is ready, scoop out a mugful of its cooking water. Pour about a third of it into the blender and blend on high for about a minute until completely smooth. Taste and sharpen with more lemon, nutritional yeast; it should taste punchy.
 5. Drain the pasta, give it a quick rinse under cool water and tip it back into the empty pot off the heat. Stir through the green sauce, loosening it with a spoonful or two of the reserved water if needed.
-6. Serve with flaky salt, chilli flakes or extra nutritional yeast.
+6. Serve with chilli flakes or extra nutritional yeast.
 7. A smaller bunch of kale gives a creamier, cheesier-tasting sauce; a bigger one makes it more strongly green.

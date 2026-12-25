@@ -128,16 +128,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and flavourings
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning and flavourings
     quantity: 1
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 36.1
     fiber_g: 6.5
     sugar_g: 7.8
-    sodium_mg: 1208
+    sodium_mg: 636
     availableCarb_g: 29.7
   glycemic:
     gi: 46
@@ -170,7 +160,7 @@ nutrition:
     measuredGiPct: 65
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -182,13 +172,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.1
+    nrf: 56.2
     nr: 65.8
-    lim: 15.8
+    lim: 9.6
     penalties:
       satFat: 2.5
       freeSugar: 0.2
-      sodium: 13.1
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "cod fillet"
@@ -266,11 +256,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes and cut them into slices about 1 cm thick. Finely chop the onion and crush 2 cloves of the garlic. Cut the cod into larger bite-sized pieces and season lightly with salt and pepper.
+1. Peel the potatoes and cut them into slices about 1 cm thick. Finely chop the onion and crush 2 cloves of the garlic. Cut the cod into larger bite-sized pieces and season lightly with pepper.
 2. Make the traditional Catalan picada: toast the almonds in a dry frying pan until golden, then put them in a mortar or small food processor with the remaining 2 cloves of garlic, half of the parsley and 1 tablespoon of the olive oil. Pound to a thick, fragrant paste.
 3. Heat 2 tablespoons of olive oil in a deep, heavy-based frying pan or saucepan. Add the chopped onion and crushed garlic and cook over medium heat for about 5 minutes until translucent.
 4. Sprinkle in the smoked paprika, stir quickly, then pour in the broth and boil for 2 minutes. Add the chopped tomatoes and the potato slices.
-5. Pour in the hot vegetable broth so that it just covers the potatoes. Season with salt and pepper, then cover and simmer gently over low heat for about 15–20 minutes, until the potatoes are tender.
+5. Pour in the hot vegetable broth so that it just covers the potatoes. Season with pepper, then cover and simmer gently over low heat for about 15–20 minutes, until the potatoes are tender.
 6. Stir the almond picada into the stew; it gives the sauce a rich, silky body and deep flavour. Carefully lay the cod pieces on top of the potatoes, cover and cook for another 5–7 minutes, until the fish is cooked through and tender.
 7. Serve the hot, fragrant suquet in deep plates, sprinkled with the remaining fresh parsley, with crusty whole-grain bread for mopping up the rich sauce.
 8. The picada is the secret weapon of Catalan cooking: the paste of toasted almonds and garlic not only adds flavour but naturally thickens the stew without any flour.

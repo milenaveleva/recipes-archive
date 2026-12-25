@@ -89,15 +89,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 3 l water, for blanching
     quantity: 3
     unit: l
@@ -106,17 +97,6 @@ ingredients:
     grams: 3005.2
     milliliters: 3000
     fdcId: 174158
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: blanched
-  - raw: 1 tbsp salt, for the blanching water
-    quantity: 1
-    unit: tbsp
-    item: salt
-    note: for the blanching water
-    grams: 18
-    milliliters: 14.7868
-    fdcId: 94402918
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: blanched
@@ -130,7 +110,7 @@ nutrition:
     carbs_g: 94
     fiber_g: 13.7
     sugar_g: 76.8
-    sodium_mg: 124
+    sodium_mg: 86
     availableCarb_g: 79
   glycemic:
     gi: 27
@@ -147,19 +127,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
-    nr: 39.7
-    lim: 3.5
+    nrf: 36.6
+    nr: 39.6
+    lim: 3.1
     penalties:
       satFat: 1.7
       freeSugar: 0.5
-      sodium: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "tart apples"
@@ -236,6 +216,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash and dry the cucumbers, halve them lengthways and scrape out the seeds with a spoon. Cut the flesh into roughly 0.5 cm cubes. Cut the apples into cubes of the same size.
-2. Bring 3 litres of water to the boil in a pan and add a tablespoon of salt. Cut the celery into 0.5 cm cubes and plunge them into the boiling water for 15 seconds. Transfer them straight away to a bowl of iced water to cool, then drain well in a sieve.
-3. In a bowl, mix all the prepared ingredients (cucumber, apple, celery, chopped dill and chives, lemon juice, yogurt and spices). Season with salt and pepper to taste, then chill in the fridge. Stir once more before serving.
+2. Bring 3 litres of water to the boil in a pan. Cut the celery into 0.5 cm cubes and plunge them into the boiling water for 15 seconds. Transfer them straight away to a bowl of iced water to cool, then drain well in a sieve.
+3. In a bowl, mix all the prepared ingredients (cucumber, apple, celery, chopped dill and chives, lemon juice, yogurt and spices). Season with pepper to taste, then chill in the fridge. Stir once more before serving.
 4. For the ice bath, use at least 3 litres of water with ice cubes so the celery cools as fast as possible. Leave the blanched celery in the water only until it is completely cold.

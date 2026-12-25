@@ -101,16 +101,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -131,7 +121,7 @@ nutrition:
     carbs_g: 63.6
     fiber_g: 8.6
     sugar_g: 3.2
-    sodium_mg: 1084
+    sodium_mg: 511
     availableCarb_g: 55
   glycemic:
     gi: 48
@@ -142,8 +132,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -153,15 +143,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 2
-    band: poor
-    nrf: 16.3
+    score: 3
+    band: low
+    nrf: 21.2
     nr: 30.3
-    lim: 14
+    lim: 9.1
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 9.2
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -241,11 +231,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of water to the boil and add a teaspoon of salt. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant and golden, then set aside and chop roughly.
+1. Bring a large pot of water to the boil. Toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant and golden, then set aside and chop roughly.
 2. Wash and dry the radicchio and cut it into thin strips. Peel the garlic and slice it thinly.
-3. Cook the spaghetti in the boiling salted water for exactly half the time on the packet (about 5 minutes), so the centre is still clearly raw. Before draining, set aside 1–2 ladles of the cooking water.
+3. Cook the spaghetti in the boiling water for exactly half the time on the packet (about 5 minutes), so the centre is still clearly raw. Before draining, set aside 1–2 ladles of the cooking water.
 4. Meanwhile, heat the olive oil in a deep, wide frying pan. Add the sliced garlic and the chilli flakes and fry over low heat for 1 minute, taking care the garlic does not get too dark.
-5. Add the radicchio strips and toss over high heat for 1–2 minutes until slightly wilted but still crunchy. Season with a pinch of salt and freshly ground black pepper.
+5. Add the radicchio strips and toss over high heat for 1–2 minutes until slightly wilted but still crunchy. Season with a pinch of freshly ground black pepper.
 6. Pour the broth into the pan and bring to the boil. Add the half-cooked spaghetti and a little of the reserved cooking water. Stirring constantly over medium heat, cook the pasta directly in the liquid for another 4–5 minutes (the risottata method), until it is al dente and the liquid has reduced to a glossy sauce around it.
 7. Take the pan off the heat. Stir in half of the finely grated pecorino so the pasta gets a silky, creamy coating. Serve straight away in deep plates, topped with the toasted walnuts and the remaining pecorino.
 8. Finishing the pasta in the pan liquid (risottata) lets the spaghetti absorb all its flavour.

@@ -77,16 +77,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 medium avocados
     group: Avocado-cilantro sauce
     quantity: 2
@@ -127,17 +117,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: ½ tsp sea salt (optional)
-    group: Avocado-cilantro sauce
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 261
@@ -148,7 +127,7 @@ nutrition:
     carbs_g: 36.4
     fiber_g: 12.6
     sugar_g: 17.8
-    sodium_mg: 637
+    sodium_mg: 64
     availableCarb_g: 18.1
   glycemic:
     gi: 37
@@ -160,25 +139,25 @@ nutrition:
     measuredGiPct: 48
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 9
     band: excellent
-    nrf: 116.1
+    nrf: 125.6
     nr: 138.1
-    lim: 22
+    lim: 12.5
     penalties:
       satFat: 4.6
       freeSugar: 6.9
-      sodium: 10.6
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "avocados"
@@ -195,7 +174,7 @@ nutrition:
     vitK: 67
     folate: 64
     vitB6: 55
-    copper: 38
+    copper: 37
     choline: 35
     potassium: 35
     manganese: 35
@@ -264,7 +243,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 220 °C and line a large baking sheet with parchment.
 2. Pull off the cauliflower leaves and trim the stalks flat, then cut each head top to bottom into slabs about 3 cm thick. Lay the slabs and any loose florets on the sheet.
-3. Whisk the lime juice, honey, chili powder, garlic powder, onion powder, cumin and salt (if using) and brush it all over the cauliflower.
+3. Whisk the lime juice, honey, chili powder, garlic powder, onion powder and cumin and brush it all over the cauliflower.
 4. Roast for 25–30 minutes, turning once halfway, until the edges are browned and a knife slides in easily.
-5. Meanwhile blend the avocados, lime juice, cilantro, water and salt (if using) until creamy, loosening with a little more water as needed.
+5. Meanwhile blend the avocados, lime juice, cilantro and water until creamy, loosening with a little more water as needed.
 6. Let the cauliflower cool for a minute, then serve with the sauce spooned over.

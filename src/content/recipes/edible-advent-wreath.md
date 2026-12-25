@@ -68,16 +68,6 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp salt
-    group: Dough
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 200 g dried figs
     group: Filling
     quantity: 200
@@ -242,7 +232,7 @@ nutrition:
     carbs_g: 47.2
     fiber_g: 5.7
     sugar_g: 18.4
-    sodium_mg: 183
+    sodium_mg: 30
     availableCarb_g: 41.4
   glycemic:
     gi: 64
@@ -254,7 +244,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: D
-    points: 13
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -265,13 +255,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.6
+    nrf: 10.3
     nr: 23.2
-    lim: 14.6
+    lim: 12.9
     penalties:
       satFat: 7.3
       freeSugar: 5.3
-      sodium: 2
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -350,7 +340,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Pour the oat milk into a mixing bowl and add the egg yolks. Crumble in the yeast and mix with a stand mixer.
-2. Sift the flour and salt into the milk mixture and add the honey. Knead on low speed for a few minutes, adding the olive oil gradually. Then raise the speed and knead until smooth.
+2. Sift the flour into the milk mixture and add the honey. Knead on low speed for a few minutes, adding the olive oil gradually. Then raise the speed and knead until smooth.
 3. Turn the dough onto a floured board and weigh out 500 g for the wreath. Set the rest aside for decorating. Chill the dough for 1–2 hours.
 4. Toast the nuts separately. Set aside half the pistachios.
 5. Purée the figs, then add the chopped dates, the golden raisins soaked in the grape juice and lemon juice, the rest of the soaking liquid, the roughly chopped prunes, the dark chocolate and the vanilla, plus candied lemon and orange peel if you like. Mix with the toasted nuts into an even, putty-like filling.

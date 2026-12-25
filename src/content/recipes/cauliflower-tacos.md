@@ -146,16 +146,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 465
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 36.4
     fiber_g: 11.4
     sugar_g: 7.8
-    sodium_mg: 1810
+    sodium_mg: 1238
     availableCarb_g: 22.8
   glycemic:
     gi: 42
@@ -178,25 +168,25 @@ nutrition:
     measuredGiPct: 4
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.9
+    nrf: 41.2
     nr: 65.6
-    lim: 29.7
+    lim: 24.3
     penalties:
       satFat: 12.4
       freeSugar: 0.4
-      sodium: 16.9
+      sodium: 11.6
     coverage: 1
     energySources:
       - name: "feta"
@@ -284,9 +274,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Break the cauliflower into florets and halve the larger pieces. Put them in a pot, cover with water and bring to the boil. Then simmer for 5 minutes. Drain and let the cauliflower drip-dry briefly.
-2. In a bowl, mix the paprika, chilli flakes, salt, garlic granules and olive oil. Add the cauliflower and toss gently so that every piece is coated in the spice mixture.
+2. In a bowl, mix the paprika, chilli flakes, garlic granules and olive oil. Add the cauliflower and toss gently so that every piece is coated in the spice mixture.
 3. Preheat the oven to 200 °C. Spread the cauliflower on a tray lined with baking paper and roast for 20 minutes until golden.
-4. Meanwhile, cut the iceberg lettuce into strips and cut the carrot into thin matchsticks or grate it coarsely. Halve the avocado and remove the stone and skin. Mash it with a fork, drizzle with the juice of half a lime and season with salt and pepper.
+4. Meanwhile, cut the iceberg lettuce into strips and cut the carrot into thin matchsticks or grate it coarsely. Halve the avocado and remove the stone and skin. Mash it with a fork, drizzle with the juice of half a lime and season with pepper.
 5. Warm the tortillas in a frying pan. Fill them with the lettuce, carrot and avocado cream. Pile on the roasted cauliflower and sprinkle with crumbled feta. Serve with plant-based sour cream, jalapeño and the rest of the lime juice.
 6. Warm the tortillas just before serving so they stay soft and pliable.
 7. For extra-crisp cauliflower, switch the oven to fan mode for the last few minutes of roasting.

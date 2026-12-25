@@ -62,17 +62,6 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: baked
-  - raw: ¼ tsp sea salt (optional)
-    group: Batter
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ cup chickpea breadcrumbs
     group: Coating
     quantity: 0.5
@@ -123,17 +112,6 @@ ingredients:
     fdcId: 171325
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    group: Coating
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 584
@@ -144,7 +122,7 @@ nutrition:
     carbs_g: 88.4
     fiber_g: 22.6
     sugar_g: 15.2
-    sodium_mg: 954
+    sodium_mg: 96
     availableCarb_g: 65.5
   glycemic:
     gi: 56
@@ -156,25 +134,25 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: A
-    points: 0
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
     score: 7
     band: high
-    nrf: 56.4
-    nr: 64.7
-    lim: 8.3
+    nrf: 62.7
+    nr: 64.6
+    lim: 1.9
     penalties:
       satFat: 1.2
       freeSugar: 0
-      sodium: 7.1
+      sodium: 0.7
     coverage: 0.95
     energySources:
       - name: "potatoes"
@@ -250,8 +228,8 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line a large baking tray with baking paper.
-2. Whisk the chickpea flour, almond milk and salt into a smooth batter in a shallow bowl.
-3. In a second shallow bowl, mix the breadcrumbs, almond flour, oregano, paprika, garlic powder and salt.
+2. Whisk the chickpea flour and almond milk into a smooth batter in a shallow bowl.
+3. In a second shallow bowl, mix the breadcrumbs, almond flour, oregano, paprika and garlic powder.
 4. Dip each eggplant slice in the batter, let the excess drip off, then press it into the crumb mixture on both sides. Lay the slices on the tray in one layer.
 5. Bake for 20–25 minutes, turning halfway, until golden and soft inside.
 6. Steam the potatoes until very tender and mash them. Serve the schnitzels on the mash, scattered with parsley.

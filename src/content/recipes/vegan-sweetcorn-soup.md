@@ -122,14 +122,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -148,7 +140,7 @@ nutrition:
     carbs_g: 31.7
     fiber_g: 4.1
     sugar_g: 11.1
-    sodium_mg: 1001
+    sodium_mg: 715
     availableCarb_g: 27.6
   glycemic:
     gi: 46
@@ -170,15 +162,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 2
-    band: poor
-    nrf: 19
-    nr: 42.1
-    lim: 23
+    score: 3
+    band: low
+    nrf: 24.3
+    nr: 42
+    lim: 17.7
     penalties:
       satFat: 4.1
       freeSugar: 0.5
-      sodium: 18.4
+      sodium: 13.2
     coverage: 1
     energySources:
       - name: "sweet corn"
@@ -255,5 +247,5 @@ createdAt: "2026-12-22"
 
 1. Finely chop the onion and cook it in the olive oil until translucent, then add the crushed garlic.
 2. Add the corn kernels and the spices, and pour in just enough broth to cover. Once it comes to the boil, simmer for another ten minutes.
-3. Blend with a stick blender and press the purée through a sieve, then add the rest of the broth. Bring back to the boil and add more salt if needed.
+3. Blend with a stick blender and press the purée through a sieve, then add the rest of the broth. Bring back to the boil.
 4. Take it off the heat, squeeze in a few drops of lime juice, and serve with coriander leaves and spring onion.

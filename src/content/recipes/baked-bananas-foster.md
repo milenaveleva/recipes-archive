@@ -42,16 +42,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: ⅛ tsp sea salt (optional)
-    quantity: 0.125
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 171
@@ -62,7 +52,7 @@ nutrition:
     carbs_g: 44.8
     fiber_g: 3.3
     sugar_g: 31.9
-    sodium_mg: 104
+    sodium_mg: 2
     availableCarb_g: 41.4
   glycemic:
     gi: 55
@@ -85,13 +75,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.7
+    nrf: 5.3
     nr: 26.1
-    lim: 23.5
+    lim: 20.9
     penalties:
       satFat: 0.4
       freeSugar: 20.4
-      sodium: 2.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "bananas"
@@ -150,6 +140,6 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line a baking dish with parchment. Lay the banana halves in it.
-2. Stir 1 tbsp of the honey with the cinnamon and salt into a thick paste.
+2. Stir 1 tbsp of the honey with the cinnamon into a thick paste.
 3. Brush the bananas all over with the remaining 2 tbsp of honey, then spread the cinnamon paste along their tops.
 4. Bake for 15–18 minutes until soft and golden brown. Serve warm.

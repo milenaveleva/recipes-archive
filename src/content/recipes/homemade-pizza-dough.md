@@ -52,16 +52,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: baked
-  - raw: 5 tsp salt
-    group: Ingredients
-    quantity: 5
-    unit: tsp
-    item: salt
-    grams: 30
-    milliliters: 24.644599999999997
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 724
@@ -72,7 +62,7 @@ nutrition:
     carbs_g: 120.3
     fiber_g: 17.8
     sugar_g: 2.1
-    sodium_mg: 1913
+    sodium_mg: 6
     availableCarb_g: 102.5
   glycemic:
     gi: 70
@@ -83,25 +73,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: D
-    points: 12
+    grade: A
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 33.5
-    lim: 13.5
+    score: 4
+    band: low
+    nrf: 31.4
+    nr: 33.4
+    lim: 2
     penalties:
       satFat: 1.6
       freeSugar: 0.4
-      sodium: 11.5
+      sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -119,7 +109,7 @@ nutrition:
     niacin: 53
     zinc: 51
     phosphorus: 47
-    iron: 37
+    iron: 36
     vitB6: 24
     vitE: 19
     pantothenicAcid: 17
@@ -154,7 +144,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -167,7 +156,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Thoroughly stir the yeast, the honey and the olive oil into 500 ml of lukewarm water. Put the flour into the bowl of a stand mixer, pour in the yeast and oil water and start mixing slowly with the dough hook. As soon as the flour has come together with the liquid, add the salt.
+1. Thoroughly stir the yeast, the honey and the olive oil into 500 ml of lukewarm water. Put the flour into the bowl of a stand mixer, pour in the yeast and oil water and start mixing slowly with the dough hook. As soon as the flour has come together with the liquid.
 2. Knead the dough at medium speed for 10 minutes, then turn it out onto a floured surface. Shape it into a ball and brush it with a teaspoon of olive oil so it doesn't dry out. Let it rest for 10 minutes.
 3. Divide the rested dough into 6 equal pieces and shape them into balls. Put them on a tray, cover with cling film and leave to rise for 1 hour, or until doubled. Then put them in the fridge and leave to mature until the next day. Take them out of the fridge 1 hour before use.
 4. Dust the work surface with flour, put a dough ball on it, press it flat with your palm and push it out into a circle with your fingers, leaving a small rim at the edge. Turn the dough over and keep stretching until both your hands fit inside the circle. Lift the dough, flour underneath and keep stretching with circular movements until it reaches about 32 cm across.

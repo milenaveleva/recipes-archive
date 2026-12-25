@@ -139,16 +139,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 10 g coriander, fresh
     group: To serve and garnish
     quantity: 10
@@ -179,7 +169,7 @@ nutrition:
     carbs_g: 91.8
     fiber_g: 8
     sugar_g: 15.2
-    sodium_mg: 589
+    sodium_mg: 17
     availableCarb_g: 83.4
   glycemic:
     gi: 59
@@ -191,25 +181,25 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
-    nrf: 29.6
+    score: 5
+    band: moderate
+    nrf: 33.8
     nr: 42.1
-    lim: 12.5
+    lim: 8.2
     penalties:
       satFat: 8.1
       freeSugar: 0
-      sodium: 4.4
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -294,10 +284,10 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse and drain the canned chickpeas in a sieve. Peel the mango: dice half of it into small pieces for the curry, and blend the other half with a little of the coconut milk into a silky purée for the sauce.
 3. Finely chop the onion, garlic and fresh ginger. Cut the red bell pepper into thin strips or bite-sized pieces.
-4. Rinse the brown basmati rice in cold water until the water runs clear, then cook it in twice its volume of lightly salted water until tender and fluffy (brown rice needs about 30–35 minutes).
+4. Rinse the brown basmati rice in cold water until the water runs clear, then cook it in twice its volume of water until tender and fluffy (brown rice needs about 30–35 minutes).
 5. Heat the olive oil in a large frying pan or wok over medium heat. Add the chopped onion and fry for about 3–4 minutes until translucent. Add the crushed garlic and grated ginger and fry for another minute until fragrant.
 6. Sprinkle in the garam masala, ground turmeric and ground cumin. Fry the spices for about 30 seconds, stirring constantly, to release their aromatic oils.
-7. Pour in the coconut milk and the fresh mango purée. Stir well, then add the drained chickpeas and the diced pepper. Season with the salt.
+7. Pour in the coconut milk and the fresh mango purée. Stir well, then add the drained chickpeas and the diced pepper.
 8. Bring to the boil, then lower the heat, cover and simmer for about 12–15 minutes, until the sauce thickens and the flavours come together. Stir in the diced fresh mango for the last 3 minutes, so it warms through but stays juicy.
 9. Take the pan off the heat and squeeze in the fresh lime juice for a lively citrus balance.
 10. Spoon the steaming brown basmati rice into deep bowls, ladle the silky mango chickpea curry over it and sprinkle generously with chopped fresh coriander. Serve with extra lime wedges.

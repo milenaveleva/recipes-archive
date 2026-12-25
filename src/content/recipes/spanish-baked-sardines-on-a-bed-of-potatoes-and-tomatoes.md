@@ -91,14 +91,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Spices and pantry
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: black pepper, to taste
     group: Spices and pantry
     item: black pepper
@@ -125,7 +117,7 @@ nutrition:
     carbs_g: 25
     fiber_g: 3.8
     sugar_g: 4.4
-    sodium_mg: 417
+    sodium_mg: 131
     availableCarb_g: 21.2
   glycemic:
     gi: 57
@@ -137,7 +129,7 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -149,13 +141,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
-    nr: 52
-    lim: 11.4
+    nrf: 44.6
+    nr: 51.9
+    lim: 7.4
     penalties:
       satFat: 5.3
       freeSugar: 0.2
-      sodium: 5.8
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "sardines"
@@ -235,10 +227,10 @@ createdAt: "2026-11-14"
 ## Method
 
 1. **Preparing and baking the vegetable bed:** Preheat the oven to 200 °C (190 °C with fan). Peel the potatoes and cut them into thin slices about 3 mm thick. Cut the onion into fine half-moons or rings, and crush the garlic cloves or cut them into hair-thin slices.
-2. Drizzle a spacious ceramic baking dish or tray with 2 tablespoons of extra virgin olive oil. Spread the potato slices and onion evenly across the bottom, scatter over half the garlic, then season generously with salt and pepper. Drizzle with the vegetable broth with a squeeze of lemon juice and a little more olive oil.
+2. Drizzle a spacious ceramic baking dish or tray with 2 tablespoons of extra virgin olive oil. Spread the potato slices and onion evenly across the bottom, scatter over half the garlic, then season generously with pepper. Drizzle with the vegetable broth with a squeeze of lemon juice and a little more olive oil.
 3. Put it in the preheated oven and bake for 20-25 minutes until the potatoes are half-soft and the edges begin to brown lightly.
 4. **Layering the sardines and finishing the bake:** While the potatoes bake, slice the tomatoes into attractive rounds. Wash the lemon thoroughly, cut half into thin slices and set the other half aside to squeeze at serving.
-5. Take the dish out of the oven. Arrange the tomato slices and lemon slices on the half-baked potato bed. Lay the sardines on top, sprinkle with the remaining garlic, add another pinch of salt and freshly ground black pepper, and finally drizzle with the remaining extra virgin olive oil.
+5. Take the dish out of the oven. Arrange the tomato slices and lemon slices on the half-baked potato bed. Lay the sardines on top, sprinkle with the remaining garlic, add another pinch of freshly ground black pepper, and finally drizzle with the remaining extra virgin olive oil.
 6. Return to the oven for another 12-15 minutes until the sardines are heated through, their aroma permeates the vegetable bed, and the tomatoes caramelise slightly.
 7. **Serving:** Take the fragrant tray out of the oven, sprinkle generously with freshly chopped parsley, squeeze over the juice of the reserved lemon, and serve immediately, hot, with crusty whole-wheat sourdough or whole-wheat baguette for dunking!
 8. The secret of the perfect sauce is the combination of vegetable broth, lemon and quality olive oil: the potatoes absorb the aromas while a silky, dunkable sauce forms at the bottom of the tray.

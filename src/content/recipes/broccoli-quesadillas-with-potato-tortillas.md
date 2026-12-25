@@ -42,14 +42,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    group: Filling
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp red pepper flakes (optional)
     group: Filling
     quantity: 0.5
@@ -153,14 +145,6 @@ ingredients:
     fdcId: 9000122
     matchConfidence: medium
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    group: Cheese sauce
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 327
@@ -171,7 +155,7 @@ nutrition:
     carbs_g: 63.1
     fiber_g: 7.8
     sugar_g: 6.7
-    sodium_mg: 1016
+    sodium_mg: 635
     availableCarb_g: 55.1
   glycemic:
     gi: 58
@@ -183,25 +167,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.5
+    nrf: 27.6
     nr: 40.7
-    lim: 18.2
+    lim: 13.1
     penalties:
       satFat: 3.2
       freeSugar: 1.5
-      sodium: 13.5
+      sodium: 8.4
     coverage: 0.7
     energySources:
       - name: "potato tortillas"
@@ -261,8 +245,8 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Steam the broccoli until tender and toss it with the lemon juice and a little salt.
-2. Whisk the almond milk, arrowroot, onion powder, garlic powder, paprika, turmeric, lemon juice, coconut aminos and salt in a small pan. Bring to a boil, then simmer, stirring, for 1–2 minutes until thick. Take off the heat.
+1. Steam the broccoli until tender and toss it with the lemon juice.
+2. Whisk the almond milk, arrowroot, onion powder, garlic powder, paprika, turmeric, lemon juice and coconut aminos in a small pan. Bring to a boil, then simmer, stirring, for 1–2 minutes until thick. Take off the heat.
 3. Lay a tortilla in a non-stick frying pan, spread with sauce, scatter over half the broccoli and some chili flakes, add a little more sauce and cover with a second tortilla.
 4. Cook over medium-high heat for 2–3 minutes per side until browned. Repeat with the remaining tortillas, cut each quesadilla into quarters and scatter with cilantro.
 5. Any grain-free tortilla works here.

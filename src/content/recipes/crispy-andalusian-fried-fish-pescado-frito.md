@@ -35,16 +35,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.4
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Fish and coating
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Fish and coating
     quantity: 1
@@ -125,7 +115,7 @@ nutrition:
     carbs_g: 9.5
     fiber_g: 1.4
     sugar_g: 1
-    sodium_mg: 677
+    sodium_mg: 105
     availableCarb_g: 8.1
   glycemic:
     gi: 41
@@ -136,26 +126,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.7
-    nr: 49.7
-    lim: 13
+    nrf: 44.3
+    nr: 49.6
+    lim: 5.3
     penalties:
       satFat: 3.7
       freeSugar: 0.2
-      sodium: 9.1
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -223,12 +213,12 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the cod fillet well, then pat off the excess moisture with kitchen paper. Cut the fish into bite-sized pieces of roughly 3–4 cm.
-2. Season the fish pieces lightly with salt and pepper on all sides and leave to stand at room temperature for 5 minutes.
+2. Season the fish pieces lightly with pepper on all sides and leave to stand at room temperature for 5 minutes.
 3. In a small bowl, mix the Greek yogurt with the crushed garlic, the tablespoon of olive oil and the juice of half a lemon. Chill in the fridge so the flavours meld.
 4. Spread the flour in a shallow dish or deep plate. Turn the fish pieces thoroughly in the flour, then gently shake off the excess so only a thin, even layer coats them.
 5. Heat the sunflower oil in a deep frying pan to 170–180 °C. The temperature is right when a little flour sprinkled in sizzles immediately.
 6. Fry the floured fish in small batches for 2–3 minutes until golden and crisp. Take care not to crowd the pan, so the oil does not cool down.
-7. Lift the fried fish with a slotted spoon onto a plate lined with kitchen paper and sprinkle immediately with a pinch of salt.
+7. Lift the fried fish with a slotted spoon onto a plate lined with kitchen paper and sprinkle immediately.
 8. Serve the hot, crisp fish with fresh lemon wedges and the cool garlic dip, sprinkled with finely chopped fresh parsley.
 9. The secret lies in well-dried fish and a thin flour coating: the fish does not get soggy, and the coating seals at once in the hot oil and stays feather-light and crisp.
 10. Serve with a fresh green salad or crisp roasted potatoes for a full Andalusian feast.

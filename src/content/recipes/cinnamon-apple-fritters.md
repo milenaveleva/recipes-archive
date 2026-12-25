@@ -103,16 +103,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 520
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 71.7
     fiber_g: 9.3
     sugar_g: 28.1
-    sodium_mg: 174
+    sodium_mg: 136
     availableCarb_g: 61.3
   glycemic:
     gi: 59
@@ -146,13 +136,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.5
+    nrf: 23.9
     nr: 31.9
-    lim: 8.4
+    lim: 8.1
     penalties:
       satFat: 3
       freeSugar: 3.9
-      sodium: 1.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -228,7 +218,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour with the baking powder. Crack the eggs into a large bowl, pour in the oat milk, add the honey, vanilla and salt, and whisk well with a hand whisk. Gradually add the flour mixture, whisking constantly. Finally stir in the olive oil and leave the batter to rest for 10 minutes.
+1. Mix the flour with the baking powder. Crack the eggs into a large bowl, pour in the oat milk, add the honey and vanilla, and whisk well with a hand whisk. Gradually add the flour mixture, whisking constantly. Finally stir in the olive oil and leave the batter to rest for 10 minutes.
 2. Peel the apples, cut them into eighths and remove the cores. Put the apple wedges in a bowl, sprinkle with the cinnamon and toss.
 3. Heat plenty of oil in a saucepan over a medium heat.
 4. Dip the apple wedges into the batter and place them straight into the hot oil. Move them about a little so they do not stick to the bottom of the pan. Fry the apples for about 6 minutes until golden brown. Lift the fritters onto a plate lined with kitchen paper to soak up the excess fat.

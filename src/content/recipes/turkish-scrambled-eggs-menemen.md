@@ -94,16 +94,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 298
@@ -114,7 +104,7 @@ nutrition:
     carbs_g: 8.4
     fiber_g: 2.3
     sugar_g: 4.3
-    sodium_mg: 226
+    sodium_mg: 150
     availableCarb_g: 6.2
   glycemic:
     gi: 10
@@ -125,8 +115,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -138,13 +128,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49
+    nrf: 50.1
     nr: 60.8
-    lim: 11.8
+    lim: 10.7
     penalties:
       satFat: 8.5
       freeSugar: 0
-      sodium: 3.3
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "eggs"
@@ -219,5 +209,5 @@ createdAt: "2026-12-22"
 
 1. Peel the onion and chop it finely. Wash the pepper and the tomatoes and cut them into small dice. Chop the parsley finely too.
 2. Heat the olive oil in a frying pan over medium heat. Add the onion and the pepper and cook for 3-4 minutes. Stir in the tomatoes and the ground cumin and cook for another 2-3 minutes.
-3. Crack the 4 eggs into the pan and season with salt and pepper to taste. Cook, stirring continuously, for 1-3 minutes until the eggs are as creamy as you like. Finally stir in the fresh parsley and take the pan off the heat.
+3. Crack the 4 eggs into the pan and season with pepper to taste. Cook, stirring continuously, for 1-3 minutes until the eggs are as creamy as you like. Finally stir in the fresh parsley and take the pan off the heat.
 4. Divide the menemen between two plates and serve with fresh bread.

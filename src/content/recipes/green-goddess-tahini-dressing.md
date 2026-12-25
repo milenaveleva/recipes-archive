@@ -66,15 +66,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -92,7 +83,7 @@ nutrition:
     carbs_g: 7.1
     fiber_g: 1.6
     sugar_g: 2.7
-    sodium_mg: 306
+    sodium_mg: 19
     availableCarb_g: 5.5
   glycemic:
     gi: 26
@@ -103,26 +94,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 28
   nutriScore:
-    grade: D
-    points: 11
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 2
-    band: poor
-    nrf: 16
+    score: 4
+    band: low
+    nrf: 26.9
     nr: 37.1
-    lim: 21.2
+    lim: 10.2
     penalties:
       satFat: 6.5
       freeSugar: 2.9
-      sodium: 11.8
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "tahini"

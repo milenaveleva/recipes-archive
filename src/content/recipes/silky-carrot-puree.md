@@ -41,15 +41,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 417
@@ -60,7 +51,7 @@ nutrition:
     carbs_g: 19.6
     fiber_g: 5.3
     sugar_g: 9.9
-    sodium_mg: 1214
+    sodium_mg: 642
     availableCarb_g: 14.3
   glycemic:
     gi: 36
@@ -72,7 +63,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -81,15 +72,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 43.9
-    nr: 63.1
-    lim: 19.2
+    score: 7
+    band: high
+    nrf: 49.8
+    nr: 63
+    lim: 13.2
     penalties:
       satFat: 6.3
       freeSugar: 0.2
-      sodium: 12.7
+      sodium: 6.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -152,5 +143,5 @@ createdAt: "2026-12-22"
 1. Peel the carrots and cut them into large cubes. Put them in a pan with the rest of the ingredients and bring to the boil.
 2. Lower the heat and cook until the carrots are soft and the liquid has reduced to a syrupy consistency.
 3. Blend everything thoroughly with a stick blender, then press it through a fine sieve into a clean pan.
-4. Season with salt as needed, or thin it with warm vegetable stock to the consistency you like.
+4. Thin it with warm vegetable stock to the consistency you like.
 5. You can use water instead of vegetable stock, and a little honey rounds out the flavour.

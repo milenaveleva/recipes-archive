@@ -110,14 +110,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -136,7 +128,7 @@ nutrition:
     carbs_g: 13.6
     fiber_g: 3.5
     sugar_g: 3.8
-    sodium_mg: 267
+    sodium_mg: 76
     availableCarb_g: 10.1
   glycemic:
     gi: 12
@@ -153,20 +145,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 58.7
+    nrf: 61
     nr: 67.4
-    lim: 8.8
+    lim: 6.5
     penalties:
       satFat: 5.2
       freeSugar: 0.3
-      sodium: 3.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -253,8 +245,8 @@ createdAt: "2026-12-22"
 1. Cut the squid in half lengthways, then score the inside crosswise with a sharp knife so it curls up nicely when cooked.
 2. Wash the salad leaves and separate them.
 3. Wash the cherry tomatoes too and halve them.
-4. Finely chop the parsley, chives and garlic, season with lemon juice and salt, and whisk with most of the olive oil into a dressing.
-5. Pat the squid dry and sear it in a hot frying pan in a little olive oil for no more than a minute, then season with salt and pepper.
+4. Finely chop the parsley, chives and garlic, season with lemon juice, and whisk with most of the olive oil into a dressing.
+5. Pat the squid dry and sear it in a hot frying pan in a little olive oil for no more than a minute, then season with pepper.
 6. Serve with the salad and the Mediterranean garlic dressing.
 7. You can make it with prawns or mussels instead of, or alongside, the squid.
 8. Any vegetables and salad leaves work as a side.

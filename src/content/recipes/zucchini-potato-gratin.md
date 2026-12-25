@@ -94,15 +94,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 311
@@ -113,7 +104,7 @@ nutrition:
     carbs_g: 22
     fiber_g: 3.3
     sugar_g: 3.8
-    sodium_mg: 218
+    sodium_mg: 180
     availableCarb_g: 18.7
   glycemic:
     gi: 63
@@ -125,7 +116,7 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -137,13 +128,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.5
+    nrf: 39
     nr: 52
-    lim: 13.6
+    lim: 13
     penalties:
       satFat: 10.5
       freeSugar: 0
-      sodium: 3
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
@@ -225,9 +216,9 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Preheat the oven to 180–185 °C (355–365 °F). Prepare a round baking dish (about 25 cm in diameter) and a larger bowl for mixing.
-2. Peel the potatoes and zucchini and cut them into slices about 0.5 cm thick. Put them in the large bowl. Peel the garlic, grate it finely and add it to the vegetables with the olive oil, thyme, salt and pepper. Toss thoroughly.
+2. Peel the potatoes and zucchini and cut them into slices about 0.5 cm thick. Put them in the large bowl. Peel the garlic, grate it finely and add it to the vegetables with the olive oil, thyme and pepper. Toss thoroughly.
 3. Arrange the potato and zucchini slices in the baking dish, working from the edge toward the centre and alternating the two vegetables. Cover the dish with a lid or foil and bake at 180–185 °C for 30 minutes. Then remove the lid/foil and bake another 45–50 minutes until the vegetables are tender and golden.
-4. Meanwhile, finely grate the mozzarella and mix it in a small bowl with the cream, eggs, and a little salt and pepper.
+4. Meanwhile, finely grate the mozzarella and mix it in a small bowl with the cream, eggs, and a little pepper.
 5. When the baking time is up, take the dish out of the oven, pour over the mozzarella-egg mixture, then return it to the oven for another 12–15 minutes until the top browns nicely.
 6. Divide the finished gratin into 4 portions and serve warm.
 7. Serve with fresh thyme or a little extra grated cheese for even more flavour.

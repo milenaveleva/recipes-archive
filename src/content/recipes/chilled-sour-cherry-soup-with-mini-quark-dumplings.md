@@ -127,16 +127,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Mini quark dumplings
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 4 tbsp whole-wheat breadcrumbs
     group: Mini quark dumplings
     quantity: 4
@@ -177,7 +167,7 @@ nutrition:
     carbs_g: 59.6
     fiber_g: 4.3
     sugar_g: 43.3
-    sodium_mg: 158
+    sodium_mg: 119
     availableCarb_g: 55.2
   glycemic:
     gi: 59
@@ -200,13 +190,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.7
+    nrf: 10
     nr: 31.2
-    lim: 21.5
+    lim: 21.1
     penalties:
       satFat: 6.6
       freeSugar: 13.4
-      sodium: 1.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "honey"
@@ -279,9 +269,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mash the quark with a fork in a bowl, then mix in the egg, the semolina, the honey and a pinch of salt. Leave in the fridge for 20–30 minutes so the semolina soaks up the moisture.
+1. Mash the quark with a fork in a bowl, then mix in the egg, the semolina and the honey. Leave in the fridge for 20–30 minutes so the semolina soaks up the moisture.
 2. With wet hands, shape the mixture into tiny dumplings, smaller than a walnut.
-3. Bring a pan of lightly salted water to the boil. Lower the dumplings in gently and cook them in barely simmering water for 3–4 minutes until they rise to the surface.
+3. Bring a pan of water to the boil. Lower the dumplings in gently and cook them in barely simmering water for 3–4 minutes until they rise to the surface.
 4. Heat the olive oil in a frying pan, add the breadcrumbs and toast them over low heat until golden. Gently roll the cooked dumplings in the toasted crumbs.
 5. Put the pitted sour cherries with their juice into a saucepan with about 400 ml water. Add the honey, ground cinnamon, whole cloves and the grated zest and juice of the lemon.
 6. Bring the soup base to the boil, then simmer over low heat for 8–10 minutes so the spices release their flavour. Fish out the whole cloves.

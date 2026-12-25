@@ -79,15 +79,6 @@ ingredients:
     excludeFromNutrition: true
     cooking: baked
     proxyOk: true
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 75 g honey
     quantity: 75
     unit: g
@@ -215,7 +206,7 @@ nutrition:
     carbs_g: 76.3
     fiber_g: 3.1
     sugar_g: 33.3
-    sodium_mg: 220
+    sodium_mg: 30
     availableCarb_g: 73.2
   glycemic:
     gi: 62
@@ -227,7 +218,7 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -239,13 +230,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.8
+    nrf: 0.5
     nr: 15.4
-    lim: 17.2
+    lim: 14.9
     penalties:
       satFat: 1.4
       freeSugar: 13.1
-      sodium: 2.6
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "cornflour"
@@ -315,7 +306,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the 200 ml oat milk until lukewarm, stir in the yeast and leave for 5–10 minutes until it foams.
-2. Sift the cornflour, rice flour and potato flour into a large bowl and stir in the 75 g honey, xanthan gum, salt, cinnamon and mixed spice.
+2. Sift the cornflour, rice flour and potato flour into a large bowl and stir in the 75 g honey, xanthan gum, cinnamon and mixed spice.
 3. Make a well in the middle, pour in the yeast mixture, the 3 tbsp olive oil and the egg, and mix with a wooden spoon or your hand into a soft, slightly sticky dough. It does not need kneading.
 4. Put the dough in a lightly oiled bowl, cover and leave somewhere warm for 1–2 hours, until doubled.
 5. Toss the currants, cranberries and peel with the extra 10 g cornflour so they separate.

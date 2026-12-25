@@ -77,16 +77,6 @@ ingredients:
     fdcId: 84006159
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Sponge
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 300 g low-fat quark (túró)
     group: Cream and filling
     quantity: 300
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 35.3
     fiber_g: 3.1
     sugar_g: 16.4
-    sodium_mg: 202
+    sodium_mg: 186
     availableCarb_g: 32.3
   glycemic:
     gi: 54
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.2
-    nr: 29.7
-    lim: 20.5
+    nrf: 9.4
+    nr: 29.6
+    lim: 20.3
     penalties:
       satFat: 11.5
       freeSugar: 6.1
-      sodium: 2.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "cream cheese"
@@ -233,7 +223,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and line a round cake tin (18 cm) with baking paper.
-2. Make the sponge. In a stand mixer, whisk the egg whites with a pinch of salt to stiff peaks. Meanwhile, in a large bowl, beat the egg yolks with about 40 g of the honey until pale, then gradually beat in the oil. Pour in the oat milk and sift in the spelt flour mixed with the cocoa and baking powder. Finally, gently fold in the beaten egg whites. Pour the batter into the prepared tin and bake at 180 °C for 30 minutes. Let the sponge cool completely.
+2. Make the sponge. In a stand mixer, whisk the egg whites to stiff peaks. Meanwhile, in a large bowl, beat the egg yolks with about 40 g of the honey until pale, then gradually beat in the oil. Pour in the oat milk and sift in the spelt flour mixed with the cocoa and baking powder. Finally, gently fold in the beaten egg whites. Pour the batter into the prepared tin and bake at 180 °C for 30 minutes. Let the sponge cool completely.
 3. Cut a circle into the cooled sponge about 1 cm in from the edge, then scoop out the inside. Make sure the base stays intact, otherwise the cake will fall apart. Set the scooped-out sponge aside in a bowl and make the cream.
 4. For the cream, mix the low-fat quark, the cream cheese and the remaining honey in a large bowl until smooth. Mix in half of the scooped-out sponge and spread this mixture over the base of the cake (filling about a quarter of the hollow). Lay the bananas, halved lengthways, on the cream so that they fill the hollow completely. Once the bananas are in place, cover them with the rest of the cream.
 5. Finally, crumble the remaining scooped-out sponge over the top of the cake; it sticks nicely to the cream and creates the authentic molehill look.

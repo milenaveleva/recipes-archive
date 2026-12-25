@@ -108,16 +108,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 505
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 51.8
     fiber_g: 3.1
     sugar_g: 24
-    sodium_mg: 209
+    sodium_mg: 171
     availableCarb_g: 48.7
   glycemic:
     gi: 54
@@ -151,13 +141,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.8
+    nrf: 8.2
     nr: 27.2
-    lim: 19.4
+    lim: 19.1
     penalties:
       satFat: 9.9
       freeSugar: 7.7
-      sodium: 1.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "quark"
@@ -206,7 +196,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -222,6 +211,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Whisk the eggs with the honey until frothy.
-2. Add the olive oil, the salt, the lemon zest and the vanilla extract to the quark and mash it with a fork. Pour over the whisked eggs, sprinkle with the semolina, fold together gently and chill for at least an hour.
+2. Add the olive oil, the lemon zest and the vanilla extract to the quark and mash it with a fork. Pour over the whisked eggs, sprinkle with the semolina, fold together gently and chill for at least an hour.
 3. After chilling, shape dumplings of any size and cook them in boiling water. This takes only a few minutes: once the dumplings rise to the surface, cook them for another 2-3 minutes and they are done.
 4. Drain, roll them in the toasted breadcrumbs and serve with plant-based sour cream sweetened with honey to taste.

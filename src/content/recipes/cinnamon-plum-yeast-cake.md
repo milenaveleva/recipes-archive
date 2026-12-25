@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Dough and topping
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 15 g honey
     group: Dough and topping
     quantity: 15
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 68.8
     fiber_g: 8.6
     sugar_g: 20.6
-    sodium_mg: 43
+    sodium_mg: 24
     availableCarb_g: 58.9
   glycemic:
     gi: 68
@@ -142,13 +132,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25
+    nrf: 25.2
     nr: 32
-    lim: 7
+    lim: 6.8
     penalties:
       satFat: 2
       freeSugar: 4.5
-      sodium: 0.5
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -225,7 +215,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir a teaspoon of the honey into the lukewarm milk, crumble in the fresh yeast and leave in a warm place for 10–15 minutes until foamy.
-2. Sift the whole-wheat flour into a large bowl and add the salt and 38 g of the honey. Make a well in the middle and pour in the yeast mixture, the egg and the olive oil.
+2. Sift the whole-wheat flour into a large bowl and add the 38 g of the honey. Make a well in the middle and pour in the yeast mixture, the egg and the olive oil.
 3. Knead the dough thoroughly until glossy and elastic and it comes away from the sides of the bowl. Cover and leave in a warm place for about 45–50 minutes until doubled in size.
 4. Wash the plums, pat them dry, halve them and remove the stones. Mix the remaining 37 g honey with the ground cinnamon.
 5. Line a baking tray with baking paper. Roll out the risen dough on a lightly floured surface to the size of the tray and lay it in the tray.

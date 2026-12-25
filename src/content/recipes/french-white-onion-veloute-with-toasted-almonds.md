@@ -103,16 +103,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and fat
     quantity: 1
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 19.4
     fiber_g: 3.9
     sugar_g: 8.5
-    sodium_mg: 1146
+    sodium_mg: 573
     availableCarb_g: 15.5
   glycemic:
     gi: 16
@@ -144,26 +134,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 2
-    band: poor
-    nrf: 17.1
+    score: 3
+    band: low
+    nrf: 25.6
     nr: 39.2
-    lim: 22.1
+    lim: 13.6
     penalties:
       satFat: 4.7
       freeSugar: 0.3
-      sodium: 17.1
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -233,10 +223,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel the white onions and slice them into thin half-moons. Peel and crush or finely chop the garlic. Toast the flaked almonds in a dry frying pan over low heat for 2–3 minutes until golden, then set aside for serving.
-2. In a large pan, heat the olive oil. Add the sliced onions and a pinch of salt and sweat them, covered, over low-medium heat for 15 minutes until completely soft and translucent (don't let them brown, so the soup keeps its lovely pale colour).
+2. In a large pan, heat the olive oil. Add the sliced onions and sweat them, covered, over low-medium heat for 15 minutes until completely soft and translucent (don't let them brown, so the soup keeps its lovely pale colour).
 3. Add the chopped garlic and stir for another 1–2 minutes until fragrant. Pour in the broth and let it bubble for 2 minutes.
-4. Pour in the warm vegetable broth and add the thyme sprigs. Season with salt and freshly ground black pepper. Bring to the boil, then simmer gently for another 15 minutes.
-5. Remove the thyme sprigs. Pour in the cream, then blend the soup with a stick blender until completely smooth and velvety. Taste and adjust the salt and pepper if needed.
+4. Pour in the warm vegetable broth and add the thyme sprigs. Season with freshly ground black pepper. Bring to the boil, then simmer gently for another 15 minutes.
+5. Remove the thyme sprigs. Pour in the cream, then blend the soup with a stick blender until completely smooth and velvety. Taste and adjust the pepper if needed.
 6. Ladle the hot velouté into deep bowls, sprinkle with the toasted almonds, add a few drops of olive oil and garnish with a few fresh thyme leaves.
 7. White onions are sweeter and milder than brown ones, so sweat them gently over low heat rather than frying, so the velouté keeps its elegant, creamy pale colour.
 8. For an even silkier, restaurant-style texture, pass the soup through a fine sieve after blending.

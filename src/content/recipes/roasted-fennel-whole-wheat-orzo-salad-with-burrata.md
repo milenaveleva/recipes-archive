@@ -71,16 +71,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Seasoning and oil
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning and oil
     quantity: 1
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 88.8
     fiber_g: 15.8
     sugar_g: 16.8
-    sodium_mg: 1547
+    sodium_mg: 383
     availableCarb_g: 73
   glycemic:
     gi: 44
@@ -129,26 +119,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 82
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.8
+    nrf: 27.4
     nr: 40.1
-    lim: 17.3
+    lim: 12.7
     penalties:
       satFat: 11.1
       freeSugar: 0
-      sodium: 6.2
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "burrata cheeses"
@@ -233,11 +223,11 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparation and roasting:** Preheat the oven to 200 °C. Cut off the green stalks of the fennel (set aside the delicate green dill-like fronds for garnish), then cut the bulbs into thin wedges about half a centimetre thick. Place them on a baking tray lined with baking paper, toss with 2 tablespoons of olive oil, the crushed garlic, and salt and freshly ground black pepper.
+1. **Preparation and roasting:** Preheat the oven to 200 °C. Cut off the green stalks of the fennel (set aside the delicate green dill-like fronds for garnish), then cut the bulbs into thin wedges about half a centimetre thick. Place them on a baking tray lined with baking paper, toss with 2 tablespoons of olive oil, the crushed garlic, and freshly ground black pepper.
 2. Roast the fennel in the oven for 20-25 minutes until the edges caramelise to golden brown and the vegetable is pleasantly tender.
-3. **Cooking the orzo and toasting:** Meanwhile, bring plenty of lightly salted water to the boil in a saucepan and cook the orzo al dente according to the package instructions (whole-wheat orzo usually takes 10-11 minutes). Drain, rinse with cold water and drain thoroughly.
+3. **Cooking the orzo and toasting:** Meanwhile, bring plenty of water to the boil in a saucepan and cook the orzo al dente according to the package instructions (whole-wheat orzo usually takes 10-11 minutes). Drain, rinse with cold water and drain thoroughly.
 4. In a dry frying pan over low heat, toast the pine nuts until golden for 2-3 minutes, shaking constantly, then immediately tip them onto a plate to cool so they do not burn.
-5. **Assembly and serving:** Peel the orange with a sharp knife, removing the white pith as well, then cut it into nice fillets (segments). Squeeze the juice from what remains of the orange into a small bowl and mix with the remaining 2 tablespoons of extra virgin olive oil and a pinch of salt and pepper.
+5. **Assembly and serving:** Peel the orange with a sharp knife, removing the white pith as well, then cut it into nice fillets (segments). Squeeze the juice from what remains of the orange into a small bowl and mix with the remaining 2 tablespoons of extra virgin olive oil and a pinch of pepper.
 6. In a large salad bowl, toss the cooled orzo with the roasted caramelised fennel, the fresh rocket, the orange segments and the orange dressing. Divide between two deep plates.
 7. Place a whole burrata on top of each portion. Gently cut a cross in the cheeses so the creamy centre slowly flows out. Sprinkle with the golden pine nuts and the reserved fennel fronds and serve immediately.
 8. For an even more intense citrus flavour, grate a little organic orange zest over the pasta when mixing the dressing.

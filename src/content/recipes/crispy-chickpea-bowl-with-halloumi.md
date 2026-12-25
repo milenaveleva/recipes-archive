@@ -86,16 +86,6 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Seasoning
     quantity: 1
@@ -116,7 +106,7 @@ nutrition:
     carbs_g: 44.3
     fiber_g: 8.2
     sugar_g: 15.9
-    sodium_mg: 1368
+    sodium_mg: 1292
     availableCarb_g: 36
   glycemic:
     gi: 25
@@ -138,15 +128,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 20
+    score: 3
+    band: low
+    nrf: 20.5
     nr: 43.1
-    lim: 23
+    lim: 22.6
     penalties:
       satFat: 15.4
       freeSugar: 0
-      sodium: 7.7
+      sodium: 7.2
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -229,9 +219,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Grate the cucumber and squeeze out the excess liquid. Mix with the Greek yogurt, crushed garlic, a little olive oil, salt and pepper. Chill until serving.
+2. Grate the cucumber and squeeze out the excess liquid. Mix with the Greek yogurt, crushed garlic, a little olive oil and pepper. Chill until serving.
 3. Halve the cherry tomatoes and slice the halloumi about 1 cm thick.
-4. Pat the chickpeas dry. Heat a little olive oil in a frying pan, add the chickpeas and sprinkle with the smoked paprika, salt and pepper. Fry for 5–7 minutes until golden and crisp, then tip into a bowl.
+4. Pat the chickpeas dry. Heat a little olive oil in a frying pan, add the chickpeas and sprinkle with the smoked paprika and pepper. Fry for 5–7 minutes until golden and crisp, then tip into a bowl.
 5. In the same pan, fry the halloumi slices for 2 minutes per side until nicely browned.
 6. Divide the tzatziki between plates, top with the crispy chickpeas, the halloumi and the cherry tomatoes. Drizzle with a little olive oil and serve straight away.
 7. For even crisper chickpeas, roast them in the oven or an air fryer at 200 °C for 15 minutes.

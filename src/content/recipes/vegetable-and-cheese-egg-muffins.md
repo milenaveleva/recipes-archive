@@ -62,16 +62,6 @@ ingredients:
     fdcId: 173414
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Ingredients
     quantity: 1
@@ -92,7 +82,7 @@ nutrition:
     carbs_g: 5
     fiber_g: 0.4
     sugar_g: 1.9
-    sodium_mg: 247
+    sodium_mg: 209
     availableCarb_g: 4.6
   glycemic:
     gi: 37
@@ -115,13 +105,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.6
+    nrf: 30.6
     nr: 48.6
-    lim: 19
+    lim: 18.1
     penalties:
       satFat: 12.7
       freeSugar: 0
-      sodium: 6.3
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "eggs"
@@ -189,7 +179,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the eggs with the milk in a mixing bowl and season with salt and pepper to taste.
+1. Whisk the eggs with the milk in a mixing bowl and season with pepper to taste.
 2. Add the finely chopped fresh spinach, the drained sweetcorn and half of the grated cheddar, and mix well.
 3. Divide the egg mixture between the holes of a lightly oiled or paper-lined 12-hole muffin tin.
 4. Sprinkle the tops evenly with the remaining grated cheddar.

@@ -59,15 +59,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tsp ground cumin
     quantity: 2
     unit: tsp
@@ -193,16 +184,6 @@ ingredients:
     fdcId: 173475
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp sea salt
-    group: Mint tahini sauce
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 120 ml water
     group: Mint tahini sauce
     quantity: 120
@@ -224,7 +205,7 @@ nutrition:
     carbs_g: 96.3
     fiber_g: 21.2
     sugar_g: 25.7
-    sodium_mg: 947
+    sodium_mg: 88
     availableCarb_g: 75.1
   glycemic:
     gi: 37
@@ -236,25 +217,25 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -5
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63.4
+    nrf: 69.6
     nr: 71.9
-    lim: 8.5
+    lim: 2.3
     penalties:
       satFat: 1.5
       freeSugar: 0.1
-      sodium: 6.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -338,10 +319,10 @@ updatedAt: "2026-12-22"
 
 1. Soak the chickpeas overnight, then drain, cover with fresh water and simmer for 1–1½ hours until tender. Drain well and let them cool.
 2. Heat the oven to 180°C (350°F) and line two baking trays with parchment.
-3. Put half the chickpeas in a food processor, add the onion, garlic, parsley, cilantro, salt and cumin, then the rest of the chickpeas on top. Pulse until the mixture holds together but still has some texture.
+3. Put half the chickpeas in a food processor, add the onion, garlic, parsley, cilantro and cumin, then the rest of the chickpeas on top. Pulse until the mixture holds together but still has some texture.
 4. Scoop level tablespoons of the mixture, roll them into balls and set them on the trays about 5 cm apart. Press each one lightly to flatten.
 5. Bake for 35–40 minutes, until golden on top and firm outside. They stay soft in the centre, so lift them gently.
-6. Meanwhile, blend the zucchini, date, garlic, tahini, lemon juice, dill, mint, salt and water until smooth.
+6. Meanwhile, blend the zucchini, date, garlic, tahini, lemon juice, dill, mint and water until smooth.
 7. Pile the falafel on a bed of butter lettuce, or tuck them into single lettuce cups, add the cucumber, tomatoes, cabbage and carrot, and spoon the sauce over.
 8. The falafel also make a good filling for a wrap.
 9. Without the tahini sauce, a squeeze of lime and chili works as a lighter dressing.

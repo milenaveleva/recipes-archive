@@ -77,16 +77,6 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: For the batter
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 100 g plant-based sour cream
     group: To serve
     quantity: 100
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 45.1
     fiber_g: 10.4
     sugar_g: 17.8
-    sodium_mg: 590
+    sodium_mg: 513
     availableCarb_g: 34.7
   glycemic:
     gi: 45
@@ -145,7 +135,7 @@ nutrition:
     measuredGiPct: 49
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +146,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.1
+    nrf: 43.5
     nr: 52.7
-    lim: 9.6
+    lim: 9.2
     penalties:
       satFat: 3.9
       freeSugar: 2.3
-      sodium: 3.5
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "almond flour"
@@ -242,7 +232,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Crack the eggs into a bowl, then add the almond flour, buckwheat flour, oat milk, baking powder, honey and a pinch of salt. Whisk by hand into a smooth, lump-free batter.
+1. Crack the eggs into a bowl, then add the almond flour, buckwheat flour, oat milk, baking powder and honey. Whisk by hand into a smooth, lump-free batter.
 2. Heat a little oil in a frying pan over medium heat, then turn the heat down. Spoon rounds of batter about 10 cm across into the pan (roughly 2 tbsp batter per pancake).
 3. Fry the pancakes until golden, then flip them and cook the other side. Put the finished pancakes on a rack to cool.
 4. Serve the pancakes topped with plant-based sour cream, raspberries, blueberries and roughly chopped pecans.

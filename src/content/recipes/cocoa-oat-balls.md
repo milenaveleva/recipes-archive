@@ -54,16 +54,6 @@ ingredients:
     fdcId: 9000175
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.5
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 140
@@ -74,7 +64,7 @@ nutrition:
     carbs_g: 14.2
     fiber_g: 2.3
     sugar_g: 2.8
-    sodium_mg: 14
+    sodium_mg: 2
     availableCarb_g: 11.8
   glycemic:
     gi: 55
@@ -97,13 +87,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.8
+    nrf: 20.2
     nr: 25.8
-    lim: 6
+    lim: 5.6
     penalties:
       satFat: 4.9
       freeSugar: 0.7
-      sodium: 0.4
+      sodium: 0.1
     coverage: 0.93
     energySources:
       - name: "extra virgin olive oil"
@@ -159,6 +149,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix: in a blender or food processor, combine the oats, the olive oil, the dates, the cocoa powder and the salt, and blend until the mixture is even.
+1. Mix: in a blender or food processor, combine the oats, the olive oil, the dates and the cocoa powder, and blend until the mixture is even.
 2. Shape: form the mixture into small balls. Roll each ball in the crushed freeze-dried raspberries (or in finely chopped nuts, such as pistachios).
 3. Storage: keep in an airtight container in a cool place for up to 2 weeks.

@@ -42,16 +42,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pastry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 125 g fresh goat cheese
     group: Filling
     quantity: 125
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 18.8
     fiber_g: 2.7
     sugar_g: 3.6
-    sodium_mg: 100
+    sodium_mg: 81
     availableCarb_g: 16
   glycemic:
     gi: 60
@@ -150,13 +140,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.6
+    nrf: 23
     nr: 31.3
-    lim: 8.7
+    lim: 8.4
     penalties:
       satFat: 7.1
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.3
     coverage: 0.96
     energySources:
       - name: "extra virgin olive oil"
@@ -219,6 +209,6 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Make the pastry first. Rub the flour together with the olive oil until it looks like crumbs. Add the salt and the ice-cold water and knead into a smooth dough. Wrap it in cling film and let it rest in the fridge for at least an hour.
-2. Soften the finely chopped red onion in the sunflower oil until translucent, then let it cool. Mix in the eggs, chopped mint, 2 tbsp of the flaked almonds and most of the goat cheese (keep a little for the top). Season with salt to taste.
+1. Make the pastry first. Rub the flour together with the olive oil until it looks like crumbs. Add the ice-cold water and knead into a smooth dough. Wrap it in cling film and let it rest in the fridge for at least an hour.
+2. Soften the finely chopped red onion in the sunflower oil until translucent, then let it cool. Mix in the eggs, chopped mint, 2 tbsp of the flaked almonds and most of the goat cheese (keep a little for the top).
 3. Roll the pastry out thinly and line a 25 cm round pie dish with it. Prick it with a fork and blind-bake in an oven preheated to 180 °C for 20 minutes. Then fill it with the goat cheese mixture, arrange the sliced figs on top and sprinkle with the remaining almonds and goat cheese. Bake for a further 35–40 minutes at 180 °C.

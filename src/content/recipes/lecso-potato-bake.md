@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning and fat
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 57.2
     fiber_g: 9.2
     sugar_g: 8.6
-    sodium_mg: 887
+    sodium_mg: 314
     availableCarb_g: 48
   glycemic:
     gi: 66
@@ -141,26 +131,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.86
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 7
     band: high
-    nrf: 57.3
+    nrf: 63
     nr: 78
-    lim: 20.7
+    lim: 15
     penalties:
       satFat: 11.8
       freeSugar: 0
-      sodium: 8.9
+      sodium: 3.2
     coverage: 0.86
     energySources:
       - name: "waxy potatoes"
@@ -242,11 +232,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the potatoes and par-boil them in their skins in lightly salted water for 15–20 minutes, until half-cooked. Leave to cool a little, peel and cut into slices half a centimetre thick.
+1. Wash the potatoes and par-boil them in their skins in water for 15–20 minutes, until half-cooked. Leave to cool a little, peel and cut into slices half a centimetre thick.
 2. Slice the onions into thin half-moons, crush the garlic, slice the wax peppers into rings and dice the tomatoes. Preheat the oven to 190 °C.
 3. Heat the olive oil in a deep frying pan and fry the onions until golden, then add the garlic and the sliced peppers. Fry over high heat for a few minutes.
-4. Add the diced tomatoes, take the pan off the heat, sprinkle with the sweet paprika, season with salt and pepper, then return to medium heat and cook for 8–10 minutes into a thick, juicy lecsó.
-5. Brush a baking tray or ovenproof dish thinly with a little of the lecsó juices, then arrange half of the par-boiled potato slices in it. Salt lightly.
+4. Add the diced tomatoes, take the pan off the heat, sprinkle with the sweet paprika, season with pepper, then return to medium heat and cook for 8–10 minutes into a thick, juicy lecsó.
+5. Brush a baking tray or ovenproof dish thinly with a little of the lecsó juices, then arrange half of the par-boiled potato slices in it.
 6. Spread half of the rich lecsó evenly over the potatoes, cover with the remaining potatoes, then spoon the rest of the lecsó on top.
 7. Sprinkle generously with the grated trappista cheese and bake in the oven preheated to 190 °C for 25–30 minutes until golden and crisp on top.
 8. Leave to rest for 5–10 minutes before serving, then serve hot, sprinkled with fresh parsley.

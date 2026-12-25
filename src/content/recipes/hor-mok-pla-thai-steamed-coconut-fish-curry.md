@@ -89,16 +89,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: steamed
-  - raw: ½ tsp salt
-    group: Seasoning
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: steamed
   - raw: 1 red chilli
     group: To garnish and serve
     quantity: 1
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 69.4
     fiber_g: 4
     sugar_g: 4.8
-    sodium_mg: 1541
+    sodium_mg: 1255
     availableCarb_g: 65.4
   glycemic:
     gi: 64
@@ -156,15 +146,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.5
-    nr: 39.4
-    lim: 20.9
+    score: 3
+    band: low
+    nrf: 20.6
+    nr: 39.3
+    lim: 18.7
     penalties:
       satFat: 8.4
       freeSugar: 0.9
-      sodium: 11.6
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
@@ -240,8 +230,8 @@ createdAt: "2026-12-22"
 
 1. Wash the fresh spinach and basil and dry them thoroughly. Bring water to the boil in a pot for steaming, or get your bamboo steamer ready.
 2. Pat the cod fillet dry with kitchen paper. Finely chop one third of it, or blitz it in a food processor, for the custard base, and cut the other two thirds into bite-sized 1.5 cm cubes.
-3. Cook the jasmine rice in a separate pan: simmer it covered in twice its volume of lightly salted water until tender, then leave to rest, covered.
-4. Put the finely chopped fish in a deep bowl. Add the red curry paste, the two eggs, the fish sauce, the honey and the salt.
+3. Cook the jasmine rice in a separate pan: simmer it covered in twice its volume of water until tender, then leave to rest, covered.
+4. Put the finely chopped fish in a deep bowl. Add the red curry paste, the two eggs, the fish sauce and the honey.
 5. Gradually pour in three quarters of the coconut milk (keep the remaining quarter for the topping). Whisk or beat vigorously with a wooden spoon for at least 5 minutes, until the mixture is thick, silky and glossy.
 6. Gently fold the bite-sized cod pieces into the spiced mixture so every piece is coated in the curry cream.
 7. Line the bottom of four small heatproof ceramic bowls or ramekins with a layer of fresh spinach and a few fresh basil leaves.

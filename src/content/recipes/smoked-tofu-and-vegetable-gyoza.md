@@ -126,13 +126,6 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: fried
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 345
@@ -143,7 +136,7 @@ nutrition:
     carbs_g: 35.7
     fiber_g: 5.6
     sugar_g: 2.4
-    sodium_mg: 444
+    sodium_mg: 405
     availableCarb_g: 30.1
   glycemic:
     gi: 64
@@ -167,13 +160,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
+    nrf: 33
     nr: 40.9
-    lim: 8.4
+    lim: 7.9
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 5.6
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -250,7 +243,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Make the dough: mix the flour with the salt in a bowl. Make a well in the centre and pour in the boiling water. Stir until you have a sticky mass, then knead it into a smooth, elastic dough. Wrap it in cling film and rest it in the fridge for 30 minutes.
+1. Make the dough: mix the flour in a bowl. Make a well in the centre and pour in the boiling water. Stir until you have a sticky mass, then knead it into a smooth, elastic dough. Wrap it in cling film and rest it in the fridge for 30 minutes.
 2. Prepare the filling: press the tofu thoroughly with paper towels to remove as much moisture as possible, then crumble it into small pieces. Chop the cabbage and the shiitake very finely. Grate the carrot on the coarse side of a grater and slice the spring onion.
 3. Fry the filling: heat a frying pan with the oil. Add the crumbled tofu and fry for a few minutes. Add the cabbage, mushrooms and carrot and cook until the vegetables wilt and brown lightly. Finally add the spring onion and the crushed garlic, fry for another minute, then pour in the soy sauce. Take off the heat and let it cool completely.
 4. Shape: roll the rested dough out very thinly (about 1 mm) on a surface dusted with cornstarch. Cut out circles 9–10 cm across with a cutter (or a glass).

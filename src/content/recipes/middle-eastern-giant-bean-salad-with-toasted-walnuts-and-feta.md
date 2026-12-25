@@ -128,16 +128,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch fine salt
-    group: Tahini dressing
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Tahini dressing
     quantity: 1
@@ -169,7 +159,7 @@ nutrition:
     carbs_g: 35.1
     fiber_g: 9.3
     sugar_g: 7.8
-    sodium_mg: 741
+    sodium_mg: 703
     availableCarb_g: 25.8
   glycemic:
     gi: 38
@@ -193,13 +183,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.9
+    nrf: 22.3
     nr: 37.2
-    lim: 15.2
+    lim: 14.9
     penalties:
       satFat: 8.6
       freeSugar: 0.1
-      sodium: 6.6
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -286,7 +276,7 @@ createdAt: "2026-12-22"
 1. Soak the giant white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Rinse the giant beans under cold water in a sieve and drain thoroughly. Slice the red onion into thin half-moons. Halve the pomegranate and tap out the seeds into a bowl. Finely chop the parsley and mint.
 3. Toast the walnut pieces in a dry frying pan over medium heat for 2–3 minutes until fragrant and golden, then set aside to cool and chop roughly.
-4. In a small bowl, stir together the tahini, freshly squeezed lemon juice, crushed garlic, ground cumin, salt and pepper. Gradually whisk in the olive oil and 2–3 tablespoons of cold water until the dressing is silky and creamy.
+4. In a small bowl, stir together the tahini, freshly squeezed lemon juice, crushed garlic, ground cumin and pepper. Gradually whisk in the olive oil and 2–3 tablespoons of cold water until the dressing is silky and creamy.
 5. In a large salad bowl, mix the drained beans with the sliced red onion and half the fresh herbs. Pour over the tahini dressing and toss gently so the creamy sauce coats the beans evenly.
 6. Leave the salad to stand at room temperature for 10–15 minutes so the beans soak up the spices and the lemon.
 7. Before serving, crumble the feta over the top and scatter with the toasted walnuts, the crunchy pomegranate seeds and the remaining fresh herbs. Serve as a filling main course on its own or with warm whole-wheat pita.

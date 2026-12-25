@@ -235,9 +235,9 @@ createdAt: "2026-12-22"
 1. Put the dried shiitake mushrooms and nori into 1.2 litres of water. Ideally leave to soak in the fridge overnight; otherwise soak in hot (not boiling) water for about three hours.
 2. Season the broth with the miso paste and soy sauce.
 3. Lift the shiitake mushrooms out of the broth and set aside for the topping. Simmer them in some of the broth for at least 30 minutes, then slice.
-4. Cut the tofu into cubes. Cook the eggs sous vide at 63 °C, or in boiling salted water for 3½–6 minutes (to taste, so the yolks stay creamy), then cool and peel.
+4. Cut the tofu into cubes. Cook the eggs sous vide at 63 °C, or in boiling water for 3½–6 minutes (to taste, so the yolks stay creamy), then cool and peel.
 5. Toast the sesame seeds in a dry frying pan and slice the spring onions.
-6. Peel the white asparagus carefully and slice it lengthwise. Blanch for 3–4 minutes (depending on thickness) in lightly salted water with a few drops of lemon juice so it stays crisp. Then cool immediately in iced water.
+6. Peel the white asparagus carefully and slice it lengthwise. Blanch for 3–4 minutes (depending on thickness) in water with a few drops of lemon juice so it stays crisp. Then cool immediately in iced water.
 7. Blanch the sugar snap peas briefly as well, then cool.
 8. Heat the dashi broth.
 9. Cook the ramen noodles from dry in plenty of boiling water according to the packet instructions, then rinse with hot water.

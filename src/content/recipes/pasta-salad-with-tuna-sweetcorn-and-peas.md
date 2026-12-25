@@ -91,16 +91,6 @@ ingredients:
     fdcId: 169994
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 69.8
     fiber_g: 9.8
     sugar_g: 7
-    sodium_mg: 186
+    sodium_mg: 147
     availableCarb_g: 59.9
   glycemic:
     gi: 48
@@ -142,15 +132,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
+    nrf: 39.8
     nr: 43.4
-    lim: 4
+    lim: 3.6
     penalties:
       satFat: 1.8
       freeSugar: 0.1
-      sodium: 2.1
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -229,8 +219,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the pasta in salted water according to the packet instructions; add the peas for the last 2 minutes. Drain the tuna.
+1. Cook the pasta in water according to the packet instructions; add the peas for the last 2 minutes. Drain the tuna.
 2. Drain the pasta and peas, rinse them with cold water, let them drain thoroughly, then put them in a large bowl.
-3. Add the finely chopped spring onions, tuna, sweetcorn, yogurt and lemon juice to the pasta. Season with salt and pepper to taste.
+3. Add the finely chopped spring onions, tuna, sweetcorn, yogurt and lemon juice to the pasta. Season with pepper to taste.
 4. Mix everything thoroughly and serve fresh, sprinkled with the chives.
 5. Sprinkle each portion with finely chopped spring onion greens or fresh chives before serving for an even fresher taste.

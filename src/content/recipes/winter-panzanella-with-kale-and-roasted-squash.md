@@ -83,14 +83,6 @@ ingredients:
     fdcId: 9000120
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    group: Salad
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     group: Salad
     item: black pepper
@@ -159,16 +151,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 501
@@ -179,7 +161,7 @@ nutrition:
     carbs_g: 41.1
     fiber_g: 6.8
     sugar_g: 16.3
-    sodium_mg: 1000
+    sodium_mg: 333
     availableCarb_g: 34.4
   glycemic:
     gi: 51
@@ -190,26 +172,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 45
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.6
+    nrf: 31.4
     nr: 41.7
-    lim: 16.1
+    lim: 10.3
     penalties:
       satFat: 5.1
       freeSugar: 2.3
-      sodium: 8.7
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -235,8 +217,8 @@ nutrition:
     niacin: 16
     pantothenicAcid: 16
     potassium: 15
-    calcium: 14
     magnesium: 14
+    calcium: 13
     iron: 13
     phosphorus: 11
     zinc: 10
@@ -292,8 +274,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Heat the oven to 200 °C and line a rimmed baking tray with baking paper. Spread the squash over one half, drizzle with 1 tbsp of the oil and season with salt and pepper.
-2. Roast for 10 minutes, then turn the squash. Toss the bread with the remaining 1 tbsp oil and a little salt and pepper, spread it over the empty half of the tray and roast for another 10–12 minutes, until the squash is soft and the bread is crisp at the edges.
+1. Heat the oven to 200 °C and line a rimmed baking tray with baking paper. Spread the squash over one half, drizzle with 1 tbsp of the oil and season with pepper.
+2. Roast for 10 minutes, then turn the squash. Toss the bread with the remaining 1 tbsp oil and a little pepper, spread it over the empty half of the tray and roast for another 10–12 minutes, until the squash is soft and the bread is crisp at the edges.
 3. Shake all the dressing ingredients together in a jar.
 4. Put the kale in a salad bowl, pour over about a third of the dressing and rub it into the leaves with your hands until they soften.
 5. Pile on the bread, squash, red onion, pomegranate and cranberries, drizzle with a little more dressing and serve the rest at the table.

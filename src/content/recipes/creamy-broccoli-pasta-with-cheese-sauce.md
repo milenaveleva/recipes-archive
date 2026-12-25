@@ -113,15 +113,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 660
@@ -132,7 +123,7 @@ nutrition:
     carbs_g: 81.2
     fiber_g: 12.4
     sugar_g: 5.3
-    sodium_mg: 1674
+    sodium_mg: 530
     availableCarb_g: 68.5
   glycemic:
     gi: 50
@@ -143,8 +134,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -154,15 +145,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 4
-    band: low
-    nrf: 30.8
+    score: 5
+    band: moderate
+    nrf: 38.3
     nr: 49.1
-    lim: 18.3
+    lim: 10.7
     penalties:
       satFat: 7.2
       freeSugar: 0
-      sodium: 11
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -178,7 +169,7 @@ nutrition:
     selenium: 140
     vitK: 85
     vitC: 81
-    copper: 59
+    copper: 58
     phosphorus: 50
     zinc: 44
     niacin: 37
@@ -244,11 +235,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Bring 1.5 litres of water to the boil in a large pot for the pasta. Meanwhile, chop the broccoli florets very finely (it is best to use only the dark green florets; keep the stalks for a soup, for example). Put the chopped broccoli into a large fine sieve.
-2. When the water boils, salt it, add the pasta and cook for 6–8 minutes over a medium heat. Meanwhile, peel the onion and garlic. Finely chop the onion and crush the garlic.
+2. When the water boils, add the pasta and cook for 6–8 minutes over a medium heat. Meanwhile, peel the onion and garlic. Finely chop the onion and crush the garlic.
 3. Shortly before the pasta is done, scoop out 400 ml of the cooking water and set it aside. Then drain the pasta through the sieve holding the broccoli, so the hot water blanches the broccoli as it drains the pasta.
 4. Heat the rapeseed oil in a large frying pan, add the chopped onion and cook gently over a low heat for 3–4 minutes.
 5. Add the olive oil and crushed garlic and fry for another 30–60 seconds.
 6. Sprinkle over the flour and toast for another 2–3 minutes over a low heat, stirring constantly.
 7. Pour 100 ml of the reserved cooking water into the pan and stir until smooth. Then add the remaining 300 ml in three parts over 4–6 minutes: pour in 100 ml at a time, stir thoroughly and wait about 80–120 seconds before the next. Keep the heat low throughout, until the sauce thickens and loses its raw-flour taste.
 8. Add the cooked pasta, the blanched broccoli, the grated Parmesan and Gouda to the pan. Raise the heat slightly and cook for 2–3 minutes, stirring constantly, until the cheeses have melted completely.
-9. Season with salt and pepper, divide between two plates and serve at once. Sprinkle with extra Parmesan if you like. If the sauce seems too thick, thin it with a little water or plant-based cream.
+9. Season with pepper, divide between two plates and serve at once. Sprinkle with extra Parmesan if you like. If the sauce seems too thick, thin it with a little water or plant-based cream.

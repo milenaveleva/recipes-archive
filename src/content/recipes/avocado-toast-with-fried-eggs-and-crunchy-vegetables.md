@@ -87,16 +87,6 @@ ingredients:
     fdcId: 168407
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 288
@@ -107,7 +97,7 @@ nutrition:
     carbs_g: 25
     fiber_g: 6.4
     sugar_g: 3
-    sodium_mg: 285
+    sodium_mg: 209
     availableCarb_g: 18.5
   glycemic:
     gi: 48
@@ -124,20 +114,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 5
     band: moderate
-    nrf: 37.4
+    nrf: 38.6
     nr: 49.1
-    lim: 11.7
+    lim: 10.6
     penalties:
       satFat: 6.7
       freeSugar: 0.7
-      sodium: 4.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "avocado"
@@ -219,7 +209,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Peel and stone the avocado and cut it into small cubes. Thinly slice the radishes and dice the celery. Roughly chop the mint and finely slice the spring onion.
-2. Mix all the prepared ingredients (avocado, radish, celery, mint, onion) in a bowl. Season with salt and pepper and chill while you make the rest.
+2. Mix all the prepared ingredients (avocado, radish, celery, mint, onion) in a bowl. Season with pepper and chill while you make the rest.
 3. Fry the eggs: crack them into a hot frying pan and cook under a lid for about 5 minutes, until the whites are set but the yolks are still runny. For a firmer yolk, cook for another 3 minutes.
 4. Toast the whole-wheat bread in a pan or toaster.
 5. Pile the chilled avocado mixture onto the toast, top with the fried eggs and finish with fresh cress.

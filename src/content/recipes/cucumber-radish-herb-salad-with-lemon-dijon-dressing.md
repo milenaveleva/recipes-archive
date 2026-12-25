@@ -54,16 +54,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp salt
-    group: Dressing
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     group: Dressing
     item: black pepper
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 8.8
     fiber_g: 2.6
     sugar_g: 4.1
-    sodium_mg: 513
+    sodium_mg: 227
     availableCarb_g: 6.2
   glycemic:
     gi: 29
@@ -151,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 28
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.9
+    score: 7
+    band: high
+    nrf: 52.5
     nr: 66
-    lim: 20.1
+    lim: 13.4
     penalties:
       satFat: 6
       freeSugar: 2.2
-      sodium: 12
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -234,7 +224,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Shake the olive oil, lemon juice, mustard, honey, salt and pepper together in a jar until emulsified.
+1. Shake the olive oil, lemon juice, mustard, honey and pepper together in a jar until emulsified.
 2. Trim the radishes and slice them and the cucumber very thinly, with a sharp knife or a mandoline; the thinner the slices, the softer the salad.
 3. Toss the radish and cucumber with the parsley, mint and dill in a serving bowl and scatter over the sunflower seeds.
 4. Pour the dressing over just before serving so the salad stays crisp, or pass it separately at the table.

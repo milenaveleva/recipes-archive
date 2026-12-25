@@ -43,15 +43,6 @@ ingredients:
     fdcId: 174288
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp sea salt
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1–4 tbsp warm water, if needed
     quantity: 1
     quantity2: 4
@@ -84,7 +75,7 @@ nutrition:
     carbs_g: 56.9
     fiber_g: 4.9
     sugar_g: 1.7
-    sodium_mg: 585
+    sodium_mg: 13
     availableCarb_g: 52.1
   glycemic:
     gi: 70
@@ -95,25 +86,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 16
   nutriScore:
-    grade: C
-    points: 7
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.6
-    nr: 29.2
-    lim: 10.5
+    score: 4
+    band: low
+    nrf: 28.6
+    nr: 29.1
+    lim: 0.5
     penalties:
       satFat: 0.3
       freeSugar: 0
-      sodium: 10.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "cassava flour"
@@ -161,7 +152,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
@@ -180,7 +170,7 @@ updatedAt: "2026-12-22"
 
 1. Steam the potatoes, covered, for 15–20 minutes until tender, then let them cool completely.
 2. Purée the potatoes in a food processor until smooth; it will be sticky. Measure 1 cup of the mash and keep any extra for another dish.
-3. In a large bowl, work the mash into the cassava flour, chickpea flour, salt and herbs with a potato masher until crumbly. Then knead by hand, adding warm water a spoonful at a time only if the dough will not come together.
+3. In a large bowl, work the mash into the cassava flour, chickpea flour and herbs with a potato masher until crumbly. Then knead by hand, adding warm water a spoonful at a time only if the dough will not come together.
 4. Knead for 3–5 minutes until smooth and not at all sticky, working in a little more cassava flour if needed. Cut into 4 equal pieces.
 5. Roll each piece between two sheets of parchment to about 3 mm thick, keeping the others covered so they do not dry out. Peel off the top sheet and trim to a neat round about 18 cm across, using a pan lid as a guide.
 6. Heat a nonstick pan over medium-high heat. Turn a tortilla into the pan and peel the parchment off straight away, before it sticks.

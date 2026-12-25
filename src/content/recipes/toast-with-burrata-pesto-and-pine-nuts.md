@@ -139,15 +139,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 991
@@ -158,7 +149,7 @@ nutrition:
     carbs_g: 36.5
     fiber_g: 6.4
     sugar_g: 6.5
-    sodium_mg: 1520
+    sodium_mg: 1367
     availableCarb_g: 30.2
   glycemic:
     gi: 36
@@ -182,13 +173,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.1
+    nrf: 21.7
     nr: 45.8
-    lim: 24.8
+    lim: 24.1
     penalties:
       satFat: 17.7
       freeSugar: 0.4
-      sodium: 6.7
+      sodium: 6
     coverage: 1
     energySources:
       - name: "burrata"
@@ -276,7 +267,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Toast the slice of sourdough golden in a frying pan with a little olive oil. If you prefer fresh bread, skip the toasting – both versions are excellent.
-2. Make the cream: mix the cream cheese, the Greek yogurt, the finely chopped chives and a little grated Parmesan. Season with salt and pepper, then spread thinly over the bread.
+2. Make the cream: mix the cream cheese, the Greek yogurt, the finely chopped chives and a little grated Parmesan. Season with pepper, then spread thinly over the bread.
 3. For the pesto, put the rocket, garlic, spinach, the remaining Parmesan, the pecorino, the basil and most of the olive oil in a food processor. Blend until creamy, then spread a thick layer on the bread.
 4. Place the burrata on top of the pesto and sprinkle with pine nuts toasted until fragrant in a dry frying pan.
 5. Finally drizzle with a little more olive oil, garnish with pan-roasted cherry tomatoes and grate over a little more Parmesan.

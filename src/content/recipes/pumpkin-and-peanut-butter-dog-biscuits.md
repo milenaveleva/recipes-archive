@@ -164,4 +164,4 @@ updatedAt: "2026-12-22"
 4. On a lightly floured surface, roll the dough out to about 4 mm thick and cut out shapes of your choice (bones or paws, for example).
 5. Place the biscuits on the prepared tray and bake in the preheated oven for about 30 minutes, until golden brown and firm.
 6. Let the biscuits cool completely, then store them in an airtight container.
-7. Make sure the peanut butter is made from 100 % peanuts with no added sugar, salt or xylitol (birch sugar). In a well-sealed container the biscuits stay fresh and crunchy for weeks.
+7. Make sure the peanut butter is made from 100 % peanuts with no added sugar, xylitol (birch sugar). In a well-sealed container the biscuits stay fresh and crunchy for weeks.

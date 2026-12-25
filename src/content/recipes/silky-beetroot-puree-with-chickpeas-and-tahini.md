@@ -85,15 +85,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 3/4 tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 259
@@ -104,7 +95,7 @@ nutrition:
     carbs_g: 24.7
     fiber_g: 6.1
     sugar_g: 7.7
-    sodium_mg: 579
+    sodium_mg: 149
     availableCarb_g: 18.5
   glycemic:
     gi: 44
@@ -116,25 +107,25 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: A
-    points: 0
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22
+    nrf: 29.1
     nr: 35.8
-    lim: 13.9
+    lim: 6.7
     penalties:
       satFat: 4
       freeSugar: 0.1
-      sodium: 9.7
+      sodium: 2.5
     coverage: 0.85
     energySources:
       - name: "extra virgin olive oil"
@@ -210,6 +201,6 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Preheat the oven to 180 °C.
 3. Wash and dry the beetroot and place it on a piece of foil large enough to wrap it comfortably. Drizzle with 1 tablespoon of olive oil and add the thyme and 1 garlic clove. Wrap tightly and roast in the oven for about 35–60 minutes, until the beetroot is completely tender. Leave to cool after roasting.
-4. Peel the cooled beetroot and cut it into 1 cm cubes. Put it in a blender with the chickpeas and their cooking water, the salt, tahini, the remaining garlic clove, the remaining olive oil and the lemon juice. Blend for about 2 minutes until completely silky. For an even finer texture, pass it through a fine sieve.
+4. Peel the cooled beetroot and cut it into 1 cm cubes. Put it in a blender with the chickpeas and their cooking water, tahini, the remaining garlic clove, the remaining olive oil and the lemon juice. Blend for about 2 minutes until completely silky. For an even finer texture, pass it through a fine sieve.
 5. Roasted beetroot tastes much more intense than boiled, so it is worth taking the time to roast it. With larger beetroots the roasting time can be up to an hour.
 6. To serve, drizzle with extra virgin olive oil and garnish with fresh radish or sesame seeds.

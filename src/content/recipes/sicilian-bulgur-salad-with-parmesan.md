@@ -88,16 +88,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 99.1
     fiber_g: 15.5
     sugar_g: 25.2
-    sodium_mg: 1509
+    sodium_mg: 365
     availableCarb_g: 82.8
   glycemic:
     gi: 54
@@ -168,26 +158,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 59
-    nr: 71.8
-    lim: 12.8
+    nrf: 65
+    nr: 71.7
+    lim: 6.8
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 8
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "bulgur"
@@ -272,10 +262,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Measure the bulgur into a heatproof bowl, pour over twice its volume of hot, lightly salted water (about 400 ml), cover with a plate or lid and leave for 15 minutes, until completely soft and the water is absorbed. Then fluff with a fork and leave to cool to room temperature.
+1. Measure the bulgur into a heatproof bowl, pour over twice its volume of hot water (about 400 ml), cover with a plate or lid and leave for 15 minutes, until completely soft and the water is absorbed. Then fluff with a fork and leave to cool to room temperature.
 2. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes until golden, taking care not to burn them. Set aside to cool.
 3. Cut the red pepper into small cubes, halve or quarter the cherry tomatoes and slice the sun-dried tomatoes into strips. Wash the rocket and fresh basil and drain well.
-4. In a small bowl or shaker, mix the extra virgin olive oil, freshly squeezed lemon juice, crushed garlic, salt and freshly ground black pepper into a silky dressing.
+4. In a small bowl or shaker, mix the extra virgin olive oil, freshly squeezed lemon juice, crushed garlic and freshly ground black pepper into a silky dressing.
 5. In a large mixing bowl, toss the cooled bulgur with the diced pepper, cherry tomatoes, sun-dried tomato strips and rocket. Pour over the lemon and olive oil dressing and mix gently so every bite is coated.
 6. Divide the salad between deep plates or bowls. Sprinkle with the toasted pine nuts, garnish with fresh basil leaves and finish generously with shaved or freshly grated Parmesan. Serve straight away as a refreshing main course.
 7. For a more characterful Italian flavour, grill the red pepper in a pan or in the oven before adding it to the salad.

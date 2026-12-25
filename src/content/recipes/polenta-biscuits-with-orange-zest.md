@@ -55,16 +55,6 @@ ingredients:
     fdcId: 169697
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 69
@@ -75,7 +65,7 @@ nutrition:
     carbs_g: 7.9
     fiber_g: 0.8
     sugar_g: 2.6
-    sodium_mg: 6
+    sodium_mg: 0
     availableCarb_g: 7.1
   glycemic:
     gi: 65
@@ -98,13 +88,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9
+    nrf: 9.4
     nr: 20.7
-    lim: 11.7
+    lim: 11.3
     penalties:
       satFat: 3.9
       freeSugar: 7.4
-      sodium: 0.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -142,7 +132,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -158,7 +147,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C (fan). Line two baking sheets with baking paper.
-2. In a bowl, mix the flour, polenta, honey and the pinch of salt. Add the olive oil and work everything into a smooth dough. Finally fold in the orange zest.
+2. In a bowl, mix the flour, polenta and honey. Add the olive oil and work everything into a smooth dough. Finally fold in the orange zest.
 3. Take small pieces of dough with a teaspoon and roll them into balls. Place them well apart on the trays, as they spread while baking, and flatten them slightly.
 4. Bake for about 10 minutes in the preheated oven. Leave them to cool completely on the tray, then carefully peel them off the paper.
 5. The biscuits are best once completely cool, when they turn crisp. They keep for days in an airtight container.

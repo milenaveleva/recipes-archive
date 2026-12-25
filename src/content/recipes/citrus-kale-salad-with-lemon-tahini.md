@@ -121,16 +121,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    group: Dressing
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 10 g coriander, fresh
     group: Dressing
     quantity: 10
@@ -151,7 +141,7 @@ nutrition:
     carbs_g: 45.5
     fiber_g: 14.3
     sugar_g: 15.4
-    sodium_mg: 138
+    sodium_mg: 62
     availableCarb_g: 31.3
   glycemic:
     gi: 39
@@ -175,13 +165,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
+    nrf: 42.7
     nr: 48.6
-    lim: 6.4
+    lim: 5.9
     penalties:
       satFat: 5.3
       freeSugar: 0.1
-      sodium: 0.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
@@ -262,7 +252,7 @@ createdAt: "2026-11-29"
 
 ## Method
 
-1. Pulse the tahini, lemon juice, garlic, coriander and salt in a food processor to a thick paste.
+1. Pulse the tahini, lemon juice, garlic and coriander in a food processor to a thick paste.
 2. With the motor running, pour in the cold water a little at a time until the dressing is as thin as you like.
 3. Put the kale in a large bowl, add a spoonful of the dressing and rub it into the leaves for a minute to soften them.
 4. Add the onion, mandarin segments, raisins, sunflower seeds and almonds, toss with more dressing to taste and top with the avocado.

@@ -97,16 +97,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and baking
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper
     group: Seasoning and baking
     quantity: 1
@@ -137,7 +127,7 @@ nutrition:
     carbs_g: 32.3
     fiber_g: 4
     sugar_g: 4.5
-    sodium_mg: 898
+    sodium_mg: 326
     availableCarb_g: 28.2
   glycemic:
     gi: 55
@@ -148,26 +138,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 77
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 0.68
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.6
+    nrf: 43.9
     nr: 65.6
-    lim: 28
+    lim: 21.7
     penalties:
       satFat: 18
       freeSugar: 0
-      sodium: 10
+      sodium: 3.6
     coverage: 0.68
     energySources:
       - name: "Trappista cheese"
@@ -247,11 +237,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in plenty of boiling salted water until tender; drain.
+1. Cook the brown rice in plenty of boiling water until tender; drain.
 2. Wash the peppers well, cut off the stalk tops (set the caps aside) and carefully remove the seeds. Finely dice the onion and crush the garlic. Preheat the oven to 190 °C.
 3. Loosen the cold leftover cooked rice in a bowl with a fork so the grains separate.
 4. Heat 1 tablespoon of the oil in a pan and cook the onion until translucent, 3–4 minutes. Add the crushed garlic and the sweet paprika, then after half a minute take the pan off the heat and let it cool to lukewarm.
-5. Mix the softened onion base into the cooked rice. Add the beaten egg, 100 g plant-based sour cream, half of the grated cheese (about 75 g) and half of the finely chopped parsley. Season with the salt and freshly ground black pepper and mix thoroughly.
+5. Mix the softened onion base into the cooked rice. Add the beaten egg, 100 g plant-based sour cream, half of the grated cheese (about 75 g) and half of the finely chopped parsley. Season with the freshly ground black pepper and mix thoroughly.
 6. Fill the peppers with the cheesy, spiced rice filling without packing it too tightly. Put the reserved caps back on top and arrange the peppers in a lightly oiled baking tin or ovenproof dish.
 7. Drizzle the tops of the peppers with the rest of the oil and the remaining 50 g sour cream, then sprinkle with the remaining grated cheese. Bake in the preheated oven at 190 °C for 30–35 minutes, until the peppers are soft and the cheese on top is golden.
 8. Let them rest for 5 minutes after baking. Scatter with the remaining fresh parsley and serve warm.

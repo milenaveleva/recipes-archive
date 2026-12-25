@@ -67,16 +67,6 @@ ingredients:
     fdcId: 9000135
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 225
@@ -87,7 +77,7 @@ nutrition:
     carbs_g: 20.3
     fiber_g: 1.7
     sugar_g: 8.6
-    sodium_mg: 1435
+    sodium_mg: 863
     availableCarb_g: 18.6
   glycemic:
     gi: 47
@@ -98,8 +88,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 62
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -109,15 +99,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.7
-    nr: 88.4
-    lim: 47.6
+    score: 7
+    band: high
+    nrf: 51.7
+    nr: 88.3
+    lim: 36.6
     penalties:
       satFat: 19.5
       freeSugar: 0.4
-      sodium: 27.7
+      sodium: 16.7
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
@@ -185,9 +175,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 220 °C. Halve the pumpkin, scrape out the seeds and cut it into slices about 1 cm thick. (Hokkaido needs no peeling; other varieties do.)
-2. Toss the pumpkin slices with 1 tbsp olive oil and half a teaspoon of salt, then lay them in a single layer on a tray lined with baking paper. Roast for about 30 minutes, until completely soft and browning in places.
-3. Peel and finely chop the onion. Heat the remaining oil in a medium saucepan, add the onion and the rest of the salt, and soften until translucent, 2–3 minutes, without letting it brown.
+2. Toss the pumpkin slices with 1 tbsp olive oil, then lay them in a single layer on a tray lined with baking paper. Roast for about 30 minutes, until completely soft and browning in places.
+3. Peel and finely chop the onion. Heat the remaining oil in a medium saucepan, add the onion, and soften until translucent, 2–3 minutes, without letting it brown.
 4. Add the red curry paste to the onion and fry for another minute until fragrant. Pour in the coconut milk and vegetable stock and bring to the boil.
 5. Add the hot roasted pumpkin to the soup base. Simmer uncovered over low heat for 15 more minutes.
-6. Blend the soup completely smooth with a stick blender. Add salt if needed. Serve hot, as it thickens as it cools.
+6. Blend the soup completely smooth with a stick blender. Serve hot, as it thickens as it cools.
 7. Garnish with fresh coriander, toasted pumpkin seeds or a little extra coconut milk.

@@ -86,17 +86,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: ¼ tsp sea salt (optional)
-    group: Filling
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 2 g cilantro, fresh, roughly chopped, to serve
     group: Filling
     quantity: 2
@@ -173,17 +162,6 @@ ingredients:
     grams: 1.5
     fdcId: 169230
     matchConfidence: high
-    cooking: raw
-  - raw: ¼ tsp sea salt, for the guacamole (optional)
-    group: Guacamole
-    quantity: 0.25
-    unit: tsp
-    item: sea salt, for the guacamole
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
     cooking: raw
   - raw: 15 ml fresh lime juice
     group: Guacamole
@@ -278,7 +256,7 @@ nutrition:
     carbs_g: 60.1
     fiber_g: 15.9
     sugar_g: 15
-    sodium_mg: 790
+    sodium_mg: 217
     availableCarb_g: 42.7
   glycemic:
     gi: 42
@@ -290,25 +268,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 8
-    band: high
-    nrf: 82.4
-    nr: 95.4
-    lim: 13
+    score: 9
+    band: excellent
+    nrf: 87.4
+    nr: 95.3
+    lim: 7.9
     penalties:
       satFat: 5.7
       freeSugar: 0.3
-      sodium: 7
+      sodium: 1.9
     coverage: 0.91
     energySources:
       - name: "avocados"
@@ -321,7 +299,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 224
-    copper: 81
+    copper: 80
     pantothenicAcid: 73
     vitB6: 66
     vitK: 53
@@ -395,8 +373,8 @@ updatedAt: "2026-12-22"
 
 1. Rinse the mushrooms well in warm water before slicing.
 2. Heat a large non-stick skillet over medium-high heat and cook the onion and mushrooms for 5–7 minutes, stirring often, until soft. Add a few spoonfuls of water if they stick.
-3. Add the peppers, garlic powder, chili powder, paprika, cumin and salt, turn the heat to high and cook for 4–6 minutes until the peppers are tender and catching at the edges. Set aside.
-4. For the guacamole, mash the avocados in a bowl, leaving a few chunks, then gently stir in the celery, cilantro, onion, garlic, salt and lime juice.
+3. Add the peppers, garlic powder, chili powder, paprika and cumin, turn the heat to high and cook for 4–6 minutes until the peppers are tender and catching at the edges. Set aside.
+4. For the guacamole, mash the avocados in a bowl, leaving a few chunks, then gently stir in the celery, cilantro, onion, garlic and lime juice.
 5. For the salsa, mix all the salsa ingredients together in a bowl.
 6. Spoon some of the filling onto each tortilla and add a spoonful each of guacamole and well-drained salsa so the tortilla stays firm. Sprinkle with cilantro and serve with lime wedges.
 7. Skip the guacamole for a lighter, lower-fat version.

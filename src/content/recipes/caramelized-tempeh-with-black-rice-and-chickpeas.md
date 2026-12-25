@@ -190,16 +190,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 894
@@ -210,7 +200,7 @@ nutrition:
     carbs_g: 110.9
     fiber_g: 22.2
     sugar_g: 12.3
-    sodium_mg: 1179
+    sodium_mg: 1141
     availableCarb_g: 88.7
   glycemic:
     gi: 46
@@ -234,13 +224,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.3
+    nrf: 37.5
     nr: 46.2
-    lim: 8.9
+    lim: 8.7
     penalties:
       satFat: 2.4
       freeSugar: 0.7
-      sodium: 5.7
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "tempeh"
@@ -322,8 +312,8 @@ createdAt: "2026-12-22"
 
 1. Mix the soy sauce, ketchup, 1 tbsp olive oil and the honey. Add the crushed garlic and mix well. Cut the tempeh into slices or cubes, put it in a bowl and pour over the marinade. Leave to marinate in the fridge for at least an hour.
 2. Preheat the oven to 200 °C. Lift the tempeh out of the marinade and bake for 20-25 minutes until the marinade caramelizes on it. While it bakes, you can brush the tempeh with the remaining marinade for an even more intense flavour.
-3. Cook the black rice according to the packet instructions together with the cinnamon stick, allspice and cloves. Once cooked, remove the whole spices, stir in the olive oil and salt to taste.
+3. Cook the black rice according to the packet instructions together with the cinnamon stick, allspice and cloves. Once cooked, remove the whole spices, stir in the olive oil.
 4. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer for 60-90 minutes until tender. Drain and let them cool.
-5. Add 1 tbsp olive oil to the chickpeas, along with the finely chopped tomatoes and the chopped parsley. Season with salt and pepper. Peel the cucumber and cut it into thin ribbons with a vegetable peeler. Season with salt and pepper, then sprinkle with sesame seeds. Serve the caramelized tempeh with the rice and the fresh salads.
+5. Add 1 tbsp olive oil to the chickpeas, along with the finely chopped tomatoes and the chopped parsley. Season with pepper. Peel the cucumber and cut it into thin ribbons with a vegetable peeler. Season with pepper, then sprinkle with sesame seeds. Serve the caramelized tempeh with the rice and the fresh salads.
 6. It is worth marinating the tempeh the night before for even deeper flavours.
 7. If you have no black rice, brown rice or wild rice works too.

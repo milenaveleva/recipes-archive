@@ -65,16 +65,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 327
@@ -85,7 +75,7 @@ nutrition:
     carbs_g: 34.7
     fiber_g: 5.1
     sugar_g: 8.5
-    sodium_mg: 272
+    sodium_mg: 195
     availableCarb_g: 29.2
   glycemic:
     gi: 39
@@ -96,8 +86,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 81
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -107,15 +97,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 8
-    band: high
-    nrf: 86.1
+    score: 9
+    band: excellent
+    nrf: 87.1
     nr: 94.8
-    lim: 8.7
+    lim: 7.6
     penalties:
       satFat: 5.1
       freeSugar: 0
-      sodium: 3.6
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "sweet potato"
@@ -204,4 +194,4 @@ createdAt: "2026-12-22"
 4. Put the vegetables into the boiling water, cook over medium heat for 2 minutes, then drain.
 5. Arrange the part-cooked broccoli and sweet potato in a small ovenproof dish.
 6. In a bowl, beat the eggs with the plant-based cooking cream and the crushed garlic, then pour the mixture over the vegetables.
-7. Season with salt and pepper, put the dish in the oven and bake at 170–180 °C for about 15–20 minutes, until the top is golden brown.
+7. Season with pepper, put the dish in the oven and bake at 170–180 °C for about 15–20 minutes, until the top is golden brown.

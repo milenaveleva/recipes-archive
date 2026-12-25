@@ -137,14 +137,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: salt, to taste
-    group: Ingredients
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 355
@@ -155,7 +147,7 @@ nutrition:
     carbs_g: 41.5
     fiber_g: 6.6
     sugar_g: 6.2
-    sodium_mg: 343
+    sodium_mg: 57
     availableCarb_g: 34
   glycemic:
     gi: 62
@@ -166,26 +158,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 68
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
+    nrf: 42.8
     nr: 47.4
-    lim: 8.1
+    lim: 4.6
     penalties:
       satFat: 3.9
       freeSugar: 0
-      sodium: 4.2
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -265,8 +257,8 @@ createdAt: "2026-12-22"
 
 1. Cut the onions, the root vegetables and the potatoes into 1 cm cubes. Peel and finely chop the garlic. Soak the dried mushrooms in water to soften.
 2. Warm the olive oil in a pot over medium heat and fry the root vegetables in it until golden, stirring often. Add the onions and fry them golden too. Sprinkle in the ground caraway, stir, then add the flour and cook for 1–2 minutes, stirring constantly, until you have a light brown roux.
-3. Season this base with salt and pepper, pour in 1.5 litres of water and bring to the boil, stirring now and then. Add the diced potatoes, bring back to the boil and cook for 10 minutes. Then add the garlic, the soaked mushrooms (with about 100 ml of their soaking water) and the dried marjoram. Stir and cook over lower heat for another 10–12 minutes.
-4. Season the finished soup with salt and pepper to taste and sprinkle with the chopped parsley.
+3. Season this base with pepper, pour in 1.5 litres of water and bring to the boil, stirring now and then. Add the diced potatoes, bring back to the boil and cook for 10 minutes. Then add the garlic, the soaked mushrooms (with about 100 ml of their soaking water) and the dried marjoram. Stir and cook over lower heat for another 10–12 minutes.
+4. Season the finished soup with pepper to taste and sprinkle with the chopped parsley.
 5. Fry the root vegetables first and add the onions only once they have browned nicely: onions caramelise faster and could burn if added at the start.
 6. In season you can of course use fresh mushrooms (about 300 g).
 7. Turn the heat down when cooking the roux and take care it doesn't burn, or the soup turns bitter.

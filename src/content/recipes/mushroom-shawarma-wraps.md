@@ -96,16 +96,6 @@ ingredients:
     fdcId: 171319
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 124 g zucchini, chopped
     group: Zucchini-cashew sauce
     quantity: 124
@@ -153,14 +143,6 @@ ingredients:
     grams: 3.2
     milliliters: 4.92892
     fdcId: 171325
-    matchConfidence: medium
-    cooking: raw
-  - raw: sea salt, to taste
-    group: Zucchini-cashew sauce
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml water, if needed
@@ -245,7 +227,7 @@ nutrition:
     carbs_g: 64.9
     fiber_g: 11
     sugar_g: 23.5
-    sodium_mg: 973
+    sodium_mg: 210
     availableCarb_g: 53.9
   glycemic:
     gi: 43
@@ -257,25 +239,25 @@ nutrition:
     measuredGiPct: 28
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 6
-    band: moderate
-    nrf: 42.3
-    nr: 61
-    lim: 18.7
+    score: 7
+    band: high
+    nrf: 50.4
+    nr: 60.9
+    lim: 10.6
     penalties:
       satFat: 3.6
       freeSugar: 4.8
-      sodium: 10.3
+      sodium: 2.2
     coverage: 0.91
     energySources:
       - name: "raw cashews"
@@ -356,7 +338,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200 °C and line a large baking sheet with parchment.
-2. Toss the mushrooms and onion in a large bowl with the lemon juice, honey, both paprikas, cumin, garlic powder, chili powder and salt (if using). Spread them on the sheet and roast for 20–25 minutes, stirring halfway, until browned.
-3. Blend the zucchini, cashews, lemon juice, onion powder, garlic powder, salt and dill in a high-speed blender until completely smooth, adding a little water only if it needs help.
+2. Toss the mushrooms and onion in a large bowl with the lemon juice, honey, both paprikas, cumin, garlic powder and chili powder. Spread them on the sheet and roast for 20–25 minutes, stirring halfway, until browned.
+3. Blend the zucchini, cashews, lemon juice, onion powder, garlic powder and dill in a high-speed blender until completely smooth, adding a little water only if it needs help.
 4. Fill the tortillas with the mushrooms, lettuce, tomatoes, cucumber and herbs, spoon over the sauce and serve.
 5. Parsley or cilantro can replace the mint, and parsley the dill.

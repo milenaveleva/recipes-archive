@@ -80,15 +80,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 193
@@ -99,7 +90,7 @@ nutrition:
     carbs_g: 20.3
     fiber_g: 2.7
     sugar_g: 3.9
-    sodium_mg: 328
+    sodium_mg: 290
     availableCarb_g: 17.5
   glycemic:
     gi: 59
@@ -120,15 +111,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.5
+    nrf: 26.4
     nr: 45.6
-    lim: 20.2
+    lim: 19.3
     penalties:
       satFat: 11.2
       freeSugar: 1.6
-      sodium: 7.4
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "whole-grain sandwich bread"
@@ -197,6 +188,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. First finely chop the chives, mint and basil. Peel the cucumber and slice it thinly.
-2. Make the spread: in a small bowl, combine the goat cheese, quark, chopped herbs, salt and pepper and mix well.
+2. Make the spread: in a small bowl, combine the goat cheese, quark, chopped herbs and pepper and mix well.
 3. Lay out four slices of bread and spread the cheese mixture evenly over each. Arrange the cucumber slices on top and cover with the remaining slices of bread. Cut the sandwiches in half diagonally and serve.
 4. Chill the sandwiches briefly before serving so the flavours meld.

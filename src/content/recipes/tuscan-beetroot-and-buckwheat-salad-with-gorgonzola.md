@@ -92,16 +92,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    group: Dressing and seasonings
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: ¾ tsp black pepper
     group: Dressing and seasonings
     quantity: 0.75
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 76.8
     fiber_g: 12.5
     sugar_g: 14.4
-    sodium_mg: 837
+    sodium_mg: 360
     availableCarb_g: 64.3
   glycemic:
     gi: 59
@@ -133,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 5
   nutriScore:
-    grade: C
-    points: 8
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -146,13 +136,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.4
+    nrf: 25.5
     nr: 35.7
-    lim: 13.3
+    lim: 10.2
     penalties:
       satFat: 6.8
       freeSugar: 0.9
-      sodium: 5.5
+      sodium: 2.4
     coverage: 0.85
     energySources:
       - name: "buckwheat groats"
@@ -178,7 +168,7 @@ nutrition:
     thiamin: 23
     iron: 20
     calcium: 17
-    potassium: 17
+    potassium: 16
     vitA: 15
     selenium: 15
     vitE: 14
@@ -234,10 +224,10 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Preparing the beetroot and buckwheat:** Preheat the oven to 200 °C. Peel the beetroot, cut it into about 1.5-2 cm cubes and toss with 15 ml of extra virgin olive oil, a pinch of salt and freshly ground black pepper. Spread on a baking tray lined with parchment paper and roast for 30-35 minutes until caramelised and tender.
-2. While the beetroot roasts, rinse the buckwheat thoroughly under cold running water in a fine sieve. Put it in a pot with twice its volume of boiling, lightly salted water and cook, covered, over low heat for 15 minutes until tender and the liquid is absorbed. Turn off the heat and leave covered for 5 minutes, then fluff with a fork and let cool to lukewarm.
+1. **Preparing the beetroot and buckwheat:** Preheat the oven to 200 °C. Peel the beetroot, cut it into about 1.5-2 cm cubes and toss with 15 ml of extra virgin olive oil and a pinch of freshly ground black pepper. Spread on a baking tray lined with parchment paper and roast for 30-35 minutes until caramelised and tender.
+2. While the beetroot roasts, rinse the buckwheat thoroughly under cold running water in a fine sieve. Put it in a pot with twice its volume of boiling water and cook, covered, over low heat for 15 minutes until tender and the liquid is absorbed. Turn off the heat and leave covered for 5 minutes, then fluff with a fork and let cool to lukewarm.
 3. **Toasting and making the dressing:** In a dry pan without any fat, toast the walnut halves over medium heat for 2-3 minutes until fragrant, taking care not to burn them. Leave to cool on a chopping board, then chop roughly.
-4. Make the Italian honey-balsamic dressing: in a small bowl, whisk the remaining 30 ml of extra virgin olive oil, the balsamic vinegar and the honey until smooth, then season with a little salt and freshly ground black pepper.
+4. Make the Italian honey-balsamic dressing: in a small bowl, whisk the remaining 30 ml of extra virgin olive oil, the balsamic vinegar and the honey until smooth, then season with a little freshly ground black pepper.
 5. **Assembly and serving:** In a large salad bowl, mix the lukewarm cooked buckwheat, the sweet roasted beetroot cubes and the washed, drained fresh arugula. Drizzle with the balsamic dressing and toss gently so the dressing coats everything.
 6. Divide the salad among plates, then crumble the creamy, piquant gorgonzola on top and sprinkle with the toasted, crunchy walnuts. Serve fresh, while still lukewarm.
 7. You can roast the beetroot the day before, so assembling the salad takes just 20 minutes for weeknight dinners.

@@ -86,15 +86,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: ¼ tsp sea salt
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 4 tbsp extra virgin olive oil
     quantity: 4
     unit: tbsp
@@ -140,7 +131,7 @@ nutrition:
     carbs_g: 18.4
     fiber_g: 1.4
     sugar_g: 10.1
-    sodium_mg: 74
+    sodium_mg: 45
     availableCarb_g: 17
   glycemic:
     gi: 58
@@ -163,13 +154,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.4
+    nrf: 5.5
     nr: 21.3
-    lim: 16.9
+    lim: 15.8
     penalties:
       satFat: 2.5
       freeSugar: 11.5
-      sodium: 2.9
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -211,7 +202,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -229,5 +219,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C and line a baking sheet with baking paper. Stir the ground flaxseed into the water and leave it for 15 minutes to thicken.
-2. In one bowl mix the oats, oat flour, baking powder, baking soda, cinnamon and salt. In another, whisk the olive oil, honey, vanilla and thickened flax. Pour the wet mixture into the dry, stir until evenly combined, then fold in the raisins.
+2. In one bowl mix the oats, oat flour, baking powder, baking soda and cinnamon. In another, whisk the olive oil, honey, vanilla and thickened flax. Pour the wet mixture into the dry, stir until evenly combined, then fold in the raisins.
 3. Drop large spoonfuls onto the sheet and flatten them into rounds with a fork. Bake for 10 to 12 minutes, until lightly golden, and leave to cool before serving.

@@ -163,13 +163,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: medium
     cooking: raw
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    fdcId: 94402918
-    matchConfidence: medium
-    excludeFromNutrition: true
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 186
@@ -277,7 +270,7 @@ updatedAt: "2026-12-22"
 1. Put the broth, lemongrass, lime leaves and galangal in a medium pot over medium heat.
 2. Bring to a simmer, lower the heat and let it infuse for 5–10 minutes, then fish out the lemongrass and galangal.
 3. Add the onion, carrot, tomato and mushrooms and simmer for 4–6 minutes until just tender.
-4. Stir in the curry paste, chili (if using), honey, coconut aminos (if using), lime juice, coconut milk, spring onions and cilantro, and salt to taste. Simmer for 3–4 minutes more.
+4. Stir in the curry paste, chili (if using), honey, coconut aminos (if using), lime juice, coconut milk, spring onions and cilantro. Simmer for 3–4 minutes more.
 5. Ladle into bowls and top with extra cilantro.
 6. Fresh ginger can stand in for galangal.
 7. For a homemade red curry paste, pound or blend toasted coriander and cumin seeds with dried and fresh red chilies, shallot, galangal, garlic, lemongrass, lime leaves, cilantro and lime zest; it keeps in the fridge for about a week.

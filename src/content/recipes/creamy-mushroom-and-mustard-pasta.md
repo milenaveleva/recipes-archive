@@ -69,13 +69,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -93,7 +86,7 @@ nutrition:
     carbs_g: 66.4
     fiber_g: 10.3
     sugar_g: 2.3
-    sodium_mg: 351
+    sodium_mg: 64
     availableCarb_g: 56
   glycemic:
     gi: 57
@@ -105,25 +98,25 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 23.8
+    nrf: 26.5
     nr: 29.6
-    lim: 5.8
+    lim: 3.1
     penalties:
       satFat: 2.5
       freeSugar: 0
-      sodium: 3.4
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "gluten-free pasta"
@@ -193,5 +186,5 @@ createdAt: "2026-11-14"
 
 1. Clean and slice the mushrooms.
 2. In a pan over high heat, sear the mushrooms on both sides in a little olive oil for a few minutes.
-3. Make the sauce: put the plant-based cream, mustard and a quarter of the fried mushrooms in a blender and blend until creamy. Add salt and pepper to taste.
+3. Make the sauce: put the plant-based cream, mustard and a quarter of the fried mushrooms in a blender and blend until creamy. Add pepper to taste.
 4. Cook the pasta, then serve it with the creamy sauce and the fried mushrooms, garnished with fresh parsley leaves.

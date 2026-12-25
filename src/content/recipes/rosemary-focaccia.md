@@ -61,15 +61,6 @@ ingredients:
     fdcId: 173473
     matchConfidence: high
     cooking: baked
-  - raw: 2.5 tsp salt
-    quantity: 2.5
-    unit: tsp
-    item: salt
-    grams: 15
-    milliliters: 12.322299999999998
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 340 ml lukewarm water
     quantity: 340
     unit: ml
@@ -90,7 +81,7 @@ nutrition:
     carbs_g: 30
     fiber_g: 4.6
     sugar_g: 0.2
-    sodium_mg: 479
+    sodium_mg: 2
     availableCarb_g: 25.4
   glycemic:
     gi: 70
@@ -101,25 +92,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: D
-    points: 13
+    grade: A
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 17.5
-    nr: 29.5
-    lim: 12
+    score: 4
+    band: low
+    nrf: 26.5
+    nr: 29.4
+    lim: 2.9
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 9.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -169,7 +160,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
@@ -187,7 +177,7 @@ createdAt: "2026-12-22"
 
 1. Grease two round baking tins with oil.
 2. Crumble the yeast into 60 ml lukewarm water, then add the remaining 280 ml lukewarm water. Stir in the 3.5 tablespoons of extra virgin olive oil.
-3. Weigh the flour and salt into a bowl and make a well in the centre. Pour in the yeast mixture and knead with a mixer on a medium speed for about 9 minutes until the dough is smooth and elastic. Add the finely chopped rosemary leaves (keep a little for the top) and knead for another minute.
+3. Weigh the flour into a bowl and make a well in the centre. Pour in the yeast mixture and knead with a mixer on a medium speed for about 9 minutes until the dough is smooth and elastic. Add the finely chopped rosemary leaves (keep a little for the top) and knead for another minute.
 4. On a floured surface, divide the dough into two equal parts. Shape them into balls, cover with a clean tea towel and leave to rise in a warm place for about 1.5 hours until doubled in size.
 5. Gently knock back the risen dough and stretch it into two rounds about 25 cm across. Place them in the prepared tins, brush the tops with olive oil and leave to rise for another 30 minutes.
 6. Preheat the oven to 200 °C.

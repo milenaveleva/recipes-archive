@@ -99,16 +99,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 32.9
     fiber_g: 3.3
     sugar_g: 0.5
-    sodium_mg: 782
+    sodium_mg: 744
     availableCarb_g: 29.6
   glycemic:
     gi: 62
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 8.6
+    nrf: 8.9
     nr: 30.4
-    lim: 21.8
+    lim: 21.4
     penalties:
       satFat: 15.1
       freeSugar: 0
-      sodium: 6.7
+      sodium: 6.3
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -238,7 +228,7 @@ createdAt: "2026-12-22"
 
 1. Finely grate the cheese into a large mixing bowl.
 2. Add the olive oil, plant-based sour cream and egg yolk.
-3. Stir in the mustard, sweet paprika, crushed garlic, salt and freshly ground black pepper. Mix until smooth and spreadable.
+3. Stir in the mustard, sweet paprika, crushed garlic and freshly ground black pepper. Mix until smooth and spreadable.
 4. Thinly slice the spring onions and fold half into the cheese spread, keeping the rest for serving.
 5. Preheat the oven to 200 °C (on the grill or top-heat setting if possible) and line a baking tray with baking paper.
 6. Cut the baguette into 1.5–2 cm slices or longer diagonal pieces.

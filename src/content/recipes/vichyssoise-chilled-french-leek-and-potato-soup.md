@@ -73,16 +73,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Cooking and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Cooking and seasoning
     quantity: 1
@@ -113,7 +103,7 @@ nutrition:
     carbs_g: 35
     fiber_g: 4.4
     sugar_g: 7.4
-    sodium_mg: 1158
+    sodium_mg: 586
     availableCarb_g: 30.6
   glycemic:
     gi: 69
@@ -124,26 +114,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 50
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 29.9
+    score: 5
+    band: moderate
+    nrf: 38.9
     nr: 51.7
-    lim: 21.9
+    lim: 12.8
     penalties:
       satFat: 3.2
       freeSugar: 0.3
-      sodium: 18.3
+      sodium: 9.3
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -222,8 +212,8 @@ createdAt: "2026-12-22"
 
 1. Wash the leeks thoroughly and thinly slice only the white and light green parts. Finely chop the shallots; peel the potatoes and cut them into 1–2 cm cubes.
 2. Warm the olive oil in a saucepan over medium heat, add the chopped shallots and leeks, then cover and sweat them over low heat for about 8–10 minutes until soft, taking care that they do not brown.
-3. Add the diced potatoes, pour in the vegetable broth, season with salt and pepper and bring to the boil. Then cover and simmer over low heat for 20 minutes, until the potatoes are completely tender.
-4. Take the soup off the heat and blend it with a stick blender until completely silky and smooth. Stir in the plant-based cooking cream, then season with a little more salt and freshly ground pepper if needed.
+3. Add the diced potatoes, pour in the vegetable broth, season with pepper and bring to the boil. Then cover and simmer over low heat for 20 minutes, until the potatoes are completely tender.
+4. Take the soup off the heat and blend it with a stick blender until completely silky and smooth. Stir in the plant-based cooking cream, then season with a little more freshly ground pepper if needed.
 5. Let the soup cool to room temperature, then chill it in the fridge for at least 3–4 hours (or overnight) until ice-cold.
 6. To serve, ladle the cold vichyssoise into deep plates or bowls and sprinkle generously with finely chopped fresh chives.
 7. The secret of a perfectly silky, pale vichyssoise is sweating the leeks slowly without letting them colour; for an even smoother texture, pass the blended soup through a sieve.

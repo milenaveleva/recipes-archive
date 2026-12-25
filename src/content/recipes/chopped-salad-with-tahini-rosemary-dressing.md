@@ -152,16 +152,6 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
-  - raw: ¼ tsp sea salt
-    group: Dressing
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tsp coconut aminos
     group: Dressing
     quantity: 1
@@ -192,7 +182,7 @@ nutrition:
     carbs_g: 59.3
     fiber_g: 15.1
     sugar_g: 16.9
-    sodium_mg: 426
+    sodium_mg: 140
     availableCarb_g: 43.9
   glycemic:
     gi: 48
@@ -209,20 +199,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 8
     band: high
-    nrf: 77.1
+    nrf: 80.1
     nr: 86.2
-    lim: 9.1
+    lim: 6.1
     penalties:
       satFat: 2.9
       freeSugar: 1.8
-      sodium: 4.4
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -310,5 +300,5 @@ createdAt: "2026-11-29"
 1. Soak the chickpeas overnight, then simmer them in fresh water for 60–90 minutes, until tender. Drain and let them cool.
 2. Steam the diced potatoes for 12–15 minutes, until just tender, then let them cool.
 3. Put the romaine, radish, red onion, apple, avocado, chickpeas, potatoes and hemp seeds in a large bowl.
-4. Stir the tahini, garlic, lemon juice, spirulina, rosemary, water, salt, coconut aminos and honey together in a small bowl until smooth.
+4. Stir the tahini, garlic, lemon juice, spirulina, rosemary, water, coconut aminos and honey together in a small bowl until smooth.
 5. Pour the dressing over the salad and toss well, until everything is coated.

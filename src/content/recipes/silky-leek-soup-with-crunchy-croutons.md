@@ -73,15 +73,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 214
@@ -92,7 +83,7 @@ nutrition:
     carbs_g: 22.9
     fiber_g: 2.8
     sugar_g: 6.4
-    sodium_mg: 815
+    sodium_mg: 777
     availableCarb_g: 20
   glycemic:
     gi: 63
@@ -116,13 +107,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
+    nrf: 25.5
     nr: 46.3
-    lim: 21.6
+    lim: 20.8
     penalties:
       satFat: 4.1
       freeSugar: 1
-      sodium: 16.6
+      sodium: 15.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -191,5 +182,5 @@ createdAt: "2026-12-22"
 1. Remove the outer leaves of the leeks, trim the root end and the dry top, then wash them thoroughly. Peel the shallot and slice it thinly together with the leeks.
 2. Heat the olive oil in a saucepan, add the sliced leek and shallot and soften over medium heat for about 5 minutes. Pour in the vegetable broth and bring to the boil. Lower the heat and simmer for 10–15 minutes, until the leek is completely soft.
 3. While the soup cooks, make the croutons: cut the bread into small cubes. Heat a dry frying pan, add the bread cubes and toast over medium heat until golden on all sides (about 5 minutes).
-4. Take the soup off the heat and blend it completely smooth with a stick blender. Stir in the cooking cream, then season with salt and pepper. Divide between 4 bowls, scatter with the freshly toasted croutons and serve hot.
+4. Take the soup off the heat and blend it completely smooth with a stick blender. Stir in the cooking cream, then season with pepper. Divide between 4 bowls, scatter with the freshly toasted croutons and serve hot.
 5. For an even silkier result, pass the soup through a fine sieve after blending.

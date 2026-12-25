@@ -42,13 +42,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -84,7 +77,7 @@ nutrition:
     carbs_g: 4.2
     fiber_g: 1.1
     sugar_g: 3
-    sodium_mg: 179
+    sodium_mg: 84
     availableCarb_g: 3.1
   glycemic:
     gi: 20
@@ -95,26 +88,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.7
-    nr: 59.7
-    lim: 23.9
+    nrf: 39.9
+    nr: 59.6
+    lim: 19.8
     penalties:
       satFat: 16.1
       freeSugar: 0
-      sodium: 7.8
+      sodium: 3.7
     coverage: 1
     energySources:
       - name: "bocconcini"
@@ -172,7 +165,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Halve or slice the tomatoes and spread them over a serving plate or bowl.
-2. Scatter the bocconcini and basil on top, season with salt and pepper and toss lightly.
+2. Scatter the bocconcini and basil on top, season with pepper and toss lightly.
 3. Right before serving, drizzle with the olive oil and balsamic vinegar.
 4. A mix of tomato colours makes it look especially good.
 5. Piled onto toast it makes a quick lunch.

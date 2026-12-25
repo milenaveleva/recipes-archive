@@ -60,13 +60,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: a pinch of salt
-    group: Ingredients
-    item: a pinch of salt
-    grams: 0.4
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 363
@@ -77,7 +70,7 @@ nutrition:
     carbs_g: 63.1
     fiber_g: 7.9
     sugar_g: 1.6
-    sodium_mg: 60
+    sodium_mg: 35
     availableCarb_g: 55.2
   glycemic:
     gi: 73
@@ -100,13 +93,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 39.1
+    nrf: 39.4
     nr: 41.7
-    lim: 2.6
+    lim: 2.3
     penalties:
       satFat: 1.9
       freeSugar: 0
-      sodium: 0.7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -177,9 +170,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring plenty of well-salted water to the boil in a large pot for the dumplings.
-2. In another pan, cook the potatoes in their skins until half-tender. Once cooled, peel them and grate them finely onto a pastry board or into a large bowl. Add the starch, the flour, the eggs and a teaspoon of salt, and knead into a soft but firm dough as quickly as you can.
-3. On a floured surface, shape the dough into rolls about 5 cm thick (short enough to fit in the pot). Put them straight into the boiling salted water. Check that they don't stick to the bottom of the pot. Simmer over low heat for 20–25 minutes.
+1. Bring plenty of water to the boil in a large pot for the dumplings.
+2. In another pan, cook the potatoes in their skins until half-tender. Once cooled, peel them and grate them finely onto a pastry board or into a large bowl. Add the starch, the flour and the eggs, and knead into a soft but firm dough as quickly as you can.
+3. On a floured surface, shape the dough into rolls about 5 cm thick (short enough to fit in the pot). Put them straight into the boiling water. Check that they don't stick to the bottom of the pot. Simmer over low heat for 20–25 minutes.
 4. Warm the olive oil. Lift out the cooked dumplings with a slotted spoon, put them in a bowl with the warm olive oil and turn them in it. This way they don't dry out and stay moist.
 5. Cut the rolls into slices about 1.5 cm wide and serve.
 6. Potato dough tends to soften, so work quickly. Put the water on to boil before you make the dough!

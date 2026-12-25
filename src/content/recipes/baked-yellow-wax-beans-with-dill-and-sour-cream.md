@@ -108,16 +108,6 @@ ingredients:
     fdcId: 9000124
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Spices and pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and pantry
     quantity: 1
@@ -148,7 +138,7 @@ nutrition:
     carbs_g: 79.9
     fiber_g: 9.7
     sugar_g: 7.7
-    sodium_mg: 946
+    sodium_mg: 374
     availableCarb_g: 70.2
   glycemic:
     gi: 63
@@ -159,26 +149,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.7
-    nr: 40.7
-    lim: 14.9
+    nrf: 29.8
+    nr: 40.6
+    lim: 10.9
     penalties:
       satFat: 8.1
       freeSugar: 0.1
-      sodium: 6.7
+      sodium: 2.7
     coverage: 0.73
     energySources:
       - name: "brown rice"
@@ -261,10 +251,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the brown rice in twice its volume of lightly salted water for 30–35 minutes until tender, then let it cool.
-2. Trim the ends of the wax beans, cut them into 3–4 cm pieces and pre-cook them in boiling, lightly salted water for 6–8 minutes until crisp-tender. Drain well.
+1. Cook the brown rice in twice its volume of water for 30–35 minutes until tender, then let it cool.
+2. Trim the ends of the wax beans, cut them into 3–4 cm pieces and pre-cook them in boiling water for 6–8 minutes until crisp-tender. Drain well.
 3. Finely chop the onion and fry it in half of the olive oil until translucent. Take it off the heat and stir in the sweet paprika and the crushed garlic.
-4. In a bowl, mix the sour cream with the egg, half of the finely chopped fresh dill and a pinch of salt and ground black pepper.
+4. In a bowl, mix the sour cream with the egg, half of the finely chopped fresh dill and a pinch of ground black pepper.
 5. Grease an ovenproof dish and sprinkle it with breadcrumbs, then layer the ingredients: half of the beans at the bottom, then the cooked rice mixed with the onion, then half of the dill sour cream. Cover with the remaining beans.
 6. Pour the rest of the dill sour cream over the top, sprinkle with the grated trappista cheese and the remaining breadcrumbs and drizzle with the remaining olive oil.
 7. Bake in an oven preheated to 180 °C for 25–30 minutes, until the cheese is golden and crisp on top. Serve sprinkled with fresh dill.

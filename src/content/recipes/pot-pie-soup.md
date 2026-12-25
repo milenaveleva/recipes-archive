@@ -199,17 +199,6 @@ ingredients:
     fdcId: 84003983
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp sea salt (optional)
-    group: Creamy slurry
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 323
@@ -220,7 +209,7 @@ nutrition:
     carbs_g: 67.3
     fiber_g: 10.9
     sugar_g: 14.2
-    sodium_mg: 1948
+    sodium_mg: 1567
     availableCarb_g: 56.1
   glycemic:
     gi: 54
@@ -244,13 +233,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.2
-    nr: 81.5
-    lim: 30.3
+    nrf: 56.3
+    nr: 81.4
+    lim: 25.2
     penalties:
       satFat: 3.2
       freeSugar: 0.8
-      sodium: 26.3
+      sodium: 21.1
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -336,7 +325,7 @@ updatedAt: "2026-12-22"
 1. Heat a large nonstick pot over medium-high heat. Cook the carrots, onion and celery for 5–7 minutes until the onion softens, adding a little water if they stick.
 2. Add the garlic and cook for 1–2 minutes more.
 3. Add the potatoes, onion powder, garlic powder, paprika, dulse, thyme, rosemary, bay leaf and broth. Bring to a gentle simmer and cook uncovered for 15–20 minutes, until the potatoes are soft.
-4. Whisk the coconut milk with the arrowroot until smooth. Stir the peas into the soup, then the slurry and the salt, and simmer for 1–2 minutes until it thickens.
+4. Whisk the coconut milk with the arrowroot until smooth. Stir the peas into the soup, then the slurry, and simmer for 1–2 minutes until it thickens.
 5. Take off the heat, remove the bay leaf, stir in the lemon juice and serve in three bowls topped with chives.
 6. Unsweetened almond milk can replace the coconut milk, and potato starch the arrowroot.
 7. For a fat-free version, skip the milk slurry and cook the soup in only 950 ml broth. Steam another 450 g diced potatoes, blend them with most of the soup liquid until smooth, and stir the mixture back in with the peas and lemon juice.

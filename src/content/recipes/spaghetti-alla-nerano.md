@@ -76,15 +76,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp salt
-    quantity: 1
-    unit: tbsp
-    item: salt
-    grams: 18.3
-    milliliters: 14.7868
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -104,7 +95,7 @@ nutrition:
     carbs_g: 66.8
     fiber_g: 9.7
     sugar_g: 7.3
-    sodium_mg: 2000
+    sodium_mg: 254
     availableCarb_g: 57.1
   glycemic:
     gi: 47
@@ -115,26 +106,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: C
-    points: 6
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 2
-    band: poor
-    nrf: 19.7
-    nr: 40.3
-    lim: 20.6
+    score: 5
+    band: moderate
+    nrf: 32.9
+    nr: 40.2
+    lim: 7.3
     penalties:
       satFat: 5.4
       freeSugar: 0
-      sodium: 15.2
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -215,7 +206,7 @@ createdAt: "2026-11-22"
 ## Method
 
 1. **Prepare and fry the zucchini:** Wash the zucchini thoroughly, dry them and cut into thin rounds about 2–3 mm thick. Heat the extra virgin olive oil in a large frying pan, add the slightly flattened garlic cloves, then fry the zucchini rounds in batches until golden brown (in about 6–8 minutes). Transfer the fried zucchini to paper towels and remove the garlic.
-2. Bring plenty of water to the boil in a large pot, salt it, then cook the spaghetti al dente (2 minutes less than the packet time). Measure out and set aside about 150–200 ml of the starchy pasta water.
+2. Bring plenty of water to the boil in a large pot, then cook the spaghetti al dente (2 minutes less than the packet time). Measure out and set aside about 150–200 ml of the starchy pasta water.
 3. **Assemble and serve:** Return three quarters of the fried zucchini to the pan, add the extra olive oil and about 100 ml of the hot pasta cooking water. Mash some of the zucchini slightly with a fork or wooden spoon so that a creamy emulsion forms.
 4. Tip the drained spaghetti into the pan with the zucchini. Take it off the heat, add the finely grated Parmesan, the freshly ground black pepper and the basil torn roughly by hand. Work it into a creamy sauce with constant shaking and stirring, adding a little more cooking water if needed.
 5. Pile onto plates, top with the reserved crispy zucchini rounds, garnish with extra grated cheese, fresh basil leaves and a few drops of extra virgin olive oil, and serve immediately, piping hot.

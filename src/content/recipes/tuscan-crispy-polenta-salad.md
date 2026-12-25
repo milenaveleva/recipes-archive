@@ -103,16 +103,6 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -133,7 +123,7 @@ nutrition:
     carbs_g: 107.6
     fiber_g: 16.3
     sugar_g: 23.9
-    sodium_mg: 1506
+    sodium_mg: 361
     availableCarb_g: 91.4
   glycemic:
     gi: 57
@@ -144,26 +134,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.4
-    nr: 48.7
-    lim: 12.3
+    nrf: 42.1
+    nr: 48.6
+    lim: 6.5
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 7.6
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole-grain cornmeal (polenta)"
@@ -182,8 +172,8 @@ nutrition:
     vitC: 55
     phosphorus: 55
     thiamin: 54
-    iron: 52
     niacin: 51
+    iron: 51
     potassium: 48
     riboflavin: 43
     zinc: 43
@@ -242,12 +232,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring 800 ml lightly salted water to the boil in a saucepan. Slowly sprinkle in the cornmeal while stirring constantly, then cook over low heat, stirring often, for about 10–15 minutes until thick.
+1. Bring 800 ml water to the boil in a saucepan. Slowly sprinkle in the cornmeal while stirring constantly, then cook over low heat, stirring often, for about 10–15 minutes until thick.
 2. Spread the warm polenta about 1.5–2 cm thick on a small tray lined with baking paper and leave it to cool and set completely (about 20 minutes).
 3. Cut the set polenta into bite-sized cubes of about 2 × 2 cm. Heat 20 ml olive oil in a frying pan and fry the polenta cubes for about 8–10 minutes, turning, until golden and crisp on all sides. Drain on kitchen paper.
 4. Toast the pine nuts in a dry frying pan over low heat until golden, taking care not to burn them. Set aside to cool.
 5. Wash and halve the cherry tomatoes. Slice the sun-dried tomatoes into thin strips.
-6. For the dressing, whisk the remaining 20 ml olive oil with the balsamic vinegar, a pinch of salt and freshly ground black pepper in a small bowl.
+6. For the dressing, whisk the remaining 20 ml olive oil with the balsamic vinegar and a pinch of freshly ground black pepper in a small bowl.
 7. In a large salad bowl, mix the washed and drained rocket with the halved cherry tomatoes and the sun-dried tomato strips.
 8. Drizzle with the balsamic dressing and toss gently so the leaves are evenly coated.
 9. Divide the salad between plates, top with the still-warm crisp polenta cubes, sprinkle with the toasted pine nuts and finish with freshly shaved Parmesan. Serve at once.

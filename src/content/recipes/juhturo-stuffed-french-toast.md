@@ -68,16 +68,6 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt
-    group: Coating and frying
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch black pepper
     group: Coating and frying
     quantity: 1
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 37.8
     fiber_g: 5.9
     sugar_g: 4.5
-    sodium_mg: 1941
+    sodium_mg: 1865
     availableCarb_g: 32
   glycemic:
     gi: 58
@@ -142,13 +132,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.5
+    nrf: 13
     nr: 39.3
-    lim: 26.9
+    lim: 26.3
     penalties:
       satFat: 12.3
       freeSugar: 1
-      sodium: 13.6
+      sodium: 13
     coverage: 1
     energySources:
       - name: "juhtúró"
@@ -229,9 +219,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, mix the juhtúró with the plant-based sour cream, the crushed garlic, a pinch of salt and pepper and the finely sliced spring onions until you have a creamy, spreadable mixture.
+1. In a bowl, mix the juhtúró with the plant-based sour cream, the crushed garlic and a pinch of pepper and the finely sliced spring onions until you have a creamy, spreadable mixture.
 2. Spread the juhtúró cream generously over two slices of sourdough bread, then cover with the remaining two slices, pressing the sandwiches together lightly so the filling does not ooze out.
-3. In a shallow dish, beat the eggs with a fork with a pinch of salt, pepper and the sweet paprika.
+3. In a shallow dish, beat the eggs with a fork with a pinch of pepper and the sweet paprika.
 4. Turn both sides and the edges of the filled sandwiches in the seasoned beaten egg so they soak it up evenly.
 5. Heat the olive oil in a frying pan over medium heat, then add the French toasts. Fry for 3-4 minutes per side until golden and crisp and the juhtúró cream inside is warm and silky. Serve with fresh spring onion.
 6. Sourdough or a rustic loaf works best, as the thicker crust keeps the inside of the French toast soft and juicy.

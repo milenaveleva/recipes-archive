@@ -109,16 +109,6 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 90
     fiber_g: 17.9
     sugar_g: 21.9
-    sodium_mg: 136
+    sodium_mg: 60
     availableCarb_g: 72.1
   glycemic:
     gi: 45
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43
+    nrf: 43.5
     nr: 47.6
-    lim: 4.6
+    lim: 4.1
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 0.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "corn tortillas"
@@ -252,10 +242,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Drain and rinse the chickpeas well, then pat them dry with kitchen paper. In a bowl, toss them with the olive oil, cumin, smoked paprika and a pinch of salt and black pepper.
+2. Drain and rinse the chickpeas well, then pat them dry with kitchen paper. In a bowl, toss them with the olive oil, cumin, smoked paprika and a pinch of black pepper.
 3. Fry the spiced chickpeas in a hot pan, or roast them in an oven preheated to 200 °C, for 8–10 minutes until golden and crisp.
 4. Meanwhile, make the mango salsa: dice the mango and red onion finely and mix with the finely chopped fresh coriander and the juice of half the lime.
-5. Mash the avocado smooth with a fork and season with a pinch of salt, pepper and the rest of the lime juice.
+5. Mash the avocado smooth with a fork and season with a pinch of pepper and the rest of the lime juice.
 6. Warm the corn tortillas in a dry frying pan for a few seconds. Spread them with the creamy avocado, pile on the crisp spiced chickpeas and top with the fresh mango salsa.
 7. For even crisper chickpeas, dry them thoroughly with a tea towel before cooking.
 8. Add finely chopped fresh chilli to the mango salsa for more heat.

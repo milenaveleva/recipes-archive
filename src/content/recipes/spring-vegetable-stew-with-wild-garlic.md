@@ -109,15 +109,6 @@ ingredients:
     matchConfidence: high
     cooking: boiled
     prep: juiced
-  - raw: ¾ tsp salt
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: ¾ tsp black pepper
     quantity: 0.75
     unit: tsp
@@ -137,7 +128,7 @@ nutrition:
     carbs_g: 13
     fiber_g: 5
     sugar_g: 5.5
-    sodium_mg: 577
+    sodium_mg: 100
     availableCarb_g: 7.9
   glycemic:
     gi: 30
@@ -148,26 +139,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 57
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.5
+    nrf: 41.4
     nr: 49.1
-    lim: 14.6
+    lim: 7.7
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 8.3
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -242,9 +233,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Cut the green vegetables, such as zucchini and asparagus, into bite-sized pieces and blanch them in salted water for 3-4 minutes, then refresh in ice water.
+1. Cut the green vegetables, such as zucchini and asparagus, into bite-sized pieces and blanch them in water for 3-4 minutes, then refresh in ice water.
 2. Prepare the peas the same way.
-3. Make a quick sauce from the broth and olive oil, boiling them together until nicely emulsified. Season with the fresh herbs, salt, pepper and lime juice.
+3. Make a quick sauce from the broth and olive oil, boiling them together until nicely emulsified. Season with the fresh herbs, pepper and lime juice.
 4. Cut the radishes into wedges and simmer them gently in the olive-oil sauce for 2 minutes, then fold in the leafy greens and the blanched vegetables.
 5. Serve warm.
 6. It is perfect as a starter or a main course, or as a side dish to roast meats, fish or grilled cheese.

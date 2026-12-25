@@ -107,16 +107,6 @@ ingredients:
     fdcId: 169410
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp sea salt (optional)
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 2 basil leaves, fresh, to serve
     quantity: 2
     item: basil leaves
@@ -135,7 +125,7 @@ nutrition:
     carbs_g: 84.7
     fiber_g: 17.6
     sugar_g: 19.7
-    sodium_mg: 1218
+    sodium_mg: 74
     availableCarb_g: 67.1
   glycemic:
     gi: 41
@@ -147,25 +137,25 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: -4
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 6
-    band: moderate
-    nrf: 41.9
-    nr: 54.4
-    lim: 12.5
+    score: 7
+    band: high
+    nrf: 51.1
+    nr: 54.3
+    lim: 3.2
     penalties:
       satFat: 1.6
       freeSugar: 1
-      sodium: 9.8
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "chickpeas"

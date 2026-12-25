@@ -118,16 +118,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Basics
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Basics
     quantity: 0.5
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 26.3
     fiber_g: 4.1
     sugar_g: 15.5
-    sodium_mg: 936
+    sodium_mg: 364
     availableCarb_g: 21.8
   glycemic:
     gi: 27
@@ -169,26 +159,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 51
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 63.6
-    lim: 13.7
+    nrf: 56.2
+    nr: 63.5
+    lim: 7.3
     penalties:
       satFat: 3.2
       freeSugar: 0.1
-      sodium: 10.4
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -208,7 +198,7 @@ nutrition:
     potassium: 24
     magnesium: 23
     vitB6: 19
-    iron: 17
+    iron: 16
     thiamin: 14
     niacin: 14
     riboflavin: 11
@@ -267,10 +257,10 @@ createdAt: "2026-12-22"
 
 1. Soak the raisins in lukewarm water for about 10 minutes to soften, then drain them well.
 2. Toast the pine nuts in a dry frying pan over medium heat for 2–3 minutes until golden, taking care they do not burn. Set aside in a small bowl.
-3. Pat the cod dry with kitchen paper, cut it into four equal portions and season with salt and black pepper. Dust the pieces lightly in the flour and shake off the excess.
+3. Pat the cod dry with kitchen paper, cut it into four equal portions and season with black pepper. Dust the pieces lightly in the flour and shake off the excess.
 4. Heat 3 tbsp olive oil in a deep, wide frying pan over medium-high heat. Add the floured fish and fry for 2–3 minutes per side until a golden crust forms. Lift the fish onto a plate and keep warm.
 5. Add the remaining 1 tbsp olive oil to the pan if needed. Add the finely chopped onion and the pepper cut into thin strips and cook for 5 minutes until soft. Add the crushed garlic and fry for another minute until fragrant.
-6. Pour the broth over the vegetables and let it bubble for 2 minutes. Add the canned tomatoes and the soaked raisins, season with a little salt and pepper, then simmer the sauce over low heat for 8–10 minutes until thick and fragrant.
+6. Pour the broth over the vegetables and let it bubble for 2 minutes. Add the canned tomatoes and the soaked raisins, season with a little pepper, then simmer the sauce over low heat for 8–10 minutes until thick and fragrant.
 7. Return the seared cod to the pan and nestle it into the spiced tomato sauce. Cover and simmer over low heat for 4–5 minutes, so the fish is heated through, flaky and has absorbed the flavours of the sauce.
 8. Before serving, scatter with the toasted pine nuts and freshly chopped parsley. Serve with crusty bread to mop up the sauce.
 9. Watch the pine nuts closely while toasting: their high oil content means they brown very quickly.

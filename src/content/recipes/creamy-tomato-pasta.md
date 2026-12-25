@@ -134,16 +134,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 691
@@ -154,7 +144,7 @@ nutrition:
     carbs_g: 73.3
     fiber_g: 10.1
     sugar_g: 9.6
-    sodium_mg: 406
+    sodium_mg: 355
     availableCarb_g: 63.3
   glycemic:
     gi: 48
@@ -178,13 +168,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
+    nrf: 30.6
     nr: 38.8
-    lim: 8.5
+    lim: 8.2
     penalties:
       satFat: 5.7
       freeSugar: 0.3
-      sodium: 2.6
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -265,7 +255,7 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Cook the pasta:** Bring water to the boil in a large pot. When it boils, add salt, then add the penne. Cook over medium heat for 10-12 minutes, or according to the packet instructions, until al dente. Before draining, set aside a mug (about 125 ml) of the cooking water, then drain the pasta.
+1. **Cook the pasta:** Bring water to the boil in a large pot. When it boils, then add the penne. Cook over medium heat for 10-12 minutes, or according to the packet instructions, until al dente. Before draining, set aside a mug (about 125 ml) of the cooking water, then drain the pasta.
 2. **Prepare the vegetables:** Peel the onion and garlic. Chop the onion finely and crush or very finely chop the garlic. Chop the fresh basil too.
 3. **Make the sauce:** In a deeper frying pan, heat the olive oil over medium heat. Add the finely chopped onion and sweat for 2-3 minutes. Then add the garlic and chilli flakes and fry for another 30-60 seconds. Stir in the tomato paste and fry for 1 more minute.
 4. **Thicken:** Pour in the plant-based cooking cream, add the cayenne pepper and the chopped basil. Cook over low heat for 1-2 minutes, stirring occasionally.

@@ -86,15 +86,6 @@ ingredients:
     fdcId: 171331
     matchConfidence: medium
     cooking: baked
-  - raw: 2 tsp sea salt
-    quantity: 2
-    unit: tsp
-    item: sea salt
-    grams: 12.2
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 262
@@ -105,7 +96,7 @@ nutrition:
     carbs_g: 45.2
     fiber_g: 10.5
     sugar_g: 13.5
-    sodium_mg: 835
+    sodium_mg: 59
     availableCarb_g: 34.5
   glycemic:
     gi: 40
@@ -117,25 +108,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 8
-    band: high
-    nrf: 79.5
-    nr: 94.4
-    lim: 14.9
+    score: 9
+    band: excellent
+    nrf: 92.4
+    nr: 94.3
+    lim: 2
     penalties:
       satFat: 0.8
       freeSugar: 0.2
-      sodium: 13.9
+      sodium: 1
     coverage: 1
     energySources:
       - name: "chickpea flour"
@@ -213,7 +204,7 @@ createdAt: "2026-11-29"
 ## Method
 
 1. Heat the oven to 200 °C. Spread the broccoli, tomatoes, red onion and garlic cloves over two lined baking sheets and roast for 15–20 minutes until tender.
-2. Squeeze the roasted garlic out of its skins into a blender, add the water, chickpea flour, lemon juice, poultry seasoning and salt, and blend to a smooth batter.
+2. Squeeze the roasted garlic out of its skins into a blender, add the water, chickpea flour, lemon juice and poultry seasoning, and blend to a smooth batter.
 3. Pour the batter into a large bowl, stir in the roasted vegetables and spread the mixture in a quiche dish lined with baking paper (or divide between 12 lined muffin cups for mini quiches).
 4. Bake for 30–35 minutes, opening the oven door halfway through to let out the steam, until the top is browned and a skewer pushed into the centre comes out clean.
 5. Let it cool a little before slicing.

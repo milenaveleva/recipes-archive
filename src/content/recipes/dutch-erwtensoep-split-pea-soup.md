@@ -83,13 +83,6 @@ ingredients:
     fdcId: 170026
     matchConfidence: high
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 8 g parsley, fresh, chopped, to serve
     quantity: 8
     unit: g
@@ -109,7 +102,7 @@ nutrition:
     carbs_g: 58.6
     fiber_g: 9.3
     sugar_g: 6
-    sodium_mg: 1143
+    sodium_mg: 1016
     availableCarb_g: 49.2
   glycemic:
     gi: 43
@@ -133,13 +126,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.1
+    nrf: 36.9
     nr: 52.6
-    lim: 17.5
+    lim: 15.7
     penalties:
       satFat: 0.5
       freeSugar: 0.5
-      sodium: 16.6
+      sodium: 14.7
     coverage: 1
     energySources:
       - name: "green split peas"
@@ -216,7 +209,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Bring the broth, bay leaf and split peas to the boil in a large pot, then simmer for about an hour, stirring now and then, until the peas are nearly soft.
-2. Add the leek, onion, celery, carrot and potato and simmer for 25–30 minutes more, until the soup is thick and the vegetables are tender. Remove the bay leaf and season with salt.
+2. Add the leek, onion, celery, carrot and potato and simmer for 25–30 minutes more, until the soup is thick and the vegetables are tender. Remove the bay leaf.
 3. Serve hot, scattered with parsley.
 4. Water works in place of the broth.
 5. The soup thickens and tastes even better the next day; cool leftovers before chilling.

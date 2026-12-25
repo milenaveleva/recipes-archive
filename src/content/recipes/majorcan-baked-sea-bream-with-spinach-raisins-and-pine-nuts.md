@@ -136,16 +136,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Pantry and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -166,7 +156,7 @@ nutrition:
     carbs_g: 67.5
     fiber_g: 11.4
     sugar_g: 19.3
-    sodium_mg: 1513
+    sodium_mg: 368
     availableCarb_g: 56.1
   glycemic:
     gi: 50
@@ -177,26 +167,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 75
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 51.4
+    nrf: 56.8
     nr: 62.6
-    lim: 11.2
+    lim: 5.8
     penalties:
       satFat: 4
       freeSugar: 0.1
-      sodium: 7.2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
@@ -281,10 +271,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C. Peel the potatoes and slice them thinly, about 3 mm thick. Slice the onion thinly and chop the garlic cloves finely.
-2. Brush a baking tray with 2 tablespoons of the olive oil, then layer the potatoes and onion in it. Season with salt and pepper, pour 50 ml of the broth underneath and pre-bake in the oven for 15–20 minutes until half-cooked.
+2. Brush a baking tray with 2 tablespoons of the olive oil, then layer the potatoes and onion in it. Season with pepper, pour 50 ml of the broth underneath and pre-bake in the oven for 15–20 minutes until half-cooked.
 3. Meanwhile, heat 1 tablespoon of the olive oil in a frying pan, add the garlic and the fresh spinach and wilt for 1–2 minutes, then stir in the halved cherry tomatoes, the raisins and the pine nuts.
 4. Take the tray out of the oven and spread the spinach and raisin mixture over the pre-baked potato base.
-5. Season the cleaned sea bream with salt and pepper inside and out, fill the cavities with lemon slices and parsley, then lay the fish on top of the vegetable bed. Drizzle with the remaining olive oil and broth.
+5. Season the cleaned sea bream with pepper inside and out, fill the cavities with lemon slices and parsley, then lay the fish on top of the vegetable bed. Drizzle with the remaining olive oil and broth.
 6. Return the tray to the oven and bake at 180 °C for 20–25 minutes, until the fish is tender and juicy and the skin is lightly browned.
 7. To serve, sprinkle with finely chopped fresh parsley and serve straight away, warm, with fresh lemon wedges.
 8. The sweet, nutty character of raisins and pine nuts is a hallmark of Balearic cooking and complements the delicate flavour of sea fish beautifully.

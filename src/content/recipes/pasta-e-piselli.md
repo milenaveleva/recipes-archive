@@ -81,16 +81,6 @@ ingredients:
     fdcId: 172232
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch fine salt
-    group: Spices and serving
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Spices and serving
     quantity: 1
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 84.9
     fiber_g: 16.8
     sugar_g: 12.3
-    sodium_mg: 639
+    sodium_mg: 563
     availableCarb_g: 68.1
   glycemic:
     gi: 48
@@ -135,13 +125,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.9
+    nrf: 36.4
     nr: 45.8
-    lim: 9.8
+    lim: 9.3
     penalties:
       satFat: 5.5
       freeSugar: 0
-      sodium: 4.3
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -222,9 +212,9 @@ createdAt: "2026-11-22"
 ## Method
 
 1. **Preparing the base:** Chop the shallot and garlic finely. In a deeper frying pan, heat half of the olive oil and soften the shallot and garlic over medium heat until translucent, 2-3 minutes.
-2. Add the tender peas, stir, season with salt and pepper, then pour in about 200 ml of warm water or vegetable broth. Cook covered for 6-8 minutes until the peas are soft.
+2. Add the tender peas, stir, season with pepper, then pour in about 200 ml of warm water or vegetable broth. Cook covered for 6-8 minutes until the peas are soft.
 3. **Combining the pasta and finishing:** Blend one third of the cooked peas with a ladle of cooking liquid until creamy, then pour it back into the pan with the remaining whole peas to get a silky base.
-4. Cook the pasta in boiling salted water until al dente, 1 minute less than the packet says. Drain, keeping 100 ml of the cooking water.
+4. Cook the pasta in boiling water until al dente, 1 minute less than the packet says. Drain, keeping 100 ml of the cooking water.
 5. Tip the hot pasta into the pea pan, add most of the grated Pecorino, the remaining olive oil and the finely torn fresh basil. Toss with a few tablespoons of pasta water until a creamy emulsion coats the pasta. Serve sprinkled with the remaining Pecorino and freshly ground black pepper.
 6. For the best result use tender, sweet frozen peas, which keep their fresh flavour and bright green colour thanks to quick freezing.
 7. For an even creamier texture, toss the hot pasta in the pan with a drizzle of extra virgin olive oil in addition to the Pecorino before serving.

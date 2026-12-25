@@ -54,16 +54,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: raw
-  - raw: ⅛ tsp salt
-    group: Porridge
-    quantity: 0.125
-    unit: tsp
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 222 g blueberries
     group: Blueberry compote
     quantity: 222
@@ -113,16 +103,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: pinch of salt
-    group: Blueberry compote
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 408
@@ -133,7 +113,7 @@ nutrition:
     carbs_g: 76.2
     fiber_g: 7.4
     sugar_g: 22.8
-    sodium_mg: 308
+    sodium_mg: 194
     availableCarb_g: 68.7
   glycemic:
     gi: 53
@@ -156,13 +136,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.8
+    nrf: 30.1
     nr: 39.1
-    lim: 10.3
+    lim: 9.1
     penalties:
       satFat: 1
       freeSugar: 6
-      sodium: 3.3
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "quinoa"
@@ -237,9 +217,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring the almond milk and salt to the boil in a medium saucepan over medium heat. Stir in the quinoa, turn the heat to medium-low and partly cover.
+1. Bring the almond milk to the boil in a medium saucepan over medium heat. Stir in the quinoa, turn the heat to medium-low and partly cover.
 2. Simmer for about 15 minutes, stirring from time to time, until the quinoa is tender; keep the heat moderate, as it boils over easily.
-3. For the compote, put the blueberries and water in a small pan over medium heat once the quinoa is simmering, and cook for about 10 minutes, pressing some of the berries as they soften. Off the heat, stir in the honey, vanilla, lemon juice and salt.
+3. For the compote, put the blueberries and water in a small pan over medium heat once the quinoa is simmering, and cook for about 10 minutes, pressing some of the berries as they soften. Off the heat, stir in the honey, vanilla and lemon juice.
 4. Take the quinoa off the heat, stir in the honey and vanilla, then blend a third to a half of it with a stick blender so the rest is held in a creamy base.
 5. Spoon into bowls and top with the warm compote.
 6. To reheat a portion, warm it in a small pan over medium heat with a splash of water or almond milk, stirring, for about 5 minutes.

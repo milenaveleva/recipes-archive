@@ -143,16 +143,6 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch sea salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 922
@@ -163,7 +153,7 @@ nutrition:
     carbs_g: 85.9
     fiber_g: 11.8
     sugar_g: 7.4
-    sodium_mg: 231
+    sodium_mg: 154
     availableCarb_g: 74.1
   glycemic:
     gi: 47
@@ -187,13 +177,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.8
+    nrf: 33.2
     nr: 38.9
-    lim: 6.1
+    lim: 5.7
     penalties:
       satFat: 4.9
       freeSugar: 0.1
-      sodium: 1.1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -282,7 +272,7 @@ createdAt: "2026-12-22"
 1. Cook the noodles according to the packet instructions, then drain and drizzle with a little lime juice.
 2. Carefully cut the salmon fillet lengthways into three thin slices. Scatter the sesame seeds on a board and press one side of each piece of salmon into them to form a crust.
 3. Heat a large non-stick frying pan over medium heat. When hot, add the salmon sesame-side down and fry for 2–3 minutes until golden. Turn it over, cook for another minute, then take off the heat.
-4. Peel the garlic and pound it to a paste in a mortar with a pinch of sea salt. Add the tahini, the remaining lime juice and a little water to make a silky dressing.
+4. Peel the garlic and pound it to a paste in a mortar. Add the tahini, the remaining lime juice and a little water to make a silky dressing.
 5. Coarsely grate the cucumber, carrots and beetroot and arrange them in separate piles on two plates. Divide the noodles and rocket between the plates.
 6. Halve the avocado, remove the stone, peel it and put one half on each plate. Pour the dressing into the hollows of the avocado and drizzle with a little olive oil.
 7. Place the salmon on the plates, then thinly slice the chilli and scatter it over with fresh coriander leaves.

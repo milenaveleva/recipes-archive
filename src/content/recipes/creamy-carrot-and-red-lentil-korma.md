@@ -120,16 +120,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 40 g flaked almonds
     group: Garnish and seasoning
     quantity: 40
@@ -180,7 +170,7 @@ nutrition:
     carbs_g: 114.1
     fiber_g: 12.6
     sugar_g: 8.3
-    sodium_mg: 934
+    sodium_mg: 362
     availableCarb_g: 101.5
   glycemic:
     gi: 53
@@ -192,25 +182,25 @@ nutrition:
     measuredGiPct: 93
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.99
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
+    nrf: 36.4
     nr: 44.8
-    lim: 11.6
+    lim: 8.4
     penalties:
       satFat: 6.2
       freeSugar: 0.1
-      sodium: 5.3
+      sodium: 2
     coverage: 0.99
     energySources:
       - name: "brown basmati rice"
@@ -295,10 +285,10 @@ createdAt: "2026-12-22"
 1. Peel and finely chop the onion, garlic and fresh ginger (you can also grate the ginger and garlic). Peel the carrots and slice them into thin rounds. Rinse the red lentils thoroughly in a fine sieve under cold running water.
 2. Heat the oil in a deep frying pan or cast-iron pot over medium heat. Add the onion and cook for 3–4 minutes until translucent. Add the grated garlic and ginger and fry together for another minute until intensely fragrant.
 3. Stir in the garam masala, turmeric and ground cumin and fry over low heat, stirring constantly, for about 30 seconds so the spices open up without burning.
-4. Add the sliced carrots and the rinsed lentils. Pour in the vegetable broth and the coconut milk, season with the salt, stir well and bring to the boil.
+4. Add the sliced carrots and the rinsed lentils. Pour in the vegetable broth and the coconut milk, stir well and bring to the boil.
 5. Once boiling, turn the heat down low, half-cover and simmer for 15–18 minutes, until the lentils have broken down to silky softness and the carrots are tender in a thick korma. Meanwhile, toast the flaked almonds in a dry frying pan over low heat for 2–3 minutes until golden, taking care they don't catch.
-6. Meanwhile, cook the brown basmati rice, covered, in twice its volume of lightly salted water until done, then let it rest covered for a few minutes.
-7. Turn off the heat under the curry. Taste and adjust with a pinch more salt or spice if needed, then squeeze in the lime juice for a fresh, balanced acidity.
+6. Meanwhile, cook the brown basmati rice, covered, in twice its volume of water until done, then let it rest covered for a few minutes.
+7. Turn off the heat under the curry. Taste and adjust with spice if needed, then squeeze in the lime juice for a fresh, balanced acidity.
 8. Divide the steaming rice between plates, spoon the rich carrot and lentil korma alongside, and scatter generously with the toasted almonds and fresh coriander leaves. Serve hot.
 9. For an extra creamy result, ladle out a third of the korma at the end, blend it smooth with a stick blender and stir it back in.
 10. The korma is even better the next day, once the spices have fully melded with the lentils and coconut milk.

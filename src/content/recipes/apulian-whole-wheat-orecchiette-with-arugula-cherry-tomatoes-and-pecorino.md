@@ -73,15 +73,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ¾ tsp fine salt
-    quantity: 0.75
-    unit: tsp
-    item: fine salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 448
@@ -92,7 +83,7 @@ nutrition:
     carbs_g: 64.2
     fiber_g: 9.1
     sugar_g: 5.3
-    sodium_mg: 822
+    sodium_mg: 345
     availableCarb_g: 55.1
   glycemic:
     gi: 48
@@ -103,26 +94,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 28.3
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 41.3
-    lim: 13
+    lim: 8.3
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 8
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "whole-wheat orecchiette pasta"
@@ -201,9 +192,9 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Put a large pot of water on to boil and, when it is boiling, salt it generously. Add the orecchiette and cook for 1-2 minutes less than the package time so that it stays truly al dente. Before draining, scoop out a small mugful of the cooking water, because it will form the base of the silky sauce.
+1. Put a large pot of water on to boil. Add the orecchiette and cook for 1-2 minutes less than the package time so that it stays truly al dente. Before draining, scoop out a small mugful of the cooking water, because it will form the base of the silky sauce.
 2. While the pasta cooks, heat the extra virgin olive oil in a spacious pan. Add the thinly sliced garlic and the sliced chilli. Fry over medium heat for 1 minute, taking care that the garlic does not burn.
-3. Pour the halved cherry tomatoes into the pan. Fry for 3-4 minutes, shaking the pan, until the skins start to wrinkle slightly and the tomatoes release sweet, flavourful juice. Season with salt to taste.
+3. Pour the halved cherry tomatoes into the pan. Fry for 3-4 minutes, shaking the pan, until the skins start to wrinkle slightly and the tomatoes release sweet, flavourful juice.
 4. Toss the drained pasta directly into the tomato ragù in the pan. Add a few tablespoons of the reserved cooking water and toss over high heat so the pasta takes up the garlicky tomato sauce.
 5. Turn off the heat, then immediately sprinkle the fresh arugula and two thirds of the finely grated pecorino over the pasta. From the residual heat of the pan the arugula just wilts and keeps its fresh, crisp aroma. Serve immediately in deep plates, topped with the remaining pecorino and a little fresh arugula.
 6. Arugula wilts in no time, so be sure to mix it into the pasta only off the heat; that way it stays bright green and crisp.

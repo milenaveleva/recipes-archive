@@ -163,22 +163,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -207,7 +191,7 @@ nutrition:
     carbs_g: 32
     fiber_g: 6.4
     sugar_g: 11.7
-    sodium_mg: 104
+    sodium_mg: 12
     availableCarb_g: 25.3
   glycemic:
     gi: 51
@@ -224,20 +208,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 4
     band: low
-    nrf: 29.2
+    nrf: 30.6
     nr: 38.9
-    lim: 9.7
+    lim: 8.2
     penalties:
       satFat: 2.6
       freeSugar: 5.5
-      sodium: 1.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "walnuts"
@@ -320,8 +304,8 @@ createdAt: "2026-11-14"
 
 1. **For the lentil bites:** Put the lentils in a medium saucepan and add about 600 ml of water. Bring to a boil, then reduce to medium heat. Simmer uncovered for about 20 minutes, adding water if needed so the lentils don't dry out. When the lentils are soft but not completely mushy, remove from the heat and mash with a potato masher to a rough purée, leaving some whole lentils. Set aside.
 2. Meanwhile, preheat the oven to 160 °C. Spread the finely chopped walnuts on a baking sheet and toast for 9-12 minutes until lightly golden and fragrant. After toasting, raise the oven temperature to 175 °C.
-3. Heat the oil in a large pan or wok and add the finely chopped mushrooms and garlic. Season with salt and cook over medium-high heat for 7-9 minutes until most of the mushroom liquid has evaporated. Then add the kale, toasted walnuts, cranberries and herbs. Stir and cook for a few more minutes until the kale wilts. Remove from the heat and stir in the mashed lentils.
-4. In a small bowl, mix the ground flaxseed and water. Stir for 10 seconds, then immediately pour it into the pan mixture. Stir well so the whole mass comes together. Then add 100 g of oat flour and stir until fully incorporated. Season with salt and pepper. The mixture should be moist and sticky. If it is too sticky, add a little more oat flour; if it is dry, add a tablespoon of water.
+3. Heat the oil in a large pan or wok and add the finely chopped mushrooms and garlic. Cook over medium-high heat for 7-9 minutes until most of the mushroom liquid has evaporated. Then add the kale, toasted walnuts, cranberries and herbs. Stir and cook for a few more minutes until the kale wilts. Remove from the heat and stir in the mashed lentils.
+4. In a small bowl, mix the ground flaxseed and water. Stir for 10 seconds, then immediately pour it into the pan mixture. Stir well so the whole mass comes together. Then add 100 g of oat flour and stir until fully incorporated. Season with pepper. The mixture should be moist and sticky. If it is too sticky, add a little more oat flour; if it is dry, add a tablespoon of water.
 5. Line a baking tray with baking paper. Shape balls from the lentil mixture and pack them tightly so they hold together. Place them on the baking paper about an inch apart. Repeat with the rest. If the mixture is too hot, let it cool a little first, then continue.
 6. Bake the lentil balls at 175 °C for 15 minutes. Remove from the oven, carefully turn them over and bake for another 11-13 minutes until golden and firm on the outside.
 7. **For the cranberry sauce:** Put the cranberries, pear and honey into a medium saucepan. Bring to a boil over high heat, then reduce to medium. Simmer uncovered for 10-20 minutes until the mixture thickens. Mash the pear with a potato masher.

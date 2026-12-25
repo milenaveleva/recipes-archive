@@ -128,13 +128,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 4
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -152,7 +145,7 @@ nutrition:
     carbs_g: 75.5
     fiber_g: 10.4
     sugar_g: 7.4
-    sodium_mg: 781
+    sodium_mg: 400
     availableCarb_g: 64.8
   glycemic:
     gi: 51
@@ -169,20 +162,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 4
-    band: low
-    nrf: 31.3
+    score: 5
+    band: moderate
+    nrf: 33.5
     nr: 41
-    lim: 9.7
+    lim: 7.5
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 4.7
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne (or rigatoni or garganelli)"
@@ -258,8 +251,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Blanch the broccoli florets briefly in boiling salted water, about 3-4 minutes, then transfer to ice water so they stay green and fresh.
-2. Put the pasta on to cook in salted water (follow the packet; whole-wheat pasta usually needs 1-2 minutes longer than white).
+1. Blanch the broccoli florets briefly in boiling water, about 3-4 minutes, then transfer to ice water so they stay green and fresh.
+2. Put the pasta on to cook in water (follow the packet; whole-wheat pasta usually needs 1-2 minutes longer than white).
 3. While the pasta cooks, sauté the leek rings in the olive oil, pour in the broth and quickly boil off two thirds of the liquid. This is our sauce.
-4. Once two thirds of the liquid has boiled away, add the cream, season with salt and pepper and keep simmering until you have a thin sauce. Lift the al dente pasta into it with a strainer and toss thoroughly. Add the broccoli, sprinkle with Parmesan and serve.
+4. Once two thirds of the liquid has boiled away, add the cream, season with pepper and keep simmering until you have a thin sauce. Lift the al dente pasta into it with a strainer and toss thoroughly. Add the broccoli, sprinkle with Parmesan and serve.
 5. Any vegetable can be used: zucchini, mushrooms, Brussels sprouts, peas, carrots and so on.

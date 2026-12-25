@@ -96,16 +96,6 @@ ingredients:
     fdcId: 87003709
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Seasoning
     quantity: 1
@@ -126,7 +116,7 @@ nutrition:
     carbs_g: 55.3
     fiber_g: 5.4
     sugar_g: 16.8
-    sodium_mg: 644
+    sodium_mg: 568
     availableCarb_g: 49.8
   glycemic:
     gi: 36
@@ -143,20 +133,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
+    nrf: 42
     nr: 54
-    lim: 12.5
+    lim: 12
     penalties:
       satFat: 5
       freeSugar: 2.8
-      sodium: 4.7
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
@@ -238,10 +228,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the shrimp if needed. In a bowl, mix two-thirds of the olive oil with the crushed garlic, the grated lemon zest, the juice of half the lemon, the dried oregano and a pinch of salt and black pepper.
+1. Peel the shrimp if needed. In a bowl, mix two-thirds of the olive oil with the crushed garlic, the grated lemon zest, the juice of half the lemon, the dried oregano and a pinch of black pepper.
 2. Toss the shrimp in the marinade and leave for 10 minutes while you make the tzatziki.
 3. Grate the cucumber on the coarse side of a grater, then squeeze out the excess moisture thoroughly in a clean tea towel or a sieve.
-4. In a bowl, mix the squeezed cucumber with the Greek yogurt, the chopped dill, the remaining olive oil, the remaining lemon juice and a pinch of salt and pepper. Chill until serving.
+4. In a bowl, mix the squeezed cucumber with the Greek yogurt, the chopped dill, the remaining olive oil, the remaining lemon juice and a pinch of pepper. Chill until serving.
 5. Thread the marinated shrimp onto wooden or metal skewers. Cook them in a hot frying pan or on a grill for 2–3 minutes per side, until nicely pink and juicy.
 6. Warm the pitas in the pan or the oven. Serve the hot skewers with the cool tzatziki and the warm pita.
 7. If you use wooden skewers, soak them in water for 15 minutes before grilling so they don't burn.

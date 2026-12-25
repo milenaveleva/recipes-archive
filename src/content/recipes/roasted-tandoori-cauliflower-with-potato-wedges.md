@@ -109,16 +109,6 @@ ingredients:
     fdcId: 170459
     matchConfidence: medium
     cooking: fried
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 605
@@ -129,7 +119,7 @@ nutrition:
     carbs_g: 45.4
     fiber_g: 11.9
     sugar_g: 15.8
-    sodium_mg: 731
+    sodium_mg: 655
     availableCarb_g: 29.3
   glycemic:
     gi: 49
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.5
+    nrf: 60.1
     nr: 70
-    lim: 10.5
+    lim: 10
     penalties:
       satFat: 5.1
       freeSugar: 0.2
-      sodium: 5.3
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "rapeseed oil"
@@ -241,11 +231,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. First make the garlic-ginger paste: put the 3 garlic cloves, the peeled ginger, 1 tbsp oil and a pinch of salt in a small blender or mortar and blend until creamy. Kept in a sealed jar in the fridge, this paste lasts for weeks, so it is worth making extra.
+1. First make the garlic-ginger paste: put the 3 garlic cloves, the peeled ginger and 1 tbsp oil in a small blender or mortar and blend until creamy. Kept in a sealed jar in the fridge, this paste lasts for weeks, so it is worth making extra.
 2. Cut the cauliflower into florets of about 3–4 cm and the potatoes into wedges.
-3. Bring water to the boil in a deep pan and set a steamer basket over it. Steam the cauliflower and potatoes, seasoned with salt and the turmeric, until tender.
-4. In a bowl mix the Greek yogurt, 55 g tandoori paste, 2 tbsp of the garlic-ginger paste, the remaining oil, the wholegrain mustard and salt. This is the tandoori masala marinade.
-5. Heat the olive oil in a frying pan, add the remaining tandoori paste, salt to taste and the tomato paste. Cook together for a few minutes, then spread the tomato sauce in a baking dish.
+3. Bring water to the boil in a deep pan and set a steamer basket over it. Steam the cauliflower and potatoes, and the turmeric, until tender.
+4. In a bowl mix the Greek yogurt, 55 g tandoori paste, 2 tbsp of the garlic-ginger paste, the remaining oil and the wholegrain mustard. This is the tandoori masala marinade.
+5. Heat the olive oil in a frying pan, add the remaining tandoori paste and the tomato paste. Cook together for a few minutes, then spread the tomato sauce in a baking dish.
 6. Once the cauliflower and potatoes are tender, arrange them on the sauce in the dish and coat them with the yogurt tandoori masala.
 7. Roast in an oven preheated to 180 °C for 15–20 minutes, until nicely browned.
 8. Serve with lemon or quick-pickled onion for freshness.

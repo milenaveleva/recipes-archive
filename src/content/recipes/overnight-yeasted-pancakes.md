@@ -120,16 +120,6 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 499
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 83.7
     fiber_g: 8.6
     sugar_g: 20
-    sodium_mg: 128
+    sodium_mg: 90
     availableCarb_g: 75
   glycemic:
     gi: 67
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20
+    nrf: 20.3
     nr: 29.7
-    lim: 9.7
+    lim: 9.4
     penalties:
       satFat: 3
       freeSugar: 5.6
-      sodium: 1.1
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -246,7 +236,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Sift both portions of flour into a large bowl. In a small bowl, rub the yeast together with the honey until it turns liquid (1–2 minutes). Add a tablespoon of the measured flour, stir, then pour in 100 ml lukewarm oat milk. Leave for 5–10 minutes until it becomes a foamy starter.
-2. Pour the rest of the oat milk and the beaten egg into the flour. If the batter will go in the fridge overnight, the milk should not be warm; for proving at room temperature it should be body temperature. Add the olive oil, salt, mace, lemon zest and the risen starter. Whisk into a smooth, runny batter. Cover and leave to rise: either overnight in the fridge (at about 4 °C) or on the counter at room temperature for 30–60 minutes, until doubled.
+2. Pour the rest of the oat milk and the beaten egg into the flour. If the batter will go in the fridge overnight, the milk should not be warm; for proving at room temperature it should be body temperature. Add the olive oil, mace, lemon zest and the risen starter. Whisk into a smooth, runny batter. Cover and leave to rise: either overnight in the fridge (at about 4 °C) or on the counter at room temperature for 30–60 minutes, until doubled.
 3. Whisk the risen batter thoroughly: it will collapse, but do not worry, that is natural. If it came from the fridge, let it rest for 5–10 minutes before cooking.
 4. Heat a non-stick frying pan or pancake pan over medium-high heat. Add a little olive oil, then ladle in the batter. The pancakes should be about 1 cm thick. Cook until bubbles appear on the surface, burst and the top dries out. Then flip and cook the other side until golden brown. Each pancake takes about 3–4 minutes in total.
 5. Serve the pancakes with thick plum jam, crumbled quark and plant-based sour cream. For a sweeter finish, drizzle with a little honey.

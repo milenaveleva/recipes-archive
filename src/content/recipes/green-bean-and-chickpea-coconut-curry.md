@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -170,7 +160,7 @@ nutrition:
     carbs_g: 103.5
     fiber_g: 12.4
     sugar_g: 12.1
-    sodium_mg: 691
+    sodium_mg: 119
     availableCarb_g: 91.1
   glycemic:
     gi: 56
@@ -181,26 +171,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 87
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 25.2
-    nr: 37
-    lim: 11.8
+    nrf: 28.9
+    nr: 36.9
+    lim: 8
     penalties:
       satFat: 7.2
       freeSugar: 0
-      sodium: 4.6
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -284,10 +274,10 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas overnight in plenty of cold water, then drain, cover with fresh water and simmer for 60–90 minutes until tender. Drain.
 2. Finely dice the onion and grate or very finely chop the garlic and fresh ginger. Trim both ends of the green beans and cut them into 3–4 cm pieces.
-3. Bring the brown basmati rice to the boil in twice its volume of lightly salted water, then cook covered over the lowest heat for about 25 minutes. Turn off the heat and leave covered until serving.
+3. Bring the brown basmati rice to the boil in twice its volume of water, then cook covered over the lowest heat for about 25 minutes. Turn off the heat and leave covered until serving.
 4. Heat the olive oil in a deep frying pan or saucepan over medium heat. Add the onion and cook for 3–4 minutes until translucent and soft. Add the garlic and ginger and fry together for 1 more minute until intensely fragrant.
 5. Sprinkle in the garam masala, turmeric and ground cumin and fry the spices for 30 seconds, stirring constantly so they don't burn.
-6. Pour in the chopped tomatoes and the coconut milk, stir well and bring to the boil. Add the cooked chickpeas and the green beans and season with salt.
+6. Pour in the chopped tomatoes and the coconut milk, stir well and bring to the boil. Add the cooked chickpeas and the green beans.
 7. Lower the heat and simmer, covered, for 12–15 minutes until the beans are tender but still have a little bite and the sauce is thick and creamy.
 8. Take the pan off the heat and squeeze in the fresh lime juice. Serve the hot curry with the steaming rice in deep plates, scattered generously with roughly chopped fresh coriander.
 9. If you like it hotter, fry a finely sliced red chilli with the onion.

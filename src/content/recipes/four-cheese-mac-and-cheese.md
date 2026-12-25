@@ -133,16 +133,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 1257
@@ -153,7 +143,7 @@ nutrition:
     carbs_g: 82.9
     fiber_g: 5.9
     sugar_g: 9.5
-    sodium_mg: 1429
+    sodium_mg: 1391
     availableCarb_g: 77
   glycemic:
     gi: 46
@@ -176,13 +166,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.1
+    nrf: 10.2
     nr: 31
-    lim: 20.9
+    lim: 20.8
     penalties:
       satFat: 16
       freeSugar: 0
-      sodium: 4.9
+      sodium: 4.8
     coverage: 1
     energySources:
       - name: "whole-wheat macaroni"
@@ -260,8 +250,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cook the pasta in lightly salted water, 3 minutes less than the packet says (it should stay al dente). Drain it, drizzle with a little of the olive oil and toss so it does not stick.
-2. Grate the cheddar and gouda finely. In a non-stick pan, heat the 2¾ tablespoons of olive oil, add the flour and make a light roux. Pour in the oat milk while stirring constantly and cook until thick. Season with the smoked paprika, salt and white pepper.
+1. Cook the pasta in water, 3 minutes less than the packet says (it should stay al dente). Drain it, drizzle with a little of the olive oil and toss so it does not stick.
+2. Grate the cheddar and gouda finely. In a non-stick pan, heat the 2¾ tablespoons of olive oil, add the flour and make a light roux. Pour in the oat milk while stirring constantly and cook until thick. Season with the smoked paprika and white pepper.
 3. Gradually add the grated cheeses to the sauce and let them melt completely. Put three-quarters of each hard cheese (cheddar and gouda) into the sauce and keep the rest for sprinkling. Finally stir in the cream cheese. If the sauce is too thick, thin it with a little oat milk. Pour the sauce over the pasta and mix well.
 4. Grease a baking dish thinly with the remaining olive oil and spread the cheesy pasta evenly in it. Sprinkle the top with the reserved grated cheese and the parmesan. Bake in an oven preheated to 250 °C for 7-8 minutes until the cheese is golden and bubbling. Serve sprinkled with freshly chopped parsley.
 5. For an even crispier top, sprinkle a few whole-wheat breadcrumbs over the cheese before baking.

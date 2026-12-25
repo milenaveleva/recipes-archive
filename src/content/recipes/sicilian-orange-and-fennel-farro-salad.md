@@ -79,16 +79,6 @@ ingredients:
     matchConfidence: high
     cooking: raw
     proxyOk: true
-  - raw: 1 tsp salt
-    group: Dressing
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Dressing
     quantity: 1
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 72.4
     fiber_g: 10
     sugar_g: 13.9
-    sodium_mg: 781
+    sodium_mg: 209
     availableCarb_g: 62.4
   glycemic:
     gi: 59
@@ -130,26 +120,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.5
-    nr: 46.4
-    lim: 9.9
+    nrf: 41.6
+    nr: 46.3
+    lim: 4.7
     penalties:
       satFat: 2.8
       freeSugar: 0
-      sodium: 7.1
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "farro"
@@ -230,11 +220,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the farro under cold running water, then put it in a pot with plenty of lightly salted water. Bring to the boil and simmer for 25–30 minutes until pleasantly chewy. Drain well and spread on a tray to cool to room temperature.
+1. Rinse the farro under cold running water, then put it in a pot with plenty of water. Bring to the boil and simmer for 25–30 minutes until pleasantly chewy. Drain well and spread on a tray to cool to room temperature.
 2. Wash the fennel and set aside its fine, dill-like fronds for garnish. Halve the bulb, remove the hard core and shave or slice it paper-thin.
 3. Cut the peel off the oranges with a sharp knife so no bitter white pith remains. Cut out the clean segments, then squeeze the juice from the leftover membranes into a small bowl for the dressing.
 4. Peel the red onion and slice it into thin half-moons. Pit the olives if needed and halve or slice them.
-5. Whisk the orange juice with the olive oil, white wine vinegar, salt and freshly ground black pepper into a silky dressing.
+5. Whisk the orange juice with the olive oil, white wine vinegar and freshly ground black pepper into a silky dressing.
 6. In a large bowl toss the cooled farro with the fennel, orange segments, olives and red onion. Pour over the dressing and mix gently so the orange pieces stay whole.
 7. Scatter with the chopped parsley and the reserved fennel fronds. Serve straight away as a light main, or let it sit in the fridge for 15 minutes for the flavours to develop.
 8. For a richer Mediterranean texture, scatter dry-toasted pine nuts or roughly chopped almonds on top before serving.

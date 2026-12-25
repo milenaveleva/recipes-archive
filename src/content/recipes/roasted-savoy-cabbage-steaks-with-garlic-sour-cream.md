@@ -63,16 +63,6 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp fine salt
-    group: Seasoning and sauce
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning and sauce
     quantity: 1
@@ -121,7 +111,7 @@ nutrition:
     carbs_g: 20.5
     fiber_g: 10.3
     sugar_g: 6.5
-    sodium_mg: 670
+    sodium_mg: 98
     availableCarb_g: 9.9
   glycemic:
     gi: 18
@@ -133,25 +123,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -1
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
-    band: high
-    nrf: 84.7
+    score: 9
+    band: excellent
+    nrf: 93.3
     nr: 98.4
-    lim: 13.7
+    lim: 5
     penalties:
       satFat: 3.5
       freeSugar: 0
-      sodium: 10.2
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -168,7 +158,7 @@ nutrition:
     vitE: 70
     folate: 47
     copper: 47
-    manganese: 40
+    manganese: 39
     vitB6: 33
     magnesium: 29
     thiamin: 23
@@ -229,10 +219,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C and line a baking tray with baking paper. Remove the damaged outer leaves of the savoy cabbage, wash it, then cut it into even slices about 2.5–3 cm thick, making sure the core holds the leaves together.
-2. In a small bowl, mix the sunflower oil with the sweet paprika, ground caraway, salt, ground black pepper and 2 cloves of finely crushed garlic. Brush both sides of the cabbage slices well with the spiced oil.
+2. In a small bowl, mix the sunflower oil with the sweet paprika, ground caraway, ground black pepper and 2 cloves of finely crushed garlic. Brush both sides of the cabbage slices well with the spiced oil.
 3. Heat a large frying pan over medium-high heat. Add the seasoned cabbage slices and sear for 3–4 minutes on each side until nicely golden.
 4. Move the seared cabbage steaks to the prepared tray and roast in the preheated oven for 18–20 minutes, until meltingly tender inside with crisp edges.
-5. While the cabbage roasts, mix the cold sour cream in a small bowl with the remaining 2 cloves of crushed garlic and a pinch of salt and pepper. Toast the sunflower seeds in a dry frying pan over low heat for 2–3 minutes until fragrant.
+5. While the cabbage roasts, mix the cold sour cream in a small bowl with the remaining 2 cloves of crushed garlic and a pinch of pepper. Toast the sunflower seeds in a dry frying pan over low heat for 2–3 minutes until fragrant.
 6. To serve, spread a generous layer of the cold garlic sour cream over each plate, place the hot cabbage steaks on top, then sprinkle with the toasted sunflower seeds and fresh parsley.
 7. Slice the cabbage through the core: it holds the leaves neatly together while they cook.
 8. For an even bolder flavour, crumble a little salty sheep's curd cheese or smoked cheese over the hot cabbage when serving.

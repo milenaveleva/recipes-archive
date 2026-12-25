@@ -98,16 +98,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: pinch of salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 414
@@ -118,7 +108,7 @@ nutrition:
     carbs_g: 54.3
     fiber_g: 7.5
     sugar_g: 25.8
-    sodium_mg: 30
+    sodium_mg: 5
     availableCarb_g: 45.5
   glycemic:
     gi: 55
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.9
+    nrf: 16.2
     nr: 24
-    lim: 8.1
+    lim: 7.8
     penalties:
       satFat: 3.7
       freeSugar: 4
-      sodium: 0.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -215,6 +205,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the olive oil, flour, honey and salt into a food processor (or rub together by hand) until you have fine crumbs. Add the ice-cold water, the egg yolk and the lemon zest and quickly knead together. The dough should be smooth and slightly sticky. Wrap in cling film and rest in the fridge for at least 45 minutes.
+1. Put the olive oil, flour and honey into a food processor (or rub together by hand) until you have fine crumbs. Add the ice-cold water, the egg yolk and the lemon zest and quickly knead together. The dough should be smooth and slightly sticky. Wrap in cling film and rest in the fridge for at least 45 minutes.
 2. Meanwhile prepare the apples: peel, core and cut them into thin wedges. Drizzle with half of the 38 g honey and the cinnamon and toss. Preheat the oven to 180°C and line a large baking tray with baking paper. Roll the dough out on floured baking paper to about half a centimetre thick (it does not matter if the shape is not perfect) and transfer it to the tray.
 3. Arrange the apple slices on it, leaving 3–4 cm of pastry free at the edges. Fold the edges over and press down lightly. Drizzle with the remaining honey and bake for about 35 minutes, until the apples are soft and the pastry golden. If the edge browns too quickly, cover it with foil. Leave it on the tray for a few minutes, then serve warm; a scoop of vanilla ice cream makes it perfect.

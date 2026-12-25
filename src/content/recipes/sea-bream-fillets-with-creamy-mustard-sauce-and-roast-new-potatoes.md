@@ -99,12 +99,6 @@ ingredients:
     fdcId: 170095
     matchConfidence: high
     cooking: raw
-  - raw: salt to taste
-    item: salt to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
 nutrition:
   perServing:
     energyKcal: 1073
@@ -115,7 +109,7 @@ nutrition:
     carbs_g: 39.9
     fiber_g: 4.9
     sugar_g: 7.6
-    sodium_mg: 1227
+    sodium_mg: 846
     availableCarb_g: 35
   glycemic:
     gi: 40
@@ -127,7 +121,7 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 0.99
@@ -139,13 +133,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.7
+    nrf: 35.2
     nr: 43.3
-    lim: 9.6
+    lim: 8
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 5
+      sodium: 3.4
     coverage: 0.99
     energySources:
       - name: "plant-based cooking cream"
@@ -223,8 +217,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 180 °C (with the grill function if you have it). Wash the new potatoes well and halve them. Line a baking tray with baking paper, put the potatoes on it, drizzle with the olive oil and salt them. Roast for about 30 minutes until golden and crisp.
-2. For the sauce, soften the finely chopped onion in 2 tablespoons of the sunflower oil until translucent, then fry until golden. Pour in the cooking cream, stir in the Dijon mustard and season with salt. Simmer over low heat, stirring now and then, for about 10 minutes until thickened. For a smoother texture, pass the sauce through a sieve, then stir in the plain mustard.
-3. Rinse the fish fillets, pat them dry and salt both sides. Heat the remaining oil in a frying pan. Fry the fish skin side down first and drizzle with the lemon juice. After about 3 minutes, carefully turn the fillets and fry the other side for another 3 minutes, until the flesh is cooked through and the skin is crisp.
+1. Preheat the oven to 180 °C (with the grill function if you have it). Wash the new potatoes well and halve them. Line a baking tray with baking paper, put the potatoes on it, drizzle with the olive oil. Roast for about 30 minutes until golden and crisp.
+2. For the sauce, soften the finely chopped onion in 2 tablespoons of the sunflower oil until translucent, then fry until golden. Pour in the cooking cream, stir in the Dijon mustard. Simmer over low heat, stirring now and then, for about 10 minutes until thickened. For a smoother texture, pass the sauce through a sieve, then stir in the plain mustard.
+3. Rinse the fish fillets, pat them dry. Heat the remaining oil in a frying pan. Fry the fish skin side down first and drizzle with the lemon juice. After about 3 minutes, carefully turn the fillets and fry the other side for another 3 minutes, until the flesh is cooked through and the skin is crisp.
 4. To serve, place the fish on the plate, spoon the creamy mustard sauce around it and serve the roast potatoes alongside. Garnish with fresh radish sprouts.
 5. A little fresh dill or tarragon makes the sauce even more special.

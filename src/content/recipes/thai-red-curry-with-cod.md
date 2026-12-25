@@ -247,7 +247,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the rice well in cold water, then simmer it in twice its volume of lightly salted water, covered, over low heat for about 25 minutes until tender.
+1. Rinse the rice well in cold water, then simmer it in twice its volume of water, covered, over low heat for about 25 minutes until tender.
 2. Rinse the cod fillet, pat it thoroughly dry with kitchen paper and cut into large bite-sized pieces. Grate the garlic and the fresh ginger, thinly slice the chilli and squeeze the juice of half the lime.
 3. Heat the sunflower oil in a deep frying pan or wok over medium heat. Add the garlic, ginger and red curry paste and fry, stirring constantly, for about 1 minute until intensely fragrant.
 4. Pour in the coconut milk and add the fish sauce and honey. Stir until smooth, bring to the boil, then lower the heat and simmer for 3–4 minutes until the sauce thickens slightly.

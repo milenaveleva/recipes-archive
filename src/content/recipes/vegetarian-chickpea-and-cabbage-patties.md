@@ -73,15 +73,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ½ tsp salt
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -101,7 +92,7 @@ nutrition:
     carbs_g: 24.2
     fiber_g: 4.1
     sugar_g: 3.1
-    sodium_mg: 279
+    sodium_mg: 50
     availableCarb_g: 20.1
   glycemic:
     gi: 47
@@ -112,26 +103,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 40
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 28.9
-    nr: 38.8
-    lim: 9.9
+    score: 5
+    band: moderate
+    nrf: 33.3
+    nr: 38.7
+    lim: 5.4
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 5.4
+      sodium: 1
     coverage: 1
     energySources:
       - name: "oat flour"

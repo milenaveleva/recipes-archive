@@ -98,16 +98,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    group: Spiced vinaigrette
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp ground black pepper
     group: Spiced vinaigrette
     quantity: 0.5
@@ -128,7 +118,7 @@ nutrition:
     carbs_g: 58.8
     fiber_g: 10.1
     sugar_g: 11.8
-    sodium_mg: 714
+    sodium_mg: 142
     availableCarb_g: 46.9
   glycemic:
     gi: 38
@@ -139,26 +129,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 70
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 4
-    band: low
-    nrf: 27.8
+    score: 5
+    band: moderate
+    nrf: 32.2
     nr: 38.5
-    lim: 10.7
+    lim: 6.3
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 5.5
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -242,9 +232,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the lentils well under cold running water, then put them in a medium pot with two and a half times their volume of water. Add a pinch of salt and cook over medium heat until just tender, about 20–25 minutes. Drain well and let them cool for a few minutes until warm.
+1. Rinse the lentils well under cold running water, then put them in a medium pot with two and a half times their volume of water. Cook over medium heat until just tender, about 20–25 minutes. Drain well and let them cool for a few minutes until warm.
 2. While the lentils cook, toast the walnuts in a dry pan over medium heat for 2–3 minutes until golden and fragrant, then cool and chop roughly. Cut the prunes into strips or quarters.
-3. In a small bowl or jar whisk the olive oil with the freshly squeezed lemon juice, crushed garlic, cumin, salt and freshly ground black pepper until emulsified.
+3. In a small bowl or jar whisk the olive oil with the freshly squeezed lemon juice, crushed garlic, cumin and freshly ground black pepper until emulsified.
 4. In a large salad bowl toss the warm lentils with the baby spinach (it wilts just slightly in the warmth), the prunes and two-thirds of the walnuts. Pour over the dressing and mix gently.
 5. Divide the salad between plates or a large platter, crumble the soft goat cheese on top and scatter with the remaining walnuts. Serve warm as a filling main.
 6. Do not overcook the lentils: the salad is best when they keep their shape and texture.

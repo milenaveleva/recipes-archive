@@ -97,16 +97,6 @@ ingredients:
     fdcId: 173475
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 285
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 35.7
     fiber_g: 3.3
     sugar_g: 19.5
-    sodium_mg: 29
+    sodium_mg: 14
     availableCarb_g: 32.4
   glycemic:
     gi: 60
@@ -140,13 +130,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.1
+    nrf: 23.3
     nr: 36.6
-    lim: 13.5
+    lim: 13.3
     penalties:
       satFat: 3.5
       freeSugar: 9.6
-      sodium: 0.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -208,7 +198,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour with the salt. Add the olive oil, 50 g honey, the egg yolk and 1 tbsp cold water and knead into a dough. Roll it out about 3 mm thick and line a 24 cm tart tin (ideally loose-based) so that it covers the sides too. Chill for 30 minutes.
+1. Mix the flour. Add the olive oil, 50 g honey, the egg yolk and 1 tbsp cold water and knead into a dough. Roll it out about 3 mm thick and line a 24 cm tart tin (ideally loose-based) so that it covers the sides too. Chill for 30 minutes.
 2. Before baking, cover the pastry with baking paper and fill with baking beans (dried beans or lentils) so it does not puff up. Bake for 15 minutes in a 170 °C fan oven, then remove the paper and beans and bake for 10 more minutes. Leave to cool completely.
 3. Peel the mangoes and cut the flesh into small cubes. Put it in a saucepan with 50 g honey and 4 g agar, bring to the boil and simmer gently for 5 minutes, stirring. Take off the heat and leave to cool; when it starts to thicken, pour it into the pastry case. Leave to set completely.
 4. Blend 150 g washed strawberries with the remaining 50 g honey, then press through a sieve. Bring a few spoonfuls of the purée to the boil with the remaining 4 g agar and simmer for 1–2 minutes, then stir it back into the rest of the purée and leave to cool until it starts to set.

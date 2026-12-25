@@ -58,15 +58,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ⅛ tsp sea salt
-    quantity: 0.125
-    unit: tsp
-    item: sea salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 439
@@ -77,7 +68,7 @@ nutrition:
     carbs_g: 8.5
     fiber_g: 3.4
     sugar_g: 1.8
-    sodium_mg: 330
+    sodium_mg: 24
     availableCarb_g: 5.1
   glycemic:
     gi: 29
@@ -89,25 +80,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 7
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 3
     band: low
-    nrf: 22.3
+    nrf: 25.3
     nr: 31.8
-    lim: 9.6
+    lim: 6.5
     penalties:
       satFat: 6
       freeSugar: 0.3
-      sodium: 3.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -118,7 +109,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 143
-    copper: 60
+    copper: 59
     manganese: 51
     vitE: 36
     vitC: 26

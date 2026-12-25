@@ -105,15 +105,6 @@ ingredients:
     fdcId: 9000110
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 8 g cilantro leaves, fresh
     quantity: 8
     unit: g
@@ -133,7 +124,7 @@ nutrition:
     carbs_g: 98.3
     fiber_g: 17.6
     sugar_g: 23.6
-    sodium_mg: 613
+    sodium_mg: 41
     availableCarb_g: 80.6
   glycemic:
     gi: 63
@@ -145,25 +136,25 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.49
   balance:
     score: 8
     band: high
-    nrf: 75.4
+    nrf: 80.9
     nr: 84.3
-    lim: 8.9
+    lim: 3.4
     penalties:
       satFat: 0.3
       freeSugar: 2.7
-      sodium: 5.9
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "Yukon Gold potatoes"
@@ -247,5 +238,5 @@ updatedAt: "2026-12-22"
 2. Meanwhile, cook the onion and garlic in a dry pan over medium heat, stirring and adding a splash of water whenever they stick, until soft and fragrant.
 3. Add the ginger, curry powder and garam masala and stir for about a minute.
 4. Add the cherry tomatoes with a little water if the pan is dry, cover and cook for 5–10 minutes, stirring now and then, until they collapse into a sauce.
-5. Stir in the honey and salt, then fold in the potatoes and peas until just coated.
+5. Stir in the honey, then fold in the potatoes and peas until just coated.
 6. Serve scattered with cilantro, with lime juice squeezed over.

@@ -88,16 +88,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 373
@@ -108,7 +98,7 @@ nutrition:
     carbs_g: 1
     fiber_g: 0
     sugar_g: 0.3
-    sodium_mg: 86
+    sodium_mg: 48
     availableCarb_g: 0.9
   glycemic:
     gi: 10
@@ -120,7 +110,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -131,13 +121,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.3
+    nrf: 5.8
     nr: 14.9
-    lim: 9.6
+    lim: 9.2
     penalties:
       satFat: 8.5
       freeSugar: 0.1
-      sodium: 1
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -194,9 +184,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the olive oil in a small saucepan over medium heat until hot, then set aside.
-2. In a stainless steel or glass bowl, mix the egg yolks with 2 tablespoons of water and a pinch of salt.
+2. In a stainless steel or glass bowl, mix the egg yolks with 2 tablespoons of water.
 3. Pour the vinegar, the vegetable broth and 1 teaspoon of lemon juice into another saucepan and add the pepper. Bring to the boil and cook until reduced to about 2 tablespoons. Then add it to the egg yolks, whisking constantly.
 4. Pour about 2 cm of water into a saucepan, bring it to the boil, then turn the heat to the minimum. Set the bowl of egg yolks over the pan (over the steam) so that its base does not touch the water. Whisk continuously until the yolks begin to thicken. Then take off the heat.
 5. Gradually pour the hot olive oil into the egg mixture while whisking constantly: drop by drop at first, then in a thin stream.
-6. Stir in the remaining lemon juice and season with salt to taste.
+6. Stir in the remaining lemon juice.
 7. Use a flat whisk. This sauce does not reheat well or keep for long, so make it just before serving. At most, you can keep it warm briefly over the water bath it was made in.

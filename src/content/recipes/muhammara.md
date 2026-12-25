@@ -139,13 +139,6 @@ ingredients:
     fdcId: 169134
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -163,7 +156,7 @@ nutrition:
     carbs_g: 22.8
     fiber_g: 3.8
     sugar_g: 13.3
-    sodium_mg: 161
+    sodium_mg: 66
     availableCarb_g: 18.3
   glycemic:
     gi: 49
@@ -175,7 +168,7 @@ nutrition:
     measuredGiPct: 5
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -187,13 +180,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 55.5
+    nrf: 56.7
     nr: 66.8
-    lim: 11.3
+    lim: 10.1
     penalties:
       satFat: 4.9
       freeSugar: 4.3
-      sodium: 2.1
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -274,4 +267,4 @@ createdAt: "2026-11-29"
 2. Sauté the onion and garlic in 1 tbsp of the olive oil until soft, then stir in the tomato paste and harissa and cook for 5 minutes.
 3. Toast the walnuts in a dry pan or the oven for 5–10 minutes until fragrant.
 4. Put the peppers, onion mixture, walnuts, 1 tbsp pomegranate molasses, breadcrumbs, cumin, smoked paprika and lemon juice in a food processor. Pulse while pouring in 3 tbsp olive oil until it is as smooth or chunky as you like.
-5. Season with salt and pepper, spoon into a bowl and finish with parsley, the remaining olive oil and molasses, and the pomegranate seeds.
+5. Season with pepper, spoon into a bowl and finish with parsley, the remaining olive oil and molasses, and the pomegranate seeds.

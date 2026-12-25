@@ -120,16 +120,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 10 g coriander, fresh
     group: To serve
     quantity: 10
@@ -181,7 +171,7 @@ nutrition:
     carbs_g: 115
     fiber_g: 13.5
     sugar_g: 10
-    sodium_mg: 989
+    sodium_mg: 417
     availableCarb_g: 101.6
   glycemic:
     gi: 55
@@ -193,7 +183,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -205,13 +195,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.6
+    nrf: 25.1
     nr: 34.3
-    lim: 12.7
+    lim: 9.2
     penalties:
       satFat: 6.6
       freeSugar: 0.1
-      sodium: 6
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -293,11 +283,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Finely chop the onion, garlic and fresh ginger. Peel the beetroot and cut it into small cubes of about 1 cm (or coarsely grate it to cook faster). Rinse the red lentils in cold water.
-2. Put the brown basmati rice on to cook in twice its volume of lightly salted water, cover and simmer until tender (brown rice needs about 30–35 minutes), then set aside, covered.
+2. Put the brown basmati rice on to cook in twice its volume of water, cover and simmer until tender (brown rice needs about 30–35 minutes), then set aside, covered.
 3. Heat the olive oil in a deep frying pan or saucepan over medium heat. Add the chopped onion and cook for 4–5 minutes until translucent.
 4. Stir in the grated garlic and ginger, then add the curry powder, turmeric and ground cumin. Fry for 1 minute, stirring constantly, until the spices release their aroma.
-5. Add the diced beetroot and the rinsed lentils. Pour in the vegetable broth and the coconut milk and add the salt.
+5. Add the diced beetroot and the rinsed lentils. Pour in the vegetable broth and the coconut milk.
 6. Bring to the boil, then lower the heat, cover and simmer for about 20–25 minutes, until the beetroot is tender and the lentils have cooked down to a creamy texture. If it gets too thick, loosen it with a little water or broth.
-7. Off the heat, stir in the lemon juice and season with more salt to taste. Serve with the warm brown basmati rice and scatter generously with chopped fresh coriander.
+7. Off the heat, stir in the lemon juice. Serve with the warm brown basmati rice and scatter generously with chopped fresh coriander.
 8. Grated beetroot shortens the cooking time to 15 minutes and makes the dahl even silkier.
 9. It keeps for 3 days covered in the fridge, and the flavours are even better the next day.

@@ -100,16 +100,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp salt
-    group: Dressing and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp black pepper
     group: Dressing and seasoning
     quantity: 1
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 68.6
     fiber_g: 8.7
     sugar_g: 7.4
-    sodium_mg: 1298
+    sodium_mg: 726
     availableCarb_g: 59.9
   glycemic:
     gi: 45
@@ -141,26 +131,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 2
-    band: poor
-    nrf: 18
+    score: 3
+    band: low
+    nrf: 22.6
     nr: 36.2
-    lim: 18.3
+    lim: 13.6
     penalties:
       satFat: 7.6
       freeSugar: 0.1
-      sodium: 10.6
+      sodium: 5.9
     coverage: 1
     energySources:
       - name: "whole-wheat pasta"
@@ -241,9 +231,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring a large pot of lightly salted water to the boil and cook the pasta al dente according to the packet (about 8–10 minutes). Drain, rinse with cold water to cool it at once, and drain thoroughly.
+1. Bring a large pot of water to the boil and cook the pasta al dente according to the packet (about 8–10 minutes). Drain, rinse with cold water to cool it at once, and drain thoroughly.
 2. Wash the cucumbers well, quarter them lengthways, then slice thinly. Chop the dill finely and crush or finely grate the garlic.
-3. In a large mixing bowl, stir the Greek yogurt, sour cream, olive oil, fresh lemon juice and crushed garlic until smooth. Season with salt and freshly ground black pepper.
+3. In a large mixing bowl, stir the Greek yogurt, sour cream, olive oil, fresh lemon juice and crushed garlic until smooth. Season with freshly ground black pepper.
 4. Add the cooled pasta, the chopped cucumber and the chopped dill to the creamy dressing, then crumble the feta over. Toss gently so the dressing coats all the pasta evenly.
 5. Chill the pasta salad for at least 15–20 minutes before serving so the flavours come together and it cools nicely. Serve garnished with fresh dill and a few drops of olive oil.
 6. For an even creamier texture, stir in a little extra Greek yogurt just before serving.

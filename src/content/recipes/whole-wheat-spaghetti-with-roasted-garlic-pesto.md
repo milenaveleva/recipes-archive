@@ -86,16 +86,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 517
@@ -106,7 +96,7 @@ nutrition:
     carbs_g: 62
     fiber_g: 8
     sugar_g: 2.5
-    sodium_mg: 213
+    sodium_mg: 175
     availableCarb_g: 54
   glycemic:
     gi: 51
@@ -117,8 +107,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -130,13 +120,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.4
+    nrf: 22.7
     nr: 28.9
-    lim: 6.5
+    lim: 6.2
     penalties:
       satFat: 4.7
       freeSugar: 0
-      sodium: 1.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -216,7 +206,7 @@ createdAt: "2026-11-22"
 
 1. Preheat the oven to 210–220 °C.
 2. Prepare a piece of aluminium foil of about 30 × 30 cm. Place the garlic cloves in the middle of the foil and drizzle with 1 tablespoon of olive oil. Wrap the garlic tightly, put it in the oven and bake for about 45 minutes, until completely soft and fragrant.
-3. Meanwhile, boil salted water in a large pot and cook the spaghetti according to the packet instructions. Drain when done.
-4. As soon as the garlic is roasted, take it out of the foil and put it in a bowl. Add the remaining olive oil, the chopped parsley, the basil, salt and pepper. Mash the roasted garlic thoroughly with a fork and mix everything into a thick pesto.
+3. Meanwhile, boil water in a large pot and cook the spaghetti according to the packet instructions. Drain when done.
+4. As soon as the garlic is roasted, take it out of the foil and put it in a bowl. Add the remaining olive oil, the chopped parsley, the basil and pepper. Mash the roasted garlic thoroughly with a fork and mix everything into a thick pesto.
 5. Toss the pesto with the cooked spaghetti. If necessary, warm it together in a frying pan over medium heat. Sprinkle generously with grated Parmesan when serving.
 6. To garnish, you can drizzle with a little more olive oil and make it even more appealing with fresh basil leaves.

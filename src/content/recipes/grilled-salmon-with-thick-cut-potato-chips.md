@@ -33,13 +33,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 600 g waxy potatoes
     quantity: 600
     unit: g
@@ -77,7 +70,7 @@ nutrition:
     carbs_g: 27.6
     fiber_g: 3.4
     sugar_g: 1.7
-    sodium_mg: 205
+    sodium_mg: 110
     availableCarb_g: 24.2
   glycemic:
     gi: 52
@@ -100,13 +93,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.3
+    nrf: 36
     nr: 42.9
-    lim: 7.6
+    lim: 6.9
     penalties:
       satFat: 5.9
       freeSugar: 0.1
-      sodium: 1.6
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "skin-on salmon fillets"
@@ -180,12 +173,12 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Scrub the potatoes clean, then cook them whole in a pan of salted boiling water for about 20 minutes.
+1. Scrub the potatoes clean, then cook them whole in a pan of boiling water for about 20 minutes.
 2. Heat the oven to 220 °C (200 °C fan) and line a baking tray with baking paper.
 3. Drain the potatoes and let them steam for a few minutes. Peel them if you like, then cut each lengthways into about six thick wedges.
 4. Drag a fork down the cut sides of each wedge to rough up the surface so it crisps in the oven.
-5. Toss the wedges with 2 tbsp of the olive oil, a good pinch of salt and the paprika, spread them on the tray and roast for 20–30 minutes until golden and crunchy.
+5. Toss the wedges with 2 tbsp of the olive oil and the paprika, spread them on the tray and roast for 20–30 minutes until golden and crunchy.
 6. While the chips roast, heat a barbecue grill or ridged grill pan to high. Score the salmon skin twice at the thickest part.
-7. Rub the salmon with the remaining oil, season with salt and lay it skin side down on the grill. Spoon over some lemon juice.
+7. Rub the salmon with the remaining oil, season with lay it skin side down on the grill. Spoon over some lemon juice.
 8. Cook for 10–15 minutes in total, turning once halfway and basting with more lemon juice, until the flesh just flakes.
 9. Serve the salmon with the chips and a simple green salad.

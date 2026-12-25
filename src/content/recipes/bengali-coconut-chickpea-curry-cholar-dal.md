@@ -121,16 +121,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Spices and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 320 g brown basmati rice, dry
     group: To serve
     quantity: 320
@@ -161,7 +151,7 @@ nutrition:
     carbs_g: 97.1
     fiber_g: 11.5
     sugar_g: 7.3
-    sodium_mg: 595
+    sodium_mg: 23
     availableCarb_g: 85.5
   glycemic:
     gi: 60
@@ -172,8 +162,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -185,13 +175,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.4
+    nrf: 24.1
     nr: 31.5
-    lim: 11.1
+    lim: 7.4
     penalties:
       satFat: 7.2
       freeSugar: 0
-      sodium: 3.9
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -267,14 +257,14 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Cook the brown basmati rice in twice its volume of lightly salted water according to the packet until tender, then keep warm, covered.
+2. Cook the brown basmati rice in twice its volume of water according to the packet until tender, then keep warm, covered.
 3. Heat the olive oil in a deep frying pan or saucepan over medium heat. Add the coconut chips and cashews and toast, stirring constantly, for 1–2 minutes until golden. Set half aside on a plate for serving.
 4. Add the bay leaves, cumin, finely grated ginger and the chilli, slit lengthways, to the spiced oil left in the pan. Fry for about 1 minute until intensely fragrant.
-5. Add the turmeric, garam masala and salt and stir quickly so the spices do not burn.
+5. Add the turmeric and garam masala and stir quickly so the spices do not burn.
 6. Add the drained chickpeas and pour in 200 ml warm water. Stir well and bring to the boil.
 7. Turn the heat down low, cover and simmer gently for 12–15 minutes so the chickpeas soak up the coconut and spice flavours.
 8. Gently crush some of the chickpeas against the bottom of the pan with the back of a wooden spoon; this thickens the sauce naturally and makes it creamy.
-9. Taste and adjust the salt if needed. Remove the bay leaves before serving.
+9. Remove the bay leaves before serving.
 10. Ladle the warm curry into deep bowls and top with the reserved toasted coconut, crunchy cashews and chopped fresh coriander. Serve hot with the brown basmati rice.
 11. For an even richer flavour, squeeze a few drops of fresh lime juice over the curry before serving.
 12. Cholar dal is traditionally also served with warm Indian flatbread such as puri or naan.

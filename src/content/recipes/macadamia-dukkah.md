@@ -78,15 +78,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp salt
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 31
@@ -97,7 +88,7 @@ nutrition:
     carbs_g: 1.4
     fiber_g: 0.9
     sugar_g: 0.1
-    sodium_mg: 119
+    sodium_mg: 5
     availableCarb_g: 0.5
   glycemic:
     gi: 35
@@ -108,26 +99,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: E
-    points: 29
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 2
-    band: poor
-    nrf: 17.7
-    nr: 41
-    lim: 23.3
+    score: 5
+    band: moderate
+    nrf: 33.5
+    nr: 40.9
+    lim: 7.4
     penalties:
       satFat: 6.7
       freeSugar: 0
-      sodium: 16.6
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "macadamia nuts"
@@ -191,6 +182,6 @@ createdAt: "2026-12-22"
 1. Roast the macadamias at 160 °C for 15–20 minutes, until golden, then let them cool.
 2. Toast the coriander and cumin seeds separately in a dry pan, stirring, until fragrant. Cool, then grind them coarsely.
 3. Crush the macadamias roughly in a mortar or in a strong bag with a rolling pin, keeping them chunky.
-4. Mix the nuts and ground seeds with the sesame seeds, cinnamon, chilli powder, pepper and salt.
+4. Mix the nuts and ground seeds with the sesame seeds, cinnamon, chilli powder and pepper.
 5. Store it in a sealed bag in the freezer so the nuts and spices stay fresh, and take out what you need.
 6. Scatter it over eggs, rice, soups and roasted vegetables, or serve with bread and olive oil for dipping.

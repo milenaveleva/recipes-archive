@@ -42,13 +42,6 @@ ingredients:
     fdcId: 9000139
     matchConfidence: medium
     cooking: baked
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -66,7 +59,7 @@ nutrition:
     carbs_g: 3.6
     fiber_g: 2.9
     sugar_g: 0.7
-    sodium_mg: 209
+    sodium_mg: 114
     availableCarb_g: 0.7
   glycemic:
     gi: 10
@@ -78,25 +71,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 9
     band: excellent
-    nrf: 127.1
+    nrf: 133.3
     nr: 150.7
-    lim: 23.6
+    lim: 17.3
     penalties:
       satFat: 9.8
       freeSugar: 0
-      sodium: 13.8
+      sodium: 7.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -164,4 +157,4 @@ createdAt: "2026-12-22"
 1. Heat the oven to 160 °C and line two baking trays with baking paper.
 2. Strip the kale leaves from the stems and tear into bite-sized pieces. Wash and dry them thoroughly.
 3. Toss the kale with the olive oil and pecorino in a large bowl.
-4. Spread over the trays and bake for 10–15 minutes, until crisp. Season with salt and pepper.
+4. Spread over the trays and bake for 10–15 minutes, until crisp. Season with pepper.

@@ -50,15 +50,6 @@ ingredients:
     fdcId: 9000149
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp raw honey, for brushing
     quantity: 1
     unit: tsp
@@ -79,7 +70,7 @@ nutrition:
     carbs_g: 48.9
     fiber_g: 2
     sugar_g: 1.9
-    sodium_mg: 235
+    sodium_mg: 6
     availableCarb_g: 46.9
   glycemic:
     gi: 65
@@ -90,26 +81,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 32
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
-    nrf: 15.9
+    score: 3
+    band: low
+    nrf: 20.9
     nr: 22.3
-    lim: 6.4
+    lim: 1.4
     penalties:
       satFat: 0.1
       freeSugar: 1.2
-      sodium: 5.2
+      sodium: 0.1
     coverage: 0.72
     energySources:
       - name: "tapioca starch"
@@ -168,8 +159,7 @@ updatedAt: "2026-12-22"
 
 1. Steam the potatoes over boiling water for 15–20 minutes until tender, then mash until completely smooth.
 2. Heat the oven to 180°C (350°F) and line a large baking sheet with baking paper.
-3. Whisk the tapioca starch, garlic powder, onion powder and salt together.
+3. Whisk the tapioca starch, garlic powder and onion powder together.
 4. Work the dry mixture into the warm mash until you have a smooth dough with no dry starch left.
 5. Roll into balls about the size of a golf ball, set them on the sheet and brush the tops lightly with honey.
 6. Bake for 25–30 minutes, until golden underneath and cracked on top.
-7. The salt makes a big difference to the flavour.

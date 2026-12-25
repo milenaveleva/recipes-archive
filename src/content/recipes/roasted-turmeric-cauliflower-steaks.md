@@ -59,13 +59,6 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: baked
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ground black pepper, to taste
     item: ground black pepper
     note: to taste
@@ -92,7 +85,7 @@ nutrition:
     carbs_g: 15.3
     fiber_g: 6.3
     sugar_g: 5.8
-    sodium_mg: 148
+    sodium_mg: 20
     availableCarb_g: 5
   glycemic:
     gi: 18
@@ -109,20 +102,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.46
   balance:
     score: 10
     band: excellent
-    nrf: 176.9
+    nrf: 182.3
     nr: 186.1
-    lim: 9.2
+    lim: 3.7
     penalties:
       satFat: 2.9
       freeSugar: 0
-      sodium: 6.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "head cauliflower"
@@ -201,7 +194,7 @@ updatedAt: "2026-12-22"
 
 1. Heat the oven to 200°C (400°F) and line two trays with baking paper.
 2. Stand the cauliflower on its stem and cut it from top to bottom into three thick slices. Lay them on the trays.
-3. Whisk the oil with the turmeric, cumin, garlic, salt and pepper and brush it over both sides of the slices.
+3. Whisk the oil with the turmeric, cumin, garlic and pepper and brush it over both sides of the slices.
 4. Roast for 15–20 minutes until tender, checking often as ovens vary.
 5. Scatter with basil and serve.
 6. Parsley, cilantro, thyme or spring onions all make good garnishes.

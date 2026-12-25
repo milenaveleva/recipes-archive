@@ -74,16 +74,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and staples
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6.1
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Spices and staples
     quantity: 1
@@ -122,7 +112,7 @@ nutrition:
     carbs_g: 64
     fiber_g: 8.7
     sugar_g: 3.3
-    sodium_mg: 986
+    sodium_mg: 404
     availableCarb_g: 55.3
   glycemic:
     gi: 48
@@ -133,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -144,15 +134,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
-    band: poor
-    nrf: 18.2
-    nr: 32.8
-    lim: 14.6
+    score: 3
+    band: low
+    nrf: 22.1
+    nr: 32.7
+    lim: 10.7
     penalties:
       satFat: 7.9
       freeSugar: 0
-      sodium: 6.7
+      sodium: 2.7
     coverage: 0.89
     energySources:
       - name: "whole-wheat penne"
@@ -234,12 +224,12 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation:** Put a large pot of generously salted water on to boil for the pasta.
+1. **Preparation:** Put a large pot of water on to boil for the pasta.
 2. Halve the radicchio, remove the core and cut into thin strips. Chop the garlic finely and cube the gorgonzola.
 3. In a dry frying pan over low heat, toast the roughly chopped walnuts until golden and fragrant, 2-3 minutes, then set aside in a bowl.
 4. **Cooking and making the sauce:** Cook the penne in the boiling water for 1-2 minutes less than the packet says, so it stays perfectly al dente. Before draining, set aside a cup of pasta cooking water.
 5. In a deep frying pan, heat the extra virgin olive oil, add the chopped garlic and fry for half a minute until fragrant.
-6. Add the radicchio strips to the pan, season with salt and pepper and fry over medium heat for 3-4 minutes until wilted and slightly caramelised.
+6. Add the radicchio strips to the pan, season with pepper and fry over medium heat for 3-4 minutes until wilted and slightly caramelised.
 7. Pour in the plant-based cooking cream and add the cubed gorgonzola. Stir over low heat until the cheese has melted completely and forms a creamy, velvety sauce.
 8. **Assembly and serving:** Toss the cooked pasta into the creamy radicchio sauce. If needed, add a few tablespoons of pasta water so the sauce coats the penne beautifully.
 9. Serve immediately while hot, sprinkled with the toasted walnuts, freshly ground black pepper and plenty of grated Parmesan.

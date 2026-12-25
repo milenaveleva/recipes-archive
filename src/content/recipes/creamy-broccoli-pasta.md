@@ -118,14 +118,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: salt, to taste
-    group: Ingredients
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 660
@@ -136,7 +128,7 @@ nutrition:
     carbs_g: 81.7
     fiber_g: 12.5
     sugar_g: 5.6
-    sodium_mg: 807
+    sodium_mg: 426
     availableCarb_g: 68.8
   glycemic:
     gi: 50
@@ -147,8 +139,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -160,13 +152,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.8
+    nrf: 39.3
     nr: 49
-    lim: 12.2
+    lim: 9.7
     penalties:
       satFat: 6.9
       freeSugar: 0
-      sodium: 5.3
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -248,11 +240,11 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Bring 1.5 litres of water to the boil in a large pot for the pasta. Meanwhile chop the broccoli florets into small pieces (ideally use only the dark green heads and keep the stalks for soup). Put the chopped broccoli into a large fine-mesh strainer.
-2. When the water boils, salt it, add the pasta and cook for 6–8 minutes over medium heat. Meanwhile peel the onion and the garlic, chop the onion finely and crush the garlic.
+2. When the water boils, add the pasta and cook for 6–8 minutes over medium heat. Meanwhile peel the onion and the garlic, chop the onion finely and crush the garlic.
 3. Shortly before the pasta is done, ladle out 400 ml of the cooking water and set it aside. Then drain the pasta through the strainer full of broccoli, so the hot water blanches the broccoli and drains the pasta at the same time.
 4. Heat the rapeseed oil in a large frying pan, add the chopped onion and cook gently over low heat for 3–4 minutes.
 5. Add the olive oil and the crushed garlic and fry for another 30–60 seconds.
 6. Sprinkle the mixture with the flour and cook for another 2–3 minutes over low heat.
 7. Pour 100 ml of the reserved cooking water into the pan and stir until smooth. Then add the remaining 300 ml in 3 portions over 4–6 minutes: pour in 100 ml at a time, stir well and wait 80–120 seconds before the next portion. Keep it on low heat throughout until you have a thick sauce.
 8. Add the cooked pasta, the blanched broccoli, the grated Parmesan and the Gouda to the sauce. Raise the heat slightly and toss for 2–3 minutes, stirring constantly, until the cheeses have completely melted.
-9. Season with salt and pepper, divide into two portions and serve at once. You can sprinkle extra Parmesan on top. If the sauce is too thick, loosen it with a little water.
+9. Season with pepper, divide into two portions and serve at once. You can sprinkle extra Parmesan on top. If the sauce is too thick, loosen it with a little water.

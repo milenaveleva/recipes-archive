@@ -74,15 +74,6 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 140
@@ -93,7 +84,7 @@ nutrition:
     carbs_g: 3.6
     fiber_g: 1.6
     sugar_g: 1.4
-    sodium_mg: 37
+    sodium_mg: 1
     availableCarb_g: 2.1
   glycemic:
     gi: 29
@@ -104,26 +95,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 53
   nutriScore:
-    grade: B
-    points: -5
+    grade: A
+    points: -6
     category: fat-oil-nut-seed
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
-    nrf: 49.6
+    nrf: 50.7
     nr: 58.3
-    lim: 8.7
+    lim: 7.6
     penalties:
       satFat: 6
       freeSugar: 1.6
-      sodium: 1.1
+      sodium: 0
     coverage: 1
     energySources:
       - name: "pumpkin seeds"
@@ -191,7 +182,7 @@ createdAt: "2026-12-22"
 1. Grind the pumpkin, hemp and sunflower seeds in a food processor until they form a fine crumb.
 2. With the motor running, pour in the oil. The mixture will clump into a stiff paste at first, so stop often to scrape down the bowl.
 3. Keep processing and scraping. After about 15 minutes it becomes a paste, and after 20–25 minutes the seeds warm up, release their oil and turn into a smooth, shiny butter.
-4. Add the cinnamon and salt and blend briefly to mix them in.
+4. Add the cinnamon and blend briefly to mix them in.
 5. Turn off the machine and stir in the honey and grated ginger by hand, since a liquid sweetener blended in can make the butter seize. Spoon into a clean jar.
 6. Keeps in the fridge for up to a month. If it seems too stiff, blend in a little more oil for a couple of minutes.
 7. Blend the honey in on purpose and the butter firms into a dough that can be rolled into snack balls and dusted with cinnamon.

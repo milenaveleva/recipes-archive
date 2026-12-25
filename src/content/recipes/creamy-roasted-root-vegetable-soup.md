@@ -122,16 +122,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -152,7 +142,7 @@ nutrition:
     carbs_g: 21.7
     fiber_g: 3.9
     sugar_g: 8
-    sodium_mg: 694
+    sodium_mg: 656
     availableCarb_g: 16.2
   glycemic:
     gi: 40
@@ -176,13 +166,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 67.4
+    nrf: 68.2
     nr: 85.7
-    lim: 18.3
+    lim: 17.5
     penalties:
       satFat: 3.6
       freeSugar: 0.5
-      sodium: 14.2
+      sodium: 13.4
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -256,7 +246,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 190–195 °C and get a baking tray ready. Clean and peel the carrots, celeriac, parsley root and onion, cut them into large chunks and put them on the tray. Peel the garlic and add the whole cloves to the vegetables.
-2. Add the sunflower oil, tomato paste, oregano, salt and pepper. Toss everything well, then roast for 40–45 minutes until the vegetables are tender.
+2. Add the sunflower oil, tomato paste, oregano and pepper. Toss everything well, then roast for 40–45 minutes until the vegetables are tender.
 3. About 10 minutes before the end of the roasting time, bring the 800 ml vegetable broth to the boil in a pot.
 4. Put the roasted vegetables in a blender, pour in the hot broth and the plant-based cooking cream, and add the olive oil. Blend until completely smooth.
 5. Divide the creamy soup between 4 bowls and serve straight away.

@@ -77,16 +77,6 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and serving
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning and serving
     quantity: 1
@@ -117,7 +107,7 @@ nutrition:
     carbs_g: 23.4
     fiber_g: 8.5
     sugar_g: 12.7
-    sodium_mg: 582
+    sodium_mg: 10
     availableCarb_g: 14
   glycemic:
     gi: 27
@@ -129,7 +119,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -141,13 +131,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 105.9
-    nr: 122.6
-    lim: 16.7
+    nrf: 118
+    nr: 122.5
+    lim: 4.5
     penalties:
       satFat: 4.3
       freeSugar: 0
-      sodium: 12.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -227,7 +217,7 @@ createdAt: "2026-12-22"
 2. Wash the aubergines and cut them into cubes of about 2–3 cm. Core and deseed the pointed peppers, then cut them into bite-sized pieces or wide strips.
 3. Peel the red onions and cut them into thick wedges. Peel the garlic cloves and crush or chop them finely. Wash the cherry tomatoes and halve the larger ones.
 4. Spread the aubergine, peppers, red onion, garlic and cherry tomatoes on the tray in a single layer, so the vegetables roast rather than steam.
-5. Drizzle generously with the olive oil, then sprinkle with the dried oregano, salt and black pepper. Toss well by hand or with two spoons so the oil and spices coat every piece.
+5. Drizzle generously with the olive oil, then sprinkle with the dried oregano and black pepper. Toss well by hand or with two spoons so the oil and spices coat every piece.
 6. Roast in the preheated oven for 35–40 minutes, until the aubergine is soft and creamy and the peppers are lightly caramelised at the edges. Turn gently once halfway.
 7. Take the vegetables out of the oven, let them rest for 3–5 minutes, then scatter with freshly torn basil leaves. Serve on its own as a light vegetarian dinner with crusty whole-wheat ciabatta, or as a side for fish.
 8. To make it richer, scatter cubed mozzarella or crumbled salty cheese over the top for the last 10 minutes of roasting so it melts beautifully.

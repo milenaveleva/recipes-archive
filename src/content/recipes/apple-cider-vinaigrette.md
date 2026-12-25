@@ -51,13 +51,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -85,7 +78,7 @@ nutrition:
     carbs_g: 0.3
     fiber_g: 0
     sugar_g: 0.3
-    sodium_mg: 16
+    sodium_mg: 0
     availableCarb_g: 0.3
   glycemic:
     gi: 56
@@ -97,7 +90,7 @@ nutrition:
     measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 17
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -109,13 +102,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.9
+    nrf: 3.3
     nr: 11.8
-    lim: 9.9
+    lim: 8.5
     penalties:
       satFat: 7.6
       freeSugar: 0.9
-      sodium: 1.4
+      sodium: 0
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"

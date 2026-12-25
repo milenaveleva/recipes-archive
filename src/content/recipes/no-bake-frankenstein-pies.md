@@ -110,16 +110,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 2 pinches salt
-    group: Pantry
-    quantity: 2
-    unit: pinches
-    item: salt
-    grams: 0.8
-    milliliters: 0.616115
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 739
@@ -130,7 +120,7 @@ nutrition:
     carbs_g: 48.8
     fiber_g: 7
     sugar_g: 33.4
-    sodium_mg: 107
+    sodium_mg: 31
     availableCarb_g: 41.8
   glycemic:
     gi: 48
@@ -153,13 +143,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.7
+    nrf: 15.1
     nr: 27
-    lim: 12.3
+    lim: 11.8
     penalties:
       satFat: 6.5
       freeSugar: 5.1
-      sodium: 0.6
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -176,8 +166,8 @@ nutrition:
     manganese: 85
     magnesium: 44
     vitE: 33
-    iron: 28
     zinc: 28
+    iron: 27
     phosphorus: 25
     folate: 23
     vitB6: 21
@@ -236,10 +226,10 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put the raw cashews in a bowl, cover with hot water and soak for 1–2 hours (or in cold water overnight), then drain thoroughly.
-2. In a food processor, blitz the walnuts, the pitted Medjool dates, the cocoa powder, a little of the vanilla (about half a teaspoon), a pinch of salt and 15 ml water until you have a sticky mixture that holds together well.
+2. In a food processor, blitz the walnuts, the pitted Medjool dates, the cocoa powder, a little of the vanilla (about half a teaspoon) and 15 ml water until you have a sticky mixture that holds together well.
 3. Press the chocolate walnut mixture evenly into 3–4 mini pie tins or paper-lined muffin cups, building up a rim, then chill.
 4. Put the drained, softened cashews into a powerful blender and blend until completely smooth.
-5. Add the honey, the baby spinach, the remaining vanilla extract and a pinch of salt, and blend on high until bright green and creamy.
+5. Add the honey, the baby spinach and the remaining vanilla extract, and blend on high until bright green and creamy.
 6. With the blender running, pour in the olive oil in a thin stream and blend until completely smooth.
 7. Pour the green cream into the pie bases, smooth the tops and freeze for at least 2 hours, until the olive oil sets and the cream is firm.
 8. Melt the dark chocolate over steam, put it into a small baking-paper cone or a bag with the corner snipped off, and draw Frankenstein faces (hair, eyes, mouth and scars) on top of the set pies. Keep in the fridge until serving.

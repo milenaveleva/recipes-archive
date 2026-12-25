@@ -72,16 +72,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp sea salt
-    group: Chocolate topping
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 346
@@ -92,7 +82,7 @@ nutrition:
     carbs_g: 33.3
     fiber_g: 3.5
     sugar_g: 22.3
-    sodium_mg: 121
+    sodium_mg: 6
     availableCarb_g: 22.9
   glycemic:
     gi: 68
@@ -104,24 +94,24 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: E
-    points: 25
+    points: 23
     category: general
     version: "2023"
     coverage: 0.87
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 0.2
+    nrf: 1.6
     nr: 25.6
-    lim: 25.4
+    lim: 24
     penalties:
       satFat: 10.9
       freeSugar: 13
-      sodium: 1.5
+      sodium: 0.1
     coverage: 0.87
     energySources:
       - name: "smooth peanut butter"
@@ -186,5 +176,5 @@ createdAt: "2026-12-22"
 3. Crumble the rice cakes into a large bowl, pour over the peanut butter mixture and mix with a wooden spoon until it holds together in big clumps.
 4. Spread it in the tin, cover with a second sheet of baking paper and press down hard with your hands so the base will cut cleanly. Peel off the top sheet.
 5. Melt the chocolate with the olive oil in the microwave in 20-second bursts, stirring in between, until smooth.
-6. Pour the chocolate evenly over the base, sprinkle with the salt and freeze for 30 minutes to set.
+6. Pour the chocolate evenly over the base and freeze for 30 minutes to set.
 7. Cut into 5 bars.

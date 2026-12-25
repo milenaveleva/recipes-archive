@@ -42,13 +42,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: high
     cooking: fried
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: fried
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -72,7 +65,7 @@ nutrition:
     carbs_g: 8.2
     fiber_g: 3.6
     sugar_g: 3.6
-    sodium_mg: 772
+    sodium_mg: 9
     availableCarb_g: 4.7
   glycemic:
     gi: 36
@@ -84,25 +77,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 7
-    band: high
-    nrf: 63.1
-    nr: 92.5
-    lim: 29.4
+    score: 9
+    band: excellent
+    nrf: 87.5
+    nr: 92.3
+    lim: 4.8
     penalties:
       satFat: 4.5
       freeSugar: 0
-      sodium: 24.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "plain tofu"
@@ -114,10 +107,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 45
+    manganese: 44
     copper: 35
-    calcium: 30
     selenium: 30
+    calcium: 29
     pantothenicAcid: 24
     iron: 19
     phosphorus: 14
@@ -169,5 +162,5 @@ createdAt: "2026-11-14"
 
 1. Pat the tofu dry with a paper towel, then mash it thoroughly with a fork in a bowl.
 2. Finely chop the red onion and sauté it in a little oil (or water) until translucent.
-3. Add the mashed tofu to the onion. Season with salt and pepper and sprinkle with the sweet paprika.
+3. Add the mashed tofu to the onion. Season with pepper and sprinkle with the sweet paprika.
 4. Pour in a little water to keep it juicy, then fry everything together for a few minutes, stirring constantly. Serve warm.

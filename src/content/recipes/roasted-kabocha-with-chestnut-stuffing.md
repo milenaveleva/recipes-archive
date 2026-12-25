@@ -35,14 +35,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: sea salt, to taste (optional)
-    group: Squash
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste (optional)
     group: Squash
     item: black pepper, to taste
@@ -208,7 +200,7 @@ nutrition:
     carbs_g: 178.2
     fiber_g: 26.1
     sugar_g: 56.7
-    sodium_mg: 325
+    sodium_mg: 230
     availableCarb_g: 151.6
   glycemic:
     gi: 43
@@ -232,13 +224,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 100
+    nrf: 100.6
     nr: 102.6
-    lim: 2.6
+    lim: 2
     penalties:
       satFat: 0.5
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "kabocha squash"
@@ -321,12 +313,12 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F) and line a large baking sheet with parchment.
-2. Halve each squash from stem to base and scoop out the seeds and strings. Set the halves cut side up on the sheet, spoon ½ tbsp lemon juice over each and season with salt and pepper if you like.
+2. Halve each squash from stem to base and scoop out the seeds and strings. Set the halves cut side up on the sheet, spoon ½ tbsp lemon juice over each and season with pepper if you like.
 3. Roast for 40–50 minutes, until the flesh is tender and the rims are lightly browned. Tip out any liquid that has gathered in the hollows.
 4. Meanwhile, put the onions, celery and mushrooms in a very large ceramic skillet over low heat. Cook for 8–12 minutes, stirring often and adding a splash of water whenever they catch, until soft and lightly golden.
 5. Add the garlic, thyme, rosemary, sage, onion powder and chili flakes and stir for 1–2 minutes until fragrant.
 6. Pour in the broth, then add the chestnuts and cranberries. Simmer for about 5 minutes, stirring now and then, until the liquid is absorbed and the stuffing holds together when pressed; add another spoonful of broth if it looks dry.
-7. Season with the lemon juice, salt and pepper and take the pan off the heat.
+7. Season with the lemon juice and pepper and take the pan off the heat.
 8. Pack the stuffing into the squash halves, mounding it high, and return them to the oven for 10–15 minutes to heat through.
 9. Rest for 5 minutes, scatter with thyme and serve warm.
 10. Large hollowed-out yellow or white onions (4–6) can hold the stuffing instead of squash: trim the top, scoop out the centre leaving a shell two or three layers thick, and roast for 40–50 minutes before filling.

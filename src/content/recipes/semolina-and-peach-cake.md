@@ -106,16 +106,6 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: For the batter and topping
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 30 g flaked almonds
     group: For the batter and topping
     quantity: 30
@@ -144,7 +134,7 @@ nutrition:
     carbs_g: 52.6
     fiber_g: 4.7
     sugar_g: 22.3
-    sodium_mg: 207
+    sodium_mg: 182
     availableCarb_g: 47.6
   glycemic:
     gi: 62
@@ -167,13 +157,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.6
+    nrf: 20.9
     nr: 33.3
-    lim: 12.7
+    lim: 12.4
     penalties:
       satFat: 3.2
       freeSugar: 7.2
-      sodium: 2.2
+      sodium: 2
     coverage: 0.98
     energySources:
       - name: "extra virgin olive oil"
@@ -228,7 +218,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -245,7 +234,7 @@ createdAt: "2026-12-22"
 1. Preheat the oven to 180 °C (top and bottom heat) and line a medium baking tin (about 20 × 30 cm) with baking paper.
 2. Wash and stone the peaches and cut them into thin wedges or slices.
 3. In a bowl, beat the eggs with the honey and the vanilla extract until pale and fluffy.
-4. Add the sour cream, the olive oil, a pinch of salt and the finely grated zest of the washed lemon, and mix well.
+4. Add the sour cream, the olive oil and the finely grated zest of the washed lemon, and mix well.
 5. In another bowl, mix the semolina, the whole-wheat flour and the baking powder, then fold them gradually into the wet mixture. Leave for 5–10 minutes so the semolina absorbs some of the liquid.
 6. Spread the semolina batter in the prepared tin and cover the top closely and neatly with the peach slices.
 7. Sprinkle evenly with the flaked almonds, which toast to a fragrant crunch while baking.

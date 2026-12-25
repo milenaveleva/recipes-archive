@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp fine salt
-    group: Pantry and spices
-    quantity: 1
-    unit: tsp
-    item: fine salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp ground black pepper
     group: Pantry and spices
     quantity: 0.5
@@ -120,7 +110,7 @@ nutrition:
     carbs_g: 47.6
     fiber_g: 6
     sugar_g: 2.6
-    sodium_mg: 1264
+    sodium_mg: 120
     availableCarb_g: 41.5
   glycemic:
     gi: 62
@@ -131,26 +121,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: C
-    points: 3
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 28.5
-    nr: 40.5
-    lim: 11.9
+    score: 5
+    band: moderate
+    nrf: 34.9
+    nr: 40.4
+    lim: 5.5
     penalties:
       satFat: 4.7
       freeSugar: 0.1
-      sodium: 7.1
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "whole gilthead sea bream"
@@ -231,8 +221,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel the potatoes and slice them into thin rounds, about 3 mm. Heat 2 tablespoons of olive oil in a frying pan over medium heat and add the potato slices. Season with salt and pepper and fry, covered, turning now and then, for 15–20 minutes until golden and meltingly soft (the traditional Spanish patatas a lo pobre way).
-2. Prepare the fish: open the sea bream out like a butterfly from the belly side along the backbone, keeping the skin on the back in one piece (or ask your fishmonger to cut it 'a la espalda'). Pat completely dry with kitchen paper, then season both sides with fine salt and freshly ground black pepper.
+1. Peel the potatoes and slice them into thin rounds, about 3 mm. Heat 2 tablespoons of olive oil in a frying pan over medium heat and add the potato slices. Season with pepper and fry, covered, turning now and then, for 15–20 minutes until golden and meltingly soft (the traditional Spanish patatas a lo pobre way).
+2. Prepare the fish: open the sea bream out like a butterfly from the belly side along the backbone, keeping the skin on the back in one piece (or ask your fishmonger to cut it 'a la espalda'). Pat completely dry with kitchen paper, then season both sides with freshly ground black pepper.
 3. Heat a large frying pan or grill pan over high heat with a little olive oil (about 2 teaspoons). Lay the opened fish in it skin side down and press gently with a spatula for 30 seconds so the skin doesn't curl. Fry for 3–4 minutes until the skin is crisp and golden, then turn carefully and cook the flesh side for another 2 minutes, until just cooked through and flaky. Move the fish to a warmed platter next to the fried potatoes.
 4. Wipe out the pan and add the remaining olive oil (about 1½ tablespoons). Add the thinly sliced garlic and the chilli cut into thin rings, and fry over low-medium heat until golden, taking care that the garlic doesn't burn.
 5. Take the pan off the heat and immediately pour in the white wine vinegar (careful, it will sizzle!). Swirl so the vinegar mixes with the oil, then stir in the finely chopped parsley. Pour this hot, fragrant garlic and chilli dressing straight over the opened fish and serve with fresh lemon wedges.

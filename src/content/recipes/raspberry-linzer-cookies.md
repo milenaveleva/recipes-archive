@@ -65,17 +65,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: medium
     cooking: baked
-  - raw: pinch of sea salt (optional)
-    group: Cookies
-    quantity: 1
-    unit: pinch
-    item: sea salt
-    note: optional
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 cups fresh raspberries
     group: Jam
     quantity: 2
@@ -126,7 +115,7 @@ nutrition:
     carbs_g: 14.1
     fiber_g: 2.3
     sugar_g: 5.2
-    sodium_mg: 9
+    sodium_mg: 3
     availableCarb_g: 11.8
   glycemic:
     gi: 56
@@ -149,13 +138,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
+    nrf: 24.8
     nr: 34.7
-    lim: 10.1
+    lim: 9.9
     penalties:
       satFat: 3.6
       freeSugar: 6.1
-      sodium: 0.3
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "gluten-free oat flour"
@@ -222,7 +211,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. For the jam, cook the raspberries, honey and lemon juice in a small pan over medium-high heat, stirring often, until the berries collapse. Take off the heat, stir in the chia seeds and chill for 1 hour to thicken.
-2. Mix the almond flour, oat flour, honey, olive oil, vanilla and salt with a wooden spoon, then knead briefly on a lightly floured surface until even. Halve the dough, wrap each piece and chill for at least 20 minutes.
+2. Mix the almond flour, oat flour, honey, olive oil and vanilla with a wooden spoon, then knead briefly on a lightly floured surface until even. Halve the dough, wrap each piece and chill for at least 20 minutes.
 3. Heat the oven to 180°C (350°F) and line two baking sheets. Roll one piece of dough at a time between two sheets of parchment to 6 mm thick.
 4. Cut out cookies with a cutter. Cut a small shape from the centre of half of them for the tops; leave the rest whole for the bases. Lay them on the sheets and chill for 15 minutes.
 5. Bake for 8–12 minutes, until just colouring at the edges, then cool completely.

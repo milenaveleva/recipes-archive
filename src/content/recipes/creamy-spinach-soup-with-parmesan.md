@@ -81,16 +81,6 @@ ingredients:
     fdcId: 173431
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 166
@@ -101,7 +91,7 @@ nutrition:
     carbs_g: 10.2
     fiber_g: 4.7
     sugar_g: 2.3
-    sodium_mg: 387
+    sodium_mg: 349
     availableCarb_g: 5.5
   glycemic:
     gi: 12
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 184
-    nr: 200.8
-    lim: 16.7
+    nrf: 185
+    nr: 200.7
+    lim: 15.7
     penalties:
       satFat: 6.5
       freeSugar: 0.1
-      sodium: 10.1
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -210,7 +200,7 @@ createdAt: "2026-12-22"
 
 1. Peel the onion and chop it finely. Heat the olive oil in a saucepan and soften the onion in it until translucent.
 2. Add the frozen spinach leaves and leave them over medium heat until fully thawed.
-3. Pour in the vegetable broth and the plant-based cooking cream. Add the crushed garlic and a pinch of salt, and bring everything to the boil.
+3. Pour in the vegetable broth and the plant-based cooking cream. Add the crushed garlic, and bring everything to the boil.
 4. Take the pan off the heat and blend the soup with a stick blender until completely smooth and creamy.
 5. Serve sprinkled generously with grated Parmesan. Toasted bread cubes go well alongside.
 6. For an even silkier texture, pass the soup through a fine sieve after blending.

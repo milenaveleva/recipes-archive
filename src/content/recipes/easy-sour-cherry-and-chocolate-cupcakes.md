@@ -110,17 +110,6 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: ¾ tsp salt (half for the batter, half for the frosting)
-    group: Pantry staples
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    note: half for the batter, half for the frosting
-    grams: 4.5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 297
@@ -131,7 +120,7 @@ nutrition:
     carbs_g: 34.4
     fiber_g: 4
     sugar_g: 19.3
-    sodium_mg: 170
+    sodium_mg: 84
     availableCarb_g: 30.4
   glycemic:
     gi: 59
@@ -143,7 +132,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -154,13 +143,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.6
+    nrf: 4.9
     nr: 28.2
-    lim: 24.5
+    lim: 23.3
     penalties:
       satFat: 10.4
       freeSugar: 11.7
-      sodium: 2.5
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "dark chocolate"
@@ -209,7 +198,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -225,9 +213,9 @@ createdAt: "2026-12-22"
 1. Heat the oven to 175 °C (top and bottom heat) and line a muffin tin with 20 paper cases.
 2. Melt 115 g of the dark chocolate over a pan of simmering water or in the microwave (on low, stirring every 15 seconds). Chop another 50 g for the batter and set the remaining 250 g aside for the frosting.
 3. Gently warm 200 ml water with the olive oil, then stir in the melted chocolate. Take off the heat and leave to cool a little.
-4. In a bowl mix the flour, baking soda and half the salt. Add the chocolate mixture and the honey and mix well. Stir in the buttermilk or kefir, then finally the eggs.
+4. In a bowl mix the flour and baking soda. Add the chocolate mixture and the honey and mix well. Stir in the buttermilk or kefir, then finally the eggs.
 5. Fold in the chopped chocolate and divide the batter among the cases, leaving about 1 cm below the rim. Press a few sour cherries into each cupcake.
 6. Bake for about 30 minutes, until a skewer comes out clean. Leave to cool completely.
-7. For the frosting, melt the reserved 250 g chocolate. Bring the plant-based cream to the boil with the remaining salt, then pour it over the chocolate. Leave for a minute, then stir until smooth.
+7. For the frosting, melt the reserved 250 g chocolate. Bring the plant-based cream to the boil, then pour it over the chocolate. Leave for a minute, then stir until smooth.
 8. Chill the frosting for about 45 minutes, stirring now and then, until it is spreadable and can be piped. Take care that it does not set too hard.
 9. Spoon the frosting into a piping bag with a star nozzle and pipe it onto the cupcakes, or simply spread it on with a spoon. Decorate with chopped hazelnuts or fresh fruit if you like.

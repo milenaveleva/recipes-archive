@@ -111,16 +111,6 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp salt
-    group: Seasoning and fats
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Seasoning and fats
     quantity: 1
@@ -160,7 +150,7 @@ nutrition:
     carbs_g: 50.1
     fiber_g: 5.5
     sugar_g: 7.7
-    sodium_mg: 1516
+    sodium_mg: 943
     availableCarb_g: 44.6
   glycemic:
     gi: 57
@@ -171,8 +161,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -182,15 +172,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 2
-    band: poor
-    nrf: 18.3
+    score: 3
+    band: low
+    nrf: 23.8
     nr: 36.7
-    lim: 18.5
+    lim: 12.9
     penalties:
       satFat: 3.4
       freeSugar: 0.3
-      sodium: 14.8
+      sodium: 9.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -214,7 +204,7 @@ nutrition:
     vitE: 31
     phosphorus: 31
     zinc: 30
-    manganese: 28
+    manganese: 27
     potassium: 26
     magnesium: 17
     vitC: 14
@@ -270,10 +260,10 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Clean the mushrooms and quarter them (set aside a handful of nice slices for serving). Cut the top off the garlic head crossways to expose the cloves. Put the mushrooms and garlic on a tray lined with baking paper, drizzle with 2 tablespoons of the olive oil, and sprinkle with salt, freshly ground pepper and the thyme sprigs. Roast for 25 minutes until the mushrooms are deep brown and caramelised and the garlic cloves are olive oil-soft.
+1. Preheat the oven to 200 °C. Clean the mushrooms and quarter them (set aside a handful of nice slices for serving). Cut the top off the garlic head crossways to expose the cloves. Put the mushrooms and garlic on a tray lined with baking paper, drizzle with 2 tablespoons of the olive oil, and sprinkle with freshly ground pepper and the thyme sprigs. Roast for 25 minutes until the mushrooms are deep brown and caramelised and the garlic cloves are olive oil-soft.
 2. While the mushrooms roast, heat 2 tablespoons of the olive oil in a deep pan. Add the finely chopped shallots and cook over medium heat for 5–6 minutes until translucent and sweet. Pour in the 120 ml broth and the lemon juice and boil for 2–3 minutes until reduced by half.
 3. Take the tray out of the oven. Squeeze the soft roasted garlic cloves out of their skins straight into the pan. Add the roasted mushrooms (remove the woody thyme stalks) and all the juices from the tray. Pour in the vegetable broth, bring to the boil, then simmer gently for 10 minutes so the flavours come together.
-4. Take the soup off the heat. Add the cream and the remaining olive oil, then blend completely smooth and silky with a stick blender. Taste and season with a little more salt and pepper if needed.
+4. Take the soup off the heat. Add the cream and the remaining olive oil, then blend completely smooth and silky with a stick blender. Taste and season with a little more pepper if needed.
 5. Cut the baguette into thin slices or cubes and toast them in a hot frying pan with the reserved mushroom slices until golden and crisp. Ladle the hot soup into bowls, add a few drops of good olive oil, sprinkle with finely chopped parsley and thyme leaves, and serve with the crisp baguette croutons.
 6. Roasting the mushrooms concentrates their flavour and, through the Maillard reaction, builds a far richer, deeper umami base than a classic simmered mushroom soup.
 7. Roasted garlic loses its sharpness and turns sweet and nutty, so don't be afraid to use a whole head: it won't overpower the mushrooms.

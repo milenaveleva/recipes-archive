@@ -91,16 +91,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pantry
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch black pepper
     group: Pantry
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 36.1
     fiber_g: 3.7
     sugar_g: 4.9
-    sodium_mg: 1538
+    sodium_mg: 966
     availableCarb_g: 32.4
   glycemic:
     gi: 57
@@ -152,25 +142,25 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 2
     band: poor
-    nrf: 12.1
-    nr: 40.3
-    lim: 28.1
+    nrf: 18.5
+    nr: 40.2
+    lim: 21.7
     penalties:
       satFat: 10.5
       freeSugar: 0.3
-      sodium: 17.3
+      sodium: 10.9
     coverage: 1
     energySources:
       - name: "Emmental cheese"
@@ -250,9 +240,9 @@ createdAt: "2026-12-22"
 
 1. Clean the cremini mushrooms and cut them into thick slices. Finely chop the shallots and garlic.
 2. Heat the olive oil in a heavy-based saucepan over medium heat. Add the shallots and cook for 3–4 minutes until translucent. Add the garlic and thyme and fry for 1 more minute until fragrant.
-3. Add the sliced mushrooms and fry over high heat for 6–8 minutes until they release their juices and then brown nicely. Season with salt and pepper.
+3. Add the sliced mushrooms and fry over high heat for 6–8 minutes until they release their juices and then brown nicely. Season with pepper.
 4. Pour the 100 ml vegetable broth and the lemon juice over the mushrooms and boil for 2 minutes to loosen the tasty bits stuck to the bottom. Add the vegetable stock, bring to the boil, then simmer over low heat for 15 minutes.
 5. Meanwhile preheat the oven grill to 200 °C. Slice the baguette, lay the slices on a lined baking tray and toast for 4–5 minutes until lightly crisp.
 6. Ladle the hot soup into ovenproof bowls. Place 2 toasted baguette slices on top of each and scatter generously with the grated Emmental. Put under the grill on the top shelf for 5–7 minutes until the cheese has melted and turned golden. Serve at once, piping hot.
-7. For the deepest flavour, brown the mushrooms over high heat without salting them at first, so they fry and caramelise instead of stewing.
+7. For the deepest flavour, brown the mushrooms over high heat so they fry and caramelise instead of stewing.
 8. If you have no ovenproof bowls, grill the cheese toasts on a separate tray and lay them on the hot soup when serving.

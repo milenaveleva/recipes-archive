@@ -59,16 +59,6 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp sea salt (optional)
-    quantity: 1
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: ½ cup almond milk, unsweetened
     quantity: 0.5
     unit: cup
@@ -98,7 +88,7 @@ nutrition:
     carbs_g: 15.9
     fiber_g: 0.4
     sugar_g: 0.2
-    sodium_mg: 150
+    sodium_mg: 7
     availableCarb_g: 15.5
   glycemic:
     gi: 61
@@ -110,26 +100,26 @@ nutrition:
     measuredGiPct: 14
   nutriScore:
     grade: C
-    points: 7
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 2.8
-    nr: 12.4
-    lim: 9.6
+    nrf: 9.4
+    nr: 12.3
+    lim: 2.9
     penalties:
       satFat: 2.6
       freeSugar: 0
-      sodium: 7
-    coverage: 0.64
+      sodium: 0.3
+    coverage: 0.63
     energySources:
       - name: "tapioca starch"
         pct: 54
@@ -184,7 +174,7 @@ updatedAt: "2026-12-22"
 
 1. Steam the potato for 15–20 minutes until soft, then mash it until perfectly smooth. Measure 1 cup of mash for the dough.
 2. Heat the oven to 180°C (350°F) and line a large tray with baking paper.
-3. Whisk the tapioca starch, garlic powder, onion powder, paprika and salt together in a bowl.
+3. Whisk the tapioca starch, garlic powder, onion powder and paprika together in a bowl.
 4. Bring the almond milk and oil just to a simmer in a small pan. Pour it over the dry mix, add the mashed potato and stir, then knead by hand into a smooth dough that no longer sticks; work in a little more starch if needed.
 5. Roll the dough into balls about the size of a walnut in its shell and space them out on the tray.
 6. Bake for 25–30 minutes, until the bases are golden and the tops start to crack.

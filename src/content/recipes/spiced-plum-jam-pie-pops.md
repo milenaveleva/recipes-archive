@@ -105,16 +105,6 @@ ingredients:
     matchConfidence: high
     cooking: baked
     proxyOk: true
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 194
@@ -125,7 +115,7 @@ nutrition:
     carbs_g: 33.6
     fiber_g: 1.7
     sugar_g: 19
-    sodium_mg: 37
+    sodium_mg: 11
     availableCarb_g: 31.9
   glycemic:
     gi: 64
@@ -148,13 +138,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7
+    nrf: -6.4
     nr: 15.3
-    lim: 22.3
+    lim: 21.8
     penalties:
       satFat: 2.2
       freeSugar: 19.3
-      sodium: 0.8
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "plum jam"
@@ -214,7 +204,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the flour and salt. Add the olive oil and 1 tbsp honey and rub together quickly until crumbly. Add ice-cold water a tablespoon at a time (1–2 tbsp), mixing with a fork until it comes together into a smooth dough. Work quickly so the pastry stays short.
+1. Mix the flour. Add the olive oil and 1 tbsp honey and rub together quickly until crumbly. Add ice-cold water a tablespoon at a time (1–2 tbsp), mixing with a fork until it comes together into a smooth dough. Work quickly so the pastry stays short.
 2. Wrap the dough in cling film and chill for at least 2 hours.
 3. Grind or crush the cloves and star anise in a mortar and mix thoroughly into the plum jam.
 4. Roll the rested dough out thinly and cut 6 cm rounds (or other shapes). Cut a small decorative shape out of the centre of half the rounds. Lay a stick on each whole round so its end reaches the centre, pressing it gently into the dough. Put a generous teaspoon of spiced jam in the middle and cover with a cut-out round. Press the edges firmly with a fork for a decorative border. Place the pies on a lined baking tray, brush with the oat milk mixed with the remaining honey.

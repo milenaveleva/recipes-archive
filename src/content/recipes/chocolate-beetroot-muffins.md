@@ -62,15 +62,6 @@ ingredients:
     fdcId: 790085
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 50 g Dutch-process cocoa powder
     quantity: 50
     unit: g
@@ -116,7 +107,7 @@ nutrition:
     carbs_g: 30.9
     fiber_g: 3.9
     sugar_g: 16
-    sodium_mg: 239
+    sodium_mg: 226
     availableCarb_g: 27
   glycemic:
     gi: 61
@@ -128,7 +119,7 @@ nutrition:
     measuredGiPct: 92
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -139,13 +130,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.9
+    nrf: 14.1
     nr: 35.8
-    lim: 21.9
+    lim: 21.7
     penalties:
       satFat: 7.6
       freeSugar: 10.5
-      sodium: 3.8
+      sodium: 3.6
     coverage: 0.87
     energySources:
       - name: "sunflower oil"
@@ -195,7 +186,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
-    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -212,7 +202,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C (top and bottom heat with fan). Put a small dish of water on the bottom of the oven to create steam, which makes the muffins even moister.
 2. Blend the cooked beetroot with the eggs and the oil. Add the honey and the kefir and mix well.
-3. Sift the flour and cocoa powder into a large bowl and add the salt, baking soda and baking powder.
+3. Sift the flour and cocoa powder into a large bowl and add the baking soda and baking powder.
 4. Pour the liquid mixture into the dry ingredients and mix well until you have a smooth batter.
 5. Chop the dark chocolate into small pieces and fold three quarters of it into the batter (keep the rest for the tops).
 6. Line a muffin tin with paper cases and spoon in the batter. Sprinkle the tops with the reserved chocolate and bake for 20 minutes.

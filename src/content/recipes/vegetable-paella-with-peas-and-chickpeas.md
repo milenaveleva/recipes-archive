@@ -132,16 +132,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp sea salt (optional)
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 70 g green peas
     quantity: 70
     unit: g
@@ -178,7 +168,7 @@ nutrition:
     carbs_g: 83.5
     fiber_g: 6.5
     sugar_g: 8
-    sodium_mg: 848
+    sodium_mg: 562
     availableCarb_g: 76.7
   glycemic:
     gi: 61
@@ -190,7 +180,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -202,13 +192,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.6
+    nrf: 43.7
     nr: 51
-    lim: 10.4
+    lim: 7.3
     penalties:
       satFat: 1.1
       freeSugar: 0.3
-      sodium: 9
+      sodium: 6
     coverage: 0.6
     energySources:
       - name: "short-grain brown rice"
@@ -288,6 +278,6 @@ updatedAt: "2026-12-22"
 1. Soak the chickpeas overnight, then simmer them in fresh water for about an hour until tender, and drain.
 2. Cover the saffron with a little hot water and leave it for 15 minutes. Heat the oven to 220 °C.
 3. Warm the olive oil in a large ovenproof paella pan or skillet over medium-high heat and cook the onion for 3 to 5 minutes, until soft and starting to colour. Add the garlic, red pepper, both paprikas, thyme and oregano and cook for one minute more.
-4. Stir in the rice, tomatoes, broth, lemon juice, salt and the saffron with its soaking water. Bring to a simmer and let it bubble for 5 to 7 minutes.
+4. Stir in the rice, tomatoes, broth, lemon juice and the saffron with its soaking water. Bring to a simmer and let it bubble for 5 to 7 minutes.
 5. Move the pan to the oven and bake for 15 to 20 minutes. Scatter the peas and chickpeas over the top and bake for another 20 to 30 minutes, adding a splash more broth if the rice dries out before it is tender, until the base is crisp.
 6. Sprinkle with parsley and serve hot.

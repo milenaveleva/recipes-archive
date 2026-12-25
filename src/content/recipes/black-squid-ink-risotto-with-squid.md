@@ -102,16 +102,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Risotto
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Risotto
     quantity: 1
@@ -201,7 +191,7 @@ nutrition:
     carbs_g: 78.8
     fiber_g: 5.3
     sugar_g: 6.4
-    sodium_mg: 1822
+    sodium_mg: 1783
     availableCarb_g: 73.6
   glycemic:
     gi: 60
@@ -225,13 +215,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.8
+    nrf: 20
     nr: 35.1
-    lim: 15.3
+    lim: 15.1
     penalties:
       satFat: 5.7
       freeSugar: 0.2
-      sodium: 9.3
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -318,7 +308,7 @@ createdAt: "2026-12-22"
 2. In a heavy-based pan, heat 2 tablespoons of the 5½ tablespoons of olive oil with 1 tablespoon of the 2 tablespoons of olive oil. Add the shallots and garlic and soften over low heat until translucent. Add the rice and toast it for 1–2 minutes, until the edges of the grains turn translucent.
 3. Pour in the 200 ml broth and the lemon juice and stir until almost fully absorbed. Then stir in the squid ink, which instantly turns the rice a striking deep black and gives it a savoury taste of the sea.
 4. Start adding the hot broth a ladleful at a time, stirring constantly and waiting until the rice has absorbed the liquid before adding more. Cook until al dente, about 35–40 minutes for brown rice.
-5. While the rice cooks, heat another frying pan until very hot with the 1¾ tablespoons of olive oil and the remaining tablespoon of the 2 tablespoons. Add the remaining 2 crushed garlic cloves and the dried squid rings and tentacles. Sear over high heat for just 2–3 minutes so they stay tender. Season with salt and pepper, then toss in the roasted artichokes and capers to warm through.
-6. Take the risotto off the heat for the classic mantecatura: stir in the remaining 3½ tablespoons of olive oil and 100 g of the finely grated Parmesan. Season with salt, freshly ground black pepper and a pinch of nutmeg. Cover for 2 minutes so it becomes perfectly silky and flowing.
+5. While the rice cooks, heat another frying pan until very hot with the 1¾ tablespoons of olive oil and the remaining tablespoon of the 2 tablespoons. Add the remaining 2 crushed garlic cloves and the dried squid rings and tentacles. Sear over high heat for just 2–3 minutes so they stay tender. Season with pepper, then toss in the roasted artichokes and capers to warm through.
+6. Take the risotto off the heat for the classic mantecatura: stir in the remaining 3½ tablespoons of olive oil and 100 g of the finely grated Parmesan. Season with freshly ground black pepper and a pinch of nutmeg. Cover for 2 minutes so it becomes perfectly silky and flowing.
 7. To serve, divide the black risotto between deep plates and pile the seared squid, artichokes and capers on top. Sprinkle with fresh parsley and the remaining 20 g grated Parmesan.
 8. The secret of tender squid is lightning-fast cooking: 2–3 minutes in a hot pan is all it needs. Overcooked, it turns rubbery.

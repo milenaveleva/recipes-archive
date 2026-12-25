@@ -92,16 +92,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    group: Yeast dough
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 130 g dark chocolate
     group: Chocolate filling
     quantity: 130
@@ -179,7 +169,7 @@ nutrition:
     carbs_g: 69.6
     fiber_g: 9
     sugar_g: 21.5
-    sodium_mg: 182
+    sodium_mg: 39
     availableCarb_g: 60.6
   glycemic:
     gi: 65
@@ -191,7 +181,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -202,13 +192,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.6
+    nrf: 12.6
     nr: 26.1
-    lim: 14.4
+    lim: 13.4
     penalties:
       satFat: 6.6
       freeSugar: 6.6
-      sodium: 1.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -286,7 +276,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Start with the yeast starter: in a small bowl mix 1 tablespoon of the flour, 1 teaspoon of the 68 g honey and the crumbled fresh yeast. Warm the oat milk, measure out about 50 ml and pour it over the yeast. Stir to a smooth paste and leave in a warm place for 10–15 minutes to foam.
-2. In a large bowl or stand mixer bowl, combine the rest of the flour, the rest of that honey, the ground vanilla and the salt. Make a well in the middle, crack in 2 eggs, and add the remaining lukewarm oat milk and the foamy yeast.
+2. In a large bowl or stand mixer bowl, combine the rest of the flour, the rest of that honey and the ground vanilla. Make a well in the middle, crack in 2 eggs, and add the remaining lukewarm oat milk and the foamy yeast.
 3. Start kneading on low speed or by hand, gradually working in the olive oil for the dough a little at a time.
 4. Once all the olive oil is worked in, knead for another 15 minutes until the dough is completely smooth, glossy and very elastic (it stays soft and slightly sticky, which is normal). Put it in a clean bowl, cover with a clean tea towel and leave to rise in a warm place for 60 minutes, until doubled.
 5. While the dough rises, make the filling: melt the dark chocolate with the second 6½ tbsp olive oil over a pan of steaming water into a smooth chocolate sauce.

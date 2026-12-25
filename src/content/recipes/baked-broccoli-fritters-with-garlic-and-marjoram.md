@@ -69,16 +69,6 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -99,7 +89,7 @@ nutrition:
     carbs_g: 21.3
     fiber_g: 4.7
     sugar_g: 2.3
-    sodium_mg: 149
+    sodium_mg: 98
     availableCarb_g: 16.2
   glycemic:
     gi: 44
@@ -123,13 +113,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 105.1
+    nrf: 106.4
     nr: 112.9
-    lim: 7.9
+    lim: 6.5
     penalties:
       satFat: 4
       freeSugar: 0
-      sodium: 3.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -207,7 +197,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 195–200°C. Line a baking tray (about 30 × 40 cm) with baking paper.
 2. Chop the broccoli in a food processor into pieces the size of rice grains (without a processor you can chop it very finely with a knife). Peel the garlic: grate 2 cloves for the fritters and set 1 clove aside for the dip.
-3. In a large bowl, mix the chopped broccoli, the 2 grated cloves of garlic, the eggs, the whole-grain spelt flour and the dried marjoram. Season with salt and pepper to taste.
+3. In a large bowl, mix the chopped broccoli, the 2 grated cloves of garlic, the eggs, the whole-grain spelt flour and the dried marjoram. Season with pepper to taste.
 4. Shape the mixture into fritters about 7–8 cm across and 0.5–1 cm thick and place them on the prepared tray.
 5. Bake the fritters in the preheated oven for 22–25 minutes, until golden brown and firm.
 6. For the dip, mix the plant-based sour cream with the remaining clove of crushed garlic. Serve the fritters warm with the garlic dip.

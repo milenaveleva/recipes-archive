@@ -93,16 +93,6 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -123,7 +113,7 @@ nutrition:
     carbs_g: 33.3
     fiber_g: 6.4
     sugar_g: 10.1
-    sodium_mg: 718
+    sodium_mg: 680
     availableCarb_g: 26.9
   glycemic:
     gi: 52
@@ -147,13 +137,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72
+    nrf: 72.6
     nr: 87.9
-    lim: 15.9
+    lim: 15.3
     penalties:
       satFat: 3.2
       freeSugar: 1.2
-      sodium: 11.5
+      sodium: 10.8
     coverage: 1
     energySources:
       - name: "whole-wheat bread"
@@ -235,7 +225,7 @@ createdAt: "2026-12-22"
 
 1. Finely chop the onion and garlic. Heat half of the olive oil in a large saucepan, add the onion and cook over medium heat until translucent. Add the crushed garlic and fry for 1 more minute until fragrant.
 2. Roughly chop the leftover cooked soup vegetables (or other mixed vegetables) and stir them into the onion. Toss them together for 2–3 minutes so they take on the flavour.
-3. Pour in the vegetable stock and bring to the boil. Season with salt and freshly ground black pepper. As the vegetables are already soft, 5–8 minutes of gentle simmering is enough for the flavours to come together.
+3. Pour in the vegetable stock and bring to the boil. Season with freshly ground black pepper. As the vegetables are already soft, 5–8 minutes of gentle simmering is enough for the flavours to come together.
 4. Take the pan off the heat and blend with a stick blender until completely silky. Stir in the plant-based cooking cream, return to the heat and bring just to the boil, about 1 minute. Taste and adjust the seasoning if needed.
 5. Cut the day-old bread into 1–1.5 cm cubes. Heat the remaining olive oil in a frying pan and fry the bread cubes for a few minutes until golden and crisp.
 6. Ladle the hot soup into bowls, scatter with the crisp croutons and garnish with finely chopped fresh parsley. Serve at once.

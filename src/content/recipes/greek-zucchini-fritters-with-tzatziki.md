@@ -91,16 +91,6 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and frying
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: ½ tsp black pepper
     group: Seasoning and frying
     quantity: 0.5
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 17.3
     fiber_g: 3.3
     sugar_g: 7.7
-    sodium_mg: 1321
+    sodium_mg: 749
     availableCarb_g: 14
   glycemic:
     gi: 28
@@ -178,26 +168,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 35
   nutriScore:
-    grade: C
-    points: 5
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 20.9
+    nrf: 28.6
     nr: 52.2
-    lim: 31.3
+    lim: 23.6
     penalties:
       satFat: 13.4
       freeSugar: 0.1
-      sodium: 17.8
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -280,8 +270,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Grate the zucchini on the coarse side of a grater, salt it lightly and leave it in a sieve for 15 minutes. Then squeeze out as much liquid as you can.
-2. For the tzatziki, grate the cucumber and squeeze out the juice, then mix it with the Greek yogurt, crushed garlic, lemon juice, the teaspoon of olive oil, a little salt and some of the finely chopped dill. Keep in the fridge until serving.
+1. Grate the zucchini on the coarse side of a grater and leave it in a sieve for 15 minutes. Then squeeze out as much liquid as you can.
+2. For the tzatziki, grate the cucumber and squeeze out the juice, then mix it with the Greek yogurt, crushed garlic, lemon juice, the teaspoon of olive oil and some of the finely chopped dill. Keep in the fridge until serving.
 3. In a bowl, mix the squeezed zucchini with the crumbled feta, finely chopped spring onions, mint and the rest of the dill, the beaten egg and the flour. Season with freshly ground black pepper.
 4. Heat the olive oil in a frying pan over medium heat. Shape tablespoonfuls of the mixture into flat patties and fry them for 3–4 minutes on each side until golden and crisp.
 5. Drain the fritters on kitchen paper to soak up the excess oil. Serve warm with the cold, refreshing tzatziki.

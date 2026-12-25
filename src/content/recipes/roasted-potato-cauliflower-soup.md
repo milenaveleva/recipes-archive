@@ -89,13 +89,6 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: boiled
-  - raw: sea salt, to taste (optional)
-    item: sea salt, to taste
-    note: optional
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -113,7 +106,7 @@ nutrition:
     carbs_g: 64.3
     fiber_g: 13.5
     sugar_g: 12.8
-    sodium_mg: 731
+    sodium_mg: 635
     availableCarb_g: 48.4
   glycemic:
     gi: 59
@@ -137,13 +130,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 79.4
+    nrf: 80.9
     nr: 91.5
-    lim: 12.1
+    lim: 10.6
     penalties:
       satFat: 0.7
       freeSugar: 0.3
-      sodium: 11.1
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "potatoes"
@@ -225,7 +218,7 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 200°C (400°F).
-2. Spread the cauliflower, potatoes, onion, whole garlic cloves and rosemary on a baking tray, season with salt and pepper and toss. Roast for 40–50 minutes, until cooked through and lightly charred.
+2. Spread the cauliflower, potatoes, onion, whole garlic cloves and rosemary on a baking tray, season with pepper and toss. Roast for 40–50 minutes, until cooked through and lightly charred.
 3. Set aside a heaped cup of the roasted vegetables for the topping. Squeeze the garlic out of its skins and put it in a large pot with the rest of the vegetables.
 4. Add the broth and almond milk, bring to a simmer and cook for 5 minutes. Stir in the lemon juice and take off the heat.
 5. Blend until smooth with a stick blender or in batches in a jug blender, loosening with a little more broth or almond milk if you like.

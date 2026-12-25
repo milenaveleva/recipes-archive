@@ -133,16 +133,6 @@ ingredients:
     fdcId: 82011060
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Dressing
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 pinch black pepper
     group: Dressing
     quantity: 1
@@ -163,7 +153,7 @@ nutrition:
     carbs_g: 31.9
     fiber_g: 6.8
     sugar_g: 5.9
-    sodium_mg: 755
+    sodium_mg: 717
     availableCarb_g: 25.2
   glycemic:
     gi: 57
@@ -186,13 +176,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.1
+    nrf: 49.5
     nr: 63
-    lim: 13.9
+    lim: 13.5
     penalties:
       satFat: 5
       freeSugar: 0
-      sodium: 8.9
+      sodium: 8.5
     coverage: 0.96
     energySources:
       - name: "potatoes"
@@ -270,11 +260,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Scrub the potatoes well and peel them if needed. Leave small ones whole and quarter larger ones. Cook in boiling salted water for about 10 minutes.
+1. Scrub the potatoes well and peel them if needed. Leave small ones whole and quarter larger ones. Cook in boiling water for about 10 minutes.
 2. Meanwhile, prepare the green beans: wash them, trim the ends and cut the pods in half. After 10 minutes add them to the potatoes and cook together for another 8 minutes. Drain and rinse under cold water.
 3. Hard-boil the eggs in a separate pan, then peel and quarter them.
 4. Wash the lettuce and the tomatoes. Tear the lettuce into smaller pieces and halve the tomatoes.
 5. Spread the lettuce leaves over the bottom of a dish, then add the potatoes, green beans, tomatoes, olives and eggs. Flake the tuna over the top and lay the anchovy fillets on it.
-6. For the dressing, put all the dressing ingredients in a small bowl, season with salt and pepper, and whisk by hand until the dressing thickens slightly and emulsifies.
+6. For the dressing, put all the dressing ingredients in a small bowl, season with pepper, and whisk by hand until the dressing thickens slightly and emulsifies.
 7. Finally, drizzle the salad with the dressing.
 8. You can also serve the salad with the potatoes still warm, so the flavours soak up the dressing even better.

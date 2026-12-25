@@ -101,16 +101,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch fine salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: fine salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Pantry
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 44
     fiber_g: 6.2
     sugar_g: 4.2
-    sodium_mg: 791
+    sodium_mg: 752
     availableCarb_g: 37.3
   glycemic:
     gi: 60
@@ -164,13 +154,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.6
+    nrf: 25
     nr: 37.6
-    lim: 13
+    lim: 12.5
     penalties:
       satFat: 2.8
       freeSugar: 0.3
-      sodium: 10
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -252,7 +242,7 @@ createdAt: "2026-12-22"
 2. Heat 1½ tablespoons of the olive oil in a saucepan. Add a third of the torn mushroom caps and fry over high heat for 4–5 minutes, until golden and crisp. Lift them out onto a plate and set aside for serving.
 3. Add the remaining olive oil to the pan and sweat the finely chopped shallot and garlic for 2–3 minutes, until translucent.
 4. Add the remaining mushrooms and the thyme leaves picked from the stems. Fry for 5–6 minutes, until the mushrooms collapse and start to caramelise.
-5. Pour in the 100 ml of stock and the lemon juice and let it bubble for 2 minutes to deglaze the pan. Then add the hot vegetable stock, season with salt and pepper to taste, and simmer gently for 15 minutes.
+5. Pour in the 100 ml of stock and the lemon juice and let it bubble for 2 minutes to deglaze the pan. Then add the hot vegetable stock, season with pepper to taste, and simmer gently for 15 minutes.
 6. Take the soup off the heat and blend it with a stick blender until completely smooth and silky. Stir in the plant-based cooking cream and bring it back to the boil for one more minute so the flavours come together.
 7. Slice the baguette and toast it in a frying pan or toaster until golden. Ladle the hot velouté into deep plates, arrange the reserved crisp oyster mushroom pieces on top, garnish with fresh thyme and serve with the crunchy baguette.
 8. Never wash oyster mushrooms under running water, as they soak up moisture; wiping them dry with kitchen paper is enough, and then they form a lovely golden crust when fried.

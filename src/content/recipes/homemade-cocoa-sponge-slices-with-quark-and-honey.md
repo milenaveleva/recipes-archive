@@ -80,16 +80,6 @@ ingredients:
     fdcId: 91000076
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 245
@@ -100,7 +90,7 @@ nutrition:
     carbs_g: 17.5
     fiber_g: 2.4
     sugar_g: 10.7
-    sodium_mg: 301
+    sodium_mg: 276
     availableCarb_g: 15.1
   glycemic:
     gi: 46
@@ -121,15 +111,15 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 8.3
+    nrf: 8.7
     nr: 38.7
-    lim: 30.5
+    lim: 30
     penalties:
       satFat: 18
       freeSugar: 7.1
-      sodium: 5.3
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "eggs"
@@ -201,7 +191,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200-205 °C. Line a baking tray (about 30 × 40 cm) with baking paper.
 2. Separate the eggs. Put the yolks in a bowl and the whites in a tall container for whisking. In a large bowl, mix the desiccated coconut, potato starch, cocoa powder and baking powder.
-3. Add 1 tbsp honey to the yolks and beat well. Add a pinch of salt to the whites and whisk to stiff peaks (about 3 minutes). Stir the yolks into the cocoa mixture, then gently fold in the beaten whites.
+3. Add 1 tbsp honey to the yolks and beat well. Whisk the whites to stiff peaks (about 3 minutes). Stir the yolks into the cocoa mixture, then gently fold in the beaten whites.
 4. Spread the batter evenly on the prepared tray and bake for 8-9 minutes at 200-205 °C.
 5. After baking, let the sponge cool at room temperature for at least 30 minutes. Meanwhile, mix the filling in a bowl: the quark and the remaining 2 tbsp honey.
 6. Cut the cooled sponge in half. Spread one half with the quark cream, then cover it with the other half. Put the cake in the freezer for 35-40 minutes so it slices more easily.

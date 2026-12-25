@@ -119,16 +119,6 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp salt
-    group: Fat and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 pinch ground black pepper
     group: Fat and seasoning
     quantity: 1
@@ -167,7 +157,7 @@ nutrition:
     carbs_g: 44.6
     fiber_g: 4.8
     sugar_g: 6.2
-    sodium_mg: 1516
+    sodium_mg: 944
     availableCarb_g: 39.8
   glycemic:
     gi: 60
@@ -178,8 +168,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 71
   nutriScore:
-    grade: C
-    points: 4
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -189,15 +179,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 2
-    band: poor
-    nrf: 14.4
+    score: 3
+    band: low
+    nrf: 21.9
     nr: 37.7
-    lim: 23.4
+    lim: 15.8
     penalties:
       satFat: 2.8
       freeSugar: 0.4
-      sodium: 20.1
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "whole-wheat baguette"
@@ -222,7 +212,7 @@ nutrition:
     zinc: 22
     potassium: 19
     vitE: 16
-    manganese: 16
+    manganese: 15
     magnesium: 14
     vitC: 13
     iron: 12
@@ -281,7 +271,7 @@ createdAt: "2026-12-22"
 2. Heat the 2 tablespoons of olive oil in a heavy-based pot. Add the mushrooms and fry over high heat for 6–8 minutes until their juices have evaporated and they are nicely golden brown.
 3. Push the mushrooms to the side of the pot, add the remaining 1½ tablespoons of olive oil to the centre with the chopped shallots and garlic. Sweat for 2–3 minutes until translucent, then stir in the tomato paste and cook for another minute so it caramelises.
 4. Pour the 200 ml of vegetable broth and the red wine vinegar over the vegetables and boil briskly to reduce by half (about 3–4 minutes), until it turns into a thick, glossy glaze on the mushrooms.
-5. Pour in the warm 800 ml of vegetable broth, add the thyme sprigs and bay leaves, then season with salt and freshly ground black pepper.
+5. Pour in the warm 800 ml of vegetable broth, add the thyme sprigs and bay leaves, then season with freshly ground black pepper.
 6. Bring the soup to the boil, then lower the heat and simmer, half covered, for 15–18 minutes so the deep flavours come together.
 7. Take the soup off the heat and remove the thyme sprigs and bay leaves. Stir in two-thirds of the finely chopped fresh parsley.
 8. Slice the baguette and toast it until crisp in a frying pan or the oven. Ladle the hot mushroom soup into deep plates, sprinkle with the remaining parsley and serve with the crisp toasted baguette.

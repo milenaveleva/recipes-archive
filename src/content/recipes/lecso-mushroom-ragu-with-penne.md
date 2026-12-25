@@ -87,16 +87,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Ingredients
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: ½ tsp black pepper
     group: Ingredients
     quantity: 0.5
@@ -127,7 +117,7 @@ nutrition:
     carbs_g: 71.8
     fiber_g: 10.3
     sugar_g: 8.2
-    sodium_mg: 586
+    sodium_mg: 14
     availableCarb_g: 61.5
   glycemic:
     gi: 45
@@ -139,25 +129,25 @@ nutrition:
     measuredGiPct: 84
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.6
-    nr: 53.7
-    lim: 8.1
+    score: 7
+    band: high
+    nrf: 51.8
+    nr: 53.6
+    lim: 1.9
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 6.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -179,7 +169,7 @@ nutrition:
     zinc: 32
     thiamin: 30
     phosphorus: 29
-    magnesium: 28
+    magnesium: 27
     folate: 21
     iron: 19
     vitE: 16
@@ -237,8 +227,8 @@ createdAt: "2026-12-22"
 
 1. Prepare the vegetables: finely chop the onion and garlic, slice the mushrooms, and dice the wax peppers and tomatoes.
 2. Heat the olive oil in a deep frying pan. Add the onion and soften it over low heat until translucent. Add the crushed garlic and fry for 1 minute.
-3. Take the pan off the heat, sprinkle in the sweet paprika and stir well, then add the diced peppers and tomatoes. Return to the heat, season with salt and pepper and cook, covered, for 8–10 minutes until you have a juicy lecsó base.
+3. Take the pan off the heat, sprinkle in the sweet paprika and stir well, then add the diced peppers and tomatoes. Return to the heat, season with pepper and cook, covered, for 8–10 minutes until you have a juicy lecsó base.
 4. Add the sliced mushrooms to the lecsó base and cook uncovered over medium heat for another 6–8 minutes, until the mushrooms soften and the sauce thickens slightly.
-5. Meanwhile, cook the penne in plenty of salted boiling water until al dente, following the packet instructions, then drain, keeping back a ladleful of the cooking water.
+5. Meanwhile, cook the penne in boiling water until al dente, following the packet instructions, then drain, keeping back a ladleful of the cooking water.
 6. Stir the cooked pasta into the mushroom lecsó ragù (adding a little pasta water if needed for a saucier result), sprinkle with freshly chopped parsley and serve hot.
 7. Grate a little Parmesan or smoked cheese on top when serving for an even richer flavour.

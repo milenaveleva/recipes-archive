@@ -43,16 +43,6 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: baked
-  - raw: 2 tsp salt
-    group: Dough
-    quantity: 2
-    unit: tsp
-    item: salt
-    grams: 12
-    milliliters: 9.85784
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 2 tbsp sunflower oil
     group: Dough
     quantity: 2
@@ -141,7 +131,7 @@ nutrition:
     carbs_g: 100.1
     fiber_g: 15.4
     sugar_g: 4.3
-    sodium_mg: 2335
+    sodium_mg: 1191
     availableCarb_g: 84.8
   glycemic:
     gi: 65
@@ -152,26 +142,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: D
-    points: 13
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 2
-    band: poor
-    nrf: 19.4
+    score: 3
+    band: low
+    nrf: 25.2
     nr: 40
-    lim: 20.7
+    lim: 14.8
     penalties:
       satFat: 8.6
       freeSugar: 0.2
-      sodium: 12
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -192,7 +182,7 @@ nutrition:
     thiamin: 59
     magnesium: 49
     niacin: 48
-    calcium: 44
+    calcium: 43
     vitB6: 35
     iron: 35
     folate: 33
@@ -255,9 +245,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir the honey into the lukewarm water, then crumble in the fresh yeast and leave it to activate for 5–10 minutes.
-2. Sift the flour into a large bowl, stir in the salt, then pour in the activated yeast water and the sunflower oil.
+2. Sift the flour into a large bowl, then pour in the activated yeast water and the sunflower oil.
 3. Knead into a smooth, elastic dough (about 8–10 minutes by hand, 5 minutes by machine). Cover with a clean tea towel and leave to rise in a warm place until doubled, about 45–50 minutes.
-4. Mix the sour cream with the crushed garlic and a pinch of salt. Slice the red onions into thin half-rings, grate the smoked cheese and finely chop the dill.
+4. Mix the sour cream with the crushed garlic. Slice the red onions into thin half-rings, grate the smoked cheese and finely chop the dill.
 5. Turn the risen dough out onto a floured surface, then roll it out or pat it by hand into a large tray lined with baking paper.
 6. Spread evenly with the garlic sour cream, crumble over the sheep curd cheese and scatter with the onion slices and the grated smoked cheese.
 7. Bake in an oven preheated to 220 °C for 18–22 minutes, until the edge of the dough is golden brown and crisp and the cheese has melted and browned.

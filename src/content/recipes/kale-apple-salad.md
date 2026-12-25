@@ -49,15 +49,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp sea salt
-    quantity: 0.5
-    unit: tsp
-    item: sea salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -103,7 +94,7 @@ nutrition:
     carbs_g: 50.4
     fiber_g: 12.4
     sugar_g: 30.7
-    sodium_mg: 421
+    sodium_mg: 40
     availableCarb_g: 36.9
   glycemic:
     gi: 45
@@ -115,25 +106,25 @@ nutrition:
     measuredGiPct: 50
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 58.1
-    nr: 68.1
-    lim: 10
+    nrf: 62.5
+    nr: 68
+    lim: 5.5
     penalties:
       satFat: 3.2
       freeSugar: 1.9
-      sodium: 5
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "pecans"
@@ -146,7 +137,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 308
-    manganese: 95
+    manganese: 94
     vitC: 90
     copper: 52
     riboflavin: 36
@@ -157,7 +148,7 @@ nutrition:
     vitB6: 22
     vitE: 20
     potassium: 17
-    calcium: 16
+    calcium: 15
     magnesium: 15
     zinc: 15
     niacin: 14
@@ -213,6 +204,6 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Put the kale, avocado, honey, lemon juice, salt and pepper in a large bowl.
+1. Put the kale, avocado, honey, lemon juice and pepper in a large bowl.
 2. Massage the avocado into the leaves with your hands until the kale softens and darkens.
 3. Add the pecans, cranberries and apples, mix well and serve.

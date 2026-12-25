@@ -96,15 +96,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: ½ tsp black pepper
     quantity: 0.5
     unit: tsp
@@ -124,7 +115,7 @@ nutrition:
     carbs_g: 46.5
     fiber_g: 11.5
     sugar_g: 7.3
-    sodium_mg: 225
+    sodium_mg: 35
     availableCarb_g: 35
   glycemic:
     gi: 36
@@ -136,25 +127,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 3
     band: low
-    nrf: 20.6
+    nrf: 21.7
     nr: 26.7
-    lim: 6.1
+    lim: 5
     penalties:
       satFat: 4.6
       freeSugar: 0.2
-      sodium: 1.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -236,5 +227,5 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain.
-2. Put the cooked chickpeas into a blender with the tahini, garlic, a few drops of citrus juice, cumin and a little curry powder, then blend until completely smooth. Taste and add more salt or spices if needed.
+2. Put the cooked chickpeas into a blender with the tahini, garlic, a few drops of citrus juice, cumin and a little curry powder, then blend until completely smooth. Taste and add spices if needed.
 3. Serve with whole-wheat pita or flatbread, some iceberg lettuce and olive oil.

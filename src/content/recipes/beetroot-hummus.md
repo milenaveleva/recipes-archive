@@ -76,13 +76,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: salt, to taste
-    item: salt
-    note: to taste
-    grams: 3
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: raw
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -100,7 +93,7 @@ nutrition:
     carbs_g: 43
     fiber_g: 9.9
     sugar_g: 13.9
-    sodium_mg: 695
+    sodium_mg: 123
     availableCarb_g: 33
   glycemic:
     gi: 45
@@ -112,25 +105,25 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -1
+    points: -5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 4
-    band: low
-    nrf: 26.7
+    score: 5
+    band: moderate
+    nrf: 33
     nr: 38
-    lim: 11.3
+    lim: 5.1
     penalties:
       satFat: 3.6
       freeSugar: 0.1
-      sodium: 7.6
+      sodium: 1.4
     coverage: 1
     energySources:
       - name: "chickpeas"
@@ -207,8 +200,8 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Soak the dried chickpeas in plenty of cold water overnight (8–12 hours). Drain, cover with fresh water, bring to the boil and simmer for 60–90 minutes until tender, then drain, keeping a little of the cooking liquid.
-2. Meanwhile, boil the unpeeled beetroot in salted water for 40–60 minutes until tender, then cool, peel and chop it.
-3. Put the cooked beetroot, cooked chickpeas, tahini, lemon juice, salt and pepper in a food processor (or a high-powered blender). Start blending.
+2. Meanwhile, boil the unpeeled beetroot in water for 40–60 minutes until tender, then cool, peel and chop it.
+3. Put the cooked beetroot, cooked chickpeas, tahini, lemon juice and pepper in a food processor (or a high-powered blender). Start blending.
 4. Gradually add the 2 tablespoons of olive oil while blending. When the hummus starts to get creamy but is still a little thick, add the 3-4 ice cubes, which make it even creamier.
 5. Blend until you get a completely smooth, uniform mixture. If it is too thick, add 1-2 tablespoons of water or some of the reserved chickpea cooking liquid.
 6. Sprinkle the top with roughly chopped walnuts.

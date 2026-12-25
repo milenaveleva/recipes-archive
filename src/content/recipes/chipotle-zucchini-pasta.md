@@ -85,13 +85,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: sea salt, to taste
-    item: sea salt
-    note: to taste
-    grams: 1
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 3 medium zucchini, spiralized
     quantity: 3
     unit: medium
@@ -120,7 +113,7 @@ nutrition:
     carbs_g: 23.2
     fiber_g: 7
     sugar_g: 12.9
-    sodium_mg: 429
+    sodium_mg: 238
     availableCarb_g: 16.2
   glycemic:
     gi: 26
@@ -144,13 +137,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 104.4
+    nrf: 109.1
     nr: 119.9
-    lim: 15.5
+    lim: 10.8
     penalties:
       satFat: 4.3
       freeSugar: 0.7
-      sodium: 10.5
+      sodium: 5.8
     coverage: 1
     energySources:
       - name: "mashed avocado"
@@ -229,9 +222,9 @@ createdAt: "2026-11-26"
 ## Method
 
 1. Spiralize the zucchini into noodles.
-2. Blend the avocado, almond milk, chipotle seasoning, garlic, onion powder, tomato paste, crushed tomatoes, lemon juice and salt until smooth. It should be thick but pourable; loosen with a little more almond milk if needed.
+2. Blend the avocado, almond milk, chipotle seasoning, garlic, onion powder, tomato paste, crushed tomatoes and lemon juice until smooth. It should be thick but pourable; loosen with a little more almond milk if needed.
 3. Warm the sauce gently in a large saucepan without letting it get hot, which makes it gluey.
 4. Add the zucchini noodles and toss until coated.
 5. Divide between bowls, scatter with cilantro and serve straight away.
-6. For a heartier bowl, use 225 g dry brown rice noodles, cooked in salted water and drained, in place of the zucchini.
+6. For a heartier bowl, use 225 g dry brown rice noodles, cooked in water and drained, in place of the zucchini.
 7. Add up to 1 tsp chipotle seasoning for more heat.

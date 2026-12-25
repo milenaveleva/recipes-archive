@@ -138,16 +138,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch salt
-    group: Ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 596
@@ -158,7 +148,7 @@ nutrition:
     carbs_g: 71.3
     fiber_g: 6.7
     sugar_g: 7.4
-    sodium_mg: 196
+    sodium_mg: 120
     availableCarb_g: 64.6
   glycemic:
     gi: 58
@@ -175,20 +165,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
     score: 6
     band: moderate
-    nrf: 42.7
+    nrf: 43.2
     nr: 46.3
-    lim: 3.6
+    lim: 3.1
     penalties:
       satFat: 2.2
       freeSugar: 0
-      sodium: 1.4
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "couscous"
@@ -267,8 +257,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the couscous in a bowl, pour over 320 ml boiling water, season with salt, cover and leave until it has swollen.
+1. Put the couscous in a bowl, pour over 320 ml boiling water, cover and leave until it has swollen.
 2. Cut the zucchini and tomato into small cubes (seed the zucchini if it is not young). Finely chop the red onion and thinly slice the garlic. Seed and chop the chilli.
-3. Heat the olive oil in a frying pan and briefly fry the onion, zucchini and garlic. Stir them into the couscous. Add the diced tomato, chopped parsley and chilli. Season with fresh lime juice and salt to taste.
-4. Preheat the oven to 180 °C. Pat the cod dry and season with salt and pepper. Heat the sunflower oil in an ovenproof frying pan and lay the fish in it skin side down. Fry over moderate heat for 4 minutes, then put the pan on the top shelf of the oven and bake for another 4–5 minutes, depending on the thickness of the fillet.
+3. Heat the olive oil in a frying pan and briefly fry the onion, zucchini and garlic. Stir them into the couscous. Add the diced tomato, chopped parsley and chilli. Season with fresh lime juice.
+4. Preheat the oven to 180 °C. Pat the cod dry and season with pepper. Heat the sunflower oil in an ovenproof frying pan and lay the fish in it skin side down. Fry over moderate heat for 4 minutes, then put the pan on the top shelf of the oven and bake for another 4–5 minutes, depending on the thickness of the fillet.
 5. Don't overcook the fish so it stays juicy. It is done when the flesh separates easily into flakes.

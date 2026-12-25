@@ -71,16 +71,6 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Seasoning
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Seasoning
     quantity: 1
@@ -111,7 +101,7 @@ nutrition:
     carbs_g: 36.5
     fiber_g: 1.5
     sugar_g: 1.5
-    sodium_mg: 338
+    sodium_mg: 300
     availableCarb_g: 35
   glycemic:
     gi: 45
@@ -135,13 +125,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.9
+    nrf: 12.2
     nr: 23.9
-    lim: 11.9
+    lim: 11.7
     penalties:
       satFat: 9.5
       freeSugar: 0.1
-      sodium: 2.4
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "sheet whole-wheat puff pastry"
@@ -225,7 +215,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (180 °C fan). Unroll the puff pastry on its baking paper and lay it on a baking tray. With a knife, lightly score a border about 1.5–2 cm wide around the edges, and prick the inside with a fork.
-2. In a bowl, mix the ricotta, the sour cream, 1 egg, the crushed garlic, the finely grated lemon zest and a few drops of lemon juice. Season with salt and ground black pepper, then fold in half of the chopped dill.
+2. In a bowl, mix the ricotta, the sour cream, 1 egg, the crushed garlic, the finely grated lemon zest and a few drops of lemon juice. Season with ground black pepper, then fold in half of the chopped dill.
 3. Spread the creamy ricotta mixture inside the scored border. Scatter the diced fresh salmon evenly over the cream.
 4. Brush the free edges of the pastry with the remaining beaten egg. Bake for 20–25 minutes, until the pastry edge is golden and crisp and the salmon is cooked through.
 5. Take the tart out of the oven, sprinkle with the remaining dill, drizzle with a little more fresh lemon juice, then slice and serve warm.

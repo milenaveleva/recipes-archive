@@ -87,16 +87,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: raw
-  - raw: ¼ tsp sea salt (optional)
-    quantity: 0.25
-    unit: tsp
-    item: sea salt
-    note: optional
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
   - raw: 1 tbsp cold water (optional)
     quantity: 1
     unit: tbsp
@@ -124,7 +114,7 @@ nutrition:
     carbs_g: 35.6
     fiber_g: 13.1
     sugar_g: 13.3
-    sodium_mg: 301
+    sodium_mg: 15
     availableCarb_g: 22.5
   glycemic:
     gi: 35
@@ -136,25 +126,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: A
-    points: -8
+    points: -9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
     score: 9
     band: excellent
-    nrf: 116.8
-    nr: 124.9
-    lim: 8.1
+    nrf: 123.2
+    nr: 124.8
+    lim: 1.6
     penalties:
       satFat: 0.5
       freeSugar: 0.8
-      sodium: 6.7
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "frozen green peas"
@@ -231,5 +221,5 @@ updatedAt: "2026-12-22"
 ## Method
 
 1. Toss the peas in a dry frying pan over medium-high heat for 3 to 5 minutes, until hot and bright green; stop before they dull.
-2. Tip them into a food processor with the lemon juice, cilantro, onion powder, garlic, paprika, cumin, cayenne and salt and blend on high until as smooth as you can get it, adding a spoonful of cold water if needed. Taste and adjust the seasoning.
+2. Tip them into a food processor with the lemon juice, cilantro, onion powder, garlic, paprika, cumin and cayenne and blend on high until as smooth as you can get it, adding a spoonful of cold water if needed. Taste and adjust the seasoning.
 3. Serve straight away with raw vegetables for dipping, or keep in the fridge.

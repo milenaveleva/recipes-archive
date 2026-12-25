@@ -90,16 +90,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Seasoning and fat
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Seasoning and fat
     quantity: 1
@@ -140,7 +130,7 @@ nutrition:
     carbs_g: 14.1
     fiber_g: 3.4
     sugar_g: 6.2
-    sodium_mg: 1148
+    sodium_mg: 576
     availableCarb_g: 9.3
   glycemic:
     gi: 29
@@ -151,8 +141,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -162,15 +152,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.2
+    score: 7
+    band: high
+    nrf: 49.5
     nr: 67.4
-    lim: 30.2
+    lim: 17.8
     penalties:
       satFat: 5
       freeSugar: 0.4
-      sodium: 24.8
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -250,9 +240,9 @@ createdAt: "2026-12-22"
 
 1. Prepare the vegetables: break the cauliflower into small florets, slice the mushrooms and finely chop the shallots and garlic.
 2. Heat the 1 tablespoon olive oil with half of the remaining olive oil in a deep saucepan. Add the chopped shallots and cook over medium heat for about 3–4 minutes until translucent. Add the crushed garlic and thyme and fry for another minute until fragrant.
-3. Add most of the sliced mushrooms (keep a few back for serving) and the cauliflower florets. Fry together for 4–5 minutes until the mushrooms colour lightly. Season with salt and pepper.
+3. Add most of the sliced mushrooms (keep a few back for serving) and the cauliflower florets. Fry together for 4–5 minutes until the mushrooms colour lightly. Season with pepper.
 4. Pour in the vegetable broth, bring to the boil, then lower the heat, cover and simmer gently for about 15–20 minutes, until the cauliflower is completely tender.
-5. Take the soup off the heat, add the plant-based cream and a pinch of freshly grated nutmeg, and blend with a stick blender until completely smooth and silky. Taste and adjust with a little more salt or pepper if needed.
+5. Take the soup off the heat, add the plant-based cream and a pinch of freshly grated nutmeg, and blend with a stick blender until completely smooth and silky. Taste and adjust with pepper if needed.
 6. Heat the rest of the olive oil in a small frying pan and fry the reserved mushroom slices until golden and crisp. Ladle the hot, creamy soup into bowls and garnish with the browned mushrooms and a little thyme.
 7. For an even silkier texture, pass the soup through a fine sieve after blending.
 8. Serve with crisp toasted whole-wheat baguette slices or Parmesan shavings.

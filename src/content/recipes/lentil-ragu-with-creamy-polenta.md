@@ -159,16 +159,6 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 522
@@ -179,7 +169,7 @@ nutrition:
     carbs_g: 98.8
     fiber_g: 15.8
     sugar_g: 11.7
-    sodium_mg: 316
+    sodium_mg: 265
     availableCarb_g: 80.8
   glycemic:
     gi: 45
@@ -203,13 +193,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 53.2
+    nrf: 53.6
     nr: 57.2
-    lim: 4
+    lim: 3.6
     penalties:
       satFat: 1.1
       freeSugar: 0.3
-      sodium: 2.6
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "brown lentils"
@@ -292,7 +282,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Soak the lentils for at least 1 hour. Drain off the soaking water, then cook them in fresh, lightly salted water for about 15–20 minutes until tender. Take care not to overcook them.
+1. Soak the lentils for at least 1 hour. Drain off the soaking water, then cook them in fresh water for about 15–20 minutes until tender. Take care not to overcook them.
 2. Prepare the vegetables. Cut the carrots and celeriac into small dice and chop the onion. Pour hot water over the dried mushrooms, leave to stand, then drain.
-3. Heat the oil in a frying pan, add the onion, carrot and celeriac and fry for a few minutes. Stir in the tomato paste, the chopped tomatoes and the mushrooms. Season with soy sauce, Worcestershire sauce, thyme, salt and pepper. Simmer for 10–15 minutes, topping up with water as needed. Finally stir in the cooked lentils and the crushed garlic. Bring to the boil for a minute.
-4. Bring the cornmeal to the boil in 900 ml of lightly salted water. Cook, stirring constantly, until creamy and tender. Serve the lentil ragù with the hot polenta.
+3. Heat the oil in a frying pan, add the onion, carrot and celeriac and fry for a few minutes. Stir in the tomato paste, the chopped tomatoes and the mushrooms. Season with soy sauce, Worcestershire sauce, thyme and pepper. Simmer for 10–15 minutes, topping up with water as needed. Finally stir in the cooked lentils and the crushed garlic. Bring to the boil for a minute.
+4. Bring the cornmeal to the boil in 900 ml of water. Cook, stirring constantly, until creamy and tender. Serve the lentil ragù with the hot polenta.

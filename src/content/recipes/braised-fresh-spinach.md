@@ -76,16 +76,6 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 159
@@ -96,7 +86,7 @@ nutrition:
     carbs_g: 16.4
     fiber_g: 6.7
     sugar_g: 2.9
-    sodium_mg: 298
+    sodium_mg: 260
     availableCarb_g: 9.7
   glycemic:
     gi: 27
@@ -120,13 +110,13 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 239.6
+    nrf: 240.6
     nr: 252.7
-    lim: 13.1
+    lim: 12.1
     penalties:
       satFat: 4.6
       freeSugar: 0.4
-      sodium: 8.1
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "fresh spinach"
@@ -209,7 +199,7 @@ createdAt: "2026-12-22"
 1. Wash the spinach leaves thoroughly in cold water, remove the thicker stalks and let them drain. Finely chop the onion and garlic.
 2. Heat the olive oil in a pan over medium heat and sweat the onion until translucent. Reduce the heat, add the garlic and stir for 1 minute.
 3. Add the spinach, mix well and braise under a lid for 1 minute. Take off the lid, stir and cook for another minute. Then roughly blend or chop the spinach. Add the eggs and the breadcrumbs, stir and heat through for 1 minute.
-4. Season with salt and freshly ground black pepper and mix well.
+4. Season with freshly ground black pepper and mix well.
 5. Soak the spinach in cold water in a deep bowl so the sand and soil settle at the bottom. Change the water several times.
 6. Heat the spinach only briefly: long cooking makes it lose its bright green colour and turn grey.
 7. If you are not serving it straight away, stir in a little plant-based cooking cream (about 80 ml) so it keeps its nice green colour.

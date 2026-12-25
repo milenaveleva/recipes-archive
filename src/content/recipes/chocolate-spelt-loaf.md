@@ -82,16 +82,6 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: baked
-  - raw: 1 pinch salt
-    group: Main ingredients
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 185
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 28.5
     fiber_g: 3.4
     sugar_g: 8.6
-    sodium_mg: 114
+    sodium_mg: 97
     availableCarb_g: 25.1
   glycemic:
     gi: 58
@@ -125,13 +115,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.6
+    nrf: 17
     nr: 35.3
-    lim: 18.6
+    lim: 18.2
     penalties:
       satFat: 7.7
       freeSugar: 8.2
-      sodium: 2.7
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"

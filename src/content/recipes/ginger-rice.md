@@ -75,15 +75,6 @@ ingredients:
     fdcId: 81016025
     matchConfidence: high
     cooking: boiled
-  - raw: ¼ tsp salt
-    quantity: 0.25
-    unit: tsp
-    item: salt
-    grams: 1.5
-    milliliters: 1.23223
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: boiled
 nutrition:
   perServing:
     energyKcal: 310
@@ -94,7 +85,7 @@ nutrition:
     carbs_g: 58
     fiber_g: 2.7
     sugar_g: 2.1
-    sodium_mg: 311
+    sodium_mg: 168
     availableCarb_g: 55.4
   glycemic:
     gi: 69
@@ -105,26 +96,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 2
-    band: poor
-    nrf: 19
+    score: 3
+    band: low
+    nrf: 21
     nr: 25.3
-    lim: 6.3
+    lim: 4.3
     penalties:
       satFat: 1.1
       freeSugar: 0.8
-      sodium: 4.4
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "Japanese short-grain brown rice"
@@ -192,7 +183,7 @@ updatedAt: "2026-06-28"
 3. Boil some water in a small saucepan and pour the boiling water onto 1 piece aburaage (deep-fried tofu pouch) set in a strainer in the sink. This step will rinse off the manufacturer’s oil and improve the flavor.
 4. Cut the aburaage in half lengthwise, then slice crosswise into thin strips.
 5. Peel 2 inches ginger and cut it into julienned pieces.
-6. In a 2-cup measuring cup, mix all the ingredients for the seasonings: 1 Tbsp soy sauce, 1 Tbsp sake, 1 Tbsp mirin, and ¼ tsp Diamond Crystal kosher salt. Then, add 1¾ cups water to the seasonings so that the liquid totals about 2 cups or 480 ml (brown rice needs more liquid than white rice).
+6. In a 2-cup measuring cup, mix all the ingredients for the seasonings: 1 Tbsp soy sauce, 1 Tbsp sake and 1 Tbsp mirin. Then, add 1¾ cups water to the seasonings so that the liquid totals about 2 cups or 480 ml (brown rice needs more liquid than white rice).
 7. Place the well-drained rice into the rice cooker. No rice cooker? You can also make rice in a pot over the stove, Instant Pot, or donabe. Pour the measured liquid into the rice cooker and mix well. Then, scatter the ginger and aburaage on top of the rice. Do not mix. The rice will not cook evenly if mixed with other ingredients.
 8. Soak the rice for 20–30 minutes. Then, start cooking. Select the Brown Rice option if you have it. When the rice cooker turns off, let the rice steam for another 10 minutes before opening the lid. Fluff the rice with a rice paddle and serve.
 9. You can keep the leftovers in an airtight container and store it n the freezer for up to a month.

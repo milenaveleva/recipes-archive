@@ -137,16 +137,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: ⅓ tsp salt
-    group: Pantry
-    quantity: 0.333
-    unit: tsp
-    item: salt
-    grams: 2
-    milliliters: 1.64133036
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 594
@@ -157,7 +147,7 @@ nutrition:
     carbs_g: 47.8
     fiber_g: 8.9
     sugar_g: 7.8
-    sodium_mg: 867
+    sodium_mg: 676
     availableCarb_g: 38.8
   glycemic:
     gi: 44
@@ -174,20 +164,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
     score: 4
     band: low
-    nrf: 29.3
+    nrf: 30.7
     nr: 46.8
-    lim: 17.4
+    lim: 16.1
     penalties:
       satFat: 10.4
       freeSugar: 0.7
-      sodium: 6.3
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat pitas"
@@ -270,7 +260,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Dice the tomatoes finely. Mix them with the finely chopped red onion, the chopped coriander and 2 tablespoons of lime juice. Season with salt and pepper, then chill so the flavours can blend.
+1. Dice the tomatoes finely. Mix them with the finely chopped red onion, the chopped coriander and 2 tablespoons of lime juice. Season with pepper, then chill so the flavours can blend.
 2. Slice the avocados and coarsely grate the cheddar. Mix the Greek yogurt and the pickled jalapeños with the remaining lime juice.
-3. In a bowl, beat the eggs with the ketchup and a little salt. In a frying pan brushed with the olive oil, cook thin layers of omelette over medium heat. Roll them up using the Japanese tamagoyaki technique: roll the first layer to the edge of the pan, pour in the next portion of egg underneath, then keep rolling. Repeat until the egg is used up. Cut the finished omelette into strips.
+3. In a bowl, beat the eggs with the ketchup. In a frying pan brushed with the olive oil, cook thin layers of omelette over medium heat. Roll them up using the Japanese tamagoyaki technique: roll the first layer to the edge of the pan, pour in the next portion of egg underneath, then keep rolling. Repeat until the egg is used up. Cut the finished omelette into strips.
 4. Preheat the oven to 230 °C. Sprinkle the pitas with a little water and bake them on a tray lined with baking paper for about 5 minutes. Cut a pocket into each pita and, while still hot, sprinkle in the cheese so that it melts. Fill with the omelette strips, avocado and tomato salsa. Drizzle with the lime yogurt and serve immediately.

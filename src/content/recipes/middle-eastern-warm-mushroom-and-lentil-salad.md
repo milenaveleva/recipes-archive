@@ -115,16 +115,6 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Dressing and spices
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Dressing and spices
     quantity: 1
@@ -145,7 +135,7 @@ nutrition:
     carbs_g: 49.7
     fiber_g: 9.5
     sugar_g: 4.4
-    sodium_mg: 1063
+    sodium_mg: 491
     availableCarb_g: 40.3
   glycemic:
     gi: 32
@@ -157,25 +147,25 @@ nutrition:
     measuredGiPct: 82
   nutriScore:
     grade: A
-    points: -2
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
+    score: 5
+    band: moderate
+    nrf: 32.2
     nr: 42.3
-    lim: 14.7
+    lim: 10.1
     penalties:
       satFat: 6
       freeSugar: 0.1
-      sodium: 8.6
+      sodium: 4
     coverage: 1
     energySources:
       - name: "green lentils"
@@ -261,11 +251,11 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Rinse the lentils well under cold running water, then put them in a small saucepan with twice their volume of lightly salted water. Bring to the boil, then cover and simmer over low heat for about 18–20 minutes, until tender but still with a pleasant bite. Drain and let cool until lukewarm.
+1. Rinse the lentils well under cold running water, then put them in a small saucepan with twice their volume of water. Bring to the boil, then cover and simmer over low heat for about 18–20 minutes, until tender but still with a pleasant bite. Drain and let cool until lukewarm.
 2. Meanwhile, toast the walnuts in a dry frying pan over medium heat for 2–3 minutes until fragrant and lightly golden. Tip them onto a chopping board and chop roughly once cooled.
 3. Clean the mushrooms and cut them into thick slices or quarters. Slice the red onion into thin half-moons and finely chop the garlic.
-4. Heat 2 tbsp of the olive oil in a large frying pan. Add the red onion and fry for 3–4 minutes until soft. Add the sliced mushrooms and fry over high heat, shaking the pan, for another 5–6 minutes until nicely browned. Finally stir in the chopped garlic, the cumin, salt and freshly ground black pepper, fry for 1 more minute, then take off the heat.
-5. In a small bowl, whisk the remaining olive oil with the freshly squeezed lemon juice and a pinch of salt and pepper.
+4. Heat 2 tbsp of the olive oil in a large frying pan. Add the red onion and fry for 3–4 minutes until soft. Add the sliced mushrooms and fry over high heat, shaking the pan, for another 5–6 minutes until nicely browned. Finally stir in the chopped garlic, the cumin and freshly ground black pepper, fry for 1 more minute, then take off the heat.
+5. In a small bowl, whisk the remaining olive oil with the freshly squeezed lemon juice and a pinch of pepper.
 6. In a large salad bowl, combine the lukewarm lentils, the baby spinach and the chopped parsley. Pour over the lemon dressing and toss gently so the spinach just wilts slightly from the warmth of the lentils.
 7. Pile the warm fried mushrooms and onion on top, crumble over the salty feta and scatter with the toasted walnuts. Serve lukewarm as a main course.
 8. Taste the lentils as they cook: they are best in a salad when they stay firm and separate rather than falling apart.

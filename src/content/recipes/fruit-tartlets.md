@@ -66,16 +66,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: ½ tsp salt
-    group: For the pastry
-    quantity: 0.5
-    unit: tsp
-    item: salt
-    grams: 3
-    milliliters: 2.46446
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 250 ml oat milk, unsweetened
     group: For the vanilla pudding
     quantity: 250
@@ -168,7 +158,7 @@ nutrition:
     carbs_g: 34.5
     fiber_g: 3.6
     sugar_g: 13.5
-    sodium_mg: 141
+    sodium_mg: 14
     availableCarb_g: 30.8
   glycemic:
     gi: 64
@@ -191,13 +181,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.3
+    nrf: 16.3
     nr: 25.6
-    lim: 11.2
+    lim: 9.3
     penalties:
       satFat: 3.7
       freeSugar: 5.4
-      sodium: 2.1
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -264,7 +254,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the flour, honey, vanilla extract, salt and chilled olive oil in the bowl of a food processor. Pulse a few times until the mixture is crumbly.
+1. Put the flour, honey, vanilla extract and chilled olive oil in the bowl of a food processor. Pulse a few times until the mixture is crumbly.
 2. Add half the oat milk and keep mixing until the dough comes together in a ball. If needed, add a little more oat milk, a drop at a time, until the dough is pliable but not sticky. You may not need all of it.
 3. Use a mini muffin tin (24 holes). With a small ice-cream or cookie scoop, put 1 tablespoon of dough into each hole. Press it in evenly so it covers the base and sides.
 4. Chill the tin in the fridge for at least 30 minutes so the dough is well cooled.

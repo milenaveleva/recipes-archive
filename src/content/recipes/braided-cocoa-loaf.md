@@ -99,16 +99,6 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: ¾ tsp salt
-    group: Pantry staples
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
 nutrition:
   perServing:
     energyKcal: 208
@@ -119,7 +109,7 @@ nutrition:
     carbs_g: 31.7
     fiber_g: 4.3
     sugar_g: 6
-    sodium_mg: 133
+    sodium_mg: 6
     availableCarb_g: 27.4
   glycemic:
     gi: 64
@@ -130,8 +120,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 66
   nutriScore:
-    grade: C
-    points: 7
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -140,15 +130,15 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.1
+    score: 3
+    band: low
+    nrf: 21.8
     nr: 30.5
-    lim: 11.4
+    lim: 8.7
     penalties:
       satFat: 3.3
       freeSugar: 5.3
-      sodium: 2.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -215,7 +205,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Stir 1 teaspoon of the honey into the lukewarm oat milk, crumble in the yeast and set aside to activate (about 5-10 minutes).
-2. Sift the flours into a large bowl or the bowl of a stand mixer. Add half of the remaining honey, the salt, a third of the olive oil, the egg yolk, 200-250 ml water, the vanilla extract, some grated lemon zest and finally the activated yeast. Knead by hand or machine. If the dough is too sticky add a little flour; if too dry, loosen it with a little oat milk.
+2. Sift the flours into a large bowl or the bowl of a stand mixer. Add half of the remaining honey, a third of the olive oil, the egg yolk, 200-250 ml water, the vanilla extract, some grated lemon zest and finally the activated yeast. Knead by hand or machine. If the dough is too sticky add a little flour; if too dry, loosen it with a little oat milk.
 3. Cover the kneaded dough with a clean tea towel and leave in a warm, draught-free place until doubled (30-45 minutes).
 4. Knead the risen dough lightly on a floured surface and divide into 3 pieces. Knead each piece, shape into a ball, cover with a clean tea towel and rest for 10 minutes.
 5. Roll out each ball, brush with olive oil and spread with the cocoa powder mixed with the rest of the honey. Roll each up from the long side, lightly wetting the edge so the dough sticks.

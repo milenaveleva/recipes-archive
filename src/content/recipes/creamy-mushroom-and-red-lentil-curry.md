@@ -130,16 +130,6 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tsp salt
-    group: Spices and oil
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 320 g brown basmati rice, dry
     group: Side
     quantity: 320
@@ -181,7 +171,7 @@ nutrition:
     carbs_g: 109.4
     fiber_g: 11.9
     sugar_g: 9.8
-    sodium_mg: 778
+    sodium_mg: 206
     availableCarb_g: 97.4
   glycemic:
     gi: 52
@@ -192,8 +182,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 85
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -205,13 +195,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.7
+    nrf: 30.3
     nr: 38.6
-    lim: 11.9
+    lim: 8.2
     penalties:
       satFat: 6.9
       freeSugar: 0
-      sodium: 5
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -232,7 +222,7 @@ nutrition:
     pantothenicAcid: 45
     phosphorus: 44
     magnesium: 42
-    zinc: 42
+    zinc: 41
     riboflavin: 35
     vitB6: 32
     potassium: 27
@@ -293,9 +283,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Finely chop the onion, garlic and ginger. Clean the mushrooms and cut them into quarters. Rinse the red lentils thoroughly under cold water.
-2. Put the rice on to cook in twice its volume of lightly salted water, then simmer covered until tender.
+2. Put the rice on to cook in twice its volume of water, then simmer covered until tender.
 3. Heat the olive oil in a large frying pan or pan. Add the chopped onion and soften for 3-4 minutes until translucent. Stir in the grated garlic and ginger and fry for 1 minute.
-4. Add the spices: the garam masala, ground cumin, turmeric and salt. Toast over low heat for 30 seconds until fragrant.
+4. Add the spices: the garam masala, ground cumin and turmeric. Toast over low heat for 30 seconds until fragrant.
 5. Add the quartered mushrooms and fry on the spiced base for 3-4 minutes until lightly coloured.
 6. Add the rinsed lentils, the chopped tomatoes, the coconut milk and about 150 ml water. Stir well, bring to the boil, then cover and cook over medium heat for 15 minutes until the lentils are completely soft and the sauce has thickened.
 7. Season the silky mushroom and lentil curry with fresh lime juice, sprinkle with freshly chopped coriander and serve hot with the steaming rice.

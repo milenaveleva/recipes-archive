@@ -82,16 +82,6 @@ ingredients:
     fdcId: 170581
     matchConfidence: high
     cooking: raw
-  - raw: 1 pinch salt
-    group: Pantry staples
-    quantity: 1
-    unit: pinch
-    item: salt
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: raw
 nutrition:
   perServing:
     energyKcal: 182
@@ -102,7 +92,7 @@ nutrition:
     carbs_g: 30.2
     fiber_g: 4.8
     sugar_g: 9.7
-    sodium_mg: 111
+    sodium_mg: 35
     availableCarb_g: 25.4
   glycemic:
     gi: 57
@@ -119,19 +109,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 42.1
-    nr: 46.5
-    lim: 4.4
+    nrf: 43.9
+    nr: 46.4
+    lim: 2.6
     penalties:
       satFat: 1.7
       freeSugar: 0
-      sodium: 2.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "fine rolled oats"
@@ -197,7 +187,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl or jar, mix the oats, oat milk, plant yogurt, mashed banana, a pinch of salt and the ground cinnamon.
+1. In a bowl or jar, mix the oats, oat milk, plant yogurt, mashed banana and the ground cinnamon.
 2. Close the jar or cover the bowl and put it in the fridge for at least 6 hours, ideally overnight.
 3. In the morning take it out of the fridge and stir well. If it is too thick, add a little more oat milk.
 4. To serve, top with fresh berries and crunchy almonds and hazelnuts. Enjoy!

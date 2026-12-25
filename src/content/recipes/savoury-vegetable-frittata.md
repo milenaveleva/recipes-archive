@@ -74,16 +74,6 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
-  - raw: 1 pinch salt (to taste)
-    quantity: 1
-    unit: pinch
-    item: salt
-    note: to taste
-    grams: 0.4
-    milliliters: 0.3080575
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: 1 pinch black pepper (to taste)
     quantity: 1
     unit: pinch
@@ -104,7 +94,7 @@ nutrition:
     carbs_g: 5.7
     fiber_g: 0.9
     sugar_g: 3.3
-    sodium_mg: 696
+    sodium_mg: 645
     availableCarb_g: 4.3
   glycemic:
     gi: 10
@@ -116,7 +106,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -127,13 +117,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.4
+    nrf: 41
     nr: 61
-    lim: 20.5
+    lim: 19.9
     penalties:
       satFat: 12.2
       freeSugar: 0
-      sodium: 8.3
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "eggs"
@@ -204,7 +194,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a bowl, beat the eggs with the cream, salt, pepper and the chopped herbs.
+1. In a bowl, beat the eggs with the cream, pepper and the chopped herbs.
 2. Heat the oil in an ovenproof frying pan and briefly sauté the chopped vegetables.
 3. Pour the egg mixture over the vegetables and cook over a low heat for about 3–4 minutes until the bottom has set.
 4. Sprinkle the top with crumbled feta (or grated mozzarella).

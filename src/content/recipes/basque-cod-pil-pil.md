@@ -64,16 +64,6 @@ ingredients:
     fdcId: 88143836
     matchConfidence: high
     cooking: fried
-  - raw: 1 tsp salt
-    group: Pil-pil base and seasoning
-    quantity: 1
-    unit: tsp
-    item: salt
-    grams: 6
-    milliliters: 4.92892
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: fried
   - raw: 10 g parsley, fresh
     group: To garnish and serve
     quantity: 10
@@ -94,7 +84,7 @@ nutrition:
     carbs_g: 22.7
     fiber_g: 3.3
     sugar_g: 2.2
-    sodium_mg: 900
+    sodium_mg: 327
     availableCarb_g: 19.4
   glycemic:
     gi: 48
@@ -105,8 +95,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 95
   nutriScore:
-    grade: C
-    points: 4
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -116,15 +106,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 21.9
+    nrf: 26.6
     nr: 34.8
-    lim: 12.9
+    lim: 8.1
     penalties:
       satFat: 4.7
       freeSugar: 0.7
-      sodium: 7.5
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -197,7 +187,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the cod fillets completely dry with kitchen paper and sprinkle both sides with fine salt. Slice the garlic cloves into thin slivers and the red chilli into thin rings.
+1. Pat the cod fillets completely dry with kitchen paper. Slice the garlic cloves into thin slivers and the red chilli into thin rings.
 2. Heat the olive oil over medium heat in a deep frying pan or cast-iron casserole. Add the sliced garlic and chilli and fry over low to medium heat for 2–3 minutes until golden, taking care not to burn them. Lift them out with a slotted spoon into a small bowl and set aside for serving.
 3. Lower the oil temperature to about 60–70 °C: the oil should not bubble, only shimmer gently. Carefully lay the salted cod fillets skin side down in the warm oil. Confit over low heat for 8–10 minutes; white, gelatinous drops of protein will seep from the fish into the oil. Turn once carefully and cook for another 3–4 minutes until the fish is cooked through, then lift onto a plate.
 4. Leave the warm oil left in the pan to cool for a few minutes (the pil-pil emulsion comes together best at around 50–60 °C). Using a fine metal sieve or a whisk, keep stirring the oil in circles together with the juices and gelatin released by the fish. After a few minutes of stirring and swirling the pan, the liquid emulsifies into a thick, creamy, silky golden pil-pil sauce.

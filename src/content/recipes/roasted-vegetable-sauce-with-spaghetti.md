@@ -109,16 +109,6 @@ ingredients:
     fdcId: 170848
     matchConfidence: high
     cooking: raw
-  - raw: ¾ tsp salt
-    group: Pantry staples
-    quantity: 0.75
-    unit: tsp
-    item: salt
-    grams: 5
-    milliliters: 3.69669
-    fdcId: 94402918
-    matchConfidence: high
-    cooking: baked
   - raw: 1 tsp black pepper
     group: Pantry staples
     quantity: 1
@@ -139,7 +129,7 @@ nutrition:
     carbs_g: 80.6
     fiber_g: 11.9
     sugar_g: 12.9
-    sodium_mg: 618
+    sodium_mg: 141
     availableCarb_g: 68
   glycemic:
     gi: 47
@@ -151,7 +141,7 @@ nutrition:
     measuredGiPct: 76
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -163,13 +153,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 62.2
+    nrf: 66.5
     nr: 72
-    lim: 9.9
+    lim: 5.5
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 5.6
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -254,8 +244,8 @@ createdAt: "2026-11-22"
 1. Preheat the oven to 180°C.
 2. Place the bell peppers, halved and deseeded, on a baking tray. Add the cherry tomatoes and the roughly chopped red onion.
 3. Cut the top off the garlic head and place it among the vegetables.
-4. Drizzle everything with olive oil, season with salt and pepper, then roast for 40 minutes, until all the vegetables are completely soft.
-5. Meanwhile, bring water to the boil in a large pot, salt it generously and cook the spaghetti until al dente.
+4. Drizzle everything with olive oil, season with pepper, then roast for 40 minutes, until all the vegetables are completely soft.
+5. Meanwhile, bring water to the boil in a large pot and cook the spaghetti until al dente.
 6. When the roasted vegetables have cooled a little, squeeze the soft garlic cloves out of their skins (use a paper towel if still too hot).
 7. Blend the roasted vegetables, the garlic, the sun-dried tomatoes, the basil and the ricotta into a smooth sauce.
 8. Toss with the cooked pasta; if it is too thick, add a little pasta cooking water.

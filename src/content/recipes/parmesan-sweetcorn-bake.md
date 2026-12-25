@@ -121,14 +121,6 @@ ingredients:
     fdcId: 170932
     matchConfidence: high
     cooking: baked
-  - raw: salt, to taste
-    group: Pantry staples
-    item: salt
-    note: to taste
-    grams: 2
-    fdcId: 94402918
-    matchConfidence: medium
-    cooking: baked
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -147,7 +139,7 @@ nutrition:
     carbs_g: 85
     fiber_g: 10.4
     sugar_g: 24.2
-    sodium_mg: 1606
+    sodium_mg: 843
     availableCarb_g: 74.7
   glycemic:
     gi: 45
@@ -159,25 +151,25 @@ nutrition:
     measuredGiPct: 51
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 29.9
+    score: 5
+    band: moderate
+    nrf: 32.9
     nr: 43.9
-    lim: 14.1
+    lim: 11
     penalties:
       satFat: 7.6
       freeSugar: 0
-      sodium: 6.5
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
@@ -261,6 +253,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Cut the kernels off the corn cobs. Sauté both kinds of onion with the thyme and a little salt in the olive oil. Add the corn and cook for a few minutes.
-2. Mix the oat milk, plant-based cooking cream, eggs, parmesan, cornmeal, chilli and salt. Stir in the corn once it has cooled to lukewarm.
+1. Cut the kernels off the corn cobs. Sauté both kinds of onion with the thyme in the olive oil. Add the corn and cook for a few minutes.
+2. Mix the oat milk, plant-based cooking cream, eggs, parmesan, cornmeal and chilli. Stir in the corn once it has cooled to lukewarm.
 3. Pour into an oiled baking dish and bake at medium heat for about 30 minutes, until the top is nicely browned.
