@@ -162,9 +162,9 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.482
+    load: 3.481
     ratios:
-      oligos: 2.545
+      oligos: 2.543
       fructose: 1.874
       polyols: 0.002
       lactose: 0
@@ -179,6 +179,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

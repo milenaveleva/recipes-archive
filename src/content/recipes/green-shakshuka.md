@@ -58,7 +58,7 @@ ingredients:
     unit: g
     item: frozen snow peas
     grams: 100
-    fdcId: 84008373
+    fdcId: 170010
     matchConfidence: high
     cooking: boiled
   - raw: 200 g zucchini
@@ -158,16 +158,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1387
+    energyKcal: 332
+    energyKj: 1389
     protein_g: 18.6
-    fat_g: 15.5
+    fat_g: 15.6
     satFat_g: 5.8
-    carbs_g: 30.7
+    carbs_g: 30.5
     fiber_g: 5.8
     sugar_g: 7.1
-    sodium_mg: 783
-    availableCarb_g: 24.9
+    sodium_mg: 784
+    availableCarb_g: 24.7
   glycemic:
     gi: 56
     gl: 14
@@ -175,7 +175,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 59
+    measuredGiPct: 60
   nutriScore:
     grade: C
     points: 3
@@ -188,10 +188,10 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.9
-    nr: 65.9
+    score: 7
+    band: high
+    nrf: 47.4
+    nr: 67.4
     lim: 20
     penalties:
       satFat: 8.8
@@ -210,27 +210,27 @@ nutrition:
   micronutrients:
     vitK: 142
     manganese: 62
-    selenium: 55
+    selenium: 56
     riboflavin: 47
-    vitC: 40
-    vitB6: 31
-    folate: 31
+    vitC: 43
+    vitB6: 32
+    folate: 30
     copper: 30
-    pantothenicAcid: 27
+    pantothenicAcid: 29
     choline: 27
     phosphorus: 27
+    vitA: 26
     thiamin: 26
-    vitA: 25
     vitB12: 25
-    zinc: 24
-    iron: 22
+    iron: 23
+    zinc: 23
     vitE: 20
     calcium: 20
     magnesium: 20
     niacin: 17
     potassium: 13
   processing:
-    minimallyProcessedPct: 49.2
+    minimallyProcessedPct: 49.3
     ultraProcessedPct: 30.4
     band: highly-processed
     method: NOVA (energy-weighted)
@@ -238,19 +238,19 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.902
+    load: 19.066
     ratios:
-      oligos: 16.159
-      fructose: 5.131
-      polyols: 0.344
+      oligos: 16.311
+      fructose: 5.337
+      polyols: 0.163
       lactose: 0.012
     perServing:
-      fructan_g: 3.113
-      gos_g: 0.179
-      excessFructose_g: 0.77
+      fructan_g: 3.136
+      gos_g: 0.186
+      excessFructose_g: 0.801
       lactose_g: 0.012
-      sorbitol_g: 0.054
-      mannitol_g: 0.015
+      sorbitol_g: 0.033
+      mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:

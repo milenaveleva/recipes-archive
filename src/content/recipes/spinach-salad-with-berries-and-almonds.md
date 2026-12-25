@@ -176,9 +176,9 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.359
+    load: 2.358
     ratios:
-      oligos: 0.333
+      oligos: 0.331
       fructose: 2.029
       polyols: 0.163
       lactose: 0
@@ -194,10 +194,10 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

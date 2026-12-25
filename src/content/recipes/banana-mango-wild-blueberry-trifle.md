@@ -69,7 +69,7 @@ nutrition:
     satFat_g: 0.3
     carbs_g: 68.6
     fiber_g: 10.1
-    sugar_g: 48.5
+    sugar_g: 46.3
     sodium_mg: 6
     availableCarb_g: 58.5
   glycemic:
@@ -93,12 +93,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.5
+    nrf: 40.9
     nr: 54.9
-    lim: 14.4
+    lim: 13.9
     penalties:
       satFat: 0.5
-      freeSugar: 13.8
+      freeSugar: 13.4
       sodium: 0.1
     coverage: 1
     energySources:
@@ -149,6 +149,8 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

@@ -129,10 +129,10 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.949
+    load: 1.948
     ratios:
       oligos: 0.028
-      fructose: 1.935
+      fructose: 1.934
       polyols: 0
       lactose: 0
     perServing:
@@ -148,6 +148,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

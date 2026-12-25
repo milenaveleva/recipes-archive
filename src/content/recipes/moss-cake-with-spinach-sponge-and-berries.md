@@ -225,9 +225,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.672
+    load: 11.671
     ratios:
-      oligos: 2.041
+      oligos: 2.04
       fructose: 10.153
       polyols: 0.05
       lactose: 0.897
@@ -246,7 +246,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

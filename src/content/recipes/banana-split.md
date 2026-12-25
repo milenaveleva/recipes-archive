@@ -193,9 +193,9 @@ nutrition:
     satFat_g: 0.8
     carbs_g: 253.9
     fiber_g: 27.6
-    sugar_g: 165.1
+    sugar_g: 163.7
     sodium_mg: 22
-    availableCarb_g: 226.3
+    availableCarb_g: 225.6
   glycemic:
     gi: 53
     gl: 121
@@ -217,7 +217,7 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 61
+    nrf: 61.1
     nr: 74
     lim: 13
     penalties:
@@ -261,26 +261,26 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.191
+    load: 16.631
     ratios:
-      oligos: 11.952
-      fructose: 4.569
-      polyols: 3.908
+      oligos: 11.953
+      fructose: 4.574
+      polyols: 4.783
       lactose: 0
     perServing:
       fructan_g: 2.368
       gos_g: 0.023
-      excessFructose_g: 0.685
+      excessFructose_g: 0.686
       lactose_g: 0
-      sorbitol_g: 0.782
+      sorbitol_g: 0.957
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

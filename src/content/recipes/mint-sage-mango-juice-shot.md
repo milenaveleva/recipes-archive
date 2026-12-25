@@ -71,7 +71,7 @@ nutrition:
     satFat_g: 0.2
     carbs_g: 15.8
     fiber_g: 2.6
-    sugar_g: 11.5
+    sugar_g: 11.4
     sodium_mg: 56
     availableCarb_g: 13.1
   glycemic:
@@ -84,7 +84,7 @@ nutrition:
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: beverage
     version: "2023"
     coverage: 1
@@ -95,12 +95,12 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 199
+    nrf: 199.3
     nr: 234.9
-    lim: 35.9
+    lim: 35.6
     penalties:
       satFat: 1.4
-      freeSugar: 31.1
+      freeSugar: 30.8
       sodium: 3.3
     coverage: 1
     energySources:

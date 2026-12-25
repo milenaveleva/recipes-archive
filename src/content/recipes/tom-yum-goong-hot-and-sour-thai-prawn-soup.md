@@ -142,9 +142,9 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.7
+    nrf: -9.6
     nr: 101.2
-    lim: 110.9
+    lim: 110.8
     penalties:
       satFat: 1.3
       freeSugar: 2.3
@@ -182,7 +182,7 @@ nutrition:
     lowFodmap: false
     load: 3.038
     ratios:
-      oligos: 2.696
+      oligos: 2.695
       fructose: 0.505
       polyols: 0.179
       lactose: 0

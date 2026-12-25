@@ -79,7 +79,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 5.7
     fiber_g: 0.4
-    sugar_g: 2.3
+    sugar_g: 2
     sodium_mg: 29
     availableCarb_g: 5.3
   glycemic:
@@ -104,12 +104,12 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 283.8
+    nrf: 285.2
     nr: 303
-    lim: 19.2
+    lim: 17.8
     penalties:
       satFat: 1.5
-      freeSugar: 13.8
+      freeSugar: 12.4
       sodium: 3.9
     coverage: 1
     energySources:
@@ -140,7 +140,7 @@ nutrition:
     lowFodmap: false
     load: 1.539
     ratios:
-      oligos: 1.245
+      oligos: 1.244
       fructose: 0.535
       polyols: 0.054
       lactose: 0
@@ -158,6 +158,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

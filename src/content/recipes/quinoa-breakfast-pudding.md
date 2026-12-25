@@ -73,20 +73,20 @@ ingredients:
     item: passion fruit pulp
     note: from 1 passion fruit
     grams: 18
-    fdcId: 88023229
+    fdcId: 169108
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 151
-    energyKj: 630
+    energyKj: 631
     protein_g: 4
-    fat_g: 4.6
+    fat_g: 4.5
     satFat_g: 0.5
-    carbs_g: 24.9
-    fiber_g: 2.5
-    sugar_g: 10.4
-    sodium_mg: 36
+    carbs_g: 25.2
+    fiber_g: 2.9
+    sugar_g: 10.8
+    sodium_mg: 38
     availableCarb_g: 22.3
   glycemic:
     gi: 61
@@ -103,19 +103,19 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 4
     band: low
-    nrf: 26.4
-    nr: 36.7
+    nrf: 27.6
+    nr: 38
     lim: 10.4
     penalties:
       satFat: 1.6
       freeSugar: 7.7
-      sodium: 1
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "quinoa flakes"
@@ -127,12 +127,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 23
     manganese: 23
+    copper: 22
     vitE: 12
     magnesium: 12
     thiamin: 11
-    folate: 10
     phosphorus: 10
     selenium: 10
   processing:
@@ -144,16 +143,16 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.885
+    load: 2.825
     ratios:
       oligos: 0.609
-      fructose: 2.499
+      fructose: 2.439
       polyols: 0.081
       lactose: 0
     perServing:
       fructan_g: 0.099
       gos_g: 0.082
-      excessFructose_g: 0.375
+      excessFructose_g: 0.366
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.012
@@ -175,7 +174,6 @@ nutrition:
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

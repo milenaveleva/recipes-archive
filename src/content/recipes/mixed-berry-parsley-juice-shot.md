@@ -72,17 +72,17 @@ nutrition:
     satFat_g: 0
     carbs_g: 4.9
     fiber_g: 0.5
-    sugar_g: 3.9
+    sugar_g: 3.8
     sodium_mg: 6
-    availableCarb_g: 4.4
+    availableCarb_g: 3.4
   glycemic:
-    gi: 31
+    gi: 36
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 48
   nutriScore:
     grade: B
     points: -2
@@ -96,12 +96,12 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 169.7
+    nrf: 170.5
     nr: 197.8
-    lim: 28.1
+    lim: 27.3
     penalties:
       satFat: 0.4
-      freeSugar: 26.7
+      freeSugar: 25.9
       sodium: 1
     coverage: 1
     energySources:
@@ -123,21 +123,21 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 6.012
+    load: 7.326
     ratios:
       oligos: 0.002
       fructose: 1.728
-      polyols: 4.283
+      polyols: 5.597
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0.259
       lactose_g: 0
-      sorbitol_g: 0.837
+      sorbitol_g: 1.1
       mannitol_g: 0.02
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -145,8 +145,9 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

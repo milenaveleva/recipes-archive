@@ -120,7 +120,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - FSANZ Australian Food Composition Database Release 3
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

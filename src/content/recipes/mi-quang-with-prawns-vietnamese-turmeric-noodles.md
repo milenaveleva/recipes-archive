@@ -117,7 +117,7 @@ ingredients:
     unit: g
     item: unsalted roasted peanuts
     grams: 40
-    fdcId: 88078982
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: 20 g coriander, fresh
@@ -161,19 +161,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 748
-    energyKj: 3129
-    protein_g: 33.8
-    fat_g: 28.8
+    energyKcal: 790
+    energyKj: 3305
+    protein_g: 35.9
+    fat_g: 33.5
     satFat_g: 4.4
-    carbs_g: 94.1
-    fiber_g: 7.5
-    sugar_g: 18.4
+    carbs_g: 93.4
+    fiber_g: 7.9
+    sugar_g: 19
     sodium_mg: 1654
-    availableCarb_g: 86.6
+    availableCarb_g: 85.5
   glycemic:
     gi: 50
-    gl: 43
+    gl: 42
     giBand: low
     glBand: high
     glBasis: meal
@@ -191,37 +191,42 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 26.1
-    nr: 42.2
-    lim: 16.1
+    nrf: 27.1
+    nr: 42.4
+    lim: 15.2
     penalties:
-      satFat: 2.9
-      freeSugar: 3.6
-      sodium: 9.6
+      satFat: 2.8
+      freeSugar: 3.4
+      sodium: 9.1
     coverage: 1
     energySources:
       - name: "brown rice noodles"
-        pct: 38
+        pct: 36
       - name: "sunflower oil"
-        pct: 16
-      - name: "raw prawns"
+        pct: 15
+      - name: "unsalted roasted peanuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 66
+    vitE: 73
+    magnesium: 54
     vitK: 53
-    magnesium: 52
-    iron: 39
-    manganese: 32
-    vitC: 20
-    vitB6: 20
-    potassium: 19
-    calcium: 18
-    copper: 17
-    folate: 11
+    manganese: 49
+    iron: 42
+    copper: 42
+    vitB6: 24
+    folate: 23
+    potassium: 21
+    niacin: 20
+    vitC: 19
+    calcium: 19
+    thiamin: 16
+    pantothenicAcid: 13
+    phosphorus: 11
+    zinc: 11
   processing:
     minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
@@ -231,16 +236,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.462
+    load: 33.596
     ratios:
-      oligos: 30.96
-      fructose: 4.839
+      oligos: 31.113
+      fructose: 4.8
       polyols: 0.166
       lactose: 0
     perServing:
-      fructan_g: 6.047
-      gos_g: 0.191
-      excessFructose_g: 0.726
+      fructan_g: 6.087
+      gos_g: 0.197
+      excessFructose_g: 0.72
       lactose_g: 0
       sorbitol_g: 0.033
       mannitol_g: 0

@@ -90,7 +90,7 @@ ingredients:
     unit: g
     item: passion fruit pulp
     grams: 92
-    fdcId: 88023229
+    fdcId: 169108
     matchConfidence: high
     cooking: raw
   - raw: 40 g blueberries
@@ -112,16 +112,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 137
-    energyKj: 575
+    energyKcal: 138
+    energyKj: 576
     protein_g: 3.2
-    fat_g: 1.4
+    fat_g: 1.2
     satFat_g: 0.5
-    carbs_g: 30.8
-    fiber_g: 2.7
-    sugar_g: 25.1
-    sodium_mg: 53
-    availableCarb_g: 28.1
+    carbs_g: 31.2
+    fiber_g: 3.2
+    sugar_g: 25.7
+    sodium_mg: 56
+    availableCarb_g: 28
   glycemic:
     gi: 58
     gl: 16
@@ -129,7 +129,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 77
   nutriScore:
     grade: C
     points: 4
@@ -141,15 +141,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.4
-    nr: 75.2
-    lim: 29.8
+    score: 7
+    band: high
+    nrf: 47.2
+    nr: 76.9
+    lim: 29.7
     penalties:
-      satFat: 1.9
-      freeSugar: 26.2
-      sodium: 1.7
+      satFat: 1.8
+      freeSugar: 26.1
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "honey"
@@ -161,9 +161,10 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 63
+    vitC: 64
     vitK: 14
-    copper: 11
+    riboflavin: 10
+    copper: 10
     manganese: 10
   processing:
     minimallyProcessedPct: 100
@@ -174,16 +175,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.548
+    load: 9.471
     ratios:
-      oligos: 0.033
-      fructose: 9.213
+      oligos: 0.034
+      fructose: 9.136
       polyols: 0
       lactose: 0.637
     perServing:
       fructan_g: 0.007
       gos_g: 0
-      excessFructose_g: 1.382
+      excessFructose_g: 1.37
       lactose_g: 0.637
       sorbitol_g: 0
       mannitol_g: 0
@@ -193,14 +194,13 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
-    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

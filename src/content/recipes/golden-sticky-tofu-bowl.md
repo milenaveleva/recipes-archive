@@ -136,7 +136,7 @@ ingredients:
     item: cornflour
     grams: 8
     milliliters: 14.7868
-    fdcId: 89000027
+    fdcId: 169698
     matchConfidence: medium
     cooking: fried
   - raw: ¼ tsp salt
@@ -274,16 +274,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 826
-    energyKj: 3457
+    energyKcal: 827
+    energyKj: 3461
     protein_g: 32.8
-    fat_g: 27.1
+    fat_g: 27
     satFat_g: 3.9
-    carbs_g: 123
+    carbs_g: 123.2
     fiber_g: 14.2
     sugar_g: 31.1
-    sodium_mg: 605
-    availableCarb_g: 108.1
+    sodium_mg: 606
+    availableCarb_g: 108.3
   glycemic:
     gi: 61
     gl: 66
@@ -306,17 +306,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47
+    nrf: 46.9
     nr: 56.8
     lim: 9.8
     penalties:
-      satFat: 2.4
+      satFat: 2.3
       freeSugar: 4.3
       sodium: 3.2
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 36
+        pct: 35
       - name: "firm tofu"
         pct: 22
       - name: "garlic-infused olive oil"
@@ -324,13 +324,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 196
+    manganese: 197
     copper: 120
     vitA: 99
     vitK: 94
     calcium: 76
     thiamin: 67
-    selenium: 66
+    selenium: 67
     magnesium: 55
     niacin: 54
     phosphorus: 52
@@ -352,15 +352,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.677
+    load: 10.704
     ratios:
-      oligos: 4.295
+      oligos: 4.349
       fructose: 7.808
       polyols: 0.721
       lactose: 0
     perServing:
-      fructan_g: 0.647
-      gos_g: 0.362
+      fructan_g: 0.661
+      gos_g: 0.364
       excessFructose_g: 1.171
       lactose_g: 0
       sorbitol_g: 0.004

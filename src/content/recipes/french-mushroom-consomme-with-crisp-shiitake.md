@@ -192,7 +192,7 @@ nutrition:
     band: poor
     nrf: -18.9
     nr: 38.4
-    lim: 57.4
+    lim: 57.3
     penalties:
       satFat: 6.3
       freeSugar: 1.1

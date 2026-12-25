@@ -9,7 +9,9 @@
  * merge's filler words) and their water, protein and fat agree (water within 6 g or 12 %, protein
  * and fat within 1.5 g or 30 %, the spread between national samples of one food). Each group of twins becomes one merged food built from its most complete record (the
  * most nutrient values; ties go to USDA, then the table order below; a record named as a packaged
- * product leads only when no twin is named raw or fresh); every value that record
+ * product leads only when no twin is named raw or fresh, and a record a recipe line uses today
+ * leads before a more complete twin, so a newly joined twin never moves the recipes off their
+ * record); every value that record
  * lacks is filled from the other twins in table order, and every value names its source as
  * "<SOURCE>:<code>". The merged food keeps the primary record's fdcId; `aliases` lists the
  * twins' fdcIds, so a recipe line on any of them can be re-pointed to it. Custom records are
@@ -200,6 +202,13 @@ const sameForm = (a, b) => {
     return Math.abs(u - v) <= Math.max(5, Math.min(u, v));
   });
 };
+// The fdcIds recipe lines use today: such a record leads its twins (a merge that newly joins it to
+// a more complete twin keeps the recipes on their record), and a food led by a copy survives while
+// a recipe uses it.
+const RECIPES_DIR = `${HERE}../src/content/recipes/`;
+const usedIds = new Set();
+for (const f of readdirSync(RECIPES_DIR).filter((x) => x.endsWith('.md'))) for (const mm of readFileSync(RECIPES_DIR + f, 'utf8').matchAll(/fdcId: (\d+)/g)) usedIds.add(Number(mm[1]));
+const unused = (f) => (usedIds.has(f.fdcId) ? 0 : 1);
 const merged = [];
 const conflicts = [];
 const resolvedFoods = [];
@@ -207,7 +216,7 @@ for (const [k, group] of byKey) {
   const custom = (f) => (f.source === 'CUSTOM' ? 0 : 1);
   const plainTwin = group.some((f) => !isPackaged(f) && RAW_OR_FRESH.test(f.name ?? f.nameNative ?? ''));
   const packaged = (f) => (plainTwin && isPackaged(f) ? 1 : 0);
-  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || unstated(a) - unstated(b) || packaged(a) - packaged(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
+  const ranked = [...group].sort((a, b) => custom(a) - custom(b) || isBorrowed(a) - isBorrowed(b) || unstated(a) - unstated(b) || packaged(a) - packaged(b) || unused(a) - unused(b) || filled(b) - filled(a) || rank(a.source) - rank(b.source) || a.fdcId - b.fdcId);
   const pending = [...ranked];
   const clusters = [];
   while (pending.length) {
@@ -329,10 +338,7 @@ for (let i = merged.length - 1; i >= 0; i--) {
 }
 log(`→ ${copiesFolded} copied records folded into the measured food with the same values`);
 // Any other food led by a copied record is dropped (the owner keeps no copied duplicates), unless a
-// recipe uses it today, so those lines keep a home until they are re-pointed.
-const RECIPES_DIR = `${HERE}../src/content/recipes/`;
-const usedIds = new Set();
-for (const f of readdirSync(RECIPES_DIR).filter((x) => x.endsWith('.md'))) for (const mm of readFileSync(RECIPES_DIR + f, 'utf8').matchAll(/fdcId: (\d+)/g)) usedIds.add(Number(mm[1]));
+// recipe uses it today (usedIds), so those lines keep a home until they are re-pointed.
 let copiesDropped = 0;
 for (let i = merged.length - 1; i >= 0; i--) {
   const m = merged[i];

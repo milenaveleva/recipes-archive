@@ -88,7 +88,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 9.6
     fiber_g: 4.8
-    sugar_g: 3.9
+    sugar_g: 3.7
     sodium_mg: 34
     availableCarb_g: 4.5
   glycemic:
@@ -158,7 +158,7 @@ nutrition:
       lactose: 0
     perServing:
       fructan_g: 1.366
-      gos_g: 0.005
+      gos_g: 0.004
       excessFructose_g: 0.206
       lactose_g: 0
       sorbitol_g: 0.074
@@ -170,6 +170,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

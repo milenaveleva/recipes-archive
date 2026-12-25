@@ -217,7 +217,7 @@ ingredients:
     note: cornstarch
     grams: 5
     milliliters: 9.85784
-    fdcId: 89000027
+    fdcId: 169698
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tsp honey
@@ -241,12 +241,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 392
-    energyKj: 1639
+    energyKj: 1640
     protein_g: 7.9
     fat_g: 18.4
     satFat_g: 5.8
     carbs_g: 54.1
-    fiber_g: 8.4
+    fiber_g: 8.5
     sugar_g: 14
     sodium_mg: 351
     availableCarb_g: 45.6
@@ -316,15 +316,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.714
+    load: 6.71
     ratios:
-      oligos: 4.083
+      oligos: 4.076
       fructose: 0.875
       polyols: 3.797
       lactose: 0
     perServing:
       fructan_g: 0.732
-      gos_g: 0.197
+      gos_g: 0.198
       excessFructose_g: 0.131
       lactose_g: 0
       sorbitol_g: 0.046
@@ -340,7 +340,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

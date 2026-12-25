@@ -82,7 +82,7 @@ nutrition:
     satFat_g: 0
     carbs_g: 20.8
     fiber_g: 2.2
-    sugar_g: 17.2
+    sugar_g: 16.9
     sodium_mg: 2
     availableCarb_g: 18.5
   glycemic:
@@ -134,16 +134,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.084
+    load: 11.081
     ratios:
       oligos: 0.028
-      fructose: 10.732
+      fructose: 10.73
       polyols: 0.338
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0
-      excessFructose_g: 1.61
+      excessFructose_g: 1.609
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0
@@ -155,6 +155,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

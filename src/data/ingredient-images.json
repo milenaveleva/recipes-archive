@@ -18,7 +18,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "167587": {
-    "item": "milk chocolate",
+    "item": "milk chocolate truffles",
     "image": "167587.webp",
     "file": "File:Milka Alpine Milk Chocolate bar 100g with chunks broken off.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Milka_Alpine_Milk_Chocolate_bar_100g_with_chunks_broken_off.jpg",
@@ -139,15 +139,6 @@
     "file": "File:Cheribundi Tart Cherry Juice.png",
     "source": "https://commons.wikimedia.org/wiki/File:Cheribundi_Tart_Cherry_Juice.png",
     "author": "Cheribundi, Inc.",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "167809": {
-    "item": "frozen raspberries",
-    "image": "167809.webp",
-    "file": "File:Raspberry - whole (Rubus idaeus).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Raspberry_-_whole_(Rubus_idaeus).jpg",
-    "author": "Ivar Leidus",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
@@ -314,7 +305,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "168436": {
-    "item": "dried shiitake mushrooms",
+    "item": "dried mushrooms",
     "image": "168436.webp",
     "file": "File:Fresh shiitake mushrooms.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Fresh_shiitake_mushrooms.jpg",
@@ -660,7 +651,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "169108": {
-    "item": "passion fruit",
+    "item": "passion fruit pulp",
     "image": "169108.webp",
     "file": "File:Passiflora edulis forma flavicarpa.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Passiflora_edulis_forma_flavicarpa.jpg",
@@ -1314,7 +1305,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "169997": {
-    "item": "cilantro",
+    "item": "coriander",
     "image": "169997.webp",
     "file": "File:Coriander Flowers .jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Coriander_Flowers_.jpg",
@@ -1452,6 +1443,15 @@
     "author": "Masparasol",
     "licence": "CC BY 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "170071": {
+    "item": "yam",
+    "image": "170071.webp",
+    "file": "File:Roast yam.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roast_yam.jpg",
+    "author": "Ibn Dagara",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "170080": {
     "item": "pickled jalapeños",
@@ -2317,7 +2317,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "171323": {
-    "item": "fennel seeds",
+    "item": "ground fennel seed",
     "image": "171323.webp",
     "file": "File:Fennel seed.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Fennel_seed.jpg",
@@ -2744,7 +2744,7 @@
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "172430": {
-    "item": "peanuts",
+    "item": "unsalted peanuts",
     "image": "172430.webp",
     "file": "File:Roasted Peanuts with shell.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg",
@@ -3374,6 +3374,15 @@
     "author": "Fumikas Sagisavas",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "174262": {
+    "item": "salted roasted peanuts",
+    "image": "174262.webp",
+    "file": "File:Roasted peanuts.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_peanuts.jpg",
+    "author": "Vis M",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "174284": {
     "item": "red lentils",
@@ -5077,24 +5086,6 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "82002039": {
-    "item": "fresh pomegranate juice, pressed from 2 medium pomegranates",
-    "image": "82002039.webp",
-    "file": "File:Pomegranate Juice (2019).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_(2019).jpg",
-    "author": "Augustus Binu : flickr",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "82002073": {
-    "item": "fresh pineapple juice",
-    "image": "82002073.webp",
-    "file": "File:Pineapple Juice in Glass Jar.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Pineapple_Juice_in_Glass_Jar.jpg",
-    "author": "Srini297",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "82007262": {
     "item": "whole-wheat bread rolls",
     "image": "82007262.webp",
@@ -5548,15 +5539,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "83111045": {
-    "item": "maize flour",
-    "image": "83111045.webp",
-    "file": "File:Shandong Tai'an corn flour.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Shandong_Tai%27an_corn_flour.jpg",
-    "author": "François Nguyen",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
   "83120354": {
     "item": "blue cheese",
     "image": "83120354.webp",
@@ -5778,15 +5760,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
-  "84001971": {
-    "item": "natural peanut butter",
-    "image": "84001971.webp",
-    "file": "File:NATURAL PEANUT BUTTER.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:NATURAL_PEANUT_BUTTER.jpg",
-    "author": "Prashant.pk88",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "84002408": {
     "item": "Camembert",
     "image": "84002408.webp",
@@ -5812,15 +5785,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Halloumislice_zoom.jpg",
     "author": "Halloumislicefresh.jpg: J.P.Lon derivative work: Zlerman (talk)",
     "licence": "Public domain"
-  },
-  "84002522": {
-    "item": "sour cherry jam",
-    "image": "84002522.webp",
-    "file": "File:2 Sour Cherry jam (single cut)2.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:2_Sour_Cherry_jam_(single_cut)2.jpg",
-    "author": "Tseria",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "84002884": {
     "item": "Belgian endive",
@@ -6099,15 +6063,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "84008373": {
-    "item": "frozen snow peas",
-    "image": "84008373.webp",
-    "file": "File:Snow Pea on Plant.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Snow_Pea_on_Plant.JPG",
-    "author": "JS",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
   "84008806": {
     "item": "bean sprouts",
     "image": "84008806.webp",
@@ -6350,14 +6305,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "86001061": {
-    "item": "snow peas",
-    "image": "86001061.webp",
-    "file": "File:Snow peas.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Snow_peas.jpg",
-    "author": "Renee Comet (Photographer) / National Cancer Institute",
-    "licence": "Public domain"
-  },
   "86001088": {
     "item": "canned tuna in oil",
     "image": "86001088.webp",
@@ -6546,15 +6493,6 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
-  "88023229": {
-    "item": "passion fruit pulp",
-    "image": "88023229.webp",
-    "file": "File:Cocktail of passion fruit juice and watermelon juice in a glass.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Cocktail_of_passion_fruit_juice_and_watermelon_juice_in_a_glass.jpg",
-    "author": "B722N",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
   "88077227": {
     "item": "mixed sprouts",
     "image": "88077227.webp",
@@ -6562,15 +6500,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:Warren_Austin_Sprout_(1874%E2%80%931945).png",
     "author": "Unknown authorUnknown author",
     "licence": "Public domain"
-  },
-  "88078982": {
-    "item": "unsalted peanuts",
-    "image": "88078982.webp",
-    "file": "File:Peanuts (Arachis hypogaea) - in shell, shell cracked open, shelled, peeled.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Peanuts_(Arachis_hypogaea)_-_in_shell,_shell_cracked_open,_shelled,_peeled.jpg",
-    "author": "Ivar Leidus",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "88143836": {
     "item": "red chilli",
@@ -6615,15 +6544,6 @@
     "author": "Veganbaking.net from USA",
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
-  },
-  "88494786": {
-    "item": "salted roasted peanuts",
-    "image": "88494786.webp",
-    "file": "File:Roasted peanuts.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Roasted_peanuts.jpg",
-    "author": "Vis M",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "88544408": {
     "item": "lollo lettuce",
@@ -6678,14 +6598,6 @@
     "author": "Jebulon",
     "licence": "Public domain"
   },
-  "88754614": {
-    "item": "yam",
-    "image": "88754614.webp",
-    "file": "File:Dioscorea polystachya (batatas).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Dioscorea_polystachya_(batatas).jpg",
-    "author": "Unknown",
-    "licence": "Public domain"
-  },
   "88761651": {
     "item": "wood ear mushrooms",
     "image": "88761651.webp",
@@ -6730,15 +6642,6 @@
     "author": "維基小霸王",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "89000027": {
-    "item": "cornflour",
-    "image": "89000027.webp",
-    "file": "File:Conflicting messages on a path which leads to Cornflour Close - geograph.org.uk - 3872940.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Conflicting_messages_on_a_path_which_leads_to_Cornflour_Close_-_geograph.org.uk_-_3872940.jpg",
-    "author": "Roger A Smith",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "89000113": {
     "item": "whole-wheat semolina",
@@ -6829,14 +6732,6 @@
     "author": "Andreas Kunze",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "89000423": {
-    "item": "seedless grapes",
-    "image": "89000423.webp",
-    "file": "File:Watermelon seedless.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Watermelon_seedless.jpg",
-    "author": "Scott Ehardt",
-    "licence": "Public domain"
   },
   "89000445": {
     "item": "redcurrants",
@@ -7752,15 +7647,6 @@
     "author": "Allthingsnative",
     "licence": "CC BY 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
-  },
-  "item:lemon balm": {
-    "item": "lemon balm",
-    "image": "item-lemon-balm.webp",
-    "file": "File:Lemon balm plant.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Lemon_balm_plant.jpg",
-    "author": "Amitchell125",
-    "licence": "CC BY-SA 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "item:lemongrass stalks": {
     "item": "lemongrass stalks",

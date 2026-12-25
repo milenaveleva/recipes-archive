@@ -172,7 +172,7 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.1
+    nrf: 15.2
     nr: 42.3
     lim: 27.1
     penalties:

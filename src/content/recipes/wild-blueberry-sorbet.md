@@ -73,7 +73,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 94.1
     fiber_g: 9.5
-    sugar_g: 82.9
+    sugar_g: 78.9
     sodium_mg: 10
     availableCarb_g: 84.6
   glycemic:
@@ -86,7 +86,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 6
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -97,12 +97,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -18.8
+    nrf: -18.2
     nr: 19.7
-    lim: 38.5
+    lim: 37.9
     penalties:
       satFat: 0.1
-      freeSugar: 38.3
+      freeSugar: 37.7
       sodium: 0.1
     coverage: 1
     energySources:
@@ -125,16 +125,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.111
+    load: 12.109
     ratios:
       oligos: 0.029
-      fructose: 12.096
+      fructose: 12.094
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.006
       gos_g: 0
-      excessFructose_g: 4.839
+      excessFructose_g: 4.838
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -143,6 +143,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables

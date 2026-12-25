@@ -98,7 +98,7 @@ nutrition:
     satFat_g: 0.4
     carbs_g: 79.2
     fiber_g: 16.4
-    sugar_g: 56.1
+    sugar_g: 53.1
     sodium_mg: 49
     availableCarb_g: 61.4
   glycemic:
@@ -122,12 +122,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 109.9
+    nrf: 110.3
     nr: 119.4
-    lim: 9.4
+    lim: 9
     penalties:
       satFat: 0.6
-      freeSugar: 8.2
+      freeSugar: 7.8
       sodium: 0.6
     coverage: 1
     energySources:
@@ -168,7 +168,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 77.944
+    load: 77.943
     ratios:
       oligos: 0.129
       fructose: 74.937

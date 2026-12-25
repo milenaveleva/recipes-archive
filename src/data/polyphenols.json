@@ -1302,14 +1302,6 @@
   "flavonols_mg": 1.94,
   "source": "USDA Flavonoid R3.3 NDB 14057 (Alcoholic beverage, wine, dessert, sweet)"
  },
- "173190": {
-  "anthocyanidins_mg": 19.27,
-  "flavan3ols_mg": 11.08,
-  "flavanones_mg": 2.4,
-  "flavones_mg": 0.17,
-  "flavonols_mg": 1.57,
-  "source": "USDA Flavonoid R3.3 NDB 14096 (Alcoholic beverage, wine, table, red)"
- },
  "173227": {
   "flavan3ols_mg": 114.3,
   "flavones_mg": 0,
@@ -1952,6 +1944,14 @@
   "flavonols_mg": 10.7,
   "source": "USDA Flavonoid R3.3 NDB 11457 (Spinach, raw; reviewed: baby spinach → spinach, raw)"
  },
+ "84009571": {
+  "anthocyanidins_mg": 19.27,
+  "flavan3ols_mg": 11.08,
+  "flavanones_mg": 2.4,
+  "flavones_mg": 0.17,
+  "flavonols_mg": 1.57,
+  "source": "USDA Flavonoid R3.3 NDB 14096 (Alcoholic beverage, wine, table, red)"
+ },
  "86000040": {
   "anthocyanidins_mg": 75.02,
   "flavan3ols_mg": 2.78,
@@ -2021,6 +2021,11 @@
   "flavones_mg": 0.36,
   "flavonols_mg": 1.79,
   "source": "USDA Flavonoid R3.3 NDB 11254 (Lotus root, raw)"
+ },
+ "88620565": {
+  "flavones_mg": 0.39,
+  "flavonols_mg": 0.96,
+  "source": "USDA Flavonoid R3.3 NDB 99105 (identical description)"
  },
  "88747894": {
   "flavan3ols_mg": 37.41,

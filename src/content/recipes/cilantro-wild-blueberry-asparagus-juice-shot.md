@@ -81,7 +81,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 6.6
     fiber_g: 0.7
-    sugar_g: 5.6
+    sugar_g: 4.7
     sodium_mg: 46
     availableCarb_g: 5.7
   glycemic:
@@ -105,12 +105,12 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 118.7
+    nrf: 123
     nr: 151.8
-    lim: 33.1
+    lim: 28.8
     penalties:
       satFat: 0.7
-      freeSugar: 27.5
+      freeSugar: 23.1
       sodium: 4.9
     coverage: 0.99
     energySources:
@@ -158,6 +158,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

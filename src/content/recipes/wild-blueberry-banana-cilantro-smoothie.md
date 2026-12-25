@@ -102,7 +102,7 @@ nutrition:
     satFat_g: 0.6
     carbs_g: 123.1
     fiber_g: 24.2
-    sugar_g: 73.2
+    sugar_g: 67.3
     sodium_mg: 221
     availableCarb_g: 98.9
   glycemic:
@@ -120,18 +120,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 74.1
+    nrf: 74.6
     nr: 88
-    lim: 14
+    lim: 13.4
     penalties:
       satFat: 0.5
-      freeSugar: 11.6
+      freeSugar: 11
       sodium: 1.8
     coverage: 0.99
     energySources:
@@ -172,9 +172,9 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.998
+    load: 14.997
     ratios:
-      oligos: 4.753
+      oligos: 4.752
       fructose: 12.621
       polyols: 0
       lactose: 0
@@ -191,6 +191,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

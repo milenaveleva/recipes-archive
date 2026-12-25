@@ -53,7 +53,7 @@ ingredients:
     unit: g
     item: unsalted peanuts
     grams: 30
-    fdcId: 88078982
+    fdcId: 172430
     matchConfidence: high
     cooking: raw
   - raw: 10 g coriander leaves, fresh
@@ -110,24 +110,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 374
-    energyKj: 1567
-    protein_g: 18.8
-    fat_g: 24.3
+    energyKcal: 406
+    energyKj: 1698
+    protein_g: 20.4
+    fat_g: 27.8
     satFat_g: 4.5
-    carbs_g: 27.4
-    fiber_g: 8.1
-    sugar_g: 12.8
+    carbs_g: 26.8
+    fiber_g: 8.4
+    sugar_g: 13.2
     sodium_mg: 213
-    availableCarb_g: 19.2
+    availableCarb_g: 18.3
   glycemic:
-    gi: 29
+    gi: 28
     gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 23
+    measuredGiPct: 25
   nutriScore:
     grade: A
     points: -4
@@ -141,44 +141,44 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 59.8
-    lim: 10.7
+    nrf: 48.9
+    nr: 58.8
+    lim: 9.9
     penalties:
-      satFat: 6
-      freeSugar: 2.2
-      sodium: 2.5
+      satFat: 5.5
+      freeSugar: 2.1
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 34
+        pct: 32
       - name: "frozen shelled edamame"
-        pct: 25
+        pct: 23
       - name: "unsalted peanuts"
-        pct: 14
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 70
+    copper: 62
     vitK: 61
-    manganese: 58
-    folate: 50
-    vitC: 47
-    copper: 43
-    magnesium: 32
-    riboflavin: 25
-    niacin: 25
-    vitE: 23
-    vitB6: 21
-    pantothenicAcid: 19
-    phosphorus: 19
-    potassium: 19
-    iron: 18
-    thiamin: 17
-    zinc: 17
-    choline: 13
+    folate: 59
+    vitC: 46
+    niacin: 36
+    magnesium: 33
+    vitE: 28
+    riboflavin: 27
+    thiamin: 25
+    pantothenicAcid: 24
+    vitB6: 24
+    phosphorus: 23
+    zinc: 22
+    iron: 20
+    potassium: 20
+    choline: 15
     vitA: 11
   processing:
-    minimallyProcessedPct: 99.2
+    minimallyProcessedPct: 99.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -186,16 +186,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.075
+    load: 5.023
     ratios:
-      oligos: 1.839
-      fructose: 3.797
+      oligos: 1.954
+      fructose: 3.687
       polyols: 0.359
       lactose: 0
     perServing:
-      fructan_g: 0.243
-      gos_g: 0.299
-      excessFructose_g: 0.569
+      fructan_g: 0.273
+      gos_g: 0.303
+      excessFructose_g: 0.553
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0.11
@@ -209,7 +209,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

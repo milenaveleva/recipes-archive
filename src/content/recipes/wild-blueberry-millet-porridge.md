@@ -80,7 +80,7 @@ nutrition:
     satFat_g: 0.5
     carbs_g: 72
     fiber_g: 4.9
-    sugar_g: 13
+    sugar_g: 12.2
     sodium_mg: 2
     availableCarb_g: 67
   glycemic:
@@ -162,6 +162,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

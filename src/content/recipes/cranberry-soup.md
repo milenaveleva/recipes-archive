@@ -101,7 +101,7 @@ nutrition:
     fiber_g: 5.9
     sugar_g: 75.3
     sodium_mg: 9
-    availableCarb_g: 87.2
+    availableCarb_g: 87.1
   glycemic:
     gi: 58
     gl: 50
@@ -183,6 +183,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

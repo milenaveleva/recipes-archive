@@ -60,7 +60,7 @@ nutrition:
     satFat_g: 0.4
     carbs_g: 104.5
     fiber_g: 20.4
-    sugar_g: 61.5
+    sugar_g: 56.2
     sodium_mg: 13
     availableCarb_g: 84.1
   glycemic:
@@ -73,7 +73,7 @@ nutrition:
     measuredGiPct: 57
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: beverage
     version: "2023"
     coverage: 1
@@ -84,12 +84,12 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
+    nrf: 41.9
     nr: 49.1
-    lim: 7.9
+    lim: 7.2
     penalties:
       satFat: 0.4
-      freeSugar: 7.3
+      freeSugar: 6.7
       sodium: 0.1
     coverage: 1
     energySources:
@@ -124,16 +124,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.921
+    load: 11.909
     ratios:
       oligos: 4.113
-      fructose: 9.864
+      fructose: 9.853
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.823
       gos_g: 0
-      excessFructose_g: 1.48
+      excessFructose_g: 1.478
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -141,6 +141,7 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables

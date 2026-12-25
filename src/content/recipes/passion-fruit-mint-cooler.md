@@ -96,7 +96,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 87
   nutriScore:
     grade: E
     points: 10
@@ -139,16 +139,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.178
+    load: 15.932
     ratios:
       oligos: 0.148
-      fructose: 16.104
+      fructose: 15.858
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.03
       gos_g: 0
-      excessFructose_g: 2.416
+      excessFructose_g: 2.379
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0

@@ -90,7 +90,7 @@ ingredients:
     unit: g
     item: cornflour
     grams: 10
-    fdcId: 89000027
+    fdcId: 169698
     matchConfidence: medium
     cooking: boiled
   - raw: 250 ml oat milk, unsweetened
@@ -124,15 +124,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 491
-    energyKj: 2054
+    energyKj: 2056
     protein_g: 31.6
     fat_g: 11.3
     satFat_g: 2.5
-    carbs_g: 72.2
+    carbs_g: 72.4
     fiber_g: 9.5
     sugar_g: 6.5
     sodium_mg: 1412
-    availableCarb_g: 62.6
+    availableCarb_g: 62.7
   glycemic:
     gi: 49
     gl: 31
@@ -155,7 +155,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 34.2
-    nr: 49.7
+    nr: 49.6
     lim: 15.4
     penalties:
       satFat: 2.5
@@ -200,15 +200,15 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.793
+    load: 1.825
     ratios:
-      oligos: 1.375
+      oligos: 1.407
       fructose: 0.458
       polyols: 0.377
       lactose: 0
     perServing:
-      fructan_g: 0.293
-      gos_g: 0.052
+      fructan_g: 0.301
+      gos_g: 0.054
       excessFructose_g: 0.069
       lactose_g: 0
       sorbitol_g: 0.015
@@ -223,7 +223,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

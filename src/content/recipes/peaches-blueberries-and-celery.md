@@ -48,7 +48,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 18
     fiber_g: 3.7
-    sugar_g: 14.7
+    sugar_g: 14.4
     sodium_mg: 33
     availableCarb_g: 13.5
   glycemic:
@@ -121,6 +121,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

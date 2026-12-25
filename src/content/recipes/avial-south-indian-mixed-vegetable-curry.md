@@ -60,7 +60,7 @@ ingredients:
     unit: g
     item: yam
     grams: 50
-    fdcId: 88754614
+    fdcId: 170071
     matchConfidence: medium
     cooking: boiled
     proxyOk: true
@@ -157,30 +157,30 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 480
-    energyKj: 2010
-    protein_g: 6.9
+    energyKcal: 422
+    energyKj: 1766
+    protein_g: 5.9
     fat_g: 33.3
-    satFat_g: 18.8
-    carbs_g: 44.3
-    fiber_g: 10.8
-    sugar_g: 6.2
+    satFat_g: 18.7
+    carbs_g: 30.7
+    fiber_g: 10.5
+    sugar_g: 6.3
     sodium_mg: 1189
-    availableCarb_g: 33.5
+    availableCarb_g: 20.2
   glycemic:
-    gi: 52
-    gl: 17
+    gi: 55
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.56
+    coverage: 0.67
   inflammation:
     score: 0.1
     band: neutral
@@ -189,36 +189,38 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.5
-    nr: 42.8
-    lim: 32.3
+    nrf: 11.8
+    nr: 48.6
+    lim: 36.7
     penalties:
-      satFat: 21.5
+      satFat: 24.5
       freeSugar: 0
-      sodium: 10.8
+      sodium: 12.2
     coverage: 0.86
     energySources:
       - name: "fresh coconut"
-        pct: 41
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 28
       - name: "yam"
-        pct: 18
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 72
-    manganese: 48
-    copper: 37
-    iron: 20
-    vitE: 17
-    magnesium: 17
+    vitC: 76
+    manganese: 52
+    copper: 42
+    potassium: 19
+    iron: 17
+    vitE: 16
     vitK: 16
-    potassium: 16
+    magnesium: 16
+    vitB6: 15
     selenium: 13
-    pantothenicAcid: 11
-    vitB6: 11
-    phosphorus: 10
+    pantothenicAcid: 12
+    phosphorus: 11
+    thiamin: 10
+    folate: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 100
@@ -226,19 +228,19 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.005
+    load: 2.852
     ratios:
-      oligos: 4.952
-      fructose: 1.031
+      oligos: 2.278
+      fructose: 0.072
       polyols: 0.483
       lactose: 0.591
     perServing:
-      fructan_g: 0.999
-      gos_g: 0.065
-      excessFructose_g: 0.155
+      fructan_g: 0.476
+      gos_g: 0.054
+      excessFructose_g: 0.011
       lactose_g: 0.591
       sorbitol_g: 0.047
       mannitol_g: 0.146

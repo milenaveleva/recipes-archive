@@ -86,7 +86,7 @@ ingredients:
     unit: g
     item: unsalted peanuts
     grams: 50
-    fdcId: 88078982
+    fdcId: 172430
     matchConfidence: high
     cooking: fried
   - raw: 6 g slices fresh ginger
@@ -169,16 +169,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 247
-    energyKj: 1035
-    protein_g: 16.5
-    fat_g: 7.9
+    energyKcal: 273
+    energyKj: 1144
+    protein_g: 17.8
+    fat_g: 10.9
     satFat_g: 1.8
-    carbs_g: 30.9
-    fiber_g: 3.3
-    sugar_g: 24.4
+    carbs_g: 30.5
+    fiber_g: 3.6
+    sugar_g: 24.7
     sodium_mg: 1072
-    availableCarb_g: 27.6
+    availableCarb_g: 26.9
   glycemic:
     gi: 41
     gl: 11
@@ -186,7 +186,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 4
@@ -194,7 +194,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.17
@@ -202,37 +202,40 @@ nutrition:
     score: 6
     band: moderate
     nrf: 45.9
-    nr: 77.6
-    lim: 31.7
+    nr: 74.6
+    lim: 28.7
     penalties:
-      satFat: 3.6
-      freeSugar: 9.3
-      sodium: 18.8
+      satFat: 3.3
+      freeSugar: 8.4
+      sodium: 17
     coverage: 1
     energySources:
-      - name: "raw prawns"
-        pct: 26
-      - name: "green (unripe) mango"
-        pct: 18
       - name: "unsalted peanuts"
-        pct: 18
+        pct: 26
+      - name: "raw prawns"
+        pct: 23
+      - name: "green (unripe) mango"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 41
+    copper: 35
     vitK: 28
     vitA: 24
-    magnesium: 22
-    vitE: 20
-    copper: 19
-    iron: 16
-    folate: 15
-    vitB6: 13
-    potassium: 13
-    calcium: 11
-    manganese: 11
+    vitE: 24
+    magnesium: 23
+    manganese: 22
+    folate: 21
+    iron: 18
+    niacin: 16
+    vitB6: 16
+    potassium: 14
+    pantothenicAcid: 13
+    calcium: 12
+    thiamin: 11
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -240,16 +243,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.99
+    load: 18.946
     ratios:
-      oligos: 1.78
-      fructose: 17.655
+      oligos: 1.876
+      fructose: 17.563
       polyols: 0.445
       lactose: 0
     perServing:
-      fructan_g: 0.359
-      gos_g: 0.015
-      excessFructose_g: 2.648
+      fructan_g: 0.384
+      gos_g: 0.019
+      excessFructose_g: 2.634
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.073

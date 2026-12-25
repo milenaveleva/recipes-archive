@@ -90,12 +90,12 @@ nutrition:
     satFat_g: 0.2
     carbs_g: 4.7
     fiber_g: 1.5
-    sugar_g: 3
+    sugar_g: 2.9
     sodium_mg: 7
-    availableCarb_g: 3.1
+    availableCarb_g: 2.1
   glycemic:
-    gi: 24
-    gl: 1
+    gi: 26
+    gl: 0
     giBand: low
     glBand: low
     glBasis: portion
@@ -114,12 +114,12 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 214.7
+    nrf: 215.6
     nr: 241.3
-    lim: 26.5
+    lim: 25.7
     penalties:
       satFat: 3.2
-      freeSugar: 22.2
+      freeSugar: 21.4
       sodium: 1.1
     coverage: 1
     energySources:
@@ -141,27 +141,29 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 10
     band: high
     lowFodmap: false
-    load: 5.785
+    load: 7.137
     ratios:
       oligos: 0.317
       fructose: 1.323
-      polyols: 4.304
+      polyols: 5.656
       lactose: 0
     perServing:
       fructan_g: 0.063
       gos_g: 0
       excessFructose_g: 0.198
       lactose_g: 0
-      sorbitol_g: 0.861
+      sorbitol_g: 1.131
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

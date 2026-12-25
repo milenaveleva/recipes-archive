@@ -189,7 +189,7 @@ ingredients:
     unit: g
     item: sour cherry jam
     grams: 100
-    fdcId: 84002522
+    fdcId: 171719
     matchConfidence: medium
     cooking: raw
   - raw: 10 fresh sour cherries
@@ -202,16 +202,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2240
+    energyKcal: 534
+    energyKj: 2236
     protein_g: 9.7
     fat_g: 29.4
     satFat_g: 10.8
-    carbs_g: 60.9
-    fiber_g: 6.4
-    sugar_g: 38.9
+    carbs_g: 60.8
+    fiber_g: 6.5
+    sugar_g: 38.7
     sodium_mg: 90
-    availableCarb_g: 54.4
+    availableCarb_g: 54.1
   glycemic:
     gi: 57
     gl: 31
@@ -219,7 +219,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 77
   nutriScore:
     grade: D
     points: 11
@@ -227,18 +227,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
     nrf: 7.8
-    nr: 30.5
-    lim: 22.7
+    nr: 30.6
+    lim: 22.8
     penalties:
       satFat: 10.1
-      freeSugar: 11.9
+      freeSugar: 12
       sodium: 0.7
     coverage: 1
     energySources:
@@ -254,7 +254,7 @@ nutrition:
     copper: 100
     manganese: 56
     iron: 32
-    magnesium: 30
+    magnesium: 29
     vitE: 26
     phosphorus: 22
     selenium: 21
@@ -266,26 +266,26 @@ nutrition:
     vitB12: 10
     choline: 10
   processing:
-    minimallyProcessedPct: 47.4
-    ultraProcessedPct: 52.6
+    minimallyProcessedPct: 47.3
+    ultraProcessedPct: 52.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.432
+    load: 14.85
     ratios:
-      oligos: 2.35
+      oligos: 2.351
       fructose: 10.092
-      polyols: 4.165
+      polyols: 3.583
       lactose: 0
     perServing:
       fructan_g: 0.3
       gos_g: 0.219
       excessFructose_g: 1.514
       lactose_g: 0
-      sorbitol_g: 0.833
+      sorbitol_g: 0.717
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -293,7 +293,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

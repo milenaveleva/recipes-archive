@@ -63,8 +63,9 @@ const FILLER = new Set([
   'commercial', 'average', 'plain', 'whole', 'edible', 'portion', 'flesh', 'only', 'nfs', 'ns', 'generic',
   'includes', 'foods', 'for', 'usda', 'food', 'distribution', 'program',
 ]);
+// "-ies" and "-ie" both end in "y" ("strawberries", "strawberry"; "cookies", "cookie").
 const singular = (w) =>
-  w.length > 4 && /(oes|ches|shes|sses|xes)$/.test(w) ? w.slice(0, -2) : w.length > 3 && /[^s]s$/.test(w) ? w.slice(0, -1) : w;
+  w.length > 4 && /ies$/.test(w) ? `${w.slice(0, -3)}y` : w.length > 4 && /ie$/.test(w) ? `${w.slice(0, -2)}y` : w.length > 4 && /(oes|ches|shes|sses|xes)$/.test(w) ? w.slice(0, -2) : w.length > 3 && /[^s]s$/.test(w) ? w.slice(0, -1) : w;
 
 // Phrasings the tables use for the same state, rewritten to one word before the words are
 // compared ("without skin" and "peeled" are one state; "with skin" another; salt words that
@@ -81,7 +82,7 @@ const PHRASES = [
 
 /**
  * A name's identity key: its words as a sorted set (lower-cased, accents folded so "Gruyère"
- * and "Gruyere" are one word, singular, parentheses and filler words removed, state words such
+ * and "Gruyere" are one word, singular ("strawberries" and "strawberry" alike), parentheses and filler words removed, state words such
  * as raw/cooked/dried kept), the name half of the twin test of scripts/merge-tables.mjs.
  */
 export function nameKey(description) {

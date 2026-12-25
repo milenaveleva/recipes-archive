@@ -230,7 +230,7 @@ nutrition:
     lim: 15.3
     penalties:
       satFat: 5.7
-      freeSugar: 0.3
+      freeSugar: 0.2
       sodium: 9.3
     coverage: 1
     energySources:

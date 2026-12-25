@@ -65,21 +65,21 @@ ingredients:
     item: cornflour
     grams: 6
     milliliters: 9.85784
-    fdcId: 89000027
+    fdcId: 169698
     matchConfidence: medium
     cooking: boiled
 nutrition:
   perServing:
     energyKcal: 172
-    energyKj: 719
+    energyKj: 720
     protein_g: 4.6
     fat_g: 12.2
     satFat_g: 2.5
-    carbs_g: 10.7
+    carbs_g: 10.8
     fiber_g: 0
     sugar_g: 7.7
     sodium_mg: 33
-    availableCarb_g: 10.7
+    availableCarb_g: 10.8
   glycemic:
     gi: 53
     gl: 6
@@ -126,23 +126,23 @@ nutrition:
     vitA: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 46.9
-    ultraProcessedPct: 53.1
+    minimallyProcessedPct: 47
+    ultraProcessedPct: 53
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.878
+    load: 2.885
     ratios:
-      oligos: 1.131
+      oligos: 1.144
       fructose: 2.307
       polyols: 0
       lactose: 0.012
     perServing:
-      fructan_g: 0.053
-      gos_g: 0.181
+      fructan_g: 0.056
+      gos_g: 0.182
       excessFructose_g: 0.346
       lactose_g: 0.012
       sorbitol_g: 0
@@ -153,10 +153,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database

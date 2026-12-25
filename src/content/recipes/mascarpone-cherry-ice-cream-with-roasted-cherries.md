@@ -102,7 +102,7 @@ nutrition:
     fiber_g: 1.1
     sugar_g: 25.8
     sodium_mg: 45
-    availableCarb_g: 27.3
+    availableCarb_g: 26.5
   glycemic:
     gi: 53
     gl: 14
@@ -153,18 +153,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.84
+    load: 14.006
     ratios:
       oligos: 1.616
       fructose: 7.414
-      polyols: 4.084
+      polyols: 5.25
       lactose: 1.068
     perServing:
       fructan_g: 0.178
       gos_g: 0.146
       excessFructose_g: 1.112
       lactose_g: 1.068
-      sorbitol_g: 0.817
+      sorbitol_g: 1.05
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -173,6 +173,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

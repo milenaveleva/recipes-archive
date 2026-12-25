@@ -172,14 +172,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.106
+    load: 6.108
     ratios:
-      oligos: 4.511
+      oligos: 4.513
       fructose: 3.19
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.803
+      fructan_g: 0.804
       gos_g: 0.499
       excessFructose_g: 0.478
       lactose_g: 0
@@ -194,7 +194,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

@@ -90,15 +90,15 @@ nutrition:
     fiber_g: 2.6
     sugar_g: 30.1
     sodium_mg: 1
-    availableCarb_g: 33.6
+    availableCarb_g: 31.8
   glycemic:
-    gi: 51
-    gl: 17
+    gi: 52
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 92
   nutriScore:
     grade: B
     points: 2
@@ -138,18 +138,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.557
+    load: 19.179
     ratios:
       oligos: 1.65
-      fructose: 6.543
-      polyols: 9.189
+      fructose: 6.542
+      polyols: 11.813
       lactose: 0
     perServing:
       fructan_g: 0.332
       gos_g: 0.002
-      excessFructose_g: 0.982
+      excessFructose_g: 0.981
       lactose_g: 0
-      sorbitol_g: 1.838
+      sorbitol_g: 2.363
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -157,6 +157,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"

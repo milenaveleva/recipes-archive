@@ -61,7 +61,7 @@ nutrition:
     fiber_g: 1.4
     sugar_g: 4.5
     sodium_mg: 6
-    availableCarb_g: 5.9
+    availableCarb_g: 5.6
   glycemic:
     gi: 42
     gl: 2
@@ -111,24 +111,26 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.362
+    load: 1.688
     ratios:
       oligos: 0.2
       fructose: 0
-      polyols: 1.143
+      polyols: 1.47
       lactose: 0.236
     perServing:
       fructan_g: 0.04
       gos_g: 0
       excessFructose_g: 0
       lactose_g: 0.236
-      sorbitol_g: 0.229
+      sorbitol_g: 0.294
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
