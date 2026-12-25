@@ -12,7 +12,7 @@ prepTime: PT10M
 cookTime: PT3H
 totalTime: PT3H10M
 cuisine: French
-course: Soup
+course: Appetizer
 lists:
   - FODMAP Everyday
 ingredients:
@@ -112,7 +112,7 @@ nutrition:
     gl: 3
     giBand: low
     glBand: low
-    glBasis: meal
+    glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
