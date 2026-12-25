@@ -236,17 +236,23 @@ export function isSaltLine(line: SaltCheckLine): boolean {
     .replace(/\b(?:for|to)\b.*$/, ' ')
     .replace(/^[\s\d.,/½¼¾⅓⅔⅛+-]*(?:(?:tsp|tbsp|teaspoons?|tablespoons?|g|grams?|pinch(?:es)?|dash(?:es)?|a|an|of|and|some|little|more|extra)\s+)*/g, '')
     .trim();
-  return /^(?:(?:fine|coarse|flaky|flaked|sea|kosher|table|rock|himalayan|pink|celtic|grey|gray|iodi[sz]ed|non-iodi[sz]ed|black|kala namak|celery|garlic|onion|herb|herbal|seasoned|smoked|maldon|cooking|mineral|pure)\s+)*(?:salt(?:\s+(?:flakes|crystals))?|fleur de sel)(?:\s+(?:and|&)\s+(?:freshly\s+)?(?:ground\s+|cracked\s+)?(?:black\s+|white\s+)?pepper)?$/.test(core)
+  return /^(?:(?:fine|coarse|flaky|flaked|sea|kosher|table|rock|himalayan|pink|celtic|grey|gray|iodi[sz]ed|non-iodi[sz]ed|black|kala namak|celery|garlic|onion|herb|herbal|seasoned|smoked|maldon|cooking|mineral|pure)\s+)*(?:salt(?:\s+(?:flakes|crystals))?|fleur de sel)(?:\s+(?:and|&)\s+(?:[\d.,/½¼¾⅓⅔⅛]+(?:\s*[-–]\s*[\d.,/½¼¾⅓⅔⅛]+)?\s*(?:tsp|tbsp|teaspoons?|tablespoons?|g|grams?|pinch(?:es)?|dash(?:es)?)?\.?\s+(?:of\s+)?)?(?:freshly\s+)?(?:ground\s+|cracked\s+)?(?:black\s+|white\s+)?pepper)?$/.test(core)
     || /^kala namak$/.test(core);
 }
 
 /**
  * The pepper half of a combined "salt and pepper" line, as its own line text
- * ("salt and black pepper, to taste" → "black pepper, to taste"), or null when the line is salt only.
+ * ("salt and black pepper, to taste" → "black pepper, to taste"; "1 tsp salt and ½ tsp black
+ * pepper" → "½ tsp black pepper"), or null when the line is salt only. An amount in front of
+ * the salt belongs to the salt, or to both when the pepper has none of its own, so it is dropped
+ * rather than handed to the pepper ("2 tbsp salt and pepper" → "pepper").
  */
 export function pepperOfSaltLine(raw: string): string | null {
-  const m = /^(.*?)\b(?:(?:fine|coarse|flaky|sea|kosher|himalayan|pink)\s+)*salt\s*(?:and|&|,)\s+((?:freshly\s+)?(?:ground\s+|cracked\s+)?(?:black\s+|white\s+)?pepper\b.*)$/i.exec(raw);
+  const m =
+    /^(.*?)\b(?:(?:fine|coarse|flaky|sea|kosher|himalayan|pink)\s+)*salt\s*(?:and|&|,)\s+((?:[\d.,/½¼¾⅓⅔⅛]+(?:\s*[-–]\s*[\d.,/½¼¾⅓⅔⅛]+)?\s*(?:tsp|tbsp|teaspoons?|tablespoons?|g|grams?|pinch(?:es)?|dash(?:es)?)?\.?\s+(?:of\s+)?)?(?:freshly\s+)?(?:ground\s+|cracked\s+)?(?:black\s+|white\s+)?pepper\b.*)$/i.exec(
+      raw,
+    );
   if (!m) return null;
-  const lead = m[1].replace(/\beach\s+of\s+$/i, 'of ');
+  const lead = keepPre(m[1]);
   return (lead + m[2]).trim();
 }

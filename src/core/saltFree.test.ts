@@ -26,6 +26,9 @@ describe('salt lines', () => {
     expect(pepperOfSaltLine('salt and black pepper, to taste')).toBe('black pepper, to taste');
     expect(pepperOfSaltLine('pinch of sea salt and black pepper')).toBe('pinch of black pepper');
     expect(pepperOfSaltLine('1 tsp salt')).toBeNull();
+    expect(pepperOfSaltLine('1 tsp salt and ½ tsp black pepper')).toBe('½ tsp black pepper');
+    expect(pepperOfSaltLine('2 tbsp salt and pepper')).toBe('pepper');
+    expect(isSaltLine({ raw: '1 tsp salt and ½ tsp black pepper', item: 'salt and ½ tsp black pepper' })).toBe(true);
   });
 
   it('names only bundled salt records and the house pepper', () => {

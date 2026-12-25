@@ -483,6 +483,17 @@ describe('the house cooks without salt', () => {
     expect(fixed.value.ingredients[1].fdcId).toBe(170931);
   });
 
+  it('keeps the pepper of a combined line with its own amount, weighed from that amount', () => {
+    const r = normalizeRecipe({ ...salty, ingredients: [{ raw: '1 tsp salt and ½ tsp black pepper', fdcId: 94402918 }] }, foodById);
+    expect(r.value.ingredients.map((l) => l.raw)).toEqual(['½ tsp black pepper']);
+    expect(r.value.ingredients[0].grams).toBeCloseTo(1.2, 0);
+  });
+
+  it('does not hand a shared amount to the pepper', () => {
+    const r = normalizeRecipe({ ...salty, ingredients: [{ raw: '2 tbsp salt and pepper', fdcId: 94402918 }] }, foodById);
+    expect(r.value.ingredients.map((l) => [l.raw, l.grams])).toEqual([['pepper', 0.5]]);
+  });
+
   it('takes the salt out of the method and drops a salting-only step', () => {
     expect(normalizeRecipe(salty, foodById).value.steps).toEqual(['Simmer the tomatoes for 20 minutes.', 'Season with pepper.']);
   });

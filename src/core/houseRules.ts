@@ -1283,7 +1283,11 @@ export function normalizeIngredient(
       set({ drop: true }, 'no added salt');
       return result();
     }
-    set({ raw: pepper, fdcId: BLACK_PEPPER_ID, grams: /\bpinch\b/i.test(pepper) ? 0.1 : 0.5, proxyOk: undefined }, 'no added salt (the pepper stays)');
+    // Grams from the pepper's own amount (ground black pepper ≈ 0.47 g/ml, 1 tsp ≈ 2.3 g);
+    // a pinch or an amount-free "to taste" line keeps a token dose.
+    const own = lineGrams(parseIngredientLine(pepper), 0.47);
+    const grams = /\bpinch\b/i.test(pepper) ? 0.1 : own != null && own > 0 ? Math.round(own * 10) / 10 : 0.5;
+    set({ raw: pepper, fdcId: BLACK_PEPPER_ID, grams, proxyOk: undefined }, 'no added salt (the pepper stays)');
     p = parseIngredientLine(cur.raw);
   }
   const t = ingredientCore(p.item);
