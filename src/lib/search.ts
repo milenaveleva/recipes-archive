@@ -110,7 +110,7 @@ interface FacetDef {
 }
 
 /**
- * The facet groups, in display order: course first, then the rest alphabetically. A group is only rendered when at least
+ * The facet groups, in display order: course and difficulty, the score bands, FODMAP last. A group is only rendered when at least
  * one recipe carries a value for it, so the toolbar stays clean as the archive
  * grows into (or out of) using a given field.
  */
@@ -121,8 +121,8 @@ export const FACET_DEFS: FacetDef[] = [
   { key: 'gl', label: 'Glycemic load', primary: false, pick: (d) => (d.glBand ? [d.glBand] : []), labelOf: bandLabel, order: ['low', 'medium', 'high'] },
   { key: 'inflammation', label: 'Inflammation', primary: false, pick: (d) => (d.inflammationBand ? [d.inflammationBand] : []), labelOf: inflammationLabel, order: ['anti-inflammatory', 'mildly-anti-inflammatory', 'neutral', 'mildly-pro-inflammatory', 'pro-inflammatory'] },
   { key: 'nutri', label: 'Nutri-Score', primary: false, pick: (d) => (d.nutriGrade ? [d.nutriGrade] : []), order: ['a', 'b', 'c', 'd', 'e'] },
-  { key: 'fodmap', label: 'FODMAP', primary: false, pick: (d) => (d.fodmapBand ? [d.fodmapBand] : []), labelOf: bandLabel, order: ['low', 'moderate', 'high'] },
   { key: 'balance', label: 'Nutrient density', primary: false, pick: (d) => (d.balanceBand ? [d.balanceBand] : []), labelOf: titleCase, order: ['excellent', 'high', 'moderate', 'low', 'poor'] },
+  { key: 'fodmap', label: 'FODMAP', primary: false, pick: (d) => (d.fodmapBand ? [d.fodmapBand] : []), labelOf: bandLabel, order: ['low', 'moderate', 'high'] },
 ];
 
 /**
