@@ -66,7 +66,7 @@ ingredients:
     item: chipotle peppers in adobo sauce
     grams: 9.6
     milliliters: 9.85784
-    fdcId: 174527
+    fdcId: 168577
     matchConfidence: medium
     cooking: boiled
   - raw: 2 tsp Dijon mustard
@@ -124,14 +124,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 94
-    energyKj: 393
+    energyKj: 394
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0
     carbs_g: 23.5
     fiber_g: 1.1
     sugar_g: 18
-    sodium_mg: 352
+    sodium_mg: 330
     availableCarb_g: 22.4
   glycemic:
     gi: 52
@@ -146,7 +146,7 @@ nutrition:
     points: 11
     category: general
     version: "2023"
-    coverage: 0.43
+    coverage: 0.42
   inflammation:
     score: 0.2
     band: neutral
@@ -155,14 +155,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -61.6
-    nr: 42.3
-    lim: 103.9
+    nrf: -63.1
+    nr: 41.9
+    lim: 105
     penalties:
       satFat: 0.2
-      freeSugar: 87.4
-      sodium: 16.3
-    coverage: 1
+      freeSugar: 89.6
+      sodium: 15.2
+    coverage: 0.99
     energySources:
       - name: "honey"
         pct: 69
@@ -174,7 +174,7 @@ nutrition:
     copper: 12
     manganese: 10
   processing:
-    minimallyProcessedPct: 75.1
+    minimallyProcessedPct: 75
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,11 +182,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.971
+    load: 9.974
     ratios:
-      oligos: 0.967
-      fructose: 9.485
-      polyols: 0.003
+      oligos: 0.966
+      fructose: 9.487
+      polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.183
