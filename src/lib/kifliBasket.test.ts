@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { fold, matchFavourite, needGrams, packGrams, packsFor, planBasket, withPacks, type KifliFavourite, type KifliTerms } from './kifliBasket';
+import { claudeBasketPrompt, fold, matchFavourite, needGrams, packGrams, packsFor, planBasket, withPacks, type KifliFavourite, type KifliTerms } from './kifliBasket';
 
 const fav = (productId: number, productName: string, inStock = true): KifliFavourite => ({ productId, productName, inStock });
 
@@ -83,6 +83,29 @@ describe('kifli basket', () => {
     expect(plan.soldOut).toEqual([{ line: 'basil', productName: 'Bazsalikom vágott' }]);
     expect(plan.missing).toEqual(['sour cream', 'unknown food']);
     expect(plan.skipped).toEqual(['water', 'switched off']);
+  });
+});
+
+describe('Claude basket prompt', () => {
+  it('lists the lines that are on, scaled in metric, with their product words', () => {
+    const p = claudeBasketPrompt(
+      'Test Pasta',
+      4,
+      [
+        { name: 'red onions', fdcId: 1, grams: 225 },
+        { name: 'water', fdcId: 6, grams: 500 },
+        { name: 'garlic', fdcId: 2, grams: 4.5 },
+        { name: 'chilli', fdcId: 999, grams: 0.25 },
+      ],
+      2,
+      TERMS,
+      [false, false, true, false],
+    );
+    expect(p).toContain('"Test Pasta" (4 servings)');
+    expect(p).toContain('- red onions: 450 g — product words: voroshagyma');
+    expect(p).toContain('- chilli: a pinch');
+    expect(p).not.toContain('water');
+    expect(p).not.toContain('garlic');
   });
 });
 

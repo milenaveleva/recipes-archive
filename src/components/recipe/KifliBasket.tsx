@@ -3,16 +3,18 @@
  * shared lab store, matches each line to the owner's kifli favourites (`src/lib/kifliBasket.ts`),
  * reads pack sizes, and shows the plan — what goes in, which lines have no favourite or only a
  * sold-out one — before anything is added. Talks to kifli's official MCP server
- * (`src/lib/kifliMcp.ts`); where this page can't sign in to kifli, it shows the Claude Code
- * command that fills the basket instead.
+ * (`src/lib/kifliMcp.ts`). kifli's login accepts only loopback redirects, so off localhost the
+ * button opens Claude (claude.ai/new?q=, kifli's supported assistant, with the kifli connector)
+ * with the same scaled request prefilled (`claudeBasketPrompt`), plus the Claude Code command.
  */
 import { useEffect, useState } from 'react';
 import { useLab } from './labStore';
-import { planBasket, withPacks, type BasketLine, type BasketPlan, type KifliTerms } from '../../lib/kifliBasket';
+import { claudeBasketPrompt, planBasket, withPacks, type BasketLine, type BasketPlan, type KifliTerms } from '../../lib/kifliBasket';
 import { addToCart, canConnect, connect, disconnect, getFavourites, getPackLabels, isConnected } from '../../lib/kifliMcp';
 
 interface Props {
   slug: string;
+  title: string;
   servings: number;
   lines: BasketLine[];
   terms: Record<string, KifliTerms>;
@@ -46,7 +48,7 @@ function Warnings({ plan }: { plan: BasketPlan }) {
   );
 }
 
-export default function KifliBasket({ slug, servings, lines, terms }: Props) {
+export default function KifliBasket({ slug, title, servings, lines, terms }: Props) {
   const s = useLab();
   const [local, setLocal] = useState(false);
   const [connected, setConnected] = useState(false);
@@ -87,17 +89,28 @@ export default function KifliBasket({ slug, servings, lines, terms }: Props) {
   const btn =
     'rounded-full border border-line bg-card px-3 py-1 font-ui text-xs font-semibold text-ink transition-colors hover:border-spice hover:text-spice disabled:opacity-40';
 
+  const claudeUrl = () => `https://claude.ai/new?q=${encodeURIComponent(claudeBasketPrompt(title, current, lines, factor, terms, s.off))}`;
+  const viaClaude = (
+    <div className="mt-2 text-ink-soft">
+      <a href="#" onClick={(e) => { e.preventDefault(); window.open(claudeUrl(), '_blank', 'noopener'); }} className={btn + ' inline-block'}>
+        Add to kifli basket with Claude ({current} {current === 1 ? 'serving' : 'servings'})
+      </a>
+      <p className="mt-2 leading-snug text-ink-faint">
+        Opens Claude with this recipe&rsquo;s ingredients (scaled, metric) ready to send; Claude picks from your kifli favourites,
+        warns about anything missing and adds only after you confirm. One-time setup in Claude: Settings → Connectors → add the
+        kifli connector (<code>https://mcp.kifli.hu/mcp</code>).
+      </p>
+    </div>
+  );
+
   if (!local) {
     return (
-      <details className="mt-5 font-ui text-xs text-ink-soft">
-        <summary className="cursor-pointer select-none font-semibold text-ink">Add to kifli basket</summary>
-        <p className="mt-2 leading-snug">
-          kifli sign-in works only from the site running on your own computer (<code>npm run dev</code>). Or ask Claude Code:
+      <div className="mt-5 font-ui text-xs">
+        {viaClaude}
+        <p className="mt-2 text-ink-faint">
+          In Claude Code: <code className="select-all">/kifli-basket {slug} {current}</code>
         </p>
-        <code className="mt-1 block select-all rounded bg-card px-2 py-1 text-ink">
-          /kifli-basket {slug} {current}
-        </code>
-      </details>
+      </div>
     );
   }
 

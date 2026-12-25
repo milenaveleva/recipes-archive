@@ -188,3 +188,42 @@ export function withPacks(plan: BasketPlan, amounts: Record<string, string | nul
     }),
   };
 }
+
+const fmtGrams = (g: number) => (g >= 100 ? `${Math.round(g)} g` : g >= 1 ? `${Math.round(g * 10) / 10} g` : 'a pinch');
+
+/**
+ * A request for Claude (with the kifli connector) to fill the basket: the recipe's lines that
+ * are on, scaled to the servings in metric, each with its Hungarian product words, and the same
+ * rules the in-page planner follows (favourites only, whole packs, warnings, confirm first).
+ */
+export function claudeBasketPrompt(
+  title: string,
+  servings: number,
+  lines: BasketLine[],
+  factor: number,
+  terms: Record<string, KifliTerms>,
+  off: boolean[] = [],
+): string {
+  const rows: string[] = [];
+  lines.forEach((line, i) => {
+    const t = line.fdcId != null ? terms[String(line.fdcId)] : undefined;
+    if (off[i] || t?.skip) return;
+    const need = needGrams(line, factor);
+    const words = t?.any.length
+      ? ` — product words: ${t.any.join(' / ')}${t.also?.length ? ` + ${t.also.join(' / ')}` : ''}${t.not?.length ? ` (not: ${t.not.map((w) => w.trim()).join(', ')})` : ''}`
+      : '';
+    rows.push(`- ${line.name}: ${need != null ? fmtGrams(need) : 'some'}${words}`);
+  });
+  return [
+    `Using the kifli connector, put the ingredients for "${title}" (${servings} ${servings === 1 ? 'serving' : 'servings'}) into my kifli basket.`,
+    '',
+    'Rules:',
+    '1. Call get_all_user_favorites and pick each ingredient ONLY from my favourites, matching the Hungarian product words (ignore accents; skip products whose name has a "not" word, and snacks or products where the ingredient is only a flavour or packed in it). Never substitute a non-favourite.',
+    '2. Read pack sizes with get_product_details (textualAmount; ml counts as g). Packs = amount ÷ pack size, rounded up, at least 1. Merge lines that land on the same product.',
+    '3. Show me the plan (packs × product — for which lines) and clearly WARN about ingredients with no favourite and favourites that are sold out.',
+    '4. Add to the cart with add_items_to_cart only after I confirm. Never check out or change delivery or payment.',
+    '',
+    'Ingredients (metric, already scaled):',
+    ...rows,
+  ].join('\n');
+}
