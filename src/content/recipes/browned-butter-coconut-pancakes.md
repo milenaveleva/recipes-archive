@@ -1,0 +1,208 @@
+---
+title: Browned-Butter Coconut Pancakes
+description: Fluffy pancakes with desiccated coconut, a nutty browned-butter batter and a hint of almond, served hot with maple syrup.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/05/high-overhead-view-of-Low-FODMAP-Browned-Butter-Coconut-Pancakes-on-brown-plate-with-brown-cloth-napkin-on-a-rustic-twig-placemat.jpg
+imageAlt: Browned-Butter Coconut Pancakes
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-browned-butter-coconut-pancakes/
+  kcalPerServing: 375
+servings: 4
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 4 tbsp extra virgin olive oil
+    quantity: 4
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 181 g brown rice flour
+    quantity: 181
+    unit: g
+    item: brown rice flour
+    grams: 181
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: fried
+  - raw: 21 g desiccated coconut, unsweetened
+    quantity: 21
+    unit: g
+    item: desiccated coconut
+    note: unsweetened
+    grams: 21
+    fdcId: 170170
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 tsp baking powder
+    quantity: 4
+    unit: tsp
+    item: baking powder
+    grams: 18.4
+    milliliters: 19.71568
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: fried
+  - raw: 240 ml oat milk, unsweetened
+    quantity: 240
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 247.2
+    milliliters: 240
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 eggs
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: ⅛ tsp almond extract
+    quantity: 0.125
+    unit: tsp
+    item: almond extract
+    grams: 0.5
+    milliliters: 0.616115
+    fdcId: 173471
+    matchConfidence: medium
+    cooking: fried
+    proxyOk: true
+  - raw: 4 tbsp honey
+    quantity: 4
+    unit: tbsp
+    item: honey
+    grams: 84.8
+    milliliters: 59.1472
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 450
+    energyKj: 1884
+    protein_g: 7.3
+    fat_g: 21.2
+    satFat_g: 6
+    carbs_g: 61.2
+    fiber_g: 2.7
+    sugar_g: 20.2
+    sodium_mg: 425
+    availableCarb_g: 58.4
+  glycemic:
+    gi: 64
+    gl: 38
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: D
+    points: 12
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.4
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 5.4
+    nr: 23.9
+    lim: 18.5
+    penalties:
+      satFat: 6.7
+      freeSugar: 7.7
+      sodium: 4.1
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 26
+      - name: "honey"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 90
+    phosphorus: 55
+    calcium: 28
+    vitB6: 22
+    copper: 21
+    vitE: 20
+    pantothenicAcid: 19
+    niacin: 17
+    selenium: 16
+    thiamin: 15
+    magnesium: 15
+    zinc: 15
+    riboflavin: 12
+    choline: 12
+    iron: 12
+  processing:
+    minimallyProcessedPct: 93.9
+    ultraProcessedPct: 6.1
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.571
+    ratios:
+      oligos: 0.472
+      fructose: 7.335
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.073
+      gos_g: 0.069
+      excessFructose_g: 1.1
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the olive oil in a small saucepan over low to medium heat and keep cooking until it turns nutty and brown, without letting the solids on the bottom burn. Leave it to cool until just lukewarm.
+2. In a mixing bowl, whisk together the flour, coconut and baking powder, then hollow out a well in the middle.
+3. In another bowl, beat the milk with the eggs, browned olive oil and almond extract. Pour this into the well and stir just until no dry flour remains; do not overwork it. If the batter is very stiff, loosen it with extra milk, a spoonful at a time.
+4. Heat a griddle or non-stick pan, grease it lightly and wait until a drop of water skitters across the surface. Ladle in about 60 ml of batter per pancake and cook over medium heat for 1 to 2 minutes, until bubbles start to show and the underside is golden.
+5. Flip and give them about 1 minute more until golden on the second side. Serve straight away with honey.

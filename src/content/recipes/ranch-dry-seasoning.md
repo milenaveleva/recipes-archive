@@ -1,0 +1,213 @@
+---
+title: Ranch Dry Seasoning
+description: A pantry mix of buttermilk powder, dill, parsley, chives, tarragon, lemon peel and mustard for ranch-style dips, dressings and popcorn.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2022/10/Make-Your-Own-10.jpg
+imageAlt: Ranch Dry Seasoning
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-dry-ranch-seasoning/
+  kcalPerServing: 3
+servings: 36
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Condiment
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 23 g buttermilk powder
+    quantity: 23
+    unit: g
+    item: buttermilk powder
+    grams: 230
+    fdcId: 170874
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 2 ½ tsp dried dill weed
+    quantity: 2.5
+    unit: tsp
+    item: dried dill weed
+    grams: 2.5
+    milliliters: 12.322299999999998
+    fdcId: 171322
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp dried parsley
+    quantity: 2
+    unit: tsp
+    item: dried parsley
+    grams: 0.2
+    milliliters: 9.85784
+    fdcId: 170486
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 ½ tsp garlic seasoning
+    quantity: 1.5
+    unit: tsp
+    item: garlic seasoning
+    milliliters: 7.39338
+    fdcId: 93000519
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 ½ tsp onion seasoning
+    quantity: 1.5
+    unit: tsp
+    item: onion seasoning
+    grams: 3.6
+    milliliters: 7.39338
+    fdcId: 9000112
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tsp dried chives
+    quantity: 1
+    unit: tsp
+    item: dried chives
+    grams: 0.1
+    milliliters: 4.92892
+    fdcId: 170075
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp honey
+    quantity: 0.5
+    unit: tsp
+    item: honey
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp dried tarragon
+    quantity: 0.5
+    unit: tsp
+    item: dried tarragon
+    grams: 0.8
+    milliliters: 2.46446
+    fdcId: 170937
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp black pepper
+    quantity: 0.25
+    unit: tsp
+    item: black pepper
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp dried lemon peel
+    quantity: 0.25
+    unit: tsp
+    item: dried lemon peel
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: ¼ tsp mustard powder
+    quantity: 0.25
+    unit: tsp
+    item: mustard powder
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 84005972
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 3
+    energyKj: 13
+    protein_g: 0.2
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 0.4
+    fiber_g: 0
+    sugar_g: 0.4
+    sodium_mg: 10
+    availableCarb_g: 0.4
+  glycemic:
+    gi: 64
+    gl: 0
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 10
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 56.6
+    nr: 79.4
+    lim: 22.8
+    penalties:
+      satFat: 7
+      freeSugar: 2.3
+      sodium: 13.5
+    coverage: 0.99
+    energySources:
+      - name: "buttermilk powder"
+        pct: 82
+      - name: "dried dill weed"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.355
+    ratios:
+      oligos: 0.009
+      fructose: 0.016
+      polyols: 0
+      lactose: 0.342
+    perServing:
+      fructan_g: 0.002
+      gos_g: 0
+      excessFructose_g: 0.002
+      lactose_g: 0.342
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Stir everything together in a small bowl until evenly mixed.
+2. Keep in an airtight jar somewhere cool and dark, and use within 6 months for the best flavour.

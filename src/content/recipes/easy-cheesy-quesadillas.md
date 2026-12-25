@@ -1,0 +1,156 @@
+---
+title: Easy Cheesy Quesadillas
+description: Two tortillas sandwiching a fluffy layer of finely shredded cheese, toasted in a skillet until golden and melting, then cut into wedges.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/05/quesadillas-on-cutting-board-copy.jpg
+imageAlt: Easy Cheesy Quesadillas
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/easy-cheesy-quesadillas/
+  kcalPerServing: 566
+servings: 2
+prepTime: PT5M
+cookTime: PT5M
+totalTime: PT10M
+cuisine: Mexican
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 115 g cheddar, very finely shredded
+    quantity: 115
+    unit: g
+    item: cheddar
+    note: very finely shredded
+    grams: 115
+    fdcId: 173414
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 whole-wheat tortillas (20 cm)
+    quantity: 4
+    item: whole-wheat tortillas
+    note: 20 cm
+    grams: 180
+    fdcId: 174081
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp spring onion greens, finely chopped
+    group: Optional Add-ins
+    quantity: 2
+    unit: tbsp
+    item: spring onion greens
+    note: finely chopped
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 513
+    energyKj: 2145
+    protein_g: 22
+    fat_g: 27.9
+    satFat_g: 15.2
+    carbs_g: 43.7
+    fiber_g: 9
+    sugar_g: 2.6
+    sodium_mg: 932
+    availableCarb_g: 34.7
+  glycemic:
+    gi: 57
+    gl: 20
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: D
+    points: 17
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.4
+    nr: 38.8
+    lim: 23.4
+    penalties:
+      satFat: 14.9
+      freeSugar: 0.6
+      sodium: 7.9
+    coverage: 1
+    energySources:
+      - name: "whole-wheat tortillas"
+        pct: 54
+      - name: "cheddar"
+        pct: 45
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 90
+    thiamin: 63
+    calcium: 49
+    phosphorus: 46
+    riboflavin: 39
+    folate: 35
+    zinc: 35
+    copper: 29
+    niacin: 28
+    vitA: 22
+    magnesium: 22
+    vitB6: 18
+    vitK: 15
+    vitB12: 14
+    iron: 14
+  processing:
+    minimallyProcessedPct: 0.4
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.076
+    ratios:
+      oligos: 3.018
+      fructose: 0.047
+      polyols: 0
+      lactose: 0.069
+    perServing:
+      fructan_g: 0.557
+      gos_g: 0.2
+      excessFructose_g: 0.007
+      lactose_g: 0.069
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Brush a 30 cm non-stick or cast-iron frying pan very lightly with oil and warm it over medium-low heat.
+2. Lay one tortilla in the pan and spread half the cheese over it in an even layer, plus any extra fillings you like, without piling it too high. Cover with a second tortilla.
+3. Raise the heat to medium and cook for 1 to 3 minutes, until the underside has golden patches. Turn it over with a wide spatula and cook until the second side is spotted golden and crisp.
+4. Slide it onto a board and cut it into wedges with a knife or pizza wheel. Make the second quesadilla the same way, scatter the spring onion greens over and serve straight away, with salsa for dipping.
+5. Shred the cheese on a coarse rasp grater for very light, fluffy strands that melt evenly; you want the bottom tortilla fully covered but not packed.
+6. Good extra fillings: sautéed strips of bell pepper, chopped tomato, a little cooked corn, cooked rice, wilted spinach or chard, crumbled feta, grilled fish or prawns. Diced avocado or a spoonful of sour cream go on top after cutting.
+7. Small corn tortillas work too; just use a little less cheese for each.

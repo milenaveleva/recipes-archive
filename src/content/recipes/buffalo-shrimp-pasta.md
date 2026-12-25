@@ -1,0 +1,204 @@
+---
+title: Buffalo Shrimp Pasta
+description: Spaghetti tossed with shrimp sautéed in garlic oil and butter with chives, crumbled blue cheese and a splash of hot sauce.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/04/closeup-of-Low-FODMAP-Buffalo-Shrimp-Pasta-on-rustic-ceramic-plate.jpg
+imageAlt: Buffalo Shrimp Pasta
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-buffalo-shrimp-pasta/
+  kcalPerServing: 574
+servings: 4
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 320 g whole-wheat spaghetti
+    quantity: 320
+    unit: g
+    item: whole-wheat spaghetti
+    grams: 320
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 5½ tbsp garlic-infused olive oil
+    quantity: 5.5
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 74.3
+    milliliters: 81.3274
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 24 g chives, minced
+    quantity: 24
+    unit: g
+    item: chives
+    note: minced
+    grams: 24
+    fdcId: 169994
+    matchConfidence: high
+    cooking: fried
+  - raw: 455 g large shrimp, peeled and deveined
+    quantity: 455
+    unit: g
+    item: large shrimp
+    note: peeled and deveined
+    grams: 455
+    fdcId: 96128100
+    matchConfidence: high
+    cooking: fried
+  - raw: 85 g blue cheese, crumbled
+    quantity: 85
+    unit: g
+    item: blue cheese
+    note: crumbled
+    grams: 85
+    fdcId: 83120354
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp hot sauce
+    quantity: 2
+    unit: tsp
+    item: hot sauce
+    grams: 13
+    milliliters: 9.85784
+    fdcId: 171186
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 604
+    energyKj: 2528
+    protein_g: 31.2
+    fat_g: 27.8
+    satFat_g: 7.3
+    carbs_g: 63
+    fiber_g: 7.6
+    sugar_g: 6.1
+    sodium_mg: 497
+    availableCarb_g: 55.3
+  glycemic:
+    gi: 46
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 3
+    band: low
+    nrf: 26.1
+    nr: 37
+    lim: 10.9
+    penalties:
+      satFat: 6.1
+      freeSugar: 1.2
+      sodium: 3.6
+    coverage: 1
+    energySources:
+      - name: "whole-wheat spaghetti"
+        pct: 47
+      - name: "garlic-infused olive oil"
+        pct: 27
+      - name: "large shrimp"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 116
+    manganese: 106
+    copper: 41
+    vitE: 34
+    magnesium: 33
+    niacin: 30
+    zinc: 28
+    iron: 25
+    phosphorus: 25
+    vitK: 22
+    calcium: 20
+    thiamin: 19
+    riboflavin: 18
+    pantothenicAcid: 15
+    vitB6: 13
+    folate: 13
+    vitB12: 12
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 87.5
+    ultraProcessedPct: 0.5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.799
+    ratios:
+      oligos: 2.406
+      fructose: 0.786
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.509
+      gos_g: 0.028
+      excessFructose_g: 0.118
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. In a large pot of boiling water, cook the spaghetti until still distinctly firm, because it will finish in the sauce. Before draining it well, reserve about 60 ml of the pasta water.
+2. Meanwhile, heat the olive oil into the oil in a large pan over medium heat. Cook the chives for about a minute, then add the shrimp and toss for a minute or two, only until they turn pink.
+3. Take the pan off the heat, stir in the blue cheese, and season with pepper and hot sauce to your taste.
+4. Add the spaghetti and toss with tongs until coated, loosening the sauce with a little of the reserved water only if it needs it. Serve at once.
+5. When buying frozen shrimp, check the label and choose ones with no added sodium bisulfite or sodium tripolyphosphate.

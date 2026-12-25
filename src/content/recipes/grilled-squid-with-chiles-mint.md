@@ -1,0 +1,239 @@
+---
+title: Grilled Squid with Chiles & Mint
+description: Charred squid tossed straight into linguine with a sharp lemon, chilli, spring onion and mint oil, finished with flaky salt.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/11/101_Henr_9780553459746_art_r1.jpg
+imageAlt: Grilled Squid with Chiles & Mint
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/fodmap-grilled-squid-chiles-mint/
+  kcalPerServing: 401
+servings: 6
+prepTime: PT10M
+cookTime: PT12M
+totalTime: PT22M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 5 tbsp olive oil
+    quantity: 5
+    unit: tbsp
+    item: olive oil
+    grams: 67.5
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp olive oil
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: grilled
+  - raw: 1 tbsp olive oil, for drizzling
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    note: for drizzling
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 90 ml lemon juice
+    quantity: 90
+    unit: ml
+    item: lemon juice
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp lemon zest
+    quantity: 1
+    unit: tbsp
+    item: lemon zest
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 169103
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 2 serrano peppers, thinly sliced
+    quantity: 2
+    item: serrano peppers
+    note: thinly sliced
+    grams: 12
+    fdcId: 169395
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g spring onion greens, cut into 12 mm pieces
+    quantity: 30
+    unit: g
+    item: spring onion greens
+    note: cut into 12 mm pieces
+    grams: 30
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 12 g mint leaves, fresh, roughly chopped
+    quantity: 12
+    unit: g
+    item: mint leaves
+    note: fresh, roughly chopped
+    grams: 12
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 480 g whole-wheat linguine, dry
+    quantity: 480
+    unit: g
+    item: whole-wheat linguine
+    note: dry
+    grams: 480
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 455 g squid, cleaned and patted very dry
+    quantity: 455
+    unit: g
+    item: squid
+    note: cleaned and patted very dry
+    grams: 455
+    fdcId: 96127100
+    matchConfidence: high
+    cooking: grilled
+nutrition:
+  perServing:
+    energyKcal: 500
+    energyKj: 2092
+    protein_g: 20.9
+    fat_g: 21.7
+    satFat_g: 3.3
+    carbs_g: 61.2
+    fiber_g: 7.9
+    sugar_g: 3.4
+    sodium_mg: 145
+    availableCarb_g: 53.3
+  glycemic:
+    gi: 49
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 4
+    band: low
+    nrf: 29.4
+    nr: 34.1
+    lim: 4.7
+    penalties:
+      satFat: 3.3
+      freeSugar: 0.2
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "whole-wheat linguine"
+        pct: 56
+      - name: "olive oil"
+        pct: 32
+      - name: "squid"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    selenium: 113
+    manganese: 106
+    copper: 42
+    niacin: 29
+    vitE: 26
+    magnesium: 26
+    zinc: 22
+    vitK: 19
+    thiamin: 19
+    phosphorus: 19
+    iron: 15
+    pantothenicAcid: 13
+    vitB6: 12
+    folate: 12
+    riboflavin: 11
+    calcium: 11
+    vitC: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.073
+    ratios:
+      oligos: 1.824
+      fructose: 0.494
+      polyols: 0.004
+      lactose: 0
+    perServing:
+      fructan_g: 0.388
+      gos_g: 0.032
+      excessFructose_g: 0.074
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Get a grill or ridged grill pan very hot.
+2. In a large serving bowl, stir together 5 tbsp of the olive oil with the lemon zest and juice, the sliced chiles, most of the spring onion greens and most of the mint. Season with pepper.
+3. Bring a big pot of water to a rolling boil and cook the linguine until al dente, following the packet timing. Keep a cup of the cooking water back before draining.
+4. Meanwhile, rub the squid with the remaining 2 tbsp oil, season it and grill over high heat for roughly 2 minutes a side, until well charred but still tender; longer turns it rubbery.
+5. Slice the grilled squid into rings about 6 mm thick and drop them into the bowl of herb oil, then toss.
+6. Add the drained pasta to the squid and toss everything together, loosening the sauce with 60 ml of the reserved pasta water, or up to 240 ml if it seems dry. Adjust the seasoning.
+7. Serve in a large bowl with a final drizzle of oil, the reserved mint and spring onion greens scattered over.
+8. Buy the squid already cleaned if you can, and dry it thoroughly before it goes on the grill so it marks well instead of steaming.

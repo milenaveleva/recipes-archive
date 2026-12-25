@@ -1,0 +1,143 @@
+---
+title: Sour Cream Horseradish Sauce
+description: Sour cream sharpened with drained horseradish, a squeeze of lemon and a little Dijon, ready in five minutes.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/12/horseradish-sauce-3.jpg
+imageAlt: Sour Cream Horseradish Sauce
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/lactose-free-sour-cream-horseradish-sauce/
+  kcalPerServing: 68
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 240 g plant-based sour cream
+    quantity: 240
+    unit: g
+    item: plant-based sour cream
+    grams: 240
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 g prepared horseradish, well drained
+    quantity: 120
+    unit: g
+    item: prepared horseradish
+    note: well drained
+    grams: 120
+    fdcId: 173472
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp Dijon mustard
+    quantity: 1
+    unit: tsp
+    item: Dijon mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 22
+    energyKj: 92
+    protein_g: 1.4
+    fat_g: 0.7
+    satFat_g: 0.1
+    carbs_g: 2.7
+    fiber_g: 0.8
+    sugar_g: 1.5
+    sodium_mg: 88
+    availableCarb_g: 1.9
+  glycemic:
+    gi: 41
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 69.6
+    nr: 89.4
+    lim: 19.8
+    penalties:
+      satFat: 2
+      freeSugar: 0.4
+      sodium: 17.3
+    coverage: 1
+    energySources:
+      - name: "plant-based sour cream"
+        pct: 61
+      - name: "prepared horseradish"
+        pct: 33
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 39
+    ultraProcessedPct: 61
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.314
+    ratios:
+      oligos: 0.28
+      fructose: 0.014
+      polyols: 0.001
+      lactose: 0.054
+    perServing:
+      fructan_g: 0.005
+      gos_g: 0.079
+      excessFructose_g: 0.002
+      lactose_g: 0.054
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Combine the sour cream, horseradish, lemon juice and mustard in a bowl and stir until even.
+2. Taste and adjust the balance, adding a little more horseradish, lemon or mustard as you like.
+3. Serve straight away, or keep it covered in the fridge for up to 2 days and stir again just before serving.
+4. Look for a prepared horseradish made only from horseradish, vinegar and salt.

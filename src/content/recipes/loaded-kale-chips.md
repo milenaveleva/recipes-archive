@@ -1,0 +1,193 @@
+---
+title: Loaded Kale Chips
+description: Curly kale massaged with oil, coated in nutritional yeast, smoked paprika and a little chilli heat, then baked slowly until crisp.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/09/Roasted-kale-chips-piled-up-on-black-plate-white-surface-dark-background.jpg
+imageAlt: Loaded Kale Chips
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/loaded-low-fodmap-kale-chips/
+  kcalPerServing: 87
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Snack
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 225 g curly kale, washed and dried
+    quantity: 225
+    unit: g
+    item: curly kale
+    note: washed and dried
+    grams: 225
+    fdcId: 94295455
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp nutritional yeast
+    quantity: 3
+    unit: tbsp
+    item: nutritional yeast
+    grams: 15
+    milliliters: 44.3604
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp garlic-flavour seasoning
+    quantity: 1
+    unit: tsp
+    item: garlic-flavour seasoning
+    milliliters: 4.92892
+    fdcId: 93000519
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1 tsp smoked paprika
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp onion-flavour seasoning
+    quantity: 0.5
+    unit: tsp
+    item: onion-flavour seasoning
+    milliliters: 2.46446
+    fdcId: 93000519
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: ⅛ tsp cayenne pepper
+    quantity: 0.125
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.2
+    milliliters: 0.616115
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: baked
+  - raw: ⅛ tsp ground chipotle
+    quantity: 0.125
+    unit: tsp
+    item: ground chipotle
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 78
+    energyKj: 325
+    protein_g: 4.2
+    fat_g: 4
+    satFat_g: 0.6
+    carbs_g: 9.4
+    fiber_g: 6.3
+    sugar_g: 1.8
+    sodium_mg: 22
+    availableCarb_g: 2.9
+  glycemic:
+    gi: 18
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 206.5
+    nr: 211.4
+    lim: 4.9
+    penalties:
+      satFat: 3.7
+      freeSugar: 0
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "curly kale"
+        pct: 43
+      - name: "olive oil"
+        pct: 38
+      - name: "nutritional yeast"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 53
+    thiamin: 36
+    vitA: 32
+    calcium: 14
+    vitE: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.84
+    ratios:
+      oligos: 0.089
+      fructose: 1.193
+      polyols: 0.603
+      lactose: 0
+    perServing:
+      fructan_g: 0.004
+      gos_g: 0.014
+      excessFructose_g: 0.179
+      lactose_g: 0
+      sorbitol_g: 0.121
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 135°C with racks in the upper and lower thirds, and line two half-sheet trays with baking paper.
+2. Cut out the thick central stems of the kale (save them for stock if you like) and tear or slice the leaves into pieces about 5 to 7.5 cm across; smaller bits are fine. Put them in a bowl.
+3. Drizzle in the oil while tossing the leaves with your other hand, then rub it into the kale until every piece is lightly coated.
+4. Mix the nutritional yeast, both seasonings, paprika, cayenne and chipotle in a small bowl. Sprinkle the mixture slowly over the kale, tossing and rubbing it in with your hands so it clings everywhere, then spread the kale in a single layer over the two trays.
+5. Bake for about 10 minutes, turn the pieces over and bake 10 to 15 minutes more, until crisp; a few browned edges are fine. Let them cool before serving.
+6. They are best on the day, but will keep up to 3 days in an airtight container at room temperature, softening a little.

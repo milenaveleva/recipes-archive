@@ -1,0 +1,185 @@
+---
+title: Blue Cornbread
+description: A tender, lightly sweet square cornbread made with fine stone-ground blue cornmeal, milk, melted butter and eggs.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2022/07/Low-FODMAP-Blue-Cornbread-slab-on-the-left-squares-stacked-on-the-right-on-a-wooden-board-outdoors.jpg
+imageAlt: Blue Cornbread
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-blue-cornbread/
+  kcalPerServing: 132
+servings: 16
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: American
+course: Bread
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 140 g fine stone-ground blue cornmeal
+    quantity: 140
+    unit: g
+    item: fine stone-ground blue cornmeal
+    grams: 140
+    fdcId: 167628
+    matchConfidence: medium
+    cooking: baked
+  - raw: 145 g brown rice flour
+    quantity: 145
+    unit: g
+    item: brown rice flour
+    grams: 145
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 18.9
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 tsp baking powder
+    quantity: 5
+    unit: tsp
+    item: baking powder
+    grams: 23
+    milliliters: 24.644599999999997
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 240 ml oat milk, unsweetened, at room temperature
+    quantity: 240
+    unit: ml
+    item: oat milk
+    note: unsweetened, at room temperature
+    grams: 247
+    milliliters: 240
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 6½ tbsp extra virgin olive oil
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, at room temperature
+    quantity: 2
+    item: eggs
+    note: at room temperature
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 137
+    energyKj: 572
+    protein_g: 2.5
+    fat_g: 7
+    satFat_g: 1.1
+    carbs_g: 16.6
+    fiber_g: 1.1
+    sugar_g: 1.7
+    sodium_mg: 129
+    availableCarb_g: 15.4
+  glycemic:
+    gi: 60
+    gl: 9
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: C
+    points: 7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 17.4
+    nr: 27.1
+    lim: 9.7
+    penalties:
+      satFat: 4.1
+      freeSugar: 1.5
+      sodium: 4.1
+    coverage: 0.81
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 35
+      - name: "fine stone-ground blue cornmeal"
+        pct: 25
+      - name: "brown rice flour"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 20
+    phosphorus: 18
+  processing:
+    minimallyProcessedPct: 95
+    ultraProcessedPct: 5
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.198
+    ratios:
+      oligos: 0.089
+      fructose: 0.153
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.011
+      gos_g: 0.015
+      excessFructose_g: 0.061
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 180°C with a shelf in the centre and grease a 23 cm square metal tin; line it with baking paper too if you like.
+2. In a large bowl, whisk the cornmeal, flour, honey and baking powder, then make a small hollow in the middle.
+3. Beat the milk, olive oil and eggs together, pour them into the hollow and whisk only until combined. Scrape the batter into the tin.
+4. Bake for 25–30 minutes, until a skewer in the centre comes out clean. Cool in the tin on a rack and serve at room temperature or still slightly warm.
+5. Wrapped, it keeps 2 days at room temperature. Squares also freeze for a month in zip-top bags; thaw at room temperature and warm through in a small oven if you like.

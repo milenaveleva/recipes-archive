@@ -1,0 +1,203 @@
+---
+title: Baked Clams Oreganata
+description: Clams on the half shell under a moist, oregano-scented breadcrumb topping, grilled until crisp and browned and served with lemon.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/07/baked-clams-oreganata-855x570.jpg
+imageAlt: Baked Clams Oreganata
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/baked-clams-oreganata/
+  kcalPerServing: 213
+servings: 12
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Italian
+course: Appetizer
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 24 littleneck clams, on the half shell
+    quantity: 24
+    item: littleneck clams
+    note: on the half shell
+    grams: 360
+    fdcId: 96127170
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 224 g whole-wheat breadcrumbs, dry
+    quantity: 224
+    unit: g
+    item: whole-wheat breadcrumbs
+    note: dry
+    grams: 224
+    fdcId: 169738
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 1 tbsp flat-leaf parsley, minced, plus 6 sprigs
+    quantity: 1
+    unit: tbsp
+    item: flat-leaf parsley
+    note: minced, plus 6 sprigs
+    grams: 6
+    milliliters: 14.7868
+    fdcId: 170416
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: grilled
+  - raw: ½ tsp black pepper
+    quantity: 0.5
+    unit: tsp
+    item: black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 8 tbsp garlic-infused olive oil
+    quantity: 8
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 108
+    milliliters: 118.2944
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 180 ml vegetable broth
+    quantity: 180
+    unit: ml
+    item: vegetable broth
+    grams: 168.1
+    milliliters: 180
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 1 lemon, cut into 6 wedges
+    quantity: 1
+    item: lemon
+    note: cut into 6 wedges
+    grams: 92
+    fdcId: 86000021
+    matchConfidence: high
+    eatenFraction: 0.4
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 167
+    energyKj: 701
+    protein_g: 5.6
+    fat_g: 10
+    satFat_g: 1.4
+    carbs_g: 15.2
+    fiber_g: 1.8
+    sugar_g: 0.7
+    sodium_mg: 220
+    availableCarb_g: 13.4
+  glycemic:
+    gi: 47
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 4
+    band: low
+    nrf: 30.3
+    nr: 40.3
+    lim: 10
+    penalties:
+      satFat: 4.2
+      freeSugar: 0
+      sodium: 5.7
+    coverage: 1
+    energySources:
+      - name: "garlic-infused olive oil"
+        pct: 48
+      - name: "whole-wheat breadcrumbs"
+        pct: 39
+      - name: "littleneck clams"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 134
+    selenium: 26
+    manganese: 26
+    iron: 17
+    vitK: 12
+    copper: 12
+    vitE: 11
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 99.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.416
+    ratios:
+      oligos: 0.379
+      fructose: 0.075
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.088
+      gos_g: 0.014
+      excessFructose_g: 0.011
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Ask the fishmonger to open the clams, or shuck them yourself. Keep them on their half shells in the fridge until needed.
+2. Put an oven shelf about 20 cm under the grill (broiler) and let the grill heat for 15 minutes.
+3. While it heats, mix the breadcrumbs with the tablespoon of minced parsley, the oregano and pepper. Pour in the oil and fork it through until all the crumbs are moistened, then work in the broth until the mixture is very damp and evenly mixed.
+4. Mound about 2 heaped teaspoons of the crumb mixture on each clam, smoothing it over so it reaches and seals the edges of the shell. Score the top with the side of a teaspoon to leave a rough surface that browns well.
+5. Set the clams in a shallow roasting tin, pour about 3 mm of cold water around them to keep them moist, and grill for 5 to 7 minutes, until the topping is deep golden and crunchy.
+6. Arrange 4 clams on each of 6 plates, add a lemon wedge and a sprig of parsley, and serve at once.
+7. Dried oregano differs a lot in strength, and this dish should taste clearly of it, so add it gradually and taste the crumb mix as you go.

@@ -1,0 +1,211 @@
+---
+title: Blueberry Sour Cream Bundt Cake
+description: A buttery, fine-crumbed sour cream Bundt cake bursting with fresh blueberries, finished with a light dusting of powdered sugar.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/04/whole-blueberry-sour-cream-Bundt-cake-with-confectioners-sugar-alongside.jpg
+imageAlt: Blueberry Sour Cream Bundt Cake
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-blueberry-sour-cream-bundt-cake/
+  kcalPerServing: 295
+servings: 18
+prepTime: PT10M
+cookTime: PT1H
+totalTime: PT1H10M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 399 g brown rice flour
+    quantity: 399
+    unit: g
+    item: brown rice flour
+    grams: 399
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp baking powder
+    quantity: 1
+    unit: tbsp
+    item: baking powder
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp baking soda
+    quantity: 1
+    unit: tsp
+    item: baking soda
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 9½ tbsp extra virgin olive oil
+    quantity: 9.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 128.3
+    milliliters: 140.4746
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 247 g honey
+    quantity: 247
+    unit: g
+    item: honey
+    grams: 247
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp vanilla extract
+    quantity: 1
+    unit: tbsp
+    item: vanilla extract
+    grams: 12.6
+    milliliters: 14.7868
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 eggs, at room temperature
+    quantity: 4
+    item: eggs
+    note: at room temperature
+    grams: 200
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 240 g plant-based sour cream, at room temperature
+    quantity: 240
+    unit: g
+    item: plant-based sour cream
+    note: at room temperature
+    grams: 240
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: baked
+  - raw: 290 g fresh blueberries, patted dry
+    quantity: 290
+    unit: g
+    item: fresh blueberries
+    note: patted dry
+    grams: 290
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 5.9
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 221
+    energyKj: 923
+    protein_g: 3.6
+    fat_g: 9.1
+    satFat_g: 1.5
+    carbs_g: 32.4
+    fiber_g: 1.4
+    sugar_g: 13.4
+    sodium_mg: 153
+    availableCarb_g: 31
+  glycemic:
+    gi: 63
+    gl: 19
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 4.2
+    nr: 21.1
+    lim: 16.9
+    penalties:
+      satFat: 3.4
+      freeSugar: 10.5
+      sodium: 3
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 37
+      - name: "extra virgin olive oil"
+        pct: 29
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 43
+    phosphorus: 15
+    vitE: 10
+    vitB6: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 2.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.067
+    ratios:
+      oligos: 0.194
+      fructose: 4.958
+      polyols: 0
+      lactose: 0.024
+    perServing:
+      fructan_g: 0.006
+      gos_g: 0.052
+      excessFructose_g: 0.744
+      lactose_g: 0.024
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 165°C with a shelf in the centre and grease a 2.4–2.8 litre Bundt tin generously.
+2. Whisk the flour, baking powder and baking soda in a bowl and keep aside.
+3. Using the paddle of a stand mixer, beat the olive oil until creamy, add the honey gradually and keep beating at medium-high speed until light. Mix in the vanilla, then the eggs one at a time, beating well each time and scraping down the bowl once or twice.
+4. With the mixer on low, add the dry mix in three parts, alternating with the sour cream, and stop while some flour is still visible. Fold in the blueberries by hand; the last of the flour will disappear as you do. The batter is thick.
+5. Spread it evenly in the tin, smooth the top and bake for 50–60 minutes, until a skewer comes out with a few crumbs attached. Cool in the tin for about 20 minutes, then turn out onto the rack and cool fully.
+6. Dust with honey just before serving. Well wrapped, it keeps up to 4 days at room temperature.
+7. To freeze, wrap the cooled, undusted cake twice in cling film and once in foil; it keeps a month. Thaw it overnight at room temperature, still wrapped.

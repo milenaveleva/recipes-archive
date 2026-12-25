@@ -1,0 +1,175 @@
+---
+title: Cannoli Cream with Berries
+description: Whipped-smooth ricotta sweetened with orange marmalade and studded with dark chocolate, spooned over a bowl of mixed fresh berries.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/05/Cannoli-cream-on-berries-in-small-glass-goblet.jpg
+imageAlt: Cannoli Cream with Berries
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/cannoli-cream/
+  kcalPerServing: 82
+servings: 16
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Italian
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 430 g whole-milk ricotta
+    quantity: 430
+    unit: g
+    item: whole-milk ricotta
+    grams: 430
+    fdcId: 170851
+    matchConfidence: medium
+    cooking: raw
+  - raw: 6 tbsp orange marmalade
+    quantity: 6
+    unit: tbsp
+    item: orange marmalade
+    grams: 120
+    milliliters: 88.7208
+    fdcId: 169641
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 55 g dark chocolate (about 60 % cacao), chopped
+    quantity: 55
+    unit: g
+    item: dark chocolate (about 60 % cacao)
+    note: chopped
+    grams: 55
+    fdcId: 170273
+    matchConfidence: medium
+    cooking: raw
+  - raw: 240 g blueberries
+    quantity: 240
+    unit: g
+    item: blueberries
+    grams: 240
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 g raspberries
+    quantity: 240
+    unit: g
+    item: raspberries
+    grams: 240
+    fdcId: 167755
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 g strawberries, hulled and cut up
+    quantity: 240
+    unit: g
+    item: strawberries
+    note: hulled and cut up
+    grams: 240
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 104
+    energyKj: 434
+    protein_g: 2.7
+    fat_g: 4.4
+    satFat_g: 2.6
+    carbs_g: 13.8
+    fiber_g: 2.1
+    sugar_g: 7.5
+    sodium_mg: 33
+    availableCarb_g: 11.7
+  glycemic:
+    gi: 46
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 33
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 27.7
+    nr: 50.2
+    lim: 22.4
+    penalties:
+      satFat: 12.4
+      freeSugar: 8.6
+      sodium: 1.4
+    coverage: 1
+    energySources:
+      - name: "whole-milk ricotta"
+        pct: 39
+      - name: "orange marmalade"
+        pct: 20
+      - name: "dark chocolate (about 60 % cacao)"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 17
+    copper: 12
+    manganese: 12
+    vitB12: 10
+  processing:
+    minimallyProcessedPct: 21.1
+    ultraProcessedPct: 19.8
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.498
+    ratios:
+      oligos: 0
+      fructose: 0.386
+      polyols: 0.075
+      lactose: 0.073
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.154
+      lactose_g: 0.073
+      sorbitol_g: 0
+      mannitol_g: 0.015
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Blend the ricotta in a food processor for about a minute, scraping the sides now and then, until it is completely smooth.
+2. Transfer it to a bowl and fold through the marmalade, vanilla and chopped chocolate. Cover and chill for at least an hour (or overnight) so it firms and the flavours settle; it can be eaten at once, but it is better rested.
+3. Divide the berries among small bowls, top each with about 2 tablespoons of the cream and serve straight away.

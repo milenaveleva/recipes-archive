@@ -1,0 +1,172 @@
+---
+title: Everyday Quick Tomato Sauce
+description: A big pot of simple tomato sauce with dried basil and oregano bloomed in garlic-infused oil, simmered for ten minutes and ready to portion and freeze.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/08/quick-tomato-sauce-copy.jpg
+imageAlt: Everyday Quick Tomato Sauce
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/everyday-quick-tomato-sauce/
+  kcalPerServing: 70
+servings: 24
+prepTime: PT5M
+cookTime: PT25M
+totalTime: PT30M
+cuisine: Italian
+course: Sauce
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 5 tbsp garlic-infused olive oil
+    quantity: 5
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 67.5
+    milliliters: 73.934
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp dried basil
+    quantity: 2
+    unit: tsp
+    item: dried basil
+    grams: 1.4
+    milliliters: 9.85784
+    fdcId: 171317
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp dried oregano
+    quantity: 2
+    unit: tsp
+    item: dried oregano
+    grams: 2
+    milliliters: 9.85784
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3176 g canned crushed tomatoes
+    quantity: 3176
+    unit: g
+    item: canned crushed tomatoes
+    grams: 3176
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp honey
+    quantity: 0.5
+    unit: tsp
+    item: honey
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 68
+    energyKj: 284
+    protein_g: 2.2
+    fat_g: 3.2
+    satFat_g: 0.4
+    carbs_g: 9.8
+    fiber_g: 2.6
+    sugar_g: 5.9
+    sodium_mg: 246
+    availableCarb_g: 7.2
+  glycemic:
+    gi: 15
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 1
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 8
+    band: high
+    nrf: 85.7
+    nr: 105
+    lim: 19.2
+    penalties:
+      satFat: 3.3
+      freeSugar: 0.2
+      sodium: 15.8
+    coverage: 1
+    energySources:
+      - name: "canned crushed tomatoes"
+        pct: 62
+      - name: "garlic-infused olive oil"
+        pct: 37
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 27
+    vitC: 14
+    vitE: 14
+    vitB6: 12
+    manganese: 11
+    niacin: 10
+    iron: 10
+  processing:
+    minimallyProcessedPct: 37.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.069
+    ratios:
+      oligos: 0.07
+      fructose: 1.034
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.014
+      gos_g: 0
+      excessFructose_g: 0.414
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Warm the oil in a large saucepan over medium heat until it shimmers, then add the basil and oregano and stir for about 30 seconds.
+2. Pour in the tomatoes slowly to avoid spatters, then add the honey if using, and a few turns of pepper.
+3. Bring to a simmer over medium-low heat and let it bubble gently for about 10 minutes, stirring now and then. Taste and adjust the seasoning.
+4. Use it right away, or let it cool and keep it airtight in the fridge for up to a week or in the freezer for up to 3 months; 240 ml portions are handy.

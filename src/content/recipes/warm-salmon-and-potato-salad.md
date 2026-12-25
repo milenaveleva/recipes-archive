@@ -1,0 +1,234 @@
+---
+title: Warm Salmon and Potato Salad
+description: Just-boiled baby potatoes tossed while warm with flaked salmon, peppery rocket and plenty of fresh herbs in a lemony mustard dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/11/Warm-Salmon-and-Potato-Salad-c-Ghazalle-Badiozamani.jpg
+imageAlt: Warm Salmon and Potato Salad
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/fodmap-it-warm-salmon-and-potato-salad/
+  kcalPerServing: 334
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 680 g baby yellow potatoes, halved
+    quantity: 680
+    unit: g
+    item: baby yellow potatoes
+    note: halved
+    grams: 680
+    fdcId: 170026
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 75 ml avocado oil
+    quantity: 75
+    unit: ml
+    item: avocado oil
+    grams: 68.5
+    milliliters: 75
+    fdcId: 173573
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp Dijon mustard
+    quantity: 1
+    unit: tbsp
+    item: Dijon mustard
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml fresh lemon juice
+    quantity: 15
+    unit: ml
+    item: fresh lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp black pepper
+    quantity: 0.5
+    unit: tsp
+    item: black pepper
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 170 g canned salmon, drained
+    quantity: 170
+    unit: g
+    item: canned salmon
+    note: drained
+    grams: 170
+    fdcId: 175175
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g arugula
+    quantity: 40
+    unit: g
+    item: arugula
+    grams: 40
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g spring onion greens, sliced
+    quantity: 15
+    unit: g
+    item: spring onion greens
+    note: sliced
+    grams: 15
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp chives, fresh, snipped
+    quantity: 2
+    unit: tbsp
+    item: chives
+    note: fresh, snipped
+    grams: 6
+    milliliters: 29.5736
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp parsley, fresh, minced
+    quantity: 1
+    unit: tbsp
+    item: parsley
+    note: fresh, minced
+    grams: 3.8
+    milliliters: 14.7868
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 353
+    energyKj: 1475
+    protein_g: 14
+    fat_g: 19.9
+    satFat_g: 2.5
+    carbs_g: 31.1
+    fiber_g: 4.1
+    sugar_g: 1.9
+    sodium_mg: 262
+    availableCarb_g: 27
+  glycemic:
+    gi: 74
+    gl: 20
+    giBand: high
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 7
+    band: high
+    nrf: 48.2
+    nr: 55
+    lim: 6.8
+    penalties:
+      satFat: 3.5
+      freeSugar: 0.1
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "avocado oil"
+        pct: 43
+      - name: "baby yellow potatoes"
+        pct: 37
+      - name: "canned salmon"
+        pct: 17
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB12: 88
+    vitE: 56
+    vitC: 34
+    vitK: 34
+    vitB6: 32
+    selenium: 32
+    vitD: 31
+    niacin: 31
+    copper: 26
+    phosphorus: 21
+    potassium: 18
+    magnesium: 15
+    manganese: 15
+    pantothenicAcid: 13
+    calcium: 13
+    riboflavin: 12
+    thiamin: 11
+    choline: 11
+    iron: 11
+  processing:
+    minimallyProcessedPct: 83.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.457
+    ratios:
+      oligos: 1.41
+      fructose: 0.094
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.269
+      gos_g: 0.013
+      excessFructose_g: 0.014
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the potatoes in a medium pan, cover them with cold water and bring to a gentle boil. Cook for about 15 minutes, until tender, then drain.
+2. While they cook, whisk the oil, mustard, lemon juice and pepper together in a large serving bowl.
+3. Tip the hot potatoes into the dressing and add the salmon, rocket, spring onion greens, chives and parsley. Fold everything together gently until the potatoes are glossy with dressing, and serve while still warm.

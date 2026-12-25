@@ -1,0 +1,163 @@
+---
+title: Grilled Corn Salad with Parmesan & Parsley
+description: Charred corn kernels cut from the cob and tossed while warm with Parmesan, parsley, olive oil and plenty of black pepper.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/08/Grilled-Corn-Salad-with-Parmesan-Parsley.jpg
+imageAlt: Grilled Corn Salad with Parmesan & Parsley
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/grilled-corn-salad-with-parmesan-parsley/
+  kcalPerServing: 106
+servings: 7
+prepTime: PT15M
+cookTime: PT5M
+totalTime: PT20M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 200 g sweet corn kernels, from 3 medium cobs
+    quantity: 200
+    unit: g
+    item: sweet corn kernels
+    note: from 3 medium cobs
+    grams: 200
+    fdcId: 2710826
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 2 tbsp olive oil, divided
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    note: divided
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: grilled
+  - raw: 25 g Parmesan cheese, grated
+    quantity: 25
+    unit: g
+    item: Parmesan cheese
+    note: grated
+    grams: 25
+    fdcId: 173431
+    matchConfidence: high
+    cooking: raw
+  - raw: 8 g flat-leaf parsley, chopped
+    quantity: 8
+    unit: g
+    item: flat-leaf parsley
+    note: chopped
+    grams: 8
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 70
+    energyKj: 294
+    protein_g: 2.2
+    fat_g: 5.3
+    satFat_g: 1.2
+    carbs_g: 4.4
+    fiber_g: 0.7
+    sugar_g: 2.1
+    sodium_mg: 61
+    availableCarb_g: 3.7
+  glycemic:
+    gi: 64
+    gl: 2
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 0.24
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 1
+    band: poor
+    nrf: -5
+    nr: 32.7
+    lim: 37.6
+    penalties:
+      satFat: 33.9
+      freeSugar: 0
+      sodium: 3.8
+    coverage: 0.24
+    energySources:
+      - name: "olive oil"
+        pct: 48
+      - name: "sweet corn kernels"
+        pct: 30
+      - name: "Parmesan cheese"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 18
+  processing:
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.563
+    ratios:
+      oligos: 0.035
+      fructose: 0
+      polyols: 0.543
+      lactose: 0.005
+    perServing:
+      fructan_g: 0
+      gos_g: 0.007
+      excessFructose_g: 0
+      lactose_g: 0.005
+      sorbitol_g: 0.109
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Light a hot charcoal or gas grill, or heat a cast-iron pan over high heat.
+2. Brush the corn all over with 1 tablespoon of the oil. Cook it over high heat for about 5 minutes, turning it often, until plenty of kernels are charred and blistered.
+3. Let the corn cool just enough to handle. Stand each cob upright on a board, hold the tip and run a sharp knife down the sides to strip off the kernels. You need about 200 g; save any extra for another dish.
+4. While the kernels are still warm, put them in a bowl and mix in the Parmesan, parsley and the remaining oil. Season with a generous amount of pepper. Serve warm or at room temperature.
+5. The salad keeps overnight in a sealed container in the fridge. Warm it gently before serving and add the parsley only after reheating.

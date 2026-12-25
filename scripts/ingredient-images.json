@@ -706,5 +706,44 @@
   },
   "item:zucchini": {
     "file": "File:Calabacín, Múnich, Alemania, 2013-03-30, DD 01.JPG"
+  },
+  "item:mini marshmallows": {
+    "query": "marshmallow"
+  },
+  "93000043": {
+    "query": "cornmeal"
+  },
+  "174527": {
+    "query": "Capsicum annuum"
+  },
+  "item:sprinkles": {
+    "query": "sprinkles"
+  },
+  "173957": {
+    "query": "cherries"
+  },
+  "91001219": {
+    "query": "gelatin"
+  },
+  "96127100": {
+    "query": "calamari"
+  },
+  "item:red gel food colouring": {
+    "query": "food coloring"
+  },
+  "item:multi-coloured sprinkles": {
+    "query": "sprinkles"
+  },
+  "95567626": {
+    "query": "dark chocolate"
+  },
+  "174208": {
+    "query": "lobster dish"
+  },
+  "83110851": {
+    "query": "pie"
+  },
+  "item:yogurt starter culture": {
+    "query": "yogurt"
   }
 }

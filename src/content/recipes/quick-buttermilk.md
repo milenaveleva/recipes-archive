@@ -1,0 +1,128 @@
+---
+title: Quick Buttermilk
+description: Milk soured with a spoonful of lemon juice for a few minutes until it thickens, ready for baking.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/10/making-buttermilk-855x570-1.jpg
+imageAlt: Quick Buttermilk
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/lactose-free-buttermilk-recipe/
+  kcalPerServing: 19
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Condiment
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 230 ml oat milk, unsweetened
+    quantity: 230
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 236.9
+    milliliters: 230
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 13
+    energyKj: 56
+    protein_g: 0.2
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 2.4
+    fiber_g: 0
+    sugar_g: 1.1
+    sodium_mg: 10
+    availableCarb_g: 2.4
+  glycemic:
+    gi: 66
+    gl: 2
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 15.1
+    nr: 20.9
+    lim: 5.8
+    penalties:
+      satFat: 1.8
+      freeSugar: 0.7
+      sodium: 3.3
+    coverage: 1
+    energySources:
+      - name: "oat milk"
+        pct: 97
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  processing:
+    minimallyProcessedPct: 3.2
+    ultraProcessedPct: 96.8
+    band: highly-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.073
+    ratios:
+      oligos: 0.07
+      fructose: 0.005
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.011
+      gos_g: 0.009
+      excessFructose_g: 0.002
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Pour the milk into a measuring jug, stir in the lemon juice and leave it for about 5 minutes, until it has thickened a little.
+2. Use it in your recipe straight away.

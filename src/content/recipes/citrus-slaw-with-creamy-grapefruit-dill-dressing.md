@@ -1,0 +1,219 @@
+---
+title: Citrus Slaw with Creamy Grapefruit Dill Dressing
+description: Red and green cabbage, carrot and orange segments tossed in a creamy grapefruit and dill dressing.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/05/closeup-of-Low-FODMAP-Citrus-Slaw-with-Creamy-Grapefruit-Dill-Dressing-on-green-plate.jpg
+imageAlt: Citrus Slaw with Creamy Grapefruit Dill Dressing
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-citrus-slaw-with-creamy-grapefruit-dill-dressing/
+  kcalPerServing: 86
+servings: 8
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 115 g green cabbage, finely shredded
+    quantity: 115
+    unit: g
+    item: green cabbage
+    note: finely shredded
+    grams: 115
+    fdcId: 169975
+    matchConfidence: medium
+    cooking: raw
+  - raw: 115 g red cabbage, finely shredded
+    quantity: 115
+    unit: g
+    item: red cabbage
+    note: finely shredded
+    grams: 115
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium carrot, finely grated
+    quantity: 1
+    unit: medium
+    item: carrot
+    note: finely grated
+    grams: 61
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 32 g spring onion greens, chopped
+    quantity: 32
+    unit: g
+    item: spring onion greens
+    note: chopped
+    grams: 32
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp cilantro, fresh, chopped
+    quantity: 2
+    unit: tbsp
+    item: cilantro
+    note: fresh, chopped
+    grams: 2
+    milliliters: 29.5736
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 navel oranges, segmented
+    quantity: 2
+    item: navel oranges
+    note: segmented
+    grams: 280
+    fdcId: 169097
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp salad dressing
+    quantity: 3
+    unit: tbsp
+    item: salad dressing
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 88897310
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp Greek yogurt
+    quantity: 2
+    unit: tbsp
+    item: Greek yogurt
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp plant-based sour cream
+    quantity: 2
+    unit: tbsp
+    item: plant-based sour cream
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 82019693
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp dried dill, crushed
+    quantity: 0.5
+    unit: tsp
+    item: dried dill
+    note: crushed
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 171322
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 70
+    energyKj: 293
+    protein_g: 1.5
+    fat_g: 3.8
+    satFat_g: 0.6
+    carbs_g: 8.3
+    fiber_g: 1.9
+    sugar_g: 5.4
+    sodium_mg: 54
+    availableCarb_g: 6.4
+  glycemic:
+    gi: 40
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 9
+    band: excellent
+    nrf: 94.6
+    nr: 102.2
+    lim: 7.6
+    penalties:
+      satFat: 4.3
+      freeSugar: 0
+      sodium: 3.3
+    coverage: 1
+    energySources:
+      - name: "salad dressing"
+        pct: 51
+      - name: "navel oranges"
+        pct: 23
+      - name: "red cabbage"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 37
+    vitK: 22
+  processing:
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.65
+    ratios:
+      oligos: 1.267
+      fructose: 0.498
+      polyols: 0.164
+      lactose: 0.105
+    perServing:
+      fructan_g: 0.237
+      gos_g: 0.019
+      excessFructose_g: 0.075
+      lactose_g: 0.105
+      sorbitol_g: 0.018
+      mannitol_g: 0.015
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. In a mixing bowl, toss both cabbages with the carrot, spring onion greens and cilantro.
+2. Cut the top and bottom off each orange so it stands flat, then slice the peel and white pith away from top to bottom, following the curve of the fruit. Holding the orange over the bowl, slide the knife in along each side of every segment, just inside the thin membranes, to free the segments. Add them to the vegetables and toss gently.
+3. Combine the Greek yogurt, sour cream and grapefruit dressing in a small bowl and whisk until smooth. Add the dill, then pepper.
+4. Pour on enough dressing to coat the slaw well and toss thoroughly. Serve now, or chill for a few hours.
+5. To prepare ahead, keep the undressed vegetables and orange in a sealed container in the fridge for a day or two and dress them just before serving.

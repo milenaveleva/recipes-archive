@@ -1,0 +1,191 @@
+---
+title: Carrot Consommé
+description: A clear, golden carrot broth slowly simmered with leek greens, ginger, celery and whole spices, then strained and served piping hot.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/01/carrot-consomme-in-white-bowl-with-fresh-thyme-floating-on-top-orange-napkin-underneath.jpg
+imageAlt: Carrot Consommé
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-carrot-consomme/
+  kcalPerServing: 97
+servings: 8
+prepTime: PT10M
+cookTime: PT3H
+totalTime: PT3H10M
+cuisine: French
+course: Appetizer
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 2.8 l water
+    quantity: 2.8
+    unit: l
+    item: water
+    grams: 2804.9
+    milliliters: 2800
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1.8 kg carrots, peeled and cut into large chunks
+    quantity: 1.8
+    unit: kg
+    item: carrots
+    note: peeled and cut into large chunks
+    grams: 1800
+    fdcId: 170393
+    matchConfidence: high
+    eatenFraction: 0.5
+    cooking: boiled
+  - raw: 72 g leek greens, chopped
+    quantity: 72
+    unit: g
+    item: leek greens
+    note: chopped
+    grams: 72
+    fdcId: 81006308
+    matchConfidence: medium
+    eatenFraction: 0.2
+    cooking: boiled
+  - raw: 25 g piece fresh ginger, peeled and halved
+    quantity: 25
+    unit: g
+    item: piece fresh ginger
+    note: peeled and halved
+    grams: 25
+    fdcId: 169231
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 5 black peppercorns
+    quantity: 5
+    item: black peppercorns
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 whole cloves
+    quantity: 2
+    item: whole cloves
+    fdcId: 171321
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 bay leaves
+    quantity: 2
+    item: bay leaves
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 sprigs thyme, fresh
+    quantity: 2
+    unit: sprigs
+    item: thyme
+    note: fresh
+    grams: 8
+    fdcId: 173470
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 celery stalk, cut into large chunks
+    quantity: 1
+    item: celery stalk
+    note: cut into large chunks
+    grams: 40
+    fdcId: 169988
+    matchConfidence: medium
+    eatenFraction: 0.2
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 47
+    energyKj: 196
+    protein_g: 1.1
+    fat_g: 0.3
+    satFat_g: 0
+    carbs_g: 10.9
+    fiber_g: 3.2
+    sugar_g: 5.4
+    sodium_mg: 75
+    availableCarb_g: 7.7
+  glycemic:
+    gi: 39
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 175.5
+    nr: 182.8
+    lim: 7.3
+    penalties:
+      satFat: 0.4
+      freeSugar: 0
+      sodium: 6.9
+    coverage: 1
+    energySources:
+      - name: "carrots"
+        pct: 99
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 94
+    vitK: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.25
+    ratios:
+      oligos: 1.639
+      fructose: 0.048
+      polyols: 1.175
+      lactose: 0
+    perServing:
+      fructan_g: 0.317
+      gos_g: 0.011
+      excessFructose_g: 0.007
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.235
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the water, vegetables, ginger, peppercorns, cloves, bay leaves and thyme into a large stockpot. Cover and bring to the boil over high heat, then lower the heat and let it simmer gently for 3 hours.
+2. Take the pot off the heat and let it cool a little. Line a fine sieve with cheesecloth, set it over a second large pot and pour the broth through slowly; discard the vegetables and aromatics.
+3. Taste the consommé, reheat it and serve hot. It keeps in a sealed container in the fridge for up to 3 days; warm it through on the hob.

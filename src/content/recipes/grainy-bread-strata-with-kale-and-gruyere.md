@@ -1,0 +1,206 @@
+---
+title: Grainy Bread Strata with Kale and Gruyère
+description: A savoury slow-cooker bake of dried sourdough cubes, wilted kale and nutty Gruyère soaked in a peppery egg custard, made to cook gently overnight or through the morning.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/12/Grainy-Bread-Strata-with-Kale-and-Gruyere-c-Andrew-Purcell.jpg
+imageAlt: Grainy Bread Strata with Kale and Gruyère
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/fodmap-grainy-bread-strata-kale-gruyere/
+  kcalPerServing: 337
+servings: 10
+prepTime: PT20M
+cookTime: PT8H
+totalTime: PT8H20M
+cuisine: American
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 280 g whole-wheat sourdough bread, cut into 2.5–5 cm cubes
+    quantity: 280
+    unit: g
+    item: whole-wheat sourdough bread
+    note: cut into 2.5–5 cm cubes
+    grams: 280
+    fdcId: 174091
+    matchConfidence: medium
+    cooking: baked
+  - raw: 225 g kale, stems removed
+    quantity: 225
+    unit: g
+    item: kale
+    note: stems removed
+    grams: 225
+    fdcId: 168421
+    matchConfidence: high
+    cooking: boiled
+  - raw: 10 eggs, beaten
+    quantity: 10
+    item: eggs
+    note: beaten
+    grams: 500
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 480 ml oat milk, unsweetened
+    quantity: 480
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 494
+    milliliters: 480
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp red pepper flakes
+    quantity: 1
+    unit: tsp
+    item: red pepper flakes
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 170932
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 340 g Gruyère, grated
+    quantity: 340
+    unit: g
+    item: Gruyère
+    note: grated
+    grams: 340
+    fdcId: 171242
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 309
+    energyKj: 1291
+    protein_g: 19.9
+    fat_g: 16.8
+    satFat_g: 8.1
+    carbs_g: 19.5
+    fiber_g: 2.3
+    sugar_g: 2.3
+    sodium_mg: 445
+    availableCarb_g: 17.2
+  glycemic:
+    gi: 53
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 4
+    band: low
+    nrf: 28.1
+    nr: 47.5
+    lim: 19.4
+    penalties:
+      satFat: 13.1
+      freeSugar: 0
+      sodium: 6.3
+    coverage: 1
+    energySources:
+      - name: "Gruyère"
+        pct: 46
+      - name: "eggs"
+        pct: 23
+      - name: "whole-wheat sourdough bread"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 75
+    selenium: 53
+    riboflavin: 36
+    calcium: 33
+    phosphorus: 30
+    vitB12: 27
+    vitA: 25
+    choline: 23
+    zinc: 22
+    thiamin: 18
+    pantothenicAcid: 17
+    folate: 17
+    copper: 14
+    manganese: 12
+    vitC: 11
+    vitB6: 11
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 25.7
+    ultraProcessedPct: 7.1
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.592
+    ratios:
+      oligos: 0.541
+      fructose: 0.006
+      polyols: 0.096
+      lactose: 0
+    perServing:
+      fructan_g: 0.089
+      gos_g: 0.071
+      excessFructose_g: 0.001
+      lactose_g: 0
+      sorbitol_g: 0.019
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 150 °C. Scatter the bread cubes over a rimmed baking tray and dry them out in the oven for around 30 minutes, until they are crisp right through.
+2. While the bread dries, ready a 5–7 litre slow cooker. Fold a long sheet of foil into a strip roughly 7.5 × 30 cm and stand it against the hottest wall of the insert (usually the side opposite the controls) as a heat shield; if your cooker browns hard everywhere, shield the other side too. Then line the whole insert with a single large sheet of baking parchment that rises at least 5 cm up every side, so the custard cannot leak underneath and the strata lifts out easily.
+3. Boil a big pan of water, drop in the kale leaves, stir, cover and give them about a minute, just until they collapse. Tip into a colander, cool under the cold tap, then squeeze out as much water as you can by hand and pat the leaves dry with a towel before chopping them.
+4. In a jug or medium bowl, whisk the eggs with the milk, then season with the chilli flakes and plenty of black pepper.
+5. Make a layer of half the dried bread in the lined insert, cover it with all of the kale and half of the Gruyère, then add the rest of the bread and finish with the remaining cheese. Slowly pour the egg mixture over everything, keeping it inside the parchment and making sure every cube gets soaked.
+6. Cover and cook until the custard has only just set and still wobbles a little at the centre: either 2 hours on HIGH followed by 6 hours on WARM, or 2½ hours on HIGH, or 4 hours on LOW. The strata can sit on WARM for up to another 30 minutes once done.
+7. Switch the cooker off, take the lid away and leave the strata to settle for 10 minutes. Lift it out by the edges of the parchment and cut it into wedges; it is good warm or at room temperature.

@@ -1,0 +1,221 @@
+---
+title: Cold Soba Salad with Greens
+description: Chilled buckwheat noodles tossed in a soy, sesame and rice vinegar dressing with watercress, cucumber ribbons and spring onion greens.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/03/soba-noodle-salad-1.jpg
+imageAlt: Cold Soba Salad with Greens
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-cold-soba-salad-with-greens/
+  kcalPerServing: 164
+servings: 4
+prepTime: PT10M
+cookTime: PT8M
+totalTime: PT18M
+cuisine: Japanese
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 115 g soba noodles
+    quantity: 115
+    unit: g
+    item: soba noodles
+    grams: 115
+    fdcId: 168906
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp low-sodium soy sauce
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp toasted sesame oil
+    quantity: 1
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp rice vinegar
+    quantity: 1
+    unit: tbsp
+    item: rice vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp sriracha
+    quantity: 0.25
+    unit: tsp
+    item: sriracha
+    grams: 1.6
+    milliliters: 1.23223
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: raw
+  - raw: 160 g watercress, divided
+    quantity: 160
+    unit: g
+    item: watercress
+    note: divided
+    grams: 160
+    fdcId: 170068
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g spring onion greens, cut into long strips, divided
+    quantity: 30
+    unit: g
+    item: spring onion greens
+    note: cut into long strips, divided
+    grams: 30
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 Persian cucumber, cut into long thin ribbons
+    quantity: 1
+    item: Persian cucumber
+    note: cut into long thin ribbons
+    grams: 100
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+  - raw: 10 g cilantro leaves, fresh
+    quantity: 10
+    unit: g
+    item: cilantro leaves
+    note: fresh
+    grams: 10
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp toasted sesame seeds
+    quantity: 1
+    unit: tbsp
+    item: toasted sesame seeds
+    grams: 9.4
+    milliliters: 14.7868
+    fdcId: 169412
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 limes, halved
+    quantity: 2
+    item: limes
+    note: halved
+    grams: 134
+    fdcId: 168155
+    matchConfidence: high
+    eatenFraction: 0.4
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 163
+    energyKj: 680
+    protein_g: 6.6
+    fat_g: 5.2
+    satFat_g: 0.8
+    carbs_g: 25.9
+    fiber_g: 1.3
+    sugar_g: 1.1
+    sodium_mg: 386
+    availableCarb_g: 24.6
+  glycemic:
+    gi: 46
+    gl: 11
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 0.63
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.5
+    nr: 54.3
+    lim: 12.8
+    penalties:
+      satFat: 2.3
+      freeSugar: 0.1
+      sodium: 10.3
+    coverage: 0.63
+    energySources:
+      - name: "soba noodles"
+        pct: 59
+      - name: "toasted sesame oil"
+        pct: 18
+      - name: "toasted sesame seeds"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 107
+    vitC: 27
+    manganese: 27
+    copper: 18
+    thiamin: 13
+    magnesium: 12
+    pantothenicAcid: 10
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 97.4
+    ultraProcessedPct: 0.2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.719
+    ratios:
+      oligos: 2.415
+      fructose: 0.282
+      polyols: 0.325
+      lactose: 0
+    perServing:
+      fructan_g: 0.461
+      gos_g: 0.062
+      excessFructose_g: 0.042
+      lactose_g: 0
+      sorbitol_g: 0.011
+      mannitol_g: 0.054
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the soba in a large pan of boiling water until just tender. Drain, rinse under cold water until cool and set aside.
+2. In a non-reactive bowl, whisk the soy sauce, sesame oil, rice vinegar and sriracha. Add the noodles and toss, then gently fold in half of the watercress, spring onion greens and cucumber. Share between 4 bowls.
+3. Top each bowl with the rest of the watercress, spring onion greens and cucumber, the cilantro and the sesame seeds, and put half a lime on the side for squeezing over just before eating. Serve at once.

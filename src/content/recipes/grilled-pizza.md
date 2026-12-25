@@ -1,0 +1,274 @@
+---
+title: Grilled Pizza
+description: Thin rounds of cornmeal-flecked dough charred straight over hot coals, then finished with a quick simmered tomato sauce, Fontina, Pecorino and torn basil.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2021/04/low-FODMAP-grilled-pizza-graphic.jpg
+imageAlt: Grilled Pizza
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-grilled-pizza/
+  kcalPerServing: 279
+servings: 10
+prepTime: PT30M
+cookTime: PT45M
+totalTime: PT1H15M
+cuisine: Italian
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 794 g canned crushed tomatoes
+    group: Sauce
+    quantity: 794
+    unit: g
+    item: canned crushed tomatoes
+    grams: 794
+    fdcId: 170501
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1/2 tsp garlic seasoning
+    group: Sauce
+    quantity: 0.5
+    unit: tsp
+    item: garlic seasoning
+    milliliters: 2.46446
+    fdcId: 93000519
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tbsp extra-virgin olive oil
+    group: Sauce
+    quantity: 1
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: boiled
+  - raw: 363 g brown rice flour
+    group: Dough
+    quantity: 363
+    unit: g
+    item: brown rice flour
+    grams: 363
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 25 g white cornmeal
+    group: Dough
+    quantity: 25
+    unit: g
+    item: white cornmeal
+    grams: 25
+    fdcId: 172015
+    matchConfidence: high
+    cooking: grilled
+  - raw: 1 tbsp instant dry yeast
+    group: Dough
+    quantity: 1
+    unit: tbsp
+    item: instant dry yeast
+    grams: 9
+    milliliters: 14.7868
+    fdcId: 81017083
+    matchConfidence: high
+    cooking: grilled
+  - raw: 1 tsp xanthan gum
+    group: Dough
+    quantity: 1
+    unit: tsp
+    item: xanthan gum
+    milliliters: 4.92892
+    fdcId: 169045
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: grilled
+  - raw: ½ tsp honey
+    group: Dough
+    quantity: 0.5
+    unit: tsp
+    item: honey
+    grams: 0.2
+    milliliters: 2.46446
+    fdcId: 169640
+    matchConfidence: high
+    cooking: grilled
+  - raw: 285 ml warm water
+    group: Dough
+    quantity: 285
+    unit: ml
+    item: warm water
+    grams: 285.5
+    milliliters: 285
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: grilled
+  - raw: 1 tbsp extra-virgin olive oil
+    group: Dough
+    quantity: 1
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: grilled
+  - raw: 200 g Fontina cheese, shredded
+    group: Toppings
+    quantity: 200
+    unit: g
+    item: Fontina cheese
+    note: shredded
+    grams: 200
+    fdcId: 170843
+    matchConfidence: high
+    cooking: grilled
+  - raw: 50 g Pecorino Romano, finely grated
+    group: Toppings
+    quantity: 50
+    unit: g
+    item: Pecorino Romano
+    note: finely grated
+    grams: 50
+    fdcId: 9000139
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 4 tbsp garlic-infused olive oil
+    group: Toppings
+    quantity: 4
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: grilled
+  - raw: 15 g basil leaves, fresh
+    group: Toppings
+    quantity: 15
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 15
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 345
+    energyKj: 1442
+    protein_g: 11.2
+    fat_g: 17.6
+    satFat_g: 6.2
+    carbs_g: 37.7
+    fiber_g: 3.4
+    sugar_g: 3.8
+    sodium_mg: 416
+    availableCarb_g: 34.3
+  glycemic:
+    gi: 59
+    gl: 20
+    giBand: medium
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 21.8
+    nr: 36.1
+    lim: 14.3
+    penalties:
+      satFat: 9.1
+      freeSugar: 0
+      sodium: 5.3
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 39
+      - name: "Fontina cheese"
+        pct: 24
+      - name: "garlic-infused olive oil"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 71
+    copper: 27
+    vitB6: 25
+    thiamin: 23
+    niacin: 22
+    calcium: 21
+    vitE: 18
+    phosphorus: 18
+    zinc: 17
+    pantothenicAcid: 16
+    magnesium: 16
+    vitK: 13
+    folate: 13
+    riboflavin: 11
+    iron: 11
+  processing:
+    minimallyProcessedPct: 63.1
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.796
+    ratios:
+      oligos: 0.124
+      fructose: 1.648
+      polyols: 0
+      lactose: 0.172
+    perServing:
+      fructan_g: 0.009
+      gos_g: 0.023
+      excessFructose_g: 0.247
+      lactose_g: 0.172
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. For the sauce, break up whole tomatoes briefly in a blender or food mill (crushed or puréed tomatoes can go straight in). Tip them into a saucepan, whisk in the garlic seasoning and the oil, and let it bubble gently over low-medium heat for about 5 minutes, stirring often, until a little thicker. Let it cool; it keeps 3 days in the fridge.
+2. For the dough, stir the flour, cornmeal, yeast, xanthan gum and honey together in a large bowl (or in a stand mixer with the paddle on low). Pour in the warm water and the oil and mix until a wet dough comes together, then beat hard, by hand with a wooden spoon or at medium to medium-high speed, until it looks like a thick, sticky batter.
+3. Scrape the dough into a lightly oiled bowl, turn it to coat, cover tightly and leave somewhere warm and still for about 2 hours, until clearly risen. Knock it back, cover again and give it a second rise of 45 minutes to an hour, while you prepare the toppings and the grill.
+4. Build a hot hardwood charcoal fire with the coals banked on one side, the grate about 7.5 to 10 cm above them. It is ready once all the coals are covered in grey ash.
+5. Put a small piece of dough on a floured baking sheet and press it out with floured fingers and palms into a very thin round about 15 to 17 cm across; an uneven shape is fine, but keep the edge as thin as the middle and the dough just sturdy enough to lift.
+6. Lift the round with your hands or a wide metal spatula and lay it quickly over the hot side of the grill, then brush the top with garlic-infused oil. After about a minute it will puff and show dark grill marks underneath; flip it with tongs, slide it to the cooler side and brush the cooked side with more oil.
+7. Spoon small dabs of sauce over the crust, scatter a little Fontina and a light dusting of Pecorino on top without covering it completely, then pull it back over the coals. Keep turning it with tongs for 3 to 5 minutes, watching constantly, until the cheese melts and the base is charred in spots but not burnt.
+8. Slide the pizza onto a board, top with basil leaves and serve right away, then carry on with the rest of the dough. On a big grill you can stagger two or three pizzas at once once you have the rhythm.

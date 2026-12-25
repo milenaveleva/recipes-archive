@@ -1,0 +1,304 @@
+---
+title: Cinnamon Rolls
+description: Tender yeasted rolls swirled with buttery brown sugar and cinnamon, spread while still warm with a cream cheese frosting.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/06/horizontal-image-of-low-FODMAP-Cinnamon-Rolls-in-a-glass-pan.jpg
+imageAlt: Cinnamon Rolls
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-gluten-free-cinnamon-rolls/
+  kcalPerServing: 437
+servings: 12
+prepTime: PT20M
+cookTime: PT35M
+totalTime: PT55M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 450 g brown rice flour
+    group: Cinnamon Rolls
+    quantity: 450
+    unit: g
+    item: brown rice flour
+    grams: 450
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 74 g honey
+    group: Cinnamon Rolls
+    quantity: 74
+    unit: g
+    item: honey
+    grams: 74
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 1/4 tsp instant yeast
+    group: Cinnamon Rolls
+    quantity: 2.25
+    unit: tsp
+    item: instant yeast
+    grams: 9
+    milliliters: 11.090069999999999
+    fdcId: 175043
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp baking powder
+    group: Cinnamon Rolls
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 240 ml oat milk, unsweetened
+    group: Cinnamon Rolls
+    quantity: 240
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 247.2
+    milliliters: 240
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp extra virgin olive oil
+    group: Cinnamon Rolls
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs
+    group: Cinnamon Rolls
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 60 ml canola oil
+    group: Cinnamon Rolls
+    quantity: 60
+    unit: ml
+    item: canola oil
+    grams: 56.8
+    milliliters: 60
+    fdcId: 84006159
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp apple cider vinegar
+    group: Cinnamon Rolls
+    quantity: 1
+    unit: tsp
+    item: apple cider vinegar
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6½ tbsp extra virgin olive oil
+    group: Filling
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 160 g honey
+    group: Filling
+    quantity: 160
+    unit: g
+    item: honey
+    grams: 160
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 1/2 tbsp ground cinnamon
+    group: Filling
+    quantity: 1.5
+    unit: tbsp
+    item: ground cinnamon
+    grams: 11.7
+    milliliters: 22.1802
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp vanilla extract
+    group: Filling
+    quantity: 0.5
+    unit: tsp
+    item: vanilla extract
+    grams: 2.1
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 203 g honey
+    group: Cream Cheese Frosting
+    quantity: 203
+    unit: g
+    item: honey
+    grams: 203
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g cream cheese
+    group: Cream Cheese Frosting
+    quantity: 60
+    unit: g
+    item: cream cheese
+    grams: 60
+    fdcId: 173418
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ tbsp extra virgin olive oil
+    group: Cream Cheese Frosting
+    quantity: 1.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    group: Cream Cheese Frosting
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 446
+    energyKj: 1865
+    protein_g: 4.8
+    fat_g: 20.9
+    satFat_g: 3.6
+    carbs_g: 63.4
+    fiber_g: 2.3
+    sugar_g: 31
+    sodium_mg: 99
+    availableCarb_g: 61.1
+  glycemic:
+    gi: 63
+    gl: 39
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 98
+  nutriScore:
+    grade: D
+    points: 13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -2.6
+    nr: 15.8
+    lim: 18.4
+    penalties:
+      satFat: 4
+      freeSugar: 13.4
+      sodium: 1
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 31
+      - name: "honey"
+        pct: 25
+      - name: "extra virgin olive oil"
+        pct: 25
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 76
+    vitE: 22
+    thiamin: 19
+    phosphorus: 19
+    vitB6: 17
+    niacin: 16
+    pantothenicAcid: 14
+    copper: 13
+    magnesium: 11
+    zinc: 11
+  processing:
+    minimallyProcessedPct: 94.1
+    ultraProcessedPct: 2
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.78
+    ratios:
+      oligos: 0.161
+      fructose: 12.61
+      polyols: 0
+      lactose: 0.178
+    perServing:
+      fructan_g: 0.014
+      gos_g: 0.035
+      excessFructose_g: 1.892
+      lactose_g: 0.178
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Dough: in a stand mixer with the paddle attached, briefly mix the flour, honey, yeast and baking powder on low speed.
+2. In a small pan, warm the milk and olive oil together until the olive oil melts and the milk is at 43–45°C (110–115°F). Separately, whisk the eggs, oil and vinegar in a jug.
+3. Add the warm milk and the egg mixture to the bowl and mix on medium until the dough gathers and pulls away from the sides. Scrape down and mix for 1 to 2 minutes more, until smooth, soft and not at all sticky.
+4. Put the dough in an oiled bowl, turn it to coat, cover with cling film and a tea towel and leave it in a warm spot without draughts for about an hour, until risen and spongy.
+5. Filling: shortly before the dough is ready, beat the olive oil, honey, cinnamon and vanilla together, by hand or with the mixer, until creamy and easy to spread.
+6. Heat the oven to 180°C (350°F) with a rack in the centre and grease a 33 × 23 cm glass or ceramic baking dish.
+7. Flour a large sheet of parchment, place the dough on top and flatten it with floured hands, then roll it into a rectangle roughly 30 cm deep and 40 cm wide. Spread on the filling, keeping a 1 cm strip clear along the far long edge.
+8. Use the parchment to lift and start rolling from the near long side, then roll the rest by hand into a firm log, pressing the clean edge onto it to seal.
+9. Lay the log seam down and cut it into 12 equal pieces (halve it, then cut each half into six). Set them cut side up in the dish in rows of three by four.
+10. Bake for 25 to 35 minutes, until lightly golden, and make the frosting while they are in the oven.
+11. Frosting: put the honey in the mixer bowl and beat in the cream cheese, olive oil and vanilla on low to medium speed until thick, smooth and spreadable.
+12. Set the hot dish on a rack and test a dab of frosting on one roll: if it vanishes at once, wait a minute or two, but not as long as 5. Then spread it over all the rolls so it melts in slightly while staying white on top. Serve warm; leftovers can be kept overnight and rewarmed, though they will be firmer.

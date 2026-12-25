@@ -1,0 +1,316 @@
+---
+title: Pumpkin Cranberry Scones with Cinnamon Butter
+description: Tender, spiced pumpkin scones studded with fresh cranberries, cut into wedges and served warm with a maple cinnamon butter.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/11/pumpkin-cranberry-scones-with-cinnamon-butter-2-FINAL-e1695398737558.jpg
+imageAlt: Pumpkin Cranberry Scones with Cinnamon Butter
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/fodmap-it-pumpkin-cranberry-scones-with-cinnamon-butter/
+  kcalPerServing: 458
+servings: 8
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Snack
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 3 tbsp extra virgin olive oil
+    group: Cinnamon Butter (optional)
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp honey
+    group: Cinnamon Butter (optional)
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground cinnamon
+    group: Cinnamon Butter (optional)
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml oat milk, unsweetened, cold
+    group: Scones
+    quantity: 60
+    unit: ml
+    item: oat milk
+    note: unsweetened, cold
+    grams: 62
+    milliliters: 60
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 ml lemon juice
+    group: Scones
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 290 g brown rice flour
+    group: Scones
+    quantity: 290
+    unit: g
+    item: brown rice flour
+    grams: 290
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 74 g honey
+    group: Scones
+    quantity: 74
+    unit: g
+    item: honey
+    grams: 74
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    group: Scones
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp ground cinnamon
+    group: Scones
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp ground ginger
+    group: Scones
+    quantity: 0.5
+    unit: tsp
+    item: ground ginger
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp ground nutmeg
+    group: Scones
+    quantity: 0.5
+    unit: tsp
+    item: ground nutmeg
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/4 tsp baking soda
+    group: Scones
+    quantity: 0.25
+    unit: tsp
+    item: baking soda
+    grams: 1.2
+    milliliters: 1.23223
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/8 tsp ground cloves
+    group: Scones
+    quantity: 0.125
+    unit: tsp
+    item: ground cloves
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: baked
+  - raw: 9½ tbsp extra virgin olive oil
+    group: Scones
+    quantity: 9.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 128.3
+    milliliters: 140.4746
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 118 g canned pumpkin purée
+    group: Scones
+    quantity: 118
+    unit: g
+    item: canned pumpkin purée
+    grams: 118
+    fdcId: 86000422
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 egg, cold
+    group: Scones
+    quantity: 1
+    item: egg
+    note: cold
+    grams: 50
+    fdcId: 171287
+    matchConfidence: medium
+    cooking: baked
+  - raw: 53 g cranberries, roughly chopped
+    group: Scones
+    quantity: 53
+    unit: g
+    item: cranberries
+    note: roughly chopped
+    grams: 53
+    fdcId: 171722
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tsp honey
+    group: Scones
+    quantity: 1.5
+    unit: tsp
+    item: honey
+    grams: 9.4
+    milliliters: 7.39338
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 391
+    energyKj: 1634
+    protein_g: 3.6
+    fat_g: 22.9
+    satFat_g: 3.4
+    carbs_g: 45.3
+    fiber_g: 2.2
+    sugar_g: 14
+    sodium_mg: 147
+    availableCarb_g: 43.1
+  glycemic:
+    gi: 65
+    gl: 28
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 2
+    band: poor
+    nrf: 9.4
+    nr: 20.5
+    lim: 11.1
+    penalties:
+      satFat: 4.3
+      freeSugar: 5.1
+      sodium: 1.6
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 48
+      - name: "brown rice flour"
+        pct: 34
+      - name: "honey"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 72
+    vitE: 24
+    phosphorus: 20
+    vitB6: 15
+    niacin: 13
+    pantothenicAcid: 12
+    copper: 12
+    vitA: 11
+    vitK: 11
+    thiamin: 11
+    magnesium: 11
+  processing:
+    minimallyProcessedPct: 95.2
+    ultraProcessedPct: 0.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.268
+    ratios:
+      oligos: 0.403
+      fructose: 4.228
+      polyols: 1.838
+      lactose: 0
+    perServing:
+      fructan_g: 0.057
+      gos_g: 0.036
+      excessFructose_g: 0.634
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.368
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Set a shelf in the upper third of the oven and heat it to 200 °C. Line a rimmed baking tray with parchment.
+2. If you are making the cinnamon olive oil, beat its ingredients together in a small bowl. It keeps, covered, in the fridge for 3 days and looks nice packed into a small dish.
+3. Stir the lemon juice into the cold milk and set it aside for 5 minutes to thicken.
+4. Combine the dry ingredients in a mixing bowl with a whisk: flour, honey, the leaveners (baking powder and baking soda) and the spices (cinnamon, ginger, nutmeg and cloves). Using your fingertips, two knives or a pastry blender, work in the cold olive oil until you have coarse, irregular crumbs with a few bigger pieces of olive oil still visible.
+5. Whisk the soured milk with the pumpkin and egg, pour it over the dry ingredients and turn it over a few times with a large spatula. Add the cranberries and mix only until the dough comes together.
+6. Turn the dough onto the lined tray and, with lightly floured hands, pat it into a round about 2.5 cm thick. Cut it into 8 wedges with a sharp knife, flouring and wiping the blade between cuts, then pull the wedges apart so they are evenly spaced. Sprinkle some or all with the coarse honey, if you like.
+7. Bake for 15–25 minutes, until lightly browned on top and underneath. Leave on the tray for 5 minutes, then serve warm with the cinnamon olive oil.

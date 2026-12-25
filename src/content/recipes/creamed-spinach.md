@@ -1,0 +1,185 @@
+---
+title: Creamed Spinach
+description: A big batch of wilted spinach squeezed dry and folded into nutmeg-scented reduced cream with Parmesan.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2022/01/overhead-images-of-creamed-spinach-in-white-bowl-lavender-background-and-silver-spoon.jpg
+imageAlt: Creamed Spinach
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-creamed-spinach/
+  kcalPerServing: 72
+servings: 19
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 1400 g spinach, washed and left wet
+    quantity: 1400
+    unit: g
+    item: spinach
+    note: washed and left wet
+    grams: 1400
+    fdcId: 168462
+    matchConfidence: high
+    cooking: fried
+  - raw: 3½ tbsp garlic-infused olive oil
+    quantity: 3.5
+    unit: tbsp
+    item: garlic-infused olive oil
+    grams: 47.3
+    milliliters: 51.7538
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: fried
+  - raw: 180 ml plant-based cooking cream
+    quantity: 180
+    unit: ml
+    item: plant-based cooking cream
+    grams: 180
+    milliliters: 180
+    fdcId: 82011214
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp freshly grated nutmeg
+    quantity: 0.5
+    unit: tsp
+    item: freshly grated nutmeg
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 25 g grated Parmesan
+    quantity: 25
+    unit: g
+    item: grated Parmesan
+    grams: 25
+    fdcId: 173431
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp garlic seasoning
+    quantity: 0.5
+    unit: tsp
+    item: garlic seasoning
+    milliliters: 2.46446
+    fdcId: 93000519
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 59
+    energyKj: 248
+    protein_g: 2.9
+    fat_g: 4.6
+    satFat_g: 0.8
+    carbs_g: 3
+    fiber_g: 1.6
+    sugar_g: 0.5
+    sodium_mg: 83
+    availableCarb_g: 1.3
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 10
+    band: excellent
+    nrf: 197.6
+    nr: 210.3
+    lim: 12.8
+    penalties:
+      satFat: 6.7
+      freeSugar: 0
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "garlic-infused olive oil"
+        pct: 37
+      - name: "spinach"
+        pct: 29
+      - name: "plant-based cooking cream"
+        pct: 24
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 298
+    vitA: 36
+    folate: 31
+    manganese: 30
+    vitC: 20
+    vitE: 16
+    magnesium: 14
+    iron: 12
+    copper: 12
+    riboflavin: 11
+  processing:
+    minimallyProcessedPct: 66.5
+    ultraProcessedPct: 24.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.583
+    ratios:
+      oligos: 0.484
+      fructose: 0.196
+      polyols: 0
+      lactose: 0.002
+    perServing:
+      fructan_g: 0.065
+      gos_g: 0.032
+      excessFructose_g: 0.029
+      lactose_g: 0.002
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Pick a skillet or sauté pan big enough for all the spinach. Heat the olive oil with the oil over medium heat, add the spinach with the water still on its leaves and cook, turning it often with tongs, until it has all collapsed.
+2. Tip the spinach and its liquid into a colander and press down hard with the back of a wooden spoon to squeeze out as much water as you can; the drier it is, the better the dish. Chop it if you like.
+3. Return the pan to medium heat, add the cream and whisk in the nutmeg. Simmer for about 5 minutes, until slightly reduced.
+4. Add the spinach, Parmesan and garlic seasoning, season with pepper, toss well and cook for about 5 minutes more, until hot through. Serve straight away.

@@ -1,0 +1,194 @@
+---
+title: Maple Mocha Cake
+description: A tender, deeply chocolatey cake sweetened with dark maple syrup and lifted with strong coffee, baked as two layers or one sheet.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2022/10/wedge-of-Gluten-free-Low-FODMAP-Maple-Mocha-Cake-on-aqua-plate-with-vanilla-ice-cream-melting-on-top-water-glass-and-gold-spoon-paper-napkins.jpg
+imageAlt: Maple Mocha Cake
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/gluten-free-low-fodmap-maple-mocha-cake/
+  kcalPerServing: 258
+servings: 24
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 340 g baking chocolate, unsweetened, finely chopped
+    quantity: 340
+    unit: g
+    item: baking chocolate
+    note: unsweetened, finely chopped
+    grams: 340
+    fdcId: 167568
+    matchConfidence: medium
+    cooking: baked
+  - raw: 12½ tbsp extra virgin olive oil
+    quantity: 12.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 168.8
+    milliliters: 184.83499999999998
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 290 g brown rice flour
+    quantity: 290
+    unit: g
+    item: brown rice flour
+    grams: 290
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 480 ml honey
+    quantity: 480
+    unit: ml
+    item: honey
+    grams: 687.8
+    milliliters: 480
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, at room temperature
+    quantity: 2
+    item: eggs
+    note: at room temperature
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tsp vanilla extract
+    quantity: 1.5
+    unit: tsp
+    item: vanilla extract
+    grams: 6.3
+    milliliters: 7.39338
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 360 ml strong brewed coffee, slightly warm
+    quantity: 360
+    unit: ml
+    item: strong brewed coffee
+    note: slightly warm
+    grams: 360.6
+    milliliters: 360
+    fdcId: 171890
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp baking soda
+    quantity: 1
+    unit: tbsp
+    item: baking soda
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 291
+    energyKj: 1220
+    protein_g: 3.5
+    fat_g: 15.2
+    satFat_g: 5.7
+    carbs_g: 37.4
+    fiber_g: 2.9
+    sugar_g: 23.7
+    sodium_mg: 169
+    availableCarb_g: 34.5
+  glycemic:
+    gi: 62
+    gl: 21
+    giBand: medium
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: E
+    points: 20
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -7
+    nr: 21.5
+    lim: 28.5
+    penalties:
+      satFat: 9.9
+      freeSugar: 16.1
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "baking chocolate"
+        pct: 31
+      - name: "honey"
+        pct: 30
+      - name: "extra virgin olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 56
+    manganese: 48
+    iron: 16
+    zinc: 16
+    magnesium: 15
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.74
+    ratios:
+      oligos: 0.042
+      fructose: 3.718
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.003
+      gos_g: 0.01
+      excessFructose_g: 1.487
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 180°C with a shelf in the centre. Choose two 23 cm round tins or one 33 × 23 cm tin and grease the bases. Line rounds with circles of baking paper; line the rectangular tin with a sheet that hangs over the two short ends, or simply flour it if you plan to serve the cake from the tin.
+2. Melt the chocolate and olive oil together in a large bowl in the microwave (or over a pan of simmering water), whisk until smooth and leave to cool until lukewarm.
+3. Whisk the flour together in another large bowl.
+4. Beat the honey, eggs and vanilla into the cooled chocolate. Dissolve the baking soda in the warm coffee and whisk that in as well.
+5. Add the chocolate mixture to the flour and whisk thoroughly, checking for hidden pockets of dry flour; the batter will be thin. Pour it into the tin or tins.
+6. Bake for about 30 minutes, a little longer for the single large tin, until a skewer just comes out clean. Cool the tins on racks. If you are turning the cakes out, do it while they are barely warm and support them on cake boards, as they are fragile; then let them cool completely before frosting or serving.
+7. Wrapped well, the cake keeps at room temperature for up to 4 days; the fridge tends to dry it out.

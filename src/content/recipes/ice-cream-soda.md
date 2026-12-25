@@ -1,0 +1,168 @@
+---
+title: Ice Cream Soda
+description: A tall glass streaked with chocolate sauce, filled with milk, sliced strawberries and fizzy water, then crowned with scoops of ice cream.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/07/closeup-of-ice-cream-soda-with-Beckon-Ice-Cream.jpg
+imageAlt: Ice Cream Soda
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/lactose-free-ice-cream-soda/
+  kcalPerServing: 279
+servings: 2
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Drink
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 3 tbsp chocolate sauce, runny
+    quantity: 3
+    unit: tbsp
+    item: chocolate sauce
+    note: runny
+    grams: 51
+    milliliters: 44.3604
+    fdcId: 174523
+    matchConfidence: medium
+    cooking: raw
+  - raw: 75 ml oat milk, unsweetened
+    quantity: 75
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 77.3
+    milliliters: 75
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 medium strawberries, hulled and sliced
+    quantity: 4
+    unit: medium
+    item: strawberries
+    note: hulled and sliced
+    grams: 48
+    fdcId: 167762
+    matchConfidence: high
+    cooking: raw
+  - raw: 240 ml sparkling water
+    quantity: 240
+    unit: ml
+    item: sparkling water
+    grams: 240
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    cooking: raw
+  - raw: 198 g vanilla ice cream
+    quantity: 198
+    unit: g
+    item: vanilla ice cream
+    grams: 198
+    fdcId: 86000483
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 212
+    energyKj: 886
+    protein_g: 3.5
+    fat_g: 14
+    satFat_g: 8.6
+    carbs_g: 18.2
+    fiber_g: 0.7
+    sugar_g: 13.9
+    sodium_mg: 247
+    availableCarb_g: 17.5
+  glycemic:
+    gi: 50
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 25
+  nutriScore:
+    grade: E
+    points: 12
+    category: beverage
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.7
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -0.7
+    nr: 31.3
+    lim: 31.9
+    penalties:
+      satFat: 20.4
+      freeSugar: 6.5
+      sodium: 5.1
+    coverage: 1
+    energySources:
+      - name: "vanilla ice cream"
+        pct: 71
+      - name: "chocolate sauce"
+        pct: 18
+      - name: "oat milk"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 17
+    riboflavin: 16
+    vitB12: 15
+    vitA: 13
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 74.1
+    ultraProcessedPct: 25.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.981
+    ratios:
+      oligos: 0.526
+      fructose: 1.616
+      polyols: 0
+      lactose: 3.911
+    perServing:
+      fructan_g: 0.095
+      gos_g: 0.019
+      excessFructose_g: 0.242
+      lactose_g: 3.911
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Get every component out and ready first, because the drink is assembled in under a minute and should be served the moment it is done.
+2. Take a tall clear glass and trail the runny chocolate sauce around its inner walls, from a spoon or a squeeze bottle; a fudge sauce will slide down slowly, while a hardening shell sauce sets into patterns.
+3. Pour in the milk and drop in half of the sliced strawberries, then top up with sparkling water until the glass is roughly three-quarters full.
+4. Float scoops of ice cream on top, scatter over the rest of the strawberries and serve right away with a straw or two.

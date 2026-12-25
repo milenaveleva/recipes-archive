@@ -1,0 +1,252 @@
+---
+title: Kale Quinoa Salad with Blueberries, Green Beans, Feta & Pecans
+description: Finely chopped lacinato kale and quinoa tossed with blanched green beans, blueberries, toasted pecans and cubes of feta in a mustard vinaigrette.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/07/kale-blueberry-feta-salad-closeup-copy.jpg
+imageAlt: Kale Quinoa Salad with Blueberries, Green Beans, Feta & Pecans
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/kale-quinoa-salad-blueberries-green-beans-feta-pecans/
+  kcalPerServing: 257
+servings: 8
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 3 tbsp extra virgin olive oil
+    group: Vinaigrette
+    quantity: 3
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 1/2 tbsp red wine vinegar
+    group: Vinaigrette
+    quantity: 1.5
+    unit: tbsp
+    item: red wine vinegar
+    grams: 22.4
+    milliliters: 22.1802
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp Dijon mustard
+    group: Vinaigrette
+    quantity: 1
+    unit: tbsp
+    item: Dijon mustard
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ tsp honey
+    group: Vinaigrette
+    quantity: 1.5
+    unit: tsp
+    item: honey
+    grams: 10.6
+    milliliters: 7.39338
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    group: Vinaigrette
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 75 g quinoa, dry
+    group: Salad
+    quantity: 75
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 75
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 140 g lacinato kale
+    group: Salad
+    quantity: 140
+    unit: g
+    item: lacinato kale
+    grams: 140
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+  - raw: 170 g green beans, trimmed and cut into pieces
+    group: Salad
+    quantity: 170
+    unit: g
+    item: green beans
+    note: trimmed and cut into pieces
+    grams: 170
+    fdcId: 169961
+    matchConfidence: high
+    cooking: boiled
+  - raw: 170 g fresh blueberries
+    group: Salad
+    quantity: 170
+    unit: g
+    item: fresh blueberries
+    grams: 170
+    fdcId: 171711
+    matchConfidence: high
+    cooking: raw
+  - raw: 65 g pecan halves, toasted and chopped
+    group: Salad
+    quantity: 65
+    unit: g
+    item: pecan halves
+    note: toasted and chopped
+    grams: 65
+    fdcId: 170182
+    matchConfidence: medium
+    cooking: baked
+  - raw: 225 g feta, cubed
+    group: Salad
+    quantity: 225
+    unit: g
+    item: feta
+    note: cubed
+    grams: 225
+    fdcId: 87000108
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 242
+    energyKj: 1013
+    protein_g: 8
+    fat_g: 18.2
+    satFat_g: 5.4
+    carbs_g: 14.1
+    fiber_g: 3.4
+    sugar_g: 4.8
+    sodium_mg: 571
+    availableCarb_g: 10.7
+  glycemic:
+    gi: 44
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 86
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.6
+    nr: 42
+    lim: 22.4
+    penalties:
+      satFat: 11.2
+      freeSugar: 0.9
+      sodium: 10.2
+    coverage: 1
+    energySources:
+      - name: "feta"
+        pct: 31
+      - name: "pecan halves"
+        pct: 23
+      - name: "extra virgin olive oil"
+        pct: 18
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 70
+    manganese: 37
+    riboflavin: 28
+    copper: 22
+    vitB12: 20
+    vitC: 18
+    zinc: 15
+    vitB6: 14
+    phosphorus: 14
+    thiamin: 13
+    calcium: 13
+    pantothenicAcid: 11
+    vitA: 10
+    vitE: 10
+    folate: 10
+    magnesium: 10
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 68.6
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.975
+    ratios:
+      oligos: 0.365
+      fructose: 0.586
+      polyols: 0.202
+      lactose: 0.008
+    perServing:
+      fructan_g: 0.066
+      gos_g: 0.04
+      excessFructose_g: 0.088
+      lactose_g: 0.008
+      sorbitol_g: 0.05
+      mannitol_g: 0.03
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the quinoa in plenty of boiling water until tender; drain.
+2. For the dressing, whisk or shake the oil, vinegar, mustard and honey together in a bowl or jar. Season with pepper and set aside.
+3. Make sure the cooked quinoa has cooled completely.
+4. Wash the kale, strip out any tough ribs and pat the leaves dry. Chop them very finely, ideally by pulsing in a food processor until they look like fine confetti. Put them in a large bowl with the quinoa.
+5. Drop the green beans into a pot of boiling water for just a few minutes, until bright green and crisp-tender. Drain, cool them quickly under very cold water, drain again, pat dry and add to the bowl.
+6. Add the blueberries, pecans and feta and toss gently. Dress lightly; you may not need all the vinaigrette.
+7. The dressed salad keeps for about 2 days in a sealed container in the fridge, though it loses some freshness. If you expect leftovers, dress only what you will eat.

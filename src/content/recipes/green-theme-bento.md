@@ -1,0 +1,264 @@
+---
+title: Green Theme Bento
+description: A packed lunch box of sesame-crusted fried egg, a crunchy savoy cabbage, green pepper and kiwi salad, seasoned rice with nori, and tofu with tamari.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/08/Green-Theme-Bento-from-Bento-Power.jpg
+imageAlt: Green Theme Bento
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/bento-box-lunch-green-theme-bento/
+  kcalPerServing: 483
+servings: 1
+prepTime: PT10M
+cookTime: PT5M
+totalTime: PT15M
+cuisine: Japanese
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 1 tsp toasted sesame oil
+    group: Sesame-fried egg
+    quantity: 1
+    unit: tsp
+    item: toasted sesame oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171016
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp sesame seeds
+    group: Sesame-fried egg
+    quantity: 1
+    unit: tsp
+    item: sesame seeds
+    grams: 3.1
+    milliliters: 4.92892
+    fdcId: 169412
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 egg
+    group: Sesame-fried egg
+    quantity: 1
+    item: egg
+    grams: 50
+    fdcId: 171287
+    matchConfidence: high
+    cooking: fried
+  - raw: 55 g savoy cabbage
+    group: Green salad
+    quantity: 55
+    unit: g
+    item: savoy cabbage
+    grams: 55
+    fdcId: 170388
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ green bell pepper
+    group: Green salad
+    quantity: 0.25
+    item: green bell pepper
+    grams: 30
+    fdcId: 2258588
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ kiwi, peeled and sliced
+    group: Green salad
+    quantity: 0.5
+    item: kiwi
+    note: peeled and sliced
+    grams: 35
+    fdcId: 168153
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp toasted sesame oil
+    group: Green salad
+    quantity: 1
+    unit: tsp
+    item: toasted sesame oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp rice vinegar
+    group: Green salad
+    quantity: 0.5
+    unit: tsp
+    item: rice vinegar
+    grams: 2.5
+    milliliters: 2.46446
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 g brown rice, dry
+    group: Assembly
+    quantity: 80
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 80
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp toasted black sesame seeds
+    group: Assembly
+    quantity: 2
+    unit: tsp
+    item: toasted black sesame seeds
+    grams: 6.3
+    milliliters: 9.85784
+    fdcId: 169412
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ nori sheet, cut into small pieces
+    group: Assembly
+    quantity: 0.25
+    item: nori sheet
+    note: cut into small pieces
+    grams: 0.7
+    fdcId: 81009003
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 g firm tofu, cubed
+    group: Assembly
+    quantity: 30
+    unit: g
+    item: firm tofu
+    note: cubed
+    grams: 30
+    fdcId: 172475
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tsp low-sodium soy sauce
+    group: Assembly
+    quantity: 0.5
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 594
+    energyKj: 2484
+    protein_g: 21.6
+    fat_g: 25
+    satFat_g: 4.6
+    carbs_g: 73.8
+    fiber_g: 7.9
+    sugar_g: 5.5
+    sodium_mg: 187
+    availableCarb_g: 65.8
+  glycemic:
+    gi: 67
+    gl: 44
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.93
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.4
+    nr: 48.6
+    lim: 5.2
+    penalties:
+      satFat: 3.9
+      freeSugar: 0
+      sodium: 1.4
+    coverage: 0.93
+    energySources:
+      - name: "brown rice"
+        pct: 49
+      - name: "toasted sesame oil"
+        pct: 13
+      - name: "egg"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 129
+    vitC: 89
+    selenium: 69
+    copper: 67
+    vitK: 45
+    thiamin: 45
+    vitB6: 42
+    magnesium: 42
+    niacin: 40
+    phosphorus: 40
+    zinc: 34
+    pantothenicAcid: 31
+    riboflavin: 30
+    choline: 28
+    folate: 27
+    calcium: 22
+    iron: 21
+    vitB12: 16
+    vitA: 15
+    vitE: 14
+    potassium: 14
+  processing:
+    minimallyProcessedPct: 92.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.499
+    ratios:
+      oligos: 0.962
+      fructose: 0.622
+      polyols: 0.396
+      lactose: 0
+    perServing:
+      fructan_g: 0.091
+      gos_g: 0.197
+      excessFructose_g: 0.093
+      lactose_g: 0
+      sorbitol_g: 0.079
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the brown rice in plenty of boiling water until tender; drain.
+2. Egg: set a frying pan over medium heat and add the oil. Scatter in half the sesame seeds and let them sizzle for a few seconds, then break the egg over them. Sprinkle the remaining seeds on top.
+3. Break the yolk so it cooks through quickly; a packed lunch should not have a runny egg. Once the yolk is firm, turn the egg and fry briefly on the other side, then slide it onto a board, cut it into bite-sized strips and let it cool.
+4. Salad: keep one cabbage leaf aside. Shred the rest of the cabbage and the pepper finely and put them straight into one end of the lunch box. Add the kiwi and sprinkle the sesame oil and rice vinegar over the top without mixing.
+5. Rice: pack the rice into the other end of the box (or a second tier) and sprinkle it with the black sesame seeds and some of the nori.
+6. In the space left, set the reserved cabbage leaf as a little cup or divider and arrange the egg strips and tofu in it. Spoon the tamari over the tofu and scatter on the rest of the nori.
+7. Close the box and pack it with chopsticks or a fork.
+8. Read through the whole recipe before you start, as the parts are cooked and cooled before the box is assembled; a few pomegranate seeds make a bright finish.

@@ -3,5 +3,10 @@
     "slug": "apricot-popsicles",
     "code": "KCAL_PER_SERVING",
     "reason": "Fruit-juice ice pops: about 13 kcal each is the real value."
+  },
+  {
+    "slug": "chocolate-spangled-meringue-kisses",
+    "code": "KCAL_PER_SERVING",
+    "reason": "Bite-size meringue kisses, 36 to the batch: about 13 kcal each is the real value."
   }
 ]

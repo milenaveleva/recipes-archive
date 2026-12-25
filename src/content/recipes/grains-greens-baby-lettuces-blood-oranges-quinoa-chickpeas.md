@@ -1,0 +1,192 @@
+---
+title: "Grains & Greens: Baby Lettuces, Blood Oranges, Quinoa & Chickpeas"
+description: Baby lettuces tossed with cooled quinoa and chickpeas, dressed with a sherry vinegar vinaigrette and topped with rounds of blood orange.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2017/12/blood-orange-quinoa-salad-Main.jpg
+imageAlt: "Grains & Greens: Baby Lettuces, Blood Oranges, Quinoa & Chickpeas"
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/grains-greens-baby-lettuces-blood-oranges-quinoa-chickpeas/
+  kcalPerServing: 170
+servings: 10
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 6 tbsp extra virgin olive oil
+    group: Vinaigrette
+    quantity: 6
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 81
+    milliliters: 88.7208
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp sherry vinegar
+    group: Vinaigrette
+    quantity: 2
+    unit: tbsp
+    item: sherry vinegar
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp Dijon mustard
+    group: Vinaigrette
+    quantity: 1
+    unit: tsp
+    item: Dijon mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 121 g quinoa, dry
+    quantity: 121
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 121
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 140 g baby lettuces
+    quantity: 140
+    unit: g
+    item: baby lettuces
+    grams: 140
+    fdcId: 88544408
+    matchConfidence: high
+    cooking: raw
+  - raw: 55 g chickpeas, dry
+    quantity: 55
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 55
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 blood oranges
+    quantity: 2
+    item: blood oranges
+    grams: 260
+    fdcId: 96008004
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 150
+    energyKj: 629
+    protein_g: 3.2
+    fat_g: 9.4
+    satFat_g: 1.3
+    carbs_g: 14.5
+    fiber_g: 2.1
+    sugar_g: 3.6
+    sodium_mg: 13
+    availableCarb_g: 12.5
+  glycemic:
+    gi: 52
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 79
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.76
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.8
+    nr: 41.9
+    lim: 6.1
+    penalties:
+      satFat: 5.6
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 0.76
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 48
+      - name: "quinoa"
+        pct: 29
+      - name: "chickpeas"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 23
+    vitK: 19
+    vitC: 16
+    vitE: 11
+    copper: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.903
+    ratios:
+      oligos: 0.713
+      fructose: 0.301
+      polyols: 0.079
+      lactose: 0
+    perServing:
+      fructan_g: 0.102
+      gos_g: 0.101
+      excessFructose_g: 0.045
+      lactose_g: 0
+      sorbitol_g: 0.004
+      mannitol_g: 0.011
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the quinoa in plenty of boiling water until tender; drain.
+2. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+3. Whisk the olive oil, sherry vinegar and mustard together into a vinaigrette.
+4. Make sure the cooked quinoa has cooled to room temperature, then toss it with the lettuces in a big bowl.
+5. Rinse the chickpeas in cold water, drain them well, pat them dry and add them to the bowl.
+6. With a sharp knife, slice away the orange peel together with the white pith, then cut the fruit into rounds about 6 mm thick, catching any juice. Stir that juice into about 120 ml of the vinaigrette.
+7. For a buffet bowl, quarter the orange rounds, add them to the salad and dress it lightly. For plated servings, dress the leaves and grains first, divide them between plates and lay the orange slices over the top. Use as much dressing as you like and keep any left over for other green salads.
+8. Navel oranges, mandarins or clementines also work, though you lose the deep red colour of blood oranges.

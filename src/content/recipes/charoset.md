@@ -1,0 +1,194 @@
+---
+title: Charoset
+description: A crunchy Passover relish of finely diced jicama, chopped toasted walnuts and raisins, sweetened with a little brown sugar and warmed with cinnamon, cloves and nutmeg.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/02/charoset-in-oval-bowl-with-matzo-ball-soup-in-background.jpg
+imageAlt: Charoset
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-charoset/
+  kcalPerServing: 290
+servings: 8
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Middle Eastern
+course: Condiment
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 910 g jicama
+    quantity: 910
+    unit: g
+    item: jicama
+    grams: 910
+    fdcId: 88017609
+    matchConfidence: high
+    cooking: raw
+  - raw: 192 g toasted walnut halves
+    quantity: 192
+    unit: g
+    item: toasted walnut halves
+    grams: 192
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: baked
+  - raw: 166 g raisins
+    quantity: 166
+    unit: g
+    item: raisins
+    grams: 166
+    fdcId: 168165
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml cranberry juice
+    quantity: 45
+    unit: ml
+    item: cranberry juice
+    grams: 46
+    milliliters: 45
+    fdcId: 2003594
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 18.9
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/8 tsp ground cloves
+    quantity: 0.125
+    unit: tsp
+    item: ground cloves
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/8 tsp ground nutmeg
+    quantity: 0.125
+    unit: tsp
+    item: ground nutmeg
+    grams: 0.3
+    milliliters: 0.616115
+    fdcId: 171326
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 274
+    energyKj: 1147
+    protein_g: 5
+    fat_g: 16.4
+    satFat_g: 1.5
+    carbs_g: 30.1
+    fiber_g: 4.2
+    sugar_g: 20.8
+    sodium_mg: 11
+    availableCarb_g: 25.9
+  glycemic:
+    gi: 44
+    gl: 11
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 0.97
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.6
+    nr: 24.2
+    lim: 4.6
+    penalties:
+      satFat: 2.8
+      freeSugar: 1.6
+      sodium: 0.2
+    coverage: 0.97
+    energySources:
+      - name: "toasted walnut halves"
+        pct: 62
+      - name: "raisins"
+        pct: 23
+      - name: "jicama"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 49
+    manganese: 42
+    magnesium: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.881
+    ratios:
+      oligos: 0.614
+      fructose: 6.574
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.116
+      gos_g: 0.047
+      excessFructose_g: 0.986
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
+---
+
+## Method
+
+1. Peel the jicama, cut it into very small dice and collect it in a large bowl.
+2. Chop the walnuts finely with a knife or by pulsing them in a food processor. Tip them into a sieve and shake it so the papery bits of skin fall away (there are more than you would expect, and they spoil the texture), then add the nuts to the jicama.
+3. Mix in the raisins, cranberry juice, honey, cinnamon, cloves and nutmeg. Pack into a lidded container and chill for at least an hour so the flavours come together; it keeps in the fridge for up to 4 days and tastes even better on the second day.

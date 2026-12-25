@@ -1,0 +1,207 @@
+---
+title: Greens Salad with Radishes and Peas
+description: A crunchy, colourful salad of curly kale and rocket with three kinds of thinly sliced radish, baby carrots and sweet peas, lightly dressed.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2019/03/closeup-of-low-FODMAP-Greens-Salad-with-Radishes-Peas.jpg
+imageAlt: Greens Salad with Radishes and Peas
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-greens-salad-with-radishes-peas/
+  kcalPerServing: 60
+servings: 8
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Side Dish
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 115 g curly kale, stemmed and torn
+    group: Salad
+    quantity: 115
+    unit: g
+    item: curly kale
+    note: stemmed and torn
+    grams: 115
+    fdcId: 94295455
+    matchConfidence: medium
+    cooking: raw
+  - raw: 55 g arugula
+    group: Salad
+    quantity: 55
+    unit: g
+    item: arugula
+    grams: 55
+    fdcId: 169387
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g baby carrots
+    group: Salad
+    quantity: 30
+    unit: g
+    item: baby carrots
+    grams: 30
+    fdcId: 168568
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g daikon radish, thinly sliced
+    group: Salad
+    quantity: 100
+    unit: g
+    item: daikon radish
+    note: thinly sliced
+    grams: 100
+    fdcId: 86000368
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g watermelon radish, thinly sliced
+    group: Salad
+    quantity: 100
+    unit: g
+    item: watermelon radish
+    note: thinly sliced
+    grams: 100
+    fdcId: 86000368
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 2 red radishes, thinly sliced
+    group: Salad
+    quantity: 2
+    item: red radishes
+    note: thinly sliced
+    grams: 18
+    fdcId: 84007606
+    matchConfidence: high
+    cooking: raw
+  - raw: 38 g frozen peas, thawed
+    group: Salad
+    quantity: 38
+    unit: g
+    item: frozen peas
+    note: thawed
+    grams: 38
+    fdcId: 170419
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp extra-virgin olive oil
+    group: Red Wine Vinaigrette
+    quantity: 2
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp red wine vinegar
+    group: Red Wine Vinaigrette
+    quantity: 1
+    unit: tbsp
+    item: red wine vinegar
+    grams: 14.9
+    milliliters: 14.7868
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 50
+    energyKj: 210
+    protein_g: 1.3
+    fat_g: 3.6
+    satFat_g: 0.5
+    carbs_g: 4.2
+    fiber_g: 2.3
+    sugar_g: 1.8
+    sodium_mg: 15
+    availableCarb_g: 2
+  glycemic:
+    gi: 20
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 32
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 137
+    nr: 143.3
+    lim: 6.3
+    penalties:
+      satFat: 5
+      freeSugar: 0
+      sodium: 1.3
+    coverage: 0.6
+    energySources:
+      - name: "extra-virgin olive oil"
+        pct: 59
+      - name: "curly kale"
+        pct: 17
+      - name: "frozen peas"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 28
+    vitA: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.677
+    ratios:
+      oligos: 0.273
+      fructose: 0.325
+      polyols: 0.216
+      lactose: 0
+    perServing:
+      fructan_g: 0.04
+      gos_g: 0.014
+      excessFructose_g: 0.049
+      lactose_g: 0
+      sorbitol_g: 0.054
+      mannitol_g: 0.032
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Shake the olive oil and vinegar together in a lidded jar.
+2. Put the kale, rocket, carrots, all the radishes and the peas in a big serving bowl and toss. Covered with cling film, the undressed salad can wait in the fridge for most of the day.
+3. Just before serving, toss it with only enough dressing to make the leaves shine.
+4. For a heartier bowl, add some drained cooked lentils or cubes of feta.

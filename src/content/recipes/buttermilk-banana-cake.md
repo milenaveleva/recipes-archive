@@ -1,0 +1,222 @@
+---
+title: Buttermilk Banana Cake
+description: A soft, tender banana layer cake with toasted pecans, made with soured milk and baked as two rounds ready for filling and frosting.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/12/basic-low-FODMAP-Buttermilk-Banana-Cake-cooling-on-rack.jpg
+imageAlt: Buttermilk Banana Cake
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-buttermilk-banana-cake/
+  kcalPerServing: 160
+servings: 24
+prepTime: PT10M
+cookTime: PT35M
+totalTime: PT45M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 75 ml oat milk, unsweetened
+    quantity: 75
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 77.3
+    milliliters: 75
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 ml lemon juice
+    quantity: 5
+    unit: ml
+    item: lemon juice
+    grams: 5.2
+    milliliters: 5
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 254 g brown rice flour
+    quantity: 254
+    unit: g
+    item: brown rice flour
+    grams: 254
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1½ tsp baking powder
+    quantity: 1.5
+    unit: tsp
+    item: baking powder
+    grams: 6.9
+    milliliters: 7.39338
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: ¾ tsp baking soda
+    quantity: 0.75
+    unit: tsp
+    item: baking soda
+    grams: 3.5
+    milliliters: 3.69669
+    fdcId: 175040
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6½ tbsp extra virgin olive oil
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 202 g honey
+    quantity: 202
+    unit: g
+    item: honey
+    grams: 202
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs
+    quantity: 2
+    item: eggs
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 medium very ripe bananas, mashed
+    quantity: 3
+    unit: medium
+    item: very ripe bananas
+    note: mashed
+    grams: 354
+    fdcId: 173944
+    matchConfidence: medium
+    cooking: baked
+  - raw: 50 g pecans, lightly toasted and chopped
+    quantity: 50
+    unit: g
+    item: pecans
+    note: lightly toasted and chopped
+    grams: 50
+    fdcId: 170182
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 132
+    energyKj: 554
+    protein_g: 1.7
+    fat_g: 5.9
+    satFat_g: 0.9
+    carbs_g: 19.5
+    fiber_g: 1
+    sugar_g: 9
+    sodium_mg: 71
+    availableCarb_g: 18.4
+  glycemic:
+    gi: 61
+    gl: 11
+    giBand: medium
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 99
+  nutriScore:
+    grade: C
+    points: 9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.6
+    band: mildly-pro-inflammatory
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: 3.1
+    nr: 19.1
+    lim: 16
+    penalties:
+      satFat: 3.2
+      freeSugar: 10.4
+      sodium: 2.3
+    coverage: 1
+    energySources:
+      - name: "brown rice flour"
+        pct: 29
+      - name: "extra virgin olive oil"
+        pct: 24
+      - name: "honey"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 25
+  processing:
+    minimallyProcessedPct: 98.9
+    ultraProcessedPct: 1.1
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.084
+    ratios:
+      oligos: 0.341
+      fructose: 2.914
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.066
+      gos_g: 0.012
+      excessFructose_g: 0.437
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put a shelf in the middle of the oven and heat it to 180°C (350°F). Grease two 20 cm round cake tins, at least 5 cm deep, line the bases with circles of baking paper and grease the paper.
+2. Stir the lemon juice into the milk and leave it about 5 minutes to thicken. While it sits, whisk the flour, baking powder and baking soda together in a medium bowl.
+3. In a large bowl, beat the olive oil on medium-high with an electric mixer until creamy, roughly 2 minutes. Pour in the honey gradually and beat for about 3 minutes more, scraping down the sides once or twice, until the mixture is light and fluffy; then beat in the vanilla.
+4. Add the eggs one by one, scraping down and letting each one blend in fully before the next.
+5. Stir the mashed banana into the soured milk. Add the flour mixture to the olive oil in four parts, alternating with the banana mixture and the pecans, starting and finishing with flour, and beat just until smooth. Share the batter between the tins.
+6. Bake for 30 to 35 minutes, until the edges are starting to pull away and a toothpick comes out with a few moist crumbs. Leave the tins on a rack for 10 minutes, then turn the cakes out, peel off the paper and let them cool completely on the rack.
+7. Fill and frost the layers as you like. Unfrosted, they keep a day at room temperature double-wrapped in cling film, or a month in the freezer in zip-top bags.
+8. To bake it as one sheet cake, spread the batter in a greased 33 by 23 cm tin (lined with paper if you want to turn it out) and bake about 35 minutes, until a toothpick shows a few moist crumbs.

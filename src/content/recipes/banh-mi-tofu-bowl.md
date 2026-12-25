@@ -1,0 +1,308 @@
+---
+title: Banh Mi Tofu Bowl
+description: "A rice bowl inspired by banh mi: marinated tofu cubes, quick-pickled carrot and daikon and crunchy red cabbage, finished with herbs, chilli and a spicy creamy drizzle."
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2020/01/Banh-mi-tofu-brown-rice-bowl-in-dark-wooden-bowl_.jpg
+imageAlt: Banh Mi Tofu Bowl
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/low-fodmap-banh-mi-tofu-bowl/
+  kcalPerServing: 895
+servings: 2
+prepTime: PT30M
+totalTime: PT30M
+cuisine: Vietnamese
+course: Main Course
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 56 g Greek yogurt
+    group: Spicy Mayo
+    quantity: 56
+    unit: g
+    item: Greek yogurt
+    grams: 56
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp sriracha
+    group: Spicy Mayo
+    quantity: 1
+    unit: tsp
+    item: sriracha
+    grams: 6.5
+    milliliters: 4.92892
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: raw
+  - raw: 400 g firm tofu
+    group: Tofu & Rice Bowl
+    quantity: 400
+    unit: g
+    item: firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp toasted sesame oil
+    group: Tofu & Rice Bowl
+    quantity: 1
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp low-sodium soy sauce
+    group: Tofu & Rice Bowl
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp fish sauce
+    group: Tofu & Rice Bowl
+    quantity: 2
+    unit: tsp
+    item: fish sauce
+    grams: 12
+    milliliters: 9.85784
+    fdcId: 174531
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tbsp honey
+    group: Tofu & Rice Bowl
+    quantity: 0.5
+    unit: tbsp
+    item: honey
+    grams: 15.7
+    milliliters: 7.3934
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp garlic-infused olive oil
+    group: Tofu & Rice Bowl
+    quantity: 1
+    unit: tsp
+    item: garlic-infused olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 ml rice vinegar
+    group: Tofu & Rice Bowl
+    quantity: 120
+    unit: ml
+    item: rice vinegar
+    grams: 120
+    milliliters: 120
+    fdcId: 81017016
+    matchConfidence: high
+    eatenFraction: 0.4
+    cooking: raw
+  - raw: ½ tsp kosher salt
+    group: Tofu & Rice Bowl
+    quantity: 0.5
+    unit: tsp
+    item: kosher salt
+    grams: 3
+    milliliters: 2.46446
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 medium carrots, peeled and cut into matchsticks
+    group: Tofu & Rice Bowl
+    quantity: 2
+    unit: medium
+    item: carrots
+    note: peeled and cut into matchsticks
+    grams: 122
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 115 g daikon, peeled and cut into matchsticks
+    group: Tofu & Rice Bowl
+    quantity: 115
+    unit: g
+    item: daikon
+    note: peeled and cut into matchsticks
+    grams: 115
+    fdcId: 81006132
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 g brown rice, dry
+    group: Tofu & Rice Bowl
+    quantity: 160
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 160
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 100 g red cabbage, shredded
+    group: Tofu & Rice Bowl
+    quantity: 100
+    unit: g
+    item: red cabbage
+    note: shredded
+    grams: 100
+    fdcId: 169977
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g cilantro sprigs, fresh
+    group: Tofu & Rice Bowl
+    quantity: 5
+    unit: g
+    item: cilantro sprigs
+    note: fresh
+    grams: 5
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp spring onion greens, chopped
+    group: Tofu & Rice Bowl
+    quantity: 2
+    unit: tbsp
+    item: spring onion greens
+    note: chopped
+    grams: 12
+    milliliters: 29.5736
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 serrano chilli, sliced
+    group: Tofu & Rice Bowl
+    quantity: 1
+    item: serrano chilli
+    note: sliced
+    grams: 6
+    fdcId: 169395
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 785
+    energyKj: 3285
+    protein_g: 45.9
+    fat_g: 30.8
+    satFat_g: 5
+    carbs_g: 89.8
+    fiber_g: 11.5
+    sugar_g: 18.1
+    sodium_mg: 1469
+    availableCarb_g: 78.2
+  glycemic:
+    gi: 57
+    gl: 45
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 88
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 50.1
+    nr: 63.1
+    lim: 13.1
+    penalties:
+      satFat: 3.2
+      freeSugar: 1.7
+      sodium: 8.1
+    coverage: 1
+    energySources:
+      - name: "firm tofu"
+        pct: 37
+      - name: "brown rice"
+        pct: 37
+      - name: "toasted sesame oil"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 216
+    copper: 118
+    calcium: 113
+    selenium: 95
+    thiamin: 63
+    vitA: 62
+    magnesium: 60
+    phosphorus: 57
+    vitB6: 49
+    zinc: 49
+    vitC: 48
+    niacin: 45
+    vitK: 42
+    iron: 41
+    riboflavin: 36
+    pantothenicAcid: 27
+    potassium: 27
+    folate: 26
+    vitE: 11
+    vitB12: 11
+  processing:
+    minimallyProcessedPct: 62.2
+    ultraProcessedPct: 0.4
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.249
+    ratios:
+      oligos: 4.086
+      fructose: 3.096
+      polyols: 0.5
+      lactose: 0.73
+    perServing:
+      fructan_g: 0.566
+      gos_g: 0.42
+      excessFructose_g: 0.464
+      lactose_g: 0.73
+      sorbitol_g: 0.078
+      mannitol_g: 0.122
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the brown rice in plenty of boiling water until tender; drain.
+2. Stir the Greek yogurt with sriracha to your taste and keep it aside.
+3. Halve the tofu block lengthwise into two slabs. Sandwich them between thick layers of kitchen paper on a board, weigh them down with something heavy, such as a second board and a pot, and leave for about 10 minutes to press out the excess water.
+4. Meanwhile, in a non-reactive bowl big enough for the tofu, whisk the sesame oil, soy sauce, fish sauce, 2 tsp of the honey and the garlic-infused oil. Cube the pressed tofu, toss it through this marinade and leave it for 10 minutes.
+5. For the quick pickle, whisk the vinegar with the remaining honey and the salt in another non-reactive bowl until dissolved, toss in the carrot and daikon, and let them pickle for 10 minutes.
+6. Divide the rice between two bowls and arrange the tofu with a spoonful of its marinade, the drained pickled vegetables and the cabbage in sections on top. Scatter over the cilantro, spring onion greens and chilli, drizzle with the spicy sauce and serve.

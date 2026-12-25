@@ -1,0 +1,218 @@
+---
+title: Cream Cheese Brownies
+description: Dense, fudgy chocolate brownies marbled with a lightly sweetened cream cheese swirl and cut into 25 small squares.
+imageUrl: https://www.fodmapeveryday.com/wp-content/uploads/2018/04/cream-cheese-brownies-small-piece-copy.jpg
+imageAlt: Cream Cheese Brownies
+source:
+  name: FODMAP Everyday
+  url: https://www.fodmapeveryday.com/recipes/fodmap-it-cream-cheese-brownies/
+  kcalPerServing: 166
+servings: 25
+prepTime: PT15M
+cookTime: PT35M
+totalTime: PT50M
+cuisine: American
+course: Dessert
+lists:
+  - FODMAP Everyday
+ingredients:
+  - raw: 115 g chocolate, unsweetened, finely chopped
+    group: Brownies
+    quantity: 115
+    unit: g
+    item: chocolate
+    note: unsweetened, finely chopped
+    grams: 115
+    fdcId: 167568
+    matchConfidence: medium
+    cooking: microwaved
+  - raw: 6½ tbsp extra virgin olive oil
+    group: Brownies
+    quantity: 6.5
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 87.8
+    milliliters: 96.1142
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 96 g brown rice flour
+    group: Brownies
+    quantity: 96
+    unit: g
+    item: brown rice flour
+    grams: 96
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp baking powder
+    group: Brownies
+    quantity: 0.5
+    unit: tsp
+    item: baking powder
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 186 g honey
+    group: Brownies
+    quantity: 186
+    unit: g
+    item: honey
+    grams: 186
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp vanilla extract
+    group: Brownies
+    quantity: 2
+    unit: tsp
+    item: vanilla extract
+    grams: 8.4
+    milliliters: 9.85784
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 eggs, at room temperature
+    group: Brownies
+    quantity: 2
+    item: eggs
+    note: at room temperature
+    grams: 100
+    fdcId: 171287
+    matchConfidence: high
+    cooking: baked
+  - raw: 225 g cream cheese
+    group: Cream Cheese Swirl
+    quantity: 225
+    unit: g
+    item: cream cheese
+    grams: 225
+    fdcId: 173418
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp honey
+    group: Cream Cheese Swirl
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 18.9
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp brown rice flour
+    group: Cream Cheese Swirl
+    quantity: 1
+    unit: tbsp
+    item: brown rice flour
+    grams: 9.9
+    milliliters: 14.7868
+    fdcId: 81001157
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 139
+    energyKj: 582
+    protein_g: 2.2
+    fat_g: 9.4
+    satFat_g: 3.9
+    carbs_g: 12
+    fiber_g: 1
+    sugar_g: 7.2
+    sodium_mg: 42
+    availableCarb_g: 11.1
+  glycemic:
+    gi: 60
+    gl: 7
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: E
+    points: 22
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.3
+    band: neutral
+    method: fii v5
+  balance:
+    score: 1
+    band: poor
+    nrf: -3.3
+    nr: 21.7
+    lim: 25
+    penalties:
+      satFat: 14
+      freeSugar: 9.7
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "extra virgin olive oil"
+        pct: 22
+      - name: "cream cheese"
+        pct: 22
+      - name: "chocolate"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 18
+    manganese: 16
+  processing:
+    minimallyProcessedPct: 77.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.002
+    ratios:
+      oligos: 0.011
+      fructose: 2.836
+      polyols: 0
+      lactose: 0.321
+    perServing:
+      fructan_g: 0
+      gos_g: 0.003
+      excessFructose_g: 0.425
+      lactose_g: 0.321
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 165 °C with a shelf in the middle. Spray a 20 cm square tin, lay a strip of parchment across the base so it hangs over two sides, and spray the paper as well.
+2. Melt the chocolate and olive oil together, either over a pan of simmering water or in the microwave.
+3. In a small bowl, whisk the flour and baking powder to combine.
+4. Whisk the honey into the warm chocolate mixture until smooth, then the vanilla, then the eggs one at a time, beating well after each. Fold in the dry ingredients just until no flour shows.
+5. Pour most of the batter into the tin, keeping back roughly 120 ml, and spread it level with a small offset spatula.
+6. For the swirl, stir the cream cheese, honey and flour together gently with a wooden spoon.
+7. Drop spoonfuls of the cream cheese mixture and the reserved brownie batter over the top, alternating them, then drag a knife through to marble them; a few strokes are enough to keep the pattern bold.
+8. Bake for 30–35 minutes, until slightly risen and pulling away from the sides; a toothpick in the middle should come out with a few moist crumbs. Cool on a rack, chill briefly so they cut cleanly, then slice into a 5 × 5 grid. Keep chilled in an airtight box for up to 4 days.
