@@ -142,21 +142,21 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 715
-    energyKj: 2992
+    energyKj: 2991
     protein_g: 37
     fat_g: 26.9
     satFat_g: 7.9
-    carbs_g: 84.2
-    fiber_g: 7.4
+    carbs_g: 84.1
+    fiber_g: 7.3
     sugar_g: 13.1
     sodium_mg: 1038
-    availableCarb_g: 76.1
+    availableCarb_g: 76
   glycemic:
     gi: 57
     gl: 43
@@ -180,7 +180,7 @@ nutrition:
     score: 7
     band: high
     nrf: 48.3
-    nr: 61.7
+    nr: 61.6
     lim: 13.4
     penalties:
       satFat: 5.5
@@ -199,15 +199,15 @@ nutrition:
   micronutrients:
     manganese: 137
     vitC: 112
-    vitE: 73
+    vitE: 74
     vitK: 59
     selenium: 58
-    copper: 50
+    copper: 51
     magnesium: 49
     vitB6: 48
     niacin: 42
     thiamin: 39
-    iron: 39
+    iron: 38
     riboflavin: 37
     phosphorus: 36
     pantothenicAcid: 34
@@ -215,7 +215,7 @@ nutrition:
     zinc: 28
     potassium: 24
     vitA: 23
-    folate: 23
+    folate: 22
     calcium: 20
     vitB12: 17
   processing:
@@ -227,18 +227,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.057
+    load: 19.984
     ratios:
-      oligos: 19.558
-      fructose: 0.673
-      polyols: 0.326
+      oligos: 19.499
+      fructose: 0.838
+      polyols: 0.134
       lactose: 0
     perServing:
-      fructan_g: 3.742
+      fructan_g: 3.73
       gos_g: 0.218
-      excessFructose_g: 0.101
+      excessFructose_g: 0.126
       lactose_g: 0
-      sorbitol_g: 0.065
+      sorbitol_g: 0.027
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -247,7 +247,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

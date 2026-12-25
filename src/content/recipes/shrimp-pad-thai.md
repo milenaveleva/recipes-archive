@@ -134,7 +134,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 red chilli
@@ -147,16 +147,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 794
-    energyKj: 3321
+    energyKcal: 793
+    energyKj: 3319
     protein_g: 36.6
     fat_g: 32.1
     satFat_g: 5.5
-    carbs_g: 95.6
+    carbs_g: 95.5
     fiber_g: 6.1
     sugar_g: 25.1
     sodium_mg: 1926
-    availableCarb_g: 89.5
+    availableCarb_g: 89.4
   glycemic:
     gi: 48
     gl: 43
@@ -179,13 +179,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.3
-    nr: 38.6
+    nrf: 19.2
+    nr: 38.5
     lim: 19.3
     penalties:
       satFat: 3.5
       freeSugar: 5.3
-      sodium: 10.5
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -199,22 +199,22 @@ nutrition:
   micronutrients:
     vitK: 66
     vitE: 64
-    magnesium: 50
-    iron: 33
+    magnesium: 49
     selenium: 33
+    iron: 32
     riboflavin: 26
     choline: 25
-    vitC: 20
-    copper: 20
+    copper: 21
+    vitC: 19
     pantothenicAcid: 19
     vitB12: 19
-    folate: 17
     calcium: 17
     vitB6: 16
+    folate: 16
     potassium: 16
     manganese: 15
+    vitA: 13
     phosphorus: 13
-    vitA: 12
     zinc: 10
   processing:
     minimallyProcessedPct: 98.7
@@ -225,15 +225,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.149
+    load: 13.096
     ratios:
-      oligos: 8.85
+      oligos: 8.797
       fructose: 8.433
       polyols: 0.165
       lactose: 0
     perServing:
-      fructan_g: 1.719
-      gos_g: 0.099
+      fructan_g: 1.706
+      gos_g: 0.101
       excessFructose_g: 1.265
       lactose_g: 0
       sorbitol_g: 0.033
@@ -245,7 +245,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

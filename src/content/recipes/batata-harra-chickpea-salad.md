@@ -66,7 +66,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 25
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 25 g parsley, fresh
@@ -148,16 +148,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 625
-    energyKj: 2617
-    protein_g: 18.1
+    energyKcal: 624
+    energyKj: 2612
+    protein_g: 18
     fat_g: 24
     satFat_g: 3.3
-    carbs_g: 91.1
-    fiber_g: 15.7
-    sugar_g: 15.5
-    sodium_mg: 1195
-    availableCarb_g: 75.3
+    carbs_g: 90.9
+    fiber_g: 15.6
+    sugar_g: 15.4
+    sodium_mg: 1196
+    availableCarb_g: 75.2
   glycemic:
     gi: 57
     gl: 42
@@ -173,15 +173,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 7
     band: high
-    nrf: 49.8
-    nr: 60.9
+    nrf: 49.6
+    nr: 60.8
     lim: 11.1
     penalties:
       satFat: 2.6
@@ -199,23 +199,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 243
-    manganese: 123
+    manganese: 122
     vitC: 115
-    copper: 75
-    vitB6: 66
-    folate: 54
+    copper: 77
+    vitB6: 67
+    folate: 52
     potassium: 45
-    iron: 40
     pantothenicAcid: 38
-    thiamin: 37
+    iron: 38
+    thiamin: 36
     magnesium: 34
     vitE: 28
     phosphorus: 28
-    niacin: 25
-    zinc: 25
+    niacin: 26
+    zinc: 24
     riboflavin: 20
-    vitA: 15
-    choline: 15
+    vitA: 16
+    choline: 16
     calcium: 12
   processing:
     minimallyProcessedPct: 100
@@ -226,16 +226,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.903
+    load: 19.914
     ratios:
       oligos: 17.842
-      fructose: 3.352
-      polyols: 0.769
+      fructose: 3.374
+      polyols: 0.768
       lactose: 0
     perServing:
       fructan_g: 3.293
       gos_g: 0.618
-      excessFructose_g: 0.503
+      excessFructose_g: 0.506
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.15

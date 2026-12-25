@@ -31,7 +31,8 @@ describe('ingredient images', () => {
   it('every food line in a recipe has a picture', () => {
     const missing = collect().map((e: { key: string }) => e.key).filter((k: string) => !ingredientImages[k]);
     expect(missing).toEqual([]);
-  });
+    // Parses every recipe file (several seconds), so it gets more than the default 5 s.
+  }, 60_000);
 
   it('the page and the build script key lines the same way', () => {
     for (const line of [{ fdcId: 169230, item: 'garlic' }, { fdcId: null, item: 'Star anise' }, { item: 'sumac' }]) {

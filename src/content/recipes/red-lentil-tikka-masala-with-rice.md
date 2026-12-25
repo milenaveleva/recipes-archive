@@ -129,7 +129,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: black pepper to taste
@@ -208,9 +208,9 @@ nutrition:
   micronutrients:
     manganese: 145
     copper: 91
-    vitA: 63
-    thiamin: 51
+    vitA: 64
     vitB6: 51
+    thiamin: 50
     niacin: 50
     vitE: 45
     magnesium: 39
@@ -218,8 +218,8 @@ nutrition:
     vitC: 32
     pantothenicAcid: 30
     zinc: 30
-    iron: 28
     selenium: 28
+    iron: 27
     vitK: 26
     potassium: 25
     folate: 19
@@ -233,16 +233,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.185
+    load: 9.188
     ratios:
       oligos: 7.259
-      fructose: 3.344
-      polyols: 0.507
+      fructose: 3.352
+      polyols: 0.506
       lactose: 0
     perServing:
       fructan_g: 1.076
       gos_g: 0.469
-      excessFructose_g: 0.502
+      excessFructose_g: 0.503
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.1

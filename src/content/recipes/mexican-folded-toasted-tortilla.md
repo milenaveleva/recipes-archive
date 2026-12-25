@@ -61,19 +61,19 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 520
-    energyKj: 2175
-    protein_g: 21.3
+    energyKj: 2174
+    protein_g: 21.2
     fat_g: 26.4
     satFat_g: 11
-    carbs_g: 51.2
+    carbs_g: 51.1
     fiber_g: 12
-    sugar_g: 2.2
+    sugar_g: 2.1
     sodium_mg: 810
     availableCarb_g: 39.1
   glycemic:
@@ -91,14 +91,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 22.2
-    nr: 39.9
+    nrf: 22.1
+    nr: 39.8
     lim: 17.7
     penalties:
       satFat: 10.6
@@ -128,13 +128,13 @@ nutrition:
     vitK: 19
     manganese: 18
     iron: 17
+    vitA: 16
     vitB6: 16
-    vitA: 15
     vitE: 13
     pantothenicAcid: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 11.8
+    minimallyProcessedPct: 11.7
     ultraProcessedPct: 9.6
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -160,9 +160,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

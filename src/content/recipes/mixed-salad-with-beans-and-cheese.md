@@ -121,7 +121,7 @@ ingredients:
     note: fresh, finely chopped
     grams: 2
     milliliters: 14.7868
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 3 g fresh ginger, grated
@@ -157,11 +157,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 1024
-    energyKj: 4286
+    energyKj: 4285
     protein_g: 39.1
     fat_g: 51.2
     satFat_g: 16.9
-    carbs_g: 114.6
+    carbs_g: 114.5
     fiber_g: 16.6
     sugar_g: 65.6
     sodium_mg: 897
@@ -206,7 +206,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 118
+    copper: 119
     manganese: 82
     phosphorus: 61
     riboflavin: 56
@@ -222,8 +222,8 @@ nutrition:
     selenium: 38
     niacin: 37
     vitB6: 36
+    vitA: 35
     pantothenicAcid: 35
-    vitA: 34
     vitE: 31
     vitC: 27
     choline: 20
@@ -236,11 +236,11 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.151
+    load: 46.15
     ratios:
       oligos: 4.441
       fructose: 43.011
-      polyols: 0.895
+      polyols: 0.894
       lactose: 0.048
     perServing:
       fructan_g: 0.698
@@ -256,7 +256,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

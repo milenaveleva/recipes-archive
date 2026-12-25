@@ -72,7 +72,7 @@ ingredients:
     item: coriander
     note: fresh, chopped
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 48 g salted roasted peanuts, chopped
@@ -149,11 +149,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 513
-    energyKj: 2145
-    protein_g: 26.3
+    energyKj: 2144
+    protein_g: 26.2
     fat_g: 33.4
     satFat_g: 6.5
-    carbs_g: 36.6
+    carbs_g: 36.5
     fiber_g: 9.4
     sugar_g: 19.4
     sodium_mg: 518
@@ -181,7 +181,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 35.4
-    nr: 49.6
+    nr: 49.5
     lim: 14.2
     penalties:
       satFat: 6.3
@@ -199,7 +199,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 76
-    folate: 59
+    folate: 58
     vitK: 57
     copper: 55
     niacin: 45
@@ -243,7 +243,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

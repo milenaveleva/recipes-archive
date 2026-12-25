@@ -100,7 +100,7 @@ ingredients:
     item: coriander
     note: fresh, optional
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -132,15 +132,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 329
-    energyKj: 1376
-    protein_g: 16.1
+    energyKj: 1375
+    protein_g: 16
     fat_g: 20.1
     satFat_g: 5.6
-    carbs_g: 23.1
+    carbs_g: 23
     fiber_g: 5.5
     sugar_g: 6.6
     sodium_mg: 728
-    availableCarb_g: 17.6
+    availableCarb_g: 17.5
   glycemic:
     gi: 25
     gl: 4
@@ -163,8 +163,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.9
-    nr: 55.1
+    nrf: 36.8
+    nr: 55
     lim: 18.2
     penalties:
       satFat: 8.5
@@ -187,8 +187,8 @@ nutrition:
     selenium: 36
     vitB12: 30
     choline: 27
+    vitB6: 26
     pantothenicAcid: 25
-    vitB6: 25
     manganese: 23
     phosphorus: 22
     iron: 21
@@ -203,7 +203,7 @@ nutrition:
     potassium: 13
     niacin: 11
   processing:
-    minimallyProcessedPct: 73.9
+    minimallyProcessedPct: 73.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,16 +211,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.52
+    load: 10.523
     ratios:
       oligos: 9.462
-      fructose: 2.105
+      fructose: 2.111
       polyols: 0.005
       lactose: 0.006
     perServing:
       fructan_g: 1.754
       gos_g: 0.277
-      excessFructose_g: 0.316
+      excessFructose_g: 0.317
       lactose_g: 0.006
       sorbitol_g: 0.001
       mannitol_g: 0

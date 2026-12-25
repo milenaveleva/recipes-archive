@@ -147,8 +147,8 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
   balance:
     score: 2
@@ -197,17 +197,17 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.682
+    load: 4.662
     ratios:
-      oligos: 3.521
+      oligos: 3.5
       fructose: 0.005
       polyols: 0
       lactose: 2.318
     perServing:
-      fructan_g: 0.641
+      fructan_g: 0.636
       gos_g: 0.229
       excessFructose_g: 0.001
       lactose_g: 2.318

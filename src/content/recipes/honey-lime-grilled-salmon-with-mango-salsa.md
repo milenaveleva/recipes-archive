@@ -64,7 +64,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp honey
@@ -109,12 +109,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 674
-    energyKj: 2818
+    energyKcal: 673
+    energyKj: 2815
     protein_g: 33.7
     fat_g: 45.6
     satFat_g: 8.7
-    carbs_g: 35.9
+    carbs_g: 35.8
     fiber_g: 6.2
     sugar_g: 25.5
     sodium_mg: 1243
@@ -134,15 +134,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 4
     band: low
-    nrf: 26.5
-    nr: 43.7
+    nrf: 26.4
+    nr: 43.6
     lim: 17.2
     penalties:
       satFat: 6.5
@@ -160,23 +160,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 151
-    niacin: 94
+    niacin: 95
     vitB6: 74
     vitC: 70
     selenium: 68
     vitD: 66
     pantothenicAcid: 65
-    vitE: 58
+    vitE: 59
     vitK: 44
-    copper: 41
-    folate: 40
+    copper: 42
+    folate: 39
     thiamin: 35
     phosphorus: 35
     riboflavin: 32
-    potassium: 27
     choline: 26
+    potassium: 26
     magnesium: 19
-    vitA: 17
+    vitA: 18
     manganese: 13
     zinc: 12
   processing:
@@ -188,7 +188,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.801
+    load: 25.8
     ratios:
       oligos: 8.626
       fructose: 21.488
@@ -206,8 +206,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

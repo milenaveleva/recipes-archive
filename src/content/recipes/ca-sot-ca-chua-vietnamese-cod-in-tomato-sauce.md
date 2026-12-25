@@ -125,7 +125,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 red chilli
@@ -138,16 +138,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 799
-    energyKj: 3341
+    energyKcal: 798
+    energyKj: 3340
     protein_g: 45.8
     fat_g: 31.6
     satFat_g: 4
-    carbs_g: 85.9
+    carbs_g: 85.8
     fiber_g: 7
     sugar_g: 18.3
     sodium_mg: 2711
-    availableCarb_g: 78.9
+    availableCarb_g: 78.8
   glycemic:
     gi: 60
     gl: 47
@@ -170,7 +170,7 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.9
+    nrf: 26.8
     nr: 46.3
     lim: 19.4
     penalties:
@@ -191,19 +191,19 @@ nutrition:
     manganese: 150
     vitE: 83
     vitK: 66
-    magnesium: 56
+    magnesium: 55
+    copper: 46
     vitB6: 45
-    copper: 45
-    vitC: 37
+    vitC: 36
     potassium: 35
-    niacin: 32
+    niacin: 33
     thiamin: 31
     pantothenicAcid: 24
     phosphorus: 23
     zinc: 21
     iron: 20
-    folate: 16
-    vitA: 13
+    folate: 15
+    vitA: 14
   processing:
     minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
@@ -213,15 +213,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.832
+    load: 25.779
     ratios:
-      oligos: 22.784
+      oligos: 22.731
       fructose: 5.932
       polyols: 0.165
       lactose: 0
     perServing:
-      fructan_g: 4.43
-      gos_g: 0.144
+      fructan_g: 4.417
+      gos_g: 0.146
       excessFructose_g: 0.89
       lactose_g: 0
       sorbitol_g: 0.033

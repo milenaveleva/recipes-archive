@@ -43,7 +43,7 @@ ingredients:
     note: fresh
     grams: 4
     milliliters: 29.5736
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp lemon zest
@@ -144,7 +144,7 @@ nutrition:
     band: low
     nrf: 24.8
     nr: 31.7
-    lim: 6.8
+    lim: 6.9
     penalties:
       satFat: 4.5
       freeSugar: 0.2
@@ -179,7 +179,7 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.301
+    load: 5.3
     ratios:
       oligos: 3.572
       fructose: 0.165

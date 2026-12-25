@@ -85,7 +85,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -149,16 +149,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 673
-    energyKj: 2816
-    protein_g: 30
+    energyKcal: 672
+    energyKj: 2813
+    protein_g: 29.9
     fat_g: 34.9
     satFat_g: 8.6
-    carbs_g: 65.7
+    carbs_g: 65.6
     fiber_g: 15.6
-    sugar_g: 13.5
+    sugar_g: 13.4
     sodium_mg: 921
-    availableCarb_g: 50.1
+    availableCarb_g: 50
   glycemic:
     gi: 50
     gl: 25
@@ -181,13 +181,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37.5
-    nr: 51.3
+    nrf: 37.3
+    nr: 51.2
     lim: 13.9
     penalties:
       satFat: 6.4
       freeSugar: 1.6
-      sodium: 5.9
+      sodium: 6
     coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
@@ -200,25 +200,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     thiamin: 67
-    folate: 58
+    folate: 57
     selenium: 57
-    copper: 53
+    copper: 55
     vitK: 50
     vitE: 45
-    magnesium: 41
-    niacin: 40
-    iron: 39
-    vitC: 38
+    niacin: 41
+    magnesium: 40
+    vitC: 37
+    iron: 37
     vitB6: 36
-    riboflavin: 35
+    riboflavin: 34
     phosphorus: 33
     pantothenicAcid: 30
     calcium: 30
-    potassium: 30
+    potassium: 29
     zinc: 24
     manganese: 19
   processing:
-    minimallyProcessedPct: 55.7
+    minimallyProcessedPct: 55.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -226,16 +226,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.712
+    load: 15.726
     ratios:
       oligos: 14.497
-      fructose: 1.067
-      polyols: 1.364
+      fructose: 1.095
+      polyols: 1.363
       lactose: 0
     perServing:
       fructan_g: 2.713
       gos_g: 0.323
-      excessFructose_g: 0.16
+      excessFructose_g: 0.164
       lactose_g: 0
       sorbitol_g: 0.273
       mannitol_g: 0

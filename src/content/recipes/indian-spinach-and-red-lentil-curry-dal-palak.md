@@ -155,7 +155,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 60 g plain yogurt
@@ -169,12 +169,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 534
-    energyKj: 2233
+    energyKcal: 533
+    energyKj: 2231
     protein_g: 24.3
     fat_g: 9.4
     satFat_g: 1.7
-    carbs_g: 93.5
+    carbs_g: 93.4
     fiber_g: 12.7
     sugar_g: 8.7
     sodium_mg: 1228
@@ -201,7 +201,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.3
+    nrf: 44.2
     nr: 56
     lim: 11.8
     penalties:
@@ -221,10 +221,10 @@ nutrition:
   micronutrients:
     vitK: 224
     manganese: 123
-    copper: 114
-    iron: 51
+    copper: 115
+    iron: 50
     thiamin: 43
-    folate: 39
+    folate: 38
     magnesium: 38
     niacin: 37
     zinc: 34
@@ -247,15 +247,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.248
+    load: 13.275
     ratios:
-      oligos: 11.703
+      oligos: 11.731
       fructose: 2.645
-      polyols: 0.001
+      polyols: 0
       lactose: 0.443
     perServing:
-      fructan_g: 1.981
-      gos_g: 0.656
+      fructan_g: 1.985
+      gos_g: 0.657
       excessFructose_g: 0.397
       lactose_g: 0.443
       sorbitol_g: 0

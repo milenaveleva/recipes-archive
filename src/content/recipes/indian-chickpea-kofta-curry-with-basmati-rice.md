@@ -167,7 +167,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 lime
@@ -181,7 +181,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 628
-    energyKj: 2628
+    energyKj: 2627
     protein_g: 17.9
     fat_g: 17.8
     satFat_g: 6.3
@@ -189,7 +189,7 @@ nutrition:
     fiber_g: 12.7
     sugar_g: 12.5
     sodium_mg: 1379
-    availableCarb_g: 92.9
+    availableCarb_g: 92.8
   glycemic:
     gi: 58
     gl: 54
@@ -212,8 +212,8 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.7
-    nr: 49.3
+    nrf: 34.6
+    nr: 49.2
     lim: 14.6
     penalties:
       satFat: 5
@@ -231,8 +231,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 173
-    copper: 92
-    iron: 56
+    copper: 93
+    iron: 55
     niacin: 53
     magnesium: 47
     thiamin: 43
@@ -243,14 +243,14 @@ nutrition:
     vitB6: 32
     pantothenicAcid: 30
     zinc: 30
-    folate: 28
+    folate: 27
     vitK: 24
     potassium: 23
-    vitC: 22
+    vitC: 21
     riboflavin: 12
     calcium: 10
   processing:
-    minimallyProcessedPct: 87
+    minimallyProcessedPct: 86.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -258,18 +258,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.573
+    load: 16.607
     ratios:
       oligos: 15.337
       fructose: 2.163
-      polyols: 0.309
+      polyols: 0.377
       lactose: 0
     perServing:
       fructan_g: 2.855
       gos_g: 0.477
       excessFructose_g: 0.324
       lactose_g: 0
-      sorbitol_g: 0.048
+      sorbitol_g: 0
       mannitol_g: 0.075
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

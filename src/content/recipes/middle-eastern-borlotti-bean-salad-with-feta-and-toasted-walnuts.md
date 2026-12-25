@@ -247,7 +247,7 @@ nutrition:
     ratios:
       oligos: 11.025
       fructose: 4.966
-      polyols: 0.376
+      polyols: 0.375
       lactose: 0.02
     perServing:
       fructan_g: 1.982

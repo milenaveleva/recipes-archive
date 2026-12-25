@@ -858,5 +858,13 @@
   "JP-MEXT:17141": {
     "keep": true,
     "reason": "soy-based noodle sauce (condiment)"
+  },
+  "JP-MEXT:14017": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "JP-MEXT:14019": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

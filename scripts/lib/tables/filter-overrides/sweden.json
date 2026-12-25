@@ -218,5 +218,17 @@
   "SE-SLV:7245": {
     "keep": true,
     "reason": "sauce or condiment"
+  },
+  "SE-SLV:29": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "SE-SLV:30": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
+  },
+  "SE-SLV:5132": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

@@ -61,7 +61,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 100 g grated cheddar
@@ -170,14 +170,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 427
-    energyKj: 1786
-    protein_g: 15.6
+    energyKj: 1785
+    protein_g: 15.5
     fat_g: 23.8
     satFat_g: 7.3
-    carbs_g: 43.1
+    carbs_g: 43
     fiber_g: 11.3
     sugar_g: 8.6
-    sodium_mg: 614
+    sodium_mg: 615
     availableCarb_g: 31.8
   glycemic:
     gi: 41
@@ -201,8 +201,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 51.2
-    nr: 66.2
+    nrf: 51.1
+    nr: 66.1
     lim: 15
     penalties:
       satFat: 8.6
@@ -212,17 +212,17 @@ nutrition:
     energySources:
       - name: "grated cheddar"
         pct: 24
+      - name: "avocado"
+        pct: 23
       - name: "corn tortillas"
         pct: 23
-      - name: "avocado"
-        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 56
+    vitC: 55
     copper: 45
     manganese: 40
-    folate: 39
+    folate: 38
     magnesium: 35
     phosphorus: 33
     pantothenicAcid: 31
@@ -233,11 +233,11 @@ nutrition:
     potassium: 26
     zinc: 26
     calcium: 25
-    iron: 21
+    iron: 20
     selenium: 20
     vitE: 19
+    niacin: 18
     thiamin: 17
-    niacin: 17
   processing:
     minimallyProcessedPct: 40.7
     ultraProcessedPct: 5.2
@@ -247,16 +247,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.575
+    load: 6.594
     ratios:
       oligos: 4.856
-      fructose: 2.529
+      fructose: 2.567
       polyols: 0.791
       lactose: 0.12
     perServing:
       fructan_g: 0.83
       gos_g: 0.188
-      excessFructose_g: 0.379
+      excessFructose_g: 0.385
       lactose_g: 0.12
       sorbitol_g: 0.158
       mannitol_g: 0

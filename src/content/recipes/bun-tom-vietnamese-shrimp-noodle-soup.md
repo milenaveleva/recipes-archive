@@ -117,7 +117,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 g spring onions
@@ -168,8 +168,8 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 519
-    energyKj: 2170
+    energyKcal: 518
+    energyKj: 2169
     protein_g: 35.7
     fat_g: 10.9
     satFat_g: 1.3
@@ -201,8 +201,8 @@ nutrition:
     score: 2
     band: poor
     nrf: 19.5
-    nr: 47
-    lim: 27.4
+    nr: 46.9
+    lim: 27.5
     penalties:
       satFat: 1.2
       freeSugar: 0.8
@@ -218,7 +218,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 71
+    copper: 72
     magnesium: 49
     vitK: 32
     vitC: 28
@@ -229,9 +229,8 @@ nutrition:
     zinc: 20
     manganese: 18
     iron: 15
-    niacin: 11
+    niacin: 12
     folate: 11
-    calcium: 10
   processing:
     minimallyProcessedPct: 97.6
     ultraProcessedPct: 0
@@ -241,15 +240,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.056
+    load: 10.054
     ratios:
-      oligos: 8.836
+      oligos: 8.834
       fructose: 2.332
       polyols: 0.11
       lactose: 0
     perServing:
-      fructan_g: 1.7
-      gos_g: 0.083
+      fructan_g: 1.696
+      gos_g: 0.087
       excessFructose_g: 0.35
       lactose_g: 0
       sorbitol_g: 0.022
@@ -261,7 +260,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

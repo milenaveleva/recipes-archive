@@ -130,7 +130,7 @@ ingredients:
     item: coriander
     note: fresh, chopped
     grams: 8
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 25 g canned jalapeño slices, chopped
@@ -223,14 +223,14 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 345
-    energyKj: 1442
-    protein_g: 21.2
+    energyKcal: 344
+    energyKj: 1441
+    protein_g: 21.1
     fat_g: 17.1
     satFat_g: 2.6
-    carbs_g: 32.5
+    carbs_g: 32.4
     fiber_g: 7.6
-    sugar_g: 4.8
+    sugar_g: 4.7
     sodium_mg: 1303
     availableCarb_g: 24.9
   glycemic:
@@ -256,8 +256,8 @@ nutrition:
     score: 7
     band: high
     nrf: 50.5
-    nr: 71
-    lim: 20.4
+    nr: 70.9
+    lim: 20.5
     penalties:
       satFat: 3.8
       freeSugar: 0.2
@@ -287,8 +287,8 @@ nutrition:
     thiamin: 20
     vitB6: 20
     riboflavin: 19
-    folate: 14
-    vitA: 13
+    vitA: 14
+    folate: 13
     potassium: 12
     niacin: 11
   processing:
@@ -300,16 +300,16 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.453
+    load: 1.463
     ratios:
-      oligos: 0.846
-      fructose: 0.498
+      oligos: 0.847
+      fructose: 0.517
       polyols: 0.226
       lactose: 0.489
     perServing:
       fructan_g: 0.079
       gos_g: 0.159
-      excessFructose_g: 0.075
+      excessFructose_g: 0.078
       lactose_g: 0.489
       sorbitol_g: 0.03
       mannitol_g: 0.015

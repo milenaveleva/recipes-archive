@@ -49,7 +49,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 15 g mint, fresh
@@ -149,12 +149,12 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 516
-    energyKj: 2159
+    energyKj: 2157
     protein_g: 19.6
     fat_g: 33.1
     satFat_g: 8.5
-    carbs_g: 38.4
-    fiber_g: 14.1
+    carbs_g: 38.3
+    fiber_g: 14
     sugar_g: 8.2
     sodium_mg: 1277
     availableCarb_g: 24.3
@@ -180,8 +180,8 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.3
-    nr: 44.4
+    nrf: 25.2
+    nr: 44.3
     lim: 19.1
     penalties:
       satFat: 8.2
@@ -198,7 +198,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 63
+    copper: 64
     manganese: 53
     folate: 43
     riboflavin: 35
@@ -209,7 +209,7 @@ nutrition:
     vitB6: 26
     vitB12: 26
     vitK: 24
-    iron: 24
+    iron: 23
     magnesium: 23
     selenium: 22
     calcium: 19
@@ -229,7 +229,7 @@ nutrition:
     ratios:
       oligos: 9.079
       fructose: 2.557
-      polyols: 0.001
+      polyols: 0
       lactose: 0.011
     perServing:
       fructan_g: 1.629

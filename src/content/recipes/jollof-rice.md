@@ -164,7 +164,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch salt
@@ -190,11 +190,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 545
-    energyKj: 2280
-    protein_g: 12
+    energyKj: 2278
+    protein_g: 11.9
     fat_g: 17.9
     satFat_g: 2.4
-    carbs_g: 89.1
+    carbs_g: 89
     fiber_g: 10.3
     sugar_g: 15.7
     sodium_mg: 917
@@ -241,11 +241,11 @@ nutrition:
   micronutrients:
     vitC: 135
     manganese: 124
-    copper: 65
+    copper: 66
     vitE: 62
     vitB6: 57
     niacin: 53
-    thiamin: 49
+    thiamin: 48
     vitA: 38
     magnesium: 36
     pantothenicAcid: 29
@@ -255,7 +255,7 @@ nutrition:
     riboflavin: 27
     potassium: 25
     zinc: 24
-    iron: 23
+    iron: 22
     folate: 18
   processing:
     minimallyProcessedPct: 90.9
@@ -266,16 +266,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.678
+    load: 12.82
     ratios:
-      oligos: 10.807
-      fructose: 3.466
+      oligos: 10.852
+      fructose: 3.661
       polyols: 0.275
       lactose: 0
     perServing:
-      fructan_g: 2.021
-      gos_g: 0.158
-      excessFructose_g: 0.52
+      fructan_g: 2.028
+      gos_g: 0.159
+      excessFructose_g: 0.549
       lactose_g: 0
       sorbitol_g: 0.055
       mannitol_g: 0

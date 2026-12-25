@@ -50,7 +50,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 30
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 g parsley, fresh
@@ -122,16 +122,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 721
-    energyKj: 3018
-    protein_g: 48.5
+    energyKcal: 720
+    energyKj: 3013
+    protein_g: 48.4
     fat_g: 41.1
     satFat_g: 6.3
-    carbs_g: 41.7
-    fiber_g: 4.8
-    sugar_g: 1.9
+    carbs_g: 41.5
+    fiber_g: 4.7
+    sugar_g: 1.8
     sodium_mg: 1280
-    availableCarb_g: 36.9
+    availableCarb_g: 36.8
   glycemic:
     gi: 51
     gl: 19
@@ -154,8 +154,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.4
-    nr: 59.5
+    nrf: 47.3
+    nr: 59.4
     lim: 12.1
     penalties:
       satFat: 4.4
@@ -174,24 +174,24 @@ nutrition:
   micronutrients:
     vitK: 257
     vitB12: 198
-    vitC: 142
-    vitB6: 123
-    niacin: 116
+    vitC: 141
+    vitB6: 124
+    niacin: 117
     phosphorus: 53
-    potassium: 53
-    vitE: 42
+    potassium: 52
+    vitE: 43
     magnesium: 33
     thiamin: 32
-    folate: 29
-    iron: 28
+    folate: 26
     vitD: 25
-    riboflavin: 25
+    iron: 25
+    riboflavin: 24
     zinc: 19
     pantothenicAcid: 16
     selenium: 15
+    copper: 14
+    vitA: 13
     manganese: 13
-    copper: 12
-    vitA: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -201,16 +201,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.165
+    load: 4.224
     ratios:
       oligos: 4.061
-      fructose: 0.108
+      fructose: 0.228
       polyols: 0.098
       lactose: 0
     perServing:
       fructan_g: 0.791
-      gos_g: 0.022
-      excessFructose_g: 0.016
+      gos_g: 0.021
+      excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0

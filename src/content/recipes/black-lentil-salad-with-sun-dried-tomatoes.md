@@ -53,7 +53,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 30
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice (1 lime)
@@ -87,16 +87,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 309
-    energyKj: 1292
+    energyKcal: 308
+    energyKj: 1290
     protein_g: 19.9
     fat_g: 1.6
     satFat_g: 0.2
-    carbs_g: 59.1
+    carbs_g: 59
     fiber_g: 11.1
-    sugar_g: 13.4
+    sugar_g: 13.3
     sodium_mg: 75
-    availableCarb_g: 48
+    availableCarb_g: 47.9
   glycemic:
     gi: 38
     gl: 18
@@ -112,15 +112,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
     band: high
-    nrf: 64.9
-    nr: 66.4
+    nrf: 64.7
+    nr: 66.3
     lim: 1.5
     penalties:
       satFat: 0.4
@@ -135,12 +135,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 79
-    manganese: 64
-    folate: 44
+    copper: 80
+    manganese: 63
     thiamin: 42
+    folate: 42
     vitK: 34
-    iron: 34
+    iron: 33
     potassium: 29
     vitC: 28
     pantothenicAcid: 28
@@ -162,7 +162,7 @@ nutrition:
     lowFodmap: false
     load: 17.874
     ratios:
-      oligos: 7.689
+      oligos: 7.688
       fructose: 14.03
       polyols: 0
       lactose: 0
@@ -177,9 +177,6 @@ nutrition:
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

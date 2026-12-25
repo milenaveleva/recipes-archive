@@ -165,9 +165,9 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
-    band: low
-    nrf: 31.9
+    score: 5
+    band: moderate
+    nrf: 32
     nr: 52.7
     lim: 20.8
     penalties:
@@ -208,15 +208,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 63.997
+    load: 64.039
     ratios:
-      oligos: 61.288
+      oligos: 61.331
       fructose: 5.417
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 11.775
-      gos_g: 0.499
+      fructan_g: 11.782
+      gos_g: 0.501
       excessFructose_g: 0.813
       lactose_g: 0
       sorbitol_g: 0

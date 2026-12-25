@@ -69,7 +69,7 @@ ingredients:
     item: roughly chopped fresh coriander
     grams: 4
     milliliters: 29.5736
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lime juice, to serve
@@ -130,7 +130,7 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.6
+    nrf: 22.5
     nr: 31.5
     lim: 9
     penalties:
@@ -162,16 +162,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.275
+    load: 2.277
     ratios:
       oligos: 2.074
-      fructose: 0.4
+      fructose: 0.404
       polyols: 0.003
       lactose: 0
     perServing:
       fructan_g: 0.407
       gos_g: 0.008
-      excessFructose_g: 0.06
+      excessFructose_g: 0.061
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -182,7 +182,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

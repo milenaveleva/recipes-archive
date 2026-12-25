@@ -221,7 +221,7 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.304
+    load: 20.303
     ratios:
       oligos: 18.533
       fructose: 2.719

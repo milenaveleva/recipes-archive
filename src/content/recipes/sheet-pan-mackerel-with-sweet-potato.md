@@ -135,7 +135,7 @@ ingredients:
     item: coriander
     note: fresh, chopped
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 320 g broccoli, steamed, to serve
@@ -151,15 +151,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 413
-    energyKj: 1730
-    protein_g: 27.8
+    energyKj: 1728
+    protein_g: 27.7
     fat_g: 21
     satFat_g: 4.4
-    carbs_g: 31.3
-    fiber_g: 6.4
+    carbs_g: 31.2
+    fiber_g: 6.3
     sugar_g: 10.6
     sodium_mg: 162
-    availableCarb_g: 23.9
+    availableCarb_g: 23.8
   glycemic:
     gi: 32
     gl: 8
@@ -204,13 +204,13 @@ nutrition:
     vitC: 202
     vitK: 109
     selenium: 102
-    niacin: 80
+    niacin: 81
     vitD: 77
     vitB6: 65
     riboflavin: 50
     vitA: 47
     pantothenicAcid: 40
-    copper: 35
+    copper: 36
     magnesium: 34
     vitE: 32
     thiamin: 32
@@ -218,7 +218,7 @@ nutrition:
     manganese: 27
     folate: 26
     potassium: 26
-    iron: 24
+    iron: 23
     choline: 20
     zinc: 16
   processing:
@@ -230,16 +230,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.13
+    load: 22.207
     ratios:
-      oligos: 20.272
-      fructose: 1.754
+      oligos: 20.23
+      fructose: 1.992
       polyols: 1.793
       lactose: 0.168
     perServing:
-      fructan_g: 3.854
+      fructan_g: 3.845
       gos_g: 0.201
-      excessFructose_g: 0.263
+      excessFructose_g: 0.299
       lactose_g: 0.168
       sorbitol_g: 0.359
       mannitol_g: 0

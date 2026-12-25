@@ -156,7 +156,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 lime, cut into wedges
@@ -170,8 +170,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3238
+    energyKcal: 773
+    energyKj: 3236
     protein_g: 29.7
     fat_g: 17.3
     satFat_g: 6.6
@@ -221,21 +221,21 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 147
-    copper: 144
-    iron: 59
-    niacin: 56
+    copper: 145
+    iron: 58
+    niacin: 57
     thiamin: 55
     magnesium: 46
     phosphorus: 44
     zinc: 43
     vitK: 42
-    folate: 37
     vitB6: 36
+    folate: 36
     pantothenicAcid: 30
     potassium: 29
     selenium: 27
     vitC: 25
-    vitE: 21
+    vitE: 22
     riboflavin: 16
     calcium: 10
   processing:
@@ -247,18 +247,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.073
+    load: 13.981
     ratios:
-      oligos: 12.684
+      oligos: 12.712
       fructose: 2.537
-      polyols: 0.24
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.114
-      gos_g: 0.8
+      fructan_g: 2.118
+      gos_g: 0.801
       excessFructose_g: 0.381
       lactose_g: 0
-      sorbitol_g: 0.048
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

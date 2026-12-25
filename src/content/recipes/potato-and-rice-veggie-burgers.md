@@ -84,7 +84,7 @@ ingredients:
     item: coriander
     note: fresh, finely chopped
     grams: 2
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: fried
   - raw: 8 g fresh ginger, grated
@@ -148,16 +148,16 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 7
     band: high
-    nrf: 48.1
+    nrf: 48
     nr: 58.9
-    lim: 10.8
+    lim: 10.9
     penalties:
       satFat: 4.7
       freeSugar: 0.5
@@ -192,7 +192,7 @@ nutrition:
     lowFodmap: true
     load: 0.84
     ratios:
-      oligos: 0.441
+      oligos: 0.44
       fructose: 0.523
       polyols: 0.094
       lactose: 0.006
@@ -209,7 +209,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -81,7 +81,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 limes
@@ -230,10 +230,10 @@ nutrition:
     vitC: 27
     vitB6: 27
     pantothenicAcid: 25
-    iron: 24
+    iron: 23
     phosphorus: 23
     niacin: 22
-    folate: 21
+    folate: 20
     zinc: 19
     potassium: 18
     thiamin: 17
@@ -247,16 +247,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.304
+    load: 23.241
     ratios:
-      oligos: 19.977
-      fructose: 5.644
+      oligos: 19.908
+      fructose: 5.656
       polyols: 1.01
       lactose: 0
     perServing:
-      fructan_g: 3.817
+      fructan_g: 3.803
       gos_g: 0.306
-      excessFructose_g: 0.847
+      excessFructose_g: 0.848
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0.2

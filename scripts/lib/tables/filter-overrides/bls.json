@@ -98,5 +98,9 @@
   "DE-BLS:Y612110": {
     "keep": true,
     "reason": "pickled herring"
+  },
+  "DE-BLS:Q6A4000": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

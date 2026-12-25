@@ -119,7 +119,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: pink peppercorns, to taste
@@ -153,7 +153,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 227
-    energyKj: 949
+    energyKj: 948
     protein_g: 5.1
     fat_g: 13
     satFat_g: 6.6
@@ -184,9 +184,9 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 20.2
-    nr: 48.3
-    lim: 28.1
+    nrf: 20
+    nr: 48.2
+    lim: 28.2
     penalties:
       satFat: 14.6
       freeSugar: 0.4
@@ -194,7 +194,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 23
+        pct: 24
       - name: "extra virgin olive oil"
         pct: 22
       - name: "potatoes"
@@ -204,14 +204,14 @@ nutrition:
   micronutrients:
     vitK: 40
     manganese: 32
-    copper: 26
+    copper: 27
     vitB6: 23
     vitC: 19
-    iron: 18
-    folate: 12
+    iron: 17
     magnesium: 12
     vitE: 11
     thiamin: 11
+    folate: 11
     vitA: 10
     phosphorus: 10
     potassium: 10
@@ -224,18 +224,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.189
+    load: 27.101
     ratios:
-      oligos: 26.147
+      oligos: 26.187
       fructose: 1.824
-      polyols: 0.255
+      polyols: 0
       lactose: 0.004
     perServing:
-      fructan_g: 5.066
-      gos_g: 0.182
+      fructan_g: 5.073
+      gos_g: 0.183
       excessFructose_g: 0.274
       lactose_g: 0.004
-      sorbitol_g: 0.051
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

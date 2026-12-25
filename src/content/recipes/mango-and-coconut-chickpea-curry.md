@@ -154,14 +154,14 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 569
-    energyKj: 2379
-    protein_g: 14.5
+    energyKcal: 568
+    energyKj: 2378
+    protein_g: 14.4
     fat_g: 19.9
     satFat_g: 9.3
     carbs_g: 88.8
@@ -191,7 +191,7 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.3
+    nrf: 25.2
     nr: 38.1
     lim: 12.9
     penalties:
@@ -212,11 +212,11 @@ nutrition:
     manganese: 137
     vitK: 116
     copper: 70
-    niacin: 41
+    niacin: 42
     magnesium: 39
     iron: 35
-    folate: 32
     thiamin: 31
+    folate: 31
     phosphorus: 29
     selenium: 28
     vitC: 25
@@ -224,7 +224,7 @@ nutrition:
     pantothenicAcid: 22
     vitE: 21
     vitB6: 21
-    vitA: 15
+    vitA: 16
     potassium: 15
   processing:
     minimallyProcessedPct: 85.9
@@ -235,18 +235,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.928
+    load: 13.545
     ratios:
       oligos: 8.998
       fructose: 9.045
-      polyols: 0.384
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 1.649
       gos_g: 0.367
       excessFructose_g: 1.357
       lactose_g: 0
-      sorbitol_g: 0.077
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -255,7 +255,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

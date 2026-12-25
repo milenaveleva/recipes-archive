@@ -1,0 +1,305 @@
+{
+  "_doc": "Reviewed same-food folds for scripts/merge-tables.mjs: the merged food holding each \"<source>:<code>\" key is folded into the merged food holding `into`, which keeps its own values and gains the folded food's fdcIds as aliases. Each pair is one food in one form that the identity key or the values test keeps apart (another wording, another sample).",
+  "fold": {
+    "DK-FRIDA:1957": {
+      "into": "NO-MVT:08.254",
+      "reason": "aioli: two tables' garlic mayonnaise"
+    },
+    "JP-MEXT:17084": {
+      "into": "US-FDC:172804",
+      "reason": "baking powder (the record the recipes use)"
+    },
+    "UK-COFID:17-355": {
+      "into": "US-FDC:172804",
+      "reason": "baking powder (the record the recipes use)"
+    },
+    "NO-MVT:12.018": {
+      "into": "US-FDC:172804",
+      "reason": "baking powder (the record the recipes use)"
+    },
+    "PT-INSA:1900000019": {
+      "into": "US-FDC:169210",
+      "reason": "bamboo shoots, raw"
+    },
+    "IT-CREA:005680": {
+      "into": "US-FDC:169988",
+      "reason": "celery, raw"
+    },
+    "IT-CREA:160410": {
+      "into": "CA-CNF:20",
+      "reason": "brie"
+    },
+    "PT-INSA:1195": {
+      "into": "DK-FRIDA:1160",
+      "reason": "chervil, fresh"
+    },
+    "IT-CREA:008530": {
+      "into": "UK-COFID:14-815",
+      "reason": "chestnuts, dried"
+    },
+    "NO-MVT:05.445": {
+      "into": "US-FDC:170170",
+      "reason": "desiccated coconut (Norway's \"coconut flour\" carries 61 g fat: ground desiccated coconut, not defatted coconut flour)"
+    },
+    "DE-BLS:H150400": {
+      "into": "US-FDC:170170",
+      "reason": "desiccated coconut (Norway's \"coconut flour\" carries 61 g fat: ground desiccated coconut, not defatted coconut flour)"
+    },
+    "JP-MEXT:05016": {
+      "into": "US-FDC:170170",
+      "reason": "desiccated coconut (Norway's \"coconut flour\" carries 61 g fat: ground desiccated coconut, not defatted coconut flour)"
+    },
+    "DK-FRIDA:704": {
+      "into": "US-FDC:170170",
+      "reason": "desiccated coconut (Norway's \"coconut flour\" carries 61 g fat: ground desiccated coconut, not defatted coconut flour)"
+    },
+    "NO-MVT:06.554": {
+      "into": "US-FDC:170170",
+      "reason": "desiccated coconut (Norway's \"coconut flour\" carries 61 g fat: ground desiccated coconut, not defatted coconut flour)"
+    },
+    "CH-SWISS:742": {
+      "into": "US-FDC:170170",
+      "reason": "desiccated coconut (Norway's \"coconut flour\" carries 61 g fat: ground desiccated coconut, not defatted coconut flour)"
+    },
+    "AU-AFCD:F002987": {
+      "into": "US-FDC:170170",
+      "reason": "desiccated coconut (Norway's \"coconut flour\" carries 61 g fat: ground desiccated coconut, not defatted coconut flour)"
+    },
+    "SE-SLV:1564": {
+      "into": "US-FDC:170170",
+      "reason": "desiccated coconut (Norway's \"coconut flour\" carries 61 g fat: ground desiccated coconut, not defatted coconut flour)"
+    },
+    "DE-BLS:N410100": {
+      "into": "US-FDC:171890",
+      "reason": "brewed coffee"
+    },
+    "NO-MVT:13.009": {
+      "into": "US-FDC:171890",
+      "reason": "brewed coffee"
+    },
+    "JP-MEXT:16045": {
+      "into": "US-FDC:171890",
+      "reason": "brewed coffee"
+    },
+    "CH-SWISS:994": {
+      "into": "US-FDC:171890",
+      "reason": "brewed coffee"
+    },
+    "PT-INSA:769": {
+      "into": "US-FDC:171890",
+      "reason": "brewed coffee"
+    },
+    "FI-FINELI:930": {
+      "into": "US-FDC:171890",
+      "reason": "brewed coffee"
+    },
+    "PT-INSA:8": {
+      "into": "US-FDC:169230",
+      "reason": "garlic, raw"
+    },
+    "IT-CREA:120320": {
+      "into": "DK-FRIDA:47",
+      "reason": "pickled (marinated) herring"
+    },
+    "TW-FDA:G0110101": {
+      "into": "TW-FDA:G01101",
+      "reason": "dried wood ear: one variety (hong er zai) folds into the table's average"
+    },
+    "UK-COFID:13-293": {
+      "into": "US-FDC:168580",
+      "reason": "oyster mushrooms, raw"
+    },
+    "TW-FDA:P1001901": {
+      "into": "US-FDC:172234",
+      "reason": "yellow mustard (huang jie mo jiang), prepared"
+    },
+    "DE-BLS:G440902": {
+      "into": "FR-CIQUAL:20018",
+      "reason": "palm heart, canned, drained"
+    },
+    "TW-FDA:Q8100501": {
+      "into": "DE-BLS:F501400",
+      "reason": "dried pineapple"
+    },
+    "SE-SLV:1946": {
+      "into": "NO-MVT:05.020",
+      "reason": "potato starch (Swedish potatismjöl and Finnish potato flour are the starch)"
+    },
+    "FI-FINELI:162": {
+      "into": "NO-MVT:05.020",
+      "reason": "potato starch (Swedish potatismjöl and Finnish potato flour are the starch)"
+    },
+    "TW-FDA:E5700101": {
+      "into": "UK-COFID:13-332",
+      "reason": "radish leaves, raw"
+    },
+    "DK-FRIDA:1968": {
+      "into": "DE-BLS:Q999000",
+      "reason": "remoulade"
+    },
+    "TW-FDA:R1100301": {
+      "into": "US-FDC:169742",
+      "reason": "thin rice vermicelli (xi mi fen), dry"
+    },
+    "UK-COFID:13-853": {
+      "into": "FR-CIQUAL:11069",
+      "reason": "sage, fresh (the record the recipes use)"
+    },
+    "NO-MVT:12.025": {
+      "into": "DK-FRIDA:417",
+      "reason": "iodized table salt (Norway's record reads 100 g water)"
+    },
+    "NO-MVT:12.022": {
+      "into": "DE-BLS:R111000",
+      "reason": "table salt (Norway's record reads 100 g water)"
+    },
+    "NO-MVT:12.023": {
+      "into": "SE-SLV:1976",
+      "reason": "mineral salt (Norway's record reads 100 g water)"
+    },
+    "DK-FRIDA:344": {
+      "into": "DE-BLS:P464000",
+      "reason": "sweet sherry"
+    },
+    "PT-INSA:541": {
+      "into": "US-FDC:172444",
+      "reason": "low-fat soy flour"
+    },
+    "JP-MEXT:07160": {
+      "into": "DE-BLS:F301400",
+      "reason": "dried strawberries"
+    },
+    "PT-INSA:1227": {
+      "into": "US-FDC:173470",
+      "reason": "thyme, fresh (the record the recipes use)"
+    },
+    "TW-FDA:R4700901": {
+      "into": "DE-BLS:H861000",
+      "reason": "tofu: Taiwan's traditional tofu, whose 2022 sample is already a twin of this food"
+    },
+    "UK-COFID:13-531": {
+      "into": "FR-CIQUAL:20170",
+      "reason": "tomato purée and passata (the record the recipes use)"
+    },
+    "DE-BLS:R161200": {
+      "into": "FR-CIQUAL:20170",
+      "reason": "tomato purée and passata (the record the recipes use)"
+    },
+    "IT-CREA:006670": {
+      "into": "FR-CIQUAL:20170",
+      "reason": "tomato purée and passata (the record the recipes use)"
+    },
+    "US-FDC:170460": {
+      "into": "FR-CIQUAL:20170",
+      "reason": "tomato purée and passata (the record the recipes use)"
+    },
+    "FI-FINELI:30728": {
+      "into": "JP-MEXT:17037",
+      "reason": "tomato sauce"
+    },
+    "DK-FRIDA:904": {
+      "into": "IT-CREA:123500",
+      "reason": "tuna, raw (the record the recipes use)"
+    },
+    "TW-FDA:D4410101": {
+      "into": "US-FDC:174665",
+      "reason": "dried figs"
+    },
+    "FI-FINELI:945": {
+      "into": "DE-BLS:P281000",
+      "reason": "mulled wine"
+    },
+    "PT-INSA:905": {
+      "into": "DK-FRIDA:774",
+      "reason": "rainbow trout, raw"
+    },
+    "PT-INSA:1900000093": {
+      "into": "DE-BLS:H180100",
+      "reason": "Brazil nuts"
+    },
+    "DE-BLS:F201400": {
+      "into": "US-FDC:173941",
+      "reason": "dried apricots (the record the recipes use)"
+    },
+    "UK-COFID:14-031": {
+      "into": "US-FDC:173941",
+      "reason": "dried apricots (the record the recipes use)"
+    },
+    "NO-MVT:10.126": {
+      "into": "DE-BLS:R143000",
+      "reason": "soy sauce"
+    },
+    "FR-CIQUAL:11051": {
+      "into": "UK-COFID:17-722",
+      "reason": "tartare sauce"
+    },
+    "FI-FINELI:3323": {
+      "into": "FR-CIQUAL:11179",
+      "reason": "pesto"
+    },
+    "IT-CREA:509030": {
+      "into": "CA-CNF:6987",
+      "reason": "plain soy yogurt (the record the recipes use)"
+    },
+    "BR-TACO:65": {
+      "into": "JP-MEXT:06048",
+      "reason": "kabocha squash (Brazil's cabotiá, Taiwan's chestnut pumpkin li zi nan gua)"
+    },
+    "TW-FDA:E6300103": {
+      "into": "JP-MEXT:06048",
+      "reason": "kabocha squash (Brazil's cabotiá, Taiwan's chestnut pumpkin li zi nan gua)"
+    },
+    "TW-FDA:P1002001": {
+      "into": "JP-MEXT:17081",
+      "reason": "wasabi paste"
+    },
+    "JP-MEXT:08013": {
+      "into": "US-FDC:168436",
+      "reason": "dried shiitake (Taiwan's gan xiang gu)"
+    },
+    "TW-FDA:G0810101": {
+      "into": "US-FDC:168436",
+      "reason": "dried shiitake (Taiwan's gan xiang gu)"
+    },
+    "UK-COFID:13-340": {
+      "into": "AU-AFCD:F008204",
+      "reason": "dried nori"
+    },
+    "UK-COFID:13-438": {
+      "into": "US-FDC:170419",
+      "reason": "green peas, raw"
+    },
+    "JP-MEXT:06238": {
+      "into": "US-FDC:172232",
+      "reason": "basil, fresh"
+    },
+    "TW-FDA:P0102101": {
+      "into": "US-FDC:171317",
+      "reason": "dried basil (Taiwan's luo le pian)"
+    },
+    "JP-MEXT:06239": {
+      "into": "US-FDC:170416",
+      "reason": "parsley, fresh"
+    },
+    "TW-FDA:P0100901": {
+      "into": "US-FDC:170930",
+      "reason": "dried parsley (Taiwan's yang xiang cai pian)"
+    },
+    "FR-CIQUAL:11093": {
+      "into": "US-FDC:172233",
+      "reason": "dill, fresh"
+    },
+    "NO-MVT:06.206": {
+      "into": "US-FDC:171322",
+      "reason": "dill, dried"
+    },
+    "AU-AFCD:F003192": {
+      "into": "US-FDC:169997",
+      "reason": "coriander (cilantro) leaves, fresh"
+    },
+    "TW-FDA:E4000101": {
+      "into": "US-FDC:169997",
+      "reason": "coriander (cilantro) leaves, fresh"
+    }
+  }
+}

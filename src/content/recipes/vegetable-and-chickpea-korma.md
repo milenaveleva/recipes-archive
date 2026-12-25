@@ -144,7 +144,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 100 ml water
@@ -160,8 +160,8 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 783
-    energyKj: 3275
+    energyKcal: 782
+    energyKj: 3274
     protein_g: 25.3
     fat_g: 29.2
     satFat_g: 9.8
@@ -211,19 +211,19 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 209
-    copper: 101
+    copper: 102
     vitE: 53
     magnesium: 51
     niacin: 50
-    folate: 48
     thiamin: 47
+    folate: 47
     iron: 45
     phosphorus: 41
     zinc: 38
     pantothenicAcid: 29
-    vitB6: 28
+    vitB6: 29
+    vitA: 28
     selenium: 28
-    vitA: 27
     riboflavin: 25
     vitK: 23
     vitC: 20
@@ -238,18 +238,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.135
+    load: 14.114
     ratios:
       oligos: 13.59
       fructose: 0.748
-      polyols: 0.342
+      polyols: 0.301
       lactose: 0
     perServing:
       fructan_g: 2.459
       gos_g: 0.767
       excessFructose_g: 0.112
       lactose_g: 0
-      sorbitol_g: 0.077
+      sorbitol_g: 0
       mannitol_g: 0.06
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

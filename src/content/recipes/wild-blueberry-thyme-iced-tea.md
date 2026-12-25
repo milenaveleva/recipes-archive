@@ -21,7 +21,7 @@ ingredients:
     item: thyme sprigs
     note: fresh
     grams: 20
-    fdcId: 95009709
+    fdcId: 173470
     matchConfidence: medium
     cooking: raw
   - raw: 720 ml boiling water
@@ -53,18 +53,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 40
-    energyKj: 168
-    protein_g: 0.3
+    energyKcal: 44
+    energyKj: 185
+    protein_g: 0.6
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 9.3
-    fiber_g: 0.2
-    sugar_g: 7.2
-    sodium_mg: 9
-    availableCarb_g: 9.1
+    carbs_g: 10.3
+    fiber_g: 0.9
+    sugar_g: 6.7
+    sodium_mg: 10
+    availableCarb_g: 9.4
   glycemic:
-    gi: 62
+    gi: 61
     gl: 6
     giBand: medium
     glBand: low
@@ -78,27 +78,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
-    band: neutral
+    score: -0.5
+    band: mildly-anti-inflammatory
     method: fii v5
+    aromaticAdjustment: -0.05
   balance:
-    score: 2
-    band: poor
-    nrf: 19
-    nr: 53.7
-    lim: 34.6
+    score: 7
+    band: high
+    nrf: 58.1
+    nr: 89.6
+    lim: 31.4
     penalties:
-      satFat: 0.5
-      freeSugar: 33.1
+      satFat: 0.4
+      freeSugar: 30.1
       sodium: 1
     coverage: 0.78
     energySources:
-      - name: wild blueberry juice
-        pct: 91
-      - name: thyme sprigs
-        pct: 9
+      - name: "wild blueberry juice"
+        pct: 83
+      - name: "thyme sprigs"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -108,16 +111,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.73
+    load: 0.723
     ratios:
-      oligos: 0.002
-      fructose: 0.729
-      polyols: 0
+      oligos: 0
+      fructose: 0.722
+      polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.291
+      excessFructose_g: 0.289
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -125,10 +128,14 @@ nutrition:
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
     - Nutrient-Rich Foods Index (NRF9.3)
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)

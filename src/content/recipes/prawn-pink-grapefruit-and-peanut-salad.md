@@ -56,7 +56,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 31
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 350 g cucumber, thinly sliced on the diagonal
@@ -114,15 +114,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 275
-    energyKj: 1151
-    protein_g: 18.6
+    energyKj: 1149
+    protein_g: 18.5
     fat_g: 16.2
     satFat_g: 8.4
-    carbs_g: 18.8
-    fiber_g: 5.2
+    carbs_g: 18.7
+    fiber_g: 5.1
     sugar_g: 8.3
-    sodium_mg: 831
-    availableCarb_g: 13.6
+    sodium_mg: 832
+    availableCarb_g: 13.5
   glycemic:
     gi: 20
     gl: 3
@@ -144,13 +144,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.9
-    nr: 71.2
-    lim: 32.2
+    nrf: 38.7
+    nr: 71.1
+    lim: 32.3
     penalties:
-      satFat: 15.3
+      satFat: 15.4
       freeSugar: 3.8
-      sodium: 13.1
+      sodium: 13.2
     coverage: 1
     energySources:
       - name: "roasted peanuts"
@@ -162,16 +162,16 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 41
+    copper: 42
     manganese: 39
     vitC: 38
     vitK: 33
-    iron: 25
     magnesium: 25
+    iron: 24
     vitE: 20
-    folate: 18
+    folate: 17
+    niacin: 16
     pantothenicAcid: 16
-    niacin: 15
     thiamin: 14
     potassium: 14
     vitB6: 13
@@ -187,18 +187,18 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.469
+    load: 2.497
     ratios:
-      oligos: 0.99
-      fructose: 1.539
-      polyols: 0.435
+      oligos: 0.994
+      fructose: 1.552
+      polyols: 0.448
       lactose: 0
     perServing:
       fructan_g: 0.233
-      gos_g: 0.03
-      excessFructose_g: 0.231
+      gos_g: 0.031
+      excessFructose_g: 0.233
       lactose_g: 0
-      sorbitol_g: 0.086
+      sorbitol_g: 0.002
       mannitol_g: 0.088
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
@@ -206,7 +206,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)

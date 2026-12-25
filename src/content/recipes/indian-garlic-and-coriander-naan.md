@@ -84,7 +84,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 14 g garlic
@@ -171,7 +171,7 @@ nutrition:
     score: 4
     band: low
     nrf: 29.3
-    nr: 36.2
+    nr: 36.1
     lim: 6.9
     penalties:
       satFat: 2
@@ -209,16 +209,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.13
+    load: 5.133
     ratios:
-      oligos: 4.604
-      fructose: 0.309
+      oligos: 4.605
+      fructose: 0.314
       polyols: 0.004
       lactose: 0.739
     perServing:
       fructan_g: 1.002
       gos_g: 0.275
-      excessFructose_g: 0.046
+      excessFructose_g: 0.047
       lactose_g: 0.739
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -229,7 +229,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

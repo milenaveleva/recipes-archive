@@ -109,17 +109,17 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 665
-    energyKj: 2781
-    protein_g: 43.6
+    energyKcal: 664
+    energyKj: 2779
+    protein_g: 43.5
     fat_g: 14.8
     satFat_g: 1.8
-    carbs_g: 90.6
+    carbs_g: 90.5
     fiber_g: 3.8
     sugar_g: 12.1
     sodium_mg: 1573
@@ -147,8 +147,8 @@ nutrition:
     score: 3
     band: low
     nrf: 25.2
-    nr: 39.9
-    lim: 14.6
+    nr: 39.8
+    lim: 14.7
     penalties:
       satFat: 1.4
       freeSugar: 3
@@ -164,12 +164,12 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 109
+    manganese: 108
     magnesium: 44
     vitE: 43
     niacin: 37
     vitB6: 35
-    copper: 33
+    copper: 34
     vitC: 32
     thiamin: 32
     selenium: 31
@@ -178,7 +178,7 @@ nutrition:
     zinc: 18
     vitK: 16
     pantothenicAcid: 16
-    iron: 13
+    iron: 12
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 0
@@ -188,16 +188,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.919
+    load: 7.953
     ratios:
-      oligos: 5.844
-      fructose: 4.111
+      oligos: 5.854
+      fructose: 4.16
       polyols: 0.04
       lactose: 0
     perServing:
       fructan_g: 1.125
-      gos_g: 0.082
-      excessFructose_g: 0.617
+      gos_g: 0.084
+      excessFructose_g: 0.624
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0

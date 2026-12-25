@@ -85,6 +85,7 @@
   "9000181": { "nova": 1, "reason": "dry wasabi powder — TW-FDA P0100301" },
   "9000182": { "nova": 4, "reason": "sweetened quark (curd cheese) bar in a cocoa coating; contains whey protein concentrate — label data (scripts/branded-foods.json)" },
   "9000183": { "nova": 4, "reason": "parmesan-style vegan cheese of modified starch, coconut or palm oil and salt — label data (scripts/branded-foods.json)" },
+  "9000184": { "nova": 3, "reason": "aquafaba — the liquid of canned chickpeas, as USDA 175206" },
   "81004040": { "nova": 3, "reason": "aburaage — deep-fried tofu pouch (processed)" },
   "81010091": { "nova": 3, "reason": "katsuobushi — dried, smoked, fermented bonito (processed)" },
   "81016023": { "nova": 3, "reason": "sake — fermented rice wine (processed alcoholic drink)" },
@@ -95,6 +96,5 @@
   "82019693": { "nova": 3, "reason": "plain soy yogurt, unsweetened, unfortified (Ciqual) — soy base fermented with cultures, no sugar, sweetener or fortification (processed); the 'yogurt' name reads as plain dairy yogurt to the rules" },
   "82026264": { "nova": 3, "reason": "potato gnocchi (Ciqual) — potato dough with flour, egg and salt (processed)" },
   "87004066": { "nova": 4, "reason": "commercial white sliced bread — industrial loaf with emulsifiers and preservatives, as USDA's commercially prepared white bread" },
-  "_doc": "Per-food NOVA processing-group corrections, keyed by USDA/national-table fdcId. Layered on top of the rule-based estimate in scripts/nova.mjs (override wins) and stamped into usda-foods.json by serializeFoods. Only foods whose name carries no marker the rules can see are listed here — national-table ferments and composite dishes (gnocchi), nutritional yeast (whose 'yeast' name reads as a leavening agent), prepared condiments, ready-to-serve broths, formulated plant-milk drink substitutes (whose rename to 'Milk, <plant>' strips the signal), and plant-based creams and yogurts (whose 'Cream'/'Yogurt' names read as dairy). NOVA assignment has low inter-rater agreement; these are estimates. Group: 1 minimally processed, 2 culinary ingredient, 3 processed, 4 ultra-processed.",
-  "9000184": { "nova": 3, "reason": "aquafaba — the liquid of canned chickpeas, as USDA 175206" }
+  "_doc": "Per-food NOVA processing-group corrections, keyed by USDA/national-table fdcId. Layered on top of the rule-based estimate in scripts/nova.mjs (override wins) and stamped into usda-foods.json by serializeFoods. Only foods whose name carries no marker the rules can see are listed here — national-table ferments and composite dishes (gnocchi), nutritional yeast (whose 'yeast' name reads as a leavening agent), prepared condiments, ready-to-serve broths, formulated plant-milk drink substitutes (whose rename to 'Milk, <plant>' strips the signal), and plant-based creams and yogurts (whose 'Cream'/'Yogurt' names read as dairy). NOVA assignment has low inter-rater agreement; these are estimates. Group: 1 minimally processed, 2 culinary ingredient, 3 processed, 4 ultra-processed."
 }

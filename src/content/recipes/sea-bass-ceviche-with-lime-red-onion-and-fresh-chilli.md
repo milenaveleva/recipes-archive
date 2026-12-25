@@ -63,7 +63,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 cucumber
@@ -111,16 +111,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 407
-    energyKj: 1701
-    protein_g: 26.8
+    energyKcal: 406
+    energyKj: 1700
+    protein_g: 26.7
     fat_g: 19.2
     satFat_g: 2.8
     carbs_g: 32.1
     fiber_g: 2.4
     sugar_g: 4.3
     sodium_mg: 810
-    availableCarb_g: 29.7
+    availableCarb_g: 29.6
   glycemic:
     gi: 32
     gl: 9
@@ -136,15 +136,15 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
     score: 3
     band: low
-    nrf: 25.7
-    nr: 38.7
+    nrf: 25.6
+    nr: 38.6
     lim: 13
     penalties:
       satFat: 3.4
@@ -164,8 +164,8 @@ nutrition:
     selenium: 84
     vitD: 35
     vitB6: 34
+    vitE: 25
     vitK: 25
-    vitE: 24
     pantothenicAcid: 24
     magnesium: 22
     phosphorus: 22
@@ -174,12 +174,11 @@ nutrition:
     riboflavin: 15
     choline: 15
     vitC: 14
-    niacin: 13
+    niacin: 14
     potassium: 13
-    iron: 10
   processing:
-    minimallyProcessedPct: 53.9
-    ultraProcessedPct: 46.1
+    minimallyProcessedPct: 53.8
+    ultraProcessedPct: 46.2
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
@@ -205,7 +204,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Taiwan FDA Food Nutrition Database

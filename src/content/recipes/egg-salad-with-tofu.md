@@ -113,7 +113,7 @@ ingredients:
     note: fresh
     grams: 1
     milliliters: 4.92892
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 20 ml lemon juice
@@ -215,14 +215,14 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.083
+    load: 3.061
     ratios:
-      oligos: 2.856
+      oligos: 2.834
       fructose: 0.055
       polyols: 0.008
       lactose: 0.391
     perServing:
-      fructan_g: 0.519
+      fructan_g: 0.515
       gos_g: 0.082
       excessFructose_g: 0.008
       lactose_g: 0.391
@@ -235,7 +235,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

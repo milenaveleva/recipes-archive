@@ -95,7 +95,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 30 ml lime juice (from 1 lime)
@@ -131,8 +131,8 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 678
-    energyKj: 2835
+    energyKcal: 677
+    energyKj: 2833
     protein_g: 17.4
     fat_g: 31.4
     satFat_g: 4.8
@@ -182,25 +182,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 107
-    copper: 72
-    vitC: 60
-    folate: 58
+    copper: 73
+    vitC: 59
+    folate: 57
     vitB6: 45
     vitK: 42
-    vitE: 40
+    vitE: 41
     pantothenicAcid: 38
     iron: 35
     phosphorus: 35
     magnesium: 33
     thiamin: 28
-    zinc: 28
+    zinc: 27
     niacin: 26
     riboflavin: 25
     potassium: 25
     vitA: 18
     choline: 14
     calcium: 13
-    selenium: 11
+    selenium: 12
   processing:
     minimallyProcessedPct: 74.9
     ultraProcessedPct: 0
@@ -210,16 +210,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.809
+    load: 24.892
     ratios:
       oligos: 13.811
-      fructose: 17.835
-      polyols: 0.069
+      fructose: 17.918
+      polyols: 0.068
       lactose: 0
     perServing:
       fructan_g: 2.492
       gos_g: 0.612
-      excessFructose_g: 2.675
+      excessFructose_g: 2.688
       lactose_g: 0
       sorbitol_g: 0.014
       mannitol_g: 0

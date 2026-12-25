@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: dried mushrooms
     grams: 20
-    fdcId: 81008013
+    fdcId: 168436
     matchConfidence: high
     cooking: boiled
     proxyOk: true
@@ -164,24 +164,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 264
-    energyKj: 1106
-    protein_g: 7.4
-    fat_g: 19.6
+    energyKcal: 266
+    energyKj: 1114
+    protein_g: 6.8
+    fat_g: 19.5
     satFat_g: 2.6
-    carbs_g: 19.2
-    fiber_g: 4.6
-    sugar_g: 6.5
+    carbs_g: 19.9
+    fiber_g: 2.8
+    sugar_g: 6.1
     sodium_mg: 1259
-    availableCarb_g: 14.7
+    availableCarb_g: 16.8
   glycemic:
-    gi: 40
-    gl: 6
+    gi: 44
+    gl: 7
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 14
   nutriScore:
     grade: C
     points: 3
@@ -196,58 +196,59 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.5
-    nr: 45.6
-    lim: 26.1
+    nrf: 16.1
+    nr: 42
+    lim: 25.9
     penalties:
       satFat: 4.9
       freeSugar: 0.5
-      sodium: 20.7
+      sodium: 20.6
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 45
       - name: "plant-based cooking cream"
-        pct: 22
+        pct: 21
       - name: "cremini mushrooms"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 83
+    copper: 110
+    selenium: 66
     vitK: 62
-    selenium: 62
-    riboflavin: 50
-    pantothenicAcid: 40
-    niacin: 30
+    pantothenicAcid: 55
+    riboflavin: 54
+    niacin: 34
     vitE: 27
-    manganese: 23
-    potassium: 19
-    vitB6: 17
-    phosphorus: 17
-    zinc: 17
-    thiamin: 16
-    vitC: 13
-    folate: 10
+    manganese: 25
+    zinc: 20
+    vitB6: 19
+    phosphorus: 18
+    potassium: 18
+    thiamin: 17
+    vitC: 12
+    folate: 12
     iron: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 74.2
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 74.4
+    ultraProcessedPct: 21.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.585
+    load: 18.629
     ratios:
-      oligos: 15.389
+      oligos: 15.434
       fructose: 0.528
-      polyols: 5.864
+      polyols: 5.862
       lactose: 0
     perServing:
-      fructan_g: 2.887
-      gos_g: 0.209
+      fructan_g: 2.894
+      gos_g: 0.211
       excessFructose_g: 0.079
       lactose_g: 0
       sorbitol_g: 0.132

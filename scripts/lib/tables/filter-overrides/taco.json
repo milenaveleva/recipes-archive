@@ -138,5 +138,9 @@
   "BR-TACO:62": {
     "keep": false,
     "reason": "cooked: precooked polenta"
+  },
+  "BR-TACO:261": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

@@ -127,7 +127,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 15 g mint, fresh
@@ -161,16 +161,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 749
-    energyKj: 3133
-    protein_g: 33.9
+    energyKcal: 748
+    energyKj: 3129
+    protein_g: 33.8
     fat_g: 28.8
     satFat_g: 4.4
-    carbs_g: 94.2
+    carbs_g: 94.1
     fiber_g: 7.5
-    sugar_g: 18.5
+    sugar_g: 18.4
     sodium_mg: 1654
-    availableCarb_g: 86.7
+    availableCarb_g: 86.6
   glycemic:
     gi: 50
     gl: 43
@@ -191,14 +191,14 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.2
+    nrf: 26.1
     nr: 42.2
     lim: 16.1
     penalties:
       satFat: 2.9
-      freeSugar: 3.5
+      freeSugar: 3.6
       sodium: 9.6
     coverage: 1
     energySources:
@@ -211,17 +211,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 65
+    vitE: 66
     vitK: 53
-    magnesium: 53
-    iron: 41
+    magnesium: 52
+    iron: 39
     manganese: 32
     vitC: 20
-    vitB6: 19
+    vitB6: 20
     potassium: 19
     calcium: 18
-    copper: 15
-    folate: 13
+    copper: 17
+    folate: 11
   processing:
     minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
@@ -231,15 +231,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.495
+    load: 33.462
     ratios:
-      oligos: 30.992
+      oligos: 30.96
       fructose: 4.839
       polyols: 0.166
       lactose: 0
     perServing:
-      fructan_g: 6.056
-      gos_g: 0.189
+      fructan_g: 6.047
+      gos_g: 0.191
       excessFructose_g: 0.726
       lactose_g: 0
       sorbitol_g: 0.033

@@ -85,7 +85,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 40 g roasted peanuts
@@ -179,15 +179,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 609
-    energyKj: 2548
+    energyKj: 2546
     protein_g: 34
     fat_g: 21.2
     satFat_g: 2.4
-    carbs_g: 75.1
+    carbs_g: 75
     fiber_g: 5.3
     sugar_g: 6.3
     sodium_mg: 1197
-    availableCarb_g: 69.8
+    availableCarb_g: 69.7
   glycemic:
     gi: 49
     gl: 34
@@ -216,7 +216,7 @@ nutrition:
     penalties:
       satFat: 2
       freeSugar: 1.1
-      sodium: 8.5
+      sodium: 8.6
     coverage: 1
     energySources:
       - name: "brown rice noodles"
@@ -233,12 +233,12 @@ nutrition:
     magnesium: 40
     manganese: 27
     copper: 22
-    iron: 20
+    iron: 19
     potassium: 17
     vitC: 15
-    folate: 15
+    folate: 14
+    niacin: 12
     vitB6: 12
-    niacin: 11
   processing:
     minimallyProcessedPct: 99.2
     ultraProcessedPct: 0
@@ -248,15 +248,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.192
+    load: 14.157
     ratios:
-      oligos: 13.307
+      oligos: 13.273
       fructose: 1.686
       polyols: 0.083
       lactose: 0
     perServing:
-      fructan_g: 2.588
-      gos_g: 0.113
+      fructan_g: 2.579
+      gos_g: 0.115
       excessFructose_g: 0.253
       lactose_g: 0
       sorbitol_g: 0.017

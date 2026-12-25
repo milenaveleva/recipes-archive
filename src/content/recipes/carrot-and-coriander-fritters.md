@@ -58,7 +58,7 @@ ingredients:
     item: coriander
     note: fresh, chopped
     grams: 31
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: fried
   - raw: 2 eggs, whisked
@@ -106,12 +106,12 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1036
-    protein_g: 8.1
+    energyKcal: 247
+    energyKj: 1033
+    protein_g: 8
     fat_g: 10.3
     satFat_g: 1.9
-    carbs_g: 32.4
+    carbs_g: 32.3
     fiber_g: 7.9
     sugar_g: 9.6
     sodium_mg: 462
@@ -123,7 +123,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: A
     points: 0
@@ -131,7 +131,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
@@ -158,22 +158,22 @@ nutrition:
     vitA: 160
     vitK: 52
     manganese: 43
-    copper: 24
+    copper: 25
     selenium: 22
     vitB6: 21
     riboflavin: 20
     vitE: 19
+    niacin: 18
     pantothenicAcid: 18
     thiamin: 17
-    niacin: 17
     potassium: 17
-    choline: 15
-    iron: 15
+    choline: 16
     phosphorus: 15
-    vitC: 14
+    iron: 14
     magnesium: 14
-    folate: 13
+    vitC: 13
     zinc: 13
+    folate: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -183,14 +183,14 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.159
+    load: 5.148
     ratios:
-      oligos: 4.19
+      oligos: 4.179
       fructose: 0.003
-      polyols: 1.936
+      polyols: 1.935
       lactose: 0
     perServing:
-      fructan_g: 0.834
+      fructan_g: 0.832
       gos_g: 0.087
       excessFructose_g: 0
       lactose_g: 0
@@ -201,7 +201,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database

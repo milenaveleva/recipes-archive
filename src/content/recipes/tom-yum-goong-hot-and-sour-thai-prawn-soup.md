@@ -106,13 +106,13 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 77
-    energyKj: 322
+    energyKj: 321
     protein_g: 9.3
     fat_g: 0.8
     satFat_g: 0.2
@@ -142,13 +142,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.3
+    nrf: -9.7
     nr: 101.2
-    lim: 110.6
+    lim: 110.9
     penalties:
       satFat: 1.3
-      freeSugar: 2.4
-      sodium: 106.9
+      freeSugar: 2.3
+      sodium: 107.2
     coverage: 1
     energySources:
       - name: "tiger prawns"
@@ -162,7 +162,7 @@ nutrition:
   micronutrients:
     niacin: 27
     selenium: 22
-    copper: 20
+    copper: 21
     thiamin: 16
     pantothenicAcid: 16
     riboflavin: 15
@@ -172,7 +172,7 @@ nutrition:
     magnesium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 66.2
+    minimallyProcessedPct: 66.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -180,15 +180,15 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.973
+    load: 3.038
     ratios:
-      oligos: 2.631
+      oligos: 2.696
       fructose: 0.505
       polyols: 0.179
       lactose: 0
     perServing:
-      fructan_g: 0.472
-      gos_g: 0.083
+      fructan_g: 0.482
+      gos_g: 0.086
       excessFructose_g: 0.076
       lactose_g: 0
       sorbitol_g: 0.022
@@ -198,9 +198,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

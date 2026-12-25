@@ -47,7 +47,7 @@ ingredients:
     item: coriander
     note: fresh, to garnish
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 100 ml reduced-fat coconut milk
@@ -62,7 +62,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 339
-    energyKj: 1418
+    energyKj: 1417
     protein_g: 25.1
     fat_g: 18.4
     satFat_g: 8.3
@@ -70,7 +70,7 @@ nutrition:
     fiber_g: 2.1
     sugar_g: 9.3
     sodium_mg: 760
-    availableCarb_g: 16.6
+    availableCarb_g: 16.5
   glycemic:
     gi: 38
     gl: 6
@@ -86,18 +86,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 3
     band: low
-    nrf: 25.6
-    nr: 50.1
+    nrf: 25.5
+    nr: 50
     lim: 24.5
     penalties:
       satFat: 12.3
-      freeSugar: 2.5
+      freeSugar: 2.4
       sodium: 9.8
     coverage: 0.52
     energySources:
@@ -117,16 +117,16 @@ nutrition:
     phosphorus: 21
     magnesium: 19
     pantothenicAcid: 16
+    niacin: 14
     vitB12: 14
     choline: 14
     vitK: 13
-    niacin: 13
     potassium: 13
     riboflavin: 12
-    iron: 11
     thiamin: 10
+    iron: 10
   processing:
-    minimallyProcessedPct: 54
+    minimallyProcessedPct: 53.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -134,25 +134,24 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.325
+    load: 4.406
     ratios:
-      oligos: 4.23
+      oligos: 4.406
       fructose: 0
-      polyols: 0.191
+      polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.822
-      gos_g: 0.038
+      fructan_g: 0.846
+      gos_g: 0.049
       excessFructose_g: 0
       lactose_g: 0
-      sorbitol_g: 0.038
+      sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables

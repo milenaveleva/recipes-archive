@@ -75,7 +75,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 jalapeño
@@ -136,7 +136,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 441
-    energyKj: 1845
+    energyKj: 1844
     protein_g: 21.6
     fat_g: 12.1
     satFat_g: 4.5
@@ -167,8 +167,8 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 60.4
+    nrf: 40.6
+    nr: 60.3
     lim: 19.7
     penalties:
       satFat: 5.1
@@ -190,24 +190,24 @@ nutrition:
     thiamin: 71
     vitB12: 67
     niacin: 51
-    folate: 49
+    folate: 48
     vitB6: 47
     copper: 46
-    manganese: 41
+    manganese: 40
     vitK: 36
     phosphorus: 34
     pantothenicAcid: 29
     riboflavin: 27
     magnesium: 26
+    vitE: 19
     zinc: 19
-    vitE: 18
     calcium: 18
-    iron: 18
+    iron: 17
     potassium: 17
     vitD: 14
     vitA: 10
   processing:
-    minimallyProcessedPct: 25.4
+    minimallyProcessedPct: 25.3
     ultraProcessedPct: 2.5
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -217,7 +217,7 @@ nutrition:
     lowFodmap: false
     load: 16.5
     ratios:
-      oligos: 6.052
+      oligos: 6.051
       fructose: 13.445
       polyols: 0.006
       lactose: 0.045
@@ -234,8 +234,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Atkinson 2021 GI tables

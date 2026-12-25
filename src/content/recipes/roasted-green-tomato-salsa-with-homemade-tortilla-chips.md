@@ -55,7 +55,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 5
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 3 whole-wheat tortillas
@@ -78,8 +78,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 134
-    energyKj: 560
-    protein_g: 4.8
+    energyKj: 559
+    protein_g: 4.7
     fat_g: 3.5
     satFat_g: 1.7
     carbs_g: 22
@@ -146,16 +146,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.969
+    load: 3.874
     ratios:
       oligos: 2.635
-      fructose: 2.639
+      fructose: 2.465
       polyols: 0.013
       lactose: 0
     perServing:
       fructan_g: 0.504
       gos_g: 0.081
-      excessFructose_g: 0.396
+      excessFructose_g: 0.37
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
@@ -165,7 +165,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

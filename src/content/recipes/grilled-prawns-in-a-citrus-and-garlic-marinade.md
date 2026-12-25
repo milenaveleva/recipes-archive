@@ -77,7 +77,7 @@ ingredients:
     note: fresh, roughly chopped
     grams: 2
     milliliters: 29.5736
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 lime, in wedges, to serve
@@ -110,13 +110,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 409
-    energyKj: 1710
+    energyKj: 1709
     protein_g: 14.9
     fat_g: 37
     satFat_g: 5.4
     carbs_g: 5.9
     fiber_g: 0.2
-    sugar_g: 4.4
+    sugar_g: 4.3
     sodium_mg: 197
     availableCarb_g: 5.7
   glycemic:
@@ -193,7 +193,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

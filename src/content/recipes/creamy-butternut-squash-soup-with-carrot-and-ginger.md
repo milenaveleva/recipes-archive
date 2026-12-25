@@ -78,7 +78,7 @@ ingredients:
     item: chopped fresh coriander
     grams: 2
     milliliters: 14.7868
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -125,7 +125,7 @@ nutrition:
     energyKcal: 281
     energyKj: 1176
     protein_g: 4.7
-    fat_g: 17.1
+    fat_g: 17
     satFat_g: 4.9
     carbs_g: 32.7
     fiber_g: 5.6
@@ -196,18 +196,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.163
+    load: 16.732
     ratios:
-      oligos: 6.77
+      oligos: 6.8
       fructose: 0.082
-      polyols: 6.696
+      polyols: 13.25
       lactose: 0
     perServing:
-      fructan_g: 1.174
-      gos_g: 0.276
+      fructan_g: 1.179
+      gos_g: 0.277
       excessFructose_g: 0.012
       lactose_g: 0
-      sorbitol_g: 0.028
+      sorbitol_g: 0
       mannitol_g: 2.65
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"

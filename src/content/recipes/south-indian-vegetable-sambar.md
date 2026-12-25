@@ -173,21 +173,21 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 662
-    energyKj: 2770
-    protein_g: 25.9
+    energyKj: 2769
+    protein_g: 25.8
     fat_g: 11.6
     satFat_g: 1.8
-    carbs_g: 120.3
+    carbs_g: 120.2
     fiber_g: 16.5
     sugar_g: 11.9
     sodium_mg: 797
-    availableCarb_g: 103.7
+    availableCarb_g: 103.6
   glycemic:
     gi: 52
     gl: 54
@@ -210,7 +210,7 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
+    nrf: 41.4
     nr: 48.1
     lim: 6.6
     penalties:
@@ -229,18 +229,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 135
-    copper: 127
+    copper: 128
     niacin: 52
-    iron: 50
     thiamin: 49
+    iron: 49
     magnesium: 41
     phosphorus: 38
     zinc: 38
-    vitA: 36
+    vitA: 37
     vitB6: 35
     vitK: 33
-    folate: 29
     pantothenicAcid: 28
+    folate: 28
     selenium: 28
     vitE: 26
     potassium: 25

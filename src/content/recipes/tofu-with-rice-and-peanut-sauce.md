@@ -67,7 +67,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 2 spring onions
@@ -179,13 +179,13 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 742
-    energyKj: 3106
-    protein_g: 29
+    energyKj: 3103
+    protein_g: 28.9
     fat_g: 32
     satFat_g: 4.9
-    carbs_g: 92.2
+    carbs_g: 92.1
     fiber_g: 10.5
-    sugar_g: 14.5
+    sugar_g: 14.4
     sodium_mg: 823
     availableCarb_g: 81
   glycemic:
@@ -210,8 +210,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.1
-    nr: 58.3
+    nrf: 49
+    nr: 58.2
     lim: 9.2
     penalties:
       satFat: 3.3
@@ -222,7 +222,7 @@ nutrition:
       - name: "long-grain brown rice"
         pct: 40
       - name: "peanut butter"
-        pct: 21
+        pct: 22
       - name: "plain firm tofu"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -231,21 +231,21 @@ nutrition:
     manganese: 180
     vitC: 120
     vitK: 108
-    copper: 80
+    copper: 81
     niacin: 64
     vitB6: 55
     magnesium: 53
     selenium: 53
     thiamin: 51
     phosphorus: 46
+    vitE: 42
     calcium: 42
-    vitE: 41
     zinc: 38
     pantothenicAcid: 35
     riboflavin: 33
-    folate: 32
-    vitA: 29
-    iron: 27
+    folate: 31
+    vitA: 30
+    iron: 26
     potassium: 23
     choline: 11
   processing:
@@ -257,16 +257,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.396
+    load: 16.41
     ratios:
-      oligos: 14.579
-      fructose: 2.568
+      oligos: 14.549
+      fructose: 2.656
       polyols: 0.925
       lactose: 0.14
     perServing:
-      fructan_g: 2.654
+      fructan_g: 2.648
       gos_g: 0.401
-      excessFructose_g: 0.385
+      excessFructose_g: 0.398
       lactose_g: 0.14
       sorbitol_g: 0.306
       mannitol_g: 0.064

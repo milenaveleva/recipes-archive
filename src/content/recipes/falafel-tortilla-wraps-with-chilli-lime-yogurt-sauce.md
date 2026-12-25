@@ -122,7 +122,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: fried
   - raw: 6 tbsp Greek yogurt
@@ -254,7 +254,7 @@ nutrition:
     niacin: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 63.6
+    minimallyProcessedPct: 63.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -262,16 +262,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.649
+    load: 6.657
     ratios:
-      oligos: 6.489
-      fructose: 0.041
+      oligos: 6.496
+      fructose: 0.046
       polyols: 0.004
       lactose: 0.274
     perServing:
-      fructan_g: 1.144
+      fructan_g: 1.145
       gos_g: 0.47
-      excessFructose_g: 0.006
+      excessFructose_g: 0.007
       lactose_g: 0.274
       sorbitol_g: 0.001
       mannitol_g: 0

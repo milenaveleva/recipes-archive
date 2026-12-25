@@ -862,5 +862,9 @@
   "DK-FRIDA:1947": {
     "keep": false,
     "reason": "composite mayonnaise salad"
+  },
+  "DK-FRIDA:1052": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

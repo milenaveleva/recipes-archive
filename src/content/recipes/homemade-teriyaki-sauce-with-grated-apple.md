@@ -48,7 +48,7 @@ ingredients:
     item: finely chopped fresh coriander
     grams: 2
     milliliters: 14.7868
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 100 ml water
@@ -64,7 +64,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 267
-    energyKj: 1117
+    energyKj: 1116
     protein_g: 10.8
     fat_g: 0.5
     satFat_g: 0.1
@@ -95,11 +95,11 @@ nutrition:
     score: 1
     band: poor
     nrf: -70.1
-    nr: 31.4
-    lim: 101.4
+    nr: 31.3
+    lim: 101.5
     penalties:
       satFat: 0.1
-      freeSugar: 33.8
+      freeSugar: 33.9
       sodium: 67.5
     coverage: 1
     energySources:
@@ -119,9 +119,9 @@ nutrition:
     folate: 14
     vitB6: 13
     pantothenicAcid: 12
-    iron: 11
     potassium: 11
     copper: 11
+    iron: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 75.4
@@ -150,8 +150,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables

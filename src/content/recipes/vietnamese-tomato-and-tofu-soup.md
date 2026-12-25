@@ -95,21 +95,21 @@ ingredients:
     item: coriander
     note: fresh
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 351
-    energyKj: 1469
-    protein_g: 30.4
+    energyKj: 1467
+    protein_g: 30.3
     fat_g: 20.5
     satFat_g: 2.7
-    carbs_g: 19.2
-    fiber_g: 6.8
+    carbs_g: 19.1
+    fiber_g: 6.7
     sugar_g: 9.5
     sodium_mg: 1411
-    availableCarb_g: 12.4
+    availableCarb_g: 12.3
   glycemic:
     gi: 21
     gl: 3
@@ -132,9 +132,9 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 69.4
-    nr: 91.1
-    lim: 21.7
+    nrf: 69.3
+    nr: 91
+    lim: 21.8
     penalties:
       satFat: 3.9
       freeSugar: 0.4
@@ -151,26 +151,26 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 98
+    copper: 84
     calcium: 83
-    copper: 83
     vitK: 56
     selenium: 49
     thiamin: 33
-    vitC: 31
-    iron: 31
+    vitC: 30
+    iron: 30
     magnesium: 30
     phosphorus: 30
     zinc: 27
     vitE: 26
     vitB6: 25
     riboflavin: 23
-    folate: 22
+    folate: 21
     potassium: 21
     vitA: 14
     niacin: 13
     pantothenicAcid: 13
   processing:
-    minimallyProcessedPct: 32
+    minimallyProcessedPct: 31.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -178,15 +178,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.07
+    load: 20.086
     ratios:
-      oligos: 19.241
+      oligos: 19.256
       fructose: 1.659
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 3.655
-      gos_g: 0.291
+      fructan_g: 3.657
+      gos_g: 0.292
       excessFructose_g: 0.249
       lactose_g: 0
       sorbitol_g: 0
@@ -197,7 +197,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)

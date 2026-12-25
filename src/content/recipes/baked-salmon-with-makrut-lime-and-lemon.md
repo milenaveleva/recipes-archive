@@ -58,13 +58,13 @@ ingredients:
     item: coriander
     note: fresh
     grams: 8
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
     energyKcal: 393
-    energyKj: 1646
+    energyKj: 1645
     protein_g: 38.4
     fat_g: 25.2
     satFat_g: 5.7
@@ -116,13 +116,13 @@ nutrition:
     pantothenicAcid: 47
     vitE: 36
     phosphorus: 36
-    thiamin: 32
+    thiamin: 31
     choline: 27
     riboflavin: 23
     potassium: 15
-    folate: 12
     magnesium: 12
     vitA: 11
+    folate: 11
     copper: 11
     vitC: 10
   processing:
@@ -152,8 +152,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)

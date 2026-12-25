@@ -66,7 +66,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 16
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -173,11 +173,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 255
-    energyKj: 1068
+    energyKj: 1067
     protein_g: 16.9
     fat_g: 12.5
     satFat_g: 1.8
-    carbs_g: 23.7
+    carbs_g: 23.6
     fiber_g: 4
     sugar_g: 3.7
     sodium_mg: 308
@@ -197,14 +197,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 63.9
-    nr: 73.9
+    nrf: 63.8
+    nr: 73.8
     lim: 10
     penalties:
       satFat: 3.5
@@ -224,18 +224,19 @@ nutrition:
     vitK: 99
     manganese: 62
     calcium: 52
-    copper: 43
+    copper: 44
     selenium: 28
     vitC: 26
-    iron: 21
+    iron: 20
     magnesium: 17
     thiamin: 16
     riboflavin: 16
     phosphorus: 16
     zinc: 15
     folate: 14
+    vitA: 10
   processing:
-    minimallyProcessedPct: 49.9
+    minimallyProcessedPct: 49.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -243,10 +244,10 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.394
+    load: 1.393
     ratios:
-      oligos: 0.706
-      fructose: 0.895
+      oligos: 0.704
+      fructose: 0.896
       polyols: 0.146
       lactose: 0
     perServing:

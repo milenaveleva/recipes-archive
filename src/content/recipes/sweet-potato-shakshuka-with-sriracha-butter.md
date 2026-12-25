@@ -111,7 +111,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 10
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 50 g feta cheese
@@ -154,8 +154,8 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 689
-    energyKj: 2883
-    protein_g: 24.8
+    energyKj: 2882
+    protein_g: 24.7
     fat_g: 42
     satFat_g: 13.5
     carbs_g: 55.8
@@ -207,10 +207,10 @@ nutrition:
     selenium: 73
     riboflavin: 62
     pantothenicAcid: 61
-    vitC: 50
-    copper: 50
+    copper: 51
+    vitC: 49
     vitB6: 47
-    choline: 46
+    choline: 47
     vitB12: 45
     phosphorus: 39
     vitE: 35
@@ -223,7 +223,7 @@ nutrition:
     folate: 19
     iron: 19
     magnesium: 16
-    niacin: 10
+    niacin: 11
   processing:
     minimallyProcessedPct: 74.3
     ultraProcessedPct: 1.8
@@ -233,15 +233,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.929
+    load: 9.966
     ratios:
-      oligos: 9.209
-      fructose: 1.397
+      oligos: 9.245
+      fructose: 1.398
       polyols: 0.001
       lactose: 0.043
     perServing:
-      fructan_g: 1.773
-      gos_g: 0.069
+      fructan_g: 1.779
+      gos_g: 0.07
       excessFructose_g: 0.21
       lactose_g: 0.043
       sorbitol_g: 0

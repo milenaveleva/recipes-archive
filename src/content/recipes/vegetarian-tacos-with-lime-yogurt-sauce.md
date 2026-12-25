@@ -103,7 +103,7 @@ ingredients:
     item: coriander
     note: fresh, divided
     grams: 15
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch black pepper
@@ -149,11 +149,11 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 491
-    energyKj: 2055
+    energyKj: 2054
     protein_g: 10.4
     fat_g: 33.3
     satFat_g: 5.5
-    carbs_g: 42.7
+    carbs_g: 42.6
     fiber_g: 8.7
     sugar_g: 9.3
     sodium_mg: 251
@@ -173,7 +173,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
@@ -181,7 +181,7 @@ nutrition:
     score: 5
     band: moderate
     nrf: 38.1
-    nr: 46
+    nr: 45.9
     lim: 7.8
     penalties:
       satFat: 5.6
@@ -198,21 +198,21 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 75
+    vitC: 74
     vitK: 74
+    vitB6: 31
     pantothenicAcid: 30
-    vitB6: 30
+    copper: 27
     folate: 26
-    copper: 26
     riboflavin: 25
     manganese: 23
     vitE: 22
     potassium: 21
     magnesium: 19
-    thiamin: 14
+    niacin: 14
     vitB12: 14
-    iron: 14
-    niacin: 13
+    thiamin: 13
+    iron: 13
     phosphorus: 13
     calcium: 12
     vitA: 11
@@ -227,16 +227,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.775
+    load: 4.781
     ratios:
       oligos: 3.378
-      fructose: 1.307
+      fructose: 1.32
       polyols: 0.346
       lactose: 1.141
     perServing:
       fructan_g: 0.666
       gos_g: 0.062
-      excessFructose_g: 0.196
+      excessFructose_g: 0.198
       lactose_g: 1.141
       sorbitol_g: 0.069
       mannitol_g: 0
@@ -247,7 +247,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -398,5 +398,9 @@
   "TW-FDA:R4400801": {
     "keep": false,
     "reason": "source publishes no analysed values (water, protein, fat, ash and fibre blank, sample count 0); its 100 g carbohydrate and 400 kcal are by-difference artefacts"
+  },
+  "TW-FDA:M0900201": {
+    "keep": false,
+    "reason": "salted butter: the recipes use unsalted butter only"
   }
 }

@@ -41,7 +41,7 @@ ingredients:
     item: coriander
     note: fresh, chopped
     grams: 16
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 85 g quinoa, dry
@@ -115,13 +115,13 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 423
-    energyKj: 1769
+    energyKcal: 422
+    energyKj: 1767
     protein_g: 19.8
     fat_g: 24.6
     satFat_g: 3.2
-    carbs_g: 38.6
-    fiber_g: 10.4
+    carbs_g: 38.5
+    fiber_g: 10.3
     sugar_g: 13.2
     sodium_mg: 408
     availableCarb_g: 28.2
@@ -159,7 +159,7 @@ nutrition:
       - name: "toasted sesame oil"
         pct: 28
       - name: "shelled edamame"
-        pct: 22
+        pct: 23
       - name: "quinoa"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
@@ -168,7 +168,7 @@ nutrition:
     vitK: 306
     manganese: 122
     vitC: 83
-    folate: 66
+    folate: 65
     copper: 65
     riboflavin: 48
     magnesium: 46

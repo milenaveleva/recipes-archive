@@ -79,7 +79,7 @@ ingredients:
     item: coriander
     note: fresh
     grams: 20
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 1 l vegetable broth
@@ -141,15 +141,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 236
-    energyKj: 989
+    energyKj: 987
     protein_g: 5.7
     fat_g: 12.2
     satFat_g: 1.9
-    carbs_g: 31.8
+    carbs_g: 31.7
     fiber_g: 4.1
-    sugar_g: 11.2
+    sugar_g: 11.1
     sodium_mg: 1001
-    availableCarb_g: 27.7
+    availableCarb_g: 27.6
   glycemic:
     gi: 46
     gl: 12
@@ -172,8 +172,8 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.2
-    nr: 42.2
+    nrf: 19
+    nr: 42.1
     lim: 23
     penalties:
       satFat: 4.1
@@ -182,7 +182,7 @@ nutrition:
     coverage: 1
     energySources:
       - name: "sweet corn"
-        pct: 45
+        pct: 46
       - name: "extra virgin olive oil"
         pct: 38
       - name: "onion"
@@ -195,11 +195,11 @@ nutrition:
     pantothenicAcid: 18
     manganese: 17
     vitC: 16
-    niacin: 15
+    niacin: 16
+    copper: 15
     vitE: 14
     vitB6: 14
-    folate: 14
-    copper: 14
+    folate: 13
     magnesium: 13
     riboflavin: 12
     phosphorus: 11
@@ -213,16 +213,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.522
+    load: 14.554
     ratios:
-      oligos: 12.965
-      fructose: 0.216
+      oligos: 12.991
+      fructose: 0.227
       polyols: 2.899
       lactose: 0
     perServing:
-      fructan_g: 2.449
-      gos_g: 0.144
-      excessFructose_g: 0.032
+      fructan_g: 2.452
+      gos_g: 0.146
+      excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0.58
       mannitol_g: 0

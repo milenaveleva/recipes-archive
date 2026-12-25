@@ -29,7 +29,7 @@ ingredients:
     item: coriander leaves
     note: fresh
     grams: 31
-    fdcId: 84003192
+    fdcId: 169997
     matchConfidence: high
     cooking: raw
   - raw: 21 g oregano, fresh
@@ -91,17 +91,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 106
-    energyKj: 444
-    protein_g: 0.7
+    energyKj: 442
+    protein_g: 0.6
     fat_g: 11
     satFat_g: 1.5
-    carbs_g: 1.7
-    fiber_g: 1.1
+    carbs_g: 1.6
+    fiber_g: 1
     sugar_g: 0.2
     sodium_mg: 41
-    availableCarb_g: 0.7
+    availableCarb_g: 0.6
   glycemic:
-    gi: 14
+    gi: 13
     gl: 0
     giBand: low
     glBand: low
@@ -122,8 +122,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 52.6
-    nr: 61.5
+    nrf: 52.3
+    nr: 61.2
     lim: 8.9
     penalties:
       satFat: 7.2
@@ -150,9 +150,9 @@ nutrition:
     lowFodmap: true
     load: 0.007
     ratios:
-      oligos: 0.007
+      oligos: 0.006
       fructose: 0
-      polyols: 0.001
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.001
@@ -167,7 +167,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
