@@ -48,8 +48,8 @@ ingredients:
     item: tangerines
     note: thinly sliced, seeds removed
     grams: 350
-    fdcId: 89028935
-    matchConfidence: medium
+    fdcId: 169105
+    matchConfidence: high
     cooking: boiled
     proxyOk: true
   - raw: 455 g cranberries
@@ -71,57 +71,57 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 88
-    energyKj: 370
-    protein_g: 0.5
+    energyKcal: 93
+    energyKj: 390
+    protein_g: 0.6
     fat_g: 0.2
     satFat_g: 0
-    carbs_g: 22.9
-    fiber_g: 1.9
-    sugar_g: 19
+    carbs_g: 24.4
+    fiber_g: 2
+    sugar_g: 20.2
     sodium_mg: 2
-    availableCarb_g: 21
+    availableCarb_g: 22.4
   glycemic:
     gi: 60
-    gl: 13
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 85
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 2
     band: poor
-    nrf: 15.5
-    nr: 50.6
-    lim: 35.1
+    nrf: 14.2
+    nr: 47.6
+    lim: 33.3
     penalties:
       satFat: 0.1
-      freeSugar: 34.9
+      freeSugar: 33.1
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "honey"
-        pct: 57
+        pct: 54
       - name: "cranberries"
-        pct: 20
+        pct: 19
       - name: "tangerines"
-        pct: 12
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 25
+    vitC: 24
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -131,16 +131,16 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.456
+    load: 6.93
     ratios:
-      oligos: 0.256
-      fructose: 6.328
+      oligos: 0.155
+      fructose: 6.853
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.051
+      fructan_g: 0.031
       gos_g: 0
-      excessFructose_g: 0.949
+      excessFructose_g: 1.028
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
@@ -160,6 +160,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

@@ -128,8 +128,8 @@ ingredients:
     item: semisweet chocolate
     note: finely chopped
     grams: 170
-    fdcId: 170271
-    matchConfidence: medium
+    fdcId: 93000498
+    matchConfidence: high
     cooking: raw
   - raw: 3 tbsp extra virgin olive oil
     group: Chocolate Glaze & Topping
@@ -154,77 +154,77 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 678
+    energyKcal: 157
+    energyKj: 658
     protein_g: 1.9
-    fat_g: 10
-    satFat_g: 3.2
+    fat_g: 9.9
+    satFat_g: 2.9
     carbs_g: 17
-    fiber_g: 1.1
-    sugar_g: 12.8
-    sodium_mg: 15
-    availableCarb_g: 15.8
+    fiber_g: 1
+    sugar_g: 9.5
+    sodium_mg: 14
+    availableCarb_g: 16
   glycemic:
-    gi: 62
-    gl: 10
+    gi: 59
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 72
   nutriScore:
     grade: E
-    points: 23
+    points: 20
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.81
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -7.7
-    nr: 18.3
-    lim: 26
+    nrf: -7.4
+    nr: 16.9
+    lim: 24.2
     penalties:
-      satFat: 10
-      freeSugar: 15.5
+      satFat: 9.2
+      freeSugar: 14.7
       sodium: 0.4
     coverage: 0.81
     energySources:
-      - name: "semisweet chocolate"
-        pct: 23
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "honey"
+        pct: 22
+      - name: "semisweet chocolate"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 21
-    manganese: 17
+    copper: 14
+    manganese: 13
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 22.9
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 20.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 4.048
+    load: 1.535
     ratios:
       oligos: 0.044
-      fructose: 3.931
+      fructose: 1.474
       polyols: 0
-      lactose: 0.191
+      lactose: 0.078
     perServing:
       fructan_g: 0.008
       gos_g: 0.005
       excessFructose_g: 0.59
-      lactose_g: 0.191
+      lactose_g: 0.078
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -242,6 +242,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -250,6 +251,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

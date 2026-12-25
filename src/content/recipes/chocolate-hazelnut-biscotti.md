@@ -81,7 +81,7 @@ ingredients:
     item: hazelnuts
     note: toasted, skinned and finely chopped
     grams: 125
-    fdcId: 170583
+    fdcId: 170581
     matchConfidence: medium
     cooking: baked
   - raw: 115 g dark chocolate chips
@@ -95,7 +95,7 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 68
-    energyKj: 285
+    energyKj: 283
     protein_g: 1.6
     fat_g: 3.3
     satFat_g: 1
@@ -105,13 +105,13 @@ nutrition:
     sodium_mg: 31
     availableCarb_g: 7.6
   glycemic:
-    gi: 60
+    gi: 61
     gl: 5
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: D
     points: 13
@@ -126,37 +126,37 @@ nutrition:
     score: 2
     band: poor
     nrf: 15.1
-    nr: 33.2
-    lim: 18.1
+    nr: 33.3
+    lim: 18.2
     penalties:
       satFat: 7.3
-      freeSugar: 8.8
+      freeSugar: 8.9
       sodium: 2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 27
+        pct: 28
       - name: "hazelnuts"
-        pct: 24
+        pct: 23
       - name: "dark chocolate chips"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 19
+    manganese: 20
     copper: 17
   processing:
-    minimallyProcessedPct: 79.8
-    ultraProcessedPct: 20.2
+    minimallyProcessedPct: 79.7
+    ultraProcessedPct: 20.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.43
+    load: 0.429
     ratios:
-      oligos: 0.086
+      oligos: 0.084
       fructose: 0.387
       polyols: 0
       lactose: 0
@@ -185,6 +185,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

@@ -23,7 +23,7 @@ ingredients:
     item: vanilla ice cream
     grams: 4000
     milliliters: 7500
-    fdcId: 2346386
+    fdcId: 86000483
     matchConfidence: medium
     cooking: raw
   - raw: 200 g brown rice flour
@@ -164,27 +164,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 710
-    energyKj: 2969
-    protein_g: 5.4
-    fat_g: 65.3
-    satFat_g: 35.3
-    carbs_g: 30.1
+    energyKcal: 401
+    energyKj: 1679
+    protein_g: 6.9
+    fat_g: 28.5
+    satFat_g: 15.7
+    carbs_g: 31
     fiber_g: 0.9
-    sugar_g: 17.8
-    sodium_mg: 102
-    availableCarb_g: 29.1
+    sugar_g: 19.6
+    sodium_mg: 132
+    availableCarb_g: 30.1
   glycemic:
-    gi: 51
+    gi: 50
     gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 64
   nutriScore:
     grade: D
-    points: 16
+    points: 11
     category: general
     version: "2023"
     coverage: 0.97
@@ -195,50 +195,52 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.4
-    nr: 18.8
-    lim: 29.2
+    nrf: -6.1
+    nr: 21.4
+    lim: 27.5
     penalties:
-      satFat: 24.9
-      freeSugar: 3.7
-      sodium: 0.6
+      satFat: 19.5
+      freeSugar: 6.6
+      sodium: 1.4
     coverage: 0.97
     energySources:
       - name: "vanilla ice cream"
-        pct: 79
+        pct: 63
       - name: "honey"
-        pct: 7
+        pct: 12
+      - name: "brown rice flour"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 76
     riboflavin: 27
-    pantothenicAcid: 19
+    vitB12: 26
+    vitA: 23
     manganese: 18
-    vitE: 16
-    vitD: 13
-    selenium: 12
-    phosphorus: 11
+    calcium: 14
+    phosphorus: 14
+    vitE: 10
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 95.2
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 91.4
+    ultraProcessedPct: 8.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.102
+    load: 9.352
     ratios:
       oligos: 0.128
       fructose: 5.4
       polyols: 0
-      lactose: 6.338
+      lactose: 6.588
     perServing:
       fructan_g: 0.005
       gos_g: 0.023
       excessFructose_g: 0.81
-      lactose_g: 6.338
+      lactose_g: 6.588
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -263,6 +265,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

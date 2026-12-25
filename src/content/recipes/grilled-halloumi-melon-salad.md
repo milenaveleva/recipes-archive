@@ -87,8 +87,8 @@ ingredients:
     item: cantaloupe
     note: peeled, seeded and sliced
     grams: 680
-    fdcId: 96007230
-    matchConfidence: high
+    fdcId: 169092
+    matchConfidence: medium
     cooking: raw
   - raw: 1.2 kg honeydew melon, peeled, seeded and sliced
     group: Salad
@@ -132,13 +132,13 @@ nutrition:
   perServing:
     energyKcal: 292
     energyKj: 1220
-    protein_g: 10.6
+    protein_g: 10.7
     fat_g: 21
     satFat_g: 9.2
-    carbs_g: 17.1
-    fiber_g: 1.6
-    sugar_g: 15.3
-    sodium_mg: 528
+    carbs_g: 17.2
+    fiber_g: 1.7
+    sugar_g: 15.6
+    sodium_mg: 534
     availableCarb_g: 15.5
   glycemic:
     gi: 56
@@ -153,23 +153,23 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.73
+    coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.5
-    nr: 51.9
-    lim: 29.5
+    nrf: 31.7
+    nr: 55.4
+    lim: 23.7
     penalties:
-      satFat: 21.6
+      satFat: 15.8
       freeSugar: 0
-      sodium: 7.9
-    coverage: 0.73
+      sodium: 8
+    coverage: 1
     energySources:
       - name: "halloumi"
         pct: 48
@@ -180,14 +180,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 49
-    calcium: 27
-    phosphorus: 21
+    vitC: 52
+    calcium: 26
+    vitA: 24
+    phosphorus: 22
+    vitK: 19
     selenium: 19
-    vitA: 18
-    vitK: 17
-    zinc: 12
+    zinc: 13
     potassium: 11
+    vitE: 10
+    riboflavin: 10
+    vitB6: 10
+    folate: 10
   processing:
     minimallyProcessedPct: 52
     ultraProcessedPct: 0
@@ -197,16 +201,16 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.005
+    load: 4.995
     ratios:
-      oligos: 2.052
-      fructose: 3.751
+      oligos: 2.049
+      fructose: 3.743
       polyols: 0
       lactose: 0.455
     perServing:
-      fructan_g: 0.41
+      fructan_g: 0.409
       gos_g: 0.001
-      excessFructose_g: 0.563
+      excessFructose_g: 0.561
       lactose_g: 0.455
       sorbitol_g: 0
       mannitol_g: 0
@@ -218,7 +222,6 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -228,6 +231,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

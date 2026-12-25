@@ -110,7 +110,7 @@ ingredients:
     item: vanilla ice cream
     grams: 770
     milliliters: 1400
-    fdcId: 2346386
+    fdcId: 86000483
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp peppermint extract
@@ -199,16 +199,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 381
-    energyKj: 1593
-    protein_g: 5.8
-    fat_g: 28
-    satFat_g: 13.6
-    carbs_g: 30.2
+    energyKcal: 279
+    energyKj: 1167
+    protein_g: 6.3
+    fat_g: 15.8
+    satFat_g: 7.1
+    carbs_g: 30.5
     fiber_g: 1.2
-    sugar_g: 17.3
-    sodium_mg: 82
-    availableCarb_g: 29
+    sugar_g: 17.8
+    sodium_mg: 92
+    availableCarb_g: 29.3
   glycemic:
     gi: 56
     gl: 16
@@ -219,63 +219,62 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 16
+    points: 11
     category: general
     version: "2023"
     coverage: 0.92
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -6.4
-    nr: 21.2
-    lim: 27.6
+    nrf: -2.9
+    nr: 23.2
+    lim: 26.2
     penalties:
-      satFat: 17.9
-      freeSugar: 8.8
-      sodium: 0.9
+      satFat: 12.8
+      freeSugar: 11.9
+      sodium: 1.4
     coverage: 0.92
     energySources:
       - name: "vanilla ice cream"
-        pct: 49
+        pct: 30
       - name: "honey"
-        pct: 15
+        pct: 20
       - name: "semisweet chocolate"
-        pct: 13
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitA: 28
     riboflavin: 18
-    selenium: 16
     manganese: 15
+    vitB12: 13
+    selenium: 13
     copper: 13
-    pantothenicAcid: 11
-    phosphorus: 11
-    vitE: 10
+    phosphorus: 12
+    vitA: 10
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 77.3
+    ultraProcessedPct: 22.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.609
+    load: 7.65
     ratios:
       oligos: 0.218
       fructose: 6.45
       polyols: 0
-      lactose: 2.098
+      lactose: 2.181
     perServing:
       fructan_g: 0.009
       gos_g: 0.037
       excessFructose_g: 0.968
-      lactose_g: 2.098
+      lactose_g: 2.181
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -300,6 +299,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

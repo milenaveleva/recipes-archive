@@ -152,8 +152,8 @@ ingredients:
     item: semisweet chocolate
     note: finely chopped
     grams: 100
-    fdcId: 170271
-    matchConfidence: medium
+    fdcId: 93000498
+    matchConfidence: high
     cooking: raw
   - raw: 1½ tbsp honey
     group: Peppermint Ganache Glaze
@@ -188,30 +188,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 236
-    energyKj: 988
+    energyKcal: 233
+    energyKj: 973
     protein_g: 2.8
-    fat_g: 12.2
-    satFat_g: 2.8
+    fat_g: 12.1
+    satFat_g: 2.6
     carbs_g: 30.4
-    fiber_g: 1.7
-    sugar_g: 16.4
-    sodium_mg: 60
-    availableCarb_g: 28.6
+    fiber_g: 1.6
+    sugar_g: 14
+    sodium_mg: 59
+    availableCarb_g: 28.8
   glycemic:
-    gi: 63
+    gi: 62
     gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.93
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
@@ -219,12 +219,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -0.9
-    nr: 19.7
-    lim: 20.6
+    nrf: -0.1
+    nr: 19
+    lim: 19
     penalties:
-      satFat: 6
-      freeSugar: 13.5
+      satFat: 5.5
+      freeSugar: 12.4
       sodium: 1.1
     coverage: 0.93
     energySources:
@@ -237,30 +237,29 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 35
-    copper: 25
+    manganese: 32
+    copper: 19
     vitE: 11
-    magnesium: 10
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 86.2
+    ultraProcessedPct: 13.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.8
+    load: 5.759
     ratios:
       oligos: 0.133
       fructose: 5.692
       polyols: 0
-      lactose: 0.083
+      lactose: 0
     perServing:
       fructan_g: 0.007
       gos_g: 0.025
       excessFructose_g: 0.854
-      lactose_g: 0.083
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -277,6 +276,7 @@ nutrition:
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -285,6 +285,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

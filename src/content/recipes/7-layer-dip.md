@@ -20,7 +20,7 @@ ingredients:
     unit: g
     item: tomato salsa
     grams: 453
-    fdcId: 89033207
+    fdcId: 174524
     matchConfidence: medium
     cooking: raw
   - raw: 240 ml guacamole
@@ -78,19 +78,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 47
-    energyKj: 195
-    protein_g: 2
+    energyKcal: 45
+    energyKj: 188
+    protein_g: 2.1
     fat_g: 2.9
     satFat_g: 0.9
-    carbs_g: 3.2
-    fiber_g: 0.9
-    sugar_g: 1.3
-    sodium_mg: 183
-    availableCarb_g: 2.4
+    carbs_g: 3
+    fiber_g: 1
+    sugar_g: 1
+    sodium_mg: 204
+    availableCarb_g: 2
   glycemic:
-    gi: 32
-    gl: 1
+    gi: 13
+    gl: 0
     giBand: low
     glBand: low
     glBasis: portion
@@ -103,50 +103,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.5
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 35.3
-    nr: 65
-    lim: 29.8
+    score: 3
+    band: low
+    nrf: 21
+    nr: 52.8
+    lim: 31.8
     penalties:
-      satFat: 9.7
-      freeSugar: 2.9
-      sodium: 17.1
+      satFat: 10
+      freeSugar: 2
+      sodium: 19.7
     coverage: 0.8
     energySources:
       - name: "guacamole"
-        pct: 33
+        pct: 34
       - name: "cheddar"
-        pct: 31
-      - name: "tomato salsa"
+        pct: 32
+      - name: "plant-based sour cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
-  micronutrients:
-    vitC: 10
   processing:
-    minimallyProcessedPct: 17.6
-    ultraProcessedPct: 14.4
+    minimallyProcessedPct: 2.6
+    ultraProcessedPct: 14.9
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.886
+    load: 0.952
     ratios:
-      oligos: 0.585
-      fructose: 0.571
+      oligos: 0.588
+      fructose: 0.642
       polyols: 0
       lactose: 0.031
     perServing:
       fructan_g: 0.086
-      gos_g: 0.044
-      excessFructose_g: 0.086
+      gos_g: 0.045
+      excessFructose_g: 0.096
       lactose_g: 0.031
       sorbitol_g: 0
       mannitol_g: 0
@@ -156,7 +154,6 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -167,6 +164,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

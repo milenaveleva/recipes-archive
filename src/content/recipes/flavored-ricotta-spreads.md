@@ -42,10 +42,10 @@ ingredients:
     unit: tsp
     item: tarragon
     note: fresh, finely chopped
-    grams: 1.6
+    grams: 0.7
     milliliters: 4.92892
-    fdcId: 170937
-    matchConfidence: medium
+    fdcId: 83130857
+    matchConfidence: high
     cooking: raw
   - raw: ½ tsp chives, fresh, finely chopped
     group: Garden Herb
@@ -241,16 +241,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 467
-    energyKj: 1955
+    energyKcal: 466
+    energyKj: 1952
     protein_g: 19.4
     fat_g: 27.3
     satFat_g: 16.4
-    carbs_g: 37.6
+    carbs_g: 37.4
     fiber_g: 1.2
     sugar_g: 15.7
     sodium_mg: 349
-    availableCarb_g: 36.3
+    availableCarb_g: 36.2
   glycemic:
     gi: 34
     gl: 12
@@ -258,7 +258,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 22
+    measuredGiPct: 23
   nutriScore:
     grade: C
     points: 6
@@ -273,13 +273,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.3
-    nr: 35.9
+    nrf: 9
+    nr: 35.7
     lim: 26.6
     penalties:
-      satFat: 17.5
+      satFat: 17.6
       freeSugar: 5.8
-      sodium: 3.2
+      sodium: 3.3
     coverage: 0.98
     energySources:
       - name: "ricotta cheese"
@@ -300,13 +300,13 @@ nutrition:
     pantothenicAcid: 24
     vitB6: 17
     vitK: 15
-    vitC: 13
     magnesium: 13
     potassium: 13
     zinc: 13
+    vitC: 12
     copper: 10
   processing:
-    minimallyProcessedPct: 9.2
+    minimallyProcessedPct: 9.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -350,6 +350,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

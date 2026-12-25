@@ -21,7 +21,7 @@ ingredients:
     item: wasabi paste
     grams: 0.6
     milliliters: 0.616115
-    fdcId: 81017081
+    fdcId: 171831
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml honey
@@ -70,14 +70,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 149
-    energyKj: 622
+    energyKj: 623
     protein_g: 0.9
     fat_g: 0.2
-    satFat_g: 0
-    carbs_g: 39.6
-    fiber_g: 0.3
-    sugar_g: 36.9
-    sodium_mg: 19
+    satFat_g: 0.1
+    carbs_g: 39.7
+    fiber_g: 0.4
+    sugar_g: 37
+    sodium_mg: 25
     availableCarb_g: 39.3
   glycemic:
     gi: 57
@@ -100,13 +100,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -31.7
-    nr: 18.6
+    nrf: -31.6
+    nr: 18.7
     lim: 50.3
     penalties:
-      satFat: 0.1
-      freeSugar: 49.6
-      sodium: 0.6
+      satFat: 0.2
+      freeSugar: 49.4
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "honey"
@@ -120,7 +120,7 @@ nutrition:
   micronutrients:
     vitC: 13
   processing:
-    minimallyProcessedPct: 98.9
+    minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -128,9 +128,9 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.697
+    load: 5.698
     ratios:
-      oligos: 0.064
+      oligos: 0.067
       fructose: 5.614
       polyols: 0.05
       lactose: 0
@@ -149,8 +149,6 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Swiss Food Composition Database (FSVO)
-    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -158,6 +156,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

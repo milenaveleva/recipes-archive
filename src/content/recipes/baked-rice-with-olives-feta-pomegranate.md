@@ -53,7 +53,7 @@ ingredients:
     item: Castelvetrano olives
     note: pitted and coarsely chopped
     grams: 100
-    fdcId: 95497299
+    fdcId: 169096
     matchConfidence: medium
     cooking: raw
   - raw: 130 g pomegranate seeds
@@ -136,15 +136,15 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 306
-    energyKj: 1279
+    energyKcal: 304
+    energyKj: 1272
     protein_g: 6.9
-    fat_g: 20
+    fat_g: 19.9
     satFat_g: 4.8
     carbs_g: 26
-    fiber_g: 2.2
+    fiber_g: 2.1
     sugar_g: 1.9
-    sodium_mg: 522
+    sodium_mg: 477
     availableCarb_g: 23.8
   glycemic:
     gi: 69
@@ -153,7 +153,7 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 91
   nutriScore:
     grade: C
     points: 7
@@ -161,20 +161,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 1
     band: poor
-    nrf: 8.1
-    nr: 23.4
-    lim: 15.3
+    nrf: 8.4
+    nr: 23.1
+    lim: 14.7
     penalties:
       satFat: 7.9
       freeSugar: 0
-      sodium: 7.4
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "brown basmati rice"
@@ -187,18 +187,18 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 29
-    copper: 24
+    copper: 25
     vitK: 16
-    vitE: 15
     niacin: 15
     selenium: 15
+    vitE: 14
     phosphorus: 14
     riboflavin: 13
+    thiamin: 12
     magnesium: 12
     zinc: 12
-    thiamin: 11
   processing:
-    minimallyProcessedPct: 79
+    minimallyProcessedPct: 79.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,7 +208,7 @@ nutrition:
     lowFodmap: true
     load: 0.743
     ratios:
-      oligos: 0.181
+      oligos: 0.18
       fructose: 0.65
       polyols: 0
       lactose: 0.006
@@ -232,7 +232,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
-    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -243,6 +242,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

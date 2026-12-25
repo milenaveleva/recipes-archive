@@ -100,8 +100,8 @@ ingredients:
     item: semisweet chocolate
     note: finely chopped
     grams: 55
-    fdcId: 170271
-    matchConfidence: medium
+    fdcId: 93000498
+    matchConfidence: high
     cooking: raw
   - raw: 60 ml plant-based cooking cream
     group: Ganache Topping
@@ -125,43 +125,43 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 315
-    energyKj: 1316
+    energyKcal: 312
+    energyKj: 1304
     protein_g: 4.4
     fat_g: 27.3
-    satFat_g: 5
+    satFat_g: 4.7
     carbs_g: 14.6
-    fiber_g: 1
-    sugar_g: 9.1
-    sodium_mg: 20
-    availableCarb_g: 13.6
+    fiber_g: 0.9
+    sugar_g: 7.2
+    sodium_mg: 19
+    availableCarb_g: 13.7
   glycemic:
-    gi: 60
+    gi: 59
     gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 54
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.96
   inflammation:
-    score: 0.3
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: 6.3
-    nr: 18.7
-    lim: 12.3
+    nrf: 7.2
+    nr: 18.3
+    lim: 11
     penalties:
-      satFat: 7.9
-      freeSugar: 4.2
+      satFat: 7.6
+      freeSugar: 3.1
       sodium: 0.3
     coverage: 0.96
     energySources:
@@ -169,35 +169,35 @@ nutrition:
         pct: 49
       - name: "smooth peanut butter"
         pct: 18
-      - name: "semisweet chocolate"
-        pct: 7
+      - name: "honey"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 27
-    copper: 15
-    manganese: 14
+    manganese: 12
+    copper: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 86.2
-    ultraProcessedPct: 13.8
+    minimallyProcessedPct: 86.9
+    ultraProcessedPct: 13.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.253
+    load: 2.22
     ratios:
       oligos: 0.482
       fructose: 1.977
       polyols: 0
-      lactose: 0.069
+      lactose: 0.004
     perServing:
       fructan_g: 0.097
       gos_g: 0.039
       excessFructose_g: 0.297
-      lactose_g: 0.069
+      lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -214,6 +214,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -222,6 +223,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

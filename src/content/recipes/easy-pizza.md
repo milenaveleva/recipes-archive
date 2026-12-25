@@ -102,8 +102,8 @@ ingredients:
     unit: g
     item: tomato sauce
     grams: 240
-    fdcId: 84008083
-    matchConfidence: high
+    fdcId: 169074
+    matchConfidence: medium
     cooking: baked
   - raw: 225 g low-moisture mozzarella, shredded
     group: Sauce & Toppings
@@ -137,93 +137,93 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 644
-    energyKj: 2693
-    protein_g: 22.4
-    fat_g: 20.8
+    energyKcal: 609
+    energyKj: 2547
+    protein_g: 22.5
+    fat_g: 21
     satFat_g: 7.9
-    carbs_g: 95.3
-    fiber_g: 5.7
-    sugar_g: 14.1
-    sodium_mg: 975
-    availableCarb_g: 89.2
+    carbs_g: 86.5
+    fiber_g: 6
+    sugar_g: 5
+    sodium_mg: 570
+    availableCarb_g: 80.1
   glycemic:
-    gi: 63
-    gl: 56
+    gi: 61
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 90
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 25.2
-    nr: 41.2
-    lim: 16
+    score: 5
+    band: moderate
+    nrf: 34.7
+    nr: 45.5
+    lim: 10.8
     penalties:
-      satFat: 6.1
-      freeSugar: 3.3
-      sodium: 6.6
+      satFat: 6.5
+      freeSugar: 0.2
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 54
+        pct: 57
       - name: "low-moisture mozzarella"
-        pct: 26
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 9
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 172
     phosphorus: 72
     thiamin: 59
-    vitC: 51
-    vitB6: 48
+    vitC: 55
+    vitB6: 52
+    niacin: 48
     calcium: 45
-    niacin: 44
-    zinc: 43
-    pantothenicAcid: 36
-    copper: 35
-    riboflavin: 34
-    magnesium: 32
+    zinc: 44
+    pantothenicAcid: 40
+    copper: 38
+    riboflavin: 37
+    magnesium: 33
     selenium: 29
-    folate: 27
-    vitE: 23
+    folate: 28
+    vitE: 26
+    vitA: 22
     vitB12: 22
-    vitA: 21
-    vitK: 14
-    iron: 14
-    potassium: 13
+    vitK: 16
+    iron: 16
+    potassium: 14
   processing:
-    minimallyProcessedPct: 66.6
+    minimallyProcessedPct: 70.4
     ultraProcessedPct: 0
-    band: moderately-processed
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.882
+    load: 1.193
     ratios:
-      oligos: 1.447
+      oligos: 0.758
       fructose: 0.174
       polyols: 0.067
       lactose: 0.63
     perServing:
-      fructan_g: 0.239
-      gos_g: 0.083
+      fructan_g: 0.105
+      gos_g: 0.079
       excessFructose_g: 0.026
       lactose_g: 0.63
       sorbitol_g: 0.013
@@ -234,9 +234,7 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
-    - Swiss Food Composition Database (FSVO)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -246,6 +244,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

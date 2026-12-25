@@ -30,7 +30,7 @@ ingredients:
     unit: g
     item: mixed nuts
     grams: 265
-    fdcId: 91003140
+    fdcId: 170585
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp honey
@@ -106,74 +106,76 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 170
-    energyKj: 709
-    protein_g: 4.5
-    fat_g: 15.2
-    satFat_g: 2.2
-    carbs_g: 5.5
-    fiber_g: 3.1
+    energyKcal: 172
+    energyKj: 719
+    protein_g: 4.4
+    fat_g: 15.3
+    satFat_g: 2.3
+    carbs_g: 6.9
+    fiber_g: 1.7
     sugar_g: 2.7
     sodium_mg: 13
-    availableCarb_g: 2.3
+    availableCarb_g: 5.2
   glycemic:
-    gi: 50
-    gl: 1
+    gi: 36
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 94
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
-    band: mildly-anti-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 30.8
-    nr: 39.3
+    nrf: 22.2
+    nr: 30.8
     lim: 8.5
     penalties:
-      satFat: 6.5
-      freeSugar: 1.7
+      satFat: 6.6
+      freeSugar: 1.6
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "mixed nuts"
         pct: 78
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 21
-    magnesium: 13
+    copper: 38
+    manganese: 26
+    vitE: 13
+    magnesium: 12
   processing:
-    minimallyProcessedPct: 99.5
-    ultraProcessedPct: 0.2
+    minimallyProcessedPct: 99.6
+    ultraProcessedPct: 0.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
-    band: low
-    lowFodmap: true
-    load: 1.185
+    rating: 4
+    band: moderate
+    lowFodmap: false
+    load: 1.204
     ratios:
-      oligos: 0.885
+      oligos: 0.904
       fructose: 0.596
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.167
-      gos_g: 0.097
+      fructan_g: 0.171
+      gos_g: 0.099
       excessFructose_g: 0.089
       lactose_g: 0
       sorbitol_g: 0.001
@@ -188,11 +190,9 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
-    - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
-    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -201,6 +201,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

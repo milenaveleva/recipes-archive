@@ -22,7 +22,7 @@ ingredients:
     unit: g
     item: marinara sauce
     grams: 550
-    fdcId: 171192
+    fdcId: 171597
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp red pepper flakes
@@ -107,51 +107,51 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 208
-    energyKj: 870
+    energyKcal: 209
+    energyKj: 873
     protein_g: 6
-    fat_g: 9.1
+    fat_g: 9
     satFat_g: 0.8
-    carbs_g: 24.6
+    carbs_g: 25
     fiber_g: 1.7
-    sugar_g: 3.5
-    sodium_mg: 314
-    availableCarb_g: 22.9
+    sugar_g: 3.9
+    sodium_mg: 35
+    availableCarb_g: 23.4
   glycemic:
-    gi: 50
-    gl: 11
-    giBand: low
+    gi: 57
+    gl: 13
+    giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 34
   nutriScore:
-    grade: B
-    points: 2
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22
-    nr: 32.6
-    lim: 10.7
+    nrf: 27.6
+    nr: 32.7
+    lim: 5.1
     penalties:
-      satFat: 2
-      freeSugar: 2.1
-      sodium: 6.6
+      satFat: 1.9
+      freeSugar: 2.5
+      sodium: 0.7
     coverage: 1
     energySources:
       - name: "canola oil"
         pct: 32
       - name: "cornstarch"
-        pct: 21
+        pct: 20
       - name: "marinara sauce"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -165,7 +165,7 @@ nutrition:
     vitB12: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 83.5
+    minimallyProcessedPct: 83.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -173,16 +173,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.726
+    load: 0.66
     ratios:
-      oligos: 0.651
-      fructose: 0.145
+      oligos: 0.654
+      fructose: 0.007
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.173
-      gos_g: 0.021
-      excessFructose_g: 0.022
+      fructan_g: 0.174
+      gos_g: 0.022
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
@@ -206,6 +206,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

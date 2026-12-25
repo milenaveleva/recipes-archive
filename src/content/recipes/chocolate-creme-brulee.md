@@ -40,8 +40,8 @@ ingredients:
     item: semisweet chocolate
     note: finely chopped
     grams: 115
-    fdcId: 170272
-    matchConfidence: medium
+    fdcId: 93000498
+    matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp vanilla extract
     quantity: 0.5
@@ -78,77 +78,76 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 431
-    protein_g: 1.9
-    fat_g: 7.4
-    satFat_g: 2.2
-    carbs_g: 7.6
-    fiber_g: 0.5
-    sugar_g: 6.3
+    energyKcal: 96
+    energyKj: 403
+    protein_g: 1.8
+    fat_g: 6.8
+    satFat_g: 1.6
+    carbs_g: 8.2
+    fiber_g: 0.3
+    sugar_g: 4
     sodium_mg: 9
-    availableCarb_g: 7
+    availableCarb_g: 7.9
   glycemic:
-    gi: 57
+    gi: 54
     gl: 4
-    giBand: medium
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 45
   nutriScore:
-    grade: D
-    points: 12
+    grade: C
+    points: 7
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.84
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 6.1
-    nr: 28.6
-    lim: 22.5
+    nrf: 9.7
+    nr: 27.2
+    lim: 17.6
     penalties:
-      satFat: 10.7
-      freeSugar: 11.4
+      satFat: 8.5
+      freeSugar: 8.6
       sodium: 0.4
     coverage: 0.84
     energySources:
       - name: "plant-based cooking cream"
-        pct: 39
+        pct: 42
       - name: "semisweet chocolate"
-        pct: 36
-      - name: "honey"
+        pct: 31
+      - name: "egg yolks"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 24.8
-    ultraProcessedPct: 75.2
+    minimallyProcessedPct: 26.5
+    ultraProcessedPct: 73.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.772
+    load: 1.762
     ratios:
       oligos: 0.561
       fructose: 1.48
       polyols: 0
-      lactose: 0.022
+      lactose: 0.003
     perServing:
       fructan_g: 0.022
       gos_g: 0.091
       excessFructose_g: 0.222
-      lactose_g: 0.022
+      lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -158,6 +157,7 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -166,6 +166,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

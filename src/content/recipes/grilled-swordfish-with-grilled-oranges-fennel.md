@@ -42,8 +42,8 @@ ingredients:
     item: pitted green olives
     note: smashed
     grams: 40
-    fdcId: 83140340
-    matchConfidence: medium
+    fdcId: 82013033
+    matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
     group: Fennel salad
@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: swordfish steaks
     grams: 910
-    fdcId: 173703
+    fdcId: 95612984
     matchConfidence: medium
     cooking: grilled
   - raw: 2 tbsp garlic-infused olive oil
@@ -112,16 +112,16 @@ ingredients:
     cooking: grilled
 nutrition:
   perServing:
-    energyKcal: 301
-    energyKj: 1260
-    protein_g: 31.1
-    fat_g: 15.5
-    satFat_g: 3.2
-    carbs_g: 8.7
+    energyKcal: 232
+    energyKj: 971
+    protein_g: 28.3
+    fat_g: 10
+    satFat_g: 1.9
+    carbs_g: 9
     fiber_g: 2.7
     sugar_g: 5.8
-    sodium_mg: 226
-    availableCarb_g: 6.2
+    sodium_mg: 196
+    availableCarb_g: 6.3
   glycemic:
     gi: 27
     gl: 2
@@ -132,54 +132,42 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1.1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 50.6
-    nr: 59.2
-    lim: 8.6
+    nrf: 58.4
+    nr: 66.1
+    lim: 7.7
     penalties:
-      satFat: 5.3
+      satFat: 4
       freeSugar: 0
-      sodium: 3.3
-    coverage: 1
+      sodium: 3.7
+    coverage: 0.97
     energySources:
       - name: "swordfish steaks"
-        pct: 73
+        pct: 63
       - name: "garlic-infused olive oil"
-        pct: 13
+        pct: 17
       - name: "navel oranges"
-        pct: 8
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 159
-    vitD: 84
-    vitB12: 81
-    niacin: 76
-    vitB6: 47
     vitK: 43
     vitC: 34
-    phosphorus: 34
-    vitE: 24
-    choline: 20
-    potassium: 19
-    thiamin: 14
+    potassium: 18
     magnesium: 14
-    copper: 14
-    pantothenicAcid: 13
-    zinc: 10
   processing:
-    minimallyProcessedPct: 97.7
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -207,7 +195,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database
@@ -224,6 +211,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

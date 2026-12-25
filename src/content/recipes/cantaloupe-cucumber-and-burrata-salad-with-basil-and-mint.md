@@ -21,8 +21,8 @@ ingredients:
     item: cantaloupe
     note: peeled, seeded and sliced
     grams: 910
-    fdcId: 96007230
-    matchConfidence: high
+    fdcId: 169092
+    matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
     item: black pepper
@@ -112,10 +112,10 @@ nutrition:
     fat_g: 10.6
     satFat_g: 4.9
     carbs_g: 13.6
-    fiber_g: 1.5
-    sugar_g: 9.3
-    sodium_mg: 96
-    availableCarb_g: 12.1
+    fiber_g: 1.7
+    sugar_g: 9.9
+    sodium_mg: 105
+    availableCarb_g: 11.9
   glycemic:
     gi: 48
     gl: 6
@@ -129,23 +129,23 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.5
+    coverage: 1
   inflammation:
     score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 6
-    band: moderate
-    nrf: 41.6
-    nr: 73.1
-    lim: 31.5
+    score: 7
+    band: high
+    nrf: 65.7
+    nr: 83.2
+    lim: 17.5
     penalties:
-      satFat: 29
+      satFat: 14.7
       freeSugar: 0
-      sodium: 2.5
-    coverage: 0.5
+      sodium: 2.7
+    coverage: 1
     energySources:
       - name: "burrata"
         pct: 49
@@ -156,12 +156,13 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 91
-    vitC: 46
-    vitA: 20
-    copper: 17
-    potassium: 12
+    vitK: 94
+    vitC: 52
+    vitA: 29
+    copper: 22
+    folate: 13
     vitE: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 50.8
     ultraProcessedPct: 0
@@ -171,16 +172,16 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.094
+    load: 4.079
     ratios:
-      oligos: 1.46
-      fructose: 3.158
+      oligos: 1.455
+      fructose: 3.145
       polyols: 0.206
       lactose: 0
     perServing:
-      fructan_g: 0.259
+      fructan_g: 0.258
       gos_g: 0.033
-      excessFructose_g: 0.474
+      excessFructose_g: 0.472
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.041
@@ -193,7 +194,6 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -202,6 +202,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

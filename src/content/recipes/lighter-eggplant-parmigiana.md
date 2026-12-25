@@ -63,9 +63,9 @@ ingredients:
     quantity: 720
     unit: ml
     item: marinara sauce
-    grams: 760.8
+    grams: 782.1
     milliliters: 720
-    fdcId: 171192
+    fdcId: 171597
     matchConfidence: high
     cooking: baked
   - raw: 10 g basil leaves, fresh, torn
@@ -79,19 +79,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 271
-    energyKj: 1134
-    protein_g: 13.9
-    fat_g: 17.5
+    energyKcal: 273
+    energyKj: 1143
+    protein_g: 14
+    fat_g: 17.4
     satFat_g: 6.5
-    carbs_g: 15.8
+    carbs_g: 16.6
     fiber_g: 5.2
-    sugar_g: 9.3
-    sodium_mg: 817
-    availableCarb_g: 10.5
+    sugar_g: 10
+    sodium_mg: 431
+    availableCarb_g: 11.3
   glycemic:
-    gi: 11
-    gl: 1
+    gi: 30
+    gl: 3
     giBand: low
     glBand: low
     glBasis: meal
@@ -99,29 +99,29 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 5
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 28.6
-    nr: 56
-    lim: 27.4
+    score: 5
+    band: moderate
+    nrf: 34.8
+    nr: 56.2
+    lim: 21.4
     penalties:
-      satFat: 12
-      freeSugar: 2.2
-      sodium: 13.1
+      satFat: 11.9
+      freeSugar: 2.7
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "part-skim mozzarella"
-        pct: 31
+        pct: 30
       - name: "garlic-infused olive oil"
         pct: 22
       - name: "grated Parmesan"
@@ -130,41 +130,40 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     calcium: 30
-    niacin: 28
-    vitE: 25
+    niacin: 29
+    vitE: 26
     phosphorus: 25
     vitK: 23
-    selenium: 23
+    selenium: 22
     copper: 21
     riboflavin: 19
-    manganese: 18
+    manganese: 19
     vitB6: 17
     zinc: 16
     vitB12: 15
     vitA: 14
-    potassium: 13
-    magnesium: 11
-    pantothenicAcid: 10
+    potassium: 14
+    magnesium: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 32.7
+    minimallyProcessedPct: 32.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.863
+    load: 1.811
     ratios:
-      oligos: 1.288
-      fructose: 0.19
+      oligos: 1.331
+      fructose: 0
       polyols: 0.626
       lactose: 0.334
     perServing:
-      fructan_g: 0.365
-      gos_g: 0.021
-      excessFructose_g: 0.029
+      fructan_g: 0.377
+      gos_g: 0.022
+      excessFructose_g: 0
       lactose_g: 0.334
       sorbitol_g: 0.125
       mannitol_g: 0
@@ -184,6 +183,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

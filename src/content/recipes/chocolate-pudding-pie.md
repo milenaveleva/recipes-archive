@@ -131,8 +131,8 @@ ingredients:
     item: semisweet chocolate
     note: finely chopped
     grams: 85
-    fdcId: 170271
-    matchConfidence: medium
+    fdcId: 93000498
+    matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp vanilla extract
     group: Pudding Pie Filling
@@ -175,80 +175,79 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 291
-    energyKj: 1216
+    energyKcal: 286
+    energyKj: 1195
     protein_g: 4.3
-    fat_g: 19.9
-    satFat_g: 4
-    carbs_g: 24.1
-    fiber_g: 1.6
-    sugar_g: 8.6
-    sodium_mg: 25
-    availableCarb_g: 22.5
+    fat_g: 19.8
+    satFat_g: 3.6
+    carbs_g: 24.2
+    fiber_g: 1.5
+    sugar_g: 5.2
+    sodium_mg: 24
+    availableCarb_g: 22.7
   glycemic:
-    gi: 61
-    gl: 14
+    gi: 59
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 69
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.93
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 13.6
-    nr: 26
-    lim: 12.3
+    nrf: 15.6
+    nr: 25.3
+    lim: 9.7
     penalties:
-      satFat: 6.8
-      freeSugar: 5.1
+      satFat: 6.3
+      freeSugar: 3.1
       sodium: 0.4
     coverage: 0.93
     energySources:
       - name: "plant-based cooking cream"
-        pct: 31
+        pct: 32
       - name: "extra virgin olive oil"
-        pct: 22
+        pct: 23
       - name: "brown rice flour"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 40
+    manganese: 35
     vitE: 30
-    copper: 29
-    magnesium: 12
-    phosphorus: 10
+    copper: 21
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 53.6
-    ultraProcessedPct: 46.4
+    minimallyProcessedPct: 54.5
+    ultraProcessedPct: 45.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.355
+    load: 2.296
     ratios:
       oligos: 1.314
       fructose: 1.639
       polyols: 0
-      lactose: 0.117
+      lactose: 0
     perServing:
       fructan_g: 0.053
       gos_g: 0.214
       excessFructose_g: 0.246
-      lactose_g: 0.117
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -261,6 +260,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -269,6 +269,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

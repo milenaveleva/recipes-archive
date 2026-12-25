@@ -78,7 +78,7 @@ ingredients:
     item: hazelnuts
     note: toasted and chopped
     grams: 35
-    fdcId: 170583
+    fdcId: 170581
     matchConfidence: medium
     cooking: baked
   - raw: 32 g dark chocolate chips
@@ -107,8 +107,8 @@ ingredients:
     item: semisweet chocolate
     note: finely chopped
     grams: 340
-    fdcId: 170272
-    matchConfidence: medium
+    fdcId: 93000498
+    matchConfidence: high
     cooking: baked
   - raw: 681 g cream cheese, at room temperature
     group: Cheesecake Filling
@@ -160,80 +160,79 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 276
-    energyKj: 1154
-    protein_g: 5.3
-    fat_g: 20
-    satFat_g: 9.9
-    carbs_g: 19.5
-    fiber_g: 1.8
-    sugar_g: 13.3
-    sodium_mg: 119
-    availableCarb_g: 17.6
+    energyKcal: 261
+    energyKj: 1091
+    protein_g: 5.1
+    fat_g: 18.7
+    satFat_g: 8.6
+    carbs_g: 20.9
+    fiber_g: 1.4
+    sugar_g: 8.1
+    sodium_mg: 118
+    availableCarb_g: 19.5
   glycemic:
-    gi: 57
+    gi: 54
     gl: 10
-    giBand: medium
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 48
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 18
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.82
   inflammation:
-    score: 0.5
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5.9
-    nr: 22.7
-    lim: 28.5
+    nrf: -3.8
+    nr: 21.2
+    lim: 25
     penalties:
-      satFat: 17.9
-      freeSugar: 8.7
-      sodium: 1.9
+      satFat: 16.5
+      freeSugar: 6.4
+      sodium: 2
     coverage: 0.82
     energySources:
       - name: "cream cheese"
-        pct: 36
+        pct: 38
       - name: "semisweet chocolate"
-        pct: 30
+        pct: 26
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 32
-    manganese: 21
-    selenium: 12
+    manganese: 13
+    copper: 12
     vitA: 11
-    magnesium: 10
+    selenium: 10
   processing:
-    minimallyProcessedPct: 30.1
-    ultraProcessedPct: 34.2
+    minimallyProcessedPct: 31.7
+    ultraProcessedPct: 30.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.358
+    load: 3.336
     ratios:
-      oligos: 0.137
+      oligos: 0.136
       fructose: 2.754
       polyols: 0
-      lactose: 1.072
+      lactose: 1.028
     perServing:
       fructan_g: 0.012
       gos_g: 0.029
       excessFructose_g: 0.413
-      lactose_g: 1.072
+      lactose_g: 1.028
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
@@ -247,6 +246,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -255,6 +255,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

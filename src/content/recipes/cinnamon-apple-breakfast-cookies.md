@@ -99,8 +99,8 @@ ingredients:
     item: Pink Lady apple
     note: grated with the skin
     grams: 100
-    fdcId: 82013192
-    matchConfidence: high
+    fdcId: 84000105
+    matchConfidence: medium
     cooking: baked
   - raw: 60 ml honey
     quantity: 60
@@ -132,15 +132,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 293
-    energyKj: 1225
-    protein_g: 5.6
+    energyKj: 1227
+    protein_g: 5.5
     fat_g: 14.7
     satFat_g: 1.3
     carbs_g: 37.8
     fiber_g: 4.2
     sugar_g: 17.6
     sodium_mg: 28
-    availableCarb_g: 33.6
+    availableCarb_g: 33.5
   glycemic:
     gi: 59
     gl: 20
@@ -154,7 +154,7 @@ nutrition:
     points: 8
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -162,14 +162,14 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 20.6
-    nr: 29.8
-    lim: 9.2
+    nrf: 21.3
+    nr: 30
+    lim: 8.7
     penalties:
-      satFat: 2.7
+      satFat: 2.3
       freeSugar: 6
-      sodium: 0.5
-    coverage: 0.85
+      sodium: 0.4
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 22
@@ -195,18 +195,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.833
+    load: 11.252
     ratios:
       oligos: 0.808
-      fructose: 11.201
-      polyols: 0.227
+      fructose: 10.534
+      polyols: 0.313
       lactose: 0.002
     perServing:
       fructan_g: 0.14
       gos_g: 0.093
-      excessFructose_g: 1.68
+      excessFructose_g: 1.58
       lactose_g: 0.002
-      sorbitol_g: 0.045
+      sorbitol_g: 0.063
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
@@ -233,6 +233,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

@@ -32,8 +32,8 @@ ingredients:
     unit: g
     item: cleaned squid
     grams: 55
-    fdcId: 96127100
-    matchConfidence: high
+    fdcId: 174223
+    matchConfidence: medium
     cooking: boiled
   - raw: pinch of ground white pepper
     group: For the Fish Balls
@@ -197,24 +197,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 425
-    energyKj: 1777
-    protein_g: 41.9
-    fat_g: 10.6
-    satFat_g: 2.1
-    carbs_g: 39.3
+    energyKcal: 431
+    energyKj: 1805
+    protein_g: 42.7
+    fat_g: 10.5
+    satFat_g: 2
+    carbs_g: 40
     fiber_g: 1.8
-    sugar_g: 3.2
-    sodium_mg: 1964
-    availableCarb_g: 37.5
+    sugar_g: 3
+    sodium_mg: 1931
+    availableCarb_g: 38.2
   glycemic:
-    gi: 39
-    gl: 14
+    gi: 38
+    gl: 15
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 73
   nutriScore:
     grade: B
     points: 1
@@ -228,17 +228,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.2
-    nr: 48.9
-    lim: 22.6
+    nrf: 26.3
+    nr: 48.2
+    lim: 21.9
     penalties:
-      satFat: 2.5
+      satFat: 2.4
       freeSugar: 0
-      sodium: 20.1
+      sodium: 19.5
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
-        pct: 30
+        pct: 29
       - name: "fish stock"
         pct: 27
       - name: "skinless haddock fillet"
@@ -246,24 +246,24 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    niacin: 63
-    copper: 43
-    vitB12: 31
-    riboflavin: 24
+    copper: 89
+    niacin: 66
+    vitB12: 40
+    selenium: 36
+    riboflavin: 31
+    vitC: 24
+    phosphorus: 24
     potassium: 24
-    vitC: 23
-    calcium: 23
-    phosphorus: 20
+    calcium: 21
+    choline: 16
     iron: 16
-    selenium: 16
+    zinc: 15
     vitK: 14
+    magnesium: 14
     vitE: 13
-    choline: 13
-    magnesium: 13
-    zinc: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 71.5
+    minimallyProcessedPct: 71.9
     ultraProcessedPct: 0.4
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -299,7 +299,6 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
-    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields

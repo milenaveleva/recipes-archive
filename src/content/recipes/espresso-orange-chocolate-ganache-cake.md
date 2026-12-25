@@ -190,17 +190,17 @@ ingredients:
     note: finely chopped
     grams: 15.4
     milliliters: 29.5736
-    fdcId: 95577573
-    matchConfidence: high
+    fdcId: 170184
+    matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 433
-    energyKj: 1813
+    energyKj: 1812
     protein_g: 4.5
     fat_g: 27.9
     satFat_g: 6.1
-    carbs_g: 47.3
+    carbs_g: 47.2
     fiber_g: 2.7
     sugar_g: 14.9
     sodium_mg: 123
@@ -245,7 +245,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 36
-    vitE: 26
+    vitE: 25
     copper: 19
     magnesium: 16
     iron: 10
@@ -258,10 +258,10 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.343
+    load: 6.347
     ratios:
-      oligos: 0.688
-      fructose: 5.997
+      oligos: 0.687
+      fructose: 6.001
       polyols: 0.001
       lactose: 0.003
     perServing:
@@ -283,7 +283,9 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -293,6 +295,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

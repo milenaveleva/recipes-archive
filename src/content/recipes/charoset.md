@@ -20,8 +20,8 @@ ingredients:
     unit: g
     item: jicama
     grams: 910
-    fdcId: 170073
-    matchConfidence: medium
+    fdcId: 88017609
+    matchConfidence: high
     cooking: raw
   - raw: 192 g toasted walnut halves
     quantity: 192
@@ -86,62 +86,58 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1190
+    energyKcal: 274
+    energyKj: 1147
     protein_g: 5
     fat_g: 16.4
     satFat_g: 1.5
-    carbs_g: 32.4
-    fiber_g: 8.3
-    sugar_g: 18.3
+    carbs_g: 30.1
+    fiber_g: 4.2
+    sugar_g: 20.8
     sodium_mg: 11
-    availableCarb_g: 24.1
+    availableCarb_g: 25.9
   glycemic:
-    gi: 46
+    gi: 44
     gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 67
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 0.97
   inflammation:
-    score: -0.6
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.5
-    nr: 38
-    lim: 4.4
+    score: 2
+    band: poor
+    nrf: 19.6
+    nr: 24.2
+    lim: 4.6
     penalties:
       satFat: 2.8
-      freeSugar: 1.5
+      freeSugar: 1.6
       sodium: 0.2
     coverage: 0.97
     energySources:
       - name: "toasted walnut halves"
-        pct: 59
+        pct: 62
       - name: "raisins"
-        pct: 22
+        pct: 23
       - name: "jicama"
-        pct: 15
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 55
-    manganese: 45
-    vitC: 26
-    magnesium: 14
-    vitB6: 12
-    thiamin: 10
-    iron: 10
+    copper: 49
+    manganese: 42
+    magnesium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -151,15 +147,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.883
+    load: 6.881
     ratios:
-      oligos: 0.618
+      oligos: 0.614
       fructose: 6.574
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.116
-      gos_g: 0.048
+      gos_g: 0.047
       excessFructose_g: 0.986
       lactose_g: 0
       sorbitol_g: 0
@@ -188,6 +184,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method

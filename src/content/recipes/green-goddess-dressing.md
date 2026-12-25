@@ -65,10 +65,10 @@ ingredients:
     unit: tbsp
     item: tarragon
     note: fresh, roughly chopped
-    grams: 9.6
+    grams: 4
     milliliters: 29.5736
-    fdcId: 170937
-    matchConfidence: medium
+    fdcId: 83130857
+    matchConfidence: high
     cooking: raw
   - raw: 2 tbsp spring onion greens, chopped
     quantity: 2
@@ -106,24 +106,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 285
-    protein_g: 4.2
-    fat_g: 3.3
-    satFat_g: 1
-    carbs_g: 5.8
-    fiber_g: 0.5
-    sugar_g: 2.5
-    sodium_mg: 98
-    availableCarb_g: 5.3
+    energyKcal: 60
+    energyKj: 253
+    protein_g: 3.7
+    fat_g: 3.1
+    satFat_g: 0.9
+    carbs_g: 4.7
+    fiber_g: 0.4
+    sugar_g: 2.6
+    sodium_mg: 97
+    availableCarb_g: 4.3
   glycemic:
-    gi: 42
+    gi: 39
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 46
+    measuredGiPct: 58
   nutriScore:
     grade: B
     points: 1
@@ -131,50 +131,48 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
     score: 7
     band: high
-    nrf: 58
-    nr: 71.9
-    lim: 13.9
+    nrf: 46.9
+    nr: 62.2
+    lim: 15.2
     penalties:
-      satFat: 7.2
-      freeSugar: 0.4
-      sodium: 6.3
+      satFat: 7.8
+      freeSugar: 0.5
+      sodium: 7
     coverage: 1
     energySources:
       - name: "Greek yogurt"
-        pct: 40
+        pct: 45
       - name: "oat milk"
-        pct: 20
+        pct: 23
       - name: "garlic-infused olive oil"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 69
-    vitC: 12
-    manganese: 12
-    riboflavin: 10
+    vitC: 11
     vitB12: 10
   processing:
-    minimallyProcessedPct: 73.9
-    ultraProcessedPct: 20
+    minimallyProcessedPct: 70.5
+    ultraProcessedPct: 22.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.045
+    load: 2.044
     ratios:
       oligos: 1.611
       fructose: 0.131
-      polyols: 0.001
+      polyols: 0
       lactose: 0.737
     perServing:
       fructan_g: 0.316
@@ -206,6 +204,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-25"
+updatedAt: "2026-12-25"
 ---
 
 ## Method
