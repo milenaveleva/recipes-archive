@@ -1,6 +1,7 @@
 ---
 title: Coconut Lime Coriander Ice Pops
 description: Sweet-sour Mexican-style ice pops of coconut milk, fresh lime and coriander, either blended together or frozen in swirled layers.
+image: ./images/coconut-lime-coriander-ice-pops.jpg
 imageUrl: https://desireerd.com/wp-content/uploads/2021/03/IMG_0418sm.jpg
 imageAlt: Coconut Lime Coriander Ice Pops
 source:
@@ -41,14 +42,6 @@ ingredients:
     fdcId: 84003192
     matchConfidence: high
     cooking: raw
-  - raw: 65 g honey
-    quantity: 65
-    unit: g
-    item: honey
-    grams: 65
-    fdcId: 169640
-    matchConfidence: high
-    cooking: raw
   - raw: 2 tbsp water
     quantity: 2
     unit: tbsp
@@ -68,85 +61,81 @@ ingredients:
     fdcId: 169103
     matchConfidence: medium
     cooking: raw
-    proxyOk: true
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 285
+    energyKcal: 44
+    energyKj: 182
     protein_g: 0.5
     fat_g: 4.3
     satFat_g: 3.8
-    carbs_g: 8.6
+    carbs_g: 1.9
     fiber_g: 0.1
-    sugar_g: 7.4
+    sugar_g: 0.8
     sodium_mg: 3
-    availableCarb_g: 8.5
+    availableCarb_g: 1.8
   glycemic:
-    gi: 51
-    gl: 4
+    gi: 15
+    gl: 0
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 9
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1.2
-    band: pro-inflammatory
+    score: 0.6
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -23.9
-    nr: 24.3
-    lim: 48.3
+    nrf: -8
+    nr: 37
+    lim: 45
     penalties:
-      satFat: 27.7
-      freeSugar: 20.3
-      sodium: 0.2
+      satFat: 43.4
+      freeSugar: 1.2
+      sodium: 0.3
     coverage: 1
     energySources:
-      - name: "reduced-fat coconut milk"
-        pct: 58
-      - name: "honey"
-        pct: 36
-      - name: "lime juice"
-        pct: 6
+      - name: reduced-fat coconut milk
+        pct: 91
+      - name: lime juice
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 42.2
+    minimallyProcessedPct: 9.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.098
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.287
     ratios:
       oligos: 0.17
-      fructose: 2.825
+      fructose: 0.013
       polyols: 0.188
       lactose: 0
     perServing:
       fructan_g: 0.041
       gos_g: 0.007
-      excessFructose_g: 0.424
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0.038
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
-  computedAt: "2026-12-22"
+  computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -159,6 +148,7 @@ nutrition:
     - NOVA food classification (energy-weighted)
     - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
 createdAt: "2026-12-22"
+updatedAt: "2026-12-25"
 ---
 
 ## Method
