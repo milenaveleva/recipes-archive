@@ -86,6 +86,16 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     cooking: boiled
+  - raw: 1 tsp salt
+    group: Seasoning and oil
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Seasoning and oil
     quantity: 1
@@ -106,7 +116,7 @@ nutrition:
     carbs_g: 48.7
     fiber_g: 10.8
     sugar_g: 14.2
-    sodium_mg: 199
+    sodium_mg: 771
     availableCarb_g: 37
   glycemic:
     gi: 56
@@ -117,26 +127,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 63
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 8
     band: high
-    nrf: 80.6
+    nrf: 74
     nr: 86.6
-    lim: 5.9
+    lim: 12.7
     penalties:
       satFat: 3.6
       freeSugar: 0
-      sodium: 2.3
+      sodium: 9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -215,7 +225,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Preheat the oven to 200 °C. Peel the potatoes and cut them into slices about 0.5 cm thick. Wash the aubergines and slice them into rounds too.
+1. Preheat the oven to 200 °C. Peel the potatoes and cut them into slices about 0.5 cm thick. Wash the aubergines and slice them into rounds too, sprinkle lightly with half the salt and leave for 10 minutes to draw out excess moisture, then pat dry.
 2. Core and deseed the red peppers and cut them into thick strips or slices.
 3. Line a large baking tray with baking paper and spread out the potatoes, aubergine slices and peppers. Drizzle with 3½ tablespoons of the olive oil, sprinkle with half the black pepper, then roast for 20–25 minutes until the vegetables are tender and lightly golden.
 4. While the vegetables roast, heat the remaining 2 tablespoons of olive oil in a frying pan. Add the finely chopped or crushed garlic and fry over medium heat for half a minute until fragrant, taking care not to burn it.

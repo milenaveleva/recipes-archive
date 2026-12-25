@@ -82,6 +82,16 @@ ingredients:
     fdcId: 170591
     matchConfidence: high
     cooking: baked
+  - raw: 1 pinch salt
+    group: Main ingredients
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: grilled
   - raw: 1 pinch black pepper
     group: Main ingredients
     quantity: 1
@@ -102,7 +112,7 @@ nutrition:
     carbs_g: 14.7
     fiber_g: 3.3
     sugar_g: 7
-    sodium_mg: 271
+    sodium_mg: 347
     availableCarb_g: 11.4
   glycemic:
     gi: 14
@@ -113,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -126,13 +136,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.1
+    nrf: 20.5
     nr: 38.5
-    lim: 17.4
+    lim: 18
     penalties:
       satFat: 15.5
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "burrata"
@@ -212,7 +222,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the zucchini and slice lengthways about 0.5 cm thick. Leave for 5–10 minutes, then blot off the released moisture with kitchen paper.
+1. Wash the zucchini and slice lengthways about 0.5 cm thick. Sprinkle with a little salt, leave for 5–10 minutes, then blot off the released moisture with kitchen paper.
 2. Heat a grill pan or outdoor grill. Brush the zucchini slices with 1 tablespoon of the olive oil and grill for 3–4 minutes on each side until nicely striped and just tender.
 3. Toast the pine nuts in a dry frying pan over low heat for 1–2 minutes until golden and fragrant. Watch them, as they burn quickly.
 4. Make the dressing: mix the remaining 2 tablespoons of olive oil with the grated lemon zest, 1 tablespoon of freshly squeezed lemon juice, the crushed garlic and a pinch of freshly ground black pepper.

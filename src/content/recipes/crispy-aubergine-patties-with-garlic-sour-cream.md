@@ -88,6 +88,16 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: fried
+  - raw: 1 tsp salt
+    group: For the patties
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
   - raw: 1 tsp ground black pepper
     group: For the patties
     quantity: 1
@@ -140,7 +150,7 @@ nutrition:
     carbs_g: 35.2
     fiber_g: 10.1
     sugar_g: 11
-    sodium_mg: 433
+    sodium_mg: 1006
     availableCarb_g: 25
   glycemic:
     gi: 45
@@ -151,26 +161,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 57
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 5
     band: moderate
-    nrf: 39.3
+    nrf: 33.4
     nr: 53.9
-    lim: 14.6
+    lim: 20.6
     penalties:
       satFat: 9.3
       freeSugar: 0.7
-      sodium: 4.6
+      sodium: 10.6
     coverage: 1
     energySources:
       - name: "Trappista cheese"
@@ -253,7 +263,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the aubergines, cut them into 1 cm cubes and leave for 10 minutes, then squeeze out the excess liquid. Heat 1 tablespoon of oil in a frying pan and cook the aubergine cubes with the finely chopped onion and 2 cloves of crushed garlic until soft (about 8–10 minutes), then let the mixture cool a little.
+1. Wash the aubergines, cut them into 1 cm cubes, sprinkle with a little salt and leave for 10 minutes, then squeeze out the excess liquid. Heat 1 tablespoon of oil in a frying pan and cook the aubergine cubes with the finely chopped onion and 2 cloves of crushed garlic until soft (about 8–10 minutes), then let the mixture cool a little.
 2. Put the cooled aubergine mixture into a bowl and lightly mash it with a fork. Add the beaten eggs, grated Trappista cheese, chopped parsley, sweet paprika and pepper, then mix in the breadcrumbs until you have a mixture that holds its shape well.
 3. With wet hands, shape the mixture into palm-sized patties. Heat the frying oil in a large frying pan and fry the patties over medium heat until golden and crisp on both sides (3–4 minutes per side).
 4. Stir the plant-based sour cream smooth with the remaining clove of crushed garlic and a pinch of pepper. Serve the hot, crispy aubergine patties with the cold garlic dip, a fresh seasonal salad and crusty whole-wheat bread.

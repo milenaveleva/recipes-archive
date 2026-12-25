@@ -105,6 +105,16 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
+  - raw: 1 pinch salt
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
   - raw: 1 pinch ground black pepper
     group: Pantry staples
     quantity: 1
@@ -125,7 +135,7 @@ nutrition:
     carbs_g: 55.7
     fiber_g: 7.4
     sugar_g: 15.2
-    sodium_mg: 1647
+    sodium_mg: 1723
     availableCarb_g: 48.2
   glycemic:
     gi: 39
@@ -149,13 +159,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.2
+    nrf: 17.8
     nr: 42.9
-    lim: 24.7
+    lim: 25.1
     penalties:
       satFat: 15.6
       freeSugar: 0.5
-      sodium: 8.6
+      sodium: 9
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -238,7 +248,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Coarsely grate the cucumber and leave for 5 minutes, then squeeze out the excess liquid thoroughly by hand.
+1. Coarsely grate the cucumber, salt lightly and leave for 5 minutes, then squeeze out the excess liquid thoroughly by hand.
 2. In a bowl, mix the squeezed cucumber, Greek yogurt, crushed garlic, finely chopped dill, lemon juice, a little olive oil and freshly ground black pepper. Chill until serving.
 3. Halve or quarter the cherry tomatoes and slice the red onion into thin half-moons.
 4. Slice the halloumi about 1 cm thick. Heat a little olive oil in a frying pan over a medium-high heat and fry the slices for 2–3 minutes per side until golden and crisp.

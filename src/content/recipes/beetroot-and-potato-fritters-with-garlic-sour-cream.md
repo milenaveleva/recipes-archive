@@ -69,6 +69,16 @@ ingredients:
     fdcId: 170928
     matchConfidence: medium
     cooking: fried
+  - raw: 1 tsp salt
+    group: Fritters
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Fritters
     quantity: 1
@@ -120,7 +130,7 @@ nutrition:
     carbs_g: 42.8
     fiber_g: 8.3
     sugar_g: 9.8
-    sodium_mg: 164
+    sodium_mg: 736
     availableCarb_g: 34.5
   glycemic:
     gi: 69
@@ -131,26 +141,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 69
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 7
-    band: high
-    nrf: 53
+    score: 6
+    band: moderate
+    nrf: 45.7
     nr: 58.1
-    lim: 5.1
+    lim: 12.4
     penalties:
       satFat: 3
       freeSugar: 0
-      sodium: 2.1
+      sodium: 9.5
     coverage: 1
     energySources:
       - name: "sunflower oil, for frying"
@@ -229,7 +239,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash and peel the beetroot and potatoes, then grate them on the coarse side of a grater. Leave in a bowl for 10 minutes.
+1. Wash and peel the beetroot and potatoes, then grate them on the coarse side of a grater. Salt lightly and leave in a bowl for 10 minutes.
 2. Squeeze the grated vegetables firmly by hand to remove as much liquid as possible. This is what makes the fritters crisp.
 3. Add 2 crushed garlic cloves (keep the third for serving), the eggs, flour, marjoram and ground black pepper to the squeezed vegetables and mix well.
 4. Heat the sunflower oil in a frying pan over medium-high heat. Drop small heaps of the mixture into the hot oil with a tablespoon and flatten them to about 1 cm with the back of the spoon.

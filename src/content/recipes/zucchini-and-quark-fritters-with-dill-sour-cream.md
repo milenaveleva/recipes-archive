@@ -60,6 +60,16 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: fried
+  - raw: 1 pinch salt
+    group: Seasoning and frying
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Seasoning and frying
     quantity: 1
@@ -111,7 +121,7 @@ nutrition:
     carbs_g: 24.1
     fiber_g: 3.9
     sugar_g: 4.4
-    sodium_mg: 85
+    sodium_mg: 123
     availableCarb_g: 20.2
   glycemic:
     gi: 51
@@ -135,13 +145,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
+    nrf: 33.7
     nr: 43.9
-    lim: 9.8
+    lim: 10.2
     penalties:
       satFat: 8.7
       freeSugar: 0
-      sodium: 1
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -220,7 +230,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Coarsely grate the zucchini and leave for 10 minutes, then squeeze out the excess liquid thoroughly.
+1. Coarsely grate the zucchini, sprinkle with a pinch of salt and leave for 10 minutes, then squeeze out the excess liquid thoroughly.
 2. In a bowl, mix the squeezed zucchini, the quark, eggs, flour and crushed garlic. Season with black pepper.
 3. Heat the sunflower oil in a frying pan. Drop tablespoons of the mixture into the pan and fry over a medium heat until golden on both sides (about 3–4 minutes per side). Drain on kitchen paper.
 4. Mix the sour cream with the finely chopped dill. Serve the warm, crisp fritters with the cool dill dip.

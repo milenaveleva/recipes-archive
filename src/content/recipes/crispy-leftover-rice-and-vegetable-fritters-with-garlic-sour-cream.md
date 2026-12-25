@@ -127,6 +127,16 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
+  - raw: 1 tsp salt
+    group: Seasoning, frying and garlic dip
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
   - raw: 1 pinch black pepper
     group: Seasoning, frying and garlic dip
     quantity: 1
@@ -147,7 +157,7 @@ nutrition:
     carbs_g: 36.3
     fiber_g: 4.2
     sugar_g: 4.5
-    sodium_mg: 313
+    sodium_mg: 885
     availableCarb_g: 32.1
   glycemic:
     gi: 60
@@ -158,26 +168,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 86
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
-    band: moderate
-    nrf: 33.3
+    score: 4
+    band: low
+    nrf: 26.9
     nr: 46.6
-    lim: 13.2
+    lim: 19.7
     penalties:
       satFat: 9.5
       freeSugar: 0.2
-      sodium: 3.5
+      sodium: 10
     coverage: 1
     energySources:
       - name: "trappista cheese"
@@ -189,7 +199,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 63
+    manganese: 64
     vitK: 59
     selenium: 38
     phosphorus: 29
@@ -200,8 +210,8 @@ nutrition:
     zinc: 24
     vitB6: 22
     thiamin: 20
+    calcium: 20
     vitC: 19
-    calcium: 19
     magnesium: 19
     niacin: 18
     pantothenicAcid: 18
@@ -261,7 +271,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cook the brown rice in plenty of boiling water until tender; drain.
-2. Coarsely grate the zucchini and the carrot. Leave for 5 minutes, then squeeze out the excess liquid thoroughly so the fritters fry up perfectly crisp.
+2. Coarsely grate the zucchini and the carrot. Salt the zucchini lightly, leave for 5 minutes, then squeeze out the excess liquid thoroughly so the fritters fry up perfectly crisp.
 3. Finely chop the onion and the fresh parsley. Crush 2 cloves of garlic for the fritter mixture and set the third aside for the garlic sour-cream dip.
 4. In a large mixing bowl, combine the leftover cooked rice with the squeezed zucchini, grated carrot, onion, parsley and grated Trappista cheese.
 5. Add the eggs, the flour and the breadcrumbs, then season with freshly ground black pepper. Mix well and shape the mixture into flat, palm-sized patties.

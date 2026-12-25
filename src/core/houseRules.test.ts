@@ -498,6 +498,40 @@ describe('the house cooks without salt', () => {
     expect(normalizeRecipe(salty, foodById).value.steps).toEqual(['Simmer the tomatoes for 20 minutes.', 'Season with pepper.']);
   });
 
+  const brined: NormalizableRecipe = {
+    title: 'Whole roasted sea bass',
+    course: 'Main Course',
+    servings: 4,
+    ingredients: [
+      { raw: '2 whole sea bass' },
+      { raw: '140 g salt, for the brine', fdcId: 94402918 },
+      { raw: 'salt, to taste', fdcId: 94402918 },
+    ],
+    steps: [
+      'Dissolve 140 g salt in 2 litres of water and leave the fish in it for 3 hours. Season the vegetables with salt.',
+      'Season with salt and pepper and serve.',
+    ],
+  };
+  const body = (steps: string[]) => `## Method\n\n${steps.map((s, i) => `${i + 1}. ${s}`).join('\n')}\n`;
+
+  it('keeps the salt a technique uses: the brine line and sentence stay, the seasoning goes', () => {
+    const r = normalizeRecipe(brined, foodById);
+    expect(r.value.ingredients.map((l) => l.raw)).toEqual(['2 whole sea bass', '140 g salt, for the brine']);
+    expect(r.value.steps).toEqual(['Dissolve 140 g salt in 2 litres of water and leave the fish in it for 3 hours.', 'Season with pepper and serve.']);
+  });
+
+  it('passes the gate for a technique salt line and flags a seasoning one beside it', () => {
+    const issues = checkHouseRules(recipeOf(brined, body(brined.steps!)), foodById).filter((i) => i.code === 'SALT');
+    expect(issues.map((i) => i.ingredientIndex)).toEqual([2]);
+    const fixed = normalizeRecipe(brined, foodById).value;
+    expect(codes(recipeOf(fixed, body(fixed.steps!)))).not.toContain('SALT');
+  });
+
+  it('flags the same line when the method only seasons', () => {
+    const plain = { ...brined, steps: ['Season the fish with salt and roast it for 25 minutes.'] };
+    expect(checkHouseRules(recipeOf(plain, body(plain.steps)), foodById).filter((i) => i.code === 'SALT')).toHaveLength(2);
+  });
+
   it('cooks a dry staple in unsalted water', () => {
     const r = normalizeRecipe({ title: 'Bowl', course: 'Main Course', servings: 2, ingredients: [{ raw: '300 g cooked brown rice' }] }, foodById);
     expect(r.value.steps!.join(' ')).not.toMatch(/\bsalt/i);

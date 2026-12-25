@@ -74,6 +74,15 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
+  - raw: 1 tsp salt
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
   - raw: 1 tsp ground black pepper
     quantity: 1
     unit: tsp
@@ -100,7 +109,7 @@ nutrition:
     carbs_g: 36.2
     fiber_g: 3.4
     sugar_g: 6.2
-    sodium_mg: 33
+    sodium_mg: 605
     availableCarb_g: 32.8
   glycemic:
     gi: 63
@@ -112,25 +121,25 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 44.8
+    nrf: 35.8
     nr: 49.9
-    lim: 5.1
+    lim: 14.2
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 0.5
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "new potatoes"
@@ -209,7 +218,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Wash the new potatoes well, then boil them in water until tender, about 15–20 minutes. Drain, let them cool a little, then cut into bite-sized pieces or halves.
-2. Grate the cucumber on the coarse side of a grater and leave for 10 minutes. Then squeeze out the excess moisture thoroughly by hand.
+2. Grate the cucumber on the coarse side of a grater, salt it lightly and leave for 10 minutes. Then squeeze out the excess moisture thoroughly by hand.
 3. In a bowl, mix the Greek yogurt, the crushed garlic, the finely chopped dill, the olive oil, the lemon juice and the freshly ground black pepper.
 4. Fold the squeezed cucumber and the thinly sliced red onion into the yogurt dressing.
 5. Finally fold in the cooled potatoes gently so the dressing coats them evenly. Chill for at least 30 minutes before serving so the flavours come together.

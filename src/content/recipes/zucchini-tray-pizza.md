@@ -74,6 +74,16 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
+  - raw: 1 tsp salt
+    group: For the dough
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
   - raw: 1 medium zucchini
     group: For the topping
     quantity: 1
@@ -157,7 +167,7 @@ nutrition:
     carbs_g: 80.7
     fiber_g: 10.3
     sugar_g: 5.4
-    sodium_mg: 408
+    sodium_mg: 980
     availableCarb_g: 70.4
   glycemic:
     gi: 57
@@ -168,8 +178,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 2
   nutriScore:
-    grade: C
-    points: 5
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -181,13 +191,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.5
+    nrf: 14.6
     nr: 32.3
-    lim: 14.7
+    lim: 17.7
     penalties:
       satFat: 12.2
       freeSugar: 0.4
-      sodium: 2.1
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
@@ -268,7 +278,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. First make the dough: weigh both spelt flours into a large bowl and make a well in the middle. Pour in 200 ml lukewarm water, add the honey and crumble in the fresh yeast. Leave for 5-10 minutes until the yeast is foamy. Then add 2 tbsp oil and knead into a smooth dough. Cover with a tea towel and leave to rise for 20-30 minutes.
-2. Meanwhile, slice the zucchini thinly into a clean bowl and leave it for 5-8 minutes to release its juices. Peel and crush the garlic, then mix it with the cream cheese. Season with pepper. Squeeze the zucchini well and pour off the excess liquid.
+2. Meanwhile, slice the zucchini thinly into a clean bowl, salt it and leave it for 5-8 minutes to release its juices. Peel and crush the garlic, then mix it with the cream cheese. Season with pepper. Squeeze the zucchini well and pour off the excess liquid.
 3. About 10 minutes before the dough has finished rising, preheat the oven to 210 °C. Line a baking tray with baking paper.
 4. Roll or press the risen dough out on the tray, then pre-bake it for 10 minutes at 200-210 °C. Take it out, spread it with the garlic cream cheese, arrange the zucchini slices on top and drizzle with 2 tbsp olive oil. Return to the oven for another 12 minutes. Meanwhile, tear the mozzarella into small pieces.
 5. When the time is up, take out the pizza, scatter over the mozzarella and return it for another 2-3 minutes until the cheese has melted nicely.

@@ -80,6 +80,16 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
+  - raw: 1 tsp salt
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
   - raw: 1 pinch ground black pepper
     group: Ingredients
     quantity: 1
@@ -119,7 +129,7 @@ nutrition:
     carbs_g: 15.5
     fiber_g: 6.3
     sugar_g: 8.4
-    sodium_mg: 844
+    sodium_mg: 1416
     availableCarb_g: 9
   glycemic:
     gi: 13
@@ -131,7 +141,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -141,15 +151,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 3
-    band: low
-    nrf: 21.5
-    nr: 45.3
-    lim: 23.9
+    score: 2
+    band: poor
+    nrf: 15.7
+    nr: 45.4
+    lim: 29.6
     penalties:
       satFat: 15.4
       freeSugar: 0
-      sodium: 8.5
+      sodium: 14.3
     coverage: 1
     energySources:
       - name: "halloumi"
@@ -229,7 +239,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C (180 °C fan). Wash the aubergines, trim the ends, then cut them into rounds or lengthways slices about 1.5–2 cm thick.
-2. Leave on a clean tea towel or kitchen paper for 10 minutes, then pat off the excess moisture.
+2. Sprinkle the aubergine slices lightly with half the salt and leave on a clean tea towel or kitchen paper for 10 minutes, then pat off the excess moisture.
 3. Wash and halve the cherry tomatoes. Crush or thinly slice the garlic cloves. Cut the halloumi into slices about 0.5 cm thick.
 4. Grease a large baking tin with 1 tablespoon of the olive oil. Arrange the aubergine slices side by side in it.
 5. Scatter the halved cherry tomatoes, the crushed garlic and the olives between and over the slices.

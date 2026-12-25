@@ -77,6 +77,15 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -96,7 +105,7 @@ nutrition:
     carbs_g: 6.2
     fiber_g: 0.7
     sugar_g: 4.3
-    sodium_mg: 32
+    sodium_mg: 57
     availableCarb_g: 5.4
   glycemic:
     gi: 12
@@ -118,15 +127,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.5
+    score: 4
+    band: low
+    nrf: 31.6
     nr: 44.1
-    lim: 11.5
+    lim: 12.5
     penalties:
       satFat: 10.2
       freeSugar: 0.1
-      sodium: 1.2
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "Greek yogurt"
@@ -196,6 +205,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Peel and grate the cucumber. Put it in a sieve set over a bowl and leave to drain for about 2 hours to remove the excess moisture.
+1. Peel and grate the cucumber. Put it in a sieve set over a bowl, sprinkle with a little salt and leave to drain for about 2 hours to remove the excess moisture.
 2. In a bowl, mix the Greek yogurt with the olive oil, the lemon juice, the crushed garlic and the finely chopped mint and chives. Season with pepper to taste.
 3. Finally, add the drained cucumber and mix well. Chill before serving so the flavours come together.

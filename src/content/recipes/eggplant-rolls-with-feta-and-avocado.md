@@ -84,6 +84,15 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: high
+    cooking: fried
 nutrition:
   perServing:
     energyKcal: 412
@@ -94,7 +103,7 @@ nutrition:
     carbs_g: 14.1
     fiber_g: 7.9
     sugar_g: 6.4
-    sodium_mg: 1447
+    sodium_mg: 1498
     availableCarb_g: 6
   glycemic:
     gi: 10
@@ -115,15 +124,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.8
+    nrf: 8.3
     nr: 39.9
-    lim: 31.1
+    lim: 31.7
     penalties:
       satFat: 15.9
       freeSugar: 0
-      sodium: 15.3
+      sodium: 15.8
     coverage: 0.94
     energySources:
       - name: "feta cheese"
@@ -202,7 +211,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Wash the eggplants and cut them into 3–4 mm thick slices. Season the slices lightly with pepper.
+1. Wash the eggplants and cut them into 3–4 mm thick slices. Lay out the slices, salt them and let rest for 15 minutes to draw out moisture. Then pat the slices dry with paper towels and season lightly with pepper.
 2. Brush a pan with a little olive oil and heat it. Fry both sides of the eggplant slices until golden brown.
 3. Cut the feta into 0.5 cm thick sticks. Halve the olives lengthwise. Halve the avocado, remove the pit, peel and slice it.
 4. Place a piece of cheese, a slice of avocado and half an olive on each fried eggplant slice. Roll up tightly. Sprinkle the finished rolls with grated Parmesan and chopped parsley. Serve immediately cold, or bake them under the grill for 2 minutes. Excellent as a standalone appetizer or as a main course with a side.

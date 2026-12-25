@@ -77,6 +77,15 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -96,7 +105,7 @@ nutrition:
     carbs_g: 42.5
     fiber_g: 8.3
     sugar_g: 14.2
-    sodium_mg: 351
+    sodium_mg: 428
     availableCarb_g: 34.2
   glycemic:
     gi: 58
@@ -120,13 +129,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.3
+    nrf: 47.5
     nr: 57.1
-    lim: 8.8
+    lim: 9.6
     penalties:
       satFat: 4.3
       freeSugar: 1
-      sodium: 3.5
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -206,7 +215,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and have a small baking tray ready. Tear the bread into small pieces, spread them on the tray and drizzle with two tablespoons of olive oil. Bake for 10 minutes, or until completely crisp and golden. Leave to cool.
-2. Meanwhile, cut the tomatoes into pieces of different sizes and put them in a bowl. Mix well and leave for 10 minutes to release their juices.
+2. Meanwhile, cut the tomatoes into pieces of different sizes and put them in a bowl. Salt them generously, mix well and leave for 10 minutes to release their juices.
 3. In a separate bowl, mix the red onion sliced into half-moons, the finely chopped garlic, the vinegar and a pinch of pepper. Pour in the juice released by the tomatoes and the remaining olive oil and mix the dressing well.
 4. Add the chopped or torn basil and the sliced sun-dried tomatoes to the tomatoes, pour over the dressing and toss.
 5. Add the tomato mixture to the toasted bread on the tray or in a large bowl and mix everything well. Serve straight away, while the bread is still crisp.

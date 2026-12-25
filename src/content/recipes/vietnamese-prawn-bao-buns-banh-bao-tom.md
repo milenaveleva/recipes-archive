@@ -58,6 +58,16 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: steamed
+  - raw: 1 pinch fine salt
+    group: Steamed bao dough
+    quantity: 1
+    unit: pinch
+    item: fine salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: steamed
   - raw: 400 g prawns
     group: Lemongrass-chilli stir-fried prawns
     quantity: 400
@@ -207,7 +217,7 @@ nutrition:
     carbs_g: 65.8
     fiber_g: 9.3
     sugar_g: 8
-    sodium_mg: 742
+    sodium_mg: 781
     availableCarb_g: 56.5
   glycemic:
     gi: 63
@@ -231,13 +241,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
+    nrf: 41
     nr: 51.4
-    lim: 10.1
+    lim: 10.4
     penalties:
       satFat: 1.6
       freeSugar: 2
-      sodium: 6.5
+      sodium: 6.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -321,7 +331,7 @@ createdAt: "2026-11-14"
 1. **Preparing and proving the bao dough:** In a bowl, mix 170 ml lukewarm water with the yeast and honey, then let stand for 5 minutes until it foams slightly.
 2. In a large mixing bowl, combine the whole-wheat flour and baking powder. Pour in the yeast water and knead into a smooth, elastic dough in about 8-10 minutes. Cover with a clean tea towel and prove in a warm place for 1 hour until doubled in size.
 3. Divide the risen dough into 8 equal parts. Shape them into balls, then roll them out into slightly oval shapes. Brush the surface thinly with sunflower oil, fold in half with a small piece of baking paper between the halves, and let rise for another 15 minutes.
-4. **Steaming and preparing the prawns:** Cut the carrot and long cucumber into thin matchsticks. Toss them in a small bowl with the rice vinegar, and set aside to pickle. In another small bowl, mix the Greek yogurt with the sriracha sauce.
+4. **Steaming and preparing the prawns:** Cut the carrot and long cucumber into thin matchsticks. Toss them in a small bowl with the rice vinegar, a pinch of salt, and set aside to pickle. In another small bowl, mix the Greek yogurt with the sriracha sauce.
 5. Place the bao buns in a steamer or bamboo steamer and steam them over boiling water for 10-12 minutes. Do not open the lid while steaming so the buns do not collapse.
 6. Remove the woody outer layer of the lemongrass and chop the white inner part finely together with the garlic and chilli. In a hot frying pan, heat sunflower oil, fry the fragrant aromatics for 1 minute, then add the cleaned prawns. Drizzle with the fish sauce, soy sauce and sesame oil, then fry over high heat for 3-4 minutes until the prawns are pink and crisp-tender.
 7. **Assembly and serving:** Open up the warm steamed bao buns and spread the insides with the spicy sriracha yogurt sauce.

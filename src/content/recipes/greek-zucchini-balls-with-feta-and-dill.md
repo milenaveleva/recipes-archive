@@ -108,6 +108,16 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
+  - raw: 1 pinch salt
+    group: Zucchini balls
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Zucchini balls
     quantity: 1
@@ -128,7 +138,7 @@ nutrition:
     carbs_g: 28.4
     fiber_g: 5.2
     sugar_g: 4.7
-    sodium_mg: 813
+    sodium_mg: 851
     availableCarb_g: 23.2
   glycemic:
     gi: 60
@@ -152,13 +162,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.3
+    nrf: 29.7
     nr: 52.4
-    lim: 22.2
+    lim: 22.7
     penalties:
       satFat: 10.8
       freeSugar: 0.4
-      sodium: 10.9
+      sodium: 11.4
     coverage: 1
     energySources:
       - name: "feta cheese"
@@ -241,7 +251,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Grate the zucchini on the coarse side of a grater and leave for 10–15 minutes. Then squeeze out the excess liquid thoroughly in a clean tea towel or sieve.
+1. Grate the zucchini on the coarse side of a grater, sprinkle with a pinch of salt and leave for 10–15 minutes. Then squeeze out the excess liquid thoroughly in a clean tea towel or sieve.
 2. Finely chop the spring onions, dill and mint, and crush the garlic cloves. Crumble the feta.
 3. In a bowl, mix the squeezed zucchini with the crumbled feta, the herbs, spring onions and garlic. Add the egg, flour and breadcrumbs, season with pepper and mix into an even mixture.
 4. Shape the mixture into walnut-sized balls. Heat the olive oil in a frying pan over medium heat and fry the balls for 3–4 minutes on each side until golden brown. Drain on kitchen paper and serve with fresh tzatziki.

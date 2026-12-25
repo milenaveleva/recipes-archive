@@ -1,6 +1,6 @@
 ---
 title: Glazed Tofu Steaks
-description: Thick slabs of firm tofu soaked briefly in hot water, seared until crisp and finished in a sticky soy, honey and tomato glaze.
+description: Thick slabs of firm tofu soaked briefly in hot salted water, seared until crisp and finished in a sticky soy, honey and tomato glaze.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/11/TofuSteaks_6679-e1699305347988.jpg
 imageAlt: Glazed Tofu Steaks
 source:
@@ -25,6 +25,17 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tbsp salt
+    group: Brine
+    quantity: 2
+    unit: tbsp
+    item: salt
+    grams: 36
+    milliliters: 29.5736
+    fdcId: 94402918
+    matchConfidence: medium
+    eatenFraction: 0.1
     cooking: boiled
   - raw: 680 g extra-firm tofu
     group: Brine
@@ -94,7 +105,7 @@ nutrition:
     carbs_g: 11.8
     fiber_g: 4.2
     sugar_g: 8.2
-    sodium_mg: 520
+    sodium_mg: 863
     availableCarb_g: 7.7
   glycemic:
     gi: 36
@@ -106,24 +117,24 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: A
-    points: -4
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
     band: high
-    nrf: 61
+    nrf: 56.6
     nr: 75.4
-    lim: 14.4
+    lim: 18.9
     penalties:
       satFat: 4.4
       freeSugar: 3.4
-      sodium: 6.7
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -179,6 +190,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -190,7 +202,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring the water to the boil in a small pan and until it dissolves.
+1. Bring the water to the boil in a small pan and stir in the salt until it dissolves.
 2. Cut each tofu block horizontally through the middle to make two thinner slabs (cut them into triangles too if you like) and lay them in a shallow heatproof dish.
 3. Pour the hot brine over the tofu and leave it for 10 minutes, turning the pieces halfway if they are not fully covered.
 4. In the meantime, whisk the soy sauce, honey, vinegar and tomato paste together in a small bowl.

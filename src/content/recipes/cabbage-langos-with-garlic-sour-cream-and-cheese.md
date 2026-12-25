@@ -92,6 +92,16 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
+  - raw: 1 tsp salt
+    group: Ingredients
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Ingredients
     quantity: 1
@@ -135,7 +145,7 @@ nutrition:
     carbs_g: 99
     fiber_g: 16.9
     sugar_g: 4.7
-    sodium_mg: 378
+    sodium_mg: 951
     availableCarb_g: 82
   glycemic:
     gi: 67
@@ -146,8 +156,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -159,13 +169,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.5
+    nrf: 33.5
     nr: 44.1
-    lim: 7.6
+    lim: 10.6
     penalties:
       satFat: 5.5
       freeSugar: 0.2
-      sodium: 2
+      sodium: 5
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -247,7 +257,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Grate the cabbage on the coarse side of a grater and leave for 15 minutes to release its juices. Then squeeze out the excess liquid thoroughly.
+1. Grate the cabbage on the coarse side of a grater, sprinkle with 1 teaspoon salt and leave for 15 minutes to release its juices. Then squeeze out the excess liquid thoroughly.
 2. Heat 2 tablespoons sunflower oil in a frying pan, add the squeezed cabbage and drizzle with 1 teaspoon honey and add freshly ground black pepper. Fry over medium heat for about 15 minutes until golden and caramelised, then take off the heat and leave to cool completely.
 3. Warm 250 ml water until lukewarm, crumble in the fresh yeast with a pinch of honey and leave for 10 minutes to activate.
 4. Sift the flour into a large bowl. Pour in the activated yeast, then add the cooled fried cabbage as well. Knead into a soft, elastic dough, cover with a tea towel and leave to rise in a warm place for 45–50 minutes, until doubled in size.

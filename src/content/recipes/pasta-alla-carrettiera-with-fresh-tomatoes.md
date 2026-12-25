@@ -60,6 +60,16 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: raw
+  - raw: 1 pinch salt
+    group: Pantry
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
   - raw: 60 g aged pecorino, grated
     group: To serve
     quantity: 60
@@ -90,7 +100,7 @@ nutrition:
     carbs_g: 63.4
     fiber_g: 8.8
     sugar_g: 4.9
-    sodium_mg: 340
+    sodium_mg: 378
     availableCarb_g: 54.6
   glycemic:
     gi: 48
@@ -114,13 +124,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.5
+    nrf: 26.2
     nr: 34.9
-    lim: 8.4
+    lim: 8.7
     penalties:
       satFat: 5.4
       freeSugar: 0
-      sodium: 2.9
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
@@ -200,7 +210,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Dice the tomatoes finely. Crush the garlic or slice it thinly, slice the chilli into rings and chop the parsley.
-2. In a large bowl mix the diced tomatoes, garlic, chilli and olive oil. Leave at room temperature for 10–15 minutes so the flavours come together and the tomatoes release their juices.
+2. In a large bowl mix the diced tomatoes, garlic, chilli, olive oil and salt. Leave at room temperature for 10–15 minutes so the flavours come together and the tomatoes release their juices.
 3. Bring a large pot of water to a rolling boil, add the spaghetti and cook it 1 minute less than the packet says, until al dente.
 4. Drain the spaghetti, keeping a little of the cooking water, and toss it straight away into the marinated tomato mixture. The hot pasta gently warms the raw vegetables and releases their aroma. Add 1–2 tbsp of the cooking water if needed.
 5. Sprinkle with the freshly grated pecorino and the chopped parsley, toss and serve immediately.

@@ -164,4 +164,4 @@ createdAt: "2026-12-22"
 1. Slice the cucumber thinly and put it in a serving bowl.
 2. Add the yoghurt, chives and dill and stir, then mix in the vinegar.
 3. Chill until it is time to eat.
-4. For a less watery salad, on a tray, leave for 20 minutes, repeat once, then pour off the liquid and pat the slices dry before dressing them.
+4. For a less watery salad, salt the cucumber slices on a tray, leave for 20 minutes, repeat once, then pour off the liquid and pat the slices dry before dressing them.

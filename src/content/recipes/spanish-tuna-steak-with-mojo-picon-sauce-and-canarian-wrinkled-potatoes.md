@@ -1,6 +1,6 @@
 ---
 title: Spanish Tuna Steak with Mojo Picón Sauce and Canarian Wrinkled Potatoes
-description: Seared tuna steaks served with Canary Islands wrinkled potatoes and a spicy red mojo picón sauce, a premium fish dinner in 25 minutes.
+description: Seared tuna steaks served with Canary Islands salted wrinkled potatoes and a spicy red mojo picón sauce, a premium fish dinner in 25 minutes.
 image: ./images/spanish-tuna-steak-with-mojo-picon-sauce-and-canarian-wrinkled-potatoes.jpg
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_14780_1794550103397_spanish-tuna-steak-with-mojo-picon_38c8dd6d.jpg
 imageAlt: Spanish Tuna Steak with Mojo Picón Sauce and Canarian Wrinkled Potatoes
@@ -100,6 +100,16 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
+  - raw: 1 tsp fine salt
+    group: Mojo picón spices and pantry
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6.1
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
   - raw: 1 tsp ground black pepper
     group: Mojo picón spices and pantry
     quantity: 1
@@ -138,7 +148,7 @@ nutrition:
     carbs_g: 57.3
     fiber_g: 8.1
     sugar_g: 8.2
-    sodium_mg: 92
+    sodium_mg: 1256
     availableCarb_g: 48
   glycemic:
     gi: 58
@@ -150,25 +160,25 @@ nutrition:
     measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 8
     band: high
-    nrf: 82.3
+    nrf: 74.7
     nr: 86.3
-    lim: 4
+    lim: 11.7
     penalties:
       satFat: 3.2
       freeSugar: 0.2
-      sodium: 0.6
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -253,8 +263,8 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. **Making the wrinkled potatoes (Papas arrugadas):** Wash the new potatoes thoroughly but do not peel them. Put them in a saucepan, add just enough water to cover. Cook over medium heat for 15–20 minutes until the potatoes are completely soft. Pour off the water, then put the pan back on the hot stove over low heat. Shake gently for 1–2 minutes until the moisture has completely evaporated and the skins become wrinkled.
+1. **Making the salted wrinkled potatoes (Papas arrugadas):** Wash the new potatoes thoroughly but do not peel them. Put them in a saucepan, add just enough water to cover and add 1 teaspoon of salt. Cook over medium heat for 15–20 minutes until the potatoes are completely soft. Pour off the water, then put the pan back on the hot stove over low heat. Shake gently for 1–2 minutes until the moisture has completely evaporated, the characteristic white salt layer of the Canaries appears on the potato skins and the skins become wrinkled.
 2. **Making the Canarian red mojo picón sauce:** Wash the kápia peppers and the red chilli, remove the stems and chop coarsely (if you want milder heat, remove the chilli's ribs and seeds). Peel the garlic cloves. Put the chopped kápia peppers, chilli, garlic, smoked paprika, ground cumin, white wine vinegar and 40 ml of extra virgin olive oil in a chopper. Blend until creamy, but keep a nice rustic texture.
-3. **Pan-searing the tuna steak and serving:** Pat the fresh tuna steaks thoroughly dry with a paper towel. Gently rub both sides with freshly ground black pepper. Heat a frying pan until smoking with the remaining 20 ml of olive oil. Place the tuna steaks in the hot pan. Cook both sides over intense heat for exactly 1½–2 minutes so the outside gets a golden brown crust while the inside stays juicy and a nice pink (medium-rare). Slice the rested tuna on the diagonal. Serve with the hot wrinkled new potatoes, spoon a generous amount of the spicy mojo picón sauce alongside, sprinkle with fresh chopped parsley and serve with fresh lemon wedges.
+3. **Pan-searing the tuna steak and serving:** Pat the fresh tuna steaks thoroughly dry with a paper towel. Gently rub both sides with freshly ground black pepper. Heat a frying pan until smoking with the remaining 20 ml of olive oil. Place the tuna steaks in the hot pan. Cook both sides over intense heat for exactly 1½–2 minutes so the outside gets a golden brown crust while the inside stays juicy and a nice pink (medium-rare). Slice the rested tuna on the diagonal. Serve with the hot, salt-crusted new potatoes, spoon a generous amount of the spicy mojo picón sauce alongside, sprinkle with fresh chopped parsley and serve with fresh lemon wedges.
 4. The real secret of tuna steak is quick, hot searing: do not overcook it, keep it silky and pink inside, because overcooked tuna dries out easily.
 5. Mojo picón sauce keeps well in the fridge, sealed, for 4–5 days; it is a fantastic dip not only for fish, but also for roasted vegetables or potatoes.

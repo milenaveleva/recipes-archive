@@ -108,6 +108,17 @@ ingredients:
     fdcId: 167746
     matchConfidence: high
     cooking: raw
+  - raw: 1 tsp salt (most for the zucchini, a pinch for the dip)
+    group: Pantry staples
+    quantity: 1
+    unit: tsp
+    item: salt
+    note: most for the zucchini, a pinch for the dip
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
 nutrition:
   perServing:
     energyKcal: 509
@@ -118,7 +129,7 @@ nutrition:
     carbs_g: 57.5
     fiber_g: 9.5
     sugar_g: 7.8
-    sodium_mg: 420
+    sodium_mg: 992
     availableCarb_g: 48.1
   glycemic:
     gi: 65
@@ -129,25 +140,25 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 90
   nutriScore:
-    grade: A
-    points: 0
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 44.5
-    nr: 52.3
-    lim: 7.9
+    nrf: 39.6
+    nr: 52.4
+    lim: 12.8
     penalties:
       satFat: 3.2
       freeSugar: 1.1
-      sodium: 3.6
+      sodium: 8.5
     coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
@@ -227,7 +238,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the zucchini, dry them thoroughly, then cut them into batons about 6 cm long and 1 cm wide. Leave to stand for 20 minutes. Then pat off the released moisture with kitchen paper.
+1. Wash the zucchini, dry them thoroughly, then cut them into batons about 6 cm long and 1 cm wide. Salt them (use about 5 g salt) and leave to stand for 20 minutes. Then pat off the released moisture with kitchen paper.
 2. Heat plenty of oil to about 180 °C in a pan. Beat the eggs in a bowl.
 3. Toss the zucchini batons first in the flour, then in the beaten egg and finally in the breadcrumbs. Fry them straight away in the hot oil until golden brown. Lift the fries onto a plate lined with kitchen paper to soak up the excess fat.
 4. Finely chop the chives, parsley and mint. Mix them with the sour cream and the grated lemon zest, then chill so the flavours can meld. (Grate only the yellow zest of the lemon; the white pith is bitter.)

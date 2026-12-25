@@ -103,6 +103,28 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
+  - raw: 120 g salt, for the brine (about 12 g taken up)
+    group: Pantry staples
+    quantity: 120
+    unit: g
+    item: salt, for the brine
+    note: about 12 g taken up
+    grams: 12
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 l water, for the brine
+    group: Pantry staples
+    quantity: 2
+    unit: l
+    item: water
+    note: for the brine
+    grams: 2000
+    milliliters: 2000
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -121,7 +143,7 @@ nutrition:
     carbs_g: 18.7
     fiber_g: 3.3
     sugar_g: 10.9
-    sodium_mg: 140
+    sodium_mg: 1284
     availableCarb_g: 12.9
   glycemic:
     gi: 12
@@ -133,25 +155,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: 0
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
     score: 9
     band: excellent
-    nrf: 97.4
-    nr: 103.6
-    lim: 6.2
+    nrf: 89.7
+    nr: 103.7
+    lim: 14
     penalties:
       satFat: 5.1
       freeSugar: 0.1
-      sodium: 1
+      sodium: 8.8
     coverage: 1
     energySources:
       - name: "sea bream fillets"
@@ -237,7 +259,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Pat the fish fillets dry before cooking.
+1. Put the fish fillets into a brine of 2 litres of water and 120 g salt for 2 hours, then take them out and pat dry before cooking.
 2. Char the whole peppers black on a grill, over a gas flame or in a hot oven, then put them in a tightly closed container so the skins loosen in their own steam.
 3. Peel the peppers, discard the stems and seeds, and slice into strips.
 4. For the dressing, mix 1 tablespoon of lemon juice, 1 tablespoon of wine vinegar, 4 crushed cloves of garlic and two pinches of freshly ground black pepper, then add the olive oil and the chopped herbs.

@@ -74,6 +74,15 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: fried
+  - raw: 1 tsp fine salt
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6.1
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
   - raw: 1 pinch black pepper
     quantity: 1
     unit: pinch
@@ -102,7 +111,7 @@ nutrition:
     carbs_g: 85.7
     fiber_g: 15.9
     sugar_g: 16.4
-    sodium_mg: 419
+    sodium_mg: 1001
     availableCarb_g: 69.7
   glycemic:
     gi: 41
@@ -113,8 +122,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 74
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -124,15 +133,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 40.1
+    nrf: 35.7
     nr: 47.6
-    lim: 7.5
+    lim: 11.9
     penalties:
       satFat: 4.2
       freeSugar: 0
-      sodium: 3.2
+      sodium: 7.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -212,7 +221,7 @@ createdAt: "2026-11-22"
 
 ## Method
 
-1. **Preparation and frying the vegetables:** Wash the aubergines, cut them into cubes of about 2 cm and leave to stand for 10 minutes on a clean kitchen towel so they release their excess moisture.
+1. **Preparation and frying the vegetables:** Wash the aubergines, cut them into cubes of about 2 cm, sprinkle with a pinch of salt and leave to stand for 10 minutes on a clean kitchen towel so they release their excess moisture.
 2. In a larger, deep frying pan, heat 3-4 tablespoons of extra virgin olive oil. Add the aubergine cubes and fry them over medium-high heat for about 8-10 minutes until golden brown and soft, then take them out onto a plate.
 3. **Making the sauce and the pasta:** To the oil left in the pan add the thinly sliced fresh garlic and a pinch of chilli flakes. Fry for 1 minute until fragrant, but take care that it does not burn.
 4. Pour in the canned chopped tomatoes and season with freshly ground black pepper. Simmer the sauce over low heat for 12-15 minutes, until pleasantly thickened. At the end stir in the torn fresh basil leaves.

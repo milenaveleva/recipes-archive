@@ -78,6 +78,16 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
+  - raw: 1 tsp salt
+    group: Pantry and spices
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: fried
   - raw: 1 pinch ground black pepper
     group: Pantry and spices
     quantity: 1
@@ -129,7 +139,7 @@ nutrition:
     carbs_g: 33.7
     fiber_g: 12.6
     sugar_g: 19
-    sodium_mg: 24
+    sodium_mg: 596
     availableCarb_g: 20.8
   glycemic:
     gi: 22
@@ -141,25 +151,25 @@ nutrition:
     measuredGiPct: 3
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 7
     band: high
-    nrf: 54.3
+    nrf: 46.7
     nr: 59.8
-    lim: 5.5
+    lim: 13.1
     penalties:
       satFat: 4.6
       freeSugar: 0.5
-      sodium: 0.3
+      sodium: 8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -238,7 +248,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the aubergines, then peel them lengthways in stripes (one strip with skin left on, one peeled). Cut a deep slit lengthways into the top of each aubergine, taking care not to cut through the ends or the bottom. Leave for 15 minutes, then blot off the excess moisture with kitchen paper.
+1. Wash the aubergines, then peel them lengthways in stripes (one strip with skin left on, one peeled). Cut a deep slit lengthways into the top of each aubergine, taking care not to cut through the ends or the bottom. Lightly salt the insides and leave for 15 minutes, then blot off the excess moisture with kitchen paper.
 2. Heat 3 tablespoons of the olive oil in a frying pan and fry the aubergines, turning them, for 6–8 minutes until nicely softened and golden all over. Lift them out and place them in a baking tray or ovenproof dish, slit side up.
 3. Add the remaining 3 tablespoons of olive oil to the oil left in the pan. Add the onions sliced into thin half-moons and cook over medium heat for 10 minutes until translucent, soft and sweet. Add the thinly sliced garlic, the tomato paste, honey, pepper and ground cumin, and fry for another 2 minutes.
 4. Stir in the finely diced fresh tomatoes and half of the finely chopped parsley. Simmer for 5 minutes until you have a thick, fragrant ragout.

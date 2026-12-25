@@ -155,6 +155,16 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
+  - raw: 1 tsp salt
+    group: Pantry staples
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
 nutrition:
   perServing:
     energyKcal: 281
@@ -165,7 +175,7 @@ nutrition:
     carbs_g: 21.2
     fiber_g: 6.6
     sugar_g: 11
-    sodium_mg: 11
+    sodium_mg: 583
     availableCarb_g: 14
   glycemic:
     gi: 22
@@ -177,7 +187,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -2
     category: general
     version: "2023"
     coverage: 0.86
@@ -189,13 +199,13 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 117.9
-    nr: 123
-    lim: 5.1
+    nrf: 109.1
+    nr: 123.1
+    lim: 14
     penalties:
       satFat: 4.8
       freeSugar: 0.1
-      sodium: 0.2
+      sodium: 9
     coverage: 0.86
     energySources:
       - name: "sunflower oil, for frying"
@@ -213,9 +223,9 @@ nutrition:
     copper: 28
     manganese: 28
     riboflavin: 18
+    potassium: 18
     vitK: 17
     folate: 17
-    potassium: 17
     niacin: 16
     vitA: 14
     pantothenicAcid: 14
@@ -277,7 +287,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 180 °C.
 2. Roast the peppers in the preheated oven for 40 minutes. Put the hot peppers in a bowl, cover with cling film and leave to steam for 10 minutes. Then peel them, rinse and dry them, discarding the skins. Halve the peppers lengthways and remove the stalks and seeds. Cut the flesh into 1 cm cubes and put it in a bowl.
-3. Trim the stalk of the eggplant and cut it into 2 cm cubes. Leave to stand for 15 minutes, then pat off the released water thoroughly with kitchen paper. Heat plenty of sunflower oil in a saucepan over a high heat and fry the eggplant in batches until golden brown. Lift onto a plate lined with kitchen paper to soak up the excess fat.
+3. Trim the stalk of the eggplant and cut it into 2 cm cubes. Salt it and leave to stand for 15 minutes, then pat off the released water thoroughly with kitchen paper. Heat plenty of sunflower oil in a saucepan over a high heat and fry the eggplant in batches until golden brown. Lift onto a plate lined with kitchen paper to soak up the excess fat.
 4. Cut the tomatoes into 1 cm cubes and set aside. Finely chop the garlic and the chilli.
 5. Heat the olive oil in a saucepan over a medium heat, add the garlic, chilli and thyme and fry for 1 minute, stirring constantly. Add the tomato paste, sweet paprika and cumin and stir for 20 seconds. Add the diced tomatoes and fry for another minute. Pour in 200 ml water, bring to the boil, then reduce the heat to a third and simmer for 10 minutes, stirring occasionally.
 6. Add the fried eggplant and cook for another 5 minutes. Remove from the heat and season with freshly ground black pepper. Pour over the roasted peppers in the bowl and mix. Once the salad has cooled, add the chopped mint leaves.

@@ -200,7 +200,7 @@ createdAt: "2026-11-14"
 ## Method
 
 1. Labneh is a refreshing cream cheese that is easy to make at home.
-2. The simplest way is to mix Greek yogurt and plant-based sour cream, season to taste, then tip it into cheesecloth and hang it over a bowl to drip overnight in the fridge.
+2. The simplest way is to mix Greek yogurt and plant-based sour cream, salt lightly, season to taste, then tip it into cheesecloth and hang it over a bowl to drip overnight in the fridge.
 3. For the salad, put the finished labneh on the bottom, pile the salad leaves on top and season them with a little olive oil and lime juice.
 4. Top with the salmon slices and capers and finish with a little dressing.
 5. It can also be made with cured salmon or even tuna.

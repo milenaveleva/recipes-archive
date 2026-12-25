@@ -87,6 +87,16 @@ ingredients:
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
+  - raw: 1 tsp fine salt
+    group: For the stew
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: For the stew
     quantity: 1
@@ -136,7 +146,7 @@ nutrition:
     carbs_g: 26
     fiber_g: 10.4
     sugar_g: 13
-    sodium_mg: 199
+    sodium_mg: 771
     availableCarb_g: 15.4
   glycemic:
     gi: 19
@@ -148,7 +158,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 0.93
@@ -158,15 +168,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 9
-    band: excellent
-    nrf: 92.8
-    nr: 100.1
-    lim: 7.3
+    score: 8
+    band: high
+    nrf: 81.5
+    nr: 100.2
+    lim: 18.7
     penalties:
       satFat: 3.3
       freeSugar: 0.1
-      sodium: 3.9
+      sodium: 15.3
     coverage: 0.93
     energySources:
       - name: "sunflower oil"
@@ -181,7 +191,7 @@ nutrition:
     vitC: 66
     vitK: 49
     vitE: 42
-    manganese: 35
+    manganese: 36
     copper: 33
     vitB6: 21
     potassium: 19
@@ -243,7 +253,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the vegetables. Cut the eggplant into roughly 2 × 2 cm cubes and leave for 10–15 minutes to release any bitter juices, then pat thoroughly dry with kitchen paper.
+1. Wash the vegetables. Cut the eggplant into roughly 2 × 2 cm cubes, salt lightly and leave for 10–15 minutes to release any bitter juices, then pat thoroughly dry with kitchen paper.
 2. Finely chop the onions and garlic. Dice the wax peppers and tomatoes.
 3. Heat the sunflower oil in a heavy-based saucepan or deep frying pan, add the onions and cook over medium heat for about 5–7 minutes until translucent.
 4. Add the crushed garlic and the peppers and fry for 2–3 more minutes. Stir in the tomatoes and cook until you have a thick, juicy base.

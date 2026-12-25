@@ -147,6 +147,16 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: raw
+  - raw: 1 tsp fine salt
+    group: Pantry and seasoning
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
   - raw: 1 tsp ground black pepper
     group: Pantry and seasoning
     quantity: 1
@@ -167,7 +177,7 @@ nutrition:
     carbs_g: 60.1
     fiber_g: 11.3
     sugar_g: 13.7
-    sodium_mg: 51
+    sodium_mg: 623
     availableCarb_g: 48.7
   glycemic:
     gi: 32
@@ -179,25 +189,25 @@ nutrition:
     measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
     score: 5
     band: moderate
-    nrf: 38.6
+    nrf: 34.3
     nr: 43.6
-    lim: 5
+    lim: 9.3
     penalties:
       satFat: 4.5
       freeSugar: 0.1
-      sodium: 0.4
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "beluga lentils"
@@ -282,7 +292,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the Greek yogurt with half of the crushed garlic. Put it into a sieve lined with a clean tea towel or cheesecloth set over a bowl, and leave it to drain for at least 30–60 minutes (or even overnight) until thick and creamy.
+1. Mix the Greek yogurt with a pinch of salt and half of the crushed garlic. Put it into a sieve lined with a clean tea towel or cheesecloth set over a bowl, and leave it to drain for at least 30–60 minutes (or even overnight) until thick and creamy.
 2. Rinse the beluga lentils, then cook them in twice their volume of water until tender but still pleasantly firm (al dente), about 20–25 minutes. Drain and leave to cool to room temperature.
 3. Finely dice the cucumber, halve the cherry tomatoes and slice the red onion into thin half-moons. Chop the fresh parsley and mint, toast the pistachios in a dry frying pan for 2–3 minutes until fragrant, then chop them roughly.
 4. In a large bowl combine the cooled lentils with the chopped vegetables and herbs. Toss with the olive oil, fresh lemon juice, ground cumin, the remaining garlic, and freshly ground black pepper.

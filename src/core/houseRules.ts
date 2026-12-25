@@ -15,9 +15,11 @@
  *   - FORBIDDEN_WORDING [error]: "handful", "≈" conversion notes, substitution annotations
  *     ("in place of", "instead of", …), and "dried"/"uncooked" on a staple (the lists say "dry").
  *   - KITCHEN_EQUIPMENT [error]: baking paper, foil, cling film, string, jars listed as ingredients
- *   - SALT [error]: a salt line (table, sea, kosher, flaky, rock, black salt, seasoned salts); the
- *     house cooks without added salt (saltFree.ts). The fix drops the line, keeps the pepper of a
- *     "salt and pepper" line, and takes the salt out of the method.
+ *   - SALT [error]: a salt line (table, sea, kosher, flaky, rock, seasoned salts) in a recipe whose
+ *     method only seasons with it; the house cooks without added salt (saltFree.ts). A line the
+ *     method uses for a technique (a brine, drawing out water, a crust, a rim, a glaze, a pickle,
+ *     a preservation) passes (`saltLinesToKeep`). The fix drops the line, keeps the pepper of a
+ *     "salt and pepper" line, and takes the seasoning salt out of the method.
  *   - MEAT_SUGGESTION [error]: the method or tips suggest adding meat.
  *   - NOT_DRY_STAPLE [error]: a grain, pasta or pulse listed canned/cooked instead of as the
  *     dry record, its note just "dry" and its soaking and cooking a method step
@@ -41,7 +43,7 @@ import type { Issue, ValidatableIngredient, ValidatableRecipe } from './validate
 import { normalizeCourse } from './course';
 import { parseIngredientLine, estimateMetric } from './parse';
 import { canonicalUnit, classifyUnit } from './units';
-import { BLACK_PEPPER_ID, isSaltLine, pepperOfSaltLine, saltFreeStep } from './saltFree';
+import { BLACK_PEPPER_ID, isSaltLine, pepperOfSaltLine, saltFreeMethod, saltLinesToKeep } from './saltFree';
 
 export interface HouseIssue extends Issue {
   severity: 'error' | 'warn';
@@ -386,6 +388,12 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
   const ings = recipe.ingredients ?? [];
   const label = (ing: ValidatableIngredient) => `"${ing.raw}"`;
   const course = normalizeCourse(recipe.course);
+  const steps = (recipe.body ?? '').split('\n').filter((l) => /^\d+\.\s/.test(l)).map((l) => l.replace(/^\d+\.\s+/, ''));
+  const saltKept = saltLinesToKeep(
+    ings.map((ing) => ({ raw: ing.raw, item: ing.item || ing.raw, fdcId: ing.fdcId, note: ing.note, group: ing.group })),
+    steps,
+    recipe.title,
+  );
 
   ings.forEach((ing, idx) => {
     const item = ing.item || ing.raw;
@@ -393,7 +401,7 @@ export function checkHouseRules(recipe: ValidatableRecipe, foodById: Map<number,
     const why = forbiddenReason(item, food, ing.note);
     if (why) out.push({ severity: 'error', code: 'FORBIDDEN_INGREDIENT', ingredientIndex: idx, message: `${label(ing)}: ${why}` });
     if (isKitchenKit(item)) out.push({ severity: 'error', code: 'KITCHEN_EQUIPMENT', ingredientIndex: idx, message: `${label(ing)}: kitchen kit, not an ingredient; drop the line` });
-    if (isSaltLine({ raw: ing.raw, item, fdcId: ing.fdcId })) out.push({ severity: 'error', code: 'SALT', ingredientIndex: idx, message: `${label(ing)}: the house cooks without salt; drop the line` });
+    if (!saltKept.has(idx) && isSaltLine({ raw: ing.raw, item, fdcId: ing.fdcId })) out.push({ severity: 'error', code: 'SALT', ingredientIndex: idx, message: `${label(ing)}: the house cooks without salt and the method uses none for a brine, drawing out water, a crust, a rim, a glaze, a pickle or a preservation; drop the line` });
     for (const w of wordingProblems(ing)) out.push({ severity: 'error', code: 'FORBIDDEN_WORDING', ingredientIndex: idx, message: `${label(ing)}: ${w}` });
     const nd = notDryStaple(ing, food);
     if (nd) out.push({ severity: 'error', code: 'NOT_DRY_STAPLE', ingredientIndex: idx, message: `${label(ing)}: ${nd}` });
@@ -1249,7 +1257,7 @@ export interface NormalizedLine extends NormalizableLine {
  */
 export function normalizeIngredient(
   line: NormalizableLine,
-  ctx: { course?: string; foodById?: Map<number, FoodRecord> } = {},
+  ctx: { course?: string; foodById?: Map<number, FoodRecord>; keepSalt?: boolean } = {},
 ): NormalizeResult<NormalizedLine> {
   const c: LineContext = { course: normalizeCourse(ctx.course), foodById: ctx.foodById };
   const reasons: string[] = [];
@@ -1276,8 +1284,9 @@ export function normalizeIngredient(
 
   let p = parseIngredientLine(cur.raw);
   if (p.isGroupHeader || !p.item) return result();
-  // Salt goes; a "salt and pepper" line keeps its pepper.
-  if (isSaltLine({ raw: cur.raw, item: p.item, fdcId: cur.fdcId })) {
+  // Salt goes, unless the method uses it for a technique (`keepSalt`); a "salt and pepper" line
+  // keeps its pepper.
+  if (!ctx.keepSalt && isSaltLine({ raw: cur.raw, item: p.item, fdcId: cur.fdcId })) {
     const pepper = pepperOfSaltLine(cur.raw);
     if (!pepper) {
       set({ drop: true }, 'no added salt');
@@ -1651,8 +1660,14 @@ export function normalizeRecipe(
   const droppedWords: string[] = [];
   const swappedFat = new Set<NormalizableLine>();
 
-  for (const line of recipe.ingredients) {
-    const r = normalizeIngredient(line, { course: recipe.course, foodById });
+  // Salt that does a job in the method (a brine, drawing out water, a crust, a rim) stays.
+  const keepSalt = saltLinesToKeep(
+    recipe.ingredients.map((l) => ({ raw: l.raw, item: parseIngredientLine(l.raw).item, fdcId: l.fdcId, group: l.group })),
+    recipe.steps ?? [],
+    recipe.title,
+  );
+  for (const [i, line] of recipe.ingredients.entries()) {
+    const r = normalizeIngredient(line, { course: recipe.course, foodById, keepSalt: keepSalt.has(i) });
     changes.push(...r.changes);
     const { extra, drop, step, ...value } = r.value;
     let fat = false;
@@ -1749,14 +1764,14 @@ export function normalizeRecipe(
       })
       .filter((s) => s.trim());
   }
-  // No step salts: salt leaves its lists, salted water is water, a salting-only step goes.
-  steps = steps
-    .map((s) => {
-      const out = saltFreeStep(s);
-      if (out !== s) changes.push(out ? `method: "${s.slice(0, 60)}${s.length > 60 ? '…' : ''}" without the salt` : `method: removed "${s.slice(0, 60)}${s.length > 60 ? '…' : ''}" (salting only)`);
-      return out;
-    })
-    .filter((s) => s.trim());
+  // No step seasons with salt: salt leaves its lists, salted water is water, a salting-only step
+  // goes; the sentences where salt does a job stay as written.
+  const saltFree = saltFreeMethod(steps, recipe.title);
+  steps.forEach((s, i) => {
+    const out = saltFree[i];
+    if (out !== s) changes.push(out ? `method: "${s.slice(0, 60)}${s.length > 60 ? '…' : ''}" without the salt` : `method: removed "${s.slice(0, 60)}${s.length > 60 ? '…' : ''}" (salting only)`);
+  });
+  steps = saltFree.filter((s) => s.trim());
   const added = newSteps.filter((st) => !steps.some((s) => s.startsWith(st.slice(0, 30))));
   steps.unshift(...added);
   for (const st of added) changes.push(`method: added "${st.slice(0, 60)}…"`);

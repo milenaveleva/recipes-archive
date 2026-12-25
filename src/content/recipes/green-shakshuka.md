@@ -135,6 +135,16 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
+  - raw: 1 pinch salt
+    group: Ingredients
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
   - raw: 100 ml water
     group: Ingredients
     quantity: 100
@@ -156,7 +166,7 @@ nutrition:
     carbs_g: 30.5
     fiber_g: 5.8
     sugar_g: 7.1
-    sodium_mg: 746
+    sodium_mg: 784
     availableCarb_g: 24.7
   glycemic:
     gi: 56
@@ -180,13 +190,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 47.9
+    nrf: 47.4
     nr: 67.4
-    lim: 19.5
+    lim: 20
     penalties:
       satFat: 8.8
       freeSugar: 0.9
-      sodium: 9.8
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "slices whole-wheat sourdough bread"
@@ -269,7 +279,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Wash the savoy cabbage and the leek well, peel the onion, then chop all three finely. Peel and crush the garlic. Wash the zucchini, grate it finely and leave it to stand for a little while to release its juices. Blitz the snow peas coarsely with 100 ml water using a stick blender.
+1. Wash the savoy cabbage and the leek well, peel the onion, then chop all three finely. Peel and crush the garlic. Wash the zucchini, grate it finely, salt it and leave it to stand for a little while to release its juices. Blitz the snow peas coarsely with 100 ml water using a stick blender.
 2. Heat the rapeseed oil in a large frying pan, add the onion and leek and cook over medium heat for 3-4 minutes. Add the garlic and fry for another minute. Then stir in the coarsely blended peas, the squeezed-out zucchini and the cabbage, and cook over medium heat for 2-3 minutes. Add the baby spinach and wilt it for another 1-2 minutes.
 3. Season with pepper, then turn the heat down. Make 4 wells in the vegetable base and crack an egg into each. Crumble the white cheese over the top, cover the pan and cook for 4-6 minutes until the eggs are done to your liking. Meanwhile, finely chop the parsley.
 4. Take the pan off the heat, sprinkle with the fresh parsley and serve with the sourdough slices.

@@ -90,6 +90,15 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: baked
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
 nutrition:
   perServing:
     energyKcal: 143
@@ -100,7 +109,7 @@ nutrition:
     carbs_g: 19.8
     fiber_g: 2.9
     sugar_g: 5.1
-    sodium_mg: 74
+    sodium_mg: 87
     availableCarb_g: 16.9
   glycemic:
     gi: 55
@@ -123,13 +132,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 30.5
+    nrf: 30.1
     nr: 41.1
-    lim: 10.6
+    lim: 11
     penalties:
       satFat: 6.7
       freeSugar: 1.7
-      sodium: 2.3
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole spelt flour"
@@ -189,7 +198,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 180 °C and line a baking tin of about 20 × 30 cm with baking paper.
-2. Coarsely grate the zucchini into a bowl and leave for 5–6 minutes to release its liquid. Then squeeze out the excess water thoroughly.
+2. Coarsely grate the zucchini into a bowl, sprinkle with a little salt and leave for 5–6 minutes to release its liquid. Then squeeze out the excess water thoroughly.
 3. In a large bowl, mix the dry ingredients: the whole spelt flour, the cocoa powder and the baking powder. Peel the bananas, mash them with a fork and add them to the flour mixture with the buttermilk, the egg and the rapeseed oil. Mix to a smooth batter.
 4. Finally, fold in the roughly chopped dark chocolate and the squeezed grated zucchini. Pour the batter into the prepared tin.
 5. Bake at 175–180 °C for about 40–45 minutes. Leave the cake to cool completely before slicing and serving.

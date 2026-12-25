@@ -182,5 +182,5 @@ createdAt: "2026-12-22"
 3. Put the kneaded dough into a lightly oiled bowl, cover with cling film and leave to rise at room temperature for about 45 minutes, until doubled in size.
 4. Line two baking trays with baking paper. Turn the risen dough out onto a floured surface, shape it into a ball and cut it into 4 equal pieces. Roll each piece into a circle about 25–30 cm across, then cut each circle into 4 wedges (16 triangles in total). Starting from the wide end, roll the triangles up tightly into crescents. Put them on the trays at least 5 cm apart. Brush the tops with water and sprinkle with poppy seeds.
 5. Leave the crescents to rise on the trays for another 20 minutes. Meanwhile, preheat the oven to 190 °C (170 °C fan).
-6. Bake for 10 minutes. Brush the crescents with a little water after the 10 minutes. Swap the trays round in the oven and bake for another 7–10 minutes until golden brown.
+6. Bake for 10 minutes. Stir a tablespoon of salt into 100 ml of water and brush the crescents with it after the 10 minutes. Swap the trays round in the oven and bake for another 7–10 minutes until golden brown.
 7. Leave the crescents to cool on a rack. Yeast dough is best fresh, on the day it is baked!

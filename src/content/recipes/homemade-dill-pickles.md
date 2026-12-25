@@ -35,6 +35,16 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: boiled
+  - raw: 1 tsp salt
+    group: Brine
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
   - raw: 2 l water
     group: Brine
     quantity: 2
@@ -147,7 +157,7 @@ nutrition:
     carbs_g: 10.1
     fiber_g: 1.1
     sugar_g: 7
-    sodium_mg: 25
+    sodium_mg: 101
     availableCarb_g: 9
   glycemic:
     gi: 40
@@ -164,20 +174,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
     band: high
-    nrf: 62.3
+    nrf: 54.9
     nr: 83.8
-    lim: 21.4
+    lim: 28.9
     penalties:
       satFat: 0.6
       freeSugar: 18.4
-      sodium: 2.4
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "honey"
@@ -234,7 +244,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. **Brine:** Heat 2 litres of water to 70–80 °C, then add the honey and the vinegar. Bring to the boil, cook for 2 minutes, then take off the heat.
+1. **Brine:** Heat 2 litres of water to 70–80 °C, then add the salt, the honey and the vinegar. Bring to the boil, cook for 2 minutes, then take off the heat.
 2. **Preparing and jarring:** Wash the cucumbers thoroughly, scrubbing them with a brush if needed. Slice the carrots and horseradish into rounds (halve the larger ones). Cut the onions into half-rings.
 3. Into the bottom of each of ten clean 750 ml jars put 5 carrot rounds, 1–2 slices of horseradish, a little onion, 1–2 dill heads, ½ teaspoon mustard seeds, 2 allspice berries, ½ teaspoon black peppercorns, 1–2 bay leaves and 3 cloves. Then pack the cucumbers tightly into the jars.
 4. Pour the warm brine over the cucumbers. Close the jars, place them in a preserving pot and cover them with water. Heat to 80 °C and hold at this temperature for 7 minutes. Then lift out the jars and turn them upside down straight away. Once cooled, turn them back upright and store in a cool place.

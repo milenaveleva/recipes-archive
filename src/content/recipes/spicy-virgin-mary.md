@@ -1,6 +1,6 @@
 ---
 title: Spicy Virgin Mary
-description: Spiced tomato juice over crushed ice with Tabasco, Worcestershire sauce and black pepper, with lemon and rosemary.
+description: Spiced tomato juice over crushed ice with Tabasco, Worcestershire sauce and black pepper, in a salt-rimmed glass with lemon and rosemary.
 imageUrl: https://cdn.kifli.hu/images/meals/large/recipe_10367_1775302537993_spicy-bloody-mary-cocktail_d9e7be67.png
 source:
   name: kifli.hu
@@ -73,6 +73,17 @@ ingredients:
     matchConfidence: high
     excludeFromNutrition: true
     cooking: raw
+  - raw: 1 pinch sea salt, for the rim
+    group: Pantry staples
+    quantity: 1
+    unit: pinch
+    item: sea salt
+    note: for the rim
+    grams: 0.5
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
   - raw: ground black pepper, to taste
     group: Pantry staples
     item: ground black pepper
@@ -91,7 +102,7 @@ nutrition:
     carbs_g: 8.9
     fiber_g: 0.9
     sugar_g: 6.4
-    sodium_mg: 170
+    sodium_mg: 361
     availableCarb_g: 8
   glycemic:
     gi: 23
@@ -103,7 +114,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: B
-    points: -1
+    points: 0
     category: beverage
     version: "2023"
     coverage: 1
@@ -113,15 +124,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 158.2
-    nr: 206.2
-    lim: 48
+    nrf: 138.5
+    nr: 206.4
+    lim: 67.9
     penalties:
       satFat: 0.5
       freeSugar: 29.8
-      sodium: 17.7
+      sodium: 37.6
     coverage: 0.99
     energySources:
       - name: "spiced tomato juice"
@@ -181,5 +192,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put crushed ice in the glass, pour in the tomato juice, then season to taste with pepper, Tabasco and Worcestershire sauce.
-2. Garnish with lemon slices and a sprig of rosemary.
+1. Dip the rim of the glass in water, then in sea salt.
+2. Put crushed ice in the glass, pour in the tomato juice, then season to taste with pepper, Tabasco and Worcestershire sauce.
+3. Garnish with lemon slices and a sprig of rosemary.

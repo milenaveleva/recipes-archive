@@ -128,6 +128,16 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.5
     cooking: fried
+  - raw: 1 tsp salt
+    group: Seasoning and frying
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: boiled
   - raw: 1 tsp ground black pepper
     group: Seasoning and frying
     quantity: 1
@@ -179,7 +189,7 @@ nutrition:
     carbs_g: 36.7
     fiber_g: 8.1
     sugar_g: 11.9
-    sodium_mg: 349
+    sodium_mg: 921
     availableCarb_g: 28.6
   glycemic:
     gi: 47
@@ -190,8 +200,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 56
   nutriScore:
-    grade: A
-    points: -1
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -203,13 +213,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 58.1
+    nrf: 52.1
     nr: 70.2
-    lim: 12.1
+    lim: 18.1
     penalties:
       satFat: 7.9
       freeSugar: 0.5
-      sodium: 3.6
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
@@ -295,7 +305,7 @@ createdAt: "2026-12-22"
 1. In a pot, fry the finely chopped onion and 2 crushed garlic cloves in 2 tbsp sunflower oil until translucent.
 2. Take the pot off the heat, stir in the sweet paprika, then add the shredded squash and half of the chopped dill. Season with pepper, add a little water (about 150 ml), cover and steam for 10–12 minutes until tender.
 3. Stir the sour cream smooth with the whole-wheat flour and a little of the cooking liquid to temper it, then pour it into the squash. Add the white wine vinegar and the rest of the dill and bring to the boil until pleasantly thickened.
-4. Coarsely grate the zucchini and leave for 10 minutes, then squeeze out the excess liquid thoroughly.
+4. Coarsely grate the zucchini, salt lightly and leave for 10 minutes, then squeeze out the excess liquid thoroughly.
 5. Mix the squeezed zucchini with the egg, the grated trappista cheese, the remaining 2 crushed garlic cloves, the breadcrumbs, a little fresh dill and ground black pepper. Work together well and shape into 8 flattish patties.
 6. Heat the remaining sunflower oil in a pan and fry the zucchini fritters over medium heat for 3–4 minutes on each side until golden and crisp.
 7. Ladle the creamy dill squash stew into deep plates and top each with 2 crisp zucchini fritters. Garnish with fresh dill and, if you like, a spoonful of cold sour cream.

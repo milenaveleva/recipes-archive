@@ -1,6 +1,6 @@
 ---
 title: Spicy Korean-Style Cucumber Chips
-description: Cucumber slices tossed in a sweet, sour and fiery dressing of lemon, honey, chili flakes, garlic and ginger, then chilled.
+description: Salted cucumber slices tossed in a sweet, sour and fiery dressing of lemon, honey, chili flakes, garlic and ginger, then chilled.
 imageUrl: https://www.medicalmedium.com/blog-images-optimised/spicy-cucumber-chips.jpg
 imageAlt: Spicy Korean-Style Cucumber Chips
 source:
@@ -22,6 +22,17 @@ ingredients:
     grams: 450
     fdcId: 168409
     matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp sea salt, for salting
+    quantity: 1
+    unit: tbsp
+    item: sea salt
+    note: for salting
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 94402918
+    matchConfidence: medium
+    excludeFromNutrition: true
     cooking: raw
   - raw: 60 ml fresh lemon juice
     quantity: 60
@@ -181,6 +192,8 @@ updatedAt: "2026-12-22"
 
 ## Method
 
-1. Pat the cucumber slices dry on paper towels.
-2. Whisk the lemon juice, honey, chili flakes, garlic and ginger in a clean bowl, then add the cucumber and green onions and mix well.
-3. Chill for 2–3 hours before serving.
+1. Toss the cucumber slices with the salt in a bowl and leave them at room temperature for 30 minutes, stirring once halfway.
+2. Rinse off the salt under cold water, drain well and pat the slices dry on paper towels.
+3. Whisk the lemon juice, honey, chili flakes, garlic and ginger in a clean bowl, then add the cucumber and green onions and mix well.
+4. Chill for 2–3 hours before serving.
+5. Most of the salt is rinsed away, so it is left out of the nutrition.

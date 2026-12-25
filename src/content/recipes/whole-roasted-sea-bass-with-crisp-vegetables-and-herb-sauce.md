@@ -140,6 +140,29 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
+  - raw: 140 g salt, for the brine
+    group: Brine
+    quantity: 140
+    unit: g
+    item: salt
+    note: for the brine
+    grams: 140
+    fdcId: 94402918
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 2 litres water, for the brine
+    group: Brine
+    quantity: 2
+    unit: litres
+    item: water
+    note: for the brine
+    grams: 2003.5
+    milliliters: 2000
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
   - raw: black pepper, to taste
     group: Pantry staples
     item: black pepper
@@ -264,7 +287,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Score the whole fish along the lateral line.
+1. Brine the whole fish first: score them along the lateral line, dissolve 140 g salt in 2 litres of water and leave the fish in it for 3-4 hours, depending on their size.
 2. Then take them out and pat them dry.
 3. Clean the vegetables and cut them into bite-sized pieces.
 4. For the sauce, put the vegetable broth, lemon juice and finely chopped onion in a pan and simmer over low heat until only a spoonful is left.

@@ -79,6 +79,16 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
+  - raw: 1 tsp salt
+    group: Spices and oil
+    quantity: 1
+    unit: tsp
+    item: salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
   - raw: 1 tsp ground black pepper
     group: Spices and oil
     quantity: 1
@@ -109,7 +119,7 @@ nutrition:
     carbs_g: 25.5
     fiber_g: 11.3
     sugar_g: 14
-    sodium_mg: 644
+    sodium_mg: 1788
     availableCarb_g: 13.9
   glycemic:
     gi: 14
@@ -120,26 +130,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 4
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 29
-    nr: 49.3
-    lim: 20.3
+    nrf: 21.1
+    nr: 49.4
+    lim: 28.3
     penalties:
       satFat: 15.8
       freeSugar: 0
-      sodium: 4.5
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -223,7 +233,7 @@ createdAt: "2026-12-22"
 
 1. Preheat the oven to 200 °C (top and bottom heat) and line a baking tray with baking paper.
 2. Wash the aubergines. Trim the green stalk but keep the top end intact. Slice the aubergines lengthwise about 0.5 cm thick without cutting through the stalk end, so each opens out into a fan.
-3. Leave on paper towels for 10 minutes, then blot off the excess moisture.
+3. Lightly salt between the slices with the teaspoon of salt and leave on paper towels for 10 minutes, then blot off the excess moisture.
 4. Slice the tomatoes and the mozzarella into thin, even rounds. Mix the crushed garlic with the olive oil, the dried oregano and the ground black pepper.
 5. Place the fanned aubergines on the tray. Slip a slice of tomato and a slice of mozzarella alternately into each gap.
 6. Brush the stuffed aubergine fans thoroughly with the seasoned garlic-oregano oil, making sure some gets between the slices.

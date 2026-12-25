@@ -92,6 +92,17 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: boiled
+  - raw: 2 tbsp salt, for salting the vegetables
+    quantity: 2
+    unit: tbsp
+    item: salt
+    note: for salting the vegetables
+    grams: 40
+    milliliters: 29.5736
+    fdcId: 94402918
+    matchConfidence: medium
+    eatenFraction: 0.1
+    cooking: raw
   - raw: 1/4 tsp ground black pepper
     quantity: 0.25
     unit: tsp
@@ -111,7 +122,7 @@ nutrition:
     carbs_g: 8.8
     fiber_g: 0.4
     sugar_g: 7.3
-    sodium_mg: 2
+    sodium_mg: 78
     availableCarb_g: 8.3
   glycemic:
     gi: 50
@@ -123,25 +134,25 @@ nutrition:
     measuredGiPct: 74
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 11.5
-    nr: 47
-    lim: 35.6
+    nrf: 2.1
+    nr: 47.1
+    lim: 45
     penalties:
       satFat: 0.4
       freeSugar: 34.9
-      sodium: 0.2
+      sodium: 9.6
     coverage: 1
     energySources:
       - name: "honey"
@@ -197,8 +208,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. In a large bowl, mix the finely diced cucumber, onion and pepper. Toss well.
-2. Tip the vegetables into a fine sieve or colander and let them drain for a few minutes. With clean hands, squeeze out the remaining moisture.
-3. In a medium pan, stir the cornstarch into the cider vinegar until smooth. Add the honey, the mustard seeds, the turmeric, the nutmeg and the pepper. Bring to the boil over medium heat, stirring often.
-4. As soon as the liquid boils and turns clear, add the vegetables. Cook for 10 minutes, stirring occasionally.
-5. Finally, fill the relish into clean jars, leaving a little space at the top, and screw on the lids. To preserve it, process the jars in a hot water bath for 10 minutes. Serve as you like.
+1. In a large bowl, mix the finely diced cucumber, onion and pepper with the salt. Toss well. Do not worry about the amount of salt: most of it is rinsed off later. The salt draws excess water out of the vegetables, giving a better texture and a more intense flavour.
+2. Cover the bowl and leave it in the fridge for 24 hours.
+3. After resting, tip the vegetables into a fine sieve or colander and let them drain for a few minutes. Rinse thoroughly with cold water and drain again. With clean hands, squeeze out the remaining moisture.
+4. In a medium pan, stir the cornstarch into the cider vinegar until smooth. Add the honey, the mustard seeds, the turmeric, the nutmeg and the pepper. Bring to the boil over medium heat, stirring often.
+5. As soon as the liquid boils and turns clear, add the vegetables. Cook for 10 minutes, stirring occasionally.
+6. Finally, fill the relish into clean jars, leaving a little space at the top, and screw on the lids. To preserve it, process the jars in a hot water bath for 10 minutes. Serve as you like.

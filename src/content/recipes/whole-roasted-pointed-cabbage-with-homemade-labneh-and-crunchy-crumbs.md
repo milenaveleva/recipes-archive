@@ -93,6 +93,13 @@ ingredients:
     matchConfidence: high
     cooking: raw
     proxyOk: true
+  - raw: salt, to taste
+    item: salt
+    note: to taste
+    grams: 3
+    fdcId: 94402918
+    matchConfidence: high
+    cooking: baked
   - raw: black pepper, to taste
     item: black pepper
     note: to taste
@@ -110,7 +117,7 @@ nutrition:
     carbs_g: 28.4
     fiber_g: 8.9
     sugar_g: 14.9
-    sodium_mg: 1037
+    sodium_mg: 1323
     availableCarb_g: 19.5
   glycemic:
     gi: 15
@@ -134,13 +141,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.3
+    nrf: 32.2
     nr: 48.9
-    lim: 14.6
+    lim: 16.7
     penalties:
       satFat: 6.9
       freeSugar: 0.1
-      sodium: 7.6
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -214,7 +221,7 @@ createdAt: "2026-11-14"
 
 ## Method
 
-1. Labneh is simply strained yogurt, but it is worth trying a mixture of half yogurt and half plant-based sour cream. Mix them and pour into a sieve lined with cheesecloth; leave to drain in the fridge until it reaches the thickness of cream cheese. You can flavour it with fresh herbs.
+1. Labneh is simply strained yogurt, but it is worth trying a mixture of half yogurt and half plant-based sour cream. Mix them, salt lightly and pour into a sieve lined with cheesecloth; leave to drain in the fridge until it reaches the thickness of cream cheese. You can flavour it with fresh herbs.
 2. Halve the cabbages lengthwise and so it gets between the leaves; if the cabbages are large, cut them into quarters instead.
 3. Brush the cut surface with olive oil, season with pepper and place cut side up in a 140 °C oven for at least 1 hour, until the inside no longer feels hard when pierced with a sharp knife. Then turn the oven up to 200 °C so the cabbage caramelises slightly.
 4. Toast the seeds in the remaining olive oil, then the panko, and serve the roasted cabbage with the homemade labneh, the toasted seeds and soy sauce livened up with a few drops of lemon juice.

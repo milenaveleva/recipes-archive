@@ -1,16 +1,20 @@
 /**
- * The house cooks without added salt: no ingredient line is salt and no method step tells the
- * cook to salt. Salty ingredients that are foods in their own right (soy sauce, miso, capers,
- * olives, cheese, broth, salted nuts) stay; salt itself, in any form (table, sea, kosher, flaky,
- * rock, Himalayan and the seasoned salts such as celery or garlic salt), goes. Black salt (kala
- * namak) stays: its sulphur aroma is what gives egg-free scrambles their eggy taste, so it is a
- * flavouring there, not seasoning.
+ * The house cooks without added salt for seasoning: no ingredient line is seasoning salt and no
+ * method step tells the cook to season with salt. Salty ingredients that are foods in their own
+ * right (soy sauce, miso, capers, olives, cheese, broth, salted nuts) stay; seasoning salt in any
+ * form (table, sea, kosher, flaky, rock, Himalayan and the seasoned salts such as celery or
+ * garlic salt) goes. Black salt (kala namak) stays: its sulphur aroma is what gives egg-free
+ * scrambles their eggy taste, so it is a flavouring there, not seasoning. Salt that does a
+ * cooking job stays too: a brine, salt that draws water out of a vegetable, a salt crust, a
+ * glass rim, a salt-water glaze, a pickling liquid, a cure or a ferment (`saltTechnique`).
  *
- * `saltFreeLine` reads one ingredient line: a salt line is dropped, a combined "salt and pepper"
- * line keeps its pepper. `saltFreeStep` rewrites one method step with the fewest words changed:
- * salt leaves its lists ("the flour, salt and honey" → "the flour and honey"), salted water is
- * water, and a clause or sentence whose only job is to salt goes. Text it cannot rewrite safely
- * is left for the author, and `saltMentions` lists what still names salt.
+ * `isSaltLine` reads one ingredient line and `pepperOfSaltLine` keeps the pepper of a combined
+ * "salt and pepper" line; `saltLinesToKeep` names the salt lines a technique keeps.
+ * `saltFreeStep` rewrites one method step with the fewest words changed: salt leaves its lists
+ * ("the flour, salt and honey" → "the flour and honey"), salted water is water, and a clause or
+ * sentence whose only job is to salt goes; `saltFreeMethod` does that for a whole method and
+ * leaves its technique sentences as written. Text it cannot rewrite safely is left for the
+ * author, and `saltMentions` lists what still names salt.
  *
  * Pure and dependency-free, so the importers, the authoring island and one-off scripts share it.
  */
@@ -229,6 +233,122 @@ export function saltMentions(text: string): string[] {
   return [...text.matchAll(/[^.;]*(?<![\w-])(?:salt|salting|fleur de sel)(?![\w-])[^.;]*/gi)].map((m) => m[0].trim());
 }
 
+/* ---------------------------------------------------- salt that does a job --- */
+
+/**
+ * Salt stays where it does a cooking job rather than season. `saltTechnique` reads a method and
+ * returns its technique sentences, each with its kind:
+ *   - brine: a brine or curing liquid of salt and water ("a brine of 2 litres of water and 120 g
+ *     salt", "dissolve 140 g salt in 2 litres of water");
+ *   - draw: salt that draws water out of a food before it rests, drains or is squeezed ("salt
+ *     lightly, leave for 10 minutes, then squeeze out the excess liquid"; a labneh left to drain
+ *     with salt; "the salt draws excess water out");
+ *   - crust: a salt crust or the salt layer of wrinkled potatoes (papas arrugadas);
+ *   - rim: a salted glass rim;
+ *   - glaze: salted water brushed on a bake;
+ *   - pickle: salt in a pickling liquid or a quick pickle ("set aside to pickle");
+ *   - preserve: every non-seasoning salt sentence of a recipe whose title names a salt
+ *     preservation (cured, gravlax, fermented, sauerkraut, kimchi, preserved, salt crust).
+ * A sentence that seasons ("season", "to taste", "adjust", "salt and pepper") is never a
+ * technique, nor one that says not to salt. Within a step that holds a brine, draw, crust or
+ * preserve sentence, the step's other salt sentences that do not season belong to the same job
+ * ("mix the vegetables with the salt. … The salt draws excess water out").
+ */
+export type SaltTechniqueKind = 'brine' | 'draw' | 'crust' | 'rim' | 'glaze' | 'pickle' | 'preserve';
+
+export interface SaltTechniqueUse {
+  /** Index of the step in the method. */
+  step: number;
+  /** Index of the sentence in the step. */
+  sentence: number;
+  kind: SaltTechniqueKind;
+  text: string;
+}
+
+const NAMES_SALT = /(?<![\w-])(?:salt|salted|salting|fleur de sel)(?![\w-])|\bsalt[- ](?:crust\w*|layer|water|rim(?:med)?)\b/i;
+const SEASONS = /\bseason\w*\b|\bto taste\b|\badjust\w*\b|\b(?:salt|salted)\s*(?:,|and|&|or)\s*(?:\w+\s+){0,3}pepper\b|\bpepper\s*(?:,|and|&)\s*(?:\w+\s+){0,2}salt\b/i;
+/** The seasoning verbs alone: a preservation's salt-and-pepper cure still does its job. */
+const SEASON_WORD = /\bseason\w*\b|\bto taste\b|\badjust\w*\b/i;
+const NOT_SALTING = /\b(?:don'?t|do not|never|no need to|without|instead of)\b[^.;]{0,30}\bsalt/i;
+const COOKS_IN_WATER = /\b(?:boiling|simmering|hot|cooking|pasta)\s+(?:salted\s+)?water\b|\bsalted\s+(?:boiling\s+)?water\b|\bpour\w*\b[^.;]{0,30}\bwater\s+over\b/i;
+/** A rest that gives the salt time to work ("leave for 10 minutes", "let stand", "set aside"). */
+const REST = /\b(?:leave|left|stand|standing|sit|set\s+aside)\b|(?<!\bthe\s)\brest\b(?!\s+of\b)/i;
+/** Water leaving the food: released, drawn, squeezed, blotted, poured off or drained away. */
+const OUTCOME =
+  /\b(?:releas\w*|draws?|drawing|weep\w*|blot\w*|pour\s+off|drain\s+off|to\s+drain|sieve|colander|cheesecloth)\b|\bpat\w*\s+(?:\w+\s+){0,3}dry\b|(?<!\bfreshly\s)\bsqueez\w*\b(?!\s+(?:in\b|over\b|the\s+(?:lemon|lime|orange)|(?:fresh\s+)?(?:lemon|lime|orange|citrus|juice)))|\bexcess\s+(?:liquid|water|moisture|juices?)\b/i;
+/** Water leaving the food without a rest: squeezed out, blotted, poured off, patted dry. */
+const OUTCOME_NOW = /\bsqueez\w*\s+out\b|\bblot\w*\b|\bpour\s+off\b|\bpat\w*\s+(?:\w+\s+){0,3}dry\b/i;
+const DRAW_SAYS =
+  /\bsalt\b[^.;]{0,30}\bdraws?\b|\bdraws?\s+out\b[^.;]{0,40}\bsalt\b|\bsalting\s+and\s+(?:draining|squeezing|pressing)\b|\brinse\w*\s+(?:off|away|out)\s+the\s+salt\b|\bsalt\s+is\s+rinsed\b|\bof\s+(?:it|the\s+salt)\s+is\s+rinsed\b|\bsqueez\w*\s+(?:out\s+)?the\s+salted\b/i;
+const BRINE =
+  /(?<!\b(?:olive|pickle|pickling|caper|gherkin|feta|jalape\w*|chickpea|cucumber|jar|the\s+jar's)\s)\bbrin(?:e|ed|es|ing)\b|\bdissolv\w*\b[^.;]{0,40}\bsalt\b[^.;]{0,30}\b\d+(?:[.,]\d+)?\s*(?:l|litres?|liters?)\b|\b\d+\s*g\s+(?:of\s+)?(?:\w+\s+)?salt\s+(?:and|in|with)\s+(?:\d+(?:[.,]\d+)?\s*(?:ml|l|litres?|liters?)\s+(?:of\s+)?)?water\b|\bsalt\s+(?:in|into)\s+(?:the\s+)?\d+(?:[.,]\d+)?\s*(?:l|litres?|liters?)\b|\b\d+(?:[.,]\d+)?\s*(?:ml|l|litres?|liters?)\s+(?:of\s+)?water\s+(?:and|with)\s+\d+\s*g\s+(?:of\s+)?(?:\w+\s+)?salt\b/i;
+/** A labneh or yogurt hung to drain with its salt. */
+const HUNG = /\b(?:cheesecloth|muslin|labneh)\b/i;
+const CRUST = /\bsalt[- ]crust\w*|\bcrust\s+of\s+salt\b|\bsalt\s+layer\b|\bwrinkl\w*|\barrugad\w*/i;
+const RIM = /\brim(?:s|med)?\b/i;
+const GLAZE = /\bsalt\b[^.;]{0,30}\bwater\b[^.;]{0,40}\bbrush\w*|\bbrush\w*\b[^.;]{0,40}\bsalt(?:ed)?\s+water\b/i;
+const PICKLE = /\bto\s+pickle\b|\bpickling\b|\bfor\s+the\s+pickle\b|\bquick[- ]pickl\w*|\bpickle\s+(?:liquid|brine)\b/i;
+const CURE = /\bcur(?:e|es|ed|ing)\b|(?<!pre-)\bferment\w*/i;
+/** A title that names a salt preservation: its method's salt does that job. */
+const PRESERVE_TITLE = /\b(?:salt[- ]?(?:preserved|cured|crust(?:ed)?|baked)|cured|gravlax|(?:lacto[- ]?)?fermented|preserved)\b|^(?:homemade\s+)?(?:sauerkraut|kimchi)(?:\s+with\b|\s*\(|\s*$)/i;
+
+
+export function saltTechnique(steps: readonly string[], title = ''): SaltTechniqueUse[] {
+  const split = steps.map(splitSentences);
+  const preserve = PRESERVE_TITLE.test(title);
+  // A brine the method names later ("pour the hot brine over the tofu") is the water the salt dissolved in.
+  const brineLater = steps.some((st) => /\bbrine\b/i.test(st));
+  const uses: SaltTechniqueUse[] = [];
+  split.forEach((sentences, si) => {
+    const found = new Map<number, SaltTechniqueKind>();
+    sentences.forEach((s, i) => {
+      if (!NAMES_SALT.test(s) || NOT_SALTING.test(s)) return;
+      const seasons = SEASONS.test(s);
+      const next = sentences[i + 1] ?? split[si + 1]?.[0] ?? '';
+      // What follows the first salt mention, through the next sentence: the rest and the water leaving.
+      const after = `${s.slice(s.search(NAMES_SALT))} ${next}`;
+      let kind: SaltTechniqueKind | null = null;
+      if (HUNG.test(`${s} ${next}`) && /\b(?:drain|drip|hang)\w*/i.test(after)) kind = 'draw';
+      else if (seasons && !(preserve && !SEASON_WORD.test(s))) kind = null;
+      else if (RIM.test(s)) kind = 'rim';
+      else if (GLAZE.test(s)) kind = 'glaze';
+      else if (CRUST.test(s)) kind = 'crust';
+      else if (!COOKS_IN_WATER.test(s) && (BRINE.test(s) || CURE.test(s))) kind = 'brine';
+      else if (/\bbrin(?:e|ed|ing)\b/i.test(s) || (/\bdissolv\w*/i.test(s) && (/\bsoak\w*|\bbrine\b/i.test(after) || (/\bwater\b/i.test(s) && brineLater)))) kind = 'brine';
+      else if (PICKLE.test(s)) kind = 'pickle';
+      else if (preserve) kind = 'preserve';
+      else if (DRAW_SAYS.test(s)) kind = 'draw';
+      else if (!COOKS_IN_WATER.test(s) && ((REST.test(after) && OUTCOME.test(after)) || OUTCOME_NOW.test(s.slice(s.search(NAMES_SALT))))) kind = 'draw';
+      if (kind) found.set(i, kind);
+    });
+    // The step's other non-seasoning salt sentences belong to its brine, draw, crust or preservation.
+    const job = [...found.values()].find((k) => k === 'brine' || k === 'draw' || k === 'crust' || k === 'preserve');
+    if (job)
+      sentences.forEach((s, i) => {
+        if (!found.has(i) && NAMES_SALT.test(s) && !SEASONS.test(s) && !NOT_SALTING.test(s)) found.set(i, job);
+      });
+    for (const [i, kind] of [...found].sort((a, b) => a[0] - b[0])) uses.push({ step: si, sentence: i, kind, text: sentences[i] });
+  });
+  return uses;
+}
+
+/**
+ * A method without its seasoning salt, step for step ('' for a step that only salted): each step
+ * goes through `saltFreeStep`, except the technique sentences `saltTechnique` finds, which stay
+ * as written.
+ */
+export function saltFreeMethod(steps: readonly string[], title = ''): string[] {
+  const uses = saltTechnique(steps, title);
+  return steps.map((step, si) => {
+    const kept = new Set(uses.filter((u) => u.step === si).map((u) => u.sentence));
+    if (!kept.size) return saltFreeStep(step);
+    return splitSentences(step)
+      .map((s, i) => (kept.has(i) ? s : saltFreeStep(s)))
+      .filter((s) => s.trim())
+      .join(' ');
+  });
+}
+
 /* ------------------------------------------------------- the ingredients --- */
 
 export interface SaltCheckLine {
@@ -269,4 +389,28 @@ export function pepperOfSaltLine(raw: string): string | null {
   if (!m) return null;
   const lead = keepPre(m[1]);
   return (lead + m[2]).trim();
+}
+
+/** A line that names the job its salt does ("120 g salt, for the brine", "sea salt, for the rim"). */
+const LINE_JOB = /\b(?:brin(?:e|ing)|crust|rim|cur(?:e|ing)|salting|pickl\w*|glaze|draw\w*)\b/i;
+const LINE_SEASONS = /\bto taste\b|\bfor seasoning\b|\bto season\b|\bas needed\b/i;
+
+/**
+ * The salt lines a method with a salt technique keeps (indices into `lines`); none when the
+ * method only seasons. The lines that name their job (in the text, note or group: brine, crust,
+ * rim, cure, salting, pickle, glaze) when any does; else every salt line that is not a "to taste"
+ * line; else the first salt line, which then supplies the technique.
+ */
+export function saltLinesToKeep(
+  lines: readonly (SaltCheckLine & { note?: string | null; group?: string | null })[],
+  steps: readonly string[],
+  title = '',
+): Set<number> {
+  if (!saltTechnique(steps, title).length) return new Set();
+  const salt = lines.map((l, i) => (isSaltLine(l) ? i : -1)).filter((i) => i >= 0);
+  const text = (i: number) => `${lines[i].raw} ${lines[i].note ?? ''} ${lines[i].group ?? ''}`;
+  const named = salt.filter((i) => LINE_JOB.test(text(i)));
+  if (named.length) return new Set(named);
+  const measured = salt.filter((i) => !LINE_SEASONS.test(text(i)));
+  return new Set(measured.length ? measured : salt.slice(0, 1));
 }

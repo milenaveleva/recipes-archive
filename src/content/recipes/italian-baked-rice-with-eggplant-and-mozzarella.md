@@ -109,6 +109,15 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: baked
+  - raw: 1 tsp fine salt
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6.1
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -128,7 +137,7 @@ nutrition:
     carbs_g: 89.8
     fiber_g: 11.8
     sugar_g: 17
-    sodium_mg: 1323
+    sodium_mg: 1905
     availableCarb_g: 77.8
   glycemic:
     gi: 57
@@ -140,7 +149,7 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -150,15 +159,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 28.3
+    nrf: 25
     nr: 45
-    lim: 16.7
+    lim: 20.1
     penalties:
       satFat: 8.9
       freeSugar: 0.1
-      sodium: 7.7
+      sodium: 11.1
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -170,7 +179,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 168
+    manganese: 169
     copper: 84
     vitB6: 54
     magnesium: 48
@@ -247,4 +256,5 @@ createdAt: "2026-11-14"
 5. **Layering and baking:** Stir two thirds of the pre-fried eggplant cubes into the tomato-rice base, then smooth it all into a medium ovenproof dish or baking tray.
 6. Spread the remaining fried eggplant on top, sprinkle with diced or torn mozzarella, and scatter generously with freshly grated Parmesan.
 7. Put it in the oven and bake for 40-45 minutes (brown arborio takes longer than white; add a splash of hot broth if it dries out) until the rice is perfectly tender, the sauce has thickened and the cheese has melted golden brown and bubbly on top. Let rest for 5 minutes before serving, then sprinkle with the remaining fresh basil.
-8. If you want a really crispy cheesy top layer, switch on the oven's grill function for the last 5 minutes of baking!
+8. It is worth lightly salting the eggplant before frying and letting it stand for 10 minutes, then patting it dry with paper towel, so it absorbs less oil and browns beautifully.
+9. If you want a really crispy cheesy top layer, switch on the oven's grill function for the last 5 minutes of baking!

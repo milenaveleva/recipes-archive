@@ -145,6 +145,15 @@ ingredients:
     fdcId: 172688
     matchConfidence: high
     cooking: raw
+  - raw: 1 pinch salt
+    quantity: 1
+    unit: pinch
+    item: salt
+    grams: 0.4
+    milliliters: 0.3080575
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -164,7 +173,7 @@ nutrition:
     carbs_g: 46.2
     fiber_g: 11.3
     sugar_g: 17.6
-    sodium_mg: 983
+    sodium_mg: 1034
     availableCarb_g: 34.3
   glycemic:
     gi: 41
@@ -188,13 +197,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.6
+    nrf: 41.3
     nr: 63.9
-    lim: 22.3
+    lim: 22.6
     penalties:
       satFat: 14.6
       freeSugar: 1.2
-      sodium: 6.5
+      sodium: 6.8
     coverage: 0.97
     energySources:
       - name: "balls mozzarella"
@@ -278,7 +287,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Preheat the oven to 200 °C.
-2. Cut the aubergine into thick slices and leave for a few minutes. Pat dry with kitchen paper, then cut into cubes. Wash, trim and dice the courgette, onion, pepper and celery as well. Slice the garlic cloves and the olives. Halve the cherry tomatoes.
+2. Cut the aubergine into thick slices, salt them and leave for a few minutes. Pat dry with kitchen paper, then cut into cubes. Wash, trim and dice the courgette, onion, pepper and celery as well. Slice the garlic cloves and the olives. Halve the cherry tomatoes.
 3. Line a baking tray with baking paper and pile the vegetables on it. Drizzle with olive oil and roast until tender, about 20 minutes.
 4. For the sauce, mix the chopped tomatoes, tomato paste, red wine vinegar and honey in a small saucepan. Simmer for a few minutes until the flavours come together. Season with ground black pepper.
 5. To assemble, toss the roasted vegetables with the sauce and the fresh basil. Spoon onto plates, place the mozzarella alongside, drizzle with a little olive oil, garnish with more basil leaves and serve with whole-wheat bread.

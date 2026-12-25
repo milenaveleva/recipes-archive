@@ -64,6 +64,15 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
+  - raw: 1 tsp fine salt
+    quantity: 1
+    unit: tsp
+    item: fine salt
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: baked
   - raw: 1 pinch ground black pepper
     quantity: 1
     unit: pinch
@@ -93,7 +102,7 @@ nutrition:
     carbs_g: 35.3
     fiber_g: 5.8
     sugar_g: 4.6
-    sodium_mg: 563
+    sodium_mg: 1135
     availableCarb_g: 29.5
   glycemic:
     gi: 59
@@ -105,25 +114,25 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: C
-    points: 4
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 3
-    band: low
-    nrf: 24.6
+    score: 2
+    band: poor
+    nrf: 18.4
     nr: 39.6
-    lim: 14.9
+    lim: 21.2
     penalties:
       satFat: 8.8
       freeSugar: 0
-      sodium: 6.2
+      sodium: 12.5
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -197,9 +206,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Slice the zucchini and red onion paper-thin with a mandoline or a sharp knife. Put them in a bowl.
+1. Slice the zucchini and red onion paper-thin with a mandoline or a sharp knife. Put them in a bowl, sprinkle with the salt, mix and leave for 20–25 minutes to release their juices. Don't pour away the juice: it makes the batter!
 2. Preheat the oven to 200 °C (180 °C fan). Line a large baking tray with baking paper, brush it thinly with 1 tablespoon of the olive oil and sprinkle with a little of the cornmeal for an extra crisp base.
-3. In another bowl, mix the flour, the rest of the cornmeal, half the grated pecorino, the thyme leaves, the black pepper, 2 tablespoons of olive oil and 3–4 tablespoons of water into a thick, smooth batter, then fold in the zucchini and onion. (If it is too thick, add 1–2 tablespoons of water.)
+3. Gently squeeze the salted vegetables into another bowl and keep the liquid. To the liquid add the flour, the rest of the cornmeal, half the grated pecorino, the thyme leaves, the black pepper and 2 tablespoons of olive oil. Mix into a thick, smooth batter, then fold in the salted zucchini and onion. (If it is too thick, add 1–2 tablespoons of water.)
 4. Spread the mixture evenly and very thinly over the tray (about 5–7 mm) so it bakes crisp. Sprinkle with the remaining pecorino and drizzle with the last tablespoon of olive oil.
 5. Bake for 30–35 minutes, until the edges are golden brown and crisp and the cheese on top has caramelised. Let it cool in the tray for 5–10 minutes so it slices easily, then cut into squares or wedges and serve lukewarm.
 6. The secret of a truly crisp scarpaccia is a thin layer: the zucchini slices should overlap, but the batter must not be too thick, so it is crisp outside and juicy inside.
