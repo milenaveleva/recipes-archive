@@ -1,6 +1,6 @@
 /**
  * The recipe page's scores, as two islands on one store: `part="dials"` is the horizontal panel
- * of the seven dials in their four families (with the switched-off banner under it), and
+ * of the seven dials in their four families, and
  * `part="facts"` the per-serving nutrition panel. Server-rendered from the stored nutrition block; once the reader switches
  * an ingredient off (IngredientPanel), it shows the live block from the shared store instead,
  * with each moved dial noting its stored value.
@@ -8,7 +8,7 @@
 import { buildScoreDials, type ScoreDial as ScoreDialData } from '../../lib/recipe';
 import ScoreDial from '../add/ScoreDial';
 import NutritionFacts, { type NutritionFactsBlock } from './NutritionFacts';
-import { resetLab, useLab } from './labStore';
+import { useLab } from './labStore';
 
 type Nutrition = Parameters<typeof buildScoreDials>[0] & NutritionFactsBlock;
 
@@ -35,7 +35,6 @@ export default function LiveScores({ nutrition, course, part }: Props) {
         d.value !== stored[i].value ? { ...d, caption: `${d.caption ? `${d.caption} · ` : ''}was ${stored[i].value}` } : d,
       )
     : stored;
-  const offCount = s.off.filter(Boolean).length;
 
   if (part === 'facts') return <NutritionFacts nutrition={live ?? nutrition} />;
 
@@ -61,16 +60,6 @@ export default function LiveScores({ nutrition, course, part }: Props) {
             </div>
           </section>
         ))}
-      </div>
-      {/* Its space is always kept, so switching a line on or off never shifts the layout. */}
-      <div
-        aria-hidden={!live}
-        className={`mt-3 rounded-lg border border-spice/40 bg-spice/10 px-3 py-2 font-ui text-xs text-ink ${live ? '' : 'invisible'}`}
-      >
-        Scores without {Math.max(offCount, 1)} switched-off {offCount > 1 ? 'ingredients' : 'ingredient'}.{' '}
-        <button type="button" onClick={resetLab} tabIndex={live ? 0 : -1} className="underline decoration-line-strong underline-offset-2 hover:text-spice">
-          Reset
-        </button>
       </div>
     </div>
   );
