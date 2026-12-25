@@ -321,14 +321,17 @@ export function round(n: number | undefined | null, dp = 0): number | null {
 }
 
 /**
- * Round a displayed metric amount: anything over 10 g/ml snaps to the nearest
- * 10 (so "196 g" reads "200 g", "34 g" reads "30 g") — recipe weights don't
- * warrant single-gram precision — while a value at or under 10 keeps its exact
- * figure, since small doses ("4.5 g") would be distorted by coarsening. Whole
- * spoon measures bypass this (formatIngredientAmount handles tsp/tbsp first).
+ * Round a displayed metric amount finely enough that changing the servings always shows:
+ * up to 10 g/ml one decimal ("4.5 g"), weights under 100 g whole grams ("18 g", "23 g"),
+ * volumes under 1000 ml and weights under 1000 g the nearest 5 ("60 ml", "455 g"), above that
+ * the nearest 10. Whole spoon measures bypass this
+ * (formatIngredientAmount handles tsp/tbsp first).
  */
-function roundMetric(v: number): number {
-  return v > 10 ? Math.round(v / 10) * 10 : (round(v, 1) ?? v);
+function roundMetric(v: number, volume = false): number {
+  if (v <= 10) return round(v, 1) ?? v;
+  if (v < 100 && !volume) return Math.round(v);
+  if (v < 1000) return Math.round(v / 5) * 5;
+  return Math.round(v / 10) * 10;
 }
 
 /** Format a metric weight: grams under 1000, else kg (rounded per roundMetric). */
@@ -340,7 +343,7 @@ export function formatGrams(g?: number | null): string | null {
 
 /** Format a metric liquid volume: millilitres under 1000, else litres (rounded per roundMetric). */
 function formatMilliliters(ml: number): string {
-  const v = roundMetric(ml);
+  const v = roundMetric(ml, true);
   return v >= 1000 ? `${round(v / 1000, 2)} L` : `${v} ml`;
 }
 

@@ -46,14 +46,14 @@ describe('formatIngredientAmount (display unit ≠ calc basis)', () => {
     expect(formatIngredientAmount({ quantity: 1, unit: 'cup', milliliters: 237, grams: 250 })).toBe('250 g');
   });
 
-  it('snaps metric amounts over 10 g/ml to the nearest 10, keeps ≤10 exact', () => {
-    expect(formatIngredientAmount({ quantity: 9, unit: 'oz', grams: 196 })).toBe('200 g');
-    expect(formatIngredientAmount({ quantity: 34, unit: 'g', grams: 34 })).toBe('30 g');
-    expect(formatIngredientAmount({ quantity: 35, unit: 'g', grams: 35 })).toBe('40 g'); // half rounds up
+  it('rounds metric amounts finely enough that scaling shows, keeps ≤10 exact', () => {
+    expect(formatIngredientAmount({ quantity: 9, unit: 'oz', grams: 196 })).toBe('195 g');
+    expect(formatIngredientAmount({ quantity: 34, unit: 'g', grams: 34 })).toBe('34 g'); // under 100 g: whole grams
+    expect(formatIngredientAmount({ quantity: 18, unit: 'g', grams: 18 })).toBe('18 g');
     expect(formatIngredientAmount({ quantity: 4.5, unit: 'g', grams: 4.5 })).toBe('4.5 g'); // ≤10: exact, never coarsened
     expect(formatIngredientAmount({ quantity: 3, unit: 'g', grams: 3 })).toBe('3 g');
     expect(formatIngredientAmount({ quantity: 1234, unit: 'g', grams: 1234 })).toBe('1.23 kg');
-    expect(formatIngredientAmount({ quantity: 1, unit: 'ml', milliliters: 196 })).toBe('200 ml');
+    expect(formatIngredientAmount({ quantity: 1, unit: 'ml', milliliters: 196 })).toBe('195 ml'); // volumes: nearest 5 ml
     expect(formatIngredientAmount({ quantity: 1, unit: 'ml', milliliters: 5 })).toBe('5 ml'); // ≤10: exact
   });
 
@@ -79,8 +79,8 @@ describe('formatIngredientAmount (display unit ≠ calc basis)', () => {
     expect(formatIngredientAmount({ quantity: 1, unit: 'cup', item: 'water chestnuts', milliliters: 237, grams: 250 })).toBe('250 g');
     expect(formatIngredientAmount({ quantity: 1, unit: 'cup', item: 'cream cheese', milliliters: 237, grams: 250 })).toBe('250 g');
     // A trailing parenthetical / alternative is stripped before reading the head.
-    expect(formatIngredientAmount({ quantity: 1, unit: 'cup', item: 'heavy cream ((sub milk for lighter option))', milliliters: 236.588 })).toBe('240 ml');
-    expect(formatIngredientAmount({ quantity: 1, unit: 'cup', item: 'oat milk (unsweetened)', milliliters: 237 })).toBe('240 ml');
+    expect(formatIngredientAmount({ quantity: 1, unit: 'cup', item: 'heavy cream ((sub milk for lighter option))', milliliters: 236.588 })).toBe('235 ml');
+    expect(formatIngredientAmount({ quantity: 1, unit: 'cup', item: 'oat milk (unsweetened)', milliliters: 237 })).toBe('235 ml');
   });
 
   it('shows an unweighed dry good measured in cups as cups, never ml', () => {
@@ -126,7 +126,7 @@ describe('formatIngredientAmount (display unit ≠ calc basis)', () => {
 
   it('shows juice in ml — from its volume, or its weight at ≈1 g/ml', () => {
     expect(formatIngredientAmount({ item: 'juice of ¼ lemon', grams: 10 })).toBe('10 ml');
-    expect(formatIngredientAmount({ item: 'lemon', note: 'juice of ½', raw: 'juice of ½ lemon', grams: 15 })).toBe('20 ml');
+    expect(formatIngredientAmount({ item: 'lemon', note: 'juice of ½', raw: 'juice of ½ lemon', grams: 15 })).toBe('15 ml');
     expect(formatIngredientAmount({ item: 'lime', raw: 'juice of 1 lime', quantity: 1, grams: 30 })).toBe('30 ml');
     expect(formatIngredientAmount({ quantity: 2, unit: 'tbsp', item: 'lemon juice', grams: 30 })).toBe('2 tbsp');
     expect(formatIngredientAmount({ quantity: 0.5, unit: 'cup', item: 'orange juice', milliliters: 118, grams: 124 })).toBe('120 ml');

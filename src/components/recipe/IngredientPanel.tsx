@@ -107,12 +107,6 @@ export default function IngredientPanel({ ingredients, servings, lab }: Props) {
           </button>
         )}
       </div>
-      {canToggle && (
-        <p className="mb-3 font-ui text-[0.66rem] leading-snug text-ink-faint">
-          Each line shows its share of the score dials: + raises a dial (worse), − lowers it. Switch a line off to see the
-          scores without it.
-        </p>
-      )}
 
       <div className="flex flex-col gap-6">
         {groups.map((group, gi) => (
