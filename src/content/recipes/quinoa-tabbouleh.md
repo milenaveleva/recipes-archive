@@ -1,0 +1,250 @@
+---
+title: Quinoa Tabbouleh
+description: A herb-heavy tabbouleh made with quinoa, cucumber, tomatoes, parsley, mint and olives, dressed with olive oil, lemon and garlic.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2022/10/quinoa-tabbouleh-gluten-free-featured.jpg
+imageAlt: Quinoa Tabbouleh
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/quinoa-tabbouleh-recipe-gluten-free/
+  kcalPerServing: 264
+author: Nisha Melvani
+servings: 5
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Middle Eastern
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g quinoa, dry
+    quantity: 400
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 400
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 tbsp extra-virgin olive oil
+    group: For the dressing
+    quantity: 4
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    group: For the dressing
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    group: For the dressing
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    group: For the dressing
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 large English cucumber, seeded and diced
+    group: For the salad
+    quantity: 1
+    unit: large
+    item: English cucumber
+    note: seeded and diced
+    grams: 400
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+  - raw: 300 g cherry tomatoes
+    group: For the salad
+    quantity: 300
+    unit: g
+    item: cherry tomatoes
+    grams: 300
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 100 g Kalamata olives, pitted and chopped
+    group: For the salad
+    quantity: 100
+    unit: g
+    item: Kalamata olives
+    note: pitted and chopped
+    grams: 100
+    fdcId: 82013131
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g parsley, chopped
+    group: For the salad
+    quantity: 60
+    unit: g
+    item: parsley
+    note: chopped
+    grams: 60
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g mint, fresh, chopped
+    group: For the salad
+    quantity: 20
+    unit: g
+    item: mint
+    note: fresh, chopped
+    grams: 20
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 green onions, thinly sliced
+    group: For the salad
+    quantity: 2
+    item: green onions
+    note: thinly sliced
+    grams: 30
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 488
+    energyKj: 2040
+    protein_g: 13.3
+    fat_g: 22.6
+    satFat_g: 2.9
+    carbs_g: 63.7
+    fiber_g: 10.2
+    sugar_g: 6.5
+    sodium_mg: 691
+    availableCarb_g: 53.5
+  glycemic:
+    gi: 48
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 87
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.4
+    nr: 50.7
+    lim: 9.3
+    penalties:
+      satFat: 3
+      freeSugar: 0.1
+      sodium: 6.2
+    coverage: 1
+    energySources:
+      - name: "quinoa"
+        pct: 58
+      - name: "extra-virgin olive oil"
+        pct: 20
+      - name: "Kalamata olives"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 191
+    manganese: 84
+    copper: 67
+    vitC: 44
+    magnesium: 44
+    folate: 38
+    phosphorus: 33
+    iron: 30
+    vitE: 29
+    vitB6: 29
+    zinc: 28
+    thiamin: 26
+    riboflavin: 23
+    potassium: 20
+    pantothenicAcid: 18
+    selenium: 13
+    choline: 12
+    niacin: 11
+  processing:
+    minimallyProcessedPct: 85.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 4.993
+    ratios:
+      oligos: 3.803
+      fructose: 1.921
+      polyols: 0.459
+      lactose: 0
+    perServing:
+      fructan_g: 0.637
+      gos_g: 0.235
+      excessFructose_g: 0.288
+      lactose_g: 0
+      sorbitol_g: 0.029
+      mannitol_g: 0.155
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Rinse the quinoa in a fine sieve under cold water until the water runs clear. Put it in a medium pan with 420 ml water, bring it to the boil, then cover, lower the heat and simmer for 15 minutes.
+2. Take the pan off the heat and leave it covered for 5 to 10 minutes, fluff the grains with a fork, then spread them out on a large tray to cool.
+3. For the dressing, whisk the olive oil with the lemon juice and the grated zest of the lemon, then grate or crush the garlic into it and add pepper.
+4. Toss the cooled quinoa in a large bowl with the cucumber, tomatoes, olives, parsley, mint, green onions and dressing.
+5. Use the ripest tomatoes you can find; out of season, or if you expect leftovers, cherry tomatoes hold up better.
+6. Curly parsley gives more volume and flat-leaf more flavour; either works. A food processor chops the parsley and mint quickly; trim off only the thick parsley stalks.
+7. Serve chilled or at room temperature. Leftovers keep in an airtight container in the fridge for up to 4 days.

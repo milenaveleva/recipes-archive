@@ -1,0 +1,190 @@
+---
+title: Chocolate Orange Yogurt Bowl
+description: Thick Greek yogurt topped with fresh orange segments, dark chocolate shards, pistachios and ribbons of mint.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/09/greek-yogurt-bowl-chocolate-orange-featured.jpg
+imageAlt: Chocolate Orange Yogurt Bowl
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/greek-yogurt-bowl-chocolate-orange/
+  kcalPerServing: 465
+author: Nisha Melvani
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 small orange
+    quantity: 1
+    unit: small
+    item: orange
+    grams: 96
+    fdcId: 169097
+    matchConfidence: high
+    cooking: raw
+  - raw: 180 g Greek yogurt, plain
+    quantity: 180
+    unit: g
+    item: Greek yogurt
+    note: plain
+    grams: 180
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g dark chocolate, chopped
+    quantity: 10
+    unit: g
+    item: dark chocolate
+    note: chopped
+    grams: 10
+    fdcId: 170273
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g pistachios, chopped
+    quantity: 15
+    unit: g
+    item: pistachios
+    note: chopped
+    grams: 15
+    fdcId: 170184
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp mint, fresh, chopped
+    quantity: 1
+    unit: tbsp
+    item: mint
+    note: fresh, chopped
+    grams: 2
+    milliliters: 14.7868
+    fdcId: 173475
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 391
+    energyKj: 1635
+    protein_g: 21.1
+    fat_g: 20.9
+    satFat_g: 7.6
+    carbs_g: 31.8
+    fiber_g: 4.9
+    sugar_g: 25.5
+    sodium_mg: 66
+    availableCarb_g: 26.9
+  glycemic:
+    gi: 36
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 68
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.3
+    nr: 47
+    lim: 14.7
+    penalties:
+      satFat: 9.8
+      freeSugar: 4.2
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "Greek yogurt"
+        pct: 45
+      - name: "pistachios"
+        pct: 23
+      - name: "dark chocolate"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 57
+    vitB12: 57
+    copper: 52
+    riboflavin: 45
+    selenium: 36
+    phosphorus: 29
+    vitB6: 25
+    thiamin: 21
+    manganese: 20
+    pantothenicAcid: 19
+    calcium: 19
+    magnesium: 17
+    zinc: 15
+    potassium: 14
+    folate: 12
+    iron: 11
+  processing:
+    minimallyProcessedPct: 84.7
+    ultraProcessedPct: 15.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.998
+    ratios:
+      oligos: 2.774
+      fructose: 3.817
+      polyols: 0.017
+      lactose: 4.694
+    perServing:
+      fructan_g: 0.148
+      gos_g: 0.655
+      excessFructose_g: 0.572
+      lactose_g: 4.694
+      sorbitol_g: 0.003
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Trim the top and bottom off the orange, stand it up and carve away the peel and pith with a sharp knife, then cut out the segments from between the membranes.
+2. Chop the chocolate into small shards on a board; if it is very hard, let it sit at room temperature for a few minutes first. Chop the pistachios finely.
+3. Stack a few mint leaves, roll them up and slice across into thin ribbons.
+4. Spread the yogurt over the bottom of a bowl and arrange the orange, chocolate, pistachios and mint over it in little heaps.
+5. Finish with a thin drizzle of honey.
+6. A spoonful of ground chia or some grain-free granola makes a good extra topping.

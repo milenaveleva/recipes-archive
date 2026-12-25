@@ -1,0 +1,237 @@
+---
+title: Apple Yogurt Parfait with Date Caramel
+description: Bowls of thick yogurt layered with chopped apple, tahini, walnuts, a few dark chocolate chips and a cinnamon date caramel.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/10/high-protien-yogurt-parfait-apple-featured.jpg
+imageAlt: Apple Yogurt Parfait with Date Caramel
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/apple-yogurt-parfait/
+  kcalPerServing: 555
+author: Nisha Melvani
+servings: 4
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 4 Medjool dates, pitted
+    group: Date caramel
+    quantity: 4
+    item: Medjool dates
+    note: pitted
+    grams: 96
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml hot water
+    group: Date caramel
+    quantity: 120
+    unit: ml
+    item: hot water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 30 g almond protein powder
+    group: Date caramel
+    quantity: 30
+    unit: g
+    item: almond protein powder
+    grams: 30
+    fdcId: 9000117
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp ground cinnamon
+    group: Date caramel
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp vanilla extract
+    group: Date caramel
+    quantity: 0.5
+    unit: tsp
+    item: vanilla extract
+    grams: 2.1
+    milliliters: 2.46446
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: 735 g plain Greek yogurt
+    group: Yogurt bowl
+    quantity: 735
+    unit: g
+    item: plain Greek yogurt
+    grams: 735
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 medium apples, chopped
+    group: Yogurt bowl
+    quantity: 4
+    unit: medium
+    item: apples
+    note: chopped
+    grams: 728
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g tahini
+    group: Yogurt bowl
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 29 g walnuts, chopped
+    group: Yogurt bowl
+    quantity: 29
+    unit: g
+    item: walnuts
+    note: chopped
+    grams: 29
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: raw
+  - raw: 17 g dark chocolate chips
+    group: Yogurt bowl
+    quantity: 17
+    unit: g
+    item: dark chocolate chips
+    grams: 17
+    fdcId: 94662726
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 527
+    energyKj: 2207
+    protein_g: 27.3
+    fat_g: 23.7
+    satFat_g: 6.9
+    carbs_g: 58.3
+    fiber_g: 8.5
+    sugar_g: 44.7
+    sodium_mg: 151
+    availableCarb_g: 46.9
+  glycemic:
+    gi: 34
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 76
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 24.5
+    nr: 33.1
+    lim: 8.6
+    penalties:
+      satFat: 6.5
+      freeSugar: 0.8
+      sodium: 1.2
+    coverage: 1
+    energySources:
+      - name: "plain Greek yogurt"
+        pct: 34
+      - name: "apples"
+        pct: 18
+      - name: "tahini"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 60
+    vitB12: 57
+    riboflavin: 52
+    phosphorus: 34
+    selenium: 33
+    manganese: 30
+    thiamin: 25
+    calcium: 23
+    pantothenicAcid: 21
+    magnesium: 19
+    zinc: 19
+    vitB6: 18
+    iron: 18
+    potassium: 16
+    niacin: 12
+    folate: 10
+  processing:
+    minimallyProcessedPct: 90.7
+    ultraProcessedPct: 9.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 48.298
+    ratios:
+      oligos: 1.214
+      fructose: 42.114
+      polyols: 3.181
+      lactose: 4.792
+    perServing:
+      fructan_g: 0.171
+      gos_g: 0.172
+      excessFructose_g: 6.317
+      lactose_g: 4.792
+      sorbitol_g: 0.636
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cover the dates with hot water and leave them for about 10 minutes to soften. Drain, keeping a little of the water.
+2. Blend the dates with the protein powder, cinnamon, vanilla and a spoonful or two of the soaking water into a thick, smooth caramel.
+3. Share the yogurt between four bowls.
+4. Top each bowl with a chopped apple, 1 tbsp tahini, 1 tbsp walnuts, 1 tsp chocolate chips and 1 tbsp of the date caramel.
+5. Finish with a dusting of cinnamon or a few hemp seeds.

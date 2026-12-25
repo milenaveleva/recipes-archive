@@ -1,0 +1,201 @@
+---
+title: Tofu Sour Cream
+description: A thick, tangy dairy-free sour cream made by blending extra-firm tofu with miso, lemon, garlic and a little nutritional yeast.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/10/tofu-sour-cream-featured.jpg
+imageAlt: Tofu Sour Cream
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/tofu-sour-cream/
+  kcalPerServing: 66
+author: Nisha Melvani
+servings: 5
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g extra-firm tofu
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp nutritional yeast
+    quantity: 2
+    unit: tsp
+    item: nutritional yeast
+    grams: 3
+    milliliters: 9.85784
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 large clove garlic
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 3/4 tsp onion powder
+    quantity: 0.75
+    unit: tsp
+    item: onion powder
+    grams: 1.7
+    milliliters: 3.69669
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 tsp mustard powder
+    quantity: 0.5
+    unit: tsp
+    item: mustard powder
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 170929
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 1 tbsp white miso
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml soy milk, unsweetened
+    quantity: 60
+    unit: ml
+    item: soy milk
+    note: unsweetened
+    grams: 61.8
+    milliliters: 60
+    fdcId: 9000102
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 134
+    energyKj: 560
+    protein_g: 15
+    fat_g: 7.5
+    satFat_g: 1.1
+    carbs_g: 5.1
+    fiber_g: 2.3
+    sugar_g: 1.5
+    sodium_mg: 98
+    availableCarb_g: 2.8
+  glycemic:
+    gi: 27
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 8
+    band: high
+    nrf: 79.6
+    nr: 87.2
+    lim: 7.6
+    penalties:
+      satFat: 4
+      freeSugar: 0.3
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "extra-firm tofu"
+        pct: 86
+      - name: "white miso"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    calcium: 43
+    manganese: 43
+    copper: 37
+    selenium: 27
+    thiamin: 18
+    phosphorus: 14
+    iron: 13
+    magnesium: 13
+    zinc: 13
+  processing:
+    minimallyProcessedPct: 5.2
+    ultraProcessedPct: 3.6
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 1.979
+    ratios:
+      oligos: 1.911
+      fructose: 0.137
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.257
+      gos_g: 0.21
+      excessFructose_g: 0.02
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Drain the block of tofu and drop it straight into a blender jar.
+2. Add the nutritional yeast, garlic, onion powder, mustard powder if you like it, the miso, the lemon juice with a pinch of finely grated zest, and the soy milk.
+3. Run the blender on high until the mixture is completely smooth, loosening it with a little more soy milk if it is too stiff to turn.
+4. Grate only the thin yellow outer layer of the lemon for the zest; the white pith underneath tastes bitter.
+5. Spoon it onto dishes cold rather than cooking it. It keeps in a sealed container in the fridge for up to 4 days.

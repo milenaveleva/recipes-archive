@@ -1,0 +1,286 @@
+---
+title: Kale Quinoa Salad with Crispy Butter Beans and Tahini Dressing
+description: Massaged kale and fluffy quinoa topped with butter beans pan-fried with shallot, garlic and walnuts, all dressed in a lemony tahini sauce with sliced apple.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2022/12/kale-quinoa-salad-with-white-beans-featured.jpg
+imageAlt: Kale Quinoa Salad with Crispy Butter Beans and Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/kale-quinoa-salad-with-white-beans/
+  kcalPerServing: 484
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 85 g quinoa, dry
+    quantity: 85
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 85
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 170 g lacinato kale, thinly sliced
+    quantity: 170
+    unit: g
+    item: lacinato kale
+    note: thinly sliced
+    grams: 170
+    fdcId: 168421
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1½ tbsp olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 81 g butter beans, dry
+    quantity: 81
+    unit: g
+    item: butter beans
+    note: dry
+    grams: 81
+    fdcId: 175202
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 large shallot, thinly sliced
+    quantity: 1
+    unit: large
+    item: shallot
+    note: thinly sliced
+    grams: 60
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic, coarsely chopped
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: coarsely chopped
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 78 g walnuts, chopped
+    quantity: 78
+    unit: g
+    item: walnuts
+    note: chopped
+    grams: 78
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp red wine vinegar
+    quantity: 2
+    unit: tbsp
+    item: red wine vinegar
+    grams: 29.8
+    milliliters: 29.5736
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp honey
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 g tahini
+    group: Creamy Tahini Dressing
+    quantity: 80
+    unit: g
+    item: tahini
+    grams: 80
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lemon juice
+    group: Creamy Tahini Dressing
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: zest of ½ lemon
+    group: Creamy Tahini Dressing
+    item: zest of ½ lemon
+    grams: 1
+    fdcId: 83140130
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: Creamy Tahini Dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium apple, thinly sliced
+    group: For serving
+    quantity: 1
+    unit: medium
+    item: apple
+    note: thinly sliced
+    grams: 182
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 516
+    energyKj: 2158
+    protein_g: 15.7
+    fat_g: 29.7
+    satFat_g: 3.5
+    carbs_g: 53.8
+    fiber_g: 11.4
+    sugar_g: 15.9
+    sodium_mg: 36
+    availableCarb_g: 42.1
+  glycemic:
+    gi: 44
+    gl: 19
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 80
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.1
+    nr: 43.7
+    lim: 6.6
+    penalties:
+      satFat: 3.4
+      freeSugar: 2.9
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "walnuts"
+        pct: 27
+      - name: "tahini"
+        pct: 22
+      - name: "quinoa"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 143
+    copper: 105
+    manganese: 99
+    vitC: 42
+    thiamin: 41
+    folate: 33
+    magnesium: 31
+    phosphorus: 31
+    riboflavin: 30
+    zinc: 28
+    vitB6: 26
+    iron: 20
+    calcium: 18
+    potassium: 17
+    niacin: 15
+    pantothenicAcid: 14
+    vitE: 13
+    vitA: 12
+    selenium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 21.284
+    ratios:
+      oligos: 12.549
+      fructose: 14.014
+      polyols: 0.996
+      lactose: 0
+    perServing:
+      fructan_g: 2.294
+      gos_g: 0.552
+      excessFructose_g: 2.102
+      lactose_g: 0
+      sorbitol_g: 0.179
+      mannitol_g: 0.02
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the butter beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Cook the quinoa as the packet directs, fluff it with a fork and leave it to cool.
+3. Put the kale in a big bowl with a little of the olive oil and work it with your hands for about a minute, until it darkens and softens.
+4. Heat about 1 tbsp of the oil in a large nonstick frying pan over medium-high heat and fry the butter beans for 5 minutes, alternating between stirring and letting them sit so they brown. Add the shallot and keep it moving for another 5 minutes, adding a little more oil if the pan looks dry.
+5. Stir in the garlic and walnuts for a minute, then add the vinegar and 2 tsp honey and let it bubble for 2 minutes. Take the pan off the heat and season with pepper.
+6. For the dressing, stir the tahini with the lemon juice and zest and 1 tbsp honey, loosening it with hot water a spoonful at a time until pourable. Season to taste.
+7. Add the warm beans and the quinoa to the kale, toss well and adjust the seasoning. Serve topped with the apple slices and the dressing.
+8. To skip the oil, massage the kale with lemon juice or vinegar instead and simply add the beans, walnuts and shallot to it raw, without the garlic, vinegar and honey stage.
+9. Leftovers keep in a sealed container in the fridge for up to 4 days.

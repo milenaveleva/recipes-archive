@@ -1,0 +1,300 @@
+---
+title: Lentil and Farro Salad Jars
+description: Meal-prep jars layered with a lemon and Dijon dressing, crisp cucumber, pepper, red onion and celery, French lentils, farro, peanuts and parsley.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/09/lentil-vegan-salad-bowl-featured.jpg
+imageAlt: Lentil and Farro Salad Jars
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/high-protein-vegan-lentil-salad-jars/
+  kcalPerServing: 397
+author: Nisha Melvani
+servings: 6
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 240 g French lentils, dry
+    quantity: 240
+    unit: g
+    item: French lentils
+    note: dry
+    grams: 240
+    fdcId: 84005178
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 pinch paprika
+    quantity: 1
+    unit: pinch
+    item: paprika
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch garlic powder
+    quantity: 1
+    unit: pinch
+    item: garlic powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 4 1/3 tbsp extra-virgin olive oil
+    quantity: 4.333
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 58.5
+    milliliters: 64.0712044
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 480 g farro, dry
+    quantity: 480
+    unit: g
+    item: farro
+    note: dry
+    grams: 480
+    fdcId: 2710828
+    matchConfidence: high
+    cooking: boiled
+  - raw: 60 ml lemon juice
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp lemon zest
+    quantity: 1
+    unit: tbsp
+    item: lemon zest
+    grams: 13.3
+    milliliters: 14.7868
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 large cloves garlic, minced
+    quantity: 2
+    unit: large
+    item: cloves garlic
+    note: minced
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp Dijon mustard
+    quantity: 1
+    unit: tbsp
+    item: Dijon mustard
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 340 g English cucumber, diced
+    quantity: 340
+    unit: g
+    item: English cucumber
+    note: diced
+    grams: 340
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 medium red bell peppers, chopped
+    quantity: 2
+    unit: medium
+    item: red bell peppers
+    note: chopped
+    grams: 238
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium red onion, diced
+    quantity: 1
+    unit: medium
+    item: red onion
+    note: diced
+    grams: 197
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 g celery, diced
+    quantity: 160
+    unit: g
+    item: celery
+    note: diced
+    grams: 160
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+  - raw: 146 g roasted peanuts, roughly chopped
+    quantity: 146
+    unit: g
+    item: roasted peanuts
+    note: roughly chopped
+    grams: 146
+    fdcId: 172430
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g parsley, fresh, chopped
+    quantity: 60
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 60
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 686
+    energyKj: 2872
+    protein_g: 29.7
+    fat_g: 25.6
+    satFat_g: 3.5
+    carbs_g: 97.5
+    fiber_g: 16.5
+    sugar_g: 14.8
+    sodium_mg: 93
+    availableCarb_g: 80.3
+  glycemic:
+    gi: 54
+    gl: 43
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 7
+    band: high
+    nrf: 50.1
+    nr: 54.2
+    lim: 4.1
+    penalties:
+      satFat: 2.5
+      freeSugar: 0.9
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "farro"
+        pct: 40
+      - name: "roasted peanuts"
+        pct: 20
+      - name: "French lentils"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 160
+    manganese: 120
+    vitC: 91
+    copper: 81
+    niacin: 55
+    thiamin: 49
+    zinc: 47
+    magnesium: 45
+    phosphorus: 41
+    iron: 37
+    vitE: 36
+    vitB6: 34
+    folate: 34
+    selenium: 32
+    pantothenicAcid: 31
+    potassium: 22
+    riboflavin: 17
+    vitA: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 17.773
+    ratios:
+      oligos: 15.869
+      fructose: 2.119
+      polyols: 1.688
+      lactose: 0
+    perServing:
+      fructan_g: 3.209
+      gos_g: 0.774
+      excessFructose_g: 0.318
+      lactose_g: 0
+      sorbitol_g: 0.014
+      mannitol_g: 0.323
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Boil the lentils as the packet directs and drain them well.
+2. For crunchier lentils, heat the oven to 220°C, spread them on a large non-stick tray, sprinkle with the paprika and garlic powder and a little of the olive oil, and roast for about 15 minutes, shaking the tray halfway. Let them cool.
+3. Cook the farro as the packet says, fluff it with a fork and let it cool too.
+4. Whisk the remaining olive oil with the lemon juice and zest, garlic, honey and mustard, and season with pepper, adding more honey if you want it sweeter.
+5. Line up three 1-litre jars. Into each, spoon about 4 1/2 tbsp of dressing, then layer in a third of the cucumber, pepper, onion, celery, lentils, farro, peanuts and parsley, in that order. Close and refrigerate for up to 5 days.
+6. To serve, shake a jar out into a bowl and toss; each jar feeds two.
+7. Brown lentils work too, though they turn softer. Spread the lentils in one layer when roasting so they crisp evenly.
+8. For a gluten-free version, use about 4 cups of cooked quinoa in place of the farro.
+9. Without jars, toss everything together in a large bowl and keep it covered in the fridge for up to 4 days.

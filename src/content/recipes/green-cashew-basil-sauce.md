@@ -1,0 +1,180 @@
+---
+title: Green Cashew Basil Sauce
+description: A smooth, bright green sauce of soaked cashews blended with basil, miso, garlic and lemon.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/03/green-cashew-sauce-featured.jpg
+imageAlt: Green Cashew Basil Sauce
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/green-cashew-sauce/
+  kcalPerServing: 141
+author: Nisha Melvani
+servings: 6
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 140 g cashews, raw
+    quantity: 140
+    unit: g
+    item: cashews
+    note: raw
+    grams: 140
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: 48 g basil leaves, fresh
+    quantity: 48
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 48
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 ½ tbsp white miso
+    quantity: 1.5
+    unit: tbsp
+    item: white miso
+    grams: 26
+    milliliters: 22.1802
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 large cloves garlic
+    quantity: 2
+    unit: large
+    item: cloves garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml lemon juice
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml water
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 143
+    energyKj: 600
+    protein_g: 5
+    fat_g: 10.4
+    satFat_g: 1.8
+    carbs_g: 9.9
+    fiber_g: 1.2
+    sugar_g: 1.9
+    sodium_mg: 107
+    availableCarb_g: 8.7
+  glycemic:
+    gi: 28
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 72
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 5
+    band: moderate
+    nrf: 32.2
+    nr: 42.2
+    lim: 10.1
+    penalties:
+      satFat: 6.4
+      freeSugar: 0.4
+      sodium: 3.3
+    coverage: 1
+    energySources:
+      - name: "cashews"
+        pct: 90
+      - name: "white miso"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 62
+    vitK: 35
+    manganese: 22
+    magnesium: 18
+    zinc: 13
+    phosphorus: 12
+    iron: 11
+  processing:
+    minimallyProcessedPct: 93.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.613
+    ratios:
+      oligos: 3.567
+      fructose: 0.092
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.318
+      gos_g: 0.661
+      excessFructose_g: 0.014
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cover the cashews with hot water in a heatproof bowl and leave them for at least 15 minutes, then drain. Soaking is what makes the sauce silky.
+2. Put the cashews in a high-speed blender with the basil, miso, garlic, lemon juice and water, and blend on high until completely smooth, adding a little more water if needed.
+3. Water keeps the sauce light; vegetable broth gives it more depth and plant milk makes it creamier.
+4. It keeps in a sealed container in the fridge for up to 10 days, or in the freezer for up to three months.

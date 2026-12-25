@@ -1,0 +1,209 @@
+---
+title: Creamy Harissa Tahini Dressing
+description: A smoky, spicy dressing of tahini and lemon blended with artichoke hearts, garlic and harissa spice.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/04/creamy-harissa-dressing-featured-image.jpg
+imageAlt: Creamy Harissa Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/harissa-dressing/
+  kcalPerServing: 108
+author: Nisha Melvani
+servings: 3
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Mediterranean
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 60 ml lemon juice
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp tahini
+    quantity: 2
+    unit: tbsp
+    item: tahini
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g artichoke hearts, jarred
+    quantity: 40
+    unit: g
+    item: artichoke hearts
+    note: jarred
+    grams: 40
+    fdcId: 82020155
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp nutritional yeast
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 10
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp harissa seasoning
+    quantity: 2
+    unit: tsp
+    item: harissa seasoning
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: 2 tsp honey
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp water
+    quantity: 2
+    unit: tbsp
+    item: water
+    grams: 29.6
+    milliliters: 29.5736
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 99
+    energyKj: 413
+    protein_g: 3.8
+    fat_g: 5.3
+    satFat_g: 0.8
+    carbs_g: 11.7
+    fiber_g: 2.9
+    sugar_g: 4.8
+    sodium_mg: 96
+    availableCarb_g: 8.8
+  glycemic:
+    gi: 43
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 44
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.16
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.2
+    nr: 56.1
+    lim: 16.9
+    penalties:
+      satFat: 3.8
+      freeSugar: 8.9
+      sodium: 4.2
+    coverage: 1
+    energySources:
+      - name: "tahini"
+        pct: 58
+      - name: "honey"
+        pct: 14
+      - name: "nutritional yeast"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    thiamin: 44
+    copper: 24
+    manganese: 12
+    vitC: 11
+    folate: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 96.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.774
+    ratios:
+      oligos: 7.626
+      fructose: 2.263
+      polyols: 0.033
+      lactose: 0
+    perServing:
+      fructan_g: 1.259
+      gos_g: 0.325
+      excessFructose_g: 0.339
+      lactose_g: 0
+      sorbitol_g: 0.007
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the lemon juice, tahini, artichoke hearts, nutritional yeast, harissa, honey, garlic and water in a blender or a tall jar for a stick blender.
+2. Blend until smooth, adding a little more water if it is too thick to pour.
+3. Taste and adjust with black pepper and more lemon or honey.
+4. Two or three teaspoons of miso deepen the flavour.
+5. Without harissa seasoning, use harissa paste, or mix 1 tsp smoked paprika, ½ tsp garlic powder, ½ tsp ground cumin and ¼ tsp chilli flakes or cayenne.

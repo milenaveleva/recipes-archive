@@ -1,0 +1,290 @@
+---
+title: Raw Asparagus and White Bean Salad with Miso Dressing
+description: Finely chopped raw asparagus with white beans, almonds, herbs and sesame, tossed in an orange, ginger and miso dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/04/asparagus-salad-featured.jpg
+imageAlt: Raw Asparagus and White Bean Salad with Miso Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/asparagus-salad/
+  kcalPerServing: 290
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: Japanese
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 454 g asparagus
+    group: Salad
+    quantity: 454
+    unit: g
+    item: asparagus
+    grams: 454
+    fdcId: 168389
+    matchConfidence: high
+    cooking: raw
+  - raw: 92 g almonds, chopped
+    group: Salad
+    quantity: 92
+    unit: g
+    item: almonds
+    note: chopped
+    grams: 92
+    fdcId: 170567
+    matchConfidence: medium
+    cooking: raw
+  - raw: 81 g cannellini beans, dry
+    group: Salad
+    quantity: 81
+    unit: g
+    item: cannellini beans
+    note: dry
+    grams: 81
+    fdcId: 175202
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 g cilantro, fresh, chopped
+    group: Salad
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 25 g scallions, sliced
+    group: Salad
+    quantity: 25
+    unit: g
+    item: scallions
+    note: sliced
+    grams: 25
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 18 g sesame seeds
+    group: Salad
+    quantity: 18
+    unit: g
+    item: sesame seeds
+    grams: 18
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp white miso
+    group: Miso ginger dressing
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17.2
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp rice vinegar
+    group: Miso ginger dressing
+    quantity: 1
+    unit: tbsp
+    item: rice vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp low-sodium soy sauce
+    group: Miso ginger dressing
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp orange zest
+    group: Miso ginger dressing
+    quantity: 0.25
+    unit: tsp
+    item: orange zest
+    grams: 0.5
+    milliliters: 1.23223
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 ml orange juice
+    group: Miso ginger dressing
+    quantity: 15
+    unit: ml
+    item: orange juice
+    grams: 15.7
+    milliliters: 15
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 1.5 g fresh ginger, grated
+    group: Miso ginger dressing
+    quantity: 1.5
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 1.5
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ tbsp honey
+    group: Miso ginger dressing
+    quantity: 0.5
+    unit: tbsp
+    item: honey
+    grams: 10.6
+    milliliters: 7.3934
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ tbsp sesame oil
+    group: Miso ginger dressing
+    quantity: 1.5
+    unit: tbsp
+    item: sesame oil
+    grams: 20.4
+    milliliters: 22.1802
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: lemon juice, to serve
+    group: Miso ginger dressing
+    item: lemon juice
+    note: to serve
+    grams: 10
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 316
+    energyKj: 1324
+    protein_g: 13.5
+    fat_g: 19.8
+    satFat_g: 2.1
+    carbs_g: 27.5
+    fiber_g: 9.4
+    sugar_g: 6.8
+    sodium_mg: 231
+    availableCarb_g: 18.1
+  glycemic:
+    gi: 30
+    gl: 5
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 65
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.02
+  balance:
+    score: 7
+    band: high
+    nrf: 57.9
+    nr: 66
+    lim: 8.2
+    penalties:
+      satFat: 3.3
+      freeSugar: 1.6
+      sodium: 3.2
+    coverage: 1
+    energySources:
+      - name: "almonds"
+        pct: 42
+      - name: "cannellini beans"
+        pct: 19
+      - name: "sesame oil"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 74
+    vitK: 54
+    manganese: 51
+    vitE: 50
+    riboflavin: 36
+    folate: 30
+    magnesium: 30
+    iron: 27
+    thiamin: 25
+    zinc: 22
+    phosphorus: 21
+    niacin: 15
+    potassium: 15
+    selenium: 14
+    vitC: 12
+    vitB6: 12
+    pantothenicAcid: 11
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.723
+    ratios:
+      oligos: 14.596
+      fructose: 3.742
+      polyols: 0.511
+      lactose: 0
+    perServing:
+      fructan_g: 2.857
+      gos_g: 0.305
+      excessFructose_g: 0.561
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.102
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the cannellini beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Snap off the woody ends of the asparagus and cut the spears into pieces about 5 mm long.
+3. Put the asparagus, almonds, beans, cilantro, green onion and sesame seeds in a large bowl.
+4. Whisk the miso, vinegar, soy sauce, orange zest and juice, ginger, honey and sesame oil together in a small bowl.
+5. Pour over as much dressing as you like, toss, and finish with a squeeze of lemon.
+6. For brighter green asparagus, drop the spears into boiling water for 1 to 2 minutes, then plunge them into iced water for a minute before chopping.
+7. The salad tastes even better the next day and keeps up to 4 days in the fridge; extra dressing keeps 5 days.

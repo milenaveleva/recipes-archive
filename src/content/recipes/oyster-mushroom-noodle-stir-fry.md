@@ -1,0 +1,247 @@
+---
+title: Oyster Mushroom Noodle Stir-Fry
+description: Wheat noodles tossed in a wok with golden oyster mushrooms, carrot, spring onion and baby bok choy in a sweet-savoury gochujang and soy sauce.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/07/Oyster-Mushroom-Noodle-Stir-Fry.jpg
+imageAlt: Oyster Mushroom Noodle Stir-Fry
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/oyster-mushroom-noodle-stir-fry/
+  kcalPerServing: 341
+author: Nisha Melvani
+servings: 3
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Chinese
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 60 ml low-sodium soy sauce
+    quantity: 60
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 54.8
+    milliliters: 60
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp rice vinegar
+    quantity: 2
+    unit: tbsp
+    item: rice vinegar
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp honey
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp toasted sesame oil
+    quantity: 1
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp gochujang
+    quantity: 1
+    unit: tbsp
+    item: gochujang
+    grams: 20
+    milliliters: 14.7868
+    fdcId: 9000002
+    matchConfidence: high
+    cooking: raw
+  - raw: 227 g oyster mushrooms
+    quantity: 227
+    unit: g
+    item: oyster mushrooms
+    grams: 227
+    fdcId: 168580
+    matchConfidence: high
+    cooking: fried
+  - raw: 240 g whole-wheat noodles, dry
+    quantity: 240
+    unit: g
+    item: whole-wheat noodles
+    note: dry
+    grams: 240
+    fdcId: 89032731
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp sesame oil
+    quantity: 1
+    unit: tbsp
+    item: sesame oil
+    grams: 13.6
+    milliliters: 14.7868
+    fdcId: 171016
+    matchConfidence: high
+    cooking: fried
+  - raw: 110 g carrots, julienned
+    quantity: 110
+    unit: g
+    item: carrots
+    note: julienned
+    grams: 110
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 6 green onions, cut into 2.5 cm pieces
+    quantity: 6
+    item: green onions
+    note: cut into 2.5 cm pieces
+    grams: 90
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 heads baby bok choy, trimmed and leaves separated
+    quantity: 4
+    unit: heads
+    item: baby bok choy
+    note: trimmed and leaves separated
+    grams: 320
+    fdcId: 2685572
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tsp toasted sesame seeds
+    quantity: 2
+    unit: tsp
+    item: toasted sesame seeds
+    grams: 6.3
+    milliliters: 9.85784
+    fdcId: 169412
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 505
+    energyKj: 2112
+    protein_g: 17.1
+    fat_g: 13.2
+    satFat_g: 1.9
+    carbs_g: 87.3
+    fiber_g: 13.3
+    sugar_g: 19.2
+    sodium_mg: 1063
+    availableCarb_g: 73.7
+  glycemic:
+    gi: 48
+    gl: 36
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 19
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.1
+    band: neutral
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 39.7
+    nr: 55.6
+    lim: 15.9
+    penalties:
+      satFat: 1.8
+      freeSugar: 4.9
+      sodium: 9.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat noodles"
+        pct: 54
+      - name: "honey"
+        pct: 9
+      - name: "toasted sesame oil"
+        pct: 8
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 59
+    vitK: 57
+    vitC: 37
+    magnesium: 34
+    copper: 33
+    folate: 28
+    riboflavin: 27
+    niacin: 27
+    iron: 27
+    manganese: 27
+    pantothenicAcid: 22
+    potassium: 21
+    phosphorus: 15
+    zinc: 13
+    thiamin: 12
+    vitE: 11
+    vitB6: 11
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 95.1
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.79
+    ratios:
+      oligos: 8.894
+      fructose: 5.127
+      polyols: 0.666
+      lactose: 0
+    perServing:
+      fructan_g: 1.762
+      gos_g: 0.109
+      excessFructose_g: 0.769
+      lactose_g: 0
+      sorbitol_g: 0.072
+      mannitol_g: 0.194
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Whisk the tamari, rice vinegar, honey, toasted sesame oil and gochujang together in a bowl and keep it nearby.
+2. Slice the oyster mushroom caps away from their tough central stalk with the tip of a knife; the stalk can go.
+3. Boil the noodles until just al dente, following the packet timing, and drain.
+4. While they cook, heat the sesame oil in a large wok or non-stick frying pan over a fairly high heat and fry the mushrooms for about 7 minutes until browned. Lift them onto a plate.
+5. Toss the carrot and spring onion in the same pan for about a minute, then add the bok choy and keep tossing for another minute, just until the leaves collapse.
+6. Tip in the drained noodles and the sauce, toss everything together, return the mushrooms and heat through. Scatter with sesame seeds to serve.
+7. Sliced shiitake (the same weight) work in place of oyster mushrooms.
+8. Leftovers keep, covered, in the fridge for up to 3 days; reheat in a pan or the microwave.

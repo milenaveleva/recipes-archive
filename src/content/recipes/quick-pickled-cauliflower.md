@@ -1,0 +1,216 @@
+---
+title: Quick Pickled Cauliflower
+description: Cauliflower florets steeped in hot cider vinegar with cloves, star anise, cinnamon, ginger and peppercorns, then kept in the fridge as a tangy relish.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/08/pickled-cauliflower-featured.jpg
+imageAlt: Quick Pickled Cauliflower
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/pickled-cauliflower/
+  kcalPerServing: 24
+author: Nisha Melvani
+servings: 8
+prepTime: PT5M
+totalTime: PT5M
+cuisine: International
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 small head cauliflower
+    quantity: 1
+    unit: small
+    item: head cauliflower
+    grams: 265
+    fdcId: 169986
+    matchConfidence: high
+    cooking: raw
+  - raw: 360 ml apple cider vinegar
+    quantity: 360
+    unit: ml
+    item: apple cider vinegar
+    grams: 365.2
+    milliliters: 360
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 5 whole cloves
+    quantity: 5
+    item: whole cloves
+    fdcId: 171321
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 tsp ground ginger
+    quantity: 1
+    unit: tsp
+    item: ground ginger
+    grams: 1.7
+    milliliters: 4.92892
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ Ceylon cinnamon stick
+    quantity: 0.5
+    item: Ceylon cinnamon stick
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 star anise
+    quantity: 1
+    item: star anise
+    grams: 13
+    fdcId: 88713412
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: ½ tsp black cumin seeds
+    quantity: 0.5
+    unit: tsp
+    item: black cumin seeds
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 7 black peppercorns
+    quantity: 7
+    item: black peppercorns
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 2 tsp honey
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: boiled
+  - raw: 240 ml water
+    quantity: 240
+    unit: ml
+    item: water
+    grams: 240.4
+    milliliters: 240
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 red chilli pepper
+    quantity: 1
+    item: red chilli pepper
+    grams: 45
+    fdcId: 170106
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 26
+    energyKj: 110
+    protein_g: 0.8
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 4.2
+    fiber_g: 0.8
+    sugar_g: 2.6
+    sodium_mg: 5
+    availableCarb_g: 2.9
+  glycemic:
+    gi: 45
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 50
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 10
+    band: excellent
+    nrf: 142.1
+    nr: 154.5
+    lim: 12.4
+    penalties:
+      satFat: 0.5
+      freeSugar: 11
+      sodium: 0.9
+    coverage: 1
+    energySources:
+      - name: "apple cider vinegar"
+        pct: 36
+      - name: "head cauliflower"
+        pct: 30
+      - name: "honey"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 27
+    manganese: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.208
+    ratios:
+      oligos: 0.161
+      fructose: 1.447
+      polyols: 4.681
+      lactose: 0
+    perServing:
+      fructan_g: 0.027
+      gos_g: 0.005
+      excessFructose_g: 0.217
+      lactose_g: 0
+      sorbitol_g: 0.003
+      mannitol_g: 0.933
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Break the cauliflower into bite-size florets.
+2. Bring the vinegar just to a simmer in a small saucepan over medium-high heat, then take it off the heat.
+3. Add the cauliflower, cloves, ginger, cinnamon, star anise, cumin seeds, peppercorns and honey to the hot vinegar and leave for 10 minutes.
+4. Spoon everything into a glass jar with a tight lid and top up with water until the florets are covered.
+5. If using the chilli, prick it a few times with a fork so it flavours the brine, and push it into the jar.
+6. Close the jar and keep it in the fridge. Chopped small, the florets add a sharp note to grain bowls, salads, chilli, soups and stews.

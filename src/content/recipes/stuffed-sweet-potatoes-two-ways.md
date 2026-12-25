@@ -1,0 +1,358 @@
+---
+title: Stuffed Sweet Potatoes Two Ways
+description: Roasted sweet potato halves filled either with chickpeas and tahini or with gochujang-glazed baked tofu, served with a crunchy radicchio and farro salad.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/healthy-sweet-potato-recipes-featured.jpg
+imageAlt: Stuffed Sweet Potatoes Two Ways
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/healthy-sweet-potato-recipes/
+  kcalPerServing: 460
+author: Nisha Melvani
+servings: 6
+prepTime: PT30M
+cookTime: PT30M
+totalTime: PT1H
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 30 ml lemon juice
+    group: For the salad dressing
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp nutritional yeast
+    group: For the salad dressing
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 10
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 ½ tbsp Dijon mustard
+    group: For the salad dressing
+    quantity: 1.5
+    unit: tbsp
+    item: Dijon mustard
+    grams: 22
+    milliliters: 22.1802
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: For the salad dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp parsley, fresh, chopped
+    group: For the salad dressing
+    quantity: 1
+    unit: tbsp
+    item: parsley
+    note: fresh, chopped
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    group: For the salad dressing
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 100 g farro, dry
+    group: For the salad
+    quantity: 100
+    unit: g
+    item: farro
+    note: dry
+    grams: 100
+    fdcId: 2710828
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 head radicchio, chopped
+    group: For the salad
+    quantity: 1
+    unit: head
+    item: radicchio
+    note: chopped
+    grams: 250
+    fdcId: 168564
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium head iceberg lettuce, chopped
+    group: For the salad
+    quantity: 1
+    unit: medium
+    item: head iceberg lettuce
+    note: chopped
+    grams: 539
+    fdcId: 169248
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 pepperoncini, sliced
+    group: For the salad
+    quantity: 5
+    item: pepperoncini
+    note: sliced
+    grams: 25
+    fdcId: 169766
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ small red onion, diced
+    group: For the salad
+    quantity: 0.5
+    unit: small
+    item: red onion
+    note: diced
+    grams: 35
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 small sweet potatoes, for the chickpea filling
+    group: For the Chickpea Sweet Potatoes
+    quantity: 3
+    unit: small
+    item: sweet potatoes
+    note: for the chickpea filling
+    grams: 390
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 86 g chickpeas, dry
+    group: For the Chickpea Sweet Potatoes
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp tahini
+    group: For the Chickpea Sweet Potatoes
+    quantity: 1
+    unit: tbsp
+    item: tahini
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 small sweet potatoes, for the tofu filling
+    group: For the Tofu Sweet Potatoes
+    quantity: 3
+    unit: small
+    item: sweet potatoes
+    note: for the tofu filling
+    grams: 390
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 400 g tofu, extra firm
+    group: For the Tofu Sweet Potatoes
+    quantity: 400
+    unit: g
+    item: tofu
+    note: extra firm
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 tsp gochujang
+    group: For the Tofu Sweet Potatoes
+    quantity: 10
+    unit: tsp
+    item: gochujang
+    grams: 57
+    milliliters: 49.289199999999994
+    fdcId: 9000002
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp low-sodium soy sauce
+    group: For the Tofu Sweet Potatoes
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp tahini
+    group: For the Tofu Sweet Potatoes
+    quantity: 3
+    unit: tbsp
+    item: tahini
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp rice vinegar
+    group: For the Tofu Sweet Potatoes
+    quantity: 2
+    unit: tsp
+    item: rice vinegar
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp honey
+    group: For the Tofu Sweet Potatoes
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 452
+    energyKj: 1890
+    protein_g: 23.7
+    fat_g: 13
+    satFat_g: 1.8
+    carbs_g: 67.6
+    fiber_g: 10.7
+    sugar_g: 18
+    sodium_mg: 639
+    availableCarb_g: 56.9
+  glycemic:
+    gi: 47
+    gl: 27
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 7
+    band: high
+    nrf: 57.9
+    nr: 68.4
+    lim: 10.4
+    penalties:
+      satFat: 2
+      freeSugar: 2.2
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "sweet potatoes"
+        pct: 25
+      - name: "tofu"
+        pct: 21
+      - name: "farro"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 120
+    manganese: 112
+    copper: 104
+    thiamin: 54
+    vitA: 52
+    calcium: 45
+    folate: 37
+    vitC: 34
+    pantothenicAcid: 34
+    phosphorus: 33
+    zinc: 33
+    vitB6: 31
+    magnesium: 30
+    selenium: 28
+    iron: 26
+    potassium: 24
+    riboflavin: 23
+    niacin: 20
+    vitE: 13
+  processing:
+    minimallyProcessedPct: 73.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.141
+    ratios:
+      oligos: 5.748
+      fructose: 2.777
+      polyols: 0.009
+      lactose: 0
+    perServing:
+      fructan_g: 0.908
+      gos_g: 0.543
+      excessFructose_g: 0.417
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oven to 200°C. Cook the farro in simmering water until tender, then drain and let it cool.
+3. Halve all the sweet potatoes lengthways, rub them with a little olive oil and lay them cut side down on a large baking tray.
+4. For the chickpea filling, toss the chickpeas with a little olive oil and spread them on a tray of their own.
+5. For the tofu filling, crumble or grate the pressed tofu onto another lined tray. Stir the gochujang, tamari, tahini, rice vinegar and honey into a smooth sauce, rub about half of it into the tofu and spread it out thinly.
+6. Roast the sweet potatoes, chickpeas and tofu together for about 30 minutes, until the potatoes are soft right through and the chickpeas and tofu are crisp, turning the chickpeas and tofu halfway.
+7. For the dressing, whisk the lemon juice, nutritional yeast, mustard, honey and herbs, adding water a teaspoon at a time until it tastes balanced and pours. Season with pepper.
+8. Toss the farro, radicchio, lettuce, pepperoncini and red onion with the dressing in a large bowl.
+9. Turn the sweet potatoes over, press the flesh open and pile the chickpeas onto half of them with a drizzle of tahini, and the tofu onto the rest with the remaining gochujang sauce. Serve with the salad.
+10. Roasted sweet potatoes and the dressed salad each keep for up to 5 days in sealed containers in the fridge.
+11. For a single big salad, toss the baked tofu and chickpeas through the dressed salad and spoon the gochujang sauce over the top.

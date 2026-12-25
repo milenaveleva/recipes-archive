@@ -1,0 +1,156 @@
+---
+title: Crispy Roasted Lentils
+description: French lentils simmered until just tender, then tossed with olive oil, garlic powder and paprika and oven-roasted until crunchy.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/06/roasted-lentils-featured.jpg
+imageAlt: Crispy Roasted Lentils
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/how-to-roast-lentils/
+  kcalPerServing: 179
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT40M
+totalTime: PT45M
+cuisine: International
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 192 g French lentils, dry
+    quantity: 192
+    unit: g
+    item: French lentils
+    note: dry
+    grams: 192
+    fdcId: 84005178
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp olive oil
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch garlic powder
+    quantity: 1
+    unit: pinch
+    item: garlic powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch paprika
+    quantity: 1
+    unit: pinch
+    item: paprika
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 165
+    energyKj: 689
+    protein_g: 13.6
+    fat_g: 2.1
+    satFat_g: 0.3
+    carbs_g: 27.2
+    fiber_g: 7.2
+    sugar_g: 0.5
+    sodium_mg: 1
+    availableCarb_g: 20
+  glycemic:
+    gi: 37
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 7
+    band: high
+    nrf: 51.4
+    nr: 52.3
+    lim: 0.8
+    penalties:
+      satFat: 0.8
+      freeSugar: 0
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "French lentils"
+        pct: 94
+      - name: "olive oil"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    thiamin: 12
+    iron: 12
+    selenium: 12
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 6.533
+    ratios:
+      oligos: 6.406
+      fructose: 0.254
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.367
+      gos_g: 0.543
+      excessFructose_g: 0.038
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Rinse the lentils until the water runs clear, cover them by about 5 cm with water or broth in a saucepan and bring to a gentle boil. Lower the heat and simmer for about 20 minutes, until cooked but still firm.
+2. Drain them in a large sieve, rinse under cold water and shake out as much water as you can.
+3. Heat the oven to 200°C. Spread the lentils over one or two large rimmed trays, drizzle with the olive oil, sprinkle generously with garlic powder, paprika and seasoning, and toss.
+4. Roast on the top shelf for about 20 minutes, stirring after 10, and keep an eye on them so they do not burn.
+5. Stop simmering while they are still al dente, or they will not crisp. Simmering them in low-sodium broth adds flavour.
+6. Tinned lentils work in a pinch if rinsed and dried well between towels, though they crisp less.
+7. Other seasonings work too, such as chipotle powder or nutritional yeast. Keep the lentils in one layer for even roasting.

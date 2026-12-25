@@ -1,0 +1,194 @@
+---
+title: Quick Chili Crisp
+description: A crunchy chili oil made by frying thin slices of shallot and garlic in neutral oil, then stirring in chili flakes, ginger, tamari, cinnamon and a little sweetness.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/04/easy-chili-crisp-featured.jpg
+imageAlt: Quick Chili Crisp
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-chili-crisp-recipe/
+  kcalPerServing: 5
+author: Nisha Melvani
+servings: 25
+prepTime: PT5M
+cookTime: PT7M
+totalTime: PT12M
+cuisine: Chinese
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 300 ml grapeseed oil
+    quantity: 300
+    unit: ml
+    item: grapeseed oil
+    grams: 276.4
+    milliliters: 300
+    fdcId: 171028
+    matchConfidence: high
+    cooking: fried
+  - raw: 80 g shallots, thinly sliced
+    quantity: 80
+    unit: g
+    item: shallots
+    note: thinly sliced
+    grams: 80
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 8 large cloves garlic, thinly sliced
+    quantity: 8
+    unit: large
+    item: cloves garlic
+    note: thinly sliced
+    grams: 24
+    fdcId: 169230
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 cinnamon stick
+    quantity: 1
+    item: cinnamon stick
+    grams: 3
+    matchConfidence: none
+    excludeFromNutrition: true
+    cooking: fried
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp low-sodium soy sauce
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 10 g fresh ginger, grated
+    quantity: 10
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 10
+    fdcId: 169231
+    matchConfidence: high
+    cooking: fried
+  - raw: 16 tbsp crushed red pepper flakes
+    quantity: 16
+    unit: tbsp
+    item: crushed red pepper flakes
+    grams: 85
+    milliliters: 236.5888
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 115
+    energyKj: 482
+    protein_g: 0.6
+    fat_g: 11.7
+    satFat_g: 1.2
+    carbs_g: 3.5
+    fiber_g: 1.1
+    sugar_g: 1.3
+    sodium_mg: 21
+    availableCarb_g: 2.4
+  glycemic:
+    gi: 61
+    gl: 1
+    giBand: medium
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 29
+  nutriScore:
+    grade: D
+    points: 11
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.2
+    nr: 43.3
+    lim: 7.1
+    penalties:
+      satFat: 5.1
+      freeSugar: 1.2
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "grapeseed oil"
+        pct: 85
+      - name: "crushed red pepper flakes"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitE: 28
+  processing:
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.662
+    ratios:
+      oligos: 2.385
+      fructose: 0.486
+      polyols: 0.069
+      lactose: 0
+    perServing:
+      fructan_g: 0.467
+      gos_g: 0.01
+      excessFructose_g: 0.073
+      lactose_g: 0
+      sorbitol_g: 0.014
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cut the shallots and garlic into slices of the same thickness so they crisp at the same rate.
+2. Put the oil, shallots and garlic in a saucepan over medium heat and fry, stirring, until the slices are golden and crisp. Watch them closely: pull the pan off the heat as soon as they colour, before they turn dark.
+3. With the pan off the heat, stir in the cinnamon stick, honey, tamari, ginger and chili flakes and mix well. Leave to cool before spooning into a jar.
+4. The batch makes about 480 ml, roughly 25 portions of a heaped tablespoon each, to spoon over noodles, rice, tofu or eggs.

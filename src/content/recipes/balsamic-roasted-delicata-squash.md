@@ -1,0 +1,208 @@
+---
+title: Balsamic Roasted Delicata Squash
+description: Unpeeled delicata squash half-moons glazed with balsamic vinegar, lemon, mustard and smoked paprika and roasted until caramelized at the edges.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/10/roasted-delicata-squash-recipe-featured.jpg
+imageAlt: Balsamic Roasted Delicata Squash
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/roasted-delicata-squash/
+  kcalPerServing: 93
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT30M
+totalTime: PT40M
+cuisine: American
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 small delicata squash
+    quantity: 2
+    unit: small
+    item: delicata squash
+    grams: 600
+    fdcId: 168472
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp balsamic vinegar
+    quantity: 2
+    unit: tbsp
+    item: balsamic vinegar
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: baked
+  - raw: 15 ml lemon juice
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp Dijon mustard
+    quantity: 2
+    unit: tsp
+    item: Dijon mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp water
+    quantity: 1
+    unit: tbsp
+    item: water
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: baked
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tsp garlic powder
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp smoked paprika
+    quantity: 0.5
+    unit: tsp
+    item: smoked paprika
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 80
+    energyKj: 335
+    protein_g: 1.5
+    fat_g: 0.5
+    satFat_g: 0.1
+    carbs_g: 19.6
+    fiber_g: 2.6
+    sugar_g: 4.7
+    sodium_mg: 64
+    availableCarb_g: 17.1
+  glycemic:
+    gi: 24
+    gl: 4
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 9
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.08
+  balance:
+    score: 8
+    band: high
+    nrf: 80.5
+    nr: 88.3
+    lim: 7.8
+    penalties:
+      satFat: 0.4
+      freeSugar: 3.9
+      sodium: 3.5
+    coverage: 1
+    energySources:
+      - name: "delicata squash"
+        pct: 75
+      - name: "balsamic vinegar"
+        pct: 9
+      - name: "honey"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitB6: 22
+    vitC: 17
+    thiamin: 16
+    magnesium: 13
+    copper: 13
+    manganese: 13
+    potassium: 12
+    pantothenicAcid: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.992
+    ratios:
+      oligos: 2.265
+      fructose: 4.17
+      polyols: 8.689
+      lactose: 0
+    perServing:
+      fructan_g: 0.419
+      gos_g: 0.034
+      excessFructose_g: 0.626
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 1.737
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 180°C and line a large baking tray with good nonstick baking paper or a silicone mat; the glaze sticks as it caramelizes.
+2. Wash the squash and dry it well so the glaze is not watered down. Cut off both ends, halve each squash lengthwise and scrape out the seeds. Lay the halves cut side down and slice them across into 1 cm half-moons; the skin stays on.
+3. Whisk the balsamic vinegar, lemon juice, mustard, water, honey, garlic powder, smoked paprika and pepper together in a large bowl until smooth.
+4. Add the squash and toss until every slice is coated on both sides.
+5. Lay the slices out in one layer without overlapping, with a little space between them, using two trays if needed.
+6. Roast for 20 minutes, brush with the glaze left in the bowl and turn the slices over, then roast about 10 minutes more, until tender and caramelized at the edges. Check towards the end, because the glaze can darken quickly.
+7. Serve warm or cold, as a side or in salads and grain bowls. The moderate oven gives the squash time to soften before the balsamic can burn.

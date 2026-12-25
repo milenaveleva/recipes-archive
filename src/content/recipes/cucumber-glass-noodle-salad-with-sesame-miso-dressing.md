@@ -1,0 +1,206 @@
+---
+title: Cucumber Glass Noodle Salad with Sesame Miso Dressing
+description: Chilled glass noodles with crunchy cucumber and edamame in a sesame-miso dressing with chili flakes and sesame seeds, served with lime.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/05/Edamame-Noodle-Salad-Featured.jpg
+imageAlt: Cucumber Glass Noodle Salad with Sesame Miso Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-noodle-salad-with-sesame-dressing/
+  kcalPerServing: 228
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT10M
+totalTime: PT15M
+cuisine: International
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 100 g sweet potato glass noodles, dry
+    quantity: 100
+    unit: g
+    item: sweet potato glass noodles
+    note: dry
+    grams: 100
+    fdcId: 9000163
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 small cucumber
+    quantity: 1
+    unit: small
+    item: cucumber
+    grams: 158
+    fdcId: 168409
+    matchConfidence: high
+    cooking: raw
+  - raw: 142 g frozen shelled edamame
+    quantity: 142
+    unit: g
+    item: frozen shelled edamame
+    grams: 142
+    fdcId: 81006017
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp white miso
+    quantity: 2
+    unit: tbsp
+    item: white miso
+    grams: 34
+    milliliters: 29.5736
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 ½ tbsp toasted sesame oil
+    quantity: 1.5
+    unit: tbsp
+    item: toasted sesame oil
+    grams: 20.4
+    milliliters: 22.1802
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ¾ tsp crushed red pepper flakes
+    quantity: 0.75
+    unit: tsp
+    item: crushed red pepper flakes
+    grams: 1.3
+    milliliters: 3.69669
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp sesame seeds
+    quantity: 2
+    unit: tsp
+    item: sesame seeds
+    grams: 6.3
+    milliliters: 9.85784
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 small limes, cut into wedges
+    quantity: 2
+    unit: small
+    item: limes
+    note: cut into wedges
+    grams: 134
+    fdcId: 168155
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 239
+    energyKj: 999
+    protein_g: 6.3
+    fat_g: 8.4
+    satFat_g: 1.2
+    carbs_g: 37.8
+    fiber_g: 4.4
+    sugar_g: 7.2
+    sodium_mg: 209
+    availableCarb_g: 33.4
+  glycemic:
+    gi: 47
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 13
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 3
+    band: low
+    nrf: 24.6
+    nr: 34.6
+    lim: 10
+    penalties:
+      satFat: 2.5
+      freeSugar: 3.6
+      sodium: 3.8
+    coverage: 0.71
+    energySources:
+      - name: "sweet potato glass noodles"
+        pct: 37
+      - name: "frozen shelled edamame"
+        pct: 19
+      - name: "toasted sesame oil"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    folate: 29
+    copper: 22
+    manganese: 19
+    vitC: 17
+    vitK: 16
+    iron: 11
+    riboflavin: 10
+    magnesium: 10
+  processing:
+    minimallyProcessedPct: 92.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 3.302
+    ratios:
+      oligos: 0.773
+      fructose: 2.711
+      polyols: 0.204
+      lactose: 0
+    perServing:
+      fructan_g: 0.045
+      gos_g: 0.178
+      excessFructose_g: 0.407
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0.04
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soften the glass noodles as the packet says, either soaked in just-boiled water or boiled. Rinse them under cold water and drain so they stop cooking.
+2. Put the frozen edamame in a sieve and run warm water over them until thawed, then drain.
+3. Halve the cucumber lengthways, scoop out the seeds with a teaspoon and cut it across into slices.
+4. In a large bowl, stir the miso, sesame oil, honey, chili flakes and sesame seeds with 2 tablespoons of hot water. Taste and add more honey or water if needed. Toasting the sesame seeds in a dry pan for a few minutes first deepens their flavour.
+5. Add the noodles, cucumber and edamame and toss well. Squeeze over lime juice to taste and serve with the remaining wedges.
+6. It is best eaten straight away, though it will keep for a day in a sealed container in the fridge.

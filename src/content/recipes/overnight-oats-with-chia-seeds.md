@@ -1,0 +1,182 @@
+---
+title: Overnight Oats with Chia Seeds
+description: A single jar of rolled oats and chia seeds left to swell overnight in soy milk, optionally sweetened by blending in a couple of dates.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/09/overnight-oats-chia-seeds-feature.jpg
+imageAlt: Overnight Oats with Chia Seeds
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/overnight-oats-with-chia-seeds-basic-recipe/
+  kcalPerServing: 346
+author: Nisha Melvani
+servings: 1
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 160 ml soy milk, unsweetened
+    quantity: 160
+    unit: ml
+    item: soy milk
+    note: unsweetened
+    grams: 164.8
+    milliliters: 160
+    fdcId: 9000102
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 Medjool dates, pitted
+    quantity: 2
+    item: Medjool dates
+    note: pitted
+    grams: 48
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g rolled oats
+    quantity: 30
+    unit: g
+    item: rolled oats
+    grams: 30
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp chia seeds
+    quantity: 1
+    unit: tbsp
+    item: chia seeds
+    grams: 10.7
+    milliliters: 14.7868
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp hemp seeds
+    quantity: 2
+    unit: tsp
+    item: hemp seeds
+    grams: 7
+    milliliters: 9.85784
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 399
+    energyKj: 1669
+    protein_g: 15.1
+    fat_g: 12.8
+    satFat_g: 1.5
+    carbs_g: 63.7
+    fiber_g: 10.4
+    sugar_g: 33.4
+    sodium_mg: 58
+    availableCarb_g: 53.3
+  glycemic:
+    gi: 51
+    gl: 27
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 96
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 39.8
+    nr: 42.4
+    lim: 2.6
+    penalties:
+      satFat: 1.9
+      freeSugar: 0
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "Medjool dates"
+        pct: 33
+      - name: "rolled oats"
+        pct: 29
+      - name: "soy milk"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 72
+    manganese: 64
+    magnesium: 45
+    phosphorus: 28
+    iron: 23
+    thiamin: 20
+    potassium: 19
+    zinc: 18
+    niacin: 16
+    vitB6: 16
+    riboflavin: 14
+    folate: 14
+    pantothenicAcid: 12
+    calcium: 12
+  processing:
+    minimallyProcessedPct: 84.1
+    ultraProcessedPct: 15.9
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 6.191
+    ratios:
+      oligos: 5.713
+      fructose: 0.051
+      polyols: 0.901
+      lactose: 0.005
+    perServing:
+      fructan_g: 0.527
+      gos_g: 1.145
+      excessFructose_g: 0.008
+      lactose_g: 0.005
+      sorbitol_g: 0.18
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. If you want it sweeter, first blend the soy milk with the pitted dates until no flecks remain.
+2. Pour the milk into a jar or lidded measuring jug, add the oats, chia and hemp seeds, and stir thoroughly.
+3. Wait a minute, then stir again to break up any chia that has clumped together.
+4. Seal the jar and refrigerate for at least 2 hours or overnight. Eat it cold, or warm it gently in a pan or the microwave.
+5. The proportions are flexible: a lighter version uses 20 g oats with 2 tsp chia. Keep roughly twice as much milk as oats and chia combined by volume.
+6. Sealed, the jar keeps in the fridge for up to 4 days.

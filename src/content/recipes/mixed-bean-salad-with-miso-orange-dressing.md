@@ -1,0 +1,265 @@
+---
+title: Mixed Bean Salad with Miso Orange Dressing
+description: Beans, crunchy cabbage, red pepper and green onion tossed in an orange, rice vinegar and miso dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/03/mixed-bean-salad-featured.jpg
+imageAlt: Mixed Bean Salad with Miso Orange Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/mixed-bean-salad/
+  kcalPerServing: 274
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 173 g kidney beans, dry
+    quantity: 173
+    unit: g
+    item: kidney beans
+    note: dry
+    grams: 173
+    fdcId: 173744
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 scallions, chopped
+    quantity: 4
+    item: scallions
+    note: chopped
+    grams: 100
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 178 g green cabbage, chopped
+    quantity: 178
+    unit: g
+    item: green cabbage
+    note: chopped
+    grams: 178
+    fdcId: 169975
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 large red bell pepper, finely diced
+    quantity: 1
+    unit: large
+    item: red bell pepper
+    note: finely diced
+    grams: 164
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g hemp hearts
+    quantity: 20
+    unit: g
+    item: hemp hearts
+    grams: 20
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml orange juice
+    group: For the Miso Orange Dressing
+    quantity: 60
+    unit: ml
+    item: orange juice
+    grams: 62.9
+    milliliters: 60
+    fdcId: 169098
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml rice vinegar
+    group: For the Miso Orange Dressing
+    quantity: 60
+    unit: ml
+    item: rice vinegar
+    grams: 60
+    milliliters: 60
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp white miso
+    group: For the Miso Orange Dressing
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: For the Miso Orange Dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp minced garlic
+    group: For the Miso Orange Dressing
+    quantity: 1
+    unit: tsp
+    item: minced garlic
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 g grated fresh ginger
+    group: For the Miso Orange Dressing
+    quantity: 2
+    unit: g
+    item: grated fresh ginger
+    grams: 2
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp sesame seeds
+    group: For the Miso Orange Dressing
+    quantity: 2
+    unit: tsp
+    item: sesame seeds
+    grams: 6
+    milliliters: 9.85784
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp crushed red pepper
+    group: For the Miso Orange Dressing
+    quantity: 1
+    unit: tsp
+    item: crushed red pepper
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 170932
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 255
+    energyKj: 1066
+    protein_g: 13.7
+    fat_g: 4.2
+    satFat_g: 0.5
+    carbs_g: 43.5
+    fiber_g: 9.6
+    sugar_g: 10.8
+    sodium_mg: 122
+    availableCarb_g: 33.5
+  glycemic:
+    gi: 37
+    gl: 12
+    giBand: low
+    glBand: medium
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 78
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 9
+    band: excellent
+    nrf: 89.3
+    nr: 96.9
+    lim: 7.6
+    penalties:
+      satFat: 1
+      freeSugar: 4.5
+      sodium: 2.1
+    coverage: 1
+    energySources:
+      - name: "kidney beans"
+        pct: 57
+      - name: "hemp hearts"
+        pct: 11
+      - name: "honey"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 99
+    vitK: 75
+    manganese: 47
+    copper: 41
+    folate: 36
+    thiamin: 27
+    magnesium: 25
+    phosphorus: 23
+    vitB6: 22
+    iron: 21
+    zinc: 18
+    potassium: 16
+    riboflavin: 15
+    niacin: 13
+    vitA: 10
+    pantothenicAcid: 10
+  processing:
+    minimallyProcessedPct: 96.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.039
+    ratios:
+      oligos: 10.619
+      fructose: 2.633
+      polyols: 0.204
+      lactose: 0.004
+    perServing:
+      fructan_g: 1.925
+      gos_g: 0.57
+      excessFructose_g: 0.395
+      lactose_g: 0.004
+      sorbitol_g: 0.041
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Tip the beans into a fine sieve, rinse them well and let them drain.
+3. Whisk the orange juice, vinegar, miso, honey, garlic and ginger in a bowl until smooth.
+4. Put the beans, green onion, cabbage, pepper and hemp hearts in a large bowl, pour over the dressing, scatter in the sesame seeds and pepper flakes and toss well.
+5. A mix of beans gives the best texture: chickpeas, black beans, kidney beans and lentils all work.
+6. Cut the vegetables small so each forkful has a bit of everything.
+7. The salad improves after an hour in the fridge, so it is a good one to make ahead.

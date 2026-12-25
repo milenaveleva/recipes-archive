@@ -1,0 +1,197 @@
+---
+title: Green Cashew Herb Sauce
+description: A creamy all-purpose sauce of blended cashews, miso, lemon and garlic, turned green with leafy greens and fresh herbs.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/everything-cashew-sauce-featured.jpg
+imageAlt: Green Cashew Herb Sauce
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/everything-cashew-sauce/
+  kcalPerServing: 158
+author: Nisha Melvani
+servings: 5
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 140 g cashews, raw
+    quantity: 140
+    unit: g
+    item: cashews
+    note: raw
+    grams: 140
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp white miso
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large clove garlic
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 ml water
+    quantity: 160
+    unit: ml
+    item: water
+    grams: 160.3
+    milliliters: 160
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 60 g baby spinach
+    quantity: 60
+    unit: g
+    item: baby spinach
+    grams: 60
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: raw
+  - raw: 6 g oregano, fresh
+    quantity: 6
+    unit: g
+    item: oregano
+    note: fresh
+    grams: 6
+    fdcId: 9000119
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 167
+    energyKj: 700
+    protein_g: 5.9
+    fat_g: 12.5
+    satFat_g: 2.2
+    carbs_g: 10.9
+    fiber_g: 1.6
+    sugar_g: 2.1
+    sodium_mg: 95
+    availableCarb_g: 9.4
+  glycemic:
+    gi: 26
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 81
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.6
+    nr: 46.9
+    lim: 9.2
+    penalties:
+      satFat: 6.6
+      freeSugar: 0.2
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "cashews"
+        pct: 92
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 72
+    vitK: 57
+    manganese: 26
+    magnesium: 22
+    zinc: 16
+    phosphorus: 14
+    iron: 13
+    thiamin: 11
+    selenium: 11
+  processing:
+    minimallyProcessedPct: 95.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.822
+    ratios:
+      oligos: 3.779
+      fructose: 0.087
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.283
+      gos_g: 0.791
+      excessFructose_g: 0.013
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. If you soaked the cashews, drain and rinse them.
+2. Blend the cashews with the miso, lemon juice, garlic and water on high until silky.
+3. Add the greens and herbs and blend again until they are fully worked in. Finish with black pepper to taste.
+4. Without a high-speed blender, soak the cashews overnight or boil them hard for 10 minutes first.
+5. Peppery greens such as watercress, mustard or dandelion greens give the sauce a kick, and a mix of greens works well.
+6. Thin it with more water to taste, or use unsweetened soy milk for a richer sauce.
+7. Keep in a sealed container in the fridge for up to 4 days, or freeze for up to 3 months.

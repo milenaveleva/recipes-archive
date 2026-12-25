@@ -1,0 +1,218 @@
+---
+title: Oat Groat and Berry Yogurt Parfait
+description: Jars layered with chewy cooked oat groats and a blended cherry, date and lemon yogurt, topped with pistachios and hemp seeds.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/06/oat-groats-breakfast-parfait-featured.jpg
+imageAlt: Oat Groat and Berry Yogurt Parfait
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/oat-groats-yogurt-parfait/
+  kcalPerServing: 331
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 120 g oat groats, dry
+    quantity: 120
+    unit: g
+    item: oat groats
+    note: dry
+    grams: 120
+    fdcId: 94339113
+    matchConfidence: high
+    cooking: boiled
+  - raw: 480 g soy yogurt, unsweetened, Greek-style
+    quantity: 480
+    unit: g
+    item: soy yogurt
+    note: unsweetened, Greek-style
+    grams: 480
+    fdcId: 171304
+    matchConfidence: medium
+    cooking: raw
+  - raw: 280 g frozen cherries
+    quantity: 280
+    unit: g
+    item: frozen cherries
+    grams: 280
+    fdcId: 171719
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: pinch of cinnamon
+    quantity: 1
+    unit: pinch
+    item: cinnamon
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp lemon zest
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 Medjool dates, pitted
+    quantity: 2
+    item: Medjool dates
+    note: pitted
+    grams: 48
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 62 g pistachios, chopped
+    group: Optional toppings
+    quantity: 62
+    unit: g
+    item: pistachios
+    note: chopped
+    grams: 62
+    fdcId: 170184
+    matchConfidence: medium
+    cooking: raw
+  - raw: 20 g hemp hearts
+    group: Optional toppings
+    quantity: 20
+    unit: g
+    item: hemp hearts
+    grams: 20
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 422
+    energyKj: 1766
+    protein_g: 21.3
+    fat_g: 18.1
+    satFat_g: 4.4
+    carbs_g: 47.8
+    fiber_g: 7.1
+    sugar_g: 23.4
+    sodium_mg: 44
+    availableCarb_g: 39.5
+  glycemic:
+    gi: 45
+    gl: 18
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 43
+  nutriScore:
+    grade: B
+    points: 2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 4
+    band: low
+    nrf: 28.9
+    nr: 34.5
+    lim: 5.7
+    penalties:
+      satFat: 5.2
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "soy yogurt"
+        pct: 28
+      - name: "oat groats"
+        pct: 25
+      - name: "pistachios"
+        pct: 22
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 44
+    vitB12: 38
+    riboflavin: 31
+    manganese: 29
+    phosphorus: 27
+    vitB6: 25
+    magnesium: 24
+    selenium: 23
+    thiamin: 21
+    potassium: 15
+    pantothenicAcid: 14
+    calcium: 14
+    zinc: 14
+    iron: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.577
+    ratios:
+      oligos: 4.583
+      fructose: 0.127
+      polyols: 7.592
+      lactose: 3.133
+    perServing:
+      fructan_g: 0.447
+      gos_g: 0.817
+      excessFructose_g: 0.019
+      lactose_g: 3.133
+      sorbitol_g: 1.518
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Rinse the groats in cold water, put them in a pan with 600 ml water and bring to the boil. Lower to a gentle simmer, cover and cook for 45 to 60 minutes, until tender but still chewy. Drain and let cool.
+2. Use soft dates; if they are dry or your blender is not powerful, soak them in hot water for 10 minutes and drain.
+3. Blend the yogurt, cherries, vanilla, cinnamon, lemon zest and dates until smooth.
+4. Share the cooled groats between four jars of about 350 ml and spoon the yogurt gently over them to keep the layers neat.
+5. Chill for at least 30 minutes if you like, and add the pistachios and hemp hearts just before eating.
+6. Cooked steel-cut or rolled oats can replace the groats for a softer parfait.
+7. The groats and yogurt keep separately in sealed containers in the fridge for up to 4 days; assemble jars as needed.

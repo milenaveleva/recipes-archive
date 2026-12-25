@@ -1,0 +1,288 @@
+---
+title: Shaved Brussels Sprout Salad with Lentils and Miso Tahini Dressing
+description: Finely shaved raw Brussels sprouts with celery, apple, dates, lentils and hemp hearts, tossed in a creamy miso, tahini and ginger dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/10/shaved-brussels-lentil-salad-anti-cancer-featured.jpg
+imageAlt: Shaved Brussels Sprout Salad with Lentils and Miso Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/shaved-brussels-celery-salad/
+  kcalPerServing: 415
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 227 g Brussels sprouts, shaved
+    quantity: 227
+    unit: g
+    item: Brussels sprouts
+    note: shaved
+    grams: 227
+    fdcId: 170383
+    matchConfidence: high
+    cooking: raw
+  - raw: 76 g celery, thinly sliced
+    quantity: 76
+    unit: g
+    item: celery
+    note: thinly sliced
+    grams: 76
+    fdcId: 169988
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 large apple, chopped
+    quantity: 0.5
+    unit: large
+    item: apple
+    note: chopped
+    grams: 111.5
+    fdcId: 171688
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 Medjool dates, pitted and chopped
+    quantity: 2
+    item: Medjool dates
+    note: pitted and chopped
+    grams: 48
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 87 g French lentils, dry
+    quantity: 87
+    unit: g
+    item: French lentils
+    note: dry
+    grams: 87
+    fdcId: 172420
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp nutritional yeast
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp hemp hearts
+    quantity: 2
+    unit: tbsp
+    item: hemp hearts
+    grams: 20
+    milliliters: 29.5736
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+  - raw: 68 ml rice vinegar
+    group: Dressing
+    quantity: 68
+    unit: ml
+    item: rice vinegar
+    grams: 68
+    milliliters: 68
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 tbsp tahini
+    group: Dressing
+    quantity: 3
+    unit: tbsp
+    item: tahini
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1½ tbsp low-sodium soy sauce
+    group: Dressing
+    quantity: 1.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 1/2 tbsp white miso
+    group: Dressing
+    quantity: 1.5
+    unit: tbsp
+    item: white miso
+    grams: 26
+    milliliters: 22.1802
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp honey
+    group: Dressing
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large clove garlic
+    group: Dressing
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g piece fresh ginger, grated
+    group: Dressing
+    quantity: 5
+    unit: g
+    item: piece fresh ginger
+    note: grated
+    grams: 5
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp water
+    group: Dressing
+    quantity: 1
+    unit: tbsp
+    item: water
+    grams: 14.8
+    milliliters: 14.7868
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 280
+    energyKj: 1172
+    protein_g: 13.3
+    fat_g: 8.7
+    satFat_g: 1.1
+    carbs_g: 42.1
+    fiber_g: 8.7
+    sugar_g: 15.7
+    sodium_mg: 371
+    availableCarb_g: 32.9
+  glycemic:
+    gi: 38
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 73
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 7
+    band: high
+    nrf: 63.9
+    nr: 72.7
+    lim: 8.8
+    penalties:
+      satFat: 2
+      freeSugar: 1
+      sodium: 5.8
+    coverage: 1
+    energySources:
+      - name: "French lentils"
+        pct: 27
+      - name: "tahini"
+        pct: 23
+      - name: "Medjool dates"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 90
+    vitC: 79
+    copper: 55
+    manganese: 51
+    thiamin: 45
+    folate: 30
+    phosphorus: 24
+    vitB6: 20
+    magnesium: 20
+    zinc: 20
+    riboflavin: 16
+    niacin: 16
+    iron: 16
+    pantothenicAcid: 15
+    potassium: 15
+  processing:
+    minimallyProcessedPct: 94.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.277
+    ratios:
+      oligos: 3.343
+      fructose: 7.581
+      polyols: 1.022
+      lactose: 0.004
+    perServing:
+      fructan_g: 0.504
+      gos_g: 0.364
+      excessFructose_g: 1.137
+      lactose_g: 0.004
+      sorbitol_g: 0.219
+      mannitol_g: 0.19
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Simmer the French lentils in plenty of water until tender, about 20–30 minutes; drain.
+2. Let the cooked lentils cool completely so they do not wilt the leaves.
+3. Trim the sprouts and shred them very finely, either with the slicing disc of a food processor or a sharp knife. Slice the celery thinly and cut the apple into small pieces.
+4. Whisk the vinegar, tahini, honey, miso, tamari, ginger and garlic with the water until creamy, adding a little more water if it is too thick to pour.
+5. In a large bowl, combine the sprouts, celery, apple, dates, lentils, hemp hearts and nutritional yeast.
+6. Add the dressing a little at a time, tossing as you go; you may have some left over.
+7. For a softer salad, steam or roast some or all of the sprouts briefly until barely tender and let them cool fully before dressing; a mix of raw and cooked gives the best texture.

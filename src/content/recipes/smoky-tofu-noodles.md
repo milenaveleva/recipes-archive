@@ -1,0 +1,281 @@
+---
+title: Smoky Tofu Noodles
+description: Grated tofu soaked in a smoky tamari and nutritional yeast marinade, fried until golden and tossed with rice vermicelli, scallions and shredded cabbage.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/08/tofu-noodles-featured.jpg
+imageAlt: Smoky Tofu Noodles
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/simple-tofu-noodles/
+  kcalPerServing: 322
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT10M
+totalTime: PT20M
+cuisine: Chinese
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 60 ml low-sodium soy sauce
+    group: For the marinade
+    quantity: 60
+    unit: ml
+    item: low-sodium soy sauce
+    grams: 54.8
+    milliliters: 60
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3 tbsp honey
+    group: For the marinade
+    quantity: 3
+    unit: tbsp
+    item: honey
+    grams: 63.6
+    milliliters: 44.3604
+    fdcId: 169640
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp apple cider vinegar
+    group: For the marinade
+    quantity: 1
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 1/2 tbsp nutritional yeast
+    group: For the marinade
+    quantity: 2.5
+    unit: tbsp
+    item: nutritional yeast
+    grams: 10
+    milliliters: 36.967
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 3/4 tsp smoked paprika
+    group: For the marinade
+    quantity: 1.75
+    unit: tsp
+    item: smoked paprika
+    grams: 4
+    milliliters: 8.62561
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 1/4 tsp garlic powder
+    group: For the marinade
+    quantity: 1.25
+    unit: tsp
+    item: garlic powder
+    grams: 4
+    milliliters: 6.161149999999999
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1/4 tsp chipotle powder
+    group: For the marinade
+    quantity: 0.25
+    unit: tsp
+    item: chipotle powder
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 9000109
+    matchConfidence: medium
+    cooking: fried
+  - raw: 400 g extra-firm tofu, pressed
+    group: For the tofu noodles
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    note: pressed
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 scallions, thinly sliced
+    group: For the tofu noodles
+    quantity: 3
+    item: scallions
+    note: thinly sliced
+    grams: 75
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: fried
+  - raw: 320 g brown rice vermicelli, dry
+    group: For the tofu noodles
+    quantity: 320
+    unit: g
+    item: brown rice vermicelli
+    note: dry
+    grams: 320
+    fdcId: 81001115
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp canola oil
+    group: For the tofu noodles
+    quantity: 1
+    unit: tbsp
+    item: canola oil
+    grams: 14
+    milliliters: 14.7868
+    fdcId: 84006159
+    matchConfidence: high
+    cooking: fried
+  - raw: 70 g red cabbage, thinly sliced
+    group: For the tofu noodles
+    quantity: 70
+    unit: g
+    item: red cabbage
+    note: thinly sliced
+    grams: 70
+    fdcId: 169977
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp toasted sesame oil
+    group: For the tofu noodles
+    quantity: 1
+    unit: tsp
+    item: toasted sesame oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171016
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp sesame seeds, toasted
+    group: For the tofu noodles
+    quantity: 1
+    unit: tsp
+    item: sesame seeds
+    note: toasted
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 169412
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 562
+    energyKj: 2350
+    protein_g: 26.2
+    fat_g: 15.4
+    satFat_g: 2.2
+    carbs_g: 85.9
+    fiber_g: 5.1
+    sugar_g: 16
+    sodium_mg: 522
+    availableCarb_g: 80.7
+  glycemic:
+    gi: 55
+    gl: 45
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 95
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.3
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.15
+  balance:
+    score: 4
+    band: low
+    nrf: 26.3
+    nr: 37
+    lim: 10.7
+    penalties:
+      satFat: 2
+      freeSugar: 4.7
+      sodium: 4
+    coverage: 1
+    energySources:
+      - name: "brown rice vermicelli"
+        pct: 51
+      - name: "extra-firm tofu"
+        pct: 26
+      - name: "honey"
+        pct: 9
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 64
+    calcium: 56
+    copper: 49
+    vitK: 41
+    thiamin: 41
+    selenium: 33
+    zinc: 29
+    phosphorus: 25
+    iron: 23
+    magnesium: 22
+    folate: 18
+    riboflavin: 16
+    vitC: 13
+    vitB6: 13
+    pantothenicAcid: 11
+    potassium: 10
+  processing:
+    minimallyProcessedPct: 73
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.941
+    ratios:
+      oligos: 7.951
+      fructose: 5.902
+      polyols: 0.078
+      lactose: 0
+    perServing:
+      fructan_g: 1.462
+      gos_g: 0.221
+      excessFructose_g: 0.885
+      lactose_g: 0
+      sorbitol_g: 0.016
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. In a large bowl, mix the tamari, honey, vinegar, nutritional yeast, smoked paprika, garlic powder and chipotle with 3 tbsp water, then stir in the scallions.
+2. Pat the tofu dry and grate it straight into the bowl on the coarse side of a box grater (or shave it into thin strips with a wide peeler). Stir until every shred is coated and leave it to soak.
+3. Put the noodles in a large heatproof bowl, pour over boiling water to cover, put a plate on top and leave them for the time on the packet, usually about 2 minutes. Drain, separate the strands with your fingers and keep them out of the drained water so they do not go soft. Snipping them into shorter lengths with scissors makes them easier to mix.
+4. Heat the canola oil in a large frying pan or wok over medium-high heat and fry the tofu, stirring often, for about 7 minutes until golden. Add the noodles and cabbage and toss until hot.
+5. Off the heat, drizzle with the sesame oil and scatter over the sesame seeds.
+6. For more crunch, grate some of the cabbage raw over the bowls at the end.
+7. Without oil, spread the marinated tofu on a non-stick tray and bake it at 200°C for about 20 minutes, stirring halfway, before mixing it with the noodles.
+8. Leftovers keep in a sealed container in the fridge for up to 4 days.

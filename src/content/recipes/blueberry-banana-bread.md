@@ -1,0 +1,202 @@
+---
+title: Blueberry Banana Bread
+description: A moist banana loaf sweetened only with dates, made with almond butter and a gluten-free flour blend and dotted with blueberries.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/08/vegan-gluten-free-banana-bread-feature.jpg
+imageAlt: Blueberry Banana Bread
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/gluten-free-vegan-banana-bread/
+  kcalPerServing: 262
+author: Nisha Melvani
+servings: 9
+prepTime: PT10M
+cookTime: PT40M
+totalTime: PT50M
+cuisine: American
+course: Bread
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 10 Medjool dates, pitted and finely chopped
+    quantity: 10
+    item: Medjool dates
+    note: pitted and finely chopped
+    grams: 240
+    fdcId: 168191
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 medium-large ripe bananas, mashed
+    quantity: 4
+    item: medium-large ripe bananas
+    note: mashed
+    grams: 324
+    fdcId: 173944
+    matchConfidence: high
+    cooking: baked
+  - raw: 140 g gluten-free all-purpose flour
+    quantity: 140
+    unit: g
+    item: gluten-free all-purpose flour
+    grams: 140
+    fdcId: 84003990
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp baking powder
+    quantity: 2
+    unit: tsp
+    item: baking powder
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 172804
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp ground cinnamon
+    quantity: 0.5
+    unit: tsp
+    item: ground cinnamon
+    grams: 1.3
+    milliliters: 2.46446
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: baked
+  - raw: 128 g almond butter
+    quantity: 128
+    unit: g
+    item: almond butter
+    grams: 128
+    fdcId: 168588
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: baked
+  - raw: 148 g blueberries
+    quantity: 148
+    unit: g
+    item: blueberries
+    grams: 148
+    fdcId: 171711
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 259
+    energyKj: 1084
+    protein_g: 4.5
+    fat_g: 8.3
+    satFat_g: 0.7
+    carbs_g: 46.5
+    fiber_g: 4.9
+    sugar_g: 24.5
+    sodium_mg: 86
+    availableCarb_g: 41.6
+  glycemic:
+    gi: 52
+    gl: 22
+    giBand: low
+    glBand: high
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 66
+  nutriScore:
+    grade: C
+    points: 5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.2
+    nr: 37.9
+    lim: 2.7
+    penalties:
+      satFat: 1.3
+      freeSugar: 0
+      sodium: 1.4
+    coverage: 1
+    energySources:
+      - name: "almond butter"
+        pct: 34
+      - name: "Medjool dates"
+        pct: 29
+      - name: "gluten-free all-purpose flour"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 30
+    manganese: 29
+    vitE: 24
+    magnesium: 17
+    phosphorus: 16
+    riboflavin: 13
+    vitB6: 12
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.125
+    ratios:
+      oligos: 1.825
+      fructose: 0.099
+      polyols: 0.501
+      lactose: 0
+    perServing:
+      fructan_g: 0.392
+      gos_g: 0.071
+      excessFructose_g: 0.015
+      lactose_g: 0
+      sorbitol_g: 0.1
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 175°C. Lightly oil a 23 x 13 cm loaf pan and line it with baking paper.
+2. Stir the chopped dates into the mashed bananas and leave them for at least 10 minutes to soften.
+3. Sift the flour through a fine sieve.
+4. Whisk the flour, baking powder and cinnamon together in a large bowl.
+5. Add the almond butter, vanilla and the banana and date mixture and stir until everything is combined. Gently fold in the blueberries.
+6. Scrape the batter into the pan, smooth the top and bake for about 40 minutes, until risen and a toothpick in the centre comes out nearly clean.
+7. Once cool, lift the loaf out by the paper, slice and serve.
+8. Chop the dates finely so they spread evenly and soften quickly; leave them in the banana for 10 to 30 minutes.
+9. Very ripe bananas make a sweeter, moister loaf.
+10. Take it out as soon as the top is golden and springs back; it dries out if overbaked.
+11. The batter also fills three mini loaf pans or a muffin tin; bake those for about 22 minutes before testing.
+12. Keep the bread in a sealed container for up to 2 days at room temperature, or up to 4 days in the fridge.

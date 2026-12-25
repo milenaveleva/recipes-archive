@@ -1,0 +1,348 @@
+---
+title: Miso Tofu Soup with Leeks, Peas and Pasta
+description: A tangy miso and mustard broth with marinated tofu cubes, leeks, kale, peas and whole-grain pasta.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/01/high-protein-vegan-soup-featured-2.jpg
+imageAlt: Miso Tofu Soup with Leeks, Peas and Pasta
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/tofu-soup/
+  kcalPerServing: 477
+author: Nisha Melvani
+servings: 4
+prepTime: PT15M
+cookTime: PT15M
+totalTime: PT30M
+cuisine: International
+course: Soup
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 454 g super firm tofu
+    group: For the miso tofu and soup broth
+    quantity: 454
+    unit: g
+    item: super firm tofu
+    grams: 454
+    fdcId: 172475
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp low-sodium soy sauce
+    group: For the miso tofu and soup broth
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 240 ml vegetable broth
+    group: For the miso tofu and soup broth
+    quantity: 240
+    unit: ml
+    item: vegetable broth
+    grams: 224.2
+    milliliters: 240
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 tbsp apple cider vinegar
+    group: For the miso tofu and soup broth
+    quantity: 3
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp white miso
+    group: For the miso tofu and soup broth
+    quantity: 2
+    unit: tbsp
+    item: white miso
+    grams: 34
+    milliliters: 29.5736
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp Dijon mustard
+    group: For the miso tofu and soup broth
+    quantity: 2
+    unit: tsp
+    item: Dijon mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp black pepper
+    group: For the miso tofu and soup broth
+    quantity: 1
+    unit: tsp
+    item: black pepper
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground coriander
+    group: For the miso tofu and soup broth
+    quantity: 1
+    unit: tsp
+    item: ground coriander
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 92006194
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tsp paprika
+    group: For the miso tofu and soup broth
+    quantity: 1
+    unit: tsp
+    item: paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp garlic powder
+    group: For the miso tofu and soup broth
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp onion powder
+    group: For the miso tofu and soup broth
+    quantity: 1
+    unit: tsp
+    item: onion powder
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 170 g whole-grain pasta, dry
+    group: For the soup
+    quantity: 170
+    unit: g
+    item: whole-grain pasta
+    note: dry
+    grams: 170
+    fdcId: 168915
+    matchConfidence: high
+    cooking: boiled
+  - raw: 480 ml water
+    group: For the soup
+    quantity: 480
+    unit: ml
+    item: water
+    grams: 480.8
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 3 small leeks, sliced
+    group: For the soup
+    quantity: 3
+    unit: small
+    item: leeks
+    note: sliced
+    grams: 267
+    fdcId: 169246
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp paprika
+    group: For the soup
+    quantity: 0.5
+    unit: tsp
+    item: paprika
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 42 g kale, chopped
+    group: For the soup
+    quantity: 42
+    unit: g
+    item: kale
+    note: chopped
+    grams: 42
+    fdcId: 168421
+    matchConfidence: high
+    cooking: boiled
+  - raw: 268 g frozen green peas
+    group: For the soup
+    quantity: 268
+    unit: g
+    item: frozen green peas
+    grams: 268
+    fdcId: 170419
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp nutritional yeast
+    group: For the soup
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp cornstarch
+    group: For the soup
+    quantity: 2
+    unit: tsp
+    item: cornstarch
+    grams: 5
+    milliliters: 9.85784
+    fdcId: 169698
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tsp mustard powder
+    group: For the soup
+    quantity: 0.5
+    unit: tsp
+    item: mustard powder
+    grams: 1
+    milliliters: 2.46446
+    fdcId: 84005972
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 467
+    energyKj: 1953
+    protein_g: 33.1
+    fat_g: 12.6
+    satFat_g: 1.8
+    carbs_g: 62.3
+    fiber_g: 14.3
+    sugar_g: 10.2
+    sodium_mg: 592
+    availableCarb_g: 48
+  glycemic:
+    gi: 48
+    gl: 23
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.2
+  balance:
+    score: 7
+    band: high
+    nrf: 65.1
+    nr: 72.6
+    lim: 7.5
+    penalties:
+      satFat: 1.9
+      freeSugar: 0.1
+      sodium: 5.5
+    coverage: 1
+    energySources:
+      - name: "super firm tofu"
+        pct: 35
+      - name: "whole-grain pasta"
+        pct: 33
+      - name: "frozen green peas"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 136
+    selenium: 95
+    copper: 95
+    vitK: 75
+    calcium: 68
+    thiamin: 62
+    iron: 41
+    magnesium: 39
+    zinc: 38
+    phosphorus: 37
+    vitC: 36
+    folate: 33
+    niacin: 31
+    vitB6: 31
+    riboflavin: 29
+    pantothenicAcid: 16
+    potassium: 16
+    vitA: 14
+  processing:
+    minimallyProcessedPct: 60.2
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 27.577
+    ratios:
+      oligos: 25.777
+      fructose: 3.541
+      polyols: 0.06
+      lactose: 0
+    perServing:
+      fructan_g: 4.912
+      gos_g: 0.339
+      excessFructose_g: 0.531
+      lactose_g: 0
+      sorbitol_g: 0.012
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Halve the tofu block lengthwise and lay it in a lidded container.
+2. Blend the broth, tamari, miso, vinegar, mustard, black pepper, coriander, paprika, garlic powder and onion powder until smooth, warm it gently, and pour it over the tofu. Chill for at least 6 hours, ideally overnight, turning the tofu after about 4 hours.
+3. Lift out the tofu, wiping the marinade back into the container, and cut it into bite-size cubes. Keep the marinade: it is the base of the broth.
+4. Boil the pasta until al dente, saving 2 cups of the cooking water, then drain.
+5. Halve the leeks lengthwise, slice the white and pale green parts into half-moons, and swish them in a bowl of water to wash out any grit before draining.
+6. Soften the leeks with the ½ tsp paprika and a splash of the pasta water in a large pot for about 5 minutes. Add the reserved marinade, the rest of the pasta water, the kale, peas, nutritional yeast, mustard powder and tofu, and simmer for about 5 minutes until the greens are tender.
+7. To thicken, stir the cornstarch into 4 tsp water and add it to the pot, simmering a minute or two more.
+8. Divide the pasta between bowls and ladle the soup over just before serving.

@@ -1,0 +1,327 @@
+---
+title: Lentil Shepherd's Pie with Squash Topping
+description: A shepherd's pie with a smoky lentil, carrot, pea and sun-dried tomato filling under a mash of butternut squash and red lentils seasoned with miso and nutritional yeast.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/11/lentil-shepherds-pie-featured.jpg
+imageAlt: Lentil Shepherd's Pie with Squash Topping
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/lentil-shepherds-pie/
+  kcalPerServing: 450
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT45M
+totalTime: PT55M
+cuisine: British
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 192 g brown lentils, dry
+    quantity: 192
+    unit: g
+    item: brown lentils
+    note: dry
+    grams: 192
+    fdcId: 172420
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 450 g butternut squash, cut into 2.5 cm cubes
+    quantity: 450
+    unit: g
+    item: butternut squash
+    note: cut into 2.5 cm cubes
+    grams: 450
+    fdcId: 169295
+    matchConfidence: high
+    cooking: boiled
+  - raw: 96 g red lentils, dry
+    quantity: 96
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 96
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 medium onion, finely diced
+    quantity: 1
+    unit: medium
+    item: onion
+    note: finely diced
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 medium carrots, diced
+    quantity: 2
+    unit: medium
+    item: carrots
+    note: diced
+    grams: 122
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 large cloves garlic, minced
+    quantity: 3
+    unit: large
+    item: cloves garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp smoked paprika
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp dried thyme
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: fried
+  - raw: 2 tbsp tomato paste
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: fried
+  - raw: 4 large sun-dried tomatoes, finely chopped
+    quantity: 4
+    unit: large
+    item: sun-dried tomatoes
+    note: finely chopped
+    grams: 20
+    fdcId: 168567
+    matchConfidence: high
+    cooking: baked
+  - raw: 268 g frozen peas
+    quantity: 268
+    unit: g
+    item: frozen peas
+    grams: 268
+    fdcId: 170419
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp low-sodium soy sauce
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 180 ml vegetable broth
+    quantity: 180
+    unit: ml
+    item: vegetable broth
+    grams: 168.1
+    milliliters: 180
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp balsamic vinegar
+    quantity: 2
+    unit: tsp
+    item: balsamic vinegar
+    grams: 10.7
+    milliliters: 9.85784
+    fdcId: 94975471
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1½ tbsp white miso
+    quantity: 1.5
+    unit: tbsp
+    item: white miso
+    grams: 26
+    milliliters: 22.1802
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: baked
+  - raw: 45 ml oat milk, unsweetened
+    quantity: 45
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 46.4
+    milliliters: 45
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp nutritional yeast
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp tahini
+    quantity: 1
+    unit: tbsp
+    item: tahini
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 459
+    energyKj: 1919
+    protein_g: 26.4
+    fat_g: 4
+    satFat_g: 0.6
+    carbs_g: 85.4
+    fiber_g: 17.6
+    sugar_g: 14.8
+    sodium_mg: 455
+    availableCarb_g: 67.8
+  glycemic:
+    gi: 38
+    gl: 26
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 85
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.33
+  balance:
+    score: 8
+    band: high
+    nrf: 80.1
+    nr: 85.3
+    lim: 5.2
+    penalties:
+      satFat: 0.7
+      freeSugar: 0.1
+      sodium: 4.3
+    coverage: 1
+    energySources:
+      - name: "brown lentils"
+        pct: 37
+      - name: "red lentils"
+        pct: 19
+      - name: "frozen peas"
+        pct: 12
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 96
+    vitA: 90
+    manganese: 86
+    thiamin: 69
+    vitC: 56
+    folate: 52
+    vitB6: 42
+    iron: 42
+    zinc: 34
+    niacin: 33
+    phosphorus: 31
+    vitK: 30
+    potassium: 29
+    magnesium: 28
+    pantothenicAcid: 27
+    riboflavin: 24
+    vitE: 19
+    choline: 14
+    calcium: 12
+  processing:
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 1.1
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 20.467
+    ratios:
+      oligos: 14.167
+      fructose: 5.041
+      polyols: 7.559
+      lactose: 0
+    perServing:
+      fructan_g: 2.393
+      gos_g: 0.797
+      excessFructose_g: 0.756
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 1.509
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Simmer the brown lentils in plenty of water (about 5 cm above them) for around 20 minutes, until just tender, and drain in a fine sieve. Two cans of lentils, drained, can replace them.
+2. In a second pan, simmer the squash and red lentils in water to cover by about 5 cm for 15–20 minutes, until the squash is soft. Drain and set aside.
+3. Soften the onion, carrot and garlic in a splash of the broth in a large nonstick pan. Add the paprika, thyme, oregano, tomato paste and sun-dried tomatoes and stir for 2 minutes.
+4. Stir in the cooked lentils, peas, tamari, remaining broth and balsamic and cook for 3–4 minutes, seasoning to taste.
+5. Stir the miso into the oat milk until dissolved, then add it with the nutritional yeast and tahini to the squash and red lentils and mash until smooth. Add a little more milk only if needed; a wetter mash browns less.
+6. Heat the oven to 200°C. Spread the filling in a 20 × 20 cm (2-litre) baking dish, drop spoonfuls of the topping over it and smooth it out. A double batch fits a 23 × 33 cm dish.
+7. Bake for 25 minutes, then grill for 2–3 minutes until the top is lightly browned. For a glossier top, brush it before baking with a tablespoon or two of oat milk mixed with ½ tsp olive oil.

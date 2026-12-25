@@ -1,0 +1,218 @@
+---
+title: Banana Chia Porridge with Red Lentils
+description: A chilled breakfast porridge of cooked red lentils blended with banana, dates, oat milk and cinnamon, then set with chia seeds and Greek yogurt.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/04/banana-chia-porridge-red-lentils-featured.jpg
+imageAlt: Banana Chia Porridge with Red Lentils
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/banana-chia-seed-porridge/
+  kcalPerServing: 400
+author: Nisha Melvani
+servings: 3
+prepTime: PT5M
+cookTime: PT12M
+totalTime: PT17M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 96 g red lentils, dry
+    quantity: 96
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 96
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 480 ml water
+    quantity: 480
+    unit: ml
+    item: water
+    grams: 480.8
+    milliliters: 480
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 240 ml oat milk, unsweetened
+    quantity: 240
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 247.2
+    milliliters: 240
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: raw
+  - raw: 245 g plain Greek yogurt
+    quantity: 245
+    unit: g
+    item: plain Greek yogurt
+    grams: 245
+    fdcId: 171304
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 g chia seeds
+    quantity: 45
+    unit: g
+    item: chia seeds
+    grams: 45
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 Medjool dates
+    quantity: 4
+    item: Medjool dates
+    grams: 96
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp ground cinnamon
+    quantity: 1
+    unit: tsp
+    item: ground cinnamon
+    grams: 2.6
+    milliliters: 4.92892
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp vanilla extract
+    quantity: 1
+    unit: tsp
+    item: vanilla extract
+    grams: 4.2
+    milliliters: 4.92892
+    fdcId: 173471
+    matchConfidence: high
+    cooking: raw
+  - raw: ½ large banana
+    quantity: 0.5
+    unit: large
+    item: banana
+    grams: 68
+    fdcId: 173944
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 414
+    energyKj: 1732
+    protein_g: 19.4
+    fat_g: 10.9
+    satFat_g: 2.7
+    carbs_g: 65.5
+    fiber_g: 12.1
+    sugar_g: 31
+    sodium_mg: 60
+    availableCarb_g: 53.4
+  glycemic:
+    gi: 45
+    gl: 24
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 93
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.5
+    nr: 39.4
+    lim: 3.9
+    penalties:
+      satFat: 3.3
+      freeSugar: 0
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "red lentils"
+        pct: 28
+      - name: "Medjool dates"
+        pct: 21
+      - name: "plain Greek yogurt"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 78
+    manganese: 71
+    phosphorus: 29
+    vitB12: 26
+    magnesium: 24
+    riboflavin: 23
+    zinc: 23
+    vitB6: 19
+    iron: 19
+    selenium: 18
+    thiamin: 17
+    calcium: 17
+    niacin: 15
+    pantothenicAcid: 15
+    potassium: 15
+    folate: 13
+  processing:
+    minimallyProcessedPct: 91.2
+    ultraProcessedPct: 8.8
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 4.583
+    ratios:
+      oligos: 3.131
+      fructose: 0.174
+      polyols: 0.601
+      lactose: 2.13
+    perServing:
+      fructan_g: 0.416
+      gos_g: 0.457
+      excessFructose_g: 0.026
+      lactose_g: 2.13
+      sorbitol_g: 0.12
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Simmer the lentils in the water until just tender, without letting them go mushy, then drain well.
+2. Without a high-speed blender, soften the dates first in some of the oat milk or in hot water, then drain.
+3. Blend the lentils with the oat milk, dates, cinnamon, vanilla and banana until completely smooth.
+4. Pour into a bowl and stir in the chia seeds and yogurt. Chill for at least 2 to 4 hours, or overnight, until thick.

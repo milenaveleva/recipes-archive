@@ -1,0 +1,272 @@
+---
+title: Roasted Creamy Mushroom Soup
+description: Mushrooms, shallots, a head of garlic and woody herbs roasted together, then blended with butter beans, cashews, broth and miso into a velvety soup.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/09/dairy-free-creamy-mushroom-soup-featured.jpg
+imageAlt: Roasted Creamy Mushroom Soup
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-creamy-mushroom-soup-vegan/
+  kcalPerServing: 321
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT35M
+totalTime: PT45M
+cuisine: American
+course: Soup
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 105 g cashews, raw
+    quantity: 105
+    unit: g
+    item: cashews
+    note: raw
+    grams: 105
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: 907 g cremini mushrooms, trimmed
+    quantity: 907
+    unit: g
+    item: cremini mushrooms
+    note: trimmed
+    grams: 907
+    fdcId: 168434
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 large shallots, cut into wedges
+    quantity: 3
+    unit: large
+    item: shallots
+    note: cut into wedges
+    grams: 120
+    fdcId: 170499
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 small head garlic
+    quantity: 1
+    unit: small
+    item: head garlic
+    grams: 35
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 large sprig fresh rosemary
+    quantity: 1
+    unit: large
+    item: sprig fresh rosemary
+    grams: 2
+    fdcId: 173473
+    matchConfidence: high
+    cooking: baked
+  - raw: 6 sage leaves, fresh
+    quantity: 6
+    item: sage leaves
+    note: fresh
+    grams: 2
+    fdcId: 82011069
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp olive oil
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: freshly ground black pepper to taste
+    item: freshly ground black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 720 ml vegetable broth
+    quantity: 720
+    unit: ml
+    item: vegetable broth
+    grams: 672.6
+    milliliters: 720
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 81 g butter beans, dry
+    quantity: 81
+    unit: g
+    item: butter beans
+    note: dry
+    grams: 81
+    fdcId: 175202
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 ½ tbsp white miso
+    quantity: 1.5
+    unit: tbsp
+    item: white miso
+    grams: 26
+    milliliters: 22.1802
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: boiled
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp sherry vinegar
+    group: Optional for seasoning
+    quantity: 1
+    unit: tsp
+    item: sherry vinegar
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp low-sodium soy sauce
+    group: Optional for seasoning
+    quantity: 1
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 375
+    energyKj: 1570
+    protein_g: 17.3
+    fat_g: 19.1
+    satFat_g: 3.2
+    carbs_g: 42.4
+    fiber_g: 7.2
+    sugar_g: 10.2
+    sodium_mg: 716
+    availableCarb_g: 35.1
+  glycemic:
+    gi: 32
+    gl: 11
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 46
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.34
+  balance:
+    score: 5
+    band: moderate
+    nrf: 35.2
+    nr: 48
+    lim: 12.9
+    penalties:
+      satFat: 4.2
+      freeSugar: 0.3
+      sodium: 8.3
+    coverage: 1
+    energySources:
+      - name: "cashews"
+        pct: 39
+      - name: "olive oil"
+        pct: 16
+      - name: "butter beans"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 215
+    selenium: 125
+    riboflavin: 89
+    pantothenicAcid: 72
+    manganese: 61
+    niacin: 56
+    zinc: 45
+    phosphorus: 42
+    thiamin: 37
+    vitB6: 37
+    potassium: 34
+    magnesium: 32
+    folate: 26
+    iron: 25
+    vitK: 14
+    choline: 13
+    vitB12: 10
+  processing:
+    minimallyProcessedPct: 94
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 33.422
+    ratios:
+      oligos: 27.979
+      fructose: 0.843
+      polyols: 10.041
+      lactose: 0
+    perServing:
+      fructan_g: 4.986
+      gos_g: 1.067
+      excessFructose_g: 0.127
+      lactose_g: 0
+      sorbitol_g: 0.209
+      mannitol_g: 3.808
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the butter beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Cover the cashews with just-boiled water and leave them for at least 15 minutes, then drain. Heat the oven to 200°C.
+3. Spread the mushrooms, shallots, garlic, rosemary and sage over one large or two smaller roasting dishes, with space between the mushrooms so they brown. Drizzle with the olive oil, season with pepper and rub everything to coat, working some oil into the cut garlic; wrapping the garlic in foil helps it roast evenly.
+4. Roast for about 30 minutes, turning everything every 10 minutes, until the mushrooms are golden and the garlic is soft. Take out the rosemary as soon as it browns so it does not burn.
+5. Set aside about a quarter of the mushrooms, sliced, to top the bowls.
+6. Squeeze the garlic out of its skins into a high-speed blender and add the rest of the roasted vegetables, the rosemary leaves without the stem and every bit of juice from the dish. Add the beans, broth, cashews and the miso loosened in 2 tablespoons of water, and blend until smooth, adding broth if it is too thick. Add lemon juice to taste.
+7. Reheat the soup in a large pan over medium heat and season with more lemon, a splash of vinegar or tamari, and pepper. Top with the reserved mushrooms.
+8. For a richer soup use about 140 g cashews. For a thick cream-of-mushroom base, use more cashews and less broth, or thicken while reheating with a little cornstarch or arrowroot mixed into cold water.
+9. Leftovers keep in a sealed container in the fridge for up to 5 days.

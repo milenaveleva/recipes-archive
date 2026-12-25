@@ -1,0 +1,349 @@
+---
+title: Tempeh Quinoa Bowl with Chipotle Sauce
+description: Quinoa topped with roasted smoky tempeh crumbles, peppers and onion, edamame and kimchi, finished with a chipotle lime yogurt sauce.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/02/protein-bowl-featured.jpg
+imageAlt: Tempeh Quinoa Bowl with Chipotle Sauce
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/protein-bowl/
+  kcalPerServing: 534
+author: Nisha Melvani
+servings: 5
+prepTime: PT15M
+cookTime: PT20M
+totalTime: PT35M
+cuisine: International
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g quinoa, dry
+    quantity: 400
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 400
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 600 ml vegetable broth
+    quantity: 600
+    unit: ml
+    item: vegetable broth
+    grams: 560.5
+    milliliters: 600
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 low-sodium vegetable bouillon cube
+    quantity: 1
+    item: low-sodium vegetable bouillon cube
+    grams: 10
+    fdcId: 82011041
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp low-sodium soy sauce
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp nutritional yeast
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp smoked paprika
+    quantity: 1
+    unit: tsp
+    item: smoked paprika
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp onion powder
+    quantity: 0.5
+    unit: tsp
+    item: onion powder
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ½ tsp honey
+    quantity: 1.5
+    unit: tsp
+    item: honey
+    grams: 10.6
+    milliliters: 7.39338
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 454 g tempeh, crumbled
+    quantity: 454
+    unit: g
+    item: tempeh
+    note: crumbled
+    grams: 454
+    fdcId: 81004063
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 large red bell pepper, cut into large dice
+    quantity: 1
+    unit: large
+    item: red bell pepper
+    note: cut into large dice
+    grams: 164
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 large green bell pepper, cut into large dice
+    quantity: 1
+    unit: large
+    item: green bell pepper
+    note: cut into large dice
+    grams: 164
+    fdcId: 2258588
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 large yellow onion, cut into large dice
+    quantity: 1
+    unit: large
+    item: yellow onion
+    note: cut into large dice
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: baked
+  - raw: 375 g frozen shelled edamame, thawed
+    quantity: 375
+    unit: g
+    item: frozen shelled edamame
+    note: thawed
+    grams: 375
+    fdcId: 81006017
+    matchConfidence: high
+    cooking: boiled
+  - raw: 75 g kimchi
+    quantity: 75
+    unit: g
+    item: kimchi
+    grams: 75
+    fdcId: 170392
+    matchConfidence: medium
+    cooking: raw
+  - raw: 150 g plain cashew yogurt
+    group: For the chipotle sauce
+    quantity: 150
+    unit: g
+    item: plain cashew yogurt
+    grams: 150
+    fdcId: 85014171
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 chipotle peppers in adobo sauce
+    group: For the chipotle sauce
+    quantity: 2
+    item: chipotle peppers in adobo sauce
+    grams: 30
+    fdcId: 170080
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp adobo sauce
+    group: For the chipotle sauce
+    quantity: 1
+    unit: tsp
+    item: adobo sauce
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 168577
+    matchConfidence: medium
+    cooking: raw
+  - raw: 30 ml lime juice
+    group: For the chipotle sauce
+    quantity: 30
+    unit: ml
+    item: lime juice
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    group: For the chipotle sauce
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp honey
+    group: For the chipotle sauce
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 650
+    energyKj: 2721
+    protein_g: 41.1
+    fat_g: 21.5
+    satFat_g: 2.9
+    carbs_g: 83.2
+    fiber_g: 18.3
+    sugar_g: 12.3
+    sodium_mg: 1111
+    availableCarb_g: 64.6
+  glycemic:
+    gi: 44
+    gl: 29
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 77
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.95
+  inflammation:
+    score: -1.1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.25
+  balance:
+    score: 7
+    band: high
+    nrf: 58
+    nr: 68.7
+    lim: 10.7
+    penalties:
+      satFat: 2.2
+      freeSugar: 1.1
+      sodium: 7.4
+    coverage: 0.95
+    energySources:
+      - name: "quinoa"
+        pct: 44
+      - name: "tempeh"
+        pct: 25
+      - name: "frozen shelled edamame"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 162
+    copper: 142
+    vitC: 88
+    folate: 82
+    riboflavin: 71
+    magnesium: 71
+    phosphorus: 61
+    vitB6: 56
+    thiamin: 54
+    iron: 45
+    zinc: 45
+    vitK: 43
+    vitE: 36
+    niacin: 34
+    potassium: 33
+    pantothenicAcid: 28
+    choline: 19
+    calcium: 16
+    selenium: 13
+    vitA: 10
+  processing:
+    minimallyProcessedPct: 69.7
+    ultraProcessedPct: 3.7
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.417
+    ratios:
+      oligos: 10.856
+      fructose: 2.784
+      polyols: 0.337
+      lactose: 0
+    perServing:
+      fructan_g: 1.817
+      gos_g: 0.603
+      excessFructose_g: 0.418
+      lactose_g: 0
+      sorbitol_g: 0.06
+      mannitol_g: 0.075
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the quinoa in a saucepan with the broth, bring to a simmer, cover and cook for 15 minutes. Leave it covered off the heat for 5 minutes, then fluff with a fork. It can also be baked: pour hot broth over the quinoa in a 23 × 33 cm dish, cover tightly with foil and bake at 190°C for 25 to 30 minutes.
+2. Heat the oven to 220°C.
+3. In a medium bowl, dissolve the bouillon cube in 2 tbsp water with the tamari, then stir in the nutritional yeast, olive oil, garlic powder, smoked paprika, onion powder and honey. Add the crumbled tempeh and work the marinade in with your hands until every piece is coated. Spread it on a large non-stick baking tray.
+4. Spread the peppers and onion on a second tray, drizzle with a little olive oil and season with garlic powder.
+5. Roast the tempeh and the vegetables together for about 20 minutes, until browned.
+6. While they roast, blend the yogurt, chipotles, adobo sauce, lime juice, garlic and honey into a smooth sauce, salting to taste.
+7. Toss the quinoa, tempeh, edamame, kimchi and roasted vegetables in a big bowl with the chipotle sauce, or keep everything in separate boxes in the fridge and assemble bowls as needed.
+8. Simmering the tempeh block for 5 to 10 minutes before crumbling helps it soak up more marinade. For a milder sauce, use one chipotle and a pinch of smoked paprika.
+9. The components keep in the fridge for up to 5 days; store the sauce apart from the rest.

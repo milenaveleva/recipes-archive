@@ -1,0 +1,223 @@
+---
+title: Hemp Seed Herb Dressing
+description: A creamy oil-free dressing of hemp seeds blended with chives, parsley, garlic, miso, nutritional yeast, lemon and red wine vinegar.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/09/hemp-seed-dressing-featured.jpg
+imageAlt: Hemp Seed Herb Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/hemp-seed-dressing/
+  kcalPerServing: 146
+author: Nisha Melvani
+servings: 5
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 60 ml red wine vinegar
+    quantity: 60
+    unit: ml
+    item: red wine vinegar
+    grams: 60.5
+    milliliters: 60
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 g hulled hemp seeds
+    quantity: 60
+    unit: g
+    item: hulled hemp seeds
+    grams: 60
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp nutritional yeast
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp white miso
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large clove garlic
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 24 g chives, fresh
+    quantity: 24
+    unit: g
+    item: chives
+    note: fresh
+    grams: 24
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g parsley leaves, fresh
+    quantity: 15
+    unit: g
+    item: parsley leaves
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml water
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 99
+    energyKj: 413
+    protein_g: 5.1
+    fat_g: 6.1
+    satFat_g: 0.6
+    carbs_g: 7.5
+    fiber_g: 1.3
+    sugar_g: 4.2
+    sodium_mg: 87
+    availableCarb_g: 6.2
+  glycemic:
+    gi: 45
+    gl: 3
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 58
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 7
+    band: high
+    nrf: 51.1
+    nr: 65.3
+    lim: 14.2
+    penalties:
+      satFat: 3
+      freeSugar: 7.4
+      sodium: 3.8
+    coverage: 1
+    energySources:
+      - name: "hulled hemp seeds"
+        pct: 67
+      - name: "honey"
+        pct: 13
+      - name: "white miso"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 50
+    manganese: 42
+    thiamin: 29
+    copper: 25
+    magnesium: 22
+    phosphorus: 18
+    zinc: 13
+    niacin: 10
+  processing:
+    minimallyProcessedPct: 92.9
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 8
+    band: high
+    lowFodmap: false
+    load: 3.516
+    ratios:
+      oligos: 2.599
+      fructose: 1.824
+      polyols: 0
+      lactose: 0.008
+    perServing:
+      fructan_g: 0.475
+      gos_g: 0.111
+      excessFructose_g: 0.274
+      lactose_g: 0.008
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Add the vinegar, hemp seeds, nutritional yeast, miso, garlic, chives, parsley, lemon juice, water and honey to a blender.
+2. Blend on high until the dressing is smooth and pale green.
+3. Other soft herbs work just as well: try cilantro, basil, mint or spring onion.

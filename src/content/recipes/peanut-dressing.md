@@ -1,0 +1,194 @@
+---
+title: Peanut Dressing
+description: A blender peanut sauce of peanut butter, rice vinegar, lime, ginger and dates, made for tossing through noodles, salads or roasted vegetables.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/01/healthy-peanut-sauce-featured.jpg
+imageAlt: Peanut Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/peanut-dressing/
+  kcalPerServing: 226
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: Thai
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 129 g peanut butter, unsweetened
+    quantity: 129
+    unit: g
+    item: peanut butter
+    note: unsweetened
+    grams: 129
+    fdcId: 172470
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml rice vinegar
+    quantity: 60
+    unit: ml
+    item: rice vinegar
+    grams: 60
+    milliliters: 60
+    fdcId: 81017016
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp low-sodium soy sauce
+    quantity: 2
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 Medjool dates, pitted
+    quantity: 3
+    item: Medjool dates
+    note: pitted
+    grams: 72
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 ml lime juice
+    quantity: 10
+    unit: ml
+    item: lime juice
+    grams: 10.2
+    milliliters: 10
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 10 g piece ginger
+    quantity: 10
+    unit: g
+    item: piece ginger
+    grams: 10
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp sriracha
+    quantity: 0.5
+    unit: tsp
+    item: sriracha
+    grams: 3.3
+    milliliters: 2.46446
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 ml water
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 254
+    energyKj: 1064
+    protein_g: 7.8
+    fat_g: 16.6
+    satFat_g: 3.3
+    carbs_g: 22.7
+    fiber_g: 2.9
+    sugar_g: 15.7
+    sodium_mg: 106
+    availableCarb_g: 19.8
+  glycemic:
+    gi: 48
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 62
+  nutriScore:
+    grade: D
+    points: 14
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.11
+  balance:
+    score: 3
+    band: low
+    nrf: 21.9
+    nr: 30.4
+    lim: 8.5
+    penalties:
+      satFat: 6.6
+      freeSugar: 0.1
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "peanut butter"
+        pct: 76
+      - name: "Medjool dates"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    niacin: 29
+    manganese: 27
+    copper: 23
+    vitE: 20
+    magnesium: 16
+    vitB6: 12
+    pantothenicAcid: 11
+    phosphorus: 10
+  processing:
+    minimallyProcessedPct: 99.2
+    ultraProcessedPct: 0.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 1.217
+    ratios:
+      oligos: 0.998
+      fructose: 0.1
+      polyols: 0.338
+      lactose: 0
+    perServing:
+      fructan_g: 0.236
+      gos_g: 0.044
+      excessFructose_g: 0.015
+      lactose_g: 0
+      sorbitol_g: 0.068
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. If your blender is not very powerful, soften the dates in hot water for 10 minutes first, then drain and stone them.
+2. Put the peanut butter, about three quarters of the vinegar, the tamari, dates, lime juice, ginger, sriracha and water in the blender and run it until smooth.
+3. Taste and adjust, blending in the rest of the vinegar or more water until it is as tangy and as thin as you want.
+4. Add another date for a sweeter sauce. Tahini or sunflower seed butter make a nut-free version, and gluten-free tamari keeps it gluten-free.

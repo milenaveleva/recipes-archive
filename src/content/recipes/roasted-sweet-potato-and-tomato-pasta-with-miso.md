@@ -1,0 +1,261 @@
+---
+title: Roasted Sweet Potato and Tomato Pasta with Miso
+description: Pasta tossed in a creamy sauce of oven-roasted cherry tomatoes, sweet potato, onion and garlic blended with silken tofu, white miso and nutritional yeast.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/09/Healthy-Sweet-Potato-Pasta-with-Miso.jpg
+imageAlt: Roasted Sweet Potato and Tomato Pasta with Miso
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/healthy-sweet-potato-pasta-with-miso/
+  kcalPerServing: 175
+author: Nisha Melvani
+servings: 5
+prepTime: PT5M
+cookTime: PT25M
+totalTime: PT30M
+cuisine: Italian
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 600 g cherry tomatoes
+    quantity: 600
+    unit: g
+    item: cherry tomatoes
+    grams: 600
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 yellow onion, cut into wedges
+    quantity: 1
+    item: yellow onion
+    note: cut into wedges
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: baked
+  - raw: 266 g sweet potato, cut into 1 cm cubes
+    quantity: 266
+    unit: g
+    item: sweet potato
+    note: cut into 1 cm cubes
+    grams: 266
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 6 cloves garlic, unpeeled
+    quantity: 6
+    unit: cloves
+    item: garlic
+    note: unpeeled
+    grams: 18
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp extra virgin olive oil
+    quantity: 1
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+  - raw: 454 g silken tofu
+    quantity: 454
+    unit: g
+    item: silken tofu
+    grams: 454
+    fdcId: 82020906
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp red wine vinegar
+    quantity: 2
+    unit: tbsp
+    item: red wine vinegar
+    grams: 29.8
+    milliliters: 29.5736
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp white miso
+    quantity: 2
+    unit: tbsp
+    item: white miso
+    grams: 34
+    milliliters: 29.5736
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/4 cup nutritional yeast
+    quantity: 0.25
+    unit: cup
+    item: nutritional yeast
+    grams: 15
+    milliliters: 59.147
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/4 tsp crushed red pepper flakes
+    quantity: 0.25
+    unit: tsp
+    item: crushed red pepper flakes
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 12 g basil leaves, fresh, chopped
+    quantity: 12
+    unit: g
+    item: basil leaves
+    note: fresh, chopped
+    grams: 12
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 400 g whole-wheat pasta, dry
+    group: Optional or serving
+    quantity: 400
+    unit: g
+    item: whole-wheat pasta
+    note: dry
+    grams: 400
+    fdcId: 169738
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 470
+    energyKj: 1964
+    protein_g: 19.7
+    fat_g: 8.1
+    satFat_g: 1.2
+    carbs_g: 85.6
+    fiber_g: 12.8
+    sugar_g: 11.7
+    sodium_mg: 197
+    availableCarb_g: 72.8
+  glycemic:
+    gi: 47
+    gl: 34
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 84
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.33
+  balance:
+    score: 7
+    band: high
+    nrf: 51.9
+    nr: 55
+    lim: 3.1
+    penalties:
+      satFat: 1.3
+      freeSugar: 0
+      sodium: 1.8
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 60
+      - name: "silken tofu"
+        pct: 11
+      - name: "sweet potato"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 134
+    selenium: 115
+    copper: 81
+    thiamin: 58
+    vitC: 45
+    magnesium: 44
+    niacin: 37
+    phosphorus: 33
+    zinc: 33
+    pantothenicAcid: 32
+    vitB6: 28
+    folate: 28
+    iron: 24
+    vitA: 23
+    potassium: 20
+    riboflavin: 18
+    vitK: 16
+    vitE: 11
+  processing:
+    minimallyProcessedPct: 86.5
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.491
+    ratios:
+      oligos: 10.006
+      fructose: 2.968
+      polyols: 0.002
+      lactose: 0
+    perServing:
+      fructan_g: 1.783
+      gos_g: 0.369
+      excessFructose_g: 0.445
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 230°C.
+2. Spread the tomatoes, onion wedges, sweet potato and whole garlic cloves in one layer in a large rimmed dish, drizzle with the olive oil and season. Roast for about 25 minutes, stirring every 10 minutes, until the sweet potato is soft.
+3. Pop the roasted garlic out of its papery skins straight into a blender.
+4. Add the rest of the roasted vegetables, the silken tofu, vinegar, the miso stirred into 2 tbsp water, the nutritional yeast and chili flakes, and blend until velvety.
+5. Meanwhile cook the pasta in boiling water until al dente and drain.
+6. Warm the sauce in a large pan if you like and season to taste. Spoon it over the pasta and finish with the basil.
+7. About 280 g of cubed butternut squash can replace the sweet potato.
+8. To roast without oil, drizzle the vegetables with balsamic vinegar instead.

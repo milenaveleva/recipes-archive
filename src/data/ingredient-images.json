@@ -1,6 +1,6 @@
 {
   "167568": {
-    "item": "sugar-free dark chocolate",
+    "item": "baking chocolate (100% cacao)",
     "image": "167568.webp",
     "file": "File:Chocolate Pieces (8612655636).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Pieces_(8612655636).jpg",
@@ -142,6 +142,16 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "168147": {
+    "item": "vital wheat gluten",
+    "image": "168147.webp",
+    "file": "File:Japanese Wheat gluten Fu.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Japanese_Wheat_gluten_Fu.JPG",
+    "author": "DryPot",
+    "licence": "CC BY 2.5",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+    "query": "Wheat gluten (food)"
+  },
   "168153": {
     "item": "kiwi",
     "image": "168153.webp",
@@ -233,7 +243,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "168398": {
-    "item": "frozen sweetcorn kernels",
+    "item": "corn kernels",
     "image": "168398.webp",
     "file": "File:Corn harvest22.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Corn_harvest22.jpg",
@@ -454,7 +464,7 @@
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
   "168577": {
-    "item": "canned green chiles",
+    "item": "chipotle peppers in adobo sauce",
     "image": "168577.webp",
     "file": "File:Man turns drying chili peppers, Turkey.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Man_turns_drying_chili_peppers,_Turkey.jpg",
@@ -516,6 +526,16 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
+  "168892": {
+    "item": "wheat germ",
+    "image": "168892.webp",
+    "file": "File:Zaaddozen van gewone berenklauw (Heracleum sphondylium). 10-08-2023. (actm.) 02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Zaaddozen_van_gewone_berenklauw_(Heracleum_sphondylium)._10-08-2023._(actm.)_02.jpg",
+    "author": "Agnes Monkelbaan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "query": "Cereal germ"
+  },
   "168899": {
     "item": "brown rice spaghetti",
     "image": "168899.webp",
@@ -535,7 +555,7 @@
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "168915": {
-    "item": "whole-wheat noodles",
+    "item": "whole-grain pasta",
     "image": "168915.webp",
     "file": "File:Noodles 2.png",
     "source": "https://commons.wikimedia.org/wiki/File:Noodles_2.png",
@@ -549,6 +569,15 @@
     "file": "File:Sa semolina far.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Sa_semolina_far.jpg",
     "author": "Sanjay ach",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "168943": {
+    "item": "sorghum flour",
+    "image": "168943.webp",
+    "file": "File:Sorghum bicolor03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sorghum_bicolor03.jpg",
+    "author": "No machine-readable author provided. Pethan assumed (based on copyright claims).",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
@@ -693,6 +722,16 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
+  "169130": {
+    "item": "ripe plantains",
+    "image": "169130.webp",
+    "file": "File:Ripe plantains 02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ripe_plantains_02.jpg",
+    "author": "Vis M",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "query": "ripe plantains"
+  },
   "169134": {
     "item": "pomegranate seeds",
     "image": "169134.webp",
@@ -835,6 +874,15 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "169260": {
+    "item": "frozen okra",
+    "image": "169260.webp",
+    "file": "File:Hong Kong Okra Aug 25 2012.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Okra_Aug_25_2012.JPG",
+    "author": "Earth100",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
   "169276": {
     "item": "radishes",
     "image": "169276.webp",
@@ -950,7 +998,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "169395": {
-    "item": "serrano chili",
+    "item": "serrano pepper",
     "image": "169395.webp",
     "file": "File:Serranochilis.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Serranochilis.jpg",
@@ -1058,7 +1106,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "169703": {
-    "item": "brown jasmine rice",
+    "item": "brown rice",
     "image": "169703.webp",
     "file": "File:Reis - Sorte C voll.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Reis_-_Sorte_C_voll.jpg",
@@ -1119,6 +1167,14 @@
     "author": "Gaurav Dhwaj Khadka",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "169766": {
+    "item": "pepperoncini",
+    "image": "169766.webp",
+    "file": "File:Pickled friggitelli.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pickled_friggitelli.jpg",
+    "author": "User:CFang",
+    "licence": "Public domain"
   },
   "169910": {
     "item": "mango",
@@ -1244,7 +1300,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "169975": {
-    "item": "white cabbage",
+    "item": "cabbage",
     "image": "169975.webp",
     "file": "File:Macaroni casserole and shredded cabbage at home.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Macaroni_casserole_and_shredded_cabbage_at_home.jpg",
@@ -1288,7 +1344,7 @@
     "licence": "Public domain"
   },
   "169991": {
-    "item": "rainbow chard",
+    "item": "Swiss chard",
     "image": "169991.webp",
     "file": "File:Chard (Beta vulgaris var cicla).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Chard_(Beta_vulgaris_var_cicla).jpg",
@@ -1305,7 +1361,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "169997": {
-    "item": "coriander",
+    "item": "cilantro",
     "image": "169997.webp",
     "file": "File:Coriander Flowers .jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Coriander_Flowers_.jpg",
@@ -1507,7 +1563,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "170148": {
-    "item": "hulled hemp seeds",
+    "item": "hemp hearts",
     "image": "170148.webp",
     "file": "File:Hemp seeds protein.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Hemp_seeds_protein.jpg",
@@ -1631,6 +1687,15 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
+  "170283": {
+    "item": "hulled barley",
+    "image": "170283.webp",
+    "file": "File:Wild barley grains.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wild_barley_grains.jpg",
+    "author": "Davidbena",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "170290": {
     "item": "whole-grain corn flour",
     "image": "170290.webp",
@@ -1736,6 +1801,16 @@
     "author": "Rasbak",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "170422": {
+    "item": "sprouted chickpeas",
+    "image": "170422.webp",
+    "file": "File:Sprouted chickpeas (2).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sprouted_chickpeas_(2).jpg",
+    "author": "Huhulenik",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+    "query": "sprouted chickpeas"
   },
   "170426": {
     "item": "canned mild green chilies",
@@ -2115,7 +2190,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "170932": {
-    "item": "chilli flakes",
+    "item": "cayenne pepper",
     "image": "170932.webp",
     "file": "File:2014 Dried chilli flakes.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:2014_Dried_chilli_flakes.jpg",
@@ -2180,6 +2255,14 @@
     "image": "171017.webp",
     "file": "File:OleicSunflowerOil.png",
     "source": "https://commons.wikimedia.org/wiki/File:OleicSunflowerOil.png",
+    "author": "Itineranttrader",
+    "licence": "Public domain"
+  },
+  "171028": {
+    "item": "grapeseed oil",
+    "image": "171028.webp",
+    "file": "File:GrapeSeedOil.png",
+    "source": "https://commons.wikimedia.org/wiki/File:GrapeSeedOil.png",
     "author": "Itineranttrader",
     "licence": "Public domain"
   },
@@ -2317,7 +2400,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "171323": {
-    "item": "ground fennel seed",
+    "item": "fennel seeds",
     "image": "171323.webp",
     "file": "File:Fennel seed.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Fennel_seed.jpg",
@@ -2362,7 +2445,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
   },
   "171329": {
-    "item": "sweet paprika",
+    "item": "paprika",
     "image": "171329.webp",
     "file": "File:Pimentón Tap de Cortí (cropped).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Piment%C3%B3n_Tap_de_Cort%C3%AD_(cropped).jpg",
@@ -2601,6 +2684,15 @@
     "licence": "CC BY-SA 2.5",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5"
   },
+  "171917": {
+    "item": "green tea",
+    "image": "171917.webp",
+    "file": "File:Green tea 3 appearances.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_tea_3_appearances.jpg",
+    "author": "Alessandro Martini",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
   "171946": {
     "item": "hibiscus tea",
     "image": "171946.webp",
@@ -2807,7 +2899,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en"
   },
   "172475": {
-    "item": "firm tofu",
+    "item": "extra-firm tofu",
     "image": "172475.webp",
     "file": "File:Japanese SilkyTofu (Kinugoshi Tofu).JPG",
     "source": "https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG",
@@ -2834,7 +2926,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "172749": {
-    "item": "whole-wheat crackers",
+    "item": "crackers",
     "image": "172749.webp",
     "file": "File:Cracker on sales.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Cracker_on_sales.jpg",
@@ -3151,6 +3243,16 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
+  "173758": {
+    "item": "black-eyed peas",
+    "image": "173758.webp",
+    "file": "File:Black-eyed-pea.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Black-eyed-pea.jpg",
+    "author": "Sanjay ach at English Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "query": "black-eyed peas dried"
+  },
   "173933": {
     "item": "apple juice",
     "image": "173933.webp",
@@ -3383,6 +3485,16 @@
     "author": "Vis M",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "174267": {
+    "item": "powdered peanut butter",
+    "image": "174267.webp",
+    "file": "File:Si with Peanut Flour.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Si_with_Peanut_Flour.jpg",
+    "author": "Cyclohexane233",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "query": "Peanut flour"
   },
   "174284": {
     "item": "red lentils",
@@ -3699,7 +3811,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "333281": {
-    "item": "jarred diced tomatoes",
+    "item": "canned diced tomatoes",
     "image": "333281.webp",
     "file": "File:Tomato marmalade.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Tomato_marmalade.jpg",
@@ -3832,7 +3944,7 @@
     "licence": "Public domain"
   },
   "2346403": {
-    "item": "yellow potatoes",
+    "item": "Yukon Gold potatoes",
     "image": "2346403.webp",
     "file": "File:Potato flowers 2016 G1.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Potato_flowers_2016_G1.jpg",
@@ -3901,6 +4013,15 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
+  "2710830": {
+    "item": "khorasan wheat (kamut)",
+    "image": "2710830.webp",
+    "file": "File:Triticum turgidum 2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Triticum_turgidum_2.jpg",
+    "author": "Stan Shebs",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
   "2710832": {
     "item": "tangerine segments",
     "image": "2710832.webp",
@@ -3927,6 +4048,16 @@
     "author": "Turdburglar",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  "2747662": {
+    "item": "poblano pepper",
+    "image": "2747662.webp",
+    "file": "File:Poblano Pepper.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Poblano_Pepper.jpg",
+    "author": "stef yau from Seattle, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "query": "poblano pepper"
   },
   "2779248": {
     "item": "cocoa puffed crispbreads",
@@ -3965,7 +4096,7 @@
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "9000004": {
-    "item": "chilli oil",
+    "item": "chili crisp",
     "image": "9000004.webp",
     "file": "File:Chilioil.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Chilioil.jpg",
@@ -4028,7 +4159,7 @@
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "9000107": {
-    "item": "dried Italian herbs",
+    "item": "Italian seasoning",
     "image": "9000107.webp",
     "file": "File:Italian Herb Mix, Penzeys Spices, Arlington Heights MA.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Italian_Herb_Mix,_Penzeys_Spices,_Arlington_Heights_MA.jpg",
@@ -4234,7 +4365,7 @@
     "licence": "Public domain"
   },
   "9000130": {
-    "item": "low-sodium vegetable stock",
+    "item": "low-sodium vegetable broth",
     "image": "9000130.webp",
     "file": "File:Vegetable Broth (140491815).jpeg",
     "source": "https://commons.wikimedia.org/wiki/File:Vegetable_Broth_(140491815).jpeg",
@@ -4270,7 +4401,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "9000134": {
-    "item": "dry lentil pasta",
+    "item": "red lentil pasta",
     "image": "9000134.webp",
     "file": "File:Pasta, Tomato Sauce, Red Lentils & Sprouts (4368525956).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Pasta,_Tomato_Sauce,_Red_Lentils_%26_Sprouts_(4368525956).jpg",
@@ -4487,7 +4618,7 @@
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
   "9000159": {
-    "item": "black salt",
+    "item": "kala namak",
     "image": "9000159.webp",
     "file": "File:Black Salt (crystals).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Black_Salt_(crystals).jpg",
@@ -4524,7 +4655,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "9000163": {
-    "item": "sweet potato noodles",
+    "item": "sweet potato glass noodles",
     "image": "9000163.webp",
     "file": "File:Dalian Liaoning China Noodlemaker-01.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Noodlemaker-01.jpg",
@@ -4551,7 +4682,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "9000166": {
-    "item": "chilli",
+    "item": "gochugaru",
     "image": "9000166.webp",
     "file": "File:Broiled chicken and corn on buttered naan, with black pepper and red chili flakes - Massachusetts.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Broiled_chicken_and_corn_on_buttered_naan,_with_black_pepper_and_red_chili_flakes_-_Massachusetts.jpg",
@@ -4739,11 +4870,20 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
   "81001169": {
-    "item": "rice paper sheets",
+    "item": "rice paper wrappers",
     "image": "81001169.webp",
     "file": "File:Handmade rice paper wrappers drying on bamboo mats.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Handmade_rice_paper_wrappers_drying_on_bamboo_mats.jpg",
     "author": "Wanderingspoon",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "81002005": {
+    "item": "shirataki noodles",
+    "image": "81002005.webp",
+    "file": "File:13 - IMG 20150901 131413.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:13_-_IMG_20150901_131413.jpg",
+    "author": "Susan Slater",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
@@ -4764,6 +4904,15 @@
     "author": "Northwalker",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "81004058": {
+    "item": "soy curls",
+    "image": "81004058.webp",
+    "file": "File:Greenbean and Soy Curl over Brown Rice (3649500450).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Greenbean_and_Soy_Curl_over_Brown_Rice_(3649500450).jpg",
+    "author": "Vegan Feast Catering",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "81004063": {
     "item": "tempeh",
@@ -4820,7 +4969,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "81006178": {
-    "item": "frozen sweet corn kernels",
+    "item": "frozen corn",
     "image": "81006178.webp",
     "file": "File:Sweet Corns.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Sweet_Corns.jpg",
@@ -5191,7 +5340,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "82011112": {
-    "item": "harissa",
+    "item": "harissa paste",
     "image": "82011112.webp",
     "file": "File:هريسة دياري.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:%D9%87%D8%B1%D9%8A%D8%B3%D8%A9_%D8%AF%D9%8A%D8%A7%D8%B1%D9%8A.JPG",
@@ -5207,6 +5356,16 @@
     "author": "Yashvi M",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "82011166": {
+    "item": "tahini yogurt sauce",
+    "image": "82011166.webp",
+    "file": "File:Dill tahini sauce (41368596530).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Dill_tahini_sauce_(41368596530).jpg",
+    "author": "Joey Doll",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+    "query": "Tahini sauce"
   },
   "82011194": {
     "item": "shrimp paste",
@@ -5227,7 +5386,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "82011220": {
-    "item": "white wine vinegar",
+    "item": "red wine vinegar",
     "image": "82011220.webp",
     "file": "File:White wine vinegar.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:White_wine_vinegar.jpg",
@@ -5298,7 +5457,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "82013131": {
-    "item": "kalamata olives",
+    "item": "Kalamata olives",
     "image": "82013131.webp",
     "file": "File:Kalamataolives.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Kalamataolives.jpg",
@@ -5627,6 +5786,16 @@
     "author": "No machine-readable author provided. Ies assumed (based on copyright claims).",
     "licence": "Public domain"
   },
+  "83140001": {
+    "item": "amla powder",
+    "image": "83140001.webp",
+    "file": "File:Bunch of amla fruit.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bunch_of_amla_fruit.jpg",
+    "author": "Arulselvan",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "query": "amla fruit"
+  },
   "83140039": {
     "item": "ripe avocado flesh",
     "image": "83140039.webp",
@@ -5823,7 +5992,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "84003983": {
-    "item": "arrowroot flour",
+    "item": "arrowroot starch",
     "image": "84003983.webp",
     "file": "File:Arrowroot prep3.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:Arrowroot_prep3.JPG",
@@ -6198,6 +6367,15 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "85014171": {
+    "item": "cashew yogurt",
+    "image": "85014171.webp",
+    "file": "File:Fruits mix with Greek yogurt and cashew toppings.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fruits_mix_with_Greek_yogurt_and_cashew_toppings.jpg",
+    "author": "Mayejiro",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "86000021": {
     "item": "lemon",
     "image": "86000021.webp",
@@ -6369,7 +6547,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
   },
   "86001804": {
-    "item": "puy lentils",
+    "item": "French green lentils",
     "image": "86001804.webp",
     "file": "File:Puy lentils wooden bowl.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Puy_lentils_wooden_bowl.jpg",
@@ -6378,7 +6556,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "86001805": {
-    "item": "beluga lentils",
+    "item": "black lentils",
     "image": "86001805.webp",
     "file": "File:Lentilles Beluga.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Lentilles_Beluga.jpg",
@@ -6458,7 +6636,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "87004065": {
-    "item": "rye bread",
+    "item": "slices rye bread",
     "image": "87004065.webp",
     "file": "File:Slice of rye bread Roggenbengel 2025-02-14 01.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Slice_of_rye_bread_Roggenbengel_2025-02-14_01.jpg",
@@ -6475,6 +6653,15 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "87006298": {
+    "item": "marinated artichoke hearts",
+    "image": "87006298.webp",
+    "file": "File:Canned marinated artichoke hearts.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Canned_marinated_artichoke_hearts.JPG",
+    "author": "Dwight Burdette",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
   "87006616": {
     "item": "mesclun salad leaves",
     "image": "87006616.webp",
@@ -6485,7 +6672,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "87006987": {
-    "item": "plain plant-based yogurt",
+    "item": "plant-based Greek-style yogurt",
     "image": "87006987.webp",
     "file": "File:Iraqi Sheep Yogurt-Mosul.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Iraqi_Sheep_Yogurt-Mosul.jpg",
@@ -6535,6 +6722,15 @@
     "author": "Tauʻolunga",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "88387130": {
+    "item": "broccoli sprouts",
+    "image": "88387130.webp",
+    "file": "File:Broccoli sprouts.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Broccoli_sprouts.jpg",
+    "author": "Julie Gibbons",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
   "88454512": {
     "item": "hot sauce",
@@ -6596,6 +6792,14 @@
     "file": "File:Star aniseed.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Star_aniseed.jpg",
     "author": "Jebulon",
+    "licence": "Public domain"
+  },
+  "88747894": {
+    "item": "black soybeans",
+    "image": "88747894.webp",
+    "file": "File:Soybean.USDA.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Soybean.USDA.jpg",
+    "author": "Unknown",
     "licence": "Public domain"
   },
   "88761651": {
@@ -6814,7 +7018,7 @@
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
   "89032731": {
-    "item": "whole-wheat udon noodles",
+    "item": "whole-wheat noodles",
     "image": "89032731.webp",
     "file": "File:Dry udon noodles.JPG",
     "source": "https://commons.wikimedia.org/wiki/File:Dry_udon_noodles.JPG",
@@ -7053,6 +7257,15 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
+  "93000519": {
+    "item": "Tajin seasoning",
+    "image": "93000519.webp",
+    "file": "File:Tajin seasoning.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tajin_seasoning.jpg",
+    "author": "Valereee",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
   "94037664": {
     "item": "frozen spinach",
     "image": "94037664.webp",
@@ -7061,6 +7274,15 @@
     "author": "Dennis Lamczak",
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "94070055": {
+    "item": "freeze-dried strawberry powder",
+    "image": "94070055.webp",
+    "file": "File:Garden strawberry (Fragaria × ananassa) single2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Garden_strawberry_(Fragaria_%C3%97_ananassa)_single2.jpg",
+    "author": "Ivar Leidus",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "94096830": {
     "item": "wholemeal spelt sourdough bread",
@@ -7098,6 +7320,24 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
+  "94263009": {
+    "item": "wild rice",
+    "image": "94263009.webp",
+    "file": "File:Wild rice (6213123029).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wild_rice_(6213123029).jpg",
+    "author": "Leslie Seaton from Seattle, WA, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "94339113": {
+    "item": "oat groats",
+    "image": "94339113.webp",
+    "file": "File:Oat groats rinsed and soaked overnight.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Oat_groats_rinsed_and_soaked_overnight.jpg",
+    "author": "Acsenray",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
   "94402918": {
     "item": "salt",
     "image": "94402918.webp",
@@ -7126,7 +7366,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "94553401": {
-    "item": "chilli paste",
+    "item": "chili garlic sauce",
     "image": "94553401.webp",
     "file": "File:Accras et sauce chili.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Accras_et_sauce_chili.jpg",
@@ -7214,6 +7454,25 @@
     "author": "Taoheedah",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "94751098": {
+    "item": "rye crispbread",
+    "image": "94751098.webp",
+    "file": "File:Knaeckebroed.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Knaeckebroed.jpg",
+    "author": "Cymydog Naakka",
+    "licence": "Public domain",
+    "query": "Crispbread"
+  },
+  "94817717": {
+    "item": "amaranth",
+    "image": "94817717.webp",
+    "file": "File:Amaranth Seed.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Amaranth_Seed.jpg",
+    "author": "Gaurav Dhwaj Khadka",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+    "query": "amaranth grain seeds"
   },
   "94873996": {
     "item": "puffed quinoa",
@@ -7621,6 +7880,15 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "item:green goddess dressing": {
+    "item": "Green Goddess Dressing",
+    "image": "item-green-goddess-dressing.webp",
+    "file": "File:Green goddess dressing.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_goddess_dressing.jpg",
+    "author": "Foodista",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
   "item:ground lemon myrtle": {
     "item": "ground lemon myrtle",
     "image": "item-ground-lemon-myrtle.webp",
@@ -7768,6 +8036,15 @@
     "file": "File:Vanilla planifolia (6998639597).jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Vanilla_planifolia_(6998639597).jpg",
     "author": "Malcolm Manners from Lakeland FL, USA",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "item:vegan tzatziki": {
+    "item": "Vegan Tzatziki",
+    "image": "item-vegan-tzatziki.webp",
+    "file": "File:Raw food Dolmades with Tzatziki (3462050448).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Raw_food_Dolmades_with_Tzatziki_(3462050448).jpg",
+    "author": "Geoff Peters from Vancouver, BC, Canada",
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },

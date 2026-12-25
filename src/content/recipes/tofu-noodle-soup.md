@@ -1,0 +1,337 @@
+---
+title: Tofu Noodle Soup
+description: A comforting vegetable noodle soup with carrots, celery, thyme and poultry seasoning, topped with crisp baked tofu cubes.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2022/12/vegan-chicken-noodle-soup-featured.jpg
+imageAlt: Tofu Noodle Soup
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/vegan-chicken-noodle-soup/
+  kcalPerServing: 372
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Soup
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g extra-firm tofu, cubed
+    group: Tofu
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    note: cubed
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp low-sodium soy sauce
+    group: Tofu
+    quantity: 1
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp nutritional yeast
+    group: Tofu
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp poultry seasoning
+    group: Tofu
+    quantity: 1
+    unit: tsp
+    item: poultry seasoning
+    grams: 1.5
+    milliliters: 4.92892
+    fdcId: 171331
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp olive oil
+    group: Tofu
+    quantity: 2
+    unit: tsp
+    item: olive oil
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    group: Noodle soup
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 medium onion, diced
+    group: Noodle soup
+    quantity: 1
+    unit: medium
+    item: onion
+    note: diced
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 medium carrots, sliced
+    group: Noodle soup
+    quantity: 4
+    unit: medium
+    item: carrots
+    note: sliced
+    grams: 244
+    fdcId: 170393
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 stalks celery, sliced
+    group: Noodle soup
+    quantity: 4
+    unit: stalks
+    item: celery
+    note: sliced
+    grams: 256
+    fdcId: 169988
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic, minced
+    group: Noodle soup
+    quantity: 4
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp poultry seasoning
+    group: Noodle soup
+    quantity: 1
+    unit: tsp
+    item: poultry seasoning
+    grams: 1.5
+    milliliters: 4.92892
+    fdcId: 171331
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried thyme
+    group: Noodle soup
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp Italian seasoning
+    group: Noodle soup
+    quantity: 1
+    unit: tsp
+    item: Italian seasoning
+    grams: 1.1
+    milliliters: 4.92892
+    fdcId: 9000107
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1440 ml vegetable broth
+    group: Noodle soup
+    quantity: 1440
+    unit: ml
+    item: vegetable broth
+    grams: 1345.1
+    milliliters: 1440
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tbsp nutritional yeast
+    group: Noodle soup
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 227 g whole-wheat pasta, dry
+    group: Noodle soup
+    quantity: 227
+    unit: g
+    item: whole-wheat pasta
+    note: dry
+    grams: 227
+    fdcId: 169738
+    matchConfidence: high
+    cooking: boiled
+  - raw: black pepper to taste
+    group: Noodle soup
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 ml lemon juice
+    group: Noodle soup
+    quantity: 15
+    unit: ml
+    item: lemon juice
+    grams: 15.5
+    milliliters: 15
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 20 g parsley, fresh, chopped
+    group: Noodle soup
+    quantity: 20
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 20
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 478
+    energyKj: 1999
+    protein_g: 29.3
+    fat_g: 16.8
+    satFat_g: 2.5
+    carbs_g: 61.6
+    fiber_g: 12.1
+    sugar_g: 9.8
+    sodium_mg: 1235
+    availableCarb_g: 49
+  glycemic:
+    gi: 43
+    gl: 21
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.35
+  balance:
+    score: 7
+    band: high
+    nrf: 56.6
+    nr: 70.8
+    lim: 14.2
+    penalties:
+      satFat: 2.6
+      freeSugar: 0.3
+      sodium: 11.2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 42
+      - name: "extra-firm tofu"
+        pct: 30
+      - name: "olive oil"
+        pct: 10
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 143
+    selenium: 113
+    vitK: 105
+    copper: 86
+    thiamin: 67
+    calcium: 61
+    vitA: 56
+    magnesium: 37
+    phosphorus: 37
+    zinc: 37
+    niacin: 34
+    iron: 34
+    riboflavin: 30
+    vitB6: 29
+    folate: 29
+    pantothenicAcid: 26
+    potassium: 19
+    vitC: 18
+    vitE: 12
+  processing:
+    minimallyProcessedPct: 65.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.132
+    ratios:
+      oligos: 11.982
+      fructose: 0.491
+      polyols: 3.81
+      lactose: 0
+    perServing:
+      fructan_g: 2.218
+      gos_g: 0.293
+      excessFructose_g: 0.074
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0.762
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 220°C, or an air fryer to 200°C.
+2. Toss the tofu cubes with the tamari in a bowl until coated, then add the nutritional yeast, poultry seasoning and olive oil and toss again.
+3. Spread the tofu in a single layer on a baking sheet or in the air fryer basket and cook for about 20 minutes, turning halfway, until golden and crisp.
+4. Meanwhile, warm the olive oil in a large pan over medium-high heat and cook the onion for 3 minutes. Add the carrots and celery and cook about 4 minutes more, stirring, until they begin to soften.
+5. Stir in the garlic, poultry seasoning, thyme and Italian seasoning for a minute.
+6. Pour in the broth and bring it to a simmer, then add the nutritional yeast and pasta. Cover and simmer for about 8 minutes, stirring often, until the pasta is al dente, adding broth if it gets too thick. Season with lemon juice and pepper.
+7. Stir in the baked tofu and serve sprinkled with parsley.
+8. Leave space between the tofu cubes so they brown rather than steam.
+9. A tablespoon of miso stirred into a little water can stand in for the salt for a deeper savoury flavour.
+10. To make ahead, keep the soup, the tofu and the noodles in separate containers in the fridge for up to 5 days; combined with the noodles, the soup keeps for about 4 days.

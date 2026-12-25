@@ -1,0 +1,266 @@
+---
+title: Sheet-Pan Tofu Kofta
+description: A spiced Indian-style kofta mixture of mashed potato, peas, grated tofu, ginger, chilli and herbs, pressed onto a sheet pan and baked until the edges crisp.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/07/vegan-sheet-pan-kebabs-feature.jpg
+imageAlt: Sheet-Pan Tofu Kofta
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/vegan-kofta-sheet-pan-option/
+  kcalPerServing: 300
+author: Nisha Melvani
+servings: 4
+prepTime: PT15M
+cookTime: PT25M
+totalTime: PT40M
+cuisine: Indian
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 255 g russet potatoes
+    quantity: 255
+    unit: g
+    item: russet potatoes
+    grams: 255
+    fdcId: 170027
+    matchConfidence: high
+    cooking: boiled
+  - raw: 145 g green peas
+    quantity: 145
+    unit: g
+    item: green peas
+    grams: 145
+    fdcId: 170419
+    matchConfidence: high
+    cooking: boiled
+  - raw: 23 g chickpea flour
+    quantity: 23
+    unit: g
+    item: chickpea flour
+    grams: 23
+    fdcId: 174288
+    matchConfidence: medium
+    cooking: baked
+  - raw: 400 g extra-firm tofu
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: 80 g red onion, chopped
+    quantity: 80
+    unit: g
+    item: red onion
+    note: chopped
+    grams: 80
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 g cilantro, fresh, chopped
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 green chili peppers, finely chopped
+    quantity: 2
+    item: green chili peppers
+    note: finely chopped
+    grams: 90
+    fdcId: 170497
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tsp garlic, grated
+    quantity: 2
+    unit: tsp
+    item: garlic
+    note: grated
+    grams: 6
+    milliliters: 9.85784
+    fdcId: 169230
+    matchConfidence: high
+    cooking: baked
+  - raw: 4 g fresh ginger, grated
+    quantity: 4
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 4
+    fdcId: 169231
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp garam masala
+    quantity: 1
+    unit: tsp
+    item: garam masala
+    grams: 2.8
+    milliliters: 4.92892
+    fdcId: 9000110
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp Kashmiri chili powder
+    quantity: 1
+    unit: tsp
+    item: Kashmiri chili powder
+    grams: 2.7
+    milliliters: 4.92892
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp ground cumin
+    quantity: 0.5
+    unit: tsp
+    item: ground cumin
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: baked
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 273
+    energyKj: 1143
+    protein_g: 23
+    fat_g: 9.6
+    satFat_g: 1.4
+    carbs_g: 28.9
+    fiber_g: 7.2
+    sugar_g: 6.6
+    sodium_mg: 44
+    availableCarb_g: 21.7
+  glycemic:
+    gi: 48
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 64
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.24
+  balance:
+    score: 9
+    band: excellent
+    nrf: 98.8
+    nr: 102.2
+    lim: 3.5
+    penalties:
+      satFat: 2.5
+      freeSugar: 0.2
+      sodium: 0.7
+    coverage: 1
+    energySources:
+      - name: "extra-firm tofu"
+        pct: 53
+      - name: "russet potatoes"
+        pct: 18
+      - name: "green peas"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 76
+    vitC: 74
+    copper: 70
+    calcium: 55
+    selenium: 35
+    thiamin: 29
+    vitB6: 29
+    iron: 28
+    magnesium: 25
+    phosphorus: 24
+    zinc: 23
+    folate: 22
+    potassium: 17
+    riboflavin: 16
+    vitK: 15
+    niacin: 14
+  processing:
+    minimallyProcessedPct: 47.3
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 8.762
+    ratios:
+      oligos: 8.244
+      fructose: 0.962
+      polyols: 0.074
+      lactose: 0
+    perServing:
+      fructan_g: 1.454
+      gos_g: 0.326
+      excessFructose_g: 0.144
+      lactose_g: 0
+      sorbitol_g: 0.015
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Peel the potatoes, cut them into 4 cm chunks and cover them with cold water in a saucepan. Bring to the boil, then simmer for 10–12 minutes, adding the peas for the last 2–3 minutes, until the potatoes are very soft.
+2. Drain well and return the potatoes and peas to the warm pan for a minute to dry, then mash them in a large bowl until mostly smooth.
+3. If you like, toast the chickpea flour in a dry frying pan over medium heat for about 3 minutes, stirring, until lightly golden and nutty.
+4. Grate the tofu on the coarse side of a box grater straight into the bowl. Extra-firm tofu should be pressed for about 15 minutes first.
+5. Add the onion, cilantro, chillies, garlic, ginger, garam masala, chilli powder, cumin, chickpea flour, lemon juice and pepper and mix until it holds together when squeezed. If it is too soft, work in 1–3 tbsp more chickpea flour.
+6. Heat the oven to 200°C. Press the mixture firmly into a lined rimmed baking sheet in an even layer no thicker than about 1 cm.
+7. Bake for about 25 minutes, until the top is golden and the edges are crisp; the underside stays a little softer. Cut into pieces to serve.
+8. Serve warm with ketchup and pickled red onions, a green chutney or cashew sauce, warm pita or a simple salad.

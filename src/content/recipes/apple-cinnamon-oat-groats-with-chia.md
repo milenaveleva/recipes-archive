@@ -1,0 +1,235 @@
+---
+title: Apple Cinnamon Oat Groats with Chia
+description: Oat groats slow-cooked in soy milk with cinnamon, cloves and cardamom, then stirred through with apples, dates and chia, flax and hemp seeds.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/12/oatmeal-with-chia-seeds.featured.jpg
+imageAlt: Apple Cinnamon Oat Groats with Chia
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/oatmeal-with-chia-seeds/
+  kcalPerServing: 334
+author: Nisha Melvani
+servings: 8
+prepTime: PT10M
+cookTime: PT40M
+totalTime: PT50M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 840 ml soy milk, unsweetened
+    quantity: 840
+    unit: ml
+    item: soy milk
+    note: unsweetened
+    grams: 865.3
+    milliliters: 840
+    fdcId: 9000102
+    matchConfidence: high
+    cooking: boiled
+  - raw: 600 ml water
+    quantity: 600
+    unit: ml
+    item: water
+    grams: 601
+    milliliters: 600
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 360 g oat groats, dry, rinsed
+    quantity: 360
+    unit: g
+    item: oat groats
+    note: dry, rinsed
+    grams: 360
+    fdcId: 94339113
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 apples, chopped
+    quantity: 4
+    item: apples
+    note: chopped
+    grams: 892
+    fdcId: 171688
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 Medjool dates, pitted and chopped
+    quantity: 4
+    item: Medjool dates
+    note: pitted and chopped
+    grams: 96
+    fdcId: 168191
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp ground cinnamon
+    quantity: 2
+    unit: tsp
+    item: ground cinnamon
+    grams: 5.2
+    milliliters: 9.85784
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ½ tsp ground cloves
+    quantity: 0.5
+    unit: tsp
+    item: ground cloves
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 cardamom pods
+    quantity: 4
+    item: cardamom pods
+    grams: 1
+    fdcId: 170919
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 40 g chia seeds
+    quantity: 40
+    unit: g
+    item: chia seeds
+    grams: 40
+    fdcId: 84008209
+    matchConfidence: high
+    cooking: raw
+  - raw: 28 g flaxseed meal
+    quantity: 28
+    unit: g
+    item: flaxseed meal
+    grams: 28
+    fdcId: 2262075
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 g hemp hearts
+    quantity: 80
+    unit: g
+    item: hemp hearts
+    grams: 80
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 389
+    energyKj: 1630
+    protein_g: 16.3
+    fat_g: 13
+    satFat_g: 1.6
+    carbs_g: 59.2
+    fiber_g: 11.7
+    sugar_g: 20.8
+    sodium_mg: 44
+    availableCarb_g: 46.6
+  glycemic:
+    gi: 49
+    gl: 23
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 43
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 41.1
+    nr: 43.7
+    lim: 2.6
+    penalties:
+      satFat: 2.1
+      freeSugar: 0
+      sodium: 0.5
+    coverage: 1
+    energySources:
+      - name: "oat groats"
+        pct: 41
+      - name: "apples"
+        pct: 15
+      - name: "hemp hearts"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 69
+    copper: 54
+    magnesium: 40
+    phosphorus: 26
+    iron: 22
+    thiamin: 21
+    zinc: 17
+    potassium: 14
+    selenium: 14
+    vitB6: 13
+    riboflavin: 12
+    niacin: 12
+    folate: 10
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 10.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 29.68
+    ratios:
+      oligos: 3.816
+      fructose: 25.87
+      polyols: 1.898
+      lactose: 0.007
+    perServing:
+      fructan_g: 0.416
+      gos_g: 0.718
+      excessFructose_g: 3.881
+      lactose_g: 0.007
+      sorbitol_g: 0.38
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the rinsed groats in a large pan with the soy milk, water, cinnamon, cloves and cardamom and bring to the boil.
+2. Lower the heat, cover and simmer for about 40 minutes, stirring now and then and adding a splash more milk or water if it thickens too much, until the groats are tender.
+3. Stir in the apples and dates and cook a few minutes more, until the apple softens.
+4. Take off the heat, fish out the cardamom pods and stir in the chia, flax and hemp. Let it stand for 5 minutes to thicken before serving.
+5. The porridge freezes well for up to 3 months, with or without the fruit and seeds; add them when reheating if you froze the plain oats.
+6. Use more water and less milk for a lighter porridge, and partly blend it with a stick blender for an extra-creamy texture.
+7. Leave the apple skins on.

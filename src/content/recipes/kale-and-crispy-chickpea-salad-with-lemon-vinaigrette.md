@@ -1,0 +1,337 @@
+---
+title: Kale and Crispy Chickpea Salad with Lemon Vinaigrette
+description: Massaged kale tossed with oven-crisped chickpeas and sumac-dusted red onion in a garlicky lemon and Dijon vinaigrette.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/10/best-kale-chickpea-salad-featured.jpg
+imageAlt: Kale and Crispy Chickpea Salad with Lemon Vinaigrette
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/kale-chickpea-salad-with-lemon-vinaigrette-dressing/
+  kcalPerServing: 279
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 86 g chickpeas, dry
+    group: For the chickpeas
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp olive oil
+    group: For the chickpeas
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 pinch paprika
+    group: For the chickpeas
+    quantity: 1
+    unit: pinch
+    item: paprika
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch garlic powder
+    group: For the chickpeas
+    quantity: 1
+    unit: pinch
+    item: garlic powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 454 g kale, stems removed, chopped
+    group: For the salad
+    quantity: 454
+    unit: g
+    item: kale
+    note: stems removed, chopped
+    grams: 454
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 small red onion, thinly sliced
+    group: For the salad
+    quantity: 1
+    unit: small
+    item: red onion
+    note: thinly sliced
+    grams: 197
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 3/4 tsp toasted sesame seeds
+    group: For the salad
+    quantity: 0.75
+    unit: tsp
+    item: toasted sesame seeds
+    grams: 2.3
+    milliliters: 3.69669
+    fdcId: 169412
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp sumac
+    group: For the salad
+    quantity: 1
+    unit: tsp
+    item: sumac
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 9000115
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml lemon juice
+    group: For the lemon vinaigrette
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp lemon zest
+    group: For the lemon vinaigrette
+    quantity: 1
+    unit: tsp
+    item: lemon zest
+    grams: 4.4
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic, minced
+    group: For the lemon vinaigrette
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: minced
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    group: For the lemon vinaigrette
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 tsp dried thyme
+    group: For the lemon vinaigrette
+    quantity: 0.5
+    unit: tsp
+    item: dried thyme
+    grams: 0.5
+    milliliters: 2.46446
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp honey
+    group: For the lemon vinaigrette
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp Dijon mustard
+    group: For the lemon vinaigrette
+    quantity: 1
+    unit: tsp
+    item: Dijon mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tbsp extra-virgin olive oil
+    group: For the lemon vinaigrette
+    quantity: 4
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 54
+    milliliters: 59.1472
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp sunflower seeds
+    group: Optional toppings
+    quantity: 1
+    unit: tbsp
+    item: sunflower seeds
+    grams: 8.8
+    milliliters: 14.7868
+    fdcId: 84008215
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp pumpkin seeds
+    group: Optional toppings
+    quantity: 1
+    unit: tbsp
+    item: pumpkin seeds
+    grams: 8.1
+    milliliters: 14.7868
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp hemp hearts
+    group: Optional toppings
+    quantity: 1
+    unit: tbsp
+    item: hemp hearts
+    grams: 10
+    milliliters: 14.7868
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 322
+    energyKj: 1348
+    protein_g: 11.2
+    fat_g: 20.9
+    satFat_g: 2.8
+    carbs_g: 27.8
+    fiber_g: 9.8
+    sugar_g: 7.5
+    sodium_mg: 98
+    availableCarb_g: 18
+  glycemic:
+    gi: 39
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: A
+    points: -5
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.8
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.24
+  balance:
+    score: 8
+    band: high
+    nrf: 84.7
+    nr: 91.5
+    lim: 6.8
+    penalties:
+      satFat: 4.4
+      freeSugar: 1.1
+      sodium: 1.3
+    coverage: 1
+    energySources:
+      - name: "extra-virgin olive oil"
+        pct: 37
+      - name: "chickpeas"
+        pct: 25
+      - name: "kale"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 380
+    manganese: 104
+    vitC: 100
+    folate: 36
+    riboflavin: 35
+    copper: 34
+    vitA: 32
+    vitE: 29
+    thiamin: 23
+    magnesium: 21
+    calcium: 20
+    vitB6: 19
+    iron: 19
+    phosphorus: 17
+    potassium: 16
+    pantothenicAcid: 15
+    zinc: 15
+    niacin: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.744
+    ratios:
+      oligos: 13.117
+      fructose: 0.784
+      polyols: 0.469
+      lactose: 0.002
+    perServing:
+      fructan_g: 2.403
+      gos_g: 0.429
+      excessFructose_g: 0.118
+      lactose_g: 0.002
+      sorbitol_g: 0.094
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oven to 200°C. Dry the chickpeas well in a towel, spread them on a tray and bake them plain for about 10 minutes, then toss them with the teaspoon of olive oil and bake about 10 minutes more until crisp. Toss with the paprika and garlic powder while hot.
+3. Meanwhile, rub the kale with a splash of the vinaigrette oil and leave it for 10 minutes to soften.
+4. Toss the sliced onion with the sesame seeds and sumac.
+5. For the vinaigrette, whisk the lemon juice and zest with the garlic, pepper, thyme, honey and mustard, then whisk in the remaining olive oil.
+6. Toss the kale, onion, chickpeas and vinaigrette together in a large bowl and scatter the seeds and hemp hearts over the top.
+7. To soften the onion's bite, soak the slices in water for 5 minutes first; sun-dried tomatoes or artichoke hearts can replace it.
+8. Massaging the kale ahead of time makes it more tender. The salad keeps in an airtight container in the fridge for up to 5 days.

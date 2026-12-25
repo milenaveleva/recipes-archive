@@ -1,0 +1,374 @@
+---
+title: Tomato and Red Lentil Soup
+description: A smoky red lentil and carrot soup with tomato paste, sun-dried tomatoes, cumin and turmeric, topped with savoury tofu crumbles and a hemp cream.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/12/creamy-lentil-soup-featured.jpg
+imageAlt: Tomato and Red Lentil Soup
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/tomato-lentil-soup/
+  kcalPerServing: 396
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: Mediterranean
+course: Soup
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 tbsp vegetable broth
+    group: Soup
+    quantity: 2
+    unit: tbsp
+    item: vegetable broth
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 large yellow onion, chopped
+    group: Soup
+    quantity: 1
+    unit: large
+    item: yellow onion
+    note: chopped
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 cloves garlic, minced
+    group: Soup
+    quantity: 3
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 9
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 3 tbsp tomato paste
+    group: Soup
+    quantity: 3
+    unit: tbsp
+    item: tomato paste
+    grams: 48
+    milliliters: 44.3604
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 3 sun-dried tomatoes, packed in oil
+    group: Soup
+    quantity: 3
+    item: sun-dried tomatoes
+    note: packed in oil
+    grams: 15
+    fdcId: 169384
+    matchConfidence: high
+    cooking: boiled
+    proxyOk: true
+  - raw: 1 1/2 tsp smoked paprika
+    group: Soup
+    quantity: 1.5
+    unit: tsp
+    item: smoked paprika
+    grams: 3.5
+    milliliters: 7.39338
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp ground cumin
+    group: Soup
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/2 tsp ground turmeric
+    group: Soup
+    quantity: 0.5
+    unit: tsp
+    item: ground turmeric
+    grams: 1.5
+    milliliters: 2.46446
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: boiled
+  - raw: black pepper to taste
+    group: Soup
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 192 g red lentils, dry
+    group: Soup
+    quantity: 192
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 192
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 large carrots, sliced
+    group: Soup
+    quantity: 2
+    unit: large
+    item: carrots
+    note: sliced
+    grams: 144
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1200 ml vegetable broth
+    group: Soup
+    quantity: 1200
+    unit: ml
+    item: vegetable broth
+    grams: 1120.9
+    milliliters: 1200
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp cilantro, fresh, chopped
+    group: Soup
+    quantity: 1
+    unit: tbsp
+    item: cilantro
+    note: fresh, chopped
+    grams: 1
+    milliliters: 14.7868
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 454 g extra-firm tofu
+    group: Tofu crumbles
+    quantity: 454
+    unit: g
+    item: extra-firm tofu
+    grams: 454
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tsp garlic powder
+    group: Tofu crumbles
+    quantity: 2
+    unit: tsp
+    item: garlic powder
+    grams: 6.5
+    milliliters: 9.85784
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 1/2 tbsp nutritional yeast
+    group: Tofu crumbles
+    quantity: 1.5
+    unit: tbsp
+    item: nutritional yeast
+    grams: 6
+    milliliters: 22.1802
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1½ tbsp low-sodium soy sauce
+    group: Tofu crumbles
+    quantity: 1.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tsp sriracha
+    group: Tofu crumbles
+    quantity: 1
+    unit: tsp
+    item: sriracha
+    grams: 6.5
+    milliliters: 4.92892
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp olive oil
+    group: Tofu crumbles
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 120 ml water
+    group: Hemp cream
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 40 g hemp seeds, hulled
+    group: Hemp cream
+    quantity: 40
+    unit: g
+    item: hemp seeds
+    note: hulled
+    grams: 40
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 1/2 tsp white miso
+    group: Hemp cream
+    quantity: 1.5
+    unit: tsp
+    item: white miso
+    grams: 9
+    milliliters: 7.39338
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 small clove garlic
+    group: Hemp cream
+    quantity: 1
+    unit: small
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 511
+    energyKj: 2137
+    protein_g: 38.4
+    fat_g: 20.5
+    satFat_g: 2.8
+    carbs_g: 52
+    fiber_g: 11.9
+    sugar_g: 9.9
+    sodium_mg: 1187
+    availableCarb_g: 40.1
+  glycemic:
+    gi: 33
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 69
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 7
+    band: high
+    nrf: 58.6
+    nr: 71.9
+    lim: 13.3
+    penalties:
+      satFat: 2.7
+      freeSugar: 0.5
+      sodium: 10.1
+    coverage: 1
+    energySources:
+      - name: "red lentils"
+        pct: 34
+      - name: "extra-firm tofu"
+        pct: 32
+      - name: "hemp seeds"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 146
+    copper: 130
+    calcium: 66
+    thiamin: 62
+    iron: 48
+    phosphorus: 48
+    magnesium: 45
+    zinc: 45
+    selenium: 39
+    vitA: 38
+    vitB6: 30
+    folate: 27
+    riboflavin: 26
+    potassium: 24
+    niacin: 22
+    vitC: 14
+    vitK: 14
+    vitE: 13
+    pantothenicAcid: 13
+  processing:
+    minimallyProcessedPct: 61.5
+    ultraProcessedPct: 0.3
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 19.888
+    ratios:
+      oligos: 19.079
+      fructose: 1.234
+      polyols: 0.377
+      lactose: 0.007
+    perServing:
+      fructan_g: 3.346
+      gos_g: 0.832
+      excessFructose_g: 0.185
+      lactose_g: 0.007
+      sorbitol_g: 0.003
+      mannitol_g: 0.072
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat a splash of broth in a soup pot and cook the onion for about 5 minutes, stirring often, until soft.
+2. Add the garlic for a minute, then stir in the tomato paste, chopped sun-dried tomatoes, smoked paprika, cumin, turmeric and pepper and cook for 2 minutes.
+3. Add the lentils, carrots and the 1.2 litres of broth. Bring to the boil, lower to a simmer and cook for about 20 minutes, until the lentils are soft and the carrots tender, skimming off any foam.
+4. While the soup simmers, heat the olive oil in a frying pan, crumble in the tofu and fry it until lightly golden, then season with the garlic powder, nutritional yeast, tamari and sriracha and cook a minute or two more.
+5. For the cream, blend the water, hemp seeds, miso and garlic until smooth.
+6. Ladle the soup into bowls and top with the tofu crumbles, a swirl of the cream and the cilantro.

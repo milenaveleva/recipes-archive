@@ -1,0 +1,240 @@
+---
+title: Black Bean Burgers
+description: Smoky black bean patties bound with oat flour, caramelized onion, sun-dried tomatoes and tomato paste, seasoned with smoked paprika and cumin.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/07/black-soybeans-burger-featured.jpg
+imageAlt: Black Bean Burgers
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/high-protein-bean-burgers/
+  kcalPerServing: 353
+author: Nisha Melvani
+servings: 3
+prepTime: PT25M
+cookTime: PT20M
+totalTime: PT45M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 66 g black beans, dry
+    quantity: 66
+    unit: g
+    item: black beans
+    note: dry
+    grams: 66
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 large yellow onion, finely diced
+    quantity: 1
+    unit: large
+    item: yellow onion
+    note: finely diced
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: fried
+  - raw: 40 g rolled oats
+    quantity: 40
+    unit: g
+    item: rolled oats
+    grams: 40
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: baked
+  - raw: 27 g sun-dried tomatoes, chopped
+    quantity: 27
+    unit: g
+    item: sun-dried tomatoes
+    note: chopped
+    grams: 27
+    fdcId: 168567
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp tomato paste
+    quantity: 2
+    unit: tbsp
+    item: tomato paste
+    grams: 32
+    milliliters: 29.5736
+    fdcId: 170459
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp vegan Worcestershire sauce
+    quantity: 1
+    unit: tbsp
+    item: vegan Worcestershire sauce
+    grams: 17.2
+    milliliters: 14.7868
+    fdcId: 171610
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp nutritional yeast
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp smoked paprika
+    quantity: 2
+    unit: tsp
+    item: smoked paprika
+    grams: 4.6
+    milliliters: 9.85784
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp ground cumin
+    quantity: 1
+    unit: tsp
+    item: ground cumin
+    grams: 2.1
+    milliliters: 4.92892
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 202
+    energyKj: 847
+    protein_g: 10.5
+    fat_g: 2
+    satFat_g: 0.3
+    carbs_g: 39.3
+    fiber_g: 8.5
+    sugar_g: 8.8
+    sodium_mg: 94
+    availableCarb_g: 30.8
+  glycemic:
+    gi: 52
+    gl: 16
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 26
+  nutriScore:
+    grade: A
+    points: -9
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.33
+  balance:
+    score: 8
+    band: high
+    nrf: 69.1
+    nr: 73.2
+    lim: 4.1
+    penalties:
+      satFat: 0.8
+      freeSugar: 1.2
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "black beans"
+        pct: 37
+      - name: "rolled oats"
+        pct: 25
+      - name: "sun-dried tomatoes"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    thiamin: 42
+    copper: 42
+    manganese: 27
+    iron: 26
+    magnesium: 21
+    potassium: 20
+    folate: 17
+    phosphorus: 15
+    niacin: 13
+    riboflavin: 11
+    vitC: 10
+    pantothenicAcid: 10
+    vitB6: 10
+    zinc: 10
+  processing:
+    minimallyProcessedPct: 92.6
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.402
+    ratios:
+      oligos: 12.879
+      fructose: 5.017
+      polyols: 0.03
+      lactose: 0
+    perServing:
+      fructan_g: 2.382
+      gos_g: 0.395
+      excessFructose_g: 0.753
+      lactose_g: 0
+      sorbitol_g: 0.006
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Heat the oven to 170°C. Spread the rinsed beans on a lined tray and bake for 15 minutes to dry them out, then let them cool a little.
+3. Meanwhile, cook the onion in a nonstick pan over medium heat with a splash of water or broth for 10–15 minutes, until deep brown and sweet.
+4. Pulse the oats in a food processor to a coarse flour.
+5. Add the beans, sun-dried tomatoes, onion, garlic powder, tomato paste, Worcestershire sauce, nutritional yeast, smoked paprika, cumin and pepper, and pulse only until the mixture clumps, keeping some texture.
+6. Scoop it into 6 even portions and press each into a patty.
+7. Bake the patties on a lined tray at 190°C for about 20 minutes, turning once, or brown them in a nonstick pan for a few minutes per side. Take care not to overcook them, which dries them out.
+8. Beans vary in moisture: if the mix crumbles, work in 1–2 tbsp water or broth before shaping. Firmer black soybeans usually need this, and the patties hold better chilled before cooking.
+9. One serving is two patties.

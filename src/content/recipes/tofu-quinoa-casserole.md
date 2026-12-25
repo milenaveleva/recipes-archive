@@ -1,0 +1,248 @@
+---
+title: Tofu Quinoa Casserole
+description: A one-dish bake of quinoa, kale, red onion and sun-dried tomatoes cooked in broth under a layer of crisp, garlicky tofu steaks.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/05/Tofu-Steaks-Quinoa-Casserole.jpg
+imageAlt: Tofu Quinoa Casserole
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/tofu-steaks-quinoa-casserole/
+  kcalPerServing: 386
+author: Nisha Melvani
+servings: 4
+prepTime: PT15M
+cookTime: PT50M
+totalTime: PT1H5M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 tbsp cornstarch
+    quantity: 1
+    unit: tbsp
+    item: cornstarch
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 169698
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 1/2 tsp garlic powder
+    quantity: 1.5
+    unit: tsp
+    item: garlic powder
+    grams: 4.8
+    milliliters: 7.39338
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 pinch black pepper
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: fried
+  - raw: 454 g extra-firm tofu
+    quantity: 454
+    unit: g
+    item: extra-firm tofu
+    grams: 454
+    fdcId: 172475
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp coconut aminos
+    quantity: 1
+    unit: tbsp
+    item: coconut aminos
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 170 g quinoa, dry
+    quantity: 170
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 170
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: baked
+  - raw: 1/2 medium red onion, diced
+    quantity: 0.5
+    unit: medium
+    item: red onion
+    note: diced
+    grams: 98.5
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: baked
+  - raw: 50 g kale, chopped
+    quantity: 50
+    unit: g
+    item: kale
+    note: chopped
+    grams: 50
+    fdcId: 168421
+    matchConfidence: high
+    cooking: baked
+  - raw: 55 g sun-dried tomatoes, packed in oil
+    quantity: 55
+    unit: g
+    item: sun-dried tomatoes
+    note: packed in oil
+    grams: 55
+    fdcId: 169384
+    matchConfidence: high
+    cooking: baked
+  - raw: 480 ml vegetable broth
+    quantity: 480
+    unit: ml
+    item: vegetable broth
+    grams: 448.4
+    milliliters: 480
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 412
+    energyKj: 1725
+    protein_g: 27.4
+    fat_g: 18
+    satFat_g: 2.5
+    carbs_g: 42.2
+    fiber_g: 7.5
+    sugar_g: 8.7
+    sodium_mg: 532
+    availableCarb_g: 34.7
+  glycemic:
+    gi: 48
+    gl: 17
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 71
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.27
+  balance:
+    score: 7
+    band: high
+    nrf: 58.3
+    nr: 67.4
+    lim: 9.1
+    penalties:
+      satFat: 3
+      freeSugar: 0.5
+      sodium: 5.6
+    coverage: 1
+    energySources:
+      - name: "extra-firm tofu"
+        pct: 40
+      - name: "quinoa"
+        pct: 37
+      - name: "olive oil"
+        pct: 7
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 106
+    copper: 86
+    calcium: 65
+    selenium: 44
+    vitK: 43
+    magnesium: 40
+    phosphorus: 36
+    thiamin: 31
+    zinc: 31
+    iron: 30
+    riboflavin: 26
+    vitC: 23
+    vitB6: 23
+    folate: 23
+    potassium: 19
+    vitE: 13
+    niacin: 12
+    pantothenicAcid: 12
+  processing:
+    minimallyProcessedPct: 56.9
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 11.23
+    ratios:
+      oligos: 10.282
+      fructose: 1.733
+      polyols: 0.164
+      lactose: 0
+    perServing:
+      fructan_g: 1.808
+      gos_g: 0.394
+      excessFructose_g: 0.26
+      lactose_g: 0
+      sorbitol_g: 0.026
+      mannitol_g: 0.04
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 190°C.
+2. Cut the pressed tofu into long rectangles about 1 cm thick. Stir the cornstarch, garlic powder and pepper together on a plate.
+3. Toss the tofu pieces with the coconut aminos, then press each one into the seasoned starch until every side is coated.
+4. Warm the olive oil in a large frying pan over medium-high heat and fry the tofu until golden on both sides, adding a splash of coconut aminos near the end to help it brown.
+5. Tip the quinoa into a 2-litre casserole dish with the red onion, kale, sun-dried tomatoes and broth. Stir, then push everything down with the back of a spoon so it sits under the liquid.
+6. Lay the tofu over the top in an even layer, keeping it above the broth.
+7. Cover the dish with foil, parchment or an ovenproof plate and bake for 30 minutes, then uncover and bake for another 20 minutes.
+8. Super-firm tofu only needs patting dry; firm or extra-firm tofu should be pressed for 15–30 minutes first so it soaks up flavour and crisps.
+9. For crisper tofu, bake the quinoa and vegetables on their own and cook the tofu separately in the oven, a pan or an air fryer, then lay it on top just before serving.

@@ -1,0 +1,243 @@
+---
+title: Smashed White Bean and Avocado Tostadas
+description: Crisp corn tostadas spread with a chunky smash of white beans, avocado, red onion, garlic, lime and a touch of sriracha, topped with sprouts or fresh herbs.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/06/white-bean-tostadas-featured.jpg
+imageAlt: Smashed White Bean and Avocado Tostadas
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/white-bean-tostadas/
+  kcalPerServing: 255
+author: Nisha Melvani
+servings: 3
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Mexican
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 large avocado
+    quantity: 1
+    unit: large
+    item: avocado
+    grams: 201
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 81 g white beans, dry
+    quantity: 81
+    unit: g
+    item: white beans
+    note: dry
+    grams: 81
+    fdcId: 175202
+    matchConfidence: high
+    cooking: boiled
+  - raw: 40 g red onion, diced
+    quantity: 40
+    unit: g
+    item: red onion
+    note: diced
+    grams: 40
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp sriracha
+    quantity: 1
+    unit: tsp
+    item: sriracha
+    grams: 6
+    milliliters: 4.92892
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp nutritional yeast
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 clove garlic, grated
+    quantity: 1
+    unit: clove
+    item: garlic
+    note: grated
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lime juice, plus the zest of 1 lime
+    quantity: 30
+    unit: ml
+    item: lime juice
+    note: plus the zest of 1 lime
+    grams: 30.7
+    milliliters: 30
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 corn tostada shells
+    group: Optional for serving
+    quantity: 3
+    item: corn tostada shells
+    grams: 39
+    fdcId: 175036
+    matchConfidence: high
+    cooking: baked
+  - raw: 10 g alfalfa sprouts
+    group: Optional for serving
+    quantity: 10
+    unit: g
+    item: alfalfa sprouts
+    grams: 10
+    fdcId: 168384
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 273
+    energyKj: 1143
+    protein_g: 8.7
+    fat_g: 15.5
+    satFat_g: 2.7
+    carbs_g: 29.5
+    fiber_g: 8.7
+    sugar_g: 2.4
+    sodium_mg: 53
+    availableCarb_g: 20.7
+  glycemic:
+    gi: 36
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39
+    nr: 45
+    lim: 6.1
+    penalties:
+      satFat: 4.9
+      freeSugar: 0.3
+      sodium: 0.8
+    coverage: 1
+    energySources:
+      - name: "avocado"
+        pct: 39
+      - name: "white beans"
+        pct: 30
+      - name: "olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 39
+    manganese: 30
+    folate: 29
+    thiamin: 25
+    pantothenicAcid: 24
+    vitB6: 18
+    vitK: 16
+    magnesium: 16
+    potassium: 15
+    zinc: 15
+    vitE: 14
+    phosphorus: 14
+    vitC: 12
+    riboflavin: 12
+    niacin: 11
+    iron: 11
+  processing:
+    minimallyProcessedPct: 88.9
+    ultraProcessedPct: 0.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.99
+    ratios:
+      oligos: 5.833
+      fructose: 0.314
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 1.042
+      gos_g: 0.333
+      excessFructose_g: 0.047
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the white beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. To make your own tostadas, brush or spray corn tortillas lightly with oil on both sides, lay them on a baking tray, set a second tray on top to keep them flat and bake at about 200°C until crisp, 10 to 15 minutes.
+3. Dice the onion, grate the garlic, chop the avocado and rinse and drain the beans.
+4. Put the avocado, beans, onion, sriracha, nutritional yeast, garlic, lime juice and zest and pepper in a large bowl with the olive oil, if using.
+5. Crush everything with a potato masher or big fork until creamy but still with some texture.
+6. Pile the mixture onto the tostadas and top with sprouts, herbs, extra avocado or another squeeze of lime.
+7. Seasoned tofu crumbles are a good extra topping.
+8. An ice-cream or cookie scoop portions the mash neatly onto each tostada.

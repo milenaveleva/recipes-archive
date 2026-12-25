@@ -1,0 +1,207 @@
+---
+title: Creamy Pumpkin Seed Dressing
+description: A pourable, nut-free dressing blended from pumpkin seeds with lemon juice and zest, garlic, mustard and a little harissa.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/09/pumpkin-seed-dressing-featured.jpg
+imageAlt: Creamy Pumpkin Seed Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-creamy-dressing-healthy-nut-free/
+  kcalPerServing: 107
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+totalTime: PT5M
+cuisine: International
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 70 g pumpkin seeds, raw
+    quantity: 70
+    unit: g
+    item: pumpkin seeds
+    note: raw
+    grams: 70
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 ml water
+    quantity: 80
+    unit: ml
+    item: water
+    grams: 80.1
+    milliliters: 80
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp lemon zest
+    quantity: 2
+    unit: tsp
+    item: lemon zest
+    grams: 8.8
+    milliliters: 9.85784
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 clove garlic
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp harissa paste
+    quantity: 1
+    unit: tsp
+    item: harissa paste
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011112
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp stone-ground mustard
+    quantity: 1
+    unit: tsp
+    item: stone-ground mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011013
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp extra virgin olive oil
+    quantity: 2
+    unit: tsp
+    item: extra virgin olive oil
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 132
+    energyKj: 551
+    protein_g: 5.5
+    fat_g: 11
+    satFat_g: 1.9
+    carbs_g: 5.1
+    fiber_g: 1.5
+    sugar_g: 2.4
+    sodium_mg: 44
+    availableCarb_g: 3.6
+  glycemic:
+    gi: 27
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 50
+  nutriScore:
+    grade: C
+    points: 3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.05
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.6
+    nr: 53.9
+    lim: 11.2
+    penalties:
+      satFat: 7
+      freeSugar: 2.7
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "pumpkin seeds"
+        pct: 74
+      - name: "extra virgin olive oil"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 35
+    copper: 27
+    magnesium: 25
+    phosphorus: 18
+    zinc: 13
+  processing:
+    minimallyProcessedPct: 99.3
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 6
+    band: moderate
+    lowFodmap: false
+    load: 2.112
+    ratios:
+      oligos: 1.729
+      fructose: 0.765
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.281
+      gos_g: 0.161
+      excessFructose_g: 0.115
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Without a high-speed blender, first soak the pumpkin seeds in hot water for 15 to 20 minutes and drain them.
+2. Put everything in a high-speed blender, or in a tall narrow jug for a stick blender, and blend until silky.
+3. Loosen with more water a tablespoon at a time until it pours easily. Leave it a little thinner than you want, because the seeds keep soaking up liquid and it thickens on standing.
+4. Taste and adjust the lemon, honey and harissa. The olive oil makes it smoother and richer, but the dressing is still creamy without it.

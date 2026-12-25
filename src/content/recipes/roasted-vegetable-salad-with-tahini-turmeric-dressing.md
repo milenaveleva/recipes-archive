@@ -1,0 +1,308 @@
+---
+title: Roasted Vegetable Salad with Tahini Turmeric Dressing
+description: Massaged kale tossed with curry-roasted sweet potato, cabbage and shallots, toasted cashews, crisp baked quinoa and pomegranate, all coated in a golden tahini and turmeric dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/11/roasted-vegetable-salad-featured.jpg
+imageAlt: Roasted Vegetable Salad with Tahini Turmeric Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/roasted-vegetable-salad-high-protein/
+  kcalPerServing: 425
+author: Nisha Melvani
+servings: 5
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: International
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 92 g quinoa, dry
+    quantity: 92
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 92
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 266 g sweet potato, peeled and cubed
+    quantity: 266
+    unit: g
+    item: sweet potato
+    note: peeled and cubed
+    grams: 266
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 280 g cabbage, thinly sliced
+    quantity: 280
+    unit: g
+    item: cabbage
+    note: thinly sliced
+    grams: 280
+    fdcId: 169975
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 small shallots, sliced into rings
+    quantity: 2
+    unit: small
+    item: shallots
+    note: sliced into rings
+    grams: 50
+    fdcId: 170499
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 1/2 tsp curry powder
+    quantity: 2.5
+    unit: tsp
+    item: curry powder
+    grams: 5
+    milliliters: 12.322299999999998
+    fdcId: 170924
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 1/4 tsp garlic powder
+    quantity: 2.25
+    unit: tsp
+    item: garlic powder
+    grams: 7.3
+    milliliters: 11.090069999999999
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 105 g cashews, raw
+    quantity: 105
+    unit: g
+    item: cashews
+    note: raw
+    grams: 105
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: baked
+  - raw: 174 g pomegranate arils
+    quantity: 174
+    unit: g
+    item: pomegranate arils
+    grams: 174
+    fdcId: 169134
+    matchConfidence: medium
+    cooking: raw
+  - raw: 120 g kale, chopped
+    quantity: 120
+    unit: g
+    item: kale
+    note: chopped
+    grams: 120
+    fdcId: 168421
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 tbsp tahini
+    group: For the Tahini Turmeric Dressing
+    quantity: 6
+    unit: tbsp
+    item: tahini
+    grams: 90
+    milliliters: 88.7208
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 ml lemon juice
+    group: For the Tahini Turmeric Dressing
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp honey
+    group: For the Tahini Turmeric Dressing
+    quantity: 2
+    unit: tbsp
+    item: honey
+    grams: 42.4
+    milliliters: 29.5736
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 5 g piece fresh ginger
+    group: For the Tahini Turmeric Dressing
+    quantity: 5
+    unit: g
+    item: piece fresh ginger
+    grams: 5
+    fdcId: 169231
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp ground turmeric
+    group: For the Tahini Turmeric Dressing
+    quantity: 1
+    unit: tsp
+    item: ground turmeric
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 tsp garlic powder
+    group: For the Tahini Turmeric Dressing
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper to taste
+    group: For the Tahini Turmeric Dressing
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 452
+    energyKj: 1892
+    protein_g: 13.3
+    fat_g: 22.6
+    satFat_g: 3.5
+    carbs_g: 57.2
+    fiber_g: 9.8
+    sugar_g: 19.3
+    sodium_mg: 59
+    availableCarb_g: 47.4
+  glycemic:
+    gi: 46
+    gl: 22
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 70
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.5
+  balance:
+    score: 7
+    band: high
+    nrf: 47
+    nr: 54.6
+    lim: 7.6
+    penalties:
+      satFat: 3.9
+      freeSugar: 3.2
+      sodium: 0.6
+    coverage: 1
+    energySources:
+      - name: "cashews"
+        pct: 26
+      - name: "tahini"
+        pct: 23
+      - name: "quinoa"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 127
+    copper: 118
+    manganese: 76
+    vitC: 54
+    thiamin: 41
+    magnesium: 35
+    phosphorus: 32
+    vitB6: 30
+    zinc: 30
+    vitA: 27
+    folate: 26
+    riboflavin: 25
+    pantothenicAcid: 24
+    iron: 23
+    potassium: 18
+    niacin: 15
+    calcium: 15
+    selenium: 14
+    vitE: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.955
+    ratios:
+      oligos: 13.087
+      fructose: 5.363
+      polyols: 0.372
+      lactose: 0
+    perServing:
+      fructan_g: 2.119
+      gos_g: 0.869
+      excessFructose_g: 0.804
+      lactose_g: 0
+      sorbitol_g: 0.057
+      mannitol_g: 0.017
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the quinoa in plenty of boiling water until tender; drain.
+2. Heat the oven to 220°C.
+3. Spread the sweet potato over one half of a large tray and the cabbage and shallots over the other (or use two trays). Drizzle with some of the olive oil, sprinkle with most of the curry powder and garlic powder and a grind of pepper, and toss each pile to coat.
+4. Roast for 10 minutes, toss, and roast about 10 minutes more, until the vegetables are just tender with some colour.
+5. For toasted cashews, coat them with a few drops of oil, a pinch each of the remaining curry and garlic powder, a little turmeric and pepper, and slide them into the oven on a small tray when you toss the vegetables; they need about 10 minutes to turn golden.
+6. For crisp quinoa, spread the cooked quinoa on a tray with the last of the oil and bake it alongside the vegetables for about 15 minutes, stirring once after 10, until it crackles. Untoasted quinoa works too.
+7. Blend or whisk the tahini, lemon juice, honey, ginger, turmeric and garlic powder with about 2 tbsp warm water until smooth and pourable; season with pepper.
+8. Put the kale in a big bowl, pour over about 80 ml of the dressing and rub it into the leaves with your hands until they soften.
+9. Add the roasted vegetables, cashews, quinoa and pomegranate, pour in as much of the remaining dressing as you like and toss.
+10. Leftovers keep, covered, in the fridge for up to 5 days.

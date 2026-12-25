@@ -1,0 +1,271 @@
+---
+title: Roasted Vegetable Salad with Crispy Chickpeas
+description: Roasted cabbage, carrots, broccoli and red pepper with crispy chickpeas, toasted cashews and quinoa, tossed in a mustard tahini dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/roasted-salad-featured.jpg
+imageAlt: Roasted Vegetable Salad with Crispy Chickpeas
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/roasted-salad-with-chickpeas/
+  kcalPerServing: 390
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 86 g chickpeas, dry
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 70 g cashews, raw
+    quantity: 70
+    unit: g
+    item: cashews
+    note: raw
+    grams: 70
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: baked
+  - raw: 140 g cabbage, thinly sliced
+    quantity: 140
+    unit: g
+    item: cabbage
+    note: thinly sliced
+    grams: 140
+    fdcId: 169975
+    matchConfidence: high
+    cooking: baked
+  - raw: 220 g carrots, cut into matchsticks
+    quantity: 220
+    unit: g
+    item: carrots
+    note: cut into matchsticks
+    grams: 220
+    fdcId: 170393
+    matchConfidence: high
+    cooking: baked
+  - raw: 137 g broccoli florets
+    quantity: 137
+    unit: g
+    item: broccoli florets
+    grams: 137
+    fdcId: 81006263
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 large red bell pepper, thinly sliced
+    quantity: 1
+    unit: large
+    item: red bell pepper
+    note: thinly sliced
+    grams: 164
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 60 g tahini
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp Dijon mustard
+    quantity: 1
+    unit: tbsp
+    item: Dijon mustard
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp honey
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp apple cider vinegar
+    quantity: 1
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp crushed red pepper
+    quantity: 0.5
+    unit: tsp
+    item: crushed red pepper
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml cold water
+    quantity: 60
+    unit: ml
+    item: cold water
+    grams: 60.1
+    milliliters: 60
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 46 g quinoa, dry
+    quantity: 46
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 46
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 428
+    energyKj: 1789
+    protein_g: 15.3
+    fat_g: 22.8
+    satFat_g: 3.4
+    carbs_g: 47.2
+    fiber_g: 10.3
+    sugar_g: 14.3
+    sodium_mg: 151
+    availableCarb_g: 36.5
+  glycemic:
+    gi: 38
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 83
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 8
+    band: high
+    nrf: 73.1
+    nr: 80.7
+    lim: 7.6
+    penalties:
+      satFat: 4
+      freeSugar: 2
+      sodium: 1.5
+    coverage: 1
+    energySources:
+      - name: "cashews"
+        pct: 23
+      - name: "tahini"
+        pct: 20
+      - name: "chickpeas"
+        pct: 19
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 114
+    copper: 94
+    manganese: 81
+    vitA: 59
+    vitK: 39
+    thiamin: 36
+    folate: 31
+    magnesium: 31
+    vitB6: 27
+    phosphorus: 27
+    zinc: 26
+    vitE: 24
+    iron: 21
+    riboflavin: 20
+    potassium: 18
+    pantothenicAcid: 17
+    niacin: 16
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.756
+    ratios:
+      oligos: 5.774
+      fructose: 3.159
+      polyols: 0.806
+      lactose: 0
+    perServing:
+      fructan_g: 0.641
+      gos_g: 0.988
+      excessFructose_g: 0.474
+      lactose_g: 0
+      sorbitol_g: 0.202
+      mannitol_g: 0.121
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Cook the quinoa in plenty of boiling water until tender; drain.
+3. Heat the oven to 220°C.
+4. Pat the chickpeas dry between layers of a tea towel. Spread them and the cashews on a large rimmed nonstick tray, keeping the two apart, and toss each with a little of the olive oil.
+5. On a second large tray, toss the cabbage, carrots, red pepper and broccoli with the rest of the olive oil.
+6. Roast both trays together for 20 to 25 minutes. Take the cashews out as soon as they turn golden; the chickpeas are done when crisp and the vegetables when the cabbage edges have crisped. Two minutes under a hot grill at the end makes the chickpeas crunchier.
+7. For the dressing, stir the tahini, mustard, honey, vinegar and crushed red pepper together in a medium bowl until the tahini tightens, then beat in the cold water a spoonful at a time until it is the thickness you like.
+8. Toss the roasted vegetables and quinoa with the dressing in a large bowl and pile the chickpeas and cashews on top.
+9. A pinch of dried herbs and garlic powder on the vegetables and chickpeas before roasting adds more flavour.
+10. It travels well for potlucks and packed lunches. Leftovers keep in the fridge for up to 5 days and are good the next day mixed with rocket.

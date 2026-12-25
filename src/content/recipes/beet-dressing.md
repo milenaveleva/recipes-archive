@@ -1,0 +1,189 @@
+---
+title: Beet Dressing
+description: A bright pink, creamy dressing of soaked walnuts blended with cooked beet, lemon juice, garlic and white miso.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/10/beet-salad-dressing-featured.jpg
+imageAlt: Beet Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/beet-salad-dressing/
+  kcalPerServing: 145
+author: Nisha Melvani
+servings: 6
+prepTime: PT15M
+totalTime: PT15M
+cuisine: American
+course: Sauce
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 100 g walnuts, raw, soaked
+    quantity: 100
+    unit: g
+    item: walnuts
+    note: raw, soaked
+    grams: 100
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: raw
+  - raw: 75 g beet, chopped
+    quantity: 75
+    unit: g
+    item: beet
+    note: chopped
+    grams: 75
+    fdcId: 169145
+    matchConfidence: high
+    cooking: boiled
+  - raw: 90 ml lemon juice
+    quantity: 90
+    unit: ml
+    item: lemon juice
+    grams: 92.8
+    milliliters: 90
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 small cloves garlic
+    quantity: 2
+    unit: small
+    item: cloves garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 4 tsp white miso
+    quantity: 4
+    unit: tsp
+    item: white miso
+    grams: 23
+    milliliters: 19.71568
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 160 ml water
+    quantity: 160
+    unit: ml
+    item: water
+    grams: 160.3
+    milliliters: 160
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: freshly ground black pepper to taste
+    item: freshly ground black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 136
+    energyKj: 567
+    protein_g: 3.1
+    fat_g: 11.4
+    satFat_g: 1.1
+    carbs_g: 6.3
+    fiber_g: 1.8
+    sugar_g: 1.9
+    sodium_mg: 102
+    availableCarb_g: 4.5
+  glycemic:
+    gi: 39
+    gl: 2
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: C
+    points: 4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.08
+  balance:
+    score: 2
+    band: poor
+    nrf: 19.6
+    nr: 27.4
+    lim: 7.7
+    penalties:
+      satFat: 3.9
+      freeSugar: 0.6
+      sodium: 3.3
+    coverage: 1
+    energySources:
+      - name: "walnuts"
+        pct: 87
+      - name: "white miso"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 32
+    manganese: 28
+  processing:
+    minimallyProcessedPct: 94.2
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.713
+    ratios:
+      oligos: 1.564
+      fructose: 0.298
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.306
+      gos_g: 0.035
+      excessFructose_g: 0.045
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cover the walnuts with water and refrigerate overnight, or pour hot water over them and wait 15 minutes; drain and rinse.
+2. Put the walnuts, beet, lemon juice, garlic, miso and water in a blender and run it until completely smooth, scraping the sides down once or twice.
+3. A stick blender also works: use a tall, narrow jug, keep the head submerged and expect a slightly coarser result; very soft walnuts and finely chopped beet help.
+4. Loosen with water a tablespoon at a time until it pours, then balance with extra lemon or miso.
+5. Spoon it over sprouts, a leafy salad or a grain bowl just before serving.
+6. To cook the beet, scrub it, cover with water in a pan and simmer for 30–45 minutes until tender; drain, cool, slip off the skin and chop.
+7. For a nut-free dressing, use soaked raw sunflower seeds in place of the walnuts; the flavour turns slightly earthier.
+8. Use less water to make a thick dip.

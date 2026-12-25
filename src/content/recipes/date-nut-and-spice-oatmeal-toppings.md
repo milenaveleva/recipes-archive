@@ -1,0 +1,323 @@
+---
+title: Date, Nut and Spice Oatmeal Toppings
+description: Four quick chopped toppings for porridge, each built on a soaked Medjool date with nuts or seeds and warm spices.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/05/oatmeal-toppings-jars-featured.jpg
+imageAlt: Date, Nut and Spice Oatmeal Toppings
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/oatmeal-toppings/
+  kcalPerServing: 191
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: International
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 1 Medjool date, soaked and pitted
+    group: Pistachio Date Orange
+    quantity: 1
+    item: Medjool date
+    note: soaked and pitted
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 11 g raw pistachios
+    group: Pistachio Date Orange
+    quantity: 11
+    unit: g
+    item: raw pistachios
+    grams: 11
+    fdcId: 170184
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp orange zest
+    group: Pistachio Date Orange
+    quantity: 1
+    unit: tsp
+    item: orange zest
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp cocoa powder
+    group: Pistachio Date Orange
+    quantity: 1
+    unit: tsp
+    item: cocoa powder
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 169593
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 Medjool date, soaked and pitted
+    group: Walnut Date Cinnamon
+    quantity: 1
+    item: Medjool date
+    note: soaked and pitted
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g raw walnut pieces
+    group: Walnut Date Cinnamon
+    quantity: 15
+    unit: g
+    item: raw walnut pieces
+    grams: 15
+    fdcId: 170187
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp dried barberries
+    group: Walnut Date Cinnamon
+    quantity: 1
+    unit: tbsp
+    item: dried barberries
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 9000120
+    matchConfidence: medium
+    cooking: raw
+    proxyOk: true
+  - raw: ¼ tsp ground cinnamon
+    group: Walnut Date Cinnamon
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: pinch of ground cloves
+    group: Walnut Date Cinnamon
+    quantity: 1
+    unit: pinch
+    item: ground cloves
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 Medjool date, soaked and pitted
+    group: Spiced Seed Crunch
+    quantity: 1
+    item: Medjool date
+    note: soaked and pitted
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 9 g raw sunflower seeds
+    group: Spiced Seed Crunch
+    quantity: 9
+    unit: g
+    item: raw sunflower seeds
+    grams: 9
+    fdcId: 84008215
+    matchConfidence: high
+    cooking: raw
+  - raw: 9 g pumpkin seeds
+    group: Spiced Seed Crunch
+    quantity: 9
+    unit: g
+    item: pumpkin seeds
+    grams: 9
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp ground cinnamon
+    group: Spiced Seed Crunch
+    quantity: 0.25
+    unit: tsp
+    item: ground cinnamon
+    grams: 0.7
+    milliliters: 1.23223
+    fdcId: 171320
+    matchConfidence: medium
+    cooking: raw
+  - raw: pinch of ground cloves
+    group: Spiced Seed Crunch
+    quantity: 1
+    unit: pinch
+    item: ground cloves
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171321
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 Medjool date, soaked and pitted
+    group: Indian-Spiced Cashew Crunch
+    quantity: 1
+    item: Medjool date
+    note: soaked and pitted
+    grams: 24
+    fdcId: 168191
+    matchConfidence: high
+    cooking: raw
+  - raw: 17 g cashews, raw
+    group: Indian-Spiced Cashew Crunch
+    quantity: 17
+    unit: g
+    item: cashews
+    note: raw
+    grams: 17
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp orange zest
+    group: Indian-Spiced Cashew Crunch
+    quantity: 1
+    unit: tsp
+    item: orange zest
+    grams: 2
+    milliliters: 4.92892
+    fdcId: 169103
+    matchConfidence: high
+    cooking: raw
+  - raw: ¼ tsp ground turmeric
+    group: Indian-Spiced Cashew Crunch
+    quantity: 0.25
+    unit: tsp
+    item: ground turmeric
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+  - raw: ¼ tsp ground ginger
+    group: Indian-Spiced Cashew Crunch
+    quantity: 0.25
+    unit: tsp
+    item: ground ginger
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170926
+    matchConfidence: medium
+    cooking: raw
+  - raw: pinch of black pepper
+    group: Indian-Spiced Cashew Crunch
+    quantity: 1
+    unit: pinch
+    item: black pepper
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 169
+    energyKj: 708
+    protein_g: 3.7
+    fat_g: 8.1
+    satFat_g: 1.1
+    carbs_g: 23.4
+    fiber_g: 3.3
+    sugar_g: 17.7
+    sodium_mg: 1
+    availableCarb_g: 20.2
+  glycemic:
+    gi: 49
+    gl: 9
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: C
+    points: 10
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.1
+  balance:
+    score: 4
+    band: low
+    nrf: 31.6
+    nr: 34.9
+    lim: 3.2
+    penalties:
+      satFat: 3.2
+      freeSugar: 0
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "Medjool date"
+        pct: 39
+      - name: "raw walnut pieces"
+        pct: 16
+      - name: "cashews"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 42
+    manganese: 29
+    magnesium: 14
+    vitB6: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.65
+    ratios:
+      oligos: 1.404
+      fructose: 0.038
+      polyols: 0.454
+      lactose: 0
+    perServing:
+      fructan_g: 0.12
+      gos_g: 0.279
+      excessFructose_g: 0.006
+      lactose_g: 0
+      sorbitol_g: 0.091
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak each date in warm water for 10 minutes and remove the stone.
+2. For whichever mix you are making, put the date and its nuts or seeds on a board and chop them finely with a sharp knife.
+3. Scrape into a small container, add the zest and spices and stir together.
+4. Use straight away or keep in the fridge for up to 7 days; each mix tops one bowl of porridge.

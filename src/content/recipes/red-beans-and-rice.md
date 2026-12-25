@@ -1,0 +1,296 @@
+---
+title: Red Beans and Rice
+description: Kidney beans stewed slowly with onion, green pepper, celery and garlic, smoky paprika, thyme and chipotle until thick and partly mashed, served over rice with lime and pickled red onion.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/12/red-beans-rice-featured.jpg
+imageAlt: Red Beans and Rice
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/vegan-red-beans-and-rice/
+  kcalPerServing: 288
+author: Nisha Melvani
+servings: 6
+prepTime: PT15M
+cookTime: PT2H
+totalTime: PT2H15M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 454 g red kidney beans, dry
+    quantity: 454
+    unit: g
+    item: red kidney beans
+    note: dry
+    grams: 454
+    fdcId: 173744
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 medium yellow onion, finely diced
+    quantity: 1
+    unit: medium
+    item: yellow onion
+    note: finely diced
+    grams: 143
+    fdcId: 91000344
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 medium green bell pepper, finely diced
+    quantity: 1
+    unit: medium
+    item: green bell pepper
+    note: finely diced
+    grams: 120
+    fdcId: 2258588
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 stalks celery, finely diced
+    quantity: 4
+    unit: stalks
+    item: celery
+    note: finely diced
+    grams: 256
+    fdcId: 169988
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic, minced
+    quantity: 4
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 chipotle peppers in adobo, minced
+    quantity: 2
+    item: chipotle peppers in adobo
+    note: minced
+    grams: 30
+    fdcId: 170080
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried thyme
+    quantity: 1
+    unit: tsp
+    item: dried thyme
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 170938
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried oregano
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 bay leaves
+    quantity: 2
+    item: bay leaves
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 ½ tsp smoked paprika
+    quantity: 1.5
+    unit: tsp
+    item: smoked paprika
+    grams: 3.5
+    milliliters: 7.39338
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¼ tsp cayenne pepper
+    quantity: 0.25
+    unit: tsp
+    item: cayenne pepper
+    grams: 0.4
+    milliliters: 1.23223
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1200 ml vegetable broth
+    quantity: 1200
+    unit: ml
+    item: vegetable broth
+    grams: 1120.9
+    milliliters: 1200
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: black pepper, to taste
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml lime juice
+    group: Optional for serving
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 480 g brown rice, dry
+    group: Optional for serving
+    quantity: 480
+    unit: g
+    item: brown rice
+    note: dry
+    grams: 480
+    fdcId: 169703
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 60 g pickled red onion
+    group: Optional for serving
+    quantity: 60
+    unit: g
+    item: pickled red onion
+    grams: 60
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 608
+    energyKj: 2543
+    protein_g: 24.7
+    fat_g: 6
+    satFat_g: 1
+    carbs_g: 115.9
+    fiber_g: 16.5
+    sugar_g: 5.4
+    sodium_mg: 685
+    availableCarb_g: 98.9
+  glycemic:
+    gi: 56
+    gl: 55
+    giBand: medium
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 94
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 0.98
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.31
+  balance:
+    score: 5
+    band: moderate
+    nrf: 37.1
+    nr: 43
+    lim: 5.9
+    penalties:
+      satFat: 0.8
+      freeSugar: 0.1
+      sodium: 4.9
+    coverage: 0.98
+    energySources:
+      - name: "brown rice"
+        pct: 48
+      - name: "red kidney beans"
+        pct: 42
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 145
+    copper: 73
+    thiamin: 57
+    magnesium: 44
+    niacin: 43
+    phosphorus: 43
+    vitB6: 42
+    folate: 41
+    zinc: 34
+    iron: 33
+    selenium: 30
+    vitC: 27
+    pantothenicAcid: 26
+    potassium: 25
+    riboflavin: 22
+    vitK: 21
+    choline: 13
+    vitE: 10
+  processing:
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 16.595
+    ratios:
+      oligos: 15.445
+      fructose: 0.115
+      polyols: 2.184
+      lactose: 0
+    perServing:
+      fructan_g: 2.713
+      gos_g: 0.978
+      excessFructose_g: 0.017
+      lactose_g: 0
+      sorbitol_g: 0.01
+      mannitol_g: 0.427
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the brown rice in plenty of boiling water until tender; drain.
+2. Drain the soaked beans and rinse them well.
+3. Warm the olive oil in a large saucepan over medium-high heat and soften the onion, green pepper, celery and garlic for about 5 minutes.
+4. Add the chipotle (if using), thyme, oregano, bay leaves, smoked paprika and cayenne and stir for a minute so the spices toast without catching.
+5. Tip in the beans with 1200 ml broth, stir, then lower the heat, cover and let them simmer for roughly 2 hours until completely tender. Give the pot a stir now and then and pour in extra broth or water if it looks dry. Lift out the bay leaves at the end.
+6. Crush some of the beans against the side of the pan with a spatula or fork so the pot turns thick and creamy.
+7. Squeeze in lime juice and add pepper to taste, then spoon the beans over the brown rice and top with chopped pickled red onion.
+8. To soak dried beans, cover them with about 5 cm of water and leave them in the fridge for at least 8 hours or overnight.
+9. The beans keep for up to 5 days in a sealed container in the fridge, or 3 months in the freezer.

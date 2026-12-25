@@ -1,0 +1,323 @@
+---
+title: Tofu Buddha Bowl with Ginger Tahini Dressing
+description: Bowls of crisp baked tofu, roasted sweet potato, broccoli, cabbage and carrot under a tangy ginger and tahini dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/10/tofu-buddha-bowl-featured.jpg
+imageAlt: Tofu Buddha Bowl with Ginger Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/high-protein-tofu-buddha-bowl/
+  kcalPerServing: 499
+author: Nisha Melvani
+servings: 4
+prepTime: PT15M
+cookTime: PT30M
+totalTime: PT45M
+cuisine: International
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g extra-firm tofu, cubed
+    group: For the tofu
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    note: cubed
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp arrowroot starch
+    group: For the tofu
+    quantity: 1
+    unit: tbsp
+    item: arrowroot starch
+    grams: 8
+    milliliters: 14.7868
+    fdcId: 84003983
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp low-sodium soy sauce
+    group: For the tofu
+    quantity: 2
+    unit: tsp
+    item: low-sodium soy sauce
+    grams: 9
+    milliliters: 9.85784
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 medium sweet potatoes, cubed
+    group: For the Buddha Bowl
+    quantity: 2
+    unit: medium
+    item: sweet potatoes
+    note: cubed
+    grams: 260
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: baked
+  - raw: 91 g broccoli florets
+    group: For the Buddha Bowl
+    quantity: 91
+    unit: g
+    item: broccoli florets
+    grams: 91
+    fdcId: 81006263
+    matchConfidence: high
+    cooking: steamed
+  - raw: 70 g green cabbage, shredded
+    group: For the Buddha Bowl
+    quantity: 70
+    unit: g
+    item: green cabbage
+    note: shredded
+    grams: 70
+    fdcId: 169975
+    matchConfidence: medium
+    cooking: raw
+  - raw: 55 g carrots, grated
+    group: For the Buddha Bowl
+    quantity: 55
+    unit: g
+    item: carrots
+    note: grated
+    grams: 55
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 green onions, chopped
+    group: For the Buddha Bowl
+    quantity: 3
+    item: green onions
+    note: chopped
+    grams: 45
+    fdcId: 170005
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 g cilantro, fresh, chopped
+    group: For the Buddha Bowl
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g hemp hearts
+    group: For the Buddha Bowl
+    quantity: 40
+    unit: g
+    item: hemp hearts
+    grams: 40
+    fdcId: 170148
+    matchConfidence: medium
+    cooking: raw
+  - raw: 60 g tahini
+    group: For the dressing
+    quantity: 60
+    unit: g
+    item: tahini
+    grams: 60
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lime juice
+    group: For the dressing
+    quantity: 45
+    unit: ml
+    item: lime juice
+    grams: 46
+    milliliters: 45
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp low-sodium soy sauce
+    group: For the dressing
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 g fresh ginger, grated
+    group: For the dressing
+    quantity: 2
+    unit: g
+    item: fresh ginger
+    note: grated
+    grams: 2
+    fdcId: 169231
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 small clove garlic, minced
+    group: For the dressing
+    quantity: 1
+    unit: small
+    item: clove garlic
+    note: minced
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp honey
+    group: For the dressing
+    quantity: 2
+    unit: tsp
+    item: honey
+    grams: 14.1
+    milliliters: 9.85784
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 tsp crushed red pepper
+    group: For the dressing
+    quantity: 0.5
+    unit: tsp
+    item: crushed red pepper
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: high
+    cooking: raw
+  - raw: 80 ml warm water
+    group: For the dressing
+    quantity: 80
+    unit: ml
+    item: warm water
+    grams: 80.1
+    milliliters: 80
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 390
+    energyKj: 1633
+    protein_g: 26.8
+    fat_g: 21.2
+    satFat_g: 2.8
+    carbs_g: 32.2
+    fiber_g: 7.9
+    sugar_g: 9.5
+    sodium_mg: 389
+    availableCarb_g: 24.3
+  glycemic:
+    gi: 32
+    gl: 8
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 67
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.07
+  balance:
+    score: 8
+    band: high
+    nrf: 76.9
+    nr: 86.4
+    lim: 9.5
+    penalties:
+      satFat: 3.6
+      freeSugar: 1.6
+      sodium: 4.3
+    coverage: 1
+    energySources:
+      - name: "extra-firm tofu"
+        pct: 37
+      - name: "tahini"
+        pct: 22
+      - name: "sweet potatoes"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 110
+    copper: 102
+    calcium: 62
+    vitC: 56
+    thiamin: 47
+    phosphorus: 42
+    vitA: 41
+    magnesium: 41
+    vitK: 36
+    zinc: 33
+    selenium: 33
+    iron: 27
+    riboflavin: 23
+    vitB6: 23
+    folate: 21
+    potassium: 19
+    niacin: 18
+    pantothenicAcid: 17
+  processing:
+    minimallyProcessedPct: 61.8
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.814
+    ratios:
+      oligos: 6.538
+      fructose: 2.18
+      polyols: 0.366
+      lactose: 0.007
+    perServing:
+      fructan_g: 1.056
+      gos_g: 0.481
+      excessFructose_g: 0.327
+      lactose_g: 0.007
+      sorbitol_g: 0.119
+      mannitol_g: 0.028
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven or an air fryer to 200°C. Coat the tofu cubes in the arrowroot and the 2 tsp tamari, then bake or air-fry them for 15 to 20 minutes, turning them once, until the edges are golden and crisp.
+2. At the same time, roast the sweet potato cubes on a lined tray at 200°C for about 25 minutes until soft and browned, and steam the broccoli for 3 to 4 minutes so it stays bright and slightly firm.
+3. For the dressing, whisk the tahini with the lime juice, the remaining tamari, honey, ginger, garlic and red pepper flakes, loosening it with the warm water until it is smooth and pourable.
+4. Share the tofu, sweet potato, broccoli, cabbage and carrot between four bowls and scatter over the hemp hearts, cilantro and green onions.
+5. Spoon the dressing over, toss lightly and add an extra squeeze of lime if you like.

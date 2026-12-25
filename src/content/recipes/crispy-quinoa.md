@@ -1,0 +1,141 @@
+---
+title: Crispy Quinoa
+description: Cooked quinoa dried out and then toasted in the oven with a little olive oil until golden and crunchy, for scattering over salads, bowls and soups.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/10/crispy-quinoa-featured-1.jpg
+imageAlt: Crispy Quinoa
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/crispy-quinoa/
+  kcalPerServing: 98
+author: Nisha Melvani
+servings: 3
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: International
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 61 g quinoa, dry
+    quantity: 61
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 61
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: ½ tbsp olive oil
+    quantity: 0.5
+    unit: tbsp
+    item: olive oil
+    grams: 6.7
+    milliliters: 7.3934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 92
+    energyKj: 386
+    protein_g: 2.8
+    fat_g: 3.5
+    satFat_g: 0.5
+    carbs_g: 13.2
+    fiber_g: 1.4
+    sugar_g: 0.6
+    sodium_mg: 0
+    availableCarb_g: 11.8
+  glycemic:
+    gi: 53
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: A
+    points: 0
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.4
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 5
+    band: moderate
+    nrf: 33.3
+    nr: 35.8
+    lim: 2.5
+    penalties:
+      satFat: 2.5
+      freeSugar: 0
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "quinoa"
+        pct: 79
+      - name: "olive oil"
+        pct: 21
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 18
+    copper: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.349
+    ratios:
+      oligos: 0.283
+      fructose: 0
+      polyols: 0.132
+      lactose: 0
+    perServing:
+      fructan_g: 0.028
+      gos_g: 0.057
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0.007
+      mannitol_g: 0.019
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Cook the quinoa in plenty of boiling water until tender; drain.
+2. Heat the oven to 190°C.
+3. Spread the cold or room-temperature quinoa thinly over a large non-stick or paper-lined baking tray and bake for about 10 minutes, until it feels dry and crumbly.
+4. Drizzle with the olive oil, add any seasoning you like and toss to coat, then bake for about 10 minutes more until golden and crisp.
+5. Use a large tray, or two, so the quinoa lies in a thin, even layer and toasts evenly.
+6. For a savoury version, season with za'atar, garlic or onion powder, sumac, paprika, cumin, oregano, thyme or rosemary; for a sweet one, use cinnamon, allspice or nutmeg.
+7. It stays crunchy for up to 5 days in a sealed container in the fridge.

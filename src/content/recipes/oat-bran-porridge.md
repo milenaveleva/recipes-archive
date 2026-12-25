@@ -1,0 +1,141 @@
+---
+title: Oat Bran Porridge
+description: A thick, creamy porridge of oat bran and rolled oats simmered in water.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/05/oat-bran-oats-featured.jpg
+imageAlt: Oat Bran Porridge
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/oat-bran-oats/
+  kcalPerServing: 108
+author: Nisha Melvani
+servings: 2
+cookTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 24 g oat bran
+    quantity: 24
+    unit: g
+    item: oat bran
+    grams: 24
+    fdcId: 168872
+    matchConfidence: high
+    cooking: boiled
+  - raw: 20 g rolled oats
+    quantity: 20
+    unit: g
+    item: rolled oats
+    grams: 20
+    fdcId: 89000153
+    matchConfidence: high
+    cooking: boiled
+  - raw: 360 ml water
+    quantity: 360
+    unit: ml
+    item: water
+    grams: 360.6
+    milliliters: 360
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 68
+    energyKj: 283
+    protein_g: 3.4
+    fat_g: 1.6
+    satFat_g: 0.3
+    carbs_g: 14.9
+    fiber_g: 2.8
+    sugar_g: 0.3
+    sodium_mg: 1
+    availableCarb_g: 12.1
+  glycemic:
+    gi: 59
+    gl: 7
+    giBand: medium
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 50
+  nutriScore:
+    grade: A
+    points: -7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+  balance:
+    score: 7
+    band: high
+    nrf: 53.6
+    nr: 55.8
+    lim: 2.1
+    penalties:
+      satFat: 2.1
+      freeSugar: 0
+      sodium: 0
+    coverage: 1
+    energySources:
+      - name: "rolled oats"
+        pct: 56
+      - name: "oat bran"
+        pct: 44
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+    magnesium: 10
+    selenium: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.487
+    ratios:
+      oligos: 0.487
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.077
+      gos_g: 0.069
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the oat bran, oats and water in a small pan and bring to a gentle boil over medium heat.
+2. Turn the heat down and simmer for about 10 minutes, stirring now and then, until thick.
+3. Loosen with more water or a splash of oat milk, add your toppings and eat warm.
+4. With steel-cut oats (40 g), use 480 ml water and simmer covered for 20 to 25 minutes, stirring occasionally and topping up the water as needed.

@@ -1,0 +1,318 @@
+---
+title: Barley and Red Lentil Risotto with Basil Cashew Sauce
+description: Pearl barley and red lentils simmered in broth with shallots, chilli and thyme, stirred with spinach and a blended basil, miso and cashew sauce, topped with seared oyster mushrooms.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/10/easiest-barley-risotto-featured.jpg
+imageAlt: Barley and Red Lentil Risotto with Basil Cashew Sauce
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/barley-risotto/
+  kcalPerServing: 570
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: Italian
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 454 g oyster mushrooms
+    group: Mushroom topping (optional)
+    quantity: 454
+    unit: g
+    item: oyster mushrooms
+    grams: 454
+    fdcId: 168580
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp olive oil
+    group: Mushroom topping (optional)
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: black pepper, to taste
+    group: Mushroom topping (optional)
+    item: black pepper
+    note: to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 large shallots, chopped
+    group: Risotto
+    quantity: 2
+    unit: large
+    item: shallots
+    note: chopped
+    grams: 80
+    fdcId: 170499
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 red chili peppers, minced
+    group: Risotto
+    quantity: 2
+    item: red chili peppers
+    note: minced
+    grams: 30
+    fdcId: 170106
+    matchConfidence: high
+    cooking: fried
+  - raw: 4 cloves garlic, minced
+    group: Risotto
+    quantity: 4
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 320 g pearl barley, dry
+    group: Risotto
+    quantity: 320
+    unit: g
+    item: pearl barley
+    note: dry
+    grams: 320
+    fdcId: 84000379
+    matchConfidence: high
+    cooking: boiled
+  - raw: 960 ml vegetable broth
+    group: Risotto
+    quantity: 960
+    unit: ml
+    item: vegetable broth
+    grams: 896.7
+    milliliters: 960
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 192 g red lentils, dry
+    group: Risotto
+    quantity: 192
+    unit: g
+    item: red lentils
+    note: dry
+    grams: 192
+    fdcId: 174284
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 tsp thyme leaves, fresh
+    group: Risotto
+    quantity: 2
+    unit: tsp
+    item: thyme leaves
+    note: fresh
+    grams: 2
+    milliliters: 9.85784
+    fdcId: 173470
+    matchConfidence: high
+    cooking: boiled
+  - raw: 117 g frozen chopped spinach
+    group: Risotto
+    quantity: 117
+    unit: g
+    item: frozen chopped spinach
+    grams: 117
+    fdcId: 168462
+    matchConfidence: high
+    cooking: boiled
+  - raw: 140 g cashews, raw
+    group: Basil cashew sauce
+    quantity: 140
+    unit: g
+    item: cashews
+    note: raw
+    grams: 140
+    fdcId: 170162
+    matchConfidence: medium
+    cooking: raw
+  - raw: 48 g basil leaves, fresh
+    group: Basil cashew sauce
+    quantity: 48
+    unit: g
+    item: basil leaves
+    note: fresh
+    grams: 48
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 1½ tbsp white miso
+    group: Basil cashew sauce
+    quantity: 1.5
+    unit: tbsp
+    item: white miso
+    grams: 25.8
+    milliliters: 22.1802
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 large cloves garlic
+    group: Basil cashew sauce
+    quantity: 2
+    unit: large
+    item: cloves garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 60 ml lemon juice
+    group: Basil cashew sauce
+    quantity: 60
+    unit: ml
+    item: lemon juice
+    grams: 61.9
+    milliliters: 60
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 360 ml water
+    group: Basil cashew sauce
+    quantity: 360
+    unit: ml
+    item: water
+    grams: 360.6
+    milliliters: 360
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 759
+    energyKj: 3177
+    protein_g: 32.9
+    fat_g: 22.1
+    satFat_g: 3.9
+    carbs_g: 118.9
+    fiber_g: 17.3
+    sugar_g: 9
+    sodium_mg: 874
+    availableCarb_g: 101
+  glycemic:
+    gi: 46
+    gl: 46
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 34
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.32
+  balance:
+    score: 5
+    band: moderate
+    nrf: 38.3
+    nr: 46
+    lim: 7.8
+    penalties:
+      satFat: 2.5
+      freeSugar: 0.2
+      sodium: 5
+    coverage: 1
+    energySources:
+      - name: "pearl barley"
+        pct: 35
+      - name: "cashews"
+        pct: 25
+      - name: "red lentils"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 213
+    vitK: 177
+    manganese: 130
+    niacin: 75
+    iron: 57
+    magnesium: 57
+    phosphorus: 53
+    zinc: 53
+    thiamin: 52
+    vitB6: 47
+    riboflavin: 45
+    selenium: 45
+    pantothenicAcid: 42
+    folate: 35
+    potassium: 34
+    vitC: 29
+    vitA: 22
+    vitE: 13
+    choline: 11
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 28.681
+    ratios:
+      oligos: 27.915
+      fructose: 0.95
+      polyols: 0.581
+      lactose: 0
+    perServing:
+      fructan_g: 5.298
+      gos_g: 1.534
+      excessFructose_g: 0.143
+      lactose_g: 0
+      sorbitol_g: 0.051
+      mannitol_g: 0.182
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Unless your blender is very powerful, soak the cashews in just-boiled water for at least 15 minutes, then drain.
+2. Warm a splash of the broth in a medium saucepan over medium-high heat and cook the shallots and chillies for about 4 minutes, stirring often, until golden.
+3. Add the garlic and barley and stir for 2 minutes to toast the grains.
+4. Pour in 720 ml of the broth, bring to a gentle simmer, then lower the heat and cook for 10 minutes, adding more broth if the barley is no longer covered.
+5. Meanwhile blend the cashews, basil, miso, garlic, lemon juice and water on high until smooth.
+6. Add the lentils, thyme and the remaining 240 ml broth (or enough to just cover) and simmer about 10 minutes more, until the lentils are al dente and the barley cooked. It should be fairly dry at this point; the sauce loosens it.
+7. Stir in the spinach and heat through.
+8. Stir in as much of the basil sauce as you like and add lemon juice to taste.
+9. For the mushrooms, wipe them clean, cut off the tough base and tear the clusters into pieces. Heat the olive oil in a large nonstick or cast-iron pan over medium-high heat and lay them in one layer, in batches if needed, without moving them until the underside is golden and crisp. Season with pepper, toss and cook until browned all over, adding a splash of coconut aminos if you like, then pile them on the risotto.
+10. Leftovers keep 5 days in the fridge or 3 months in the freezer.

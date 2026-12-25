@@ -1,0 +1,284 @@
+---
+title: Vegan Turkey Roast
+description: A soy-free seitan roast made from chickpeas and vital wheat gluten with poultry seasoning, steamed until firm and then roasted under a smoky sweet glaze.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/11/thanksgiving-vegan-turkey-featured.jpg
+imageAlt: Vegan Turkey Roast
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-vegan-turkey/
+  kcalPerServing: 261
+author: Nisha Melvani
+servings: 5
+prepTime: PT10M
+cookTime: PT1H10M
+totalTime: PT1H20M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 88 g chickpeas, dry
+    quantity: 88
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 88
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 240 ml vegetable broth
+    quantity: 240
+    unit: ml
+    item: vegetable broth
+    grams: 224.2
+    milliliters: 240
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 2 tbsp nutritional yeast
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1 1/2 tbsp olive oil
+    quantity: 1.5
+    unit: tbsp
+    item: olive oil
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 171413
+    matchConfidence: high
+    cooking: steamed
+  - raw: 2 tsp coconut aminos
+    quantity: 2
+    unit: tsp
+    item: coconut aminos
+    grams: 12
+    milliliters: 9.85784
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1 tsp apple cider vinegar
+    quantity: 1
+    unit: tsp
+    item: apple cider vinegar
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1 tsp Dijon mustard
+    quantity: 1
+    unit: tsp
+    item: Dijon mustard
+    grams: 5
+    milliliters: 4.92892
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: steamed
+  - raw: 2 tsp poultry seasoning
+    quantity: 2
+    unit: tsp
+    item: poultry seasoning
+    grams: 3
+    milliliters: 9.85784
+    fdcId: 171331
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1/4 tsp garlic powder
+    quantity: 0.25
+    unit: tsp
+    item: garlic powder
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 1/4 tsp onion powder
+    quantity: 0.25
+    unit: tsp
+    item: onion powder
+    grams: 0.6
+    milliliters: 1.23223
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: steamed
+  - raw: 160 g vital wheat gluten
+    quantity: 160
+    unit: g
+    item: vital wheat gluten
+    grams: 160
+    fdcId: 168147
+    matchConfidence: high
+    cooking: steamed
+  - raw: 1½ tbsp honey
+    group: For the glaze
+    quantity: 1.5
+    unit: tbsp
+    item: honey
+    grams: 31.8
+    milliliters: 22.1802
+    fdcId: 169640
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp coconut aminos
+    group: For the glaze
+    quantity: 1
+    unit: tbsp
+    item: coconut aminos
+    grams: 18
+    milliliters: 14.7868
+    fdcId: 9000122
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tbsp sriracha
+    group: For the glaze
+    quantity: 0.5
+    unit: tbsp
+    item: sriracha
+    grams: 9.8
+    milliliters: 7.3934
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tsp smoked paprika
+    group: For the glaze
+    quantity: 0.5
+    unit: tsp
+    item: smoked paprika
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 rice paper wrappers
+    group: For the crispy skin (optional)
+    quantity: 2
+    item: rice paper wrappers
+    grams: 18
+    fdcId: 81001169
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 279
+    energyKj: 1166
+    protein_g: 28.7
+    fat_g: 6
+    satFat_g: 0.8
+    carbs_g: 28.7
+    fiber_g: 3
+    sugar_g: 9.8
+    sodium_mg: 424
+    availableCarb_g: 25.7
+  glycemic:
+    gi: 40
+    gl: 10
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 55
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: 0.2
+    band: neutral
+    method: fii v5
+    aromaticAdjustment: -0.03
+  balance:
+    score: 4
+    band: low
+    nrf: 26.4
+    nr: 39.2
+    lim: 12.8
+    penalties:
+      satFat: 1.5
+      freeSugar: 4.7
+      sodium: 6.6
+    coverage: 1
+    energySources:
+      - name: "vital wheat gluten"
+        pct: 42
+      - name: "chickpeas"
+        pct: 24
+      - name: "olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 36
+    selenium: 24
+    thiamin: 21
+    copper: 17
+    iron: 15
+    folate: 14
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 94.4
+    ultraProcessedPct: 0.7
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 9
+    band: high
+    lowFodmap: false
+    load: 5.006
+    ratios:
+      oligos: 3.741
+      fructose: 2.526
+      polyols: 0.005
+      lactose: 0
+    perServing:
+      fructan_g: 0.737
+      gos_g: 0.285
+      excessFructose_g: 0.379
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Put the chickpeas, broth, nutritional yeast, olive oil if using, coconut aminos, vinegar, mustard, poultry seasoning and garlic and onion powders in a food processor and pulse just until combined. Scrape into a large glass bowl.
+3. Add the vital wheat gluten and fold it through. Turn the mixture onto a clean surface and knead for about 45 seconds into a rough dough, no longer. Shape it into a broad log.
+4. Wrap the log in foil, baking paper or cheesecloth, or, if leaving it unwrapped, brush it with a thin film of oil so it does not stick to the steamer.
+5. Set the log in a steamer basket over about 4 cm of vegetable broth or water in a large pan. Bring to a gentle simmer, cover and steam for about an hour, topping up the liquid as needed, until the centre feels just firm.
+6. Heat the oven to 190°C.
+7. For the glaze, whisk the honey, coconut aminos, sriracha and smoked paprika in a small bowl. Taste and adjust with more honey or aminos, thinning with a little water if needed.
+8. Unwrap the roast and let it cool for a few minutes.
+9. For a crisp skin, soften one rice paper wrapper, lay it on a damp surface, set the roast on it and press it up the sides. Soften the second wrapper and drape it over the top so the roast is covered.
+10. Brush on about half the glaze, set the roast on a lined baking sheet and roast for 5 minutes. Brush with the rest of the glaze, adding a little water if it has stiffened, and roast about 5 minutes more until darkened and crisp.
+11. Let it cool, then carve into thin slices with a sharp knife.
+12. For more savoury depth without salt, add a little mushroom powder or vegetable broth powder to the processor.
+13. Mix the batter in a glass bowl; it clings to plastic.
+14. Do not shape the loaf too thin, or it overcooks during steaming.
+15. A teaspoon of olive oil stirred into the glaze helps the outside crisp.

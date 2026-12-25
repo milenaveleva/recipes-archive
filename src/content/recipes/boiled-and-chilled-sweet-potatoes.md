@@ -1,0 +1,128 @@
+---
+title: Boiled and Chilled Sweet Potatoes
+description: Whole sweet potatoes simmered in their skins until just cooked, then cooled and chilled overnight, ready to eat cold, reheat or use in other dishes.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/01/diabetic-sweet-potatoes-featured.jpg
+imageAlt: Boiled and Chilled Sweet Potatoes
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/diabetic-sweet-potatoes/
+  kcalPerServing: 97
+author: Nisha Melvani
+servings: 6
+cookTime: PT25M
+totalTime: PT25M
+cuisine: American
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 3 medium sweet potatoes
+    quantity: 3
+    unit: medium
+    item: sweet potatoes
+    grams: 390
+    fdcId: 168482
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 56
+    energyKj: 234
+    protein_g: 0.9
+    fat_g: 0.1
+    satFat_g: 0
+    carbs_g: 13.5
+    fiber_g: 1.2
+    sugar_g: 3
+    sodium_mg: 21
+    availableCarb_g: 12.3
+  glycemic:
+    gi: 46
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 100
+  nutriScore:
+    grade: B
+    points: 1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.2
+    band: neutral
+    method: fii v5
+  balance:
+    score: 9
+    band: excellent
+    nrf: 86.8
+    nr: 88.6
+    lim: 1.8
+    penalties:
+      satFat: 0.1
+      freeSugar: 0
+      sodium: 1.7
+    coverage: 1
+    energySources:
+      - name: "sweet potatoes"
+        pct: 100
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitA: 23
+    vitC: 10
+    copper: 10
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.371
+    ratios:
+      oligos: 0.371
+      fructose: 0
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.074
+      gos_g: 0
+      excessFructose_g: 0
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Scrub the sweet potatoes under cool running water with a brush or your hands to clean the skins.
+2. Put them in a large saucepan, cover with water by about 7–8 cm and bring to a simmer. Cook on low for about 25 minutes, until a knife slides into the thickest part.
+3. Drain and leave them to cool completely at room temperature, so no condensation forms and makes them soggy.
+4. Pack them into an airtight container and refrigerate for 8–12 hours. Eat them cold or reheat them as you like.
+5. Cooking time depends on size: small sweet potatoes take 20–30 minutes, large ones 45 minutes or more. The thin ends cook first, so test the thickest part and keep checking every few minutes rather than letting them turn mushy.
+6. Peeled, portioned and frozen, the cooked sweet potatoes are handy for smoothies.

@@ -1,0 +1,201 @@
+---
+title: Pasta with Asparagus and Chickpeas
+description: Pasta tossed with pan-fried asparagus, chickpeas, garlic and chilli flakes, then coated in a creamy vegan Alfredo sauce.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/04/pasta-with-asparagus-featured.jpg
+imageAlt: Pasta with Asparagus and Chickpeas
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/pasta-with-asparagus/
+  kcalPerServing: 511
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT20M
+totalTime: PT25M
+cuisine: Italian
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 320 g whole-wheat pasta, dry
+    quantity: 320
+    unit: g
+    item: whole-wheat pasta
+    note: dry
+    grams: 320
+    fdcId: 169738
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tbsp olive oil
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 340 g asparagus
+    quantity: 340
+    unit: g
+    item: asparagus
+    grams: 340
+    fdcId: 168389
+    matchConfidence: high
+    cooking: fried
+  - raw: 86 g chickpeas, dry
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 4 large cloves garlic, minced
+    quantity: 4
+    unit: large
+    item: cloves garlic
+    note: minced
+    grams: 12
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tsp crushed red pepper
+    quantity: 1
+    unit: tsp
+    item: crushed red pepper
+    grams: 1.8
+    milliliters: 4.92892
+    fdcId: 170932
+    matchConfidence: high
+    cooking: fried
+  - raw: vegan Alfredo sauce, to serve
+    item: vegan Alfredo sauce
+    note: to serve
+    fdcId: 174531
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 445
+    energyKj: 1861
+    protein_g: 17.6
+    fat_g: 10.6
+    satFat_g: 1.5
+    carbs_g: 76.6
+    fiber_g: 12
+    sugar_g: 6.2
+    sodium_mg: 9
+    availableCarb_g: 64.5
+  glycemic:
+    gi: 47
+    gl: 31
+    giBand: low
+    glBand: medium
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 97
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 5
+    band: moderate
+    nrf: 36.9
+    nr: 38.7
+    lim: 1.7
+    penalties:
+      satFat: 1.6
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 63
+      - name: "chickpeas"
+        pct: 18
+      - name: "olive oil"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 151
+    selenium: 117
+    copper: 69
+    vitK: 36
+    niacin: 35
+    thiamin: 32
+    folate: 31
+    zinc: 31
+    iron: 27
+    magnesium: 27
+    phosphorus: 26
+    riboflavin: 22
+    vitB6: 22
+    pantothenicAcid: 21
+    vitE: 17
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 14.283
+    ratios:
+      oligos: 12.904
+      fructose: 2.366
+      polyols: 0.392
+      lactose: 0
+    perServing:
+      fructan_g: 2.531
+      gos_g: 0.277
+      excessFructose_g: 0.355
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 0.077
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Boil the pasta until al dente and drain it.
+3. While it cooks, heat the olive oil in a large frying pan over medium-high heat and fry the asparagus for about 4 minutes, until barely tender.
+4. Add the chickpeas, garlic and chilli flakes and stir for 2 minutes, then add the pasta and toss for a minute more, with a little more oil if it sticks. Work in two batches if the pan is crowded.
+5. Fold everything through the vegan Alfredo sauce and serve.
+6. For brighter green asparagus, blanch the spears in boiling water for a minute and cool them in iced water before frying.

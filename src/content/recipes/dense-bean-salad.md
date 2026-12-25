@@ -1,0 +1,360 @@
+---
+title: Dense Bean Salad
+description: A hearty salad of lentils, kidney beans and black beans with bell pepper, tomatoes, artichokes, sun-dried tomatoes, capers and pumpkin seeds, dressed in a blended hemp-seed and herb dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/09/dense-bean-salad-featured.jpg
+imageAlt: Dense Bean Salad
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/dense-bean-salad/
+  kcalPerServing: 390
+author: Nisha Melvani
+servings: 5
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 60 ml red wine vinegar
+    group: For the hemp seed dressing
+    quantity: 60
+    unit: ml
+    item: red wine vinegar
+    grams: 60.5
+    milliliters: 60
+    fdcId: 82011220
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 tbsp hemp seeds, hulled
+    group: For the hemp seed dressing
+    quantity: 6
+    unit: tbsp
+    item: hemp seeds
+    note: hulled
+    grams: 60
+    milliliters: 88.7208
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp nutritional yeast
+    group: For the hemp seed dressing
+    quantity: 2
+    unit: tbsp
+    item: nutritional yeast
+    grams: 8
+    milliliters: 29.5736
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp white miso
+    group: For the hemp seed dressing
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large clove garlic
+    group: For the hemp seed dressing
+    quantity: 1
+    unit: large
+    item: clove garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 12 g chives, fresh
+    group: For the hemp seed dressing
+    quantity: 12
+    unit: g
+    item: chives
+    note: fresh
+    grams: 12
+    fdcId: 169994
+    matchConfidence: high
+    cooking: raw
+  - raw: 15 g parsley leaves, fresh
+    group: For the hemp seed dressing
+    quantity: 15
+    unit: g
+    item: parsley leaves
+    note: fresh
+    grams: 15
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 ml lemon juice
+    group: For the hemp seed dressing
+    quantity: 30
+    unit: ml
+    item: lemon juice
+    grams: 30.9
+    milliliters: 30
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 120 ml water
+    group: For the hemp seed dressing
+    quantity: 120
+    unit: ml
+    item: water
+    grams: 120.2
+    milliliters: 120
+    fdcId: 174158
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: 1 tbsp honey
+    group: For the hemp seed dressing
+    quantity: 1
+    unit: tbsp
+    item: honey
+    grams: 21.2
+    milliliters: 14.7868
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 66 g French lentils, dry
+    group: For the Dense Bean Salad
+    quantity: 66
+    unit: g
+    item: French lentils
+    note: dry
+    grams: 66
+    fdcId: 172420
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 64 g kidney beans, dry
+    group: For the Dense Bean Salad
+    quantity: 64
+    unit: g
+    item: kidney beans
+    note: dry
+    grams: 64
+    fdcId: 173744
+    matchConfidence: high
+    cooking: boiled
+  - raw: 47 g black beans, dry
+    group: For the Dense Bean Salad
+    quantity: 47
+    unit: g
+    item: black beans
+    note: dry
+    grams: 47
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 large red bell pepper, finely diced
+    group: For the Dense Bean Salad
+    quantity: 1
+    unit: large
+    item: red bell pepper
+    note: finely diced
+    grams: 164
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: 300 g grape tomatoes, quartered
+    group: For the Dense Bean Salad
+    quantity: 300
+    unit: g
+    item: grape tomatoes
+    note: quartered
+    grams: 300
+    fdcId: 321360
+    matchConfidence: high
+    cooking: raw
+  - raw: 168 g marinated artichoke hearts, quartered and rinsed
+    group: For the Dense Bean Salad
+    quantity: 168
+    unit: g
+    item: marinated artichoke hearts
+    note: quartered and rinsed
+    grams: 168
+    fdcId: 87006298
+    matchConfidence: medium
+    cooking: raw
+  - raw: 6 sun-dried tomatoes in oil, rinsed
+    group: For the Dense Bean Salad
+    quantity: 6
+    item: sun-dried tomatoes in oil
+    note: rinsed
+    grams: 18
+    fdcId: 169384
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium shallot, minced
+    group: For the Dense Bean Salad
+    quantity: 1
+    unit: medium
+    item: shallot
+    note: minced
+    grams: 30
+    fdcId: 170499
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp capers, rinsed and minced
+    group: For the Dense Bean Salad
+    quantity: 2
+    unit: tbsp
+    item: capers
+    note: rinsed and minced
+    grams: 17
+    milliliters: 29.5736
+    fdcId: 172238
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g parsley, fresh, chopped
+    group: For the Dense Bean Salad
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 32 g pumpkin seeds, raw
+    group: For the Dense Bean Salad
+    quantity: 32
+    unit: g
+    item: pumpkin seeds
+    note: raw
+    grams: 32
+    fdcId: 170556
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 335
+    energyKj: 1402
+    protein_g: 17.6
+    fat_g: 13.4
+    satFat_g: 1.6
+    carbs_g: 41.6
+    fiber_g: 10
+    sugar_g: 10.5
+    sodium_mg: 217
+    availableCarb_g: 31.3
+  glycemic:
+    gi: 37
+    gl: 12
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 59
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 0.88
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.06
+  balance:
+    score: 8
+    band: high
+    nrf: 83.4
+    nr: 91
+    lim: 7.6
+    penalties:
+      satFat: 2.4
+      freeSugar: 2.5
+      sodium: 2.8
+    coverage: 1
+    energySources:
+      - name: "hemp seeds"
+        pct: 20
+      - name: "French lentils"
+        pct: 14
+      - name: "kidney beans"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 133
+    vitC: 96
+    manganese: 80
+    copper: 65
+    thiamin: 51
+    magnesium: 47
+    phosphorus: 36
+    folate: 35
+    iron: 30
+    zinc: 28
+    vitB6: 23
+    niacin: 21
+    potassium: 21
+    vitA: 19
+    riboflavin: 18
+    vitE: 15
+    pantothenicAcid: 13
+  processing:
+    minimallyProcessedPct: 97.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 39.87
+    ratios:
+      oligos: 37.892
+      fructose: 3.889
+      polyols: 0.059
+      lactose: 0.008
+    perServing:
+      fructan_g: 6.053
+      gos_g: 1.859
+      excessFructose_g: 0.583
+      lactose_g: 0.008
+      sorbitol_g: 0.012
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Simmer the French lentils in plenty of water until tender, about 20–30 minutes; drain.
+2. Soak the kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+3. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+4. Blend the vinegar, hemp seeds, nutritional yeast, miso, garlic, chives, parsley leaves, lemon juice, water and honey on high until the dressing is smooth.
+5. Put the lentils, kidney beans, black beans, bell pepper, grape tomatoes, artichokes, sun-dried tomatoes, shallot, capers, chopped parsley and pumpkin seeds in a large bowl.
+6. Pour over about two-thirds of the dressing and toss, adding the rest if you want it more dressed.
+7. White beans, fava beans, pinto beans, edamame, black lentils or chickpeas can replace any of the pulses.
+8. Cilantro, basil, mint or spring onion can replace the herbs in the dressing.

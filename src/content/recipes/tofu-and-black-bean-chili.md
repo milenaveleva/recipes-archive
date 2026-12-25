@@ -1,0 +1,334 @@
+---
+title: Tofu and Black Bean Chili
+description: A smoky black bean chili with poblano, jalapeño and red onion in a tomato base, thickened with shredded tofu baked into savoury, crisp crumbles.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/08/tofu-chili-bowl-featured.jpg
+imageAlt: Tofu and Black Bean Chili
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/spiced-tofu-black-bean-vegan-chili/
+  kcalPerServing: 440
+author: Nisha Melvani
+servings: 3
+prepTime: PT10M
+cookTime: PT25M
+totalTime: PT35M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g extra-firm tofu
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: 1½ tbsp low-sodium soy sauce
+    group: For the crispy tofu crumbles (optional)
+    quantity: 1.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 20.3
+    milliliters: 22.1802
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 tbsp nutritional yeast
+    group: For the crispy tofu crumbles (optional)
+    quantity: 3
+    unit: tbsp
+    item: nutritional yeast
+    grams: 12
+    milliliters: 44.3604
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1/2 tbsp olive oil
+    group: For the crispy tofu crumbles (optional)
+    quantity: 0.5
+    unit: tbsp
+    item: olive oil
+    grams: 6.7
+    milliliters: 7.3934
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp vegetable broth
+    group: For the chili
+    quantity: 2
+    unit: tbsp
+    item: vegetable broth
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: fried
+  - raw: 5 tsp chili powder
+    group: For the chili
+    quantity: 5
+    unit: tsp
+    item: chili powder
+    grams: 13.3
+    milliliters: 24.644599999999997
+    fdcId: 171319
+    matchConfidence: medium
+    cooking: fried
+  - raw: 1 large red onion, finely chopped
+    group: For the chili
+    quantity: 1
+    unit: large
+    item: red onion
+    note: finely chopped
+    grams: 197
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 large cloves garlic, minced
+    group: For the chili
+    quantity: 2
+    unit: large
+    item: cloves garlic
+    note: minced
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 large poblano pepper, seeded and minced
+    group: For the chili
+    quantity: 1
+    unit: large
+    item: poblano pepper
+    note: seeded and minced
+    grams: 100
+    fdcId: 2747662
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 small jalapeño, seeded and minced
+    group: For the chili
+    quantity: 1
+    unit: small
+    item: jalapeño
+    note: seeded and minced
+    grams: 14
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: fried
+  - raw: 3/4 tsp ground cumin
+    group: For the chili
+    quantity: 0.75
+    unit: tsp
+    item: ground cumin
+    grams: 1.6
+    milliliters: 3.69669
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: fried
+  - raw: 400 g canned diced tomatoes, with juice
+    group: For the chili
+    quantity: 400
+    unit: g
+    item: canned diced tomatoes
+    note: with juice
+    grams: 400
+    fdcId: 333281
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 120 ml canned tomato sauce
+    group: For the chili
+    quantity: 120
+    unit: ml
+    item: canned tomato sauce
+    grams: 124.3
+    milliliters: 120
+    fdcId: 169074
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tsp dried oregano
+    group: For the chili
+    quantity: 1
+    unit: tsp
+    item: dried oregano
+    grams: 1
+    milliliters: 4.92892
+    fdcId: 171328
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 66 g black beans, dry
+    group: For the chili
+    quantity: 66
+    unit: g
+    item: black beans
+    note: dry
+    grams: 66
+    fdcId: 175186
+    matchConfidence: high
+    cooking: boiled
+  - raw: 120 ml vegetable broth
+    group: For the chili
+    quantity: 120
+    unit: ml
+    item: vegetable broth
+    grams: 112.1
+    milliliters: 120
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 15 ml lime juice
+    group: For the chili
+    quantity: 15
+    unit: ml
+    item: lime juice
+    grams: 15.3
+    milliliters: 15
+    fdcId: 168156
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    group: For the chili
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 g cilantro, fresh, finely chopped
+    group: For the chili
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: fresh, finely chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 395
+    energyKj: 1653
+    protein_g: 34.1
+    fat_g: 16
+    satFat_g: 2.2
+    carbs_g: 37.7
+    fiber_g: 12.1
+    sugar_g: 11.8
+    sodium_mg: 694
+    availableCarb_g: 25.6
+  glycemic:
+    gi: 26
+    gl: 7
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -3
+    category: general
+    version: "2023"
+    coverage: 0.69
+  inflammation:
+    score: -1.3
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.34
+  balance:
+    score: 9
+    band: excellent
+    nrf: 86.4
+    nr: 98.4
+    lim: 12
+    penalties:
+      satFat: 4.1
+      freeSugar: 0.3
+      sodium: 7.6
+    coverage: 0.69
+    energySources:
+      - name: "extra-firm tofu"
+        pct: 49
+      - name: "black beans"
+        pct: 19
+      - name: "red onion"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 100
+    copper: 99
+    calcium: 81
+    thiamin: 71
+    vitC: 55
+    selenium: 47
+    iron: 46
+    phosphorus: 38
+    magnesium: 37
+    folate: 32
+    zinc: 32
+    potassium: 29
+    vitB6: 25
+    riboflavin: 24
+    vitE: 20
+    niacin: 18
+    pantothenicAcid: 17
+    vitK: 13
+    vitA: 10
+  processing:
+    minimallyProcessedPct: 41.2
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 20.034
+    ratios:
+      oligos: 19.32
+      fructose: 1.279
+      polyols: 0.148
+      lactose: 0
+    perServing:
+      fructan_g: 3.488
+      gos_g: 0.651
+      excessFructose_g: 0.192
+      lactose_g: 0
+      sorbitol_g: 0.03
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Wrap the tofu in a clean towel and squeeze gently to get rid of excess water, then shred it on the coarse side of a box grater.
+3. For crisp crumbles, heat the oven to 200°C. Toss the shredded tofu with the tamari, nutritional yeast and olive oil, spread it thinly on a lined tray and bake for about 20 minutes, stirring halfway, until golden and chewy at the edges. Plain shredded tofu can also go straight into the chili.
+4. While it bakes, warm the broth in a large pot over medium heat and cook the onion, garlic, poblano and jalapeño with the chilli powder and cumin for about 5 minutes, until soft and fragrant.
+5. Stir in the tomatoes with their juice, the tomato sauce and oregano, lower the heat and simmer gently for 10 minutes.
+6. Add the beans and the tofu and simmer, partly covered, for 10 minutes more, pouring in broth to get the thickness you like.
+7. Finish with lime juice and pepper, scatter over the cilantro, and serve with a whole grain such as brown rice.
+8. Without oil, cook the vegetables in broth only and bake the tofu on a non-stick tray.

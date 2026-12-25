@@ -1,0 +1,176 @@
+---
+title: Pan-Steamed Crispy Tempeh
+description: Bite-size tempeh cooked in a covered pan with small splashes of water until tender and golden, then dusted with garlic powder and paprika.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/10/how-to-cook-tempeh-featured.jpg
+imageAlt: Pan-Steamed Crispy Tempeh
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/tempeh/
+  kcalPerServing: 171
+author: Nisha Melvani
+servings: 2
+prepTime: PT2M
+cookTime: PT10M
+totalTime: PT12M
+cuisine: Indonesian
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 227 g tempeh, cut into bite-size pieces
+    quantity: 227
+    unit: g
+    item: tempeh
+    note: cut into bite-size pieces
+    grams: 227
+    fdcId: 81004063
+    matchConfidence: high
+    cooking: fried
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: pinch of garlic powder
+    quantity: 1
+    unit: pinch
+    item: garlic powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: fried
+  - raw: pinch of paprika
+    quantity: 1
+    unit: pinch
+    item: paprika
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: fried
+  - raw: tempeh marinade, optional
+    group: Optional Marinades
+    item: tempeh marinade
+    note: optional
+    fdcId: 172473
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: fried
+nutrition:
+  perServing:
+    energyKcal: 261
+    energyKj: 1093
+    protein_g: 21.1
+    fat_g: 16.5
+    satFat_g: 2.2
+    carbs_g: 11.2
+    fiber_g: 7.8
+    sugar_g: 1
+    sodium_mg: 9
+    availableCarb_g: 3.4
+  glycemic:
+    gi: 10
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -13
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.01
+  balance:
+    score: 7
+    band: high
+    nrf: 49.1
+    nr: 53.5
+    lim: 4.4
+    penalties:
+      satFat: 4.3
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "tempeh"
+        pct: 77
+      - name: "olive oil"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    copper: 71
+    manganese: 64
+    riboflavin: 31
+    phosphorus: 24
+    vitK: 23
+    magnesium: 21
+    niacin: 19
+    vitE: 16
+    vitB6: 15
+    iron: 15
+    zinc: 12
+  processing:
+    minimallyProcessedPct: 23
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.596
+    ratios:
+      oligos: 0.588
+      fructose: 0.015
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 0.113
+      gos_g: 0.04
+      excessFructose_g: 0.002
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Warm the olive oil in a large non-stick frying pan over medium-high heat, add the tempeh and turn it to coat, then spread it out in one layer with space between the pieces.
+2. Add just enough water or broth to film the base of the pan, cover tightly and cook for 3–4 minutes until the liquid is gone.
+3. Stir, add another splash, cover and cook about 2 minutes more until dry again.
+4. Turn every piece over, add a last splash, cover and cook for another 2 minutes or so until the liquid has evaporated and the tempeh is golden.
+5. Finish with the garlic powder and paprika, or pour in a tempeh marinade and cook until it is hot.
+6. Broth instead of water, and a dash of tamari or coconut aminos at the end, give more flavour.
+7. Cooked tempeh keeps up to 5 days in a sealed container in the fridge.

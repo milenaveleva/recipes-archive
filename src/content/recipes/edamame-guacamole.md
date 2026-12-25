@@ -1,0 +1,313 @@
+---
+title: Edamame Guacamole
+description: A bright green dip of edamame, avocado, tahini, lemon and spinach blended with jalapeño, garlic and cumin, topped with oven-roasted spiced edamame.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/04/edamame-guacamole-feature.jpg
+imageAlt: Edamame Guacamole
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/edamame-guacamole/
+  kcalPerServing: 282
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+totalTime: PT10M
+cuisine: Mexican
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 233 g frozen shelled edamame, thawed
+    quantity: 233
+    unit: g
+    item: frozen shelled edamame
+    note: thawed
+    grams: 233
+    fdcId: 81006017
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium avocado
+    quantity: 1
+    unit: medium
+    item: avocado
+    grams: 201
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp tahini
+    quantity: 2
+    unit: tbsp
+    item: tahini
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 45 ml lemon juice and zest of 1 lemon
+    quantity: 45
+    unit: ml
+    item: lemon juice and zest of 1 lemon
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g baby spinach
+    quantity: 30
+    unit: g
+    item: baby spinach
+    grams: 30
+    fdcId: 168462
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 medium jalapeño, seeded and chopped
+    quantity: 1
+    unit: medium
+    item: jalapeño
+    note: seeded and chopped
+    grams: 14
+    fdcId: 168576
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 cloves garlic
+    quantity: 2
+    unit: cloves
+    item: garlic
+    grams: 6
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp dried marjoram
+    quantity: 1
+    unit: tsp
+    item: dried marjoram
+    grams: 0.6
+    milliliters: 4.92892
+    fdcId: 170928
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp onion powder
+    quantity: 1
+    unit: tsp
+    item: onion powder
+    grams: 2.3
+    milliliters: 4.92892
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 tsp ground cumin
+    quantity: 0.5
+    unit: tsp
+    item: ground cumin
+    grams: 1.1
+    milliliters: 2.46446
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 4 g cilantro, chopped
+    group: Optional for garnish
+    quantity: 4
+    unit: g
+    item: cilantro
+    note: chopped
+    grams: 4
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp sesame seeds
+    group: Optional for garnish
+    quantity: 1
+    unit: tsp
+    item: sesame seeds
+    grams: 3
+    milliliters: 4.92892
+    fdcId: 169412
+    matchConfidence: high
+    cooking: raw
+  - raw: 233 g frozen shelled edamame, thawed
+    group: Optional for roasted edamame
+    quantity: 233
+    unit: g
+    item: frozen shelled edamame
+    note: thawed
+    grams: 233
+    fdcId: 81006017
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tsp olive oil
+    group: Optional for roasted edamame
+    quantity: 1
+    unit: tsp
+    item: olive oil
+    grams: 4.5
+    milliliters: 4.92892
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 3/4 tsp ground cumin
+    group: Optional for roasted edamame
+    quantity: 0.75
+    unit: tsp
+    item: ground cumin
+    grams: 1.6
+    milliliters: 3.69669
+    fdcId: 170923
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3/4 tsp garlic powder
+    group: Optional for roasted edamame
+    quantity: 0.75
+    unit: tsp
+    item: garlic powder
+    grams: 2.4
+    milliliters: 3.69669
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3/4 tsp dried marjoram
+    group: Optional for roasted edamame
+    quantity: 0.75
+    unit: tsp
+    item: dried marjoram
+    grams: 0.4
+    milliliters: 3.69669
+    fdcId: 170928
+    matchConfidence: medium
+    cooking: baked
+nutrition:
+  perServing:
+    energyKcal: 301
+    energyKj: 1258
+    protein_g: 18.3
+    fat_g: 19.5
+    satFat_g: 3.1
+    carbs_g: 18.9
+    fiber_g: 10.3
+    sugar_g: 4.3
+    sodium_mg: 24
+    availableCarb_g: 8.6
+  glycemic:
+    gi: 15
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.23
+  balance:
+    score: 7
+    band: high
+    nrf: 65.3
+    nr: 71
+    lim: 5.7
+    penalties:
+      satFat: 5.1
+      freeSugar: 0.2
+      sodium: 0.3
+    coverage: 1
+    energySources:
+      - name: "frozen shelled edamame"
+        pct: 49
+      - name: "avocado"
+        pct: 27
+      - name: "tahini"
+        pct: 14
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    folate: 99
+    vitK: 75
+    copper: 71
+    manganese: 67
+    riboflavin: 34
+    vitC: 31
+    pantothenicAcid: 28
+    magnesium: 28
+    thiamin: 27
+    iron: 24
+    phosphorus: 23
+    vitB6: 22
+    potassium: 22
+    zinc: 22
+    vitE: 17
+    niacin: 16
+    choline: 14
+    calcium: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 7.283
+    ratios:
+      oligos: 6.108
+      fructose: 2.343
+      polyols: 0.007
+      lactose: 0
+    perServing:
+      fructan_g: 0.824
+      gos_g: 0.64
+      excessFructose_g: 0.351
+      lactose_g: 0
+      sorbitol_g: 0.001
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Put the edamame, avocado flesh, tahini, lemon zest and juice, spinach, jalapeño, garlic, marjoram, onion powder and cumin in a food processor.
+2. Pulse into a coarse mix, then add an ice cube and 2 tbsp of ice-cold water and process until smooth, adding more ice water until it is as soft as you like.
+3. Season with pepper and more lemon juice.
+4. For the roasted edamame, heat the oven to 200°C. Dry the thawed edamame well in a clean tea towel, spread them on a large baking sheet, toss with the olive oil, cumin, garlic powder and marjoram, and roast for about 25 minutes until browned.
+5. Serve the dip scattered with cilantro, sesame seeds and the roasted edamame.
+6. A soft, fully ripe avocado gives the smoothest dip.
+7. The drier the edamame and the bit of oil are what make the topping crisp.
+8. Refrigerate leftovers in a sealed container for up to 3 days; pressing film onto the surface slows browning, and any darkening is harmless.

@@ -1,0 +1,246 @@
+---
+title: Chickpea Quinoa Salad Jars
+description: Layered meal-prep jars of crisp roasted chickpeas, quinoa, tomato, cucumber, red onion, hemp seeds and cilantro with a lemon and olive oil dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2022/07/High-Protein-Chickpea-Quinoa-Salad-in-a-Jar-Featured.jpg
+imageAlt: Chickpea Quinoa Salad Jars
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/high-protein-chickpea-quinoa-salad-jars/
+  kcalPerServing: 469
+author: Nisha Melvani
+servings: 5
+prepTime: PT10M
+cookTime: PT15M
+totalTime: PT25M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 172 g chickpeas, dry
+    quantity: 172
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 172
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 pinch paprika
+    quantity: 1
+    unit: pinch
+    item: paprika
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 pinch garlic powder
+    quantity: 1
+    unit: pinch
+    item: garlic powder
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 3 1/3 tbsp extra virgin olive oil
+    quantity: 3.333
+    unit: tbsp
+    item: extra virgin olive oil
+    grams: 45
+    milliliters: 49.2844044
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 85 g quinoa, dry
+    quantity: 85
+    unit: g
+    item: quinoa
+    note: dry
+    grams: 85
+    fdcId: 81001167
+    matchConfidence: high
+    cooking: boiled
+  - raw: 5 Roma tomatoes, diced
+    quantity: 5
+    item: Roma tomatoes
+    note: diced
+    grams: 310
+    fdcId: 1999634
+    matchConfidence: high
+    cooking: raw
+  - raw: salt to taste
+    item: salt to taste
+    grams: 3
+    fdcId: 94402918
+    matchConfidence: medium
+    cooking: raw
+  - raw: 105 ml lemon juice
+    quantity: 105
+    unit: ml
+    item: lemon juice
+    grams: 108.3
+    milliliters: 105
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large English cucumber, diced
+    quantity: 1
+    unit: large
+    item: English cucumber
+    note: diced
+    grams: 280
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+  - raw: 265 g red onion, diced
+    quantity: 265
+    unit: g
+    item: red onion
+    note: diced
+    grams: 265
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 70 g hulled hemp seeds
+    quantity: 70
+    unit: g
+    item: hulled hemp seeds
+    grams: 70
+    fdcId: 170148
+    matchConfidence: high
+    cooking: raw
+  - raw: 16 g cilantro, fresh, chopped
+    quantity: 16
+    unit: g
+    item: cilantro
+    note: fresh, chopped
+    grams: 16
+    fdcId: 169997
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 391
+    energyKj: 1637
+    protein_g: 15.6
+    fat_g: 19.4
+    satFat_g: 2.3
+    carbs_g: 43.9
+    fiber_g: 8
+    sugar_g: 9.4
+    sodium_mg: 242
+    availableCarb_g: 35.9
+  glycemic:
+    gi: 40
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 76
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.9
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.16
+  balance:
+    score: 6
+    band: moderate
+    nrf: 43.7
+    nr: 49.6
+    lim: 5.9
+    penalties:
+      satFat: 2.9
+      freeSugar: 0.3
+      sodium: 2.7
+    coverage: 1
+    energySources:
+      - name: "chickpeas"
+        pct: 33
+      - name: "extra virgin olive oil"
+        pct: 20
+      - name: "hulled hemp seeds"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 131
+    copper: 61
+    magnesium: 41
+    folate: 36
+    thiamin: 34
+    phosphorus: 34
+    vitC: 28
+    zinc: 27
+    vitK: 23
+    vitB6: 23
+    vitE: 20
+    iron: 20
+    potassium: 17
+    niacin: 15
+    riboflavin: 13
+    pantothenicAcid: 13
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 15.773
+    ratios:
+      oligos: 14.793
+      fructose: 1.56
+      polyols: 0.391
+      lactose: 0.01
+    perServing:
+      fructan_g: 2.65
+      gos_g: 0.683
+      excessFructose_g: 0.234
+      lactose_g: 0.01
+      sorbitol_g: 0.006
+      mannitol_g: 0.072
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. To roast the chickpeas, heat the oven to 220°C. Pat them dry between towels, toss with the paprika, garlic powder, a pinch of salt and a little of the olive oil, and spread them in a single layer on a rimmed tray. Roast for 15 minutes, then switch to the grill for about 3 minutes until crisp.
+3. Cook the quinoa as the packet directs (broth adds flavour), let it stand 5 minutes, fluff it and spread it out to cool.
+4. Toss the diced tomatoes with a pinch of salt in a sieve and leave them to drain, shaking now and then.
+5. Line up five 700 ml jars. Into each, spoon 2 tsp olive oil, 1 tbsp plus 1 tsp lemon juice and a little black pepper, then layer in a fifth of the cucumber, tomatoes, onion, chickpeas and quinoa, and top with 1 tbsp plus 1 tsp hemp seeds and some cilantro.
+6. Close the jars and store them upright in the fridge for up to 5 days. To eat, shake the jar or tip it into a bowl and toss.
+7. Without jars, mix everything in one large bowl; it keeps 4 days in a sealed container.

@@ -1,0 +1,314 @@
+---
+title: Lentil and Chickpea Salad with Smoky Lemon Tahini Dressing
+description: White beans, chickpeas and lentils with cucumber, bell pepper, red onion, parsley, dill and capers in a smoky lemon tahini dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2026/01/smoky-lemon-herb-bean-salad-feature1.jpg
+imageAlt: Lentil and Chickpea Salad with Smoky Lemon Tahini Dressing
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/three-bean-chickpea-lentil-salad/
+  kcalPerServing: 465
+author: Nisha Melvani
+servings: 3
+prepTime: PT20M
+totalTime: PT20M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 61 g cannellini beans, dry
+    quantity: 61
+    unit: g
+    item: cannellini beans
+    note: dry
+    grams: 61
+    fdcId: 175202
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 59 g chickpeas, dry
+    quantity: 59
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 59
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 66 g green lentils, dry
+    quantity: 66
+    unit: g
+    item: green lentils
+    note: dry
+    grams: 66
+    fdcId: 172420
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 133 g Persian cucumber, chopped
+    quantity: 133
+    unit: g
+    item: Persian cucumber
+    note: chopped
+    grams: 133
+    fdcId: 168409
+    matchConfidence: medium
+    cooking: raw
+  - raw: 112 g bell pepper, chopped
+    quantity: 112
+    unit: g
+    item: bell pepper
+    note: chopped
+    grams: 112
+    fdcId: 2258589
+    matchConfidence: high
+    cooking: raw
+  - raw: 53 g red onion, minced
+    quantity: 53
+    unit: g
+    item: red onion
+    note: minced
+    grams: 53
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 30 g parsley, fresh, chopped
+    quantity: 30
+    unit: g
+    item: parsley
+    note: fresh, chopped
+    grams: 30
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+  - raw: 3 g dill, fresh, chopped
+    quantity: 3
+    unit: g
+    item: dill
+    note: fresh, chopped
+    grams: 3
+    fdcId: 172233
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 ½ tbsp capers, chopped
+    quantity: 1.5
+    unit: tbsp
+    item: capers
+    note: chopped
+    grams: 13
+    milliliters: 22.1802
+    fdcId: 172238
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 ½ tsp Dijon mustard
+    quantity: 1.5
+    unit: tsp
+    item: Dijon mustard
+    grams: 7.5
+    milliliters: 7.39338
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp nutritional yeast
+    quantity: 2
+    unit: tsp
+    item: nutritional yeast
+    grams: 3
+    milliliters: 9.85784
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: zest of 1 medium lemon
+    group: Light Smoky Lemon Tahini Dressing
+    item: zest of 1 medium lemon
+    grams: 2
+    fdcId: 83140130
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    group: Light Smoky Lemon Tahini Dressing
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 ½ tbsp tahini
+    group: Light Smoky Lemon Tahini Dressing
+    quantity: 1.5
+    unit: tbsp
+    item: tahini
+    grams: 23
+    milliliters: 22.1802
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1½ tsp honey
+    group: Light Smoky Lemon Tahini Dressing
+    quantity: 1.5
+    unit: tsp
+    item: honey
+    grams: 10.6
+    milliliters: 7.39338
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: ¾ tsp smoked paprika
+    group: Light Smoky Lemon Tahini Dressing
+    quantity: 0.75
+    unit: tsp
+    item: smoked paprika
+    grams: 1.7
+    milliliters: 3.69669
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: ½ tsp garlic powder
+    group: Light Smoky Lemon Tahini Dressing
+    quantity: 0.5
+    unit: tsp
+    item: garlic powder
+    grams: 1.6
+    milliliters: 2.46446
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: water to thin
+    group: Light Smoky Lemon Tahini Dressing
+    item: water to thin
+    fdcId: 174158
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+  - raw: black pepper to taste
+    group: Light Smoky Lemon Tahini Dressing
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 310
+    energyKj: 1297
+    protein_g: 17.3
+    fat_g: 6
+    satFat_g: 0.8
+    carbs_g: 52.2
+    fiber_g: 10.7
+    sugar_g: 9.8
+    sodium_mg: 181
+    availableCarb_g: 41.5
+  glycemic:
+    gi: 34
+    gl: 14
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: A
+    points: -7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.5
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.17
+  balance:
+    score: 8
+    band: high
+    nrf: 71.7
+    nr: 77.7
+    lim: 6
+    penalties:
+      satFat: 1.3
+      freeSugar: 2.1
+      sodium: 2.5
+    coverage: 1
+    energySources:
+      - name: "green lentils"
+        pct: 25
+      - name: "chickpeas"
+        pct: 24
+      - name: "cannellini beans"
+        pct: 20
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitK: 148
+    vitC: 84
+    manganese: 78
+    copper: 60
+    folate: 46
+    thiamin: 41
+    iron: 24
+    vitB6: 23
+    zinc: 23
+    phosphorus: 21
+    pantothenicAcid: 18
+    magnesium: 18
+    riboflavin: 17
+    potassium: 16
+    niacin: 12
+    choline: 11
+  processing:
+    minimallyProcessedPct: 99.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.8
+    ratios:
+      oligos: 9.523
+      fructose: 2.255
+      polyols: 0.298
+      lactose: 0
+    perServing:
+      fructan_g: 1.605
+      gos_g: 0.758
+      excessFructose_g: 0.338
+      lactose_g: 0
+      sorbitol_g: 0.015
+      mannitol_g: 0.044
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the cannellini beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+3. Simmer the green lentils in plenty of water until tender, about 20–30 minutes; drain.
+4. Put the cannellini beans, chickpeas, lentils, cucumber, pepper, onion, parsley, dill, capers, mustard and nutritional yeast in a large bowl.
+5. In a small bowl, whisk the lemon zest and juice with the tahini, honey, smoked paprika and garlic powder until smooth, then whisk in water a spoonful at a time until it pours.
+6. Pour the dressing over the salad and toss until everything is coated. Taste and add pepper or a dash of hot sauce.
+7. Diced celery and pumpkin seeds add crunch, and crumbled tofu or a spoonful of vegan tzatziki go well on top.

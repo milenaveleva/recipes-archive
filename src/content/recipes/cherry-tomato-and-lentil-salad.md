@@ -1,0 +1,231 @@
+---
+title: Cherry Tomato and Lentil Salad
+description: Halved cherry tomatoes, French lentils, red onion, basil and avocado tossed in a simple lemon, garlic and olive oil dressing.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2023/05/cherry-tomato-salad-with-lentils-featured.jpg
+imageAlt: Cherry Tomato and Lentil Salad
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/cherry-tomato-salad-with-lentils/
+  kcalPerServing: 352
+author: Nisha Melvani
+servings: 3
+prepTime: PT15M
+totalTime: PT15M
+cuisine: Mediterranean
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 3 tbsp extra-virgin olive oil
+    quantity: 3
+    unit: tbsp
+    item: extra-virgin olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 large clove garlic, minced
+    quantity: 1
+    unit: large
+    item: clove garlic
+    note: minced
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 pinch crushed red pepper flakes
+    quantity: 1
+    unit: pinch
+    item: crushed red pepper flakes
+    grams: 0.1
+    milliliters: 0.3080575
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 285 g cherry tomatoes, halved
+    quantity: 285
+    unit: g
+    item: cherry tomatoes
+    note: halved
+    grams: 285
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: raw
+  - raw: 66 g French lentils, dry
+    quantity: 66
+    unit: g
+    item: French lentils
+    note: dry
+    grams: 66
+    fdcId: 172420
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1/2 medium red onion, thinly sliced
+    quantity: 0.5
+    unit: medium
+    item: red onion
+    note: thinly sliced
+    grams: 98.5
+    fdcId: 89034234
+    matchConfidence: high
+    cooking: raw
+  - raw: 6 g basil, fresh, chopped
+    quantity: 6
+    unit: g
+    item: basil
+    note: fresh, chopped
+    grams: 6
+    fdcId: 172232
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 medium avocado
+    quantity: 1
+    unit: medium
+    item: avocado
+    grams: 201
+    fdcId: 171705
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 342
+    energyKj: 1431
+    protein_g: 8.2
+    fat_g: 24
+    satFat_g: 3.8
+    carbs_g: 27
+    fiber_g: 7.8
+    sugar_g: 5.8
+    sodium_mg: 10
+    availableCarb_g: 19.1
+  glycemic:
+    gi: 29
+    gl: 6
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 61
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.7
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.21
+  balance:
+    score: 6
+    band: moderate
+    nrf: 40.9
+    nr: 46.8
+    lim: 6
+    penalties:
+      satFat: 5.6
+      freeSugar: 0.2
+      sodium: 0.1
+    coverage: 1
+    energySources:
+      - name: "extra-virgin olive oil"
+        pct: 35
+      - name: "avocado"
+        pct: 31
+      - name: "French lentils"
+        pct: 23
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 44
+    copper: 35
+    folate: 33
+    pantothenicAcid: 29
+    vitK: 27
+    manganese: 27
+    vitE: 24
+    vitB6: 21
+    thiamin: 19
+    potassium: 17
+    niacin: 13
+    iron: 13
+    zinc: 12
+    riboflavin: 11
+    magnesium: 11
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 9.925
+    ratios:
+      oligos: 8.711
+      fructose: 2.427
+      polyols: 0.001
+      lactose: 0
+    perServing:
+      fructan_g: 1.569
+      gos_g: 0.273
+      excessFructose_g: 0.364
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Simmer the French lentils in plenty of water until tender, about 20–30 minutes; drain.
+2. Whisk the olive oil, lemon juice, garlic, black pepper and chilli flakes together in a small bowl.
+3. Put the tomatoes, lentils and red onion in a salad bowl, pour over the dressing, add the basil and toss.
+4. Cube the avocado and fold it in just before serving.
+5. Cook the lentils only until just tender, or the salad turns watery. Soaking the sliced onion in water for 10 minutes takes off its edge, and tomatoes taste best at room temperature.
+6. The salad, without the avocado, keeps 3 days in the fridge; add the avocado when you serve it.

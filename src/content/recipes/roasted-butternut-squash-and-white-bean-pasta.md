@@ -1,0 +1,309 @@
+---
+title: Roasted Butternut Squash and White Bean Pasta
+description: Pasta in a velvety sauce of roasted butternut squash, garlic, cherry tomatoes and onion blended with white beans, miso and nutritional yeast, topped with lentils.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/10/butternut-squash-pasta-sauce-featured-image.jpg
+imageAlt: Roasted Butternut Squash and White Bean Pasta
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/butternut-squash-pasta/
+  kcalPerServing: 480
+author: Nisha Melvani
+servings: 4
+prepTime: PT10M
+cookTime: PT40M
+totalTime: PT50M
+cuisine: Italian
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 80 ml vegetable broth
+    group: For roasting
+    quantity: 80
+    unit: ml
+    item: vegetable broth
+    grams: 74.7
+    milliliters: 80
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1000 g butternut squash, halved and seeded
+    group: For roasting
+    quantity: 1000
+    unit: g
+    item: butternut squash
+    note: halved and seeded
+    grams: 1000
+    fdcId: 169295
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 medium head garlic, top trimmed
+    group: For roasting
+    quantity: 1
+    unit: medium
+    item: head garlic
+    note: top trimmed
+    grams: 50
+    fdcId: 169230
+    matchConfidence: medium
+    cooking: baked
+  - raw: 300 g cherry tomatoes
+    group: For roasting
+    quantity: 300
+    unit: g
+    item: cherry tomatoes
+    grams: 300
+    fdcId: 84009190
+    matchConfidence: high
+    cooking: baked
+  - raw: 1/2 large onion, quartered
+    group: For roasting
+    quantity: 0.5
+    unit: large
+    item: onion
+    note: quartered
+    grams: 75
+    fdcId: 170000
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 sprigs thyme, fresh
+    group: For roasting
+    quantity: 5
+    unit: sprigs
+    item: thyme
+    note: fresh
+    grams: 2
+    fdcId: 173470
+    matchConfidence: high
+    cooking: baked
+  - raw: 5 sage leaves, fresh
+    group: For roasting
+    quantity: 5
+    item: sage leaves
+    note: fresh
+    grams: 2
+    fdcId: 82011069
+    matchConfidence: high
+    cooking: baked
+  - raw: 84 g cannellini beans, dry
+    group: For blending
+    quantity: 84
+    unit: g
+    item: cannellini beans
+    note: dry
+    grams: 84
+    fdcId: 175202
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 2 1/2 tbsp nutritional yeast
+    group: For blending
+    quantity: 2.5
+    unit: tbsp
+    item: nutritional yeast
+    grams: 12.5
+    milliliters: 36.967
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tsp white miso
+    group: For blending
+    quantity: 2
+    unit: tsp
+    item: white miso
+    grams: 11.5
+    milliliters: 9.85784
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/2 tsp smoked paprika
+    group: For blending
+    quantity: 0.5
+    unit: tsp
+    item: smoked paprika
+    grams: 1.2
+    milliliters: 2.46446
+    fdcId: 9000108
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1/2 tsp crushed red pepper flakes
+    group: For blending
+    quantity: 0.5
+    unit: tsp
+    item: crushed red pepper flakes
+    grams: 0.9
+    milliliters: 2.46446
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 240 ml low-sodium vegetable broth
+    group: For blending
+    quantity: 240
+    unit: ml
+    item: low-sodium vegetable broth
+    grams: 243.5
+    milliliters: 240
+    fdcId: 9000130
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 tsp apple cider vinegar
+    group: For blending
+    quantity: 2
+    unit: tsp
+    item: apple cider vinegar
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 320 g whole-wheat pasta
+    group: Optional for serving
+    quantity: 320
+    unit: g
+    item: whole-wheat pasta
+    grams: 320
+    fdcId: 169738
+    matchConfidence: high
+    cooking: boiled
+  - raw: 66 g green lentils, dry
+    group: Optional for serving
+    quantity: 66
+    unit: g
+    item: green lentils
+    note: dry
+    grams: 66
+    fdcId: 172420
+    matchConfidence: medium
+    cooking: boiled
+nutrition:
+  perServing:
+    energyKcal: 579
+    energyKj: 2421
+    protein_g: 25.5
+    fat_g: 3.4
+    satFat_g: 0.5
+    carbs_g: 123.6
+    fiber_g: 20.6
+    sugar_g: 13.2
+    sodium_mg: 182
+    availableCarb_g: 103
+  glycemic:
+    gi: 46
+    gl: 47
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 91
+  nutriScore:
+    grade: A
+    points: -2
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.6
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.29
+  balance:
+    score: 9
+    band: excellent
+    nrf: 87
+    nr: 89
+    lim: 1.9
+    penalties:
+      satFat: 0.5
+      freeSugar: 0.1
+      sodium: 1.4
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 49
+      - name: "butternut squash"
+        pct: 19
+      - name: "cannellini beans"
+        pct: 11
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 169
+    vitA: 144
+    selenium: 124
+    copper: 95
+    thiamin: 85
+    vitC: 74
+    niacin: 55
+    magnesium: 54
+    vitB6: 53
+    folate: 52
+    pantothenicAcid: 44
+    zinc: 41
+    phosphorus: 40
+    iron: 38
+    potassium: 35
+    vitE: 30
+    riboflavin: 23
+    calcium: 16
+  processing:
+    minimallyProcessedPct: 98.4
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 28.891
+    ratios:
+      oligos: 19.556
+      fructose: 2.564
+      polyols: 16.104
+      lactose: 0
+    perServing:
+      fructan_g: 3.663
+      gos_g: 0.541
+      excessFructose_g: 0.385
+      lactose_g: 0
+      sorbitol_g: 0.002
+      mannitol_g: 3.219
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the cannellini beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. Simmer the green lentils in plenty of water until tender, about 20–30 minutes; drain.
+3. Heat the oven to 200°C.
+4. Lay the squash halves cut side down in a large baking dish with the garlic head, cherry tomatoes and onion around them, and tuck the thyme and sage underneath so they do not scorch. Pour in the broth to a depth of about 6 mm.
+5. Roast for about 40 minutes, until the squash is soft right through. Look in after 15 minutes and add a little more broth if the dish has dried out.
+6. Scoop the squash flesh away from the skin and squeeze the soft garlic cloves out of their papery skins. Pick out the woody herb stems.
+7. Put the squash, garlic, tomatoes, onion and herb leaves in a blender with the beans, nutritional yeast, miso, paprika, chilli flakes, broth and vinegar, and blend to a smooth sauce, adding more broth if it is too thick. Taste and add a little more miso or vinegar if it needs it.
+8. Cook the pasta in boiling water until al dente, drain, and toss it with the warm sauce. Serve with the lentils spooned on top.
+9. The garlic can be wrapped in baking paper for roasting. A few sun-dried tomatoes or a splash of balsamic vinegar in the broth deepen the sauce, and warming it with a little unsweetened plant milk makes it richer.
+10. The lentils can go on plain, or be roasted first for a crisp topping.

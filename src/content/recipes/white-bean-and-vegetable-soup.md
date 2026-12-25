@@ -1,0 +1,265 @@
+---
+title: White Bean and Vegetable Soup
+description: A rustic white bean soup cooked with whole carrots, tomato, onion and red pepper, which are then blended back in to thicken the broth.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2025/02/barley-soup-vegan-featured-2.jpg
+imageAlt: White Bean and Vegetable Soup
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/bean-vegetable-soup/
+  kcalPerServing: 333
+author: Nisha Melvani
+servings: 5
+prepTime: PT5M
+cookTime: PT50M
+totalTime: PT55M
+cuisine: Mediterranean
+course: Soup
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 2 tbsp vegetable broth
+    quantity: 2
+    unit: tbsp
+    item: vegetable broth
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 171583
+    matchConfidence: medium
+    cooking: fried
+  - raw: 6 cloves garlic, minced
+    quantity: 6
+    unit: cloves
+    item: garlic
+    note: minced
+    grams: 18
+    fdcId: 169230
+    matchConfidence: high
+    cooking: fried
+  - raw: 360 g white beans, dry
+    quantity: 360
+    unit: g
+    item: white beans
+    note: dry
+    grams: 360
+    fdcId: 175202
+    matchConfidence: high
+    cooking: boiled
+  - raw: 2 medium carrots, peeled
+    quantity: 2
+    unit: medium
+    item: carrots
+    note: peeled
+    grams: 122
+    fdcId: 170393
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 large tomato
+    quantity: 1
+    unit: large
+    item: tomato
+    grams: 62
+    fdcId: 170457
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 medium onion, peeled
+    quantity: 1
+    unit: medium
+    item: onion
+    note: peeled
+    grams: 110
+    fdcId: 170000
+    matchConfidence: high
+    cooking: boiled
+  - raw: 4 bay leaves
+    quantity: 4
+    item: bay leaves
+    fdcId: 170917
+    matchConfidence: medium
+    excludeFromNutrition: true
+    cooking: boiled
+  - raw: 1 large red bell pepper, cored
+    quantity: 1
+    unit: large
+    item: red bell pepper
+    note: cored
+    grams: 164
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: boiled
+  - raw: 45 ml lemon juice
+    quantity: 45
+    unit: ml
+    item: lemon juice
+    grams: 46.4
+    milliliters: 45
+    fdcId: 167747
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp white miso
+    group: Optional flavorings
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tbsp tahini
+    group: Optional flavorings
+    quantity: 1
+    unit: tbsp
+    item: tahini
+    grams: 15
+    milliliters: 14.7868
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp sriracha
+    group: Optional flavorings
+    quantity: 1
+    unit: tbsp
+    item: sriracha
+    grams: 19.5
+    milliliters: 14.7868
+    fdcId: 171186
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tbsp nutritional yeast
+    group: Optional flavorings
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 286
+    energyKj: 1197
+    protein_g: 17.8
+    fat_g: 2.5
+    satFat_g: 0.4
+    carbs_g: 55.3
+    fiber_g: 13.5
+    sugar_g: 7.2
+    sodium_mg: 202
+    availableCarb_g: 41.5
+  glycemic:
+    gi: 32
+    gl: 13
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 82
+  nutriScore:
+    grade: A
+    points: -8
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -1.4
+    band: anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.29
+  balance:
+    score: 8
+    band: high
+    nrf: 82
+    nr: 86.3
+    lim: 4.3
+    penalties:
+      satFat: 0.7
+      freeSugar: 0.5
+      sodium: 3.1
+    coverage: 1
+    energySources:
+      - name: "white beans"
+        pct: 77
+      - name: "tahini"
+        pct: 6
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 66
+    copper: 64
+    vitC: 51
+    folate: 39
+    thiamin: 32
+    vitA: 27
+    magnesium: 25
+    zinc: 25
+    vitB6: 23
+    iron: 22
+    potassium: 21
+    phosphorus: 20
+    selenium: 18
+    riboflavin: 14
+    pantothenicAcid: 11
+    choline: 10
+    calcium: 10
+  processing:
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 1.3
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 13.779
+    ratios:
+      oligos: 13.249
+      fructose: 0.758
+      polyols: 0.302
+      lactose: 0
+    perServing:
+      fructan_g: 2.343
+      gos_g: 0.881
+      excessFructose_g: 0.114
+      lactose_g: 0
+      sorbitol_g: 0.012
+      mannitol_g: 0.049
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the dried beans overnight in plenty of water, then drain. (With canned beans, just drain and rinse them.)
+2. Warm the broth in a large saucepan over medium heat and cook the garlic for about 2 minutes until golden.
+3. Stir in the beans and let them toast with the garlic for a minute.
+4. Lay the whole carrots, tomato, onion, bell pepper and bay leaves on top, then add water until the beans sit about 1 cm below the surface.
+5. Bring to a simmer over high heat, lower the heat, cover and cook for about 45 minutes until the beans are tender, topping up with water so they stay covered (30 minutes is enough with canned beans).
+6. Fish out the bay leaves. Lift the vegetables into a blender with roughly 120 g of the beans and blend to a smooth purée; blend in more beans for a thicker soup, and ladle off some liquid first if the pot looks too thin.
+7. Stir the purée back into the pot and heat through.
+8. Finish with lemon juice and, to taste, the miso (loosened in 1 tablespoon water), tahini, sriracha and nutritional yeast.
+9. Keep the liquid just above the beans; too much water makes a thin soup.

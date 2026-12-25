@@ -1,0 +1,151 @@
+---
+title: Crispy Roasted Potato Bites
+description: Chunks of Yukon Gold potato parboiled, roughed up and roasted in hot olive oil until crisp outside and fluffy inside.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2021/05/Crispy-Roasted-Potato-Bites.jpg
+imageAlt: Crispy Roasted Potato Bites
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/crispy-roasted-potato-bites/
+  kcalPerServing: 258
+author: Nisha Melvani
+servings: 3
+prepTime: PT5M
+cookTime: PT40M
+totalTime: PT45M
+cuisine: American
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 4 medium Yukon Gold potatoes, peeled and cut into 4 cm pieces
+    quantity: 4
+    unit: medium
+    item: Yukon Gold potatoes
+    note: peeled and cut into 4 cm pieces
+    grams: 700
+    fdcId: 2346403
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tbsp olive oil
+    quantity: 2
+    unit: tbsp
+    item: olive oil
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 tbsp parsley, fresh, chopped
+    quantity: 1
+    unit: tbsp
+    item: parsley
+    note: fresh, chopped
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 170416
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 247
+    energyKj: 1034
+    protein_g: 4.3
+    fat_g: 9.6
+    satFat_g: 1.2
+    carbs_g: 37.3
+    fiber_g: 32.3
+    sugar_g: 1.5
+    sodium_mg: 6
+    availableCarb_g: 5
+  glycemic:
+    gi: 15
+    gl: 1
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -4
+    category: general
+    version: "2023"
+    coverage: 0.05
+  inflammation:
+    score: -1.2
+    band: anti-inflammatory
+    method: fii v5
+  balance:
+    score: 6
+    band: moderate
+    nrf: 42.4
+    nr: 91.1
+    lim: 48.7
+    penalties:
+      satFat: 48.6
+      freeSugar: 0
+      sodium: 0.1
+    coverage: 0.05
+    energySources:
+      - name: "Yukon Gold potatoes"
+        pct: 68
+      - name: "olive oil"
+        pct: 32
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    vitC: 50
+    copper: 34
+    vitK: 24
+    niacin: 22
+    potassium: 22
+    vitB6: 18
+    manganese: 16
+    magnesium: 13
+    phosphorus: 11
+  processing:
+    minimallyProcessedPct: 100
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.566
+    ratios:
+      oligos: 0
+      fructose: 0.566
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0
+      gos_g: 0
+      excessFructose_g: 0.226
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Heat the oven to 220°C.
+2. Put the potatoes in a pan of cold water that covers them by about 5 cm, bring to the boil and cook for about 7 minutes, until a fork goes in but meets some resistance at the centre.
+3. Drain, then return the potatoes to the hot empty pan for 30 seconds to steam dry. Shake the pan hard so the edges break up and look ragged, then tip them back into the colander.
+4. Pour enough olive oil onto a large rimmed baking tray to film the bottom and heat it in the oven for about 3 minutes, until it shimmers but does not smoke. Add the potatoes to the hot oil and turn them with a spatula until coated.
+5. Roast for 20 minutes without moving them, then turn them and roast for about 10 minutes more until crisp. Scatter over the herbs to serve.
+6. Starting the potatoes in cold water and bringing them up gently cooks them evenly, and parboiling makes the roasted outsides crisper and shortens the oven time.

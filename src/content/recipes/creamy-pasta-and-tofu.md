@@ -1,0 +1,311 @@
+---
+title: Creamy Pasta and Tofu
+description: Pasta and steamed broccoli in a miso-seasoned white sauce, tossed with cubes of tofu crisped in the air fryer.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2022/03/Creamy-Vegan-Pasta-with-Air-Fryer-Tofu-Featured-Image.jpg
+imageAlt: Creamy Pasta and Tofu
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/creamy-vegan-pasta-with-air-fryer-tofu/
+  kcalPerServing: 565
+author: Nisha Melvani
+servings: 3
+prepTime: PT10M
+cookTime: PT20M
+totalTime: PT30M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 240 g whole-wheat pasta, dry
+    quantity: 240
+    unit: g
+    item: whole-wheat pasta
+    note: dry
+    grams: 240
+    fdcId: 169738
+    matchConfidence: high
+    cooking: boiled
+  - raw: 180 g broccoli florets
+    quantity: 180
+    unit: g
+    item: broccoli florets
+    grams: 180
+    fdcId: 81006263
+    matchConfidence: high
+    cooking: steamed
+  - raw: 200 g extra-firm tofu, pressed, cut into 2 cm cubes
+    quantity: 200
+    unit: g
+    item: extra-firm tofu
+    note: pressed, cut into 2 cm cubes
+    grams: 200
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: ½ tbsp low-sodium soy sauce
+    quantity: 0.5
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 6.8
+    milliliters: 7.3934
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 2 tsp cornstarch
+    quantity: 2
+    unit: tsp
+    item: cornstarch
+    grams: 5.3
+    milliliters: 9.85784
+    fdcId: 169698
+    matchConfidence: high
+    cooking: baked
+  - raw: 1 ½ tsp garlic powder
+    quantity: 1.5
+    unit: tsp
+    item: garlic powder
+    grams: 4.8
+    milliliters: 7.39338
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ½ tsp onion powder
+    quantity: 1.5
+    unit: tsp
+    item: onion powder
+    grams: 3.4
+    milliliters: 7.39338
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 ½ tsp paprika
+    quantity: 1.5
+    unit: tsp
+    item: paprika
+    grams: 3.4
+    milliliters: 7.39338
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: baked
+  - raw: ½ tsp toasted sesame oil
+    quantity: 0.5
+    unit: tsp
+    item: toasted sesame oil
+    grams: 2.3
+    milliliters: 2.46446
+    fdcId: 171016
+    matchConfidence: high
+    cooking: baked
+  - raw: 3 tbsp olive oil
+    group: For the Sauce
+    quantity: 3
+    unit: tbsp
+    item: olive oil
+    grams: 40.5
+    milliliters: 44.3604
+    fdcId: 171413
+    matchConfidence: high
+    cooking: fried
+  - raw: 2 tbsp whole-wheat pastry flour
+    group: For the Sauce
+    quantity: 2
+    unit: tbsp
+    item: whole-wheat pastry flour
+    grams: 15
+    milliliters: 29.5736
+    fdcId: 790085
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 480 ml oat milk, unsweetened
+    group: For the Sauce
+    quantity: 480
+    unit: ml
+    item: oat milk
+    note: unsweetened
+    grams: 494.4
+    milliliters: 480
+    fdcId: 9000103
+    matchConfidence: high
+    cooking: boiled
+  - raw: 1 tbsp white miso
+    group: For the Sauce
+    quantity: 1
+    unit: tbsp
+    item: white miso
+    grams: 17
+    milliliters: 14.7868
+    fdcId: 81017044
+    matchConfidence: high
+    cooking: boiled
+  - raw: ¾ tsp garlic powder
+    group: For the Sauce
+    quantity: 0.75
+    unit: tsp
+    item: garlic powder
+    grams: 2.4
+    milliliters: 3.69669
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¾ tsp onion powder
+    group: For the Sauce
+    quantity: 0.75
+    unit: tsp
+    item: onion powder
+    grams: 1.7
+    milliliters: 3.69669
+    fdcId: 171327
+    matchConfidence: medium
+    cooking: boiled
+  - raw: ¾ tsp paprika
+    group: For the Sauce
+    quantity: 0.75
+    unit: tsp
+    item: paprika
+    grams: 1.7
+    milliliters: 3.69669
+    fdcId: 171329
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 1 tbsp nutritional yeast
+    group: For the Sauce
+    quantity: 1
+    unit: tbsp
+    item: nutritional yeast
+    grams: 4
+    milliliters: 14.7868
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: boiled
+  - raw: black pepper to taste
+    group: For the Sauce
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 660
+    energyKj: 2762
+    protein_g: 30.1
+    fat_g: 25.2
+    satFat_g: 3.6
+    carbs_g: 89.5
+    fiber_g: 14.2
+    sugar_g: 10.7
+    sodium_mg: 297
+    availableCarb_g: 75.2
+  glycemic:
+    gi: 54
+    gl: 40
+    giBand: low
+    glBand: high
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 90
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.8
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.28
+  balance:
+    score: 7
+    band: high
+    nrf: 50.8
+    nr: 55.4
+    lim: 4.7
+    penalties:
+      satFat: 2.7
+      freeSugar: 0
+      sodium: 2
+    coverage: 1
+    energySources:
+      - name: "whole-wheat pasta"
+        pct: 43
+      - name: "olive oil"
+        pct: 18
+      - name: "extra-firm tofu"
+        pct: 15
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 161
+    selenium: 138
+    copper: 82
+    vitC: 80
+    thiamin: 49
+    calcium: 41
+    magnesium: 40
+    zinc: 38
+    phosphorus: 37
+    niacin: 36
+    vitE: 35
+    iron: 33
+    vitB6: 22
+    riboflavin: 20
+    pantothenicAcid: 19
+    folate: 19
+    potassium: 16
+    vitK: 10
+  processing:
+    minimallyProcessedPct: 72.5
+    ultraProcessedPct: 11
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 12.751
+    ratios:
+      oligos: 10.516
+      fructose: 3.011
+      polyols: 1.461
+      lactose: 0
+    perServing:
+      fructan_g: 1.891
+      gos_g: 0.381
+      excessFructose_g: 0.452
+      lactose_g: 0
+      sorbitol_g: 0.292
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Swiss Food Composition Database (FSVO)
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Boil the whole-wheat pasta until al dente and drain.
+2. Steam the broccoli under a tight lid for about 3 minutes, just until tender.
+3. Toss the tofu cubes with the tamari in a bowl, then add the cornstarch, garlic powder, onion powder, paprika and sesame oil and toss again until every piece is coated.
+4. Air-fry the tofu in one layer at 200°C for 10 minutes, shake the basket and give it about 2 minutes more until crisp. A non-stick baking tray in the oven works just as well.
+5. For the sauce, heat the olive oil in a large non-stick frying pan over medium heat, whisk in the flour and keep whisking for a minute. Stir in the oat milk, then the miso mixed with a tablespoon of water, and cook on medium-low for about 5 minutes, stirring constantly so no lumps form, until it thickens. Season with the nutritional yeast, garlic powder, onion powder, paprika and pepper.
+6. Fold in the tofu, broccoli and as much pasta as you like and serve straight away.

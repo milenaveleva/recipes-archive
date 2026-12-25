@@ -1,0 +1,169 @@
+---
+title: Tofu Mayo
+description: An egg-free creamy spread blended from soft tofu with cider vinegar and whole grain mustard.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/10/egg-free-mayonnaise-featured.jpg
+imageAlt: Tofu Mayo
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/easy-vegan-mayonnaise-recipe/
+  kcalPerServing: 61
+author: Nisha Melvani
+servings: 6
+prepTime: PT5M
+totalTime: PT5M
+cuisine: American
+course: Condiment
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g medium-firm tofu
+    quantity: 400
+    unit: g
+    item: medium-firm tofu
+    grams: 400
+    fdcId: 172476
+    matchConfidence: medium
+    cooking: raw
+  - raw: 3 tbsp apple cider vinegar
+    quantity: 3
+    unit: tbsp
+    item: apple cider vinegar
+    grams: 45
+    milliliters: 44.3604
+    fdcId: 173469
+    matchConfidence: medium
+    cooking: raw
+  - raw: 2 tbsp whole grain mustard
+    quantity: 2
+    unit: tbsp
+    item: whole grain mustard
+    grams: 30
+    milliliters: 29.5736
+    fdcId: 172234
+    matchConfidence: high
+    cooking: raw
+  - raw: 1/4 tsp garlic powder
+    quantity: 0.25
+    unit: tsp
+    item: garlic powder
+    grams: 0.8
+    milliliters: 1.23223
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: raw
+  - raw: pinch of ground turmeric
+    quantity: 1
+    unit: pinch
+    item: ground turmeric
+    grams: 0.2
+    milliliters: 0.3080575
+    fdcId: 172231
+    matchConfidence: medium
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 56
+    energyKj: 234
+    protein_g: 5.6
+    fat_g: 3.4
+    satFat_g: 0.5
+    carbs_g: 1.8
+    fiber_g: 0.4
+    sugar_g: 0.5
+    sodium_mg: 60
+    availableCarb_g: 1.3
+  glycemic:
+    gi: 12
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -7
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.6
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.04
+  balance:
+    score: 9
+    band: excellent
+    nrf: 97.4
+    nr: 106.3
+    lim: 8.9
+    penalties:
+      satFat: 4.2
+      freeSugar: 0
+      sodium: 4.7
+    coverage: 0.16
+    energySources:
+      - name: "medium-firm tofu"
+        pct: 90
+      - name: "whole grain mustard"
+        pct: 5
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    iron: 21
+    manganese: 20
+    calcium: 18
+    copper: 15
+    selenium: 14
+  processing:
+    minimallyProcessedPct: 4.2
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.609
+    ratios:
+      oligos: 0.557
+      fructose: 0.102
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.077
+      gos_g: 0.059
+      excessFructose_g: 0.015
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Snip a corner of the tofu packet and pour about half of its liquid into a blender, keeping the rest. Open the packet, break the tofu into chunks and add it.
+2. Add the vinegar, mustard, garlic powder, turmeric if using and black pepper.
+3. Blend until silky, adding a little more of the reserved tofu liquid if it needs loosening. Taste and adjust the vinegar and seasoning.
+4. For a milder tang, use part lemon juice and part vinegar.
+5. It firms up further in the fridge and keeps there for up to a week.

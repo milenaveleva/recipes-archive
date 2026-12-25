@@ -1,0 +1,249 @@
+---
+title: Chickpea Mash
+description: Roughly mashed chickpeas mixed with crunchy bell pepper, carrot and pepperoncini in a tangy tahini-mustard dressing, for spreading on crispbread.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/01/chickpea-mash-featured.jpg
+imageAlt: Chickpea Mash
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/chickpea-mash/
+  kcalPerServing: 277
+author: Nisha Melvani
+servings: 2
+prepTime: PT10M
+totalTime: PT10M
+cuisine: American
+course: Main Course
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 86 g chickpeas, dry
+    quantity: 86
+    unit: g
+    item: chickpeas
+    note: dry
+    grams: 86
+    fdcId: 173756
+    matchConfidence: medium
+    cooking: boiled
+  - raw: 50 g red bell pepper, finely chopped
+    quantity: 50
+    unit: g
+    item: red bell pepper
+    note: finely chopped
+    grams: 50
+    fdcId: 2258590
+    matchConfidence: high
+    cooking: raw
+  - raw: 43 g carrot, finely chopped
+    quantity: 43
+    unit: g
+    item: carrot
+    note: finely chopped
+    grams: 43
+    fdcId: 170393
+    matchConfidence: high
+    cooking: raw
+  - raw: 45 g pickled pepperoncini, finely chopped
+    quantity: 45
+    unit: g
+    item: pickled pepperoncini
+    note: finely chopped
+    grams: 45
+    fdcId: 169766
+    matchConfidence: medium
+    cooking: raw
+  - raw: 15 ml pepperoncini brine
+    quantity: 15
+    unit: ml
+    item: pepperoncini brine
+    grams: 15
+    milliliters: 15
+    fdcId: 169766
+    matchConfidence: medium
+    cooking: raw
+  - raw: 80 g tahini
+    quantity: 80
+    unit: g
+    item: tahini
+    grams: 80
+    fdcId: 169410
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 tsp honey
+    quantity: 1
+    unit: tsp
+    item: honey
+    grams: 7.1
+    milliliters: 4.92892
+    fdcId: 169640
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp Dijon mustard
+    quantity: 2
+    unit: tsp
+    item: Dijon mustard
+    grams: 10
+    milliliters: 9.85784
+    fdcId: 82011013
+    matchConfidence: high
+    cooking: raw
+  - raw: ¾ tsp crushed red pepper flakes
+    quantity: 0.75
+    unit: tsp
+    item: crushed red pepper flakes
+    grams: 1.3
+    milliliters: 3.69669
+    fdcId: 170932
+    matchConfidence: medium
+    cooking: raw
+  - raw: 1 clove garlic
+    quantity: 1
+    unit: clove
+    item: garlic
+    grams: 3
+    fdcId: 169230
+    matchConfidence: high
+    cooking: raw
+  - raw: black pepper to taste
+    item: black pepper to taste
+    grams: 0.5
+    fdcId: 170931
+    matchConfidence: medium
+    cooking: raw
+  - raw: 40 g rye crispbread
+    group: Optional for serving
+    quantity: 40
+    unit: g
+    item: rye crispbread
+    grams: 40
+    fdcId: 94751098
+    matchConfidence: high
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 502
+    energyKj: 2102
+    protein_g: 19
+    fat_g: 23
+    satFat_g: 3.1
+    carbs_g: 62.7
+    fiber_g: 14.8
+    sugar_g: 10.8
+    sodium_mg: 702
+    availableCarb_g: 47.7
+  glycemic:
+    gi: 41
+    gl: 19
+    giBand: low
+    glBand: low
+    glBasis: meal
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 55
+  nutriScore:
+    grade: A
+    points: -1
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.14
+  balance:
+    score: 5
+    band: moderate
+    nrf: 39.3
+    nr: 49.7
+    lim: 10.4
+    penalties:
+      satFat: 3.1
+      freeSugar: 1.2
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "tahini"
+        pct: 45
+      - name: "chickpeas"
+        pct: 32
+      - name: "rye crispbread"
+        pct: 13
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 110
+    copper: 98
+    thiamin: 57
+    vitC: 47
+    folate: 42
+    phosphorus: 34
+    vitA: 28
+    zinc: 28
+    riboflavin: 26
+    vitB6: 23
+    niacin: 22
+    magnesium: 22
+    iron: 19
+    calcium: 18
+    pantothenicAcid: 17
+    potassium: 14
+    vitK: 13
+    vitE: 11
+  processing:
+    minimallyProcessedPct: 98.7
+    ultraProcessedPct: 0
+    band: minimally-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 10.033
+    ratios:
+      oligos: 9.003
+      fructose: 1.891
+      polyols: 0.169
+      lactose: 0
+    perServing:
+      fructan_g: 1.568
+      gos_g: 0.972
+      excessFructose_g: 0.284
+      lactose_g: 0
+      sorbitol_g: 0.025
+      mannitol_g: 0.043
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
+    - FSANZ Australian Food Composition Database Release 3
+    - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Livsmedelsverket Swedish food composition database
+    - Fineli Finnish food composition database Release 20 (THL)
+    - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
+    - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
+    - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
+2. For a smoother mash, roll the chickpeas inside a clean tea towel first to loosen and discard the skins.
+3. Crush the chickpeas with a fork or masher, stopping while roughly a quarter are still whole for texture.
+4. Stir in the bell pepper, carrot and pepperoncini.
+5. In a small bowl, whisk the pepperoncini brine, tahini, honey, mustard and chili flakes, then grate in the garlic. Add a spoonful or two of water if the dressing is too stiff.
+6. Fold the dressing through the chickpeas until everything is coated, season with pepper, and serve on rye crispbread.
+7. A handful of finely chopped spinach can go in for something green, or serve it on a bed of arugula.
+8. The mash keeps for 5 days in a sealed container in the fridge.

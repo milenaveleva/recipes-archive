@@ -1,0 +1,182 @@
+---
+title: Baked Frozen Tofu
+description: A block of frozen tofu thawed in simmering water, pressed, cubed and tossed in a tamari and nutritional yeast marinade, then baked until crisp.
+imageUrl: https://cookingforpeanuts.com/wp-content/uploads/2024/03/how-to-cook-frozen-tofu-featured.jpg
+imageAlt: Baked Frozen Tofu
+source:
+  name: cookingforpeanuts.com
+  url: https://cookingforpeanuts.com/how-to-cook-frozen-tofu/
+  kcalPerServing: 198
+author: Nisha Melvani
+servings: 4
+prepTime: PT5M
+cookTime: PT35M
+totalTime: PT40M
+cuisine: International
+course: Side Dish
+lists:
+  - Nisha Melvani
+ingredients:
+  - raw: 400 g extra-firm tofu, frozen
+    quantity: 400
+    unit: g
+    item: extra-firm tofu
+    note: frozen
+    grams: 400
+    fdcId: 172475
+    matchConfidence: high
+    cooking: baked
+  - raw: 2 tbsp low-sodium soy sauce
+    quantity: 2
+    unit: tbsp
+    item: low-sodium soy sauce
+    grams: 27
+    milliliters: 29.5736
+    fdcId: 172473
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tsp garlic powder
+    quantity: 1
+    unit: tsp
+    item: garlic powder
+    grams: 3.2
+    milliliters: 4.92892
+    fdcId: 171325
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 1/2 tbsp nutritional yeast
+    quantity: 1.5
+    unit: tbsp
+    item: nutritional yeast
+    grams: 6
+    milliliters: 22.1802
+    fdcId: 82011009
+    matchConfidence: medium
+    cooking: baked
+  - raw: 1 tbsp olive oil
+    quantity: 1
+    unit: tbsp
+    item: olive oil
+    grams: 13.5
+    milliliters: 14.7868
+    fdcId: 171413
+    matchConfidence: high
+    cooking: baked
+  - raw: chipotle sauce, to serve
+    group: Optional for serving
+    item: chipotle sauce
+    note: to serve
+    fdcId: 174531
+    matchConfidence: high
+    excludeFromNutrition: true
+    cooking: raw
+nutrition:
+  perServing:
+    energyKcal: 185
+    energyKj: 775
+    protein_g: 18.6
+    fat_g: 12.2
+    satFat_g: 1.7
+    carbs_g: 4.4
+    fiber_g: 2.8
+    sugar_g: 1.3
+    sodium_mg: 260
+    availableCarb_g: 1.6
+  glycemic:
+    gi: 23
+    gl: 0
+    giBand: low
+    glBand: low
+    glBasis: portion
+    gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
+    measuredGiPct: 0
+  nutriScore:
+    grade: A
+    points: -6
+    category: general
+    version: "2023"
+    coverage: 1
+  inflammation:
+    score: -0.5
+    band: mildly-anti-inflammatory
+    method: fii v5
+    aromaticAdjustment: -0.12
+  balance:
+    score: 7
+    band: high
+    nrf: 65.7
+    nr: 76.4
+    lim: 10.8
+    penalties:
+      satFat: 4.7
+      freeSugar: 0
+      sodium: 6.1
+    coverage: 1
+    energySources:
+      - name: "extra-firm tofu"
+        pct: 78
+      - name: "olive oil"
+        pct: 16
+    version: NRF9.3 (vitamin E, free sugars)
+    anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 55
+    calcium: 53
+    copper: 44
+    selenium: 32
+    thiamin: 28
+    phosphorus: 18
+    iron: 16
+    magnesium: 16
+    zinc: 16
+    folate: 11
+    riboflavin: 10
+  processing:
+    minimallyProcessedPct: 20.2
+    ultraProcessedPct: 0
+    band: moderately-processed
+    method: NOVA (energy-weighted)
+  fodmap:
+    rating: 7
+    band: high
+    lowFodmap: false
+    load: 2.752
+    ratios:
+      oligos: 2.699
+      fructose: 0.106
+      polyols: 0
+      lactose: 0
+    perServing:
+      fructan_g: 0.436
+      gos_g: 0.184
+      excessFructose_g: 0.016
+      lactose_g: 0
+      sorbitol_g: 0
+      mannitol_g: 0
+    method: FODMAP v1 (Varney 2017 cut-offs)
+  computedAt: "2026-12-25"
+  dataSources:
+    - USDA FoodData Central
+    - ANSES Ciqual French food composition table 2025
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Atkinson 2021 GI tables
+    - Nutri-Score 2023
+    - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
+    - Aromatic adjustment (Shivappa 2014 effect scores, direction and relative size)
+    - Nutrient-Rich Foods Index (NRF9.3)
+    - NOVA food classification (energy-weighted)
+    - FODMAP estimate (Varney 2017 cut-offs; per-food values from national food tables and published analyses, listed in scripts/lib/fodmap/README.md)
+createdAt: "2026-12-25"
+---
+
+## Method
+
+1. Freeze the tofu in its pack. When you want to cook it, take it out and unwrap it.
+2. Bring a medium pan of water to the boil, slide in the frozen block and simmer over medium-low heat for 7 minutes, then turn it and simmer about 7 minutes more, until the centre feels as soft as the edges when pressed.
+3. While it simmers, whisk the tamari, garlic powder, nutritional yeast and olive oil in a large bowl.
+4. Heat the oven to 200°C.
+5. Lift the tofu onto a clean towel with a slotted spoon, pat it dry and press it lightly to squeeze out the water.
+6. Cut it into roughly 4 cm cubes and turn them gently in the marinade until coated.
+7. Spread the cubes over a large non-stick tray with space between them and bake for about 20 minutes, turning halfway, until crisp. Serve with chipotle sauce if you like.
+8. The oil is optional, but it helps the cubes crisp; without it, use an extra tablespoon of tamari.
+9. Keep leftovers in the fridge for up to 4 days and reheat in an air fryer or a 175°C oven, or in the microwave.
