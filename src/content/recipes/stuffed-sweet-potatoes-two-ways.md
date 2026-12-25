@@ -347,12 +347,12 @@ createdAt: "2026-12-25"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat the oven to 200°C. Cook the farro in simmering water until tender, then drain and let it cool.
-3. Halve all the sweet potatoes lengthways, rub them with a little olive oil and lay them cut side down on a large baking tray.
-4. For the chickpea filling, toss the chickpeas with a little olive oil and spread them on a tray of their own.
-5. For the tofu filling, crumble or grate the pressed tofu onto another lined tray. Stir the gochujang, tamari, tahini, rice vinegar and honey into a smooth sauce, rub about half of it into the tofu and spread it out thinly.
-6. Roast the sweet potatoes, chickpeas and tofu together for about 30 minutes, until the potatoes are soft right through and the chickpeas and tofu are crisp, turning the chickpeas and tofu halfway.
-7. For the dressing, whisk the lemon juice, nutritional yeast, mustard, honey and herbs, adding water a teaspoon at a time until it tastes balanced and pours. Season with pepper.
+3. Halve all the sweet potatoes lengthways, rub them with a little olive oil and lay them cut side down on a large baking tray. Roast for about 30 minutes, until the skins start to wrinkle, then set aside to cool a little.
+4. For the chickpea filling, toss the chickpeas with a little olive oil on a large rimmed nonstick tray and roast them alongside the sweet potatoes for about 20 minutes, shaking the tray halfway, until lightly crisp.
+5. For the tofu filling, grate the tofu on the coarse side of a box grater straight onto another rimmed nonstick tray. Toss it with 3 tbsp of the gochujang and 1 tbsp of the soy sauce until coated (a drizzle of olive oil makes it crispier), and bake it with the other trays for about 25 minutes, tossing every 10 minutes, until lightly browned.
+6. Meanwhile, stir the tahini, the remaining soy sauce and gochujang, the rice vinegar and the honey into a smooth sauce in a small bowl.
+7. For the dressing, whisk the lemon juice, nutritional yeast, mustard, honey and parsley, adding water a teaspoon at a time until it tastes balanced and pours. Season with pepper.
 8. Toss the farro, radicchio, lettuce, pepperoncini and red onion with the dressing in a large bowl.
-9. Turn the sweet potatoes over, press the flesh open and pile the chickpeas onto half of them with a drizzle of tahini, and the tofu onto the rest with the remaining gochujang sauce. Serve with the salad.
+9. Top half the sweet potatoes with some of the salad, the chickpeas and a drizzle of tahini, and the other half with salad, the baked tofu and the gochujang sauce.
 10. Roasted sweet potatoes and the dressed salad each keep for up to 5 days in sealed containers in the fridge.
 11. For a single big salad, toss the baked tofu and chickpeas through the dressed salad and spoon the gochujang sauce over the top.

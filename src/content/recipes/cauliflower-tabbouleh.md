@@ -305,12 +305,12 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Simmer the black lentils in plenty of water until tender, about 20–30 minutes; drain.
-2. Strip off the cauliflower leaves and trim the cut end of the stalk, then quarter the head through the core so each piece holds together.
+2. Strip off the cauliflower leaves and trim the dry end of the stalk, then quarter the head through the core so each piece holds together.
 3. Steam the quarters in a covered basket over boiling water for 3–4 minutes, just until the outer florets give a little but are still crisp.
 4. Lay them on a clean tea towel, let them cool completely and pat them dry.
-5. In a large serving bowl, whisk the pomegranate molasses, lime juice and zest, tahini and sumac, and grate in the garlic. Sweeten with the honey to taste, add water a teaspoon at a time only if the dressing is too stiff to coat, and season with black pepper.
-6. Cut the florets away from the core and chop them into rice-sized pieces with a large knife, grate them on the coarse side of a box grater, or pulse them in short bursts in a food processor. Add the riced cauliflower to the dressing.
+5. In a large serving bowl, whisk the pomegranate molasses, lime juice and zest, tahini and sumac, and grate in the garlic. Sweeten with the honey to taste, add water a teaspoon at a time only if the dressing is too stiff to coat, and season with black pepper. It should stay thick and creamy.
+6. Rice the cauliflower straight into the dressing: grate each quarter, held by its core, on the coarse side of a box grater until you reach the stem; or cut away the core and pulse the florets in batches in a food processor until they look like coarse bulgur; or chop the florets and tender stems finely with a large knife.
 7. Add the herbs, scallions, pomegranate arils, lentils and pumpkin seeds and lift everything through gently with two spoons, so the lentils and arils stay whole.
 8. Serve straight away or chill until needed; for the most crunch, add the pumpkin seeds at the last moment.
-9. Drain the lentils well and cool them before they go in. Balsamic glaze can stand in for the pomegranate molasses; taste before sweetening, as it is sweeter. Diced crisp apple or halved red grapes can replace the pomegranate.
+9. Drain the lentils well and cool them before they go in. Balsamic glaze can stand in for the pomegranate molasses; taste before sweetening, as it is sweeter. Diced crisp apple, halved red grapes or a few dried cranberries can replace the pomegranate.
 10. Keep the cauliflower core for soups or blended sauces. The salad keeps 3 days in a sealed container in the fridge, with the pumpkin seeds stored separately.

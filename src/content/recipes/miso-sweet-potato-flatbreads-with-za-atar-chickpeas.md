@@ -196,10 +196,9 @@ createdAt: "2026-12-25"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Heat the oven to 220°C.
 3. Put the sweet potato in a large saucepan, cover with about 5 cm of water and bring to a gentle boil. Cook on low for about 10 minutes, just until a fork slides in; it should still hold its shape.
-4. Meanwhile, pat the chickpeas dry, toss them with the za'atar, spread them in one layer on a baking tray and roast for 20 to 25 minutes, shaking the tray halfway, until crisp.
+4. Meanwhile, for extra-crisp chickpeas rub them dry in a clean tea towel, slipping off any loose skins. Spread them on a large rimmed tray, toss with the za'atar and roast for 15 minutes, shaking the tray halfway. A couple of minutes under the grill at the end crisps them further.
 5. Drain the sweet potato and blitz it with the miso in a food processor until smooth and creamy, scraping down the bowl as you go.
 6. Have the tzatziki ready.
 7. Warm the flatbreads in the oven, spread each thickly with the miso sweet potato, then pile on the chickpeas and cabbage and finish with plenty of tzatziki.
-8. Take care not to overcook the sweet potato, or it turns watery and loses flavour.
-9. Drying the chickpeas well and spacing them out helps them crisp; a minute or two under the grill at the end crisps them further.
-10. The purée, chickpeas and tzatziki each keep 4 to 5 days in separate sealed containers in the fridge.
+8. Take care not to overcook the sweet potato, or it turns watery and loses flavour; it should keep a little bite.
+9. The purée, chickpeas and tzatziki each keep 4 to 5 days in separate sealed containers in the fridge.

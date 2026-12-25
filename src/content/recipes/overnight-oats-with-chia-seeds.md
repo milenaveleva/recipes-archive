@@ -175,8 +175,10 @@ createdAt: "2026-12-25"
 ## Method
 
 1. If you want it sweeter, first blend the soy milk with the pitted dates until no flecks remain.
-2. Pour the milk into a jar or lidded measuring jug, add the oats, chia and hemp seeds, and stir thoroughly.
+2. Pour the milk into a jar or lidded measuring jug, add the oats, chia and hemp seeds, and stir thoroughly so no clumps of chia are left.
 3. Wait a minute, then stir again to break up any chia that has clumped together.
-4. Seal the jar and refrigerate for at least 2 hours or overnight. Eat it cold, or warm it gently in a pan or the microwave.
-5. The proportions are flexible: a lighter version uses 20 g oats with 2 tsp chia. Keep roughly twice as much milk as oats and chia combined by volume.
-6. Sealed, the jar keeps in the fridge for up to 4 days.
+4. Seal the jar tightly and refrigerate for at least 2 hours or overnight.
+5. To eat it warm in the microwave, spoon it into a microwave-safe bowl with an extra splash of milk, stir and heat in 30-second bursts, stirring between each, until hot.
+6. To warm it on the stove, heat a thin layer of milk or water in a small pan over medium heat until it just bubbles, add the oats, turn the heat to low and stir constantly until heated through. Add your toppings.
+7. The proportions are flexible: a lighter version uses 20 g oats with 2 tsp chia. Keep roughly twice as much milk as oats and chia combined by volume.
+8. Sealed, the jar keeps in the fridge for up to 4 days.

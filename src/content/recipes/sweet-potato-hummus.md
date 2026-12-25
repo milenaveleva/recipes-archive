@@ -294,10 +294,11 @@ createdAt: "2026-12-25"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Simmer the lentils in plenty of water until tender, about 20–30 minutes; drain.
-3. Roast the sweet potato whole at 200°C until soft right through, then let it cool enough to scoop the flesh from the skin. A narrow potato cooks fastest; take it out as soon as it is tender.
-4. Put the sweet potato flesh in a food processor with the chickpeas, garlic, turmeric, onion powder, seasoning, black pepper and cayenne, and pulse about 15 times until nearly ground, scraping down the bowl.
-5. Stir the lemon juice and zest, tahini, olive oil and water together in a jug.
-6. With the motor running, pour in the tahini mixture (or add it in two goes, pulsing between) and process until silky. Add more lemon to taste.
-7. Rest the hummus for half an hour so the flavours settle, or serve at once. Hummus from the fridge loosens with a spoonful of warm water.
-8. For the topping, heat the oven to 200°C. Spread the cooked lentils on a non-stick tray, toss with the olive oil, garlic powder, onion powder and paprika, and roast for about 15 minutes, stirring halfway, until crisp. Spoon over the hummus with chopped scallions or chili crisp if you like.
-9. Any herbs and spices you have on hand can replace the ones listed.
+3. To boil the sweet potato, put it in a large pan, cover it with water by about 5 cm, bring to a gentle boil and simmer for about 15 minutes, until just tender to a fork; drain.
+4. To microwave it instead, prick it all over with a fork and cook it on a plate for about 12 minutes, turning it after 6, until very soft. Either way, let it cool, then peel it. A narrow potato cooks fastest; don't overcook it or it loses flavour.
+5. Put the sweet potato in a food processor with the chickpeas, garlic, turmeric, onion powder, black pepper and cayenne, and pulse about 15 times until nearly ground, scraping down the bowl.
+6. Stir the lemon juice and zest, tahini, olive oil and water together in a jug.
+7. With the motor running, pour in the tahini mixture (or add it in two goes, pulsing between) and process until silky. Add more lemon to taste.
+8. Rest the hummus in a sealed container for half an hour so the flavours settle, or serve at once. Hummus from the fridge loosens with a spoonful of warm water.
+9. For the topping, heat the oven to 200°C. Spread the cooked lentils on a nonstick tray, toss with the olive oil, garlic powder, onion powder and paprika, spread them in one layer and roast for about 15 minutes, tossing halfway, until crisp. Spoon over the hummus with chopped scallions or chili crisp if you like.
+10. Any herbs and spices you have on hand can replace the ones listed.

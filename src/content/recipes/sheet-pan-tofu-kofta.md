@@ -256,11 +256,13 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Peel the potatoes, cut them into 4 cm chunks and cover them with cold water in a saucepan. Bring to the boil, then simmer for 10–12 minutes, adding the peas for the last 2–3 minutes, until the potatoes are very soft.
-2. Drain well and return the potatoes and peas to the warm pan for a minute to dry, then mash them in a large bowl until mostly smooth.
-3. If you like, toast the chickpea flour in a dry frying pan over medium heat for about 3 minutes, stirring, until lightly golden and nutty.
-4. Grate the tofu on the coarse side of a box grater straight into the bowl. Extra-firm tofu should be pressed for about 15 minutes first.
-5. Add the onion, cilantro, chillies, garlic, ginger, garam masala, chilli powder, cumin, chickpea flour, lemon juice and pepper and mix until it holds together when squeezed. If it is too soft, work in 1–3 tbsp more chickpea flour.
-6. Heat the oven to 200°C. Press the mixture firmly into a lined rimmed baking sheet in an even layer no thicker than about 1 cm.
-7. Bake for about 25 minutes, until the top is golden and the edges are crisp; the underside stays a little softer. Cut into pieces to serve.
-8. Serve warm with ketchup and pickled red onions, a green chutney or cashew sauce, warm pita or a simple salad.
+1. Peel the potatoes, cut them into 4 cm chunks and cover them by about 2–3 cm of cold water in a saucepan. Bring to the boil, then lower to a gentle simmer for 10–12 minutes, adding the peas for the last 2–3 minutes, until the potatoes are very soft and the peas bright green.
+2. Drain well and return the potatoes and peas to the warm pan for a minute so the last moisture steams off, then mash them in a large bowl until mostly smooth; a few whole peas are fine.
+3. If you like, toast the chickpea flour in a dry frying pan over medium heat for about 3 minutes, stirring, until lightly golden and nutty, then let it cool a little.
+4. Grate the tofu on the coarse side of a box grater straight into the bowl. Press extra-firm tofu for about 15 minutes first to get rid of excess water.
+5. Add the onion, cilantro, chillies, ginger, garlic, garam masala, Kashmiri chilli powder, cumin, pepper, chickpea flour and lemon juice and mix until it holds together when squeezed. If it is too soft, work in 1–3 tbsp more chickpea flour.
+6. To bake, heat the oven to 190°C and line a rimmed tray with parchment. Press the mixture firmly into an even layer no thicker than about 1 cm, mark it into rectangles about 6 cm wide with the edge of a spatula and press a shallow line along the middle of each. Mist with oil if you like and bake for 25–30 minutes until lightly golden, with 1–2 minutes under the grill for extra colour.
+7. To air fry, press the mixture the same way into a parchment-lined basket or a dish that fits it, mark it into rectangles and air fry at 180°C for 12–15 minutes, until golden with crisp edges.
+8. On the hob, shape the mixture into 8 patties and fry them in a lightly oiled nonstick pan over medium heat for about 4 minutes a side, until golden and crisp.
+9. Pressing the layer firmly and evenly helps it hold together and crisp at the edges; the underside stays a little softer, but it is cooked through.
+10. Serve warm with ketchup and pickled red onions, a green chutney or cashew sauce, warm pita or a simple salad.

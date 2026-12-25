@@ -224,9 +224,9 @@ createdAt: "2026-12-25"
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Simmer the edamame for 5 minutes and drain.
 3. Pulse the oats in a food processor until they look like coarse flour.
-4. Add the black beans, edamame, sun-dried tomatoes, herbs, miso, nutritional yeast, smoked paprika, mustard, honey and pepper.
+4. Add the black beans, edamame, sun-dried tomatoes, parsley, miso, nutritional yeast, smoked paprika, mustard, honey and pepper.
 5. Pulse in short bursts until the mixture holds together when squeezed but still has some texture; do not overprocess.
-6. Scoop portions onto a lined tray or board with an ice cream scoop and press each into a patty, about 10 small ones in all.
-7. Bake the patties on a lined tray at 200°C for about 20 minutes, turning them halfway, until lightly browned and firm enough to lift with a spatula.
+6. Scoop portions onto a lined tray or board with an ice cream scoop and flatten each gently with your palm, about 10 small patties in all. Bigger patties need a little longer to cook.
+7. Cook them whichever way suits: bake on a lined tray at 200°C for 20–25 minutes, air fry in one layer at 190°C for 10–12 minutes, or cook in a lightly oiled nonstick pan over medium heat for 4–5 minutes a side. Turn them halfway in every case, until lightly browned and firm enough to lift with a spatula.
 8. Serve in buns or corn tortillas, or over a grain and vegetable bowl. They can also be cooked on a well-oiled grill over medium heat.
 9. Use certified gluten-free oats and chickpea miso for a gluten-free version.

@@ -308,9 +308,10 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 220°C.
 2. If you find tempeh strong-tasting, first simmer the blocks in water for 5 minutes (or microwave them covered in water), then drain and cool before cubing.
-3. Spread the tempeh cubes on a large nonstick baking tray, toss with the olive oil and garlic powder and bake for about 15 minutes until golden. Keep them in one layer so they crisp evenly, and watch small cubes, which brown faster.
-4. Cook the quinoa as the packet directs, fluff it and let it cool.
-5. Shake or whisk the peanut butter, tamari, honey, vinegar, sesame oil, ginger and lime juice together in a jar until smooth.
-6. To pack jars, share the dressing between four 700 ml jars, then layer in the carrot ribbons, red cabbage, quinoa, edamame, green onions, cilantro and peanuts. They keep 5 days in the fridge.
-7. To eat, tip a jar into a bowl and toss, or toss everything in a large bowl with the dressing and top with the tempeh. It is also good warm as a grain bowl: heat it in the microwave or a pan.
-8. Use between 340 g and 454 g tempeh, as you like, and season it with extra paprika, smoked paprika, chipotle, chili or onion powder if you want.
+3. Spread the tempeh cubes on a large rimmed nonstick baking tray, toss with the olive oil and garlic powder and bake for about 15 minutes until golden.
+4. Cook the quinoa as the packet directs, fluff it with a fork and let it cool.
+5. Shake or whisk the peanut butter, soy sauce, honey, vinegar, sesame oil, ginger and lime juice together in a jar or bowl until smooth.
+6. To pack jars, share the dressing between four 700 ml jars, then the carrot ribbons, and layer the red cabbage, quinoa, edamame, scallions, cilantro and peanuts on top. Close and refrigerate for up to 5 days.
+7. To eat, tip a jar upside down into a bowl and toss. Without jars, toss the salad and dressing together in a large bowl. Top with the tempeh.
+8. Use between 340 g and 454 g tempeh, as you like. Keep the cubes in one layer so they crisp evenly, and watch small cubes, which brown faster; extra paprika, smoked paprika, chipotle, chili or onion powder suit them too.
+9. Leftovers keep 5 days in a sealed container in the fridge, and are also good warm as a grain bowl: heat them in the microwave or a pan.

@@ -352,8 +352,8 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Cook the brown rice in plenty of boiling water until tender; drain.
-2. Let the cooked brown rice cool to room temperature.
-3. For the crispy tofu, if you want it, grate the tofu on the coarse side of a box grater, toss the shreds with the tamari, sambal oelek, garlic powder and nutritional yeast, spread them thinly on a lined tray and bake at 200°C for about 20 minutes, stirring halfway, until golden and crisp.
+2. Let the cooked brown rice cool.
+3. For the crispy tofu, if you want it, heat the oven to 220°C or an air fryer to 200°C. Grate the tofu on the coarse side of a box grater and toss the shreds with the low-sodium soy sauce, sambal oelek, nutritional yeast and garlic powder. Spread them thinly on a parchment-lined tray or in the basket and bake for 20–25 minutes, stirring halfway, or air fry for 12–15 minutes, shaking once or twice, until golden and crisp.
 4. Whizz the tahini, miso, sambal oelek, garlic, honey, lime juice and water in a blender until smooth, loosening with a little more water if it is too thick to drizzle.
 5. Share the rice between four bowls or lunch boxes and arrange the cabbage, cucumber, carrot and edamame over it.
 6. Add whichever toppings you like: sliced avocado, strips of nori, pickled ginger, scallions and sesame seeds, plus a quarter of the crispy tofu each, if made.

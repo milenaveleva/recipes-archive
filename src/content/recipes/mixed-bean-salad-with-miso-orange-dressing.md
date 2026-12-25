@@ -258,8 +258,9 @@ createdAt: "2026-12-25"
 
 1. Soak the kidney beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Tip the beans into a fine sieve, rinse them well and let them drain.
-3. Whisk the orange juice, vinegar, miso, honey, garlic and ginger in a bowl until smooth.
-4. Put the beans, green onion, cabbage, pepper and hemp hearts in a large bowl, pour over the dressing, scatter in the sesame seeds and pepper flakes and toss well.
+3. Whisk the orange juice, vinegar, miso, honey, garlic and ginger in a medium bowl until smooth.
+4. Put the beans, scallions, cabbage, pepper and hemp hearts in a large bowl, pour over the dressing, scatter in the sesame seeds and crushed red pepper and toss well.
 5. A mix of beans gives the best texture: chickpeas, black beans, kidney beans and lentils all work.
-6. Cut the vegetables small so each forkful has a bit of everything.
+6. Cut the pepper, cabbage and scallions small so each forkful has a bit of everything.
 7. The salad improves after an hour in the fridge, so it is a good one to make ahead.
+8. With a different dressing, add a squeeze of lemon juice or a splash of vinegar to keep the salad bright.

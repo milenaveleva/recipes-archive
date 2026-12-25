@@ -193,8 +193,9 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put the fruit in a small pan with the honey, vanilla, cinnamon, ginger and cloves and cook over medium heat for about 10 minutes, stirring now and then, until it softens and turns saucy.
-2. Mash it to the texture you like, or blend it smooth, and let it cool a little.
-3. Stir in the chia seeds and lemon juice (ground chia gives a smoother jam) and leave it for about 15 minutes to thicken. Taste and add more lemon if needed.
-4. Use whole small berries, or roughly chopped larger fruit such as strawberries, mango, peaches or pineapple, fresh or frozen.
-5. It keeps 5 days in a sealed jar in the fridge, or 3 months frozen.
+1. Put the blueberries in a small pan over medium-high heat and cook for about 10 minutes, mashing often with a potato masher or spatula, until softened and a little thickened.
+2. Tip the fruit into a heatproof bowl and let it cool for 5 minutes.
+3. Stir in the chia seeds with the lemon juice, honey, vanilla, cinnamon, ginger and cloves, and taste for sweetness and lemon. For a smoother jam, grind the chia seeds first and use about 1 tbsp plus 1 tsp of the ground seeds.
+4. When cool, spoon the jam into a jar and refrigerate for at least an hour to set before using.
+5. Use whole small berries, or roughly chopped larger fruit such as strawberries, mango, peaches or pineapple, fresh or frozen.
+6. It keeps 5 days in a sealed jar in the fridge, or 3 months frozen.

@@ -236,12 +236,12 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Heat the oven to 200°C and line a large baking tray with baking paper (or heat an air fryer to 190°C for the tofu).
-2. Halve the squash lengthways, scoop out the seeds and roast the halves cut side down on a separate tray for 40–50 minutes, until the flesh pulls into strands with a fork.
-3. Put the grated tofu in a bowl. Stir the tamari, nutritional yeast, chili powder, smoked paprika, chipotle, garlic powder and olive oil together, pour it over the tofu and rub it in with your hands until every crumb is coated.
-4. Spread the tofu thinly on the lined tray and bake for 15 minutes, toss, then bake about 10 minutes more until browned; finish under the grill for 2 minutes to crisp.
+1. Heat the oven to 200°C and line a large baking tray with baking paper, or heat an air fryer to 190°C.
+2. Halve the squash lengthways and scoop out the seeds. Brush the cut sides lightly with olive oil and grind over some pepper. Roast cut side down for about 40 minutes, or air fry cut side up for about 25 minutes, until the flesh is tender and pulls into strands with a fork.
+3. Put the grated tofu in a bowl. Stir the soy sauce and the rest of the olive oil with the nutritional yeast, garlic powder, smoked paprika, chili and chipotle powders, pour it over the tofu and rub it in with your hands until every crumb is coated.
+4. Spread the tofu thinly on the lined tray and bake for 15 minutes, toss, then bake about 10 minutes more until browned; finish under the grill for about 2 minutes to crisp.
 5. Warm the marinara in a large saucepan over medium heat until it simmers, stir in the tofu and simmer for 5 minutes.
 6. Spoon the sauce over the squash halves, season with pepper and scatter with basil.
-7. Use a large tray, or two, and keep the tofu in a shallow layer so it browns rather than steams.
+7. Use a large tray, or two, and keep the tofu in a shallow layer, tossing it often, so it browns rather than steams.
 8. For a meatier sauce, use 600 g tofu and increase the seasonings by half, keeping the marinara the same.
 9. The sauce keeps for 5 days in the fridge or 3 months frozen.

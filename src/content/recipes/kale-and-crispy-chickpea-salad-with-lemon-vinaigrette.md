@@ -328,10 +328,12 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Heat the oven to 200°C. Dry the chickpeas well in a towel, spread them on a tray and bake them plain for about 10 minutes, then toss them with the teaspoon of olive oil and bake about 10 minutes more until crisp. Toss with the paprika and garlic powder while hot.
-3. Meanwhile, rub the kale with a splash of the vinaigrette oil and leave it for 10 minutes to soften.
-4. Toss the sliced onion with the sesame seeds and sumac.
-5. For the vinaigrette, whisk the lemon juice and zest with the garlic, pepper, thyme, honey and mustard, then whisk in the remaining olive oil.
-6. Toss the kale, onion, chickpeas and vinaigrette together in a large bowl and scatter the seeds and hemp hearts over the top.
-7. To soften the onion's bite, soak the slices in water for 5 minutes first; sun-dried tomatoes or artichoke hearts can replace it.
-8. Massaging the kale ahead of time makes it more tender. The salad keeps in an airtight container in the fridge for up to 5 days.
+2. Heat the oven to 200°C. Pat the chickpeas dry with a clean towel, spread them on a large rimmed nonstick tray and bake them plain for 10 minutes.
+3. Toss the chickpeas with the teaspoon of olive oil and return them to the oven for about 10 minutes more, until crisp. While they are hot, toss them with the paprika and garlic powder.
+4. Meanwhile, rub the kale with a little of the extra-virgin olive oil and leave it for 10 minutes to soften.
+5. Toss the sliced onion with the sesame seeds and sumac.
+6. For the vinaigrette, whisk the lemon juice and zest with the garlic, pepper, thyme, honey and mustard, then add the remaining olive oil and whisk until it comes together.
+7. To serve, toss the softened kale, onion, chickpeas and vinaigrette together in a large bowl and scatter the sunflower seeds, pumpkin seeds and hemp hearts over the top.
+8. To soften the onion's bite, soak the slices in water for 5 minutes first; chopped marinated sun-dried tomatoes or artichoke hearts can replace it.
+9. Drying the chickpeas, baking them plain and only then oiling them is what makes them crisp. Massaging the kale ahead of time makes it more tender.
+10. The salad keeps in an airtight container in the fridge for up to 5 days.

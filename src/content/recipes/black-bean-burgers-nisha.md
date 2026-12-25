@@ -230,11 +230,11 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Heat the oven to 170°C. Spread the rinsed beans on a lined tray and bake for 15 minutes to dry them out, then let them cool a little.
+2. Heat the oven to 170°C. Spread the beans in one layer on a lined tray and bake for 15 minutes to dry them out, then let them cool a little.
 3. Meanwhile, cook the onion in a nonstick pan over medium heat with a splash of water or broth for 10–15 minutes, until deep brown and sweet.
 4. Pulse the oats in a food processor to a coarse flour.
-5. Add the beans, sun-dried tomatoes, onion, garlic powder, tomato paste, Worcestershire sauce, nutritional yeast, smoked paprika, cumin and pepper, and pulse only until the mixture clumps, keeping some texture.
-6. Scoop it into 6 even portions and press each into a patty.
-7. Bake the patties on a lined tray at 190°C for about 20 minutes, turning once, or brown them in a nonstick pan for a few minutes per side. Take care not to overcook them, which dries them out.
-8. Beans vary in moisture: if the mix crumbles, work in 1–2 tbsp water or broth before shaping. Firmer black soybeans usually need this, and the patties hold better chilled before cooking.
+5. Add the beans, browned onion, sun-dried tomatoes, tomato paste, garlic powder, nutritional yeast, Worcestershire sauce, cumin, smoked paprika and pepper, and pulse only until the mixture clumps, keeping some texture.
+6. Scoop it into 6 even mounds with a large ice-cream scoop and press each into a patty.
+7. Brush the patties lightly with oil if you like, then cook them one of these ways. Oven: bake at 200°C for about 25 minutes, turning halfway, until browned and firm. Air fryer: 12–15 minutes at 190°C, turning halfway, until crisp. Pan: brown them in a lightly oiled nonstick pan over medium heat for 4–5 minutes a side. Grill: cook on a well-oiled grill or griddle pan over medium heat for 4–5 minutes a side, turning only once they lift away cleanly; chilling the patties for 30–60 minutes first helps them hold together.
+8. Beans vary in moisture: if the mix crumbles, work in 1–2 tbsp water or broth before shaping. Firmer black soybeans usually need this, and the patties hold better chilled before cooking. Don't overbake them, which dries them out.
 9. One serving is two patties.

@@ -253,14 +253,13 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Soak the black beans in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
-2. Heat the oven to 175°C.
+2. Heat the oven to 180°C.
 3. Whisk the almond flour, cocoa and baking powder together in a large bowl, breaking up any lumps.
-4. Blend the beans, dates, vanilla and water on high until completely smooth.
+4. Drain the beans well so the batter is not watery, then blend them with the dates, vanilla and water on high until completely smooth.
 5. Scrape the purée into the dry ingredients and mix quickly until evenly combined, then fold in the walnuts.
 6. Spread the batter in a greased or lined 20 cm square tin and bake straight away for about 35 minutes, until the top springs back lightly; it firms as it cools.
-7. For the optional topping, mash the raspberries with the water, stir in the chia seeds and protein powder, sweeten with honey and leave for about 10 minutes to thicken.
+7. For the optional topping, warm the raspberries and water in a small pan over medium heat for about 3 minutes, mashing as they soften. Stir in the chia seeds, cook for 1 minute, then take the pan off the heat. When it has cooled a little, stir in the protein powder, adding a splash of water if needed, sweeten with the honey and leave it to thicken.
 8. Cool the brownies before spreading on the topping and cutting.
-9. Drain the beans well so the batter is not watery.
-10. Prunes can take the place of the dates.
-11. For nut-free brownies, use pumpkin seeds and oat flour in place of the walnuts and almond flour.
-12. For sweeter brownies, blend 1–2 tablespoons of honey in with the beans.
+9. Prunes can take the place of the dates.
+10. For nut-free brownies, use pumpkin seeds and oat flour in place of the walnuts and almond flour.
+11. For sweeter brownies, blend 1–2 tablespoons of honey in with the beans.

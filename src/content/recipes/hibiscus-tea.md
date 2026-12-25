@@ -82,7 +82,8 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Warm: heat the water to about 77°C, pour it over the petals and leave them to steep for about 5 minutes, then strain.
-2. Cold: stir the petals into cold water and leave the jug in the fridge for a few hours, until deep red, then strain.
-3. For a softer, rounder cup, brew with coconut water, or add fresh mint, lemon verbena or a few slices of ginger.
-4. The petals and the tea stain clothes, worktops and plastic containers, so handle them with care.
+1. Cold: put the petals in a tea infuser set in a mug, fill the mug with cold water and leave it for at least 20 minutes, until the water is bright red. Chilled overnight, it turns deeper in colour and flavour.
+2. Warm: heat the water to about 77°C, pour it over the petals and leave them to steep for 3–5 minutes, then strain.
+3. For a softer, rounder drink, brew with coconut water, or add fresh mint, lemon verbena or a few slices of ginger.
+4. Like other sour drinks, it is kind to your teeth to rinse with water afterwards and wait an hour before brushing; a straw helps too.
+5. The petals and the tea stain clothes, worktops and plastic containers, so handle them with care.

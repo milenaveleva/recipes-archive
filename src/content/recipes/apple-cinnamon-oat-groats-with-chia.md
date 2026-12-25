@@ -226,10 +226,10 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put the rinsed groats in a large pan with the soy milk, water, cinnamon, cloves and cardamom and bring to the boil.
-2. Lower the heat, cover and simmer for about 40 minutes, stirring now and then and adding a splash more milk or water if it thickens too much, until the groats are tender.
-3. Stir in the apples and dates and cook a few minutes more, until the apple softens.
-4. Take off the heat, fish out the cardamom pods and stir in the chia, flax and hemp. Let it stand for 5 minutes to thicken before serving.
-5. The porridge freezes well for up to 3 months, with or without the fruit and seeds; add them when reheating if you froze the plain oats.
+1. To cook the groats in a pressure cooker, put about 480 ml of the soy milk, the water and the rinsed groats in the pot, stir, seal and cook at high pressure for 18 minutes. Let the pressure drop on its own for 8–10 minutes, release the rest, then tip the groats into a large pan.
+2. To cook them on the stove instead, combine about 480 ml of the soy milk, the water and the groats in a large pan, bring to a simmer over medium-high heat, then turn the heat to low and cook for about 30 minutes, stirring now and then, until tender but still a little chewy.
+3. Add the apples, dates, cinnamon, cloves and the remaining soy milk to the cooked groats and stir. Cover and cook for about 10 minutes, stirring often, until the apple softens; add a splash more water if it gets too thick.
+4. Grind the chia seeds and the cardamom pods together in a spice or coffee grinder. Stir them into the porridge with the flaxseed meal and hemp hearts and cook for 1–2 minutes more, until creamy.
+5. The porridge freezes well for up to 3 months, with or without the fruit and seeds; add them when reheating if you froze the plain oats. Halve the recipe for a smaller batch.
 6. Use more water and less milk for a lighter porridge, and partly blend it with a stick blender for an extra-creamy texture.
 7. Leave the apple skins on.

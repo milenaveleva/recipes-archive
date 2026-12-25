@@ -290,11 +290,11 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Boil the lentils as the packet directs and drain them well.
-2. For crunchier lentils, heat the oven to 220°C, spread them on a large non-stick tray, sprinkle with the paprika and garlic powder and a little of the olive oil, and roast for about 15 minutes, shaking the tray halfway. Let them cool.
+2. For crunchier lentils, heat the oven to 220°C, spread them on a large rimmed nonstick tray, add the paprika, garlic powder and a little of the olive oil, toss to coat and roast for about 15 minutes, tossing halfway. Let them cool.
 3. Cook the farro as the packet says, fluff it with a fork and let it cool too.
 4. Whisk the remaining olive oil with the lemon juice and zest, garlic, honey and mustard, and season with pepper, adding more honey if you want it sweeter.
 5. Line up three 1-litre jars. Into each, spoon about 4 1/2 tbsp of dressing, then layer in a third of the cucumber, pepper, onion, celery, lentils, farro, peanuts and parsley, in that order. Close and refrigerate for up to 5 days.
-6. To serve, shake a jar out into a bowl and toss; each jar feeds two.
+6. To serve, shake a jar out into a bowl, toss, and add more lemon juice and pepper to taste; each jar feeds two.
 7. Brown lentils work too, though they turn softer. Spread the lentils in one layer when roasting so they crisp evenly.
-8. For a gluten-free version, use about 4 cups of cooked quinoa in place of the farro.
+8. For a gluten-free version, use about 740 g cooked quinoa in place of the farro.
 9. Without jars, toss everything together in a large bowl and keep it covered in the fridge for up to 4 days.

@@ -224,12 +224,12 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Heat the oven to 200°C (or use a large non-stick frying pan instead).
-2. Warm the tortillas so they bend without cracking, brush one side of each with a little olive oil and lay them oiled side down on a non-stick baking tray.
+1. Heat the oven to 200°C, or use a large nonstick frying pan instead.
+2. Warm the tortillas so they bend without cracking, brush one side of each with a little olive oil and lay them oiled side down on a nonstick baking tray.
 3. Spoon the walnut taco filling over one half of each tortilla and fold the other half across. Set a second baking tray on top to keep the tacos pressed shut.
 4. Bake on the middle shelf for 10 minutes, then lift off the top tray, turn the tacos and give them about 10 minutes more, until as crisp as you like.
-5. To cook them in a pan instead, fry them in batches over medium heat with a light film of olive oil, turning once, until both sides are golden.
-6. For the crema, blend the avocado, yogurt, garlic, jalapeño, cilantro and lime juice in a food processor until smooth, adding a splash of olive oil or water to loosen it. Season with pepper and more lime.
+5. To cook them in a pan instead, warm a little olive oil in a large nonstick pan over medium-high heat and add the folded tacos in batches, with room to turn them. Press them down with a spatula and cook about 7 minutes until the undersides are crisp, then turn and cook about 5 minutes more.
+6. For the crema, put the avocado, garlic, jalapeño, cilantro, yogurt and lime juice in a food processor and blend until smooth, adding the olive oil or a splash of water to loosen it. Finish with pepper and more lime.
 7. The tofu taco filling works in place of the walnut one.
 8. Make a big batch of the filling ahead and fold and bake tacos whenever you need them.
 9. Baked tacos keep for up to 5 days in the fridge or 3 months in the freezer; reheat them at about 180°C until hot through.

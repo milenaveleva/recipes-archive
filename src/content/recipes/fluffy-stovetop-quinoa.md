@@ -128,8 +128,10 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Rinse the quinoa in a fine sieve under running water for at least 30 seconds, until the water runs clear, and drain.
-2. Put it in a saucepan with 480 ml water and bring to the boil. Turn the heat to low, cover and simmer for about 15 minutes until the water has been absorbed.
-3. Take it off the heat, leave it covered for 5 minutes, then fluff it with a fork.
-4. For more flavour, toast the rinsed quinoa in the dry pan first, cook it in vegetable broth instead of water and add a bay leaf.
-5. In a rice cooker or Instant Pot with a stainless-steel liner, oil the liner first to stop sticking.
-6. Keep cooked quinoa in the fridge for up to 5 days or freeze it for up to 3 months.
+2. On the stove: put it in a saucepan with 415 ml water and bring to a gentle boil over medium-high heat. Turn the heat down to a simmer, cover tightly and cook for 7 minutes, then lift the lid, stir and cook covered for 7 minutes more. Take it off the heat, leave it covered for 5 minutes, then fluff it with a fork.
+3. In a rice cooker: add the quinoa with 270 ml water and cook on the white rice setting. If some grains are still closed and it looks dry, add 1–2 tbsp water and run it again until it switches off.
+4. In an Instant Pot: add the quinoa with 360 ml water, seal and cook on high pressure for 1 minute. Let the pressure drop on its own for 10 minutes, release the rest and fluff.
+5. In the microwave: put the quinoa and 480 ml water in a lidded microwave-safe bowl, make sure all the grains are under water, cover and cook on high for 6 minutes. Stir and cook 4 minutes more, then in 1-minute bursts if needed until done. Leave covered for 5 minutes and fluff.
+6. For more flavour, toast the rinsed quinoa in the dry pan first, cook it in vegetable broth instead of water and add a bay leaf.
+7. In a rice cooker or Instant Pot with a stainless-steel liner, oil the liner or add a few drops of oil to the water to stop sticking; a nonstick liner needs none.
+8. Keep cooked quinoa in the fridge for up to 5 days or freeze it for up to 3 months.

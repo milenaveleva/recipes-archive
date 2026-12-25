@@ -234,6 +234,6 @@ createdAt: "2026-12-25"
 2. While the oats cook, stir the chia seeds, oat milk and vanilla together in a large bowl, wait 5 minutes and stir again so no clumps form, then leave it to thicken.
 3. Chop the dates and pumpkin seeds together on a board until they clump into a sticky crumble.
 4. Grate the apples coarsely, skin and all.
-5. Mix the drained oats into the chia, then fold in the date crumble, hemp hearts, yogurt, cinnamon, grated apple and lemon zest if using. Loosen with a splash more oat milk if it is too thick.
-6. Already-cooked oats work too: use about 1½ cups of cooked oats in place of the dry ones. Rolled oats or oat groats can stand in for steel-cut.
+5. Let the oats cool, then mix them into the chia and fold in the date crumble, hemp hearts, yogurt, cinnamon, grated apple and lemon zest. Loosen with a splash more oat milk if it is too thick.
+6. Already-cooked oats work too: use about 240 g of cooked oats in place of the dry ones. Rolled oats or oat groats can stand in for steel-cut.
 7. The grated apple weeps juice as the bowl sits overnight and thins it out; for a thicker result keep the apple aside and stir it in just before eating.
