@@ -52,7 +52,7 @@ const hasNutritionPanel =
   Object.values(data.nutrition.perServing).some((v) => v != null);
 // The floating rail collects every nutrition figure — score medallions and the
 // per-serving panel — so it appears whenever either has something to show.
-const hasNutritionRail = hasScores || hasNutritionPanel;
+const hasNutritionRail = hasNutritionPanel;
 // A serialized body opens with its own "## Method" heading; render a template
 // one only for a body that carries none (e.g. a prose-only method with no
 // numbered steps) so the page shows exactly one Method heading.
@@ -188,6 +188,13 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
         you scroll past the picture (`xl:sticky`). The rail spans every row so
         its inner card travels the full height of the recipe. Below xl it
         collapses into the single-column flow, right under the image. */}
+    {
+      hasScores && (
+        <section class="mt-8" aria-label="Nutrition scores">
+          <LiveScores nutrition={data.nutrition!} course={data.course} part="dials" client:load />
+        </section>
+      )
+    }
     <div
       class:list={[
         'mt-8',
@@ -239,10 +246,10 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
         </div>
       </div>
 
-      {/* Scores render last in the DOM so that below xl — where the grid
-          collapses to a single column — the recipe itself leads and the score
-          wall follows it. At xl the explicit column/row placement lifts this
-          aside back into the sticky right-hand rail level with the image. */}
+      {/* The nutrition facts render last in the DOM so that below xl — where the
+          grid collapses to a single column — the recipe itself leads and the facts
+          follow it. At xl the explicit column/row placement lifts this aside back
+          into the sticky right-hand rail level with the image. */}
       {
         hasNutritionRail && (
           <aside
@@ -251,15 +258,9 @@ const lab = labDataFor({ ...data, ingredients: data.ingredients as unknown as Re
           >
             <div class="xl:sticky xl:top-24">
               <h2 id="scores-heading" class="sr-only">
-                Nutrition scores &amp; facts
+                Nutrition facts
               </h2>
-              <LiveScores
-                nutrition={data.nutrition!}
-                course={data.course}
-                showScores={hasScores}
-                showPanel={hasNutritionPanel}
-                client:load
-              />
+              <LiveScores nutrition={data.nutrition!} course={data.course} part="facts" client:load />
             </div>
           </aside>
         )

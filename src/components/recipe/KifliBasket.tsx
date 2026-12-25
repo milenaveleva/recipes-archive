@@ -142,14 +142,14 @@ export default function KifliBasket({ slug, title, servings, lines, terms }: Pro
   };
   const panelOpen = local && phase.kind !== 'idle';
 
-  // Same look as the page's Edit / Delete floating buttons (Fab.astro, default tone).
+  // Same shape as the page's Edit / Delete floating buttons (Fab.astro), in green so it stands apart.
   return (
     <div className="relative">
       <button
         type="button"
         aria-label={label}
         onClick={onFab}
-        className="group relative flex h-14 w-14 items-center justify-center rounded-full bg-ink text-paper no-underline shadow-xl shadow-ink/25 ring-1 ring-ink/10 transition-[transform,background-color] duration-200 hover:scale-110 hover:bg-spice active:scale-95"
+        className="group relative flex h-14 w-14 items-center justify-center rounded-full bg-band-good text-paper no-underline shadow-xl shadow-band-good/25 ring-1 ring-band-good/20 transition-[transform,background-color] duration-200 hover:scale-110 hover:bg-spice active:scale-95"
       >
         <span className="pointer-events-none absolute right-full mr-3 hidden whitespace-nowrap rounded-full bg-ink px-3 py-1.5 font-ui text-xs text-paper opacity-0 shadow-md transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100 sm:block">
           {label}
