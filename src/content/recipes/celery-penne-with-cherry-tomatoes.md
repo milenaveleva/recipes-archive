@@ -89,7 +89,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 60
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 20 g parsley, fresh
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 474
-    energyKj: 1982
-    protein_g: 17.8
-    fat_g: 18
-    satFat_g: 4.2
+    energyKcal: 477
+    energyKj: 1996
+    protein_g: 18.2
+    fat_g: 18.4
+    satFat_g: 4.6
     carbs_g: 65.6
     fiber_g: 9.9
-    sugar_g: 5.5
-    sodium_mg: 246
-    availableCarb_g: 54.9
+    sugar_g: 5.6
+    sodium_mg: 324
+    availableCarb_g: 55
   glycemic:
     gi: 48
     gl: 26
@@ -123,8 +123,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 93
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35
-    nr: 41.8
-    lim: 6.7
+    nrf: 34.1
+    nr: 41.9
+    lim: 7.8
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0
-      sodium: 2.3
+      sodium: 3
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -150,30 +150,30 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
       - name: "Parmesan"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 120
+    selenium: 121
     manganese: 112
     vitK: 94
     copper: 49
     niacin: 32
-    phosphorus: 30
-    zinc: 28
+    phosphorus: 31
+    zinc: 29
     vitC: 27
     magnesium: 27
     thiamin: 23
     pantothenicAcid: 20
+    calcium: 20
     riboflavin: 19
     folate: 19
-    calcium: 19
     vitB6: 18
     iron: 18
     vitE: 16
     potassium: 11
   processing:
-    minimallyProcessedPct: 87.6
+    minimallyProcessedPct: 87
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,17 +181,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.679
+    load: 6.682
     ratios:
       oligos: 2.626
       fructose: 1.607
       polyols: 3.751
-      lactose: 0.017
+      lactose: 0.023
     perServing:
       fructan_g: 0.54
       gos_g: 0.041
       excessFructose_g: 0.241
-      lactose_g: 0.017
+      lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0.75
     method: FODMAP v1 (Varney 2017 cut-offs)

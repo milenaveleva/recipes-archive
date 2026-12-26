@@ -93,20 +93,20 @@ ingredients:
     item: Parmesan, grated
     note: optional
     grams: 25
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 389
-    energyKj: 1629
-    protein_g: 9.6
-    fat_g: 16.8
-    satFat_g: 3.2
+    energyKcal: 391
+    energyKj: 1635
+    protein_g: 9.7
+    fat_g: 17
+    satFat_g: 3.3
     carbs_g: 52.7
     fiber_g: 5.8
-    sugar_g: 10.2
-    sodium_mg: 354
+    sugar_g: 10.3
+    sodium_mg: 387
     availableCarb_g: 46.9
   glycemic:
     gi: 52
@@ -117,8 +117,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -130,13 +130,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.4
-    nr: 42.5
-    lim: 8.1
+    nrf: 34
+    nr: 42.6
+    lim: 8.6
     penalties:
-      satFat: 4.1
-      freeSugar: 0.1
-      sodium: 4
+      satFat: 4.2
+      freeSugar: 0
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -153,13 +153,13 @@ nutrition:
     vitE: 16
     potassium: 14
     manganese: 14
+    magnesium: 13
     copper: 13
-    magnesium: 12
     folate: 11
-    calcium: 10
+    calcium: 11
     iron: 10
   processing:
-    minimallyProcessedPct: 42.3
+    minimallyProcessedPct: 42.1
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -167,17 +167,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.344
+    load: 6.345
     ratios:
       oligos: 4.498
       fructose: 3.684
       polyols: 0
-      lactose: 0.007
+      lactose: 0.009
     perServing:
       fructan_g: 0.879
       gos_g: 0.02
       excessFructose_g: 0.553
-      lactose_g: 0.007
+      lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

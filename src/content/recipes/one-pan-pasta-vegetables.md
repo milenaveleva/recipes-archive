@@ -109,7 +109,7 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 85
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lemon juice
@@ -150,15 +150,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 452
-    energyKj: 1893
-    protein_g: 17.6
-    fat_g: 16.3
-    satFat_g: 3.9
+    energyKcal: 456
+    energyKj: 1907
+    protein_g: 17.9
+    fat_g: 16.6
+    satFat_g: 4.3
     carbs_g: 64.8
     fiber_g: 9.5
-    sugar_g: 5.1
-    sodium_mg: 189
+    sugar_g: 5.2
+    sodium_mg: 262
     availableCarb_g: 55.2
   glycemic:
     gi: 48
@@ -182,13 +182,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.7
-    nr: 46.8
-    lim: 6.2
+    nrf: 39.7
+    nr: 47
+    lim: 7.2
     penalties:
-      satFat: 4.3
+      satFat: 4.7
       freeSugar: 0.1
-      sodium: 1.8
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
@@ -196,7 +196,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 13
       - name: "Parmesan"
-        pct: 12
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -206,20 +206,20 @@ nutrition:
     copper: 49
     vitC: 36
     niacin: 32
-    phosphorus: 29
+    phosphorus: 30
+    zinc: 28
     magnesium: 27
-    zinc: 27
     thiamin: 23
     vitA: 21
     riboflavin: 21
-    calcium: 20
+    calcium: 21
     vitB6: 18
     pantothenicAcid: 17
     vitE: 16
     folate: 16
     iron: 16
   processing:
-    minimallyProcessedPct: 87.7
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,17 +227,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.457
+    load: 2.46
     ratios:
       oligos: 1.503
       fructose: 1.5
       polyols: 0.199
-      lactose: 0.016
+      lactose: 0.021
     perServing:
       fructan_g: 0.318
       gos_g: 0.038
       excessFructose_g: 0.225
-      lactose_g: 0.016
+      lactose_g: 0.021
       sorbitol_g: 0.019
       mannitol_g: 0.02
     method: FODMAP v1 (Varney 2017 cut-offs)

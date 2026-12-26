@@ -64,7 +64,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -104,16 +104,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 915
-    energyKj: 3830
-    protein_g: 35.6
-    fat_g: 47.9
-    satFat_g: 9.1
-    carbs_g: 101.9
+    energyKcal: 921
+    energyKj: 3854
+    protein_g: 36.1
+    fat_g: 48.5
+    satFat_g: 9.7
+    carbs_g: 102
     fiber_g: 19.2
-    sugar_g: 26.1
-    sodium_mg: 413
-    availableCarb_g: 81.9
+    sugar_g: 26.3
+    sodium_mg: 543
+    availableCarb_g: 82
   glycemic:
     gi: 57
     gl: 46
@@ -124,7 +124,7 @@ nutrition:
     measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -136,13 +136,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.6
-    nr: 71.7
-    lim: 7
+    nrf: 63.7
+    nr: 71.6
+    lim: 7.9
     penalties:
-      satFat: 4.9
+      satFat: 5.3
       freeSugar: 0.1
-      sodium: 2
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "farro"
@@ -159,24 +159,24 @@ nutrition:
     manganese: 167
     copper: 142
     vitE: 77
-    magnesium: 70
-    phosphorus: 66
+    magnesium: 71
+    phosphorus: 67
     riboflavin: 65
     niacin: 65
     pantothenicAcid: 58
-    zinc: 57
+    zinc: 58
     potassium: 56
     thiamin: 54
     folate: 51
     iron: 51
     vitB6: 46
-    calcium: 43
-    selenium: 43
-    vitA: 18
+    calcium: 44
+    selenium: 44
+    vitA: 19
     choline: 18
-    vitB12: 13
+    vitB12: 15
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 88.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,17 +184,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.369
+    load: 31.374
     ratios:
       oligos: 8.715
       fructose: 22.788
       polyols: 4
-      lactose: 0.448
+      lactose: 0.457
     perServing:
       fructan_g: 1.462
       gos_g: 0.691
       excessFructose_g: 3.418
-      lactose_g: 0.448
+      lactose_g: 0.457
       sorbitol_g: 0.8
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

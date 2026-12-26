@@ -29,7 +29,7 @@ ingredients:
     quantity: 6
     item: corn tortillas
     grams: 150
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: baked
   - raw: 1 mango
@@ -105,30 +105,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 904
-    energyKj: 3782
+    energyKcal: 907
+    energyKj: 3795
     protein_g: 30.3
-    fat_g: 62.7
-    satFat_g: 25
-    carbs_g: 60.9
-    fiber_g: 10.9
-    sugar_g: 18.6
-    sodium_mg: 1280
-    availableCarb_g: 50
+    fat_g: 62.5
+    satFat_g: 24.9
+    carbs_g: 62.4
+    fiber_g: 10.1
+    sugar_g: 17.9
+    sodium_mg: 1255
+    availableCarb_g: 52.3
   glycemic:
     gi: 42
-    gl: 21
+    gl: 22
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 10
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.84
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -137,14 +137,14 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.4
-    nr: 39.5
-    lim: 20.1
+    nrf: 19.5
+    nr: 39.3
+    lim: 19.8
     penalties:
-      satFat: 13.8
+      satFat: 13.7
       freeSugar: 0.1
-      sodium: 6.2
-    coverage: 1
+      sodium: 6
+    coverage: 0.84
     energySources:
       - name: "halloumi"
         pct: 38
@@ -155,28 +155,28 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    calcium: 74
     phosphorus: 73
-    calcium: 68
+    folate: 64
     vitC: 60
-    selenium: 54
     copper: 50
+    selenium: 45
     vitK: 43
-    zinc: 42
-    vitE: 36
+    zinc: 39
     riboflavin: 36
+    vitE: 35
     vitA: 34
     vitB6: 34
-    pantothenicAcid: 31
-    folate: 31
-    magnesium: 30
-    manganese: 24
+    pantothenicAcid: 32
+    magnesium: 28
+    manganese: 26
     vitB12: 21
     niacin: 20
-    potassium: 19
-    thiamin: 16
+    potassium: 18
+    thiamin: 17
     iron: 11
   processing:
-    minimallyProcessedPct: 43.6
+    minimallyProcessedPct: 43.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -202,7 +202,6 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

@@ -81,7 +81,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 200
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: boiled
   - raw: 4 sprigs fresh thyme
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 617
-    energyKj: 2583
-    protein_g: 33.8
-    fat_g: 22.9
-    satFat_g: 8.9
-    carbs_g: 75.6
+    energyKcal: 629
+    energyKj: 2631
+    protein_g: 34.9
+    fat_g: 24.1
+    satFat_g: 10.2
+    carbs_g: 75.7
     fiber_g: 12
-    sugar_g: 7.9
-    sodium_mg: 1024
-    availableCarb_g: 63.3
+    sugar_g: 8.3
+    sodium_mg: 1284
+    availableCarb_g: 63.4
   glycemic:
     gi: 48
     gl: 30
@@ -129,51 +129,51 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 28.2
-    nr: 42.8
-    lim: 14.5
+    nrf: 26
+    nr: 43.1
+    lim: 17.1
     penalties:
-      satFat: 7.2
+      satFat: 8.1
       freeSugar: 0.1
-      sodium: 7.2
+      sodium: 8.9
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
-        pct: 46
+        pct: 45
       - name: "Parmesan cheese"
-        pct: 32
+        pct: 33
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 143
+    selenium: 144
     manganese: 122
     copper: 76
-    niacin: 60
-    phosphorus: 60
-    riboflavin: 52
-    pantothenicAcid: 49
-    calcium: 49
-    zinc: 46
+    phosphorus: 62
+    niacin: 61
+    riboflavin: 53
+    calcium: 52
+    pantothenicAcid: 50
+    zinc: 48
     vitB6: 35
-    magnesium: 33
+    magnesium: 34
     thiamin: 31
     iron: 25
     folate: 19
+    vitB12: 16
     potassium: 16
-    vitA: 14
-    vitB12: 14
+    vitA: 15
     vitE: 11
   processing:
-    minimallyProcessedPct: 67.1
+    minimallyProcessedPct: 65.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -181,17 +181,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 24.813
+    load: 24.823
     ratios:
       oligos: 23.929
       fructose: 1.151
       polyols: 0.562
-      lactose: 0.055
+      lactose: 0.075
     perServing:
       fructan_g: 4.711
       gos_g: 0.13
       excessFructose_g: 0.173
-      lactose_g: 0.055
+      lactose_g: 0.075
       sorbitol_g: 0.041
       mannitol_g: 0.184
     method: FODMAP v1 (Varney 2017 cut-offs)

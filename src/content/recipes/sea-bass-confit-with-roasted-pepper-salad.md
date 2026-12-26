@@ -117,7 +117,7 @@ ingredients:
     unit: g
     item: black olives
     grams: 200
-    fdcId: 86000251
+    fdcId: 82013032
     matchConfidence: high
     cooking: raw
   - raw: 45 ml lemon juice
@@ -152,24 +152,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 612
-    energyKj: 2563
-    protein_g: 32.1
+    energyKcal: 614
+    energyKj: 2570
+    protein_g: 32.5
     fat_g: 41.8
     satFat_g: 6.1
-    carbs_g: 31.8
+    carbs_g: 34.6
     fiber_g: 10.6
     sugar_g: 16.5
     sodium_mg: 813
-    availableCarb_g: 21.1
+    availableCarb_g: 22.5
   glycemic:
-    gi: 16
+    gi: 15
     gl: 3
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 11
+    measuredGiPct: 10
   nutriScore:
     grade: A
     points: -1
@@ -177,21 +177,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 9
     band: excellent
-    nrf: 115.3
-    nr: 126.9
-    lim: 11.7
+    nrf: 121.7
+    nr: 133.4
+    lim: 11.6
     penalties:
       satFat: 5
       freeSugar: 0.9
       sodium: 5.8
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "black olives"
         pct: 28
@@ -203,29 +203,29 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 447
-    vitK: 118
+    vitK: 119
+    vitE: 103
     selenium: 101
-    vitB6: 89
-    vitE: 62
+    vitB6: 91
     iron: 61
+    copper: 44
     riboflavin: 43
-    vitA: 40
+    vitA: 42
     vitD: 38
+    pantothenicAcid: 35
     niacin: 34
-    pantothenicAcid: 34
+    phosphorus: 32
     folate: 31
-    phosphorus: 31
+    thiamin: 29
+    manganese: 29
     magnesium: 28
-    thiamin: 27
-    manganese: 26
     potassium: 25
-    copper: 24
     choline: 19
     vitB12: 17
-    zinc: 13
-    calcium: 12
+    zinc: 14
+    calcium: 10
   processing:
-    minimallyProcessedPct: 72
+    minimallyProcessedPct: 71.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -258,7 +258,6 @@ nutrition:
     - Livsmedelsverket Swedish food composition database
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

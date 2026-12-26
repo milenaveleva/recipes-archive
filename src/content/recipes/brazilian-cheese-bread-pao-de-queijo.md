@@ -59,20 +59,20 @@ ingredients:
     unit: g
     item: grated parmesan
     grams: 100
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 460
-    energyKj: 1926
-    protein_g: 10.8
-    fat_g: 21.6
-    satFat_g: 5.6
+    energyKcal: 466
+    energyKj: 1951
+    protein_g: 11.3
+    fat_g: 22.2
+    satFat_g: 6.2
     carbs_g: 57.6
     fiber_g: 0
-    sugar_g: 1.2
-    sodium_mg: 323
+    sugar_g: 1.4
+    sodium_mg: 453
     availableCarb_g: 57.6
   glycemic:
     gi: 59
@@ -83,8 +83,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 4
   nutriScore:
-    grade: C
-    points: 5
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -95,32 +95,32 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 12.5
-    nr: 21.6
-    lim: 9.1
+    nrf: 11.3
+    nr: 22.1
+    lim: 10.9
     penalties:
-      satFat: 6
+      satFat: 6.6
       freeSugar: 0
-      sodium: 3
+      sodium: 4.2
     coverage: 0.57
     energySources:
       - name: "tapioca starch"
         pct: 45
       - name: "sunflower oil"
-        pct: 27
+        pct: 26
       - name: "grated parmesan"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 40
-    calcium: 23
-    selenium: 17
-    phosphorus: 16
+    calcium: 25
+    selenium: 18
+    phosphorus: 17
+    vitB12: 12
     riboflavin: 11
-    vitB12: 11
   processing:
-    minimallyProcessedPct: 75.6
+    minimallyProcessedPct: 74.7
     ultraProcessedPct: 3.1
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -128,17 +128,17 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.087
+    load: 0.092
     ratios:
       oligos: 0.073
       fructose: 0
       polyols: 0
-      lactose: 0.028
+      lactose: 0.038
     perServing:
       fructan_g: 0.012
       gos_g: 0.01
       excessFructose_g: 0
-      lactose_g: 0.028
+      lactose_g: 0.038
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

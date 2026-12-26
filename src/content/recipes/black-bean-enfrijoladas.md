@@ -77,7 +77,7 @@ ingredients:
     quantity: 8
     item: corn tortillas
     grams: 200
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: fried
   - raw: 100 g feta cheese
@@ -136,46 +136,46 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1787
+    energyKcal: 429
+    energyKj: 1795
     protein_g: 15.4
-    fat_g: 20.5
-    satFat_g: 5.8
-    carbs_g: 48.6
-    fiber_g: 10.5
-    sugar_g: 3.8
-    sodium_mg: 499
-    availableCarb_g: 38.1
+    fat_g: 20.3
+    satFat_g: 5.7
+    carbs_g: 49.6
+    fiber_g: 9.9
+    sugar_g: 3.4
+    sodium_mg: 482
+    availableCarb_g: 39.7
   glycemic:
     gi: 43
-    gl: 16
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 52
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.82
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
     score: 4
     band: low
-    nrf: 31.7
-    nr: 43.6
-    lim: 12
+    nrf: 31.8
+    nr: 43.4
+    lim: 11.6
     penalties:
-      satFat: 6.8
+      satFat: 6.7
       freeSugar: 0.1
-      sodium: 5.1
-    coverage: 1
+      sodium: 4.9
+    coverage: 0.82
     energySources:
       - name: "corn tortillas"
         pct: 26
@@ -186,27 +186,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    folate: 50
     copper: 44
     phosphorus: 32
-    manganese: 29
+    manganese: 31
     riboflavin: 27
-    folate: 27
-    vitE: 26
     vitB6: 26
-    thiamin: 24
-    magnesium: 23
-    pantothenicAcid: 21
-    zinc: 21
+    vitE: 25
+    thiamin: 25
+    pantothenicAcid: 22
+    magnesium: 22
+    calcium: 20
     iron: 20
+    zinc: 20
     vitB12: 18
     vitK: 16
-    calcium: 16
     potassium: 16
-    selenium: 16
     vitC: 13
     niacin: 13
+    selenium: 10
   processing:
-    minimallyProcessedPct: 56.1
+    minimallyProcessedPct: 55.8
     ultraProcessedPct: 2.6
     band: moderately-processed
     method: NOVA (energy-weighted)

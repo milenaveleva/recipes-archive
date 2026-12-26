@@ -20,7 +20,7 @@ ingredients:
     quantity: 4
     item: corn tortillas
     grams: 76
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: fried
   - raw: 4 eggs
@@ -83,30 +83,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1335
+    energyKcal: 320
+    energyKj: 1338
     protein_g: 17
     fat_g: 22.3
     satFat_g: 9
-    carbs_g: 13.1
-    fiber_g: 2.5
-    sugar_g: 3
-    sodium_mg: 256
-    availableCarb_g: 10.7
+    carbs_g: 13.5
+    fiber_g: 2.3
+    sugar_g: 2.8
+    sodium_mg: 249
+    availableCarb_g: 11.2
   glycemic:
-    gi: 29
+    gi: 30
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 85
   nutriScore:
     grade: C
     points: 4
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.9
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -115,41 +115,41 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
+    nrf: 22.2
     nr: 39.7
-    lim: 17.7
+    lim: 17.5
     penalties:
       satFat: 14.1
       freeSugar: 0
-      sodium: 3.5
-    coverage: 1
+      sodium: 3.4
+    coverage: 0.9
     energySources:
       - name: "mozzarella"
         pct: 32
       - name: "macadamia dukkah"
-        pct: 24
+        pct: 23
       - name: "eggs"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB12: 49
-    selenium: 38
     vitK: 37
     riboflavin: 35
+    selenium: 35
     phosphorus: 26
     vitA: 25
-    manganese: 24
+    manganese: 25
     choline: 23
     zinc: 21
-    pantothenicAcid: 18
-    calcium: 18
+    calcium: 20
+    pantothenicAcid: 19
+    folate: 18
     copper: 14
     vitB6: 13
     magnesium: 11
-    folate: 10
   processing:
-    minimallyProcessedPct: 54.8
+    minimallyProcessedPct: 54.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -177,7 +177,6 @@ nutrition:
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)

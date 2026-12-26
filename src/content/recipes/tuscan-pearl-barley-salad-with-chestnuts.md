@@ -69,7 +69,7 @@ ingredients:
     item: Parmesan
     note: shaved
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 3 tbsp extra virgin olive oil
@@ -104,15 +104,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 524
-    energyKj: 2194
-    protein_g: 16.1
-    fat_g: 15.5
-    satFat_g: 3.7
+    energyKcal: 527
+    energyKj: 2206
+    protein_g: 16.3
+    fat_g: 15.8
+    satFat_g: 4
     carbs_g: 84.4
     fiber_g: 8.8
-    sugar_g: 7.6
-    sodium_mg: 161
+    sugar_g: 7.7
+    sodium_mg: 226
     availableCarb_g: 75.6
   glycemic:
     gi: 51
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.6
-    nr: 32.5
-    lim: 4.9
+    nrf: 26.9
+    nr: 32.6
+    lim: 5.7
     penalties:
-      satFat: 3.5
+      satFat: 3.8
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "pearl barley"
-        pct: 51
+        pct: 50
       - name: "roasted chestnuts"
-        pct: 18
+        pct: 17
       - name: "extra virgin olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,20 +160,21 @@ nutrition:
     niacin: 53
     riboflavin: 38
     vitB6: 32
+    phosphorus: 31
     pantothenicAcid: 30
-    phosphorus: 30
     vitK: 26
     thiamin: 23
-    zinc: 22
-    magnesium: 21
+    zinc: 23
+    magnesium: 22
     potassium: 20
-    calcium: 17
+    calcium: 18
     iron: 16
     folate: 15
     vitC: 14
     vitE: 13
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 90.7
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,17 +182,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.414
+    load: 10.416
     ratios:
       oligos: 8.561
       fructose: 0.37
       polyols: 3.321
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 2.243
       gos_g: 0.181
       excessFructose_g: 0.055
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0.069
       mannitol_g: 1.259
     method: FODMAP v1 (Varney 2017 cut-offs)

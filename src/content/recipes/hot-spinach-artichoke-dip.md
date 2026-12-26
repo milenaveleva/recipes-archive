@@ -139,7 +139,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 33
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 16 g spring onion greens, finely chopped
@@ -165,14 +165,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 106
-    energyKj: 441
+    energyKj: 443
     protein_g: 4.3
     fat_g: 5.6
     satFat_g: 2.5
     carbs_g: 9.8
     fiber_g: 1.2
     sugar_g: 0.7
-    sodium_mg: 164
+    sodium_mg: 170
     availableCarb_g: 8.6
   glycemic:
     gi: 61
@@ -195,13 +195,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 25.2
+    nrf: 24.9
     nr: 43.9
-    lim: 18.7
+    lim: 19
     penalties:
-      satFat: 11.9
+      satFat: 12
       freeSugar: 0
-      sodium: 6.8
+      sodium: 7
     coverage: 1
     energySources:
       - name: "round whole-wheat sourdough loaf"
@@ -217,7 +217,7 @@ nutrition:
     selenium: 14
     folate: 11
   processing:
-    minimallyProcessedPct: 17.1
+    minimallyProcessedPct: 17
     ultraProcessedPct: 1.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -230,12 +230,12 @@ nutrition:
       oligos: 3.595
       fructose: 0.045
       polyols: 0
-      lactose: 0.411
+      lactose: 0.412
     perServing:
       fructan_g: 0.566
       gos_g: 0.181
       excessFructose_g: 0.007
-      lactose_g: 0.411
+      lactose_g: 0.412
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

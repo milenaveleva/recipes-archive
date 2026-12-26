@@ -129,23 +129,23 @@ ingredients:
     item: hot sauce
     grams: 15
     milliliters: 14.7868
-    fdcId: 174527
+    fdcId: 88454512
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 571
-    energyKj: 2390
-    protein_g: 27.5
-    fat_g: 21
+    energyKcal: 573
+    energyKj: 2399
+    protein_g: 27.6
+    fat_g: 21.1
     satFat_g: 3.1
-    carbs_g: 74.3
-    fiber_g: 10.6
+    carbs_g: 74.6
+    fiber_g: 10.8
     sugar_g: 5.2
-    sodium_mg: 366
-    availableCarb_g: 63.6
+    sodium_mg: 452
+    availableCarb_g: 63.8
   glycemic:
-    gi: 66
+    gi: 65
     gl: 42
     giBand: medium
     glBand: high
@@ -157,7 +157,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.99
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -166,14 +166,14 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 59.4
-    nr: 64.8
-    lim: 5.5
+    nrf: 58.4
+    nr: 64.5
+    lim: 6.1
     penalties:
       satFat: 2.7
       freeSugar: 0
-      sodium: 2.8
-    coverage: 1
+      sodium: 3.4
+    coverage: 0.99
     energySources:
       - name: "brown rice"
         pct: 51
@@ -185,25 +185,25 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 155
-    vitC: 107
+    vitC: 104
     copper: 71
     selenium: 54
     calcium: 50
     thiamin: 48
-    magnesium: 43
-    niacin: 40
+    magnesium: 44
+    niacin: 39
     phosphorus: 36
     zinc: 33
-    vitB6: 31
-    iron: 27
-    vitE: 24
+    vitB6: 30
+    iron: 28
+    vitE: 25
     vitK: 20
     potassium: 18
     riboflavin: 17
-    pantothenicAcid: 17
+    pantothenicAcid: 16
     folate: 15
   processing:
-    minimallyProcessedPct: 77.2
+    minimallyProcessedPct: 76.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -211,15 +211,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.564
+    load: 6.567
     ratios:
-      oligos: 3.691
+      oligos: 3.696
       fructose: 3.113
       polyols: 1.606
       lactose: 0
     perServing:
-      fructan_g: 0.461
-      gos_g: 0.364
+      fructan_g: 0.462
+      gos_g: 0.365
       excessFructose_g: 0.467
       lactose_g: 0
       sorbitol_g: 0.321
@@ -230,10 +230,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

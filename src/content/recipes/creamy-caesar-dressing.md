@@ -50,7 +50,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 66
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 12 anchovy fillets in oil, drained
@@ -91,15 +91,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 199
-    energyKj: 832
-    protein_g: 3.2
-    fat_g: 20
-    satFat_g: 3.4
+    energyKcal: 200
+    energyKj: 838
+    protein_g: 3.3
+    fat_g: 20.1
+    satFat_g: 3.6
     carbs_g: 2.2
     fiber_g: 0.1
     sugar_g: 1
-    sodium_mg: 252
+    sodium_mg: 281
     availableCarb_g: 2.1
   glycemic:
     gi: 32
@@ -110,8 +110,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 39
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -123,17 +123,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.9
-    nr: 21.5
-    lim: 14.6
+    nrf: 6.3
+    nr: 21.8
+    lim: 15.5
     penalties:
-      satFat: 8.6
+      satFat: 8.9
       freeSugar: 0.5
-      sodium: 5.5
+      sodium: 6.1
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 80
+        pct: 79
       - name: "Parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -142,7 +142,7 @@ nutrition:
     vitE: 19
     vitK: 10
   processing:
-    minimallyProcessedPct: 82.3
+    minimallyProcessedPct: 81.8
     ultraProcessedPct: 2.3
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -150,17 +150,17 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.098
+    load: 0.099
     ratios:
       oligos: 0.069
       fructose: 0.05
       polyols: 0
-      lactose: 0.006
+      lactose: 0.008
     perServing:
       fructan_g: 0.013
       gos_g: 0.004
       excessFructose_g: 0.02
-      lactose_g: 0.006
+      lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

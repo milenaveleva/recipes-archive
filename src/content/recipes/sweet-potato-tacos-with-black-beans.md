@@ -203,7 +203,7 @@ ingredients:
     item: corn tortillas
     note: warmed
     grams: 208
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: baked
   - raw: 1 lime, cut into wedges
@@ -218,19 +218,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 466
-    energyKj: 1950
+    energyKcal: 468
+    energyKj: 1958
     protein_g: 10.1
-    fat_g: 22.9
-    satFat_g: 4.2
-    carbs_g: 58.8
-    fiber_g: 8.6
-    sugar_g: 7.8
-    sodium_mg: 90
-    availableCarb_g: 50.3
+    fat_g: 22.7
+    satFat_g: 4.1
+    carbs_g: 59.9
+    fiber_g: 8
+    sugar_g: 7.3
+    sodium_mg: 72
+    availableCarb_g: 51.9
   glycemic:
     gi: 50
-    gl: 25
+    gl: 26
     giBand: low
     glBand: medium
     glBasis: meal
@@ -241,54 +241,53 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 0.84
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 48.8
-    lim: 5.4
+    nrf: 43.5
+    nr: 48.6
+    lim: 5.1
     penalties:
-      satFat: 4.5
-      freeSugar: 0.1
-      sodium: 0.8
-    coverage: 0.91
+      satFat: 4.4
+      freeSugar: 0
+      sodium: 0.7
+    coverage: 0.75
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 26
+        pct: 25
       - name: "corn tortillas"
-        pct: 24
+        pct: 25
       - name: "avocado flesh"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 58
+    folate: 36
     copper: 36
     vitK: 33
     vitB6: 32
-    manganese: 30
+    manganese: 31
     vitA: 27
     phosphorus: 26
-    magnesium: 23
-    potassium: 21
-    thiamin: 19
-    pantothenicAcid: 19
-    vitE: 18
-    iron: 17
+    magnesium: 22
+    thiamin: 20
+    pantothenicAcid: 20
+    potassium: 20
+    iron: 18
+    vitE: 17
+    calcium: 17
     riboflavin: 15
-    zinc: 15
     niacin: 13
-    calcium: 13
-    folate: 12
-    selenium: 10
+    zinc: 13
   processing:
-    minimallyProcessedPct: 75.7
+    minimallyProcessedPct: 75.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

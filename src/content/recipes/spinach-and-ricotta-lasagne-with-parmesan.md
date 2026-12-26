@@ -49,7 +49,7 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 100
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 3 cloves garlic
@@ -147,15 +147,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 807
-    energyKj: 3378
-    protein_g: 33.1
-    fat_g: 35.5
-    satFat_g: 11
+    energyKcal: 813
+    energyKj: 3403
+    protein_g: 33.6
+    fat_g: 36.1
+    satFat_g: 11.7
     carbs_g: 95.3
     fiber_g: 11.5
-    sugar_g: 11
-    sodium_mg: 526
+    sugar_g: 11.2
+    sodium_mg: 656
     availableCarb_g: 83.8
   glycemic:
     gi: 52
@@ -164,7 +164,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
     grade: B
     points: 1
@@ -177,67 +177,67 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.5
-    nr: 49.2
-    lim: 9.7
+    nrf: 38.6
+    nr: 49.3
+    lim: 10.7
     penalties:
-      satFat: 6.8
+      satFat: 7.2
       freeSugar: 0
-      sodium: 2.8
+      sodium: 3.5
     coverage: 1
     energySources:
       - name: "whole-wheat lasagne sheets"
         pct: 35
-      - name: "ricotta"
-        pct: 12
       - name: "grated Parmesan"
+        pct: 13
+      - name: "ricotta"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 398
     manganese: 178
-    selenium: 145
+    selenium: 146
     copper: 74
-    vitA: 61
+    vitA: 62
     phosphorus: 55
+    riboflavin: 52
     magnesium: 52
-    riboflavin: 51
     vitE: 50
     folate: 50
-    calcium: 44
-    zinc: 43
+    calcium: 45
+    zinc: 44
     niacin: 37
     thiamin: 34
     iron: 34
     vitB6: 33
     vitC: 28
     pantothenicAcid: 27
-    vitB12: 23
+    vitB12: 24
     potassium: 21
     choline: 12
   processing:
-    minimallyProcessedPct: 65.7
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 65.2
+    ultraProcessedPct: 10.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.309
+    load: 10.314
     ratios:
       oligos: 9.901
       fructose: 0.619
       polyols: 0
-      lactose: 0.196
+      lactose: 0.206
     perServing:
       fructan_g: 1.97
       gos_g: 0.225
       excessFructose_g: 0.093
-      lactose_g: 0.196
+      lactose_g: 0.206
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

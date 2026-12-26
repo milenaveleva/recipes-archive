@@ -4,10 +4,14 @@
 // 160 px square WebP in public/ingredients/ and a credit entry in src/data/ingredient-images.json. A picture
 // comes from the lead image of the English Wikipedia food article named like the ingredient (the editors'
 // chosen photo), or else from the best-scoring Commons search hit. Only CC0, public-domain,
-// CC BY and CC BY-SA files are kept, and no file is used for two ingredients.
+// CC BY and CC BY-SA files are kept, and no file is used for two ingredients unless one is marked the
+// other's twin.
 //
 // scripts/ingredient-images.json holds manual picks: { "<key>": { "file": "File:Name.jpg" } } to force a file,
-// or { "<key>": { "query": "words" } } to change the search. Keys are the fdcId, or "item:<item name>".
+// { "<key>": { "query": "words" } } to change the search, or { "<key>": { "sameAs": "<key>" } } to show the
+// picture of another record of the same food in another form (frozen peas, drained canned pears), so a
+// recipe line keeps the record that matches it and still gets a picture. Keys are the fdcId, or
+// "item:<item name>".
 //
 // Usage: node scripts/build-ingredient-images.mjs [--refresh <key>[,<key>]] [--refresh-all] [--limit N]
 // Existing pictures are kept unless refreshed; the overrides file always wins for keys it lists.
@@ -202,14 +206,18 @@ async function main() {
     byName.set(fileName(e.key), e.key);
   }
   const keys = new Set(entries.map((e) => e.key));
+  // A twin keeps its picture while a line shows it, even when no recipe points at the twin itself.
+  for (const e of entries) if (overrides[e.key]?.sameAs) keys.add(overrides[e.key].sameAs);
   for (const k of Object.keys(manifest)) {
     if (keys.has(k)) continue;
     log(`drop ${k} (no recipe uses it)`);
-    if (existsSync(OUT_DIR + manifest[k].image)) unlinkSync(OUT_DIR + manifest[k].image);
+    const shared = Object.entries(manifest).some(([o, m]) => o !== k && m.image === manifest[k].image);
+    if (!shared && existsSync(OUT_DIR + manifest[k].image)) unlinkSync(OUT_DIR + manifest[k].image);
     delete manifest[k];
   }
   for (const e of entries) if (manifest[e.key]) manifest[e.key].item = e.item;
   const todo = entries.filter((e) => {
+    if (overrides[e.key]?.sameAs) return false;
     const m = manifest[e.key];
     const o = overrides[e.key];
     return REFRESH_ALL || REFRESH.has(e.key) || !m || !existsSync(OUT_DIR + m.image) || (o?.file && o.file !== m.file) || (o?.query && o.query !== m.query);
@@ -254,6 +262,17 @@ async function main() {
       log(`${tag}: ERROR ${err.message}`);
     }
     if (n % 25 === 24) writeFileSync(MANIFEST, JSON.stringify(sortKeys(manifest), null, 2) + '\n');
+  }
+  // Twins are resolved after the fetch, so a twin fetched in this run is already there.
+  for (const e of entries) {
+    const twin = overrides[e.key]?.sameAs;
+    if (!twin) continue;
+    if (!manifest[twin]) {
+      missing.push(e);
+      log(`${e.key} ${e.item}: sameAs ${twin} has no picture`);
+      continue;
+    }
+    manifest[e.key] = { ...manifest[twin], item: e.item };
   }
   writeFileSync(MANIFEST, JSON.stringify(sortKeys(manifest), null, 2) + '\n');
   log(`done: ${Object.keys(manifest).length} pictures, ${missing.length} without one${missing.length ? ': ' + missing.map((e) => e.key).join(', ') : ''}`);

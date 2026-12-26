@@ -68,7 +68,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 40
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 1/2 tsp dried thyme
@@ -89,15 +89,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 159
-    energyKj: 666
-    protein_g: 4.5
-    fat_g: 4.9
-    satFat_g: 1.2
+    energyKcal: 160
+    energyKj: 671
+    protein_g: 4.6
+    fat_g: 5
+    satFat_g: 1.4
     carbs_g: 25.7
     fiber_g: 3.8
-    sugar_g: 4.9
-    sodium_mg: 94
+    sugar_g: 5
+    sodium_mg: 120
     availableCarb_g: 21.6
   glycemic:
     gi: 64
@@ -109,7 +109,7 @@ nutrition:
     measuredGiPct: 94
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -121,13 +121,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.5
+    nrf: 53.5
     nr: 61
-    lim: 6.5
+    lim: 7.5
     penalties:
-      satFat: 3.9
+      satFat: 4.3
       freeSugar: 0
-      sodium: 2.6
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "yellow potatoes"
@@ -149,7 +149,7 @@ nutrition:
     folate: 11
     vitK: 10
   processing:
-    minimallyProcessedPct: 87.7
+    minimallyProcessedPct: 87.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -157,17 +157,17 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.21
+    load: 1.211
     ratios:
       oligos: 1.089
       fructose: 0.236
       polyols: 0
-      lactose: 0.006
+      lactose: 0.008
     perServing:
       fructan_g: 0.202
       gos_g: 0.016
       excessFructose_g: 0.035
-      lactose_g: 0.006
+      lactose_g: 0.008
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

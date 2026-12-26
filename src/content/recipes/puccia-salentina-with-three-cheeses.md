@@ -79,7 +79,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 15 g basil, fresh
@@ -104,16 +104,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 704
-    energyKj: 2944
-    protein_g: 34.9
-    fat_g: 29.3
-    satFat_g: 14.2
+    energyKcal: 706
+    energyKj: 2956
+    protein_g: 35.2
+    fat_g: 29.6
+    satFat_g: 14.6
     carbs_g: 75.5
     fiber_g: 11.3
-    sugar_g: 0.5
-    sodium_mg: 439
-    availableCarb_g: 64.2
+    sugar_g: 0.6
+    sodium_mg: 504
+    availableCarb_g: 64.3
   glycemic:
     gi: 66
     gl: 42
@@ -136,17 +136,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 37.5
-    lim: 12.8
+    nrf: 24.2
+    nr: 37.6
+    lim: 13.4
     penalties:
-      satFat: 10.1
+      satFat: 10.3
       freeSugar: 0
-      sodium: 2.7
+      sodium: 3.1
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
-        pct: 53
+        pct: 52
       - name: "mozzarella"
         pct: 23
       - name: "extra virgin olive oil"
@@ -155,15 +155,15 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 161
-    vitB12: 64
-    selenium: 59
+    vitB12: 65
+    selenium: 60
+    phosphorus: 55
     copper: 55
-    phosphorus: 54
     thiamin: 52
-    zinc: 51
+    zinc: 52
     riboflavin: 46
+    calcium: 39
     magnesium: 39
-    calcium: 38
     niacin: 37
     vitA: 28
     iron: 24
@@ -174,7 +174,7 @@ nutrition:
     vitE: 13
     potassium: 11
   processing:
-    minimallyProcessedPct: 62.2
+    minimallyProcessedPct: 62
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -182,17 +182,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 4.834
+    load: 4.837
     ratios:
       oligos: 4.777
       fructose: 0
       polyols: 0
-      lactose: 0.115
+      lactose: 0.12
     perServing:
       fructan_g: 1.076
       gos_g: 0.357
       excessFructose_g: 0
-      lactose_g: 0.115
+      lactose_g: 0.12
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

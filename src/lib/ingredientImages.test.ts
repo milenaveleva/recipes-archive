@@ -3,6 +3,9 @@ import { existsSync, readFileSync } from 'node:fs';
 import { ingredientImages, imageKey } from './ingredientImages';
 // @ts-expect-error plain ESM build script without types
 import { collect, keyFor } from '../../scripts/build-ingredient-images.mjs';
+import overridesJson from '../../scripts/ingredient-images.json';
+
+const overrides: Record<string, { sameAs?: string }> = overridesJson;
 
 const FREE = /^(cc0|public domain|pd\b|cc[- ]by(-sa)?[- ]\d)/i;
 
@@ -18,13 +21,19 @@ describe('ingredient images', () => {
     }
   });
 
-  it('no two ingredients share a picture', () => {
-    const files = entries.map(([, c]) => c.file);
+  it('no two ingredients share a picture, except a record marked as its twin\'s other form', () => {
+    const files = entries.filter(([key]) => !overrides[key]?.sameAs).map(([, c]) => c.file);
     expect(new Set(files).size).toBe(files.length);
+    for (const [key, o] of Object.entries(overrides)) {
+      if (!o.sameAs) continue;
+      expect(ingredientImages[key]?.file, key).toBe(ingredientImages[o.sameAs]?.file);
+    }
   });
 
-  it('no two pictured ingredients carry the same name', () => {
-    const names = entries.map(([, c]) => c.item.toLowerCase());
+  // Food records have distinct names in the database, so two records may show the same line name
+  // (grated and hard Parmesan); a line with no record is keyed by its name and must stay unique.
+  it('no two pictured unmatched lines carry the same name', () => {
+    const names = entries.filter(([key]) => key.startsWith('item:')).map(([, c]) => c.item.toLowerCase());
     expect(names.filter((n, i) => names.indexOf(n) !== i)).toEqual([]);
   });
 

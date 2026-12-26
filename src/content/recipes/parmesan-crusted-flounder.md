@@ -46,7 +46,7 @@ ingredients:
     item: Parmesan
     note: shredded
     grams: 32
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 1 1/2 tbsp olive oil
@@ -78,15 +78,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 446
-    energyKj: 1865
-    protein_g: 37.3
-    fat_g: 26.4
-    satFat_g: 5.9
+    energyKcal: 449
+    energyKj: 1880
+    protein_g: 37.6
+    fat_g: 26.8
+    satFat_g: 6.4
     carbs_g: 12.7
     fiber_g: 1.8
-    sugar_g: 1.7
-    sodium_mg: 981
+    sugar_g: 1.8
+    sodium_mg: 1064
     availableCarb_g: 10.9
   glycemic:
     gi: 44
@@ -95,10 +95,10 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 88
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -110,17 +110,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.8
-    nr: 41.5
-    lim: 16.7
+    nrf: 23.9
+    nr: 41.7
+    lim: 17.8
     penalties:
-      satFat: 6.7
+      satFat: 7.1
       freeSugar: 0.4
-      sodium: 9.6
+      sodium: 10.3
     coverage: 1
     energySources:
       - name: "flounder fillets"
-        pct: 36
+        pct: 35
       - name: "olive oil"
         pct: 20
       - name: "whole-wheat bread"
@@ -129,17 +129,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 129
-    vitB12: 101
-    phosphorus: 59
+    vitB12: 102
+    phosphorus: 60
     vitE: 32
     vitD: 29
     choline: 29
     manganese: 27
+    calcium: 23
     niacin: 22
-    calcium: 22
     vitB6: 17
     magnesium: 17
-    zinc: 15
+    zinc: 16
     copper: 14
     thiamin: 13
     pantothenicAcid: 13
@@ -148,25 +148,25 @@ nutrition:
     vitC: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 71.2
-    ultraProcessedPct: 14.7
+    minimallyProcessedPct: 70.6
+    ultraProcessedPct: 14.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.205
+    load: 2.208
     ratios:
       oligos: 0.437
       fructose: 1.976
       polyols: 0
-      lactose: 0.02
+      lactose: 0.027
     perServing:
       fructan_g: 0.077
       gos_g: 0.049
       excessFructose_g: 0.296
-      lactose_g: 0.02
+      lactose_g: 0.027
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

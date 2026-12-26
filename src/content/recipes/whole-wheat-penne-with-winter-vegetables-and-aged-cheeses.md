@@ -47,7 +47,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
   - raw: 8½ tbsp extra virgin olive oil
@@ -137,16 +137,16 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 724
-    energyKj: 3031
-    protein_g: 20.3
-    fat_g: 41.3
-    satFat_g: 7
+    energyKcal: 727
+    energyKj: 3043
+    protein_g: 20.6
+    fat_g: 41.6
+    satFat_g: 7.3
     carbs_g: 75.5
     fiber_g: 10.4
-    sugar_g: 7.3
-    sodium_mg: 335
-    availableCarb_g: 64.7
+    sugar_g: 7.4
+    sodium_mg: 400
+    availableCarb_g: 64.8
   glycemic:
     gi: 51
     gl: 33
@@ -157,7 +157,7 @@ nutrition:
     measuredGiPct: 79
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -169,13 +169,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34
-    nr: 40.9
-    lim: 6.9
+    nrf: 33.5
+    nr: 41
+    lim: 7.5
     penalties:
-      satFat: 4.8
+      satFat: 5
       freeSugar: 0
-      sodium: 2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat penne (or rigatoni or garganelli)"
@@ -193,9 +193,9 @@ nutrition:
     copper: 60
     vitC: 59
     vitE: 56
+    phosphorus: 34
     niacin: 33
-    phosphorus: 33
-    magnesium: 32
+    magnesium: 33
     zinc: 30
     vitB6: 29
     folate: 28
@@ -203,29 +203,29 @@ nutrition:
     iron: 26
     riboflavin: 22
     pantothenicAcid: 22
-    calcium: 19
+    calcium: 20
     vitA: 16
     potassium: 11
   processing:
-    minimallyProcessedPct: 82.4
-    ultraProcessedPct: 10.5
+    minimallyProcessedPct: 82.1
+    ultraProcessedPct: 10.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 26.178
+    load: 26.181
     ratios:
       oligos: 23.916
       fructose: 3.129
       polyols: 1.25
-      lactose: 0.145
+      lactose: 0.15
     perServing:
       fructan_g: 4.417
       gos_g: 0.422
       excessFructose_g: 0.469
-      lactose_g: 0.145
+      lactose_g: 0.15
       sorbitol_g: 0.25
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

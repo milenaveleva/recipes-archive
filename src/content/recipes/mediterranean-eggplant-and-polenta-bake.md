@@ -136,7 +136,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: baked
   - raw: 10 g basil, fresh
@@ -151,15 +151,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 642
-    energyKj: 2685
-    protein_g: 22.7
-    fat_g: 34.2
-    satFat_g: 11.8
+    energyKcal: 645
+    energyKj: 2697
+    protein_g: 22.9
+    fat_g: 34.5
+    satFat_g: 12.1
     carbs_g: 66.6
     fiber_g: 11.3
-    sugar_g: 16.3
-    sodium_mg: 581
+    sugar_g: 16.4
+    sodium_mg: 646
     availableCarb_g: 55.2
   glycemic:
     gi: 51
@@ -181,15 +181,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.7
-    nr: 39.8
-    lim: 13.1
+    nrf: 26.1
+    nr: 39.9
+    lim: 13.7
     penalties:
-      satFat: 9.2
+      satFat: 9.4
       freeSugar: 0
-      sodium: 3.9
+      sodium: 4.4
     coverage: 1
     energySources:
       - name: "polenta"
@@ -203,17 +203,17 @@ nutrition:
   micronutrients:
     copper: 53
     manganese: 50
+    phosphorus: 37
     riboflavin: 36
-    phosphorus: 36
     vitE: 34
+    calcium: 32
     thiamin: 31
     vitB6: 31
-    calcium: 31
-    zinc: 30
+    zinc: 31
     vitK: 29
-    magnesium: 28
-    selenium: 27
-    niacin: 25
+    magnesium: 29
+    selenium: 28
+    niacin: 26
     vitB12: 23
     pantothenicAcid: 22
     vitA: 21
@@ -222,7 +222,7 @@ nutrition:
     vitC: 16
     folate: 16
   processing:
-    minimallyProcessedPct: 58.5
+    minimallyProcessedPct: 58.2
     ultraProcessedPct: 8.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -230,17 +230,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.545
+    load: 8.547
     ratios:
       oligos: 7.074
       fructose: 2.103
       polyols: 0.825
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 1.34
       gos_g: 0.105
       excessFructose_g: 0.315
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0.165
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

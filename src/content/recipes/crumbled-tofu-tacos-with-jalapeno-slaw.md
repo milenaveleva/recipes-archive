@@ -188,54 +188,54 @@ ingredients:
     unit: small
     item: corn tortillas
     grams: 208
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 344
-    energyKj: 1441
+    energyKcal: 346
+    energyKj: 1450
     protein_g: 21.1
-    fat_g: 17.1
+    fat_g: 16.9
     satFat_g: 2.6
-    carbs_g: 32.4
-    fiber_g: 7.6
-    sugar_g: 4.7
-    sodium_mg: 549
-    availableCarb_g: 24.9
+    carbs_g: 33.5
+    fiber_g: 7
+    sugar_g: 4.3
+    sodium_mg: 531
+    availableCarb_g: 26.5
   glycemic:
-    gi: 41
-    gl: 10
+    gi: 42
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.78
   inflammation:
-    score: -0.9
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
     band: high
     nrf: 60
-    nr: 70.9
-    lim: 10.9
+    nr: 70.5
+    lim: 10.5
     penalties:
-      satFat: 3.8
+      satFat: 3.7
       freeSugar: 0.2
-      sodium: 6.9
-    coverage: 0.98
+      sodium: 6.7
+    coverage: 0.78
     energySources:
       - name: "extra firm tofu"
-        pct: 36
+        pct: 35
       - name: "corn tortillas"
         pct: 33
       - name: "avocado oil"
@@ -243,26 +243,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 61
-    calcium: 52
+    manganese: 62
+    calcium: 56
     copper: 52
-    selenium: 37
+    folate: 36
     vitK: 33
     phosphorus: 31
-    vitE: 28
-    magnesium: 26
+    selenium: 31
+    vitE: 27
+    magnesium: 25
     iron: 24
-    zinc: 22
     vitC: 20
     thiamin: 20
     vitB6: 20
+    zinc: 20
     riboflavin: 19
     vitA: 14
-    folate: 13
     potassium: 12
     niacin: 11
+    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 29
+    minimallyProcessedPct: 28.8
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

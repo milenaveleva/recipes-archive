@@ -80,7 +80,7 @@ ingredients:
     item: frozen peas
     note: thawed
     grams: 38
-    fdcId: 170419
+    fdcId: 83130527
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra-virgin olive oil
@@ -106,23 +106,23 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 50
-    energyKj: 210
+    energyKj: 209
     protein_g: 1.3
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 4.2
-    fiber_g: 2.3
+    carbs_g: 4.3
+    fiber_g: 2.2
     sugar_g: 1.8
     sodium_mg: 15
     availableCarb_g: 2
   glycemic:
-    gi: 20
+    gi: 19
     gl: 0
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 32
+    measuredGiPct: 34
   nutriScore:
     grade: A
     points: -5
@@ -130,14 +130,14 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 9
     band: excellent
-    nrf: 137
-    nr: 143.3
+    nrf: 135
+    nr: 141.3
     lim: 6.3
     penalties:
       satFat: 5
@@ -146,15 +146,15 @@ nutrition:
     coverage: 0.6
     energySources:
       - name: "extra-virgin olive oil"
-        pct: 59
+        pct: 60
       - name: "curly kale"
         pct: 17
       - name: "frozen peas"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 28
+    vitC: 27
     vitA: 12
   processing:
     minimallyProcessedPct: 100
@@ -165,16 +165,16 @@ nutrition:
     rating: 2
     band: low
     lowFodmap: true
-    load: 0.677
+    load: 0.552
     ratios:
-      oligos: 0.273
-      fructose: 0.325
+      oligos: 0.193
+      fructose: 0.24
       polyols: 0.216
       lactose: 0
     perServing:
-      fructan_g: 0.04
+      fructan_g: 0.025
       gos_g: 0.014
-      excessFructose_g: 0.049
+      excessFructose_g: 0.036
       lactose_g: 0
       sorbitol_g: 0.054
       mannitol_g: 0.032

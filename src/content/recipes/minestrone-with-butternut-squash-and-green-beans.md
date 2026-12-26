@@ -167,7 +167,7 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 20
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 200 ml water
@@ -183,15 +183,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 458
-    energyKj: 1915
-    protein_g: 17.2
-    fat_g: 13.4
-    satFat_g: 2.5
+    energyKcal: 459
+    energyKj: 1920
+    protein_g: 17.3
+    fat_g: 13.6
+    satFat_g: 2.7
     carbs_g: 75.4
     fiber_g: 15.2
     sugar_g: 16.6
-    sodium_mg: 1009
+    sodium_mg: 1035
     availableCarb_g: 59
   glycemic:
     gi: 39
@@ -215,13 +215,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.9
+    nrf: 78.4
     nr: 91.5
-    lim: 12.7
+    lim: 13
     penalties:
-      satFat: 2.8
+      satFat: 2.9
       freeSugar: 0.3
-      sodium: 9.6
+      sodium: 9.8
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -254,7 +254,7 @@ nutrition:
     calcium: 20
     choline: 10
   processing:
-    minimallyProcessedPct: 84.8
+    minimallyProcessedPct: 84.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -262,17 +262,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.733
+    load: 17.734
     ratios:
       oligos: 12.621
       fructose: 2.602
       polyols: 7.617
-      lactose: 0.006
+      lactose: 0.008
     perServing:
       fructan_g: 2.337
       gos_g: 0.388
       excessFructose_g: 0.39
-      lactose_g: 0.006
+      lactose_g: 0.008
       sorbitol_g: 0.186
       mannitol_g: 2.86
     method: FODMAP v1 (Varney 2017 cut-offs)

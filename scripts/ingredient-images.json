@@ -767,9 +767,6 @@
   "172023": {
     "file": "File:Ragi millet flour.jpg"
   },
-  "170848": {
-    "file": "File:Parmigiano Reggiano, Italien, Europäische Union.jpg"
-  },
   "174527": {
     "file": "File:Fermented hot sauce.jpg"
   },
@@ -829,5 +826,14 @@
   },
   "82011041": {
     "file": "File:Granulated chicken bouillon 1.jpg"
+  },
+  "88454512": {
+    "sameAs": "174527"
+  },
+  "83130527": {
+    "sameAs": "170419"
+  },
+  "94932508": {
+    "sameAs": "92006608"
   }
 }

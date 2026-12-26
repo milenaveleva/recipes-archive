@@ -47,20 +47,20 @@ ingredients:
     item: Parmesan
     note: shredded
     grams: 55
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 130
-    energyKj: 545
-    protein_g: 5.6
-    fat_g: 10.6
-    satFat_g: 2.5
+    energyKcal: 132
+    energyKj: 554
+    protein_g: 5.8
+    fat_g: 10.8
+    satFat_g: 2.8
     carbs_g: 4.3
     fiber_g: 2.2
-    sugar_g: 2.2
-    sodium_mg: 114
+    sugar_g: 2.3
+    sodium_mg: 162
     availableCarb_g: 2.1
   glycemic:
     gi: 10
@@ -72,7 +72,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 72.8
-    nr: 86.3
-    lim: 13.5
+    nrf: 70.2
+    nr: 85.9
+    lim: 15.8
     penalties:
-      satFat: 9.7
+      satFat: 10.5
       freeSugar: 0
-      sodium: 3.8
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 56
+        pct: 55
       - name: "Parmesan"
-        pct: 28
+        pct: 29
       - name: "purple cauliflower florets"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
@@ -105,7 +105,7 @@ nutrition:
     vitC: 58
     calcium: 10
   processing:
-    minimallyProcessedPct: 72.4
+    minimallyProcessedPct: 71.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -113,17 +113,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.746
+    load: 14.748
     ratios:
       oligos: 0.42
       fructose: 0
       polyols: 14.531
-      lactose: 0.01
+      lactose: 0.014
     perServing:
       fructan_g: 0.073
       gos_g: 0.011
       excessFructose_g: 0
-      lactose_g: 0.01
+      lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 2.906
     method: FODMAP v1 (Varney 2017 cut-offs)

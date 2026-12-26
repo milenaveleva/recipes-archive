@@ -52,7 +52,7 @@ ingredients:
     item: canned pears in juice
     note: drained and cut into 2.5 cm wedges
     grams: 280
-    fdcId: 92006608
+    fdcId: 94932508
     matchConfidence: high
     cooking: baked
   - raw: 254 g brown rice flour
@@ -186,18 +186,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 160
-    energyKj: 668
+    energyKcal: 162
+    energyKj: 676
     protein_g: 1.1
     fat_g: 7.3
     satFat_g: 1.1
-    carbs_g: 24
-    fiber_g: 0.7
-    sugar_g: 15.1
+    carbs_g: 24.5
+    fiber_g: 0.9
+    sugar_g: 15.2
     sodium_mg: 57
-    availableCarb_g: 23.3
+    availableCarb_g: 23.4
   glycemic:
-    gi: 62
+    gi: 61
     gl: 14
     giBand: medium
     glBand: medium
@@ -218,13 +218,13 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11
-    nr: 12.7
-    lim: 23.7
+    nrf: -9.2
+    nr: 13.2
+    lim: 22.3
     penalties:
       satFat: 3.3
-      freeSugar: 18.8
-      sodium: 1.6
+      freeSugar: 17.5
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "olive oil"
@@ -238,7 +238,7 @@ nutrition:
   micronutrients:
     manganese: 22
   processing:
-    minimallyProcessedPct: 95.5
+    minimallyProcessedPct: 94.4
     ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -246,18 +246,18 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.674
+    load: 8.394
     ratios:
       oligos: 0.027
-      fructose: 7.723
-      polyols: 0.937
+      fructose: 7.149
+      polyols: 1.231
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.007
-      excessFructose_g: 1.158
+      excessFructose_g: 1.072
       lactose_g: 0
-      sorbitol_g: 0.187
+      sorbitol_g: 0.246
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
@@ -267,6 +267,7 @@ nutrition:
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
+    - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -39,7 +39,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 70
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 1 clove garlic
@@ -147,16 +147,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 1099
-    energyKj: 4597
-    protein_g: 78.2
-    fat_g: 60.4
-    satFat_g: 32.2
-    carbs_g: 70.3
+    energyKcal: 1115
+    energyKj: 4664
+    protein_g: 79.7
+    fat_g: 62.1
+    satFat_g: 34
+    carbs_g: 70.4
     fiber_g: 18.4
-    sugar_g: 44.2
-    sodium_mg: 2214
-    availableCarb_g: 51.9
+    sugar_g: 44.8
+    sodium_mg: 2579
+    availableCarb_g: 52
   glycemic:
     gi: 11
     gl: 6
@@ -167,7 +167,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -179,40 +179,40 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 73.8
-    nr: 97.2
-    lim: 23.4
+    nrf: 71.4
+    nr: 96.7
+    lim: 25.3
     penalties:
-      satFat: 14.7
+      satFat: 15.2
       freeSugar: 0
-      sodium: 8.8
+      sodium: 10.1
     coverage: 1
     energySources:
       - name: "mozzarella"
         pct: 29
       - name: "parmesan"
-        pct: 25
+        pct: 26
       - name: "eggs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 359
-    riboflavin: 165
+    riboflavin: 166
     vitB6: 143
-    calcium: 126
-    copper: 125
-    phosphorus: 121
+    calcium: 130
+    copper: 126
+    phosphorus: 123
     manganese: 118
     vitK: 117
-    selenium: 105
-    vitB12: 98
-    zinc: 97
-    vitA: 93
-    pantothenicAcid: 86
-    folate: 82
+    selenium: 107
+    vitB12: 101
+    zinc: 99
+    vitA: 95
+    pantothenicAcid: 87
+    folate: 83
     potassium: 81
-    magnesium: 73
+    magnesium: 74
     thiamin: 65
     choline: 65
     iron: 59
@@ -220,7 +220,7 @@ nutrition:
     niacin: 51
     vitD: 11
   processing:
-    minimallyProcessedPct: 39.9
+    minimallyProcessedPct: 39.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -228,17 +228,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 39.208
+    load: 39.222
     ratios:
       oligos: 27.051
       fructose: 24.036
       polyols: 0.201
-      lactose: 0.077
+      lactose: 0.105
     perServing:
       fructan_g: 5.183
       gos_g: 0.227
       excessFructose_g: 3.605
-      lactose_g: 0.077
+      lactose_g: 0.105
       sorbitol_g: 0.04
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

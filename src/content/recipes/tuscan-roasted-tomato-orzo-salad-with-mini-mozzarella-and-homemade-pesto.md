@@ -89,7 +89,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 40
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -124,15 +124,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 613
-    energyKj: 2565
-    protein_g: 24.1
-    fat_g: 31.2
-    satFat_g: 9.2
+    energyKcal: 615
+    energyKj: 2574
+    protein_g: 24.3
+    fat_g: 31.5
+    satFat_g: 9.5
     carbs_g: 65.6
     fiber_g: 9.5
-    sugar_g: 5.5
-    sodium_mg: 277
+    sugar_g: 5.6
+    sodium_mg: 329
     availableCarb_g: 56.1
   glycemic:
     gi: 48
@@ -143,8 +143,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 92
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -156,13 +156,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.3
+    nrf: 28.9
     nr: 38.9
-    lim: 9.5
+    lim: 10.1
     penalties:
-      satFat: 7.5
+      satFat: 7.7
       freeSugar: 0
-      sodium: 2
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "whole-wheat orzo"
@@ -178,7 +178,7 @@ nutrition:
     selenium: 122
     copper: 61
     vitK: 49
-    zinc: 40
+    zinc: 41
     phosphorus: 38
     niacin: 33
     magnesium: 33
@@ -195,7 +195,7 @@ nutrition:
     vitB6: 19
     potassium: 10
   processing:
-    minimallyProcessedPct: 77.9
+    minimallyProcessedPct: 77.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -203,17 +203,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.122
+    load: 3.124
     ratios:
       oligos: 2.18
       fructose: 1.873
       polyols: 0
-      lactose: 0.011
+      lactose: 0.015
     perServing:
       fructan_g: 0.457
       gos_g: 0.054
       excessFructose_g: 0.281
-      lactose_g: 0.011
+      lactose_g: 0.015
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

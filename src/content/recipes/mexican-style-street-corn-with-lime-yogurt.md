@@ -87,7 +87,7 @@ ingredients:
     item: Parmesan
     note: freshly grated
     grams: 25
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 2 tsp hot sauce, to serve
@@ -102,15 +102,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 343
-    protein_g: 4
-    fat_g: 3.8
-    satFat_g: 1.2
+    energyKcal: 83
+    energyKj: 346
+    protein_g: 4.1
+    fat_g: 3.9
+    satFat_g: 1.3
     carbs_g: 9.5
     fiber_g: 1
     sugar_g: 3.5
-    sodium_mg: 81
+    sodium_mg: 98
     availableCarb_g: 8.5
   glycemic:
     gi: 48
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.9
-    nr: 43.6
-    lim: 11.8
+    nrf: 30.8
+    nr: 43.8
+    lim: 13
     penalties:
-      satFat: 7.4
+      satFat: 7.8
       freeSugar: 0.1
-      sodium: 4.3
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "corn on the cob"
@@ -152,7 +152,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 84.9
+    minimallyProcessedPct: 84.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -165,12 +165,12 @@ nutrition:
       oligos: 0.073
       fructose: 0.005
       polyols: 1.036
-      lactose: 0.395
+      lactose: 0.396
     perServing:
       fructan_g: 0.001
       gos_g: 0.013
       excessFructose_g: 0.001
-      lactose_g: 0.395
+      lactose_g: 0.396
       sorbitol_g: 0.207
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

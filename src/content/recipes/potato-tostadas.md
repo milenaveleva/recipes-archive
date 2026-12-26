@@ -20,7 +20,7 @@ ingredients:
     unit: small
     item: corn tortillas
     grams: 100
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: baked
   - raw: 80 g onion, diced
@@ -205,19 +205,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 411
-    energyKj: 1720
+    energyKcal: 413
+    energyKj: 1728
     protein_g: 10.3
-    fat_g: 8.1
-    satFat_g: 1.5
-    carbs_g: 79.9
-    fiber_g: 12.8
-    sugar_g: 10
-    sodium_mg: 81
-    availableCarb_g: 66.7
+    fat_g: 8
+    satFat_g: 1.4
+    carbs_g: 80.9
+    fiber_g: 12.3
+    sugar_g: 9.6
+    sodium_mg: 64
+    availableCarb_g: 68.2
   glycemic:
-    gi: 62
-    gl: 41
+    gi: 61
+    gl: 42
     giBand: medium
     glBand: high
     glBasis: meal
@@ -228,7 +228,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.89
   inflammation:
     score: -1.4
     band: anti-inflammatory
@@ -237,14 +237,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 71.3
-    nr: 75.6
-    lim: 4.3
+    nrf: 71.1
+    nr: 75.3
+    lim: 4.2
     penalties:
-      satFat: 1.8
-      freeSugar: 1.6
-      sodium: 0.9
-    coverage: 1
+      satFat: 1.7
+      freeSugar: 1.8
+      sodium: 0.7
+    coverage: 0.89
     energySources:
       - name: "potatoes"
         pct: 42
@@ -258,23 +258,23 @@ nutrition:
     vitC: 122
     vitB6: 70
     copper: 54
-    manganese: 37
+    folate: 45
+    manganese: 39
     potassium: 31
     vitK: 30
     niacin: 29
+    pantothenicAcid: 28
     magnesium: 28
     phosphorus: 28
-    pantothenicAcid: 27
-    thiamin: 25
-    folate: 22
-    iron: 22
+    thiamin: 26
+    iron: 23
     riboflavin: 21
-    zinc: 18
-    vitE: 17
+    zinc: 17
+    vitE: 16
     vitA: 15
-    selenium: 11
+    calcium: 12
   processing:
-    minimallyProcessedPct: 73.5
+    minimallyProcessedPct: 73.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

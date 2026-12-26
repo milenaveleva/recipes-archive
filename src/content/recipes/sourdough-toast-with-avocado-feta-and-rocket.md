@@ -84,7 +84,7 @@ ingredients:
     unit: g
     item: grated parmesan
     grams: 20
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: ¾ tbsp extra virgin olive oil
@@ -163,18 +163,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 791
-    energyKj: 3309
-    protein_g: 32.9
-    fat_g: 57.9
-    satFat_g: 19.8
+    energyKcal: 796
+    energyKj: 3328
+    protein_g: 33.3
+    fat_g: 58.4
+    satFat_g: 20.3
     carbs_g: 37.3
     fiber_g: 9.3
-    sugar_g: 8.9
-    sodium_mg: 1202
+    sugar_g: 9
+    sodium_mg: 1306
     availableCarb_g: 28
   glycemic:
-    gi: 47
+    gi: 46
     gl: 12
     giBand: low
     glBand: low
@@ -193,15 +193,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
-    band: low
-    nrf: 20.5
-    nr: 40.1
-    lim: 19.6
+    score: 2
+    band: poor
+    nrf: 19.9
+    nr: 40.2
+    lim: 20.3
     penalties:
-      satFat: 12.5
+      satFat: 12.7
       freeSugar: 0.5
-      sodium: 6.6
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "slice whole-grain sourdough bread"
@@ -216,15 +216,15 @@ nutrition:
     vitK: 86
     manganese: 80
     selenium: 78
-    riboflavin: 68
+    riboflavin: 69
     copper: 66
     pantothenicAcid: 57
-    vitB12: 53
-    phosphorus: 49
+    vitB12: 54
+    phosphorus: 50
     folate: 45
-    calcium: 44
+    calcium: 45
     vitB6: 41
-    zinc: 40
+    zinc: 41
     vitA: 37
     vitE: 37
     thiamin: 36
@@ -235,25 +235,25 @@ nutrition:
     iron: 23
     potassium: 21
   processing:
-    minimallyProcessedPct: 50.7
-    ultraProcessedPct: 15.9
+    minimallyProcessedPct: 50.4
+    ultraProcessedPct: 15.8
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.11
+    load: 7.114
     ratios:
       oligos: 1.553
       fructose: 5.65
       polyols: 0
-      lactose: 1.366
+      lactose: 1.374
     perServing:
       fructan_g: 0.264
       gos_g: 0.156
       excessFructose_g: 0.848
-      lactose_g: 1.366
+      lactose_g: 1.374
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

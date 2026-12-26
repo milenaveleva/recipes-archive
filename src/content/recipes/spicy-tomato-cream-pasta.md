@@ -83,7 +83,7 @@ ingredients:
     item: parmesan
     note: grated
     grams: 30
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 5 g basil leaves, fresh
@@ -113,15 +113,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2434
-    protein_g: 19.8
-    fat_g: 28.5
-    satFat_g: 5.5
+    energyKcal: 585
+    energyKj: 2449
+    protein_g: 20.1
+    fat_g: 28.9
+    satFat_g: 5.9
     carbs_g: 68.4
     fiber_g: 9.4
-    sugar_g: 7.9
-    sodium_mg: 295
+    sugar_g: 8
+    sodium_mg: 374
     availableCarb_g: 59
   glycemic:
     gi: 50
@@ -145,19 +145,19 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.4
-    nr: 38.8
-    lim: 7.4
+    nrf: 30.7
+    nr: 38.9
+    lim: 8.2
     penalties:
-      satFat: 4.8
+      satFat: 5.1
       freeSugar: 0.4
-      sodium: 2.2
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 48
       - name: "garlic-infused olive oil"
-        pct: 21
+        pct: 20
       - name: "plant-based cooking cream"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
@@ -169,39 +169,39 @@ nutrition:
     vitE: 45
     vitK: 41
     niacin: 36
-    phosphorus: 32
+    phosphorus: 33
     zinc: 30
     magnesium: 29
     thiamin: 22
     iron: 22
     riboflavin: 20
-    vitB6: 19
-    calcium: 18
+    vitB6: 20
+    calcium: 19
     pantothenicAcid: 17
     vitA: 15
     folate: 14
     vitC: 12
     potassium: 12
   processing:
-    minimallyProcessedPct: 73.6
-    ultraProcessedPct: 11.1
+    minimallyProcessedPct: 73.2
+    ultraProcessedPct: 11
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.737
+    load: 3.74
     ratios:
       oligos: 3.228
       fructose: 0.982
       polyols: 0.018
-      lactose: 0.017
+      lactose: 0.023
     perServing:
       fructan_g: 0.51
       gos_g: 0.191
       excessFructose_g: 0.147
-      lactose_g: 0.017
+      lactose_g: 0.023
       sorbitol_g: 0.004
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -22,7 +22,7 @@ ingredients:
     item: corn tortillas
     note: about 10 cm
     grams: 60
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: grilled
   - raw: 4 eggs (medium)
@@ -105,30 +105,30 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 295
-    energyKj: 1235
+    energyKcal: 296
+    energyKj: 1237
     protein_g: 14.1
-    fat_g: 17.4
-    satFat_g: 4.5
-    carbs_g: 21.9
-    fiber_g: 5.9
-    sugar_g: 1.6
-    sodium_mg: 145
-    availableCarb_g: 16.1
+    fat_g: 17.3
+    satFat_g: 4.4
+    carbs_g: 22.2
+    fiber_g: 5.7
+    sugar_g: 1.5
+    sodium_mg: 140
+    availableCarb_g: 16.5
   glycemic:
-    gi: 35
+    gi: 36
     gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: A
     points: -3
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 0.87
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -136,14 +136,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.3
-    nr: 43.1
-    lim: 9.7
+    nrf: 33.4
+    nr: 43
+    lim: 9.6
     penalties:
-      satFat: 7.6
+      satFat: 7.5
       freeSugar: 0
       sodium: 2.1
-    coverage: 0.95
+    coverage: 0.87
     energySources:
       - name: "eggs"
         pct: 24
@@ -154,26 +154,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    selenium: 31
-    choline: 27
+    folate: 29
+    selenium: 29
     pantothenicAcid: 26
+    choline: 26
     copper: 26
     riboflavin: 24
-    folate: 22
     phosphorus: 22
     vitB6: 17
-    zinc: 17
     vitB12: 16
+    zinc: 16
     manganese: 16
-    vitE: 14
     vitK: 14
+    vitE: 13
     iron: 13
+    thiamin: 12
     magnesium: 12
-    potassium: 12
-    thiamin: 11
+    potassium: 11
     vitA: 10
+    calcium: 10
   processing:
-    minimallyProcessedPct: 78.8
+    minimallyProcessedPct: 78.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

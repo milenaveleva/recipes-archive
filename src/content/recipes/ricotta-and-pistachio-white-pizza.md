@@ -88,7 +88,7 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 30
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 30 g unsalted pistachios
@@ -112,15 +112,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1029
-    energyKj: 4306
-    protein_g: 47.3
-    fat_g: 48.4
-    satFat_g: 20.2
-    carbs_g: 102.6
+    energyKcal: 1033
+    energyKj: 4320
+    protein_g: 47.6
+    fat_g: 48.7
+    satFat_g: 20.6
+    carbs_g: 102.7
     fiber_g: 15.3
-    sugar_g: 3.7
-    sodium_mg: 539
+    sugar_g: 3.8
+    sodium_mg: 617
     availableCarb_g: 87.4
   glycemic:
     gi: 63
@@ -131,8 +131,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -143,13 +143,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24
-    nr: 36.4
-    lim: 12.4
+    nrf: 23.6
+    nr: 36.5
+    lim: 12.9
     penalties:
-      satFat: 9.8
+      satFat: 10
       freeSugar: 0.3
-      sodium: 2.3
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
@@ -166,13 +166,13 @@ nutrition:
     phosphorus: 71
     copper: 69
     thiamin: 67
-    riboflavin: 65
-    zinc: 63
+    riboflavin: 66
+    zinc: 64
     magnesium: 56
-    calcium: 53
-    vitB12: 48
+    calcium: 54
+    vitB12: 49
     niacin: 47
-    vitA: 37
+    vitA: 38
     iron: 36
     pantothenicAcid: 29
     folate: 29
@@ -182,7 +182,7 @@ nutrition:
     potassium: 20
     choline: 10
   processing:
-    minimallyProcessedPct: 64.1
+    minimallyProcessedPct: 63.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -190,17 +190,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.947
+    load: 8.95
     ratios:
       oligos: 8.467
       fructose: 0.657
       polyols: 0.016
-      lactose: 0.287
+      lactose: 0.293
     perServing:
       fructan_g: 1.436
       gos_g: 1.104
       excessFructose_g: 0.099
-      lactose_g: 0.287
+      lactose_g: 0.293
       sorbitol_g: 0.003
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

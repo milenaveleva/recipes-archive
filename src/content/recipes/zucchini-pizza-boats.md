@@ -102,7 +102,7 @@ ingredients:
     item: black olives, pitted and halved
     note: optional
     grams: 34
-    fdcId: 86000251
+    fdcId: 82013032
     matchConfidence: high
     cooking: baked
   - raw: 4 dry-packed sun-dried tomatoes, roughly chopped
@@ -157,15 +157,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 188
-    energyKj: 787
+    energyKj: 788
     protein_g: 9.1
     fat_g: 4.6
     satFat_g: 0.8
-    carbs_g: 34.4
+    carbs_g: 34.9
     fiber_g: 9.3
     sugar_g: 22.8
     sodium_mg: 192
-    availableCarb_g: 25.3
+    availableCarb_g: 25.5
   glycemic:
     gi: 44
     gl: 11
@@ -188,35 +188,35 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 152.7
-    nr: 164.3
-    lim: 11.7
+    nrf: 156.2
+    nr: 167.8
+    lim: 11.6
     penalties:
       satFat: 2
       freeSugar: 5.2
       sodium: 4.4
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "tomato paste"
         pct: 29
       - name: "zucchini"
         pct: 27
       - name: "black olives, pitted and halved"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 106
-    copper: 69
-    vitB6: 45
-    manganese: 44
+    copper: 72
+    vitB6: 46
+    manganese: 45
     riboflavin: 43
     potassium: 41
-    vitK: 36
+    vitK: 37
     niacin: 34
+    vitE: 33
     iron: 33
     pantothenicAcid: 27
-    vitE: 26
     magnesium: 26
     folate: 24
     thiamin: 22
@@ -226,7 +226,7 @@ nutrition:
     selenium: 14
     choline: 12
   processing:
-    minimallyProcessedPct: 56
+    minimallyProcessedPct: 55.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

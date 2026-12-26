@@ -51,7 +51,7 @@ ingredients:
     item: corn tortillas
     note: about 12
     grams: 180
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: baked
   - raw: 15 g coriander, fresh
@@ -159,77 +159,77 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 427
-    energyKj: 1785
+    energyKcal: 428
+    energyKj: 1792
     protein_g: 15.5
-    fat_g: 23.8
+    fat_g: 23.6
     satFat_g: 7.3
-    carbs_g: 43
-    fiber_g: 11.3
-    sugar_g: 8.6
-    sodium_mg: 576
-    availableCarb_g: 31.8
+    carbs_g: 43.9
+    fiber_g: 10.8
+    sugar_g: 8.2
+    sodium_mg: 561
+    availableCarb_g: 33.1
   glycemic:
-    gi: 41
-    gl: 13
+    gi: 42
+    gl: 14
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 72
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.9
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
     band: high
-    nrf: 51.5
-    nr: 66.1
-    lim: 14.6
+    nrf: 51.6
+    nr: 65.8
+    lim: 14.3
     penalties:
-      satFat: 8.6
+      satFat: 8.5
       freeSugar: 0.1
-      sodium: 5.9
-    coverage: 1
+      sodium: 5.7
+    coverage: 0.9
     energySources:
       - name: "grated cheddar"
         pct: 24
-      - name: "avocado"
-        pct: 23
       - name: "corn tortillas"
         pct: 23
+      - name: "avocado"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    folate: 58
     vitC: 55
     copper: 45
-    manganese: 40
-    folate: 38
-    magnesium: 35
+    manganese: 41
+    magnesium: 34
     phosphorus: 33
     pantothenicAcid: 31
     vitA: 29
+    calcium: 29
     riboflavin: 28
     vitK: 26
     vitB6: 26
     potassium: 26
-    zinc: 26
-    calcium: 25
+    zinc: 25
     iron: 20
-    selenium: 20
-    vitE: 19
+    vitE: 18
     niacin: 18
     thiamin: 17
+    selenium: 15
   processing:
-    minimallyProcessedPct: 40.7
+    minimallyProcessedPct: 40.5
     ultraProcessedPct: 5.2
     band: moderately-processed
     method: NOVA (energy-weighted)

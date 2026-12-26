@@ -103,7 +103,7 @@ ingredients:
     item: Parmesan
     note: shredded
     grams: 40
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -115,16 +115,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 393
-    energyKj: 1645
-    protein_g: 21.2
-    fat_g: 9.4
-    satFat_g: 2.1
+    energyKcal: 395
+    energyKj: 1651
+    protein_g: 21.4
+    fat_g: 9.6
+    satFat_g: 2.3
     carbs_g: 60.9
     fiber_g: 8
     sugar_g: 3.6
-    sodium_mg: 185
-    availableCarb_g: 52.9
+    sodium_mg: 220
+    availableCarb_g: 53
   glycemic:
     gi: 50
     gl: 26
@@ -147,17 +147,17 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 34.2
-    nr: 38.9
-    lim: 4.7
+    nrf: 33.7
+    nr: 39
+    lim: 5.3
     penalties:
-      satFat: 2.7
+      satFat: 2.9
       freeSugar: 0
-      sodium: 2
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-wheat farfalle"
-        pct: 72
+        pct: 71
       - name: "garlic-infused olive oil"
         pct: 10
       - name: "canned light tuna in water"
@@ -169,10 +169,10 @@ nutrition:
     manganese: 107
     niacin: 54
     copper: 46
-    vitB12: 43
+    vitB12: 44
     vitK: 37
     phosphorus: 28
-    zinc: 26
+    zinc: 27
     magnesium: 25
     thiamin: 20
     vitB6: 20
@@ -182,7 +182,7 @@ nutrition:
     folate: 12
     vitC: 10
   processing:
-    minimallyProcessedPct: 85.2
+    minimallyProcessedPct: 84.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,17 +190,17 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.572
+    load: 1.573
     ratios:
       oligos: 1.054
       fructose: 1.029
       polyols: 0
-      lactose: 0.007
+      lactose: 0.01
     perServing:
       fructan_g: 0.234
       gos_g: 0.033
       excessFructose_g: 0.154
-      lactose_g: 0.007
+      lactose_g: 0.01
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

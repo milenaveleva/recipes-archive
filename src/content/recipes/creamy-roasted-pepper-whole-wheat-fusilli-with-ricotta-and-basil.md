@@ -46,7 +46,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 40
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
   - raw: 2 cloves garlic
@@ -102,15 +102,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 746
-    energyKj: 3123
-    protein_g: 28
-    fat_g: 39.3
-    satFat_g: 10.9
+    energyKcal: 751
+    energyKj: 3142
+    protein_g: 28.5
+    fat_g: 39.8
+    satFat_g: 11.4
     carbs_g: 79
     fiber_g: 10.4
-    sugar_g: 9.4
-    sodium_mg: 321
+    sugar_g: 9.6
+    sodium_mg: 426
     availableCarb_g: 67.1
   glycemic:
     gi: 43
@@ -122,7 +122,7 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -134,17 +134,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.8
+    nrf: 56.9
     nr: 67
-    lim: 9.2
+    lim: 10
     penalties:
-      satFat: 7.3
+      satFat: 7.6
       freeSugar: 0
-      sodium: 1.9
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "whole-wheat fusilli"
-        pct: 38
+        pct: 37
       - name: "extra virgin olive oil"
         pct: 16
       - name: "ricotta cheese"
@@ -155,25 +155,25 @@ nutrition:
     vitC: 204
     manganese: 184
     selenium: 131
-    copper: 78
+    copper: 79
     vitK: 58
     riboflavin: 52
-    phosphorus: 49
+    phosphorus: 50
     vitB6: 47
     vitA: 44
+    zinc: 44
     vitE: 43
     niacin: 43
-    zinc: 43
     magnesium: 42
-    vitB12: 37
-    calcium: 35
+    vitB12: 38
+    calcium: 36
     pantothenicAcid: 32
     thiamin: 31
     folate: 28
     iron: 24
     potassium: 16
   processing:
-    minimallyProcessedPct: 74.4
+    minimallyProcessedPct: 74
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,17 +181,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.175
+    load: 5.179
     ratios:
       oligos: 4.511
       fructose: 0.827
       polyols: 0.277
-      lactose: 0.225
+      lactose: 0.233
     perServing:
       fructan_g: 0.935
       gos_g: 0.06
       excessFructose_g: 0.124
-      lactose_g: 0.225
+      lactose_g: 0.233
       sorbitol_g: 0.055
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

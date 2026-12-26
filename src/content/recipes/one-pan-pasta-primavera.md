@@ -82,7 +82,7 @@ ingredients:
     unit: g
     item: frozen peas
     grams: 40
-    fdcId: 170419
+    fdcId: 83130527
     matchConfidence: high
     cooking: boiled
   - raw: 1 1/2 tbsp olive oil
@@ -100,7 +100,7 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 85
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 30 ml lemon juice
@@ -150,16 +150,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 424
-    energyKj: 1774
-    protein_g: 17.7
-    fat_g: 14
-    satFat_g: 3.6
-    carbs_g: 62.2
-    fiber_g: 8.7
-    sugar_g: 3.4
-    sodium_mg: 187
-    availableCarb_g: 53.5
+    energyKcal: 427
+    energyKj: 1787
+    protein_g: 18
+    fat_g: 14.4
+    satFat_g: 3.9
+    carbs_g: 62.3
+    fiber_g: 8.6
+    sugar_g: 3.5
+    sodium_mg: 261
+    availableCarb_g: 53.7
   glycemic:
     gi: 49
     gl: 26
@@ -182,44 +182,44 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 35.8
-    nr: 42
-    lim: 6.2
+    nrf: 34.5
+    nr: 41.8
+    lim: 7.3
     penalties:
-      satFat: 4.2
+      satFat: 4.6
       freeSugar: 0.1
-      sodium: 1.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 66
       - name: "Parmesan"
-        pct: 13
+        pct: 14
       - name: "onion-infused olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 120
-    manganese: 114
-    vitK: 86
+    manganese: 113
+    vitK: 85
     copper: 49
     niacin: 31
     phosphorus: 29
     magnesium: 28
     zinc: 28
-    thiamin: 22
+    thiamin: 23
+    calcium: 20
     riboflavin: 19
     folate: 19
-    calcium: 19
     iron: 19
     pantothenicAcid: 16
     vitB6: 15
     vitA: 14
     vitE: 13
-    vitC: 12
+    vitC: 11
   processing:
-    minimallyProcessedPct: 86.9
+    minimallyProcessedPct: 86.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -227,17 +227,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.299
+    load: 3.131
     ratios:
-      oligos: 2.868
-      fructose: 0.81
+      oligos: 2.757
+      fructose: 0.69
       polyols: 0.038
-      lactose: 0.016
+      lactose: 0.021
     perServing:
-      fructan_g: 0.585
+      fructan_g: 0.563
       gos_g: 0.044
-      excessFructose_g: 0.121
-      lactose_g: 0.016
+      excessFructose_g: 0.103
+      lactose_g: 0.021
       sorbitol_g: 0
       mannitol_g: 0.008
     method: FODMAP v1 (Varney 2017 cut-offs)

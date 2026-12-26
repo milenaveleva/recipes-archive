@@ -101,20 +101,20 @@ ingredients:
     item: Parmesan
     note: grated, plus extra to serve
     grams: 25
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 257
-    energyKj: 1075
+    energyKcal: 258
+    energyKj: 1078
     protein_g: 6.8
     fat_g: 12.7
-    satFat_g: 2.2
+    satFat_g: 2.3
     carbs_g: 31.2
     fiber_g: 3.4
     sugar_g: 2.6
-    sodium_mg: 783
+    sodium_mg: 799
     availableCarb_g: 27.2
   glycemic:
     gi: 61
@@ -138,13 +138,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.5
-    nr: 32.5
-    lim: 18
+    nrf: 14.2
+    nr: 32.6
+    lim: 18.4
     penalties:
-      satFat: 4.3
-      freeSugar: 0.5
-      sodium: 13.2
+      satFat: 4.4
+      freeSugar: 0.4
+      sodium: 13.5
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -169,7 +169,7 @@ nutrition:
     vitE: 13
     zinc: 11
   processing:
-    minimallyProcessedPct: 90.4
+    minimallyProcessedPct: 90.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -177,17 +177,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.488
+    load: 3.489
     ratios:
       oligos: 2.742
       fructose: 0.206
       polyols: 1.284
-      lactose: 0.003
+      lactose: 0.005
     perServing:
       fructan_g: 0.509
       gos_g: 0.046
       excessFructose_g: 0.031
-      lactose_g: 0.003
+      lactose_g: 0.005
       sorbitol_g: 0.039
       mannitol_g: 0.474
     method: FODMAP v1 (Varney 2017 cut-offs)

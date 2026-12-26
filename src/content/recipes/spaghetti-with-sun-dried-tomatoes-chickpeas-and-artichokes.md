@@ -85,7 +85,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -106,15 +106,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 647
-    energyKj: 2707
-    protein_g: 26.2
-    fat_g: 28.8
-    satFat_g: 6.4
+    energyKcal: 653
+    energyKj: 2731
+    protein_g: 26.8
+    fat_g: 29.4
+    satFat_g: 7.1
     carbs_g: 79.1
     fiber_g: 13.8
-    sugar_g: 7.1
-    sodium_mg: 487
+    sugar_g: 7.3
+    sodium_mg: 617
     availableCarb_g: 65.3
   glycemic:
     gi: 47
@@ -138,45 +138,45 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.1
-    nr: 41.3
-    lim: 8.3
+    nrf: 32
+    nr: 41.5
+    lim: 9.5
     penalties:
-      satFat: 5
+      satFat: 5.4
       freeSugar: 0
-      sodium: 3.3
+      sodium: 4.1
     coverage: 0.84
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 44
+        pct: 43
       - name: "garlic-infused olive oil"
         pct: 18
       - name: "Parmesan"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 167
-    selenium: 124
+    selenium: 125
     copper: 77
-    phosphorus: 41
+    phosphorus: 42
     magnesium: 39
-    zinc: 38
+    zinc: 39
     niacin: 37
     vitK: 36
-    calcium: 28
+    calcium: 29
     thiamin: 27
     vitE: 26
     folate: 26
     iron: 26
     vitC: 24
-    riboflavin: 23
+    riboflavin: 24
     pantothenicAcid: 22
     vitB6: 17
     potassium: 16
-    vitB12: 13
+    vitB12: 15
   processing:
-    minimallyProcessedPct: 82.7
+    minimallyProcessedPct: 82
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -184,17 +184,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.593
+    load: 25.598
     ratios:
       oligos: 22.771
       fructose: 5.617
       polyols: 0
-      lactose: 0.028
+      lactose: 0.038
     perServing:
       fructan_g: 3.646
       gos_g: 1.065
       excessFructose_g: 0.843
-      lactose_g: 0.028
+      lactose_g: 0.038
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

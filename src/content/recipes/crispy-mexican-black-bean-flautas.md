@@ -31,7 +31,7 @@ ingredients:
     item: corn tortillas
     note: about 200 g
     grams: 200
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: fried
   - raw: 1 onion
@@ -133,46 +133,46 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1476
+    energyKcal: 355
+    energyKj: 1484
     protein_g: 14.1
-    fat_g: 14
+    fat_g: 13.9
     satFat_g: 4
-    carbs_g: 45
-    fiber_g: 8.6
-    sugar_g: 2.7
-    sodium_mg: 410
-    availableCarb_g: 36.4
+    carbs_g: 46
+    fiber_g: 8.1
+    sugar_g: 2.3
+    sodium_mg: 393
+    availableCarb_g: 37.9
   glycemic:
     gi: 43
-    gl: 15
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 55
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.77
   inflammation:
-    score: -0.6
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
     score: 5
     band: moderate
-    nrf: 34.6
-    nr: 45.5
-    lim: 10.9
+    nrf: 34.7
+    nr: 45.2
+    lim: 10.5
     penalties:
-      satFat: 5.7
-      freeSugar: 0.2
-      sodium: 5.1
-    coverage: 1
+      satFat: 5.6
+      freeSugar: 0.1
+      sodium: 4.8
+    coverage: 0.77
     energySources:
       - name: "corn tortillas"
         pct: 31
@@ -183,33 +183,32 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    folate: 42
     copper: 36
     phosphorus: 29
-    manganese: 27
-    vitE: 23
+    manganese: 29
+    vitE: 22
     thiamin: 21
     riboflavin: 20
-    magnesium: 20
     vitB6: 19
-    folate: 19
     iron: 19
-    zinc: 18
+    magnesium: 19
+    calcium: 17
+    zinc: 16
     vitK: 14
     vitB12: 14
-    calcium: 14
-    selenium: 14
     potassium: 11
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 49
-    ultraProcessedPct: 4.8
+    minimallyProcessedPct: 48.8
+    ultraProcessedPct: 4.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.689
+    load: 8.69
     ratios:
       oligos: 8.554
       fructose: 0.186

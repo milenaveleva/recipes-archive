@@ -200,7 +200,7 @@ ingredients:
     item: Parmesan
     note: finely grated, divided
     grams: 150
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 145 g brown rice flour
@@ -276,15 +276,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 279
-    energyKj: 1166
-    protein_g: 12.9
-    fat_g: 16
-    satFat_g: 5.3
+    energyKcal: 280
+    energyKj: 1172
+    protein_g: 13
+    fat_g: 16.1
+    satFat_g: 5.5
     carbs_g: 23.5
     fiber_g: 4.6
-    sugar_g: 6.1
-    sodium_mg: 502
+    sugar_g: 6.2
+    sodium_mg: 535
     availableCarb_g: 18.8
   glycemic:
     gi: 42
@@ -308,13 +308,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.1
+    nrf: 27.5
     nr: 45.6
-    lim: 17.4
+    lim: 18.1
     penalties:
-      satFat: 9.6
+      satFat: 9.8
       freeSugar: 0
-      sodium: 7.8
+      sodium: 8.3
     coverage: 1
     energySources:
       - name: "whole-wheat panko breadcrumbs"
@@ -344,7 +344,7 @@ nutrition:
     magnesium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 62
+    minimallyProcessedPct: 61.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -352,17 +352,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.391
+    load: 2.392
     ratios:
       oligos: 0.788
       fructose: 1.561
       polyols: 0.367
-      lactose: 0.138
+      lactose: 0.14
     perServing:
       fructan_g: 0.144
       gos_g: 0.048
       excessFructose_g: 0.234
-      lactose_g: 0.138
+      lactose_g: 0.14
       sorbitol_g: 0.073
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

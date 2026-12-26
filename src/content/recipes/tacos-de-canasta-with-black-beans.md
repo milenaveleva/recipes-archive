@@ -47,7 +47,7 @@ ingredients:
     quantity: 10
     item: corn tortillas
     grams: 260
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: steamed
   - raw: 100 ml sunflower oil
@@ -103,46 +103,46 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 491
-    energyKj: 2053
+    energyKcal: 493
+    energyKj: 2064
     protein_g: 11.9
-    fat_g: 25.6
-    satFat_g: 2.8
-    carbs_g: 57.4
-    fiber_g: 11
-    sugar_g: 4
-    sodium_mg: 38
-    availableCarb_g: 46.4
+    fat_g: 25.3
+    satFat_g: 2.7
+    carbs_g: 58.7
+    fiber_g: 10.3
+    sugar_g: 3.4
+    sodium_mg: 16
+    availableCarb_g: 48.4
   glycemic:
     gi: 43
-    gl: 20
+    gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 56
   nutriScore:
     grade: A
     points: -3
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.72
   inflammation:
-    score: -1.1
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 6
     band: moderate
-    nrf: 40.3
-    nr: 43.6
-    lim: 3.3
+    nrf: 40.5
+    nr: 43.4
+    lim: 2.9
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 0.1
-      sodium: 0.3
-    coverage: 1
+      sodium: 0.1
+    coverage: 0.72
     energySources:
       - name: "sunflower oil"
         pct: 41
@@ -153,23 +153,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitE: 69
+    vitE: 68
+    folate: 49
     copper: 41
-    manganese: 31
+    manganese: 33
     phosphorus: 29
-    thiamin: 23
-    magnesium: 23
-    iron: 22
+    thiamin: 24
+    iron: 23
+    magnesium: 22
     vitB6: 20
-    folate: 20
-    zinc: 16
     vitK: 14
+    calcium: 14
     potassium: 13
+    zinc: 13
     riboflavin: 11
     niacin: 11
-    selenium: 11
   processing:
-    minimallyProcessedPct: 71.1
+    minimallyProcessedPct: 70.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

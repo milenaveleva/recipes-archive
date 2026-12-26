@@ -63,7 +63,7 @@ ingredients:
     unit: g
     item: Parmesan
     grams: 40
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -98,15 +98,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 576
-    energyKj: 2408
-    protein_g: 18.2
-    fat_g: 32.5
-    satFat_g: 8.9
+    energyKcal: 578
+    energyKj: 2418
+    protein_g: 18.4
+    fat_g: 32.7
+    satFat_g: 9.2
     carbs_g: 55.3
     fiber_g: 5.3
     sugar_g: 8.9
-    sodium_mg: 918
+    sodium_mg: 970
     availableCarb_g: 50
   glycemic:
     gi: 54
@@ -127,15 +127,15 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 26.2
+    nrf: 25.7
     nr: 40.9
-    lim: 14.7
+    lim: 15.2
     penalties:
-      satFat: 7.7
+      satFat: 7.9
       freeSugar: 0
-      sodium: 6.9
+      sodium: 7.3
     coverage: 1
     energySources:
       - name: "potato gnocchi"
@@ -150,14 +150,14 @@ nutrition:
     vitE: 52
     vitK: 50
     vitC: 49
+    calcium: 25
     copper: 25
-    calcium: 24
-    riboflavin: 22
+    riboflavin: 23
     manganese: 20
     phosphorus: 19
     vitA: 18
+    zinc: 17
     magnesium: 16
-    zinc: 16
     vitB12: 15
     potassium: 13
     vitB6: 12
@@ -171,17 +171,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 6.744
+    load: 6.746
     ratios:
       oligos: 5.113
       fructose: 2.8
       polyols: 0
-      lactose: 0.461
+      lactose: 0.465
     perServing:
       fructan_g: 1.012
       gos_g: 0.01
       excessFructose_g: 0.42
-      lactose_g: 0.461
+      lactose_g: 0.465
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

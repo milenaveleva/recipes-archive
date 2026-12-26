@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 30
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
   - raw: 10 g fresh sage
@@ -70,15 +70,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 671
-    energyKj: 2808
-    protein_g: 17.3
-    fat_g: 26.4
-    satFat_g: 5.7
-    carbs_g: 94.4
+    energyKcal: 675
+    energyKj: 2823
+    protein_g: 17.7
+    fat_g: 26.8
+    satFat_g: 6
+    carbs_g: 94.5
     fiber_g: 6
-    sugar_g: 8
-    sodium_mg: 762
+    sugar_g: 8.1
+    sodium_mg: 840
     availableCarb_g: 88.5
   glycemic:
     gi: 59
@@ -102,17 +102,17 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 9.4
-    nr: 18.6
-    lim: 9.2
+    nrf: 8.9
+    nr: 18.8
+    lim: 9.9
     penalties:
-      satFat: 4.2
+      satFat: 4.5
       freeSugar: 0
-      sodium: 4.9
+      sodium: 5.4
     coverage: 1
     energySources:
       - name: "gnocchi"
-        pct: 66
+        pct: 65
       - name: "extra virgin olive oil"
         pct: 25
       - name: "Parmesan cheese"
@@ -125,7 +125,7 @@ nutrition:
     vitK: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 25.7
+    minimallyProcessedPct: 25.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -133,17 +133,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.316
+    load: 9.319
     ratios:
       oligos: 9.292
       fructose: 0.032
       polyols: 0
-      lactose: 0.017
+      lactose: 0.023
     perServing:
       fructan_g: 1.851
       gos_g: 0.007
       excessFructose_g: 0.005
-      lactose_g: 0.017
+      lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

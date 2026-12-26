@@ -84,7 +84,7 @@ ingredients:
     item: olives
     note: pitted and halved
     grams: 100
-    fdcId: 86000251
+    fdcId: 82013032
     matchConfidence: medium
     cooking: raw
   - raw: 3 g oregano leaves, fresh
@@ -124,17 +124,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 133
-    energyKj: 556
-    protein_g: 2.1
+    energyKj: 558
+    protein_g: 2.2
     fat_g: 10.2
     satFat_g: 1.6
-    carbs_g: 10.8
+    carbs_g: 11.5
     fiber_g: 4.9
     sugar_g: 4.1
     sodium_mg: 181
-    availableCarb_g: 6.1
+    availableCarb_g: 6.5
   glycemic:
-    gi: 20
+    gi: 19
     gl: 1
     giBand: low
     glBand: low
@@ -155,14 +155,14 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 96.3
-    nr: 108.8
+    nrf: 103.8
+    nr: 116.3
     lim: 12.5
     penalties:
       satFat: 6.1
       freeSugar: 0.4
       sodium: 5.9
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "avocado"
         pct: 45
@@ -172,16 +172,17 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 71
+    copper: 20
+    vitE: 19
     iron: 17
     pantothenicAcid: 16
-    copper: 15
     vitB6: 14
     folate: 14
     vitK: 12
+    manganese: 11
     potassium: 10
-    manganese: 10
   processing:
-    minimallyProcessedPct: 67.8
+    minimallyProcessedPct: 67.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)

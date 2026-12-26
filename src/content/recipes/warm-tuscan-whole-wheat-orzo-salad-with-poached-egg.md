@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 40
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -101,16 +101,16 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 764
-    energyKj: 3198
-    protein_g: 33
-    fat_g: 37.2
-    satFat_g: 7.7
+    energyKcal: 769
+    energyKj: 3218
+    protein_g: 33.4
+    fat_g: 37.7
+    satFat_g: 8.2
     carbs_g: 85.7
     fiber_g: 14.1
-    sugar_g: 17.6
-    sodium_mg: 385
-    availableCarb_g: 71.6
+    sugar_g: 17.8
+    sodium_mg: 489
+    availableCarb_g: 71.7
   glycemic:
     gi: 50
     gl: 36
@@ -133,13 +133,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 48.8
+    nrf: 48
     nr: 56.2
-    lim: 7.4
+    lim: 8.2
     penalties:
-      satFat: 5
+      satFat: 5.3
       freeSugar: 0.1
-      sodium: 2.2
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat orzo pasta"
@@ -153,9 +153,9 @@ nutrition:
   micronutrients:
     vitK: 227
     manganese: 210
-    selenium: 153
+    selenium: 154
     copper: 126
-    magnesium: 59
+    magnesium: 60
     vitC: 58
     phosphorus: 56
     riboflavin: 54
@@ -163,17 +163,17 @@ nutrition:
     zinc: 51
     folate: 48
     iron: 48
+    vitA: 43
     thiamin: 43
     pantothenicAcid: 43
-    vitA: 42
     potassium: 38
     vitE: 37
     vitB6: 32
     choline: 31
-    calcium: 30
-    vitB12: 26
+    calcium: 31
+    vitB12: 27
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,17 +181,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.788
+    load: 17.792
     ratios:
       oligos: 1.317
       fructose: 17.118
       polyols: 0
-      lactose: 0.022
+      lactose: 0.03
     perServing:
       fructan_g: 0.31
       gos_g: 0.047
       excessFructose_g: 2.568
-      lactose_g: 0.022
+      lactose_g: 0.03
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

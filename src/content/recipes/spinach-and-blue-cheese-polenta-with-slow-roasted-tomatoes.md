@@ -76,7 +76,7 @@ ingredients:
     item: Parmesan
     note: finely grated
     grams: 55
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 140 g blue cheese, diced
@@ -90,15 +90,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 163
-    energyKj: 681
-    protein_g: 6.3
-    fat_g: 9.5
-    satFat_g: 3.3
+    energyKcal: 164
+    energyKj: 685
+    protein_g: 6.4
+    fat_g: 9.6
+    satFat_g: 3.4
     carbs_g: 14.4
     fiber_g: 2.3
     sugar_g: 1.6
-    sodium_mg: 437
+    sodium_mg: 458
     availableCarb_g: 12.1
   glycemic:
     gi: 49
@@ -121,13 +121,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.2
+    nrf: 44.5
     nr: 67.2
-    lim: 22
+    lim: 22.7
     penalties:
-      satFat: 10.1
+      satFat: 10.4
       freeSugar: 0.2
-      sodium: 11.7
+      sodium: 12.2
     coverage: 1
     energySources:
       - name: "polenta"
@@ -149,7 +149,7 @@ nutrition:
     calcium: 11
     magnesium: 11
   processing:
-    minimallyProcessedPct: 67.1
+    minimallyProcessedPct: 66.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -157,17 +157,17 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.984
+    load: 0.985
     ratios:
       oligos: 0.798
       fructose: 0.369
       polyols: 0
-      lactose: 0.004
+      lactose: 0.006
     perServing:
       fructan_g: 0.153
       gos_g: 0.006
       excessFructose_g: 0.055
-      lactose_g: 0.004
+      lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

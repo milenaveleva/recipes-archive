@@ -87,7 +87,7 @@ ingredients:
   - raw: a few dashes hot sauce
     item: a few dashes hot sauce
     grams: 2
-    fdcId: 174527
+    fdcId: 88454512
     matchConfidence: medium
     cooking: raw
   - raw: 1 tbsp marjoram leaves, fresh
@@ -112,14 +112,14 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 166
-    energyKj: 694
+    energyKj: 695
     protein_g: 4.5
     fat_g: 7.6
     satFat_g: 1.1
     carbs_g: 22.6
     fiber_g: 4.1
     sugar_g: 8.3
-    sodium_mg: 61
+    sodium_mg: 72
     availableCarb_g: 18.4
   glycemic:
     gi: 34
@@ -134,7 +134,7 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 0.95
   inflammation:
     score: -1.3
     band: anti-inflammatory
@@ -143,19 +143,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 100.7
-    nr: 105.6
-    lim: 4.9
+    nrf: 100.2
+    nr: 105.4
+    lim: 5.2
     penalties:
       satFat: 3.3
       freeSugar: 0
-      sodium: 1.6
+      sodium: 1.9
     coverage: 0.96
     energySources:
       - name: "garlic-infused olive oil"
         pct: 36
       - name: "sourdough bread"
-        pct: 28
+        pct: 27
       - name: "ripe red tomatoes"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
@@ -174,7 +174,7 @@ nutrition:
     thiamin: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 72.5
+    minimallyProcessedPct: 72.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -182,9 +182,9 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.19
+    load: 4.191
     ratios:
-      oligos: 2.456
+      oligos: 2.457
       fructose: 2.729
       polyols: 0.234
       lactose: 0

@@ -84,7 +84,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 66
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
@@ -96,15 +96,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 121
-    energyKj: 504
-    protein_g: 3
-    fat_g: 9.3
-    satFat_g: 1.6
+    energyKcal: 122
+    energyKj: 509
+    protein_g: 3.1
+    fat_g: 9.4
+    satFat_g: 1.7
     carbs_g: 6.7
     fiber_g: 1
-    sugar_g: 0.1
-    sodium_mg: 56
+    sugar_g: 0.2
+    sodium_mg: 80
     availableCarb_g: 5.7
   glycemic:
     gi: 57
@@ -116,7 +116,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -128,13 +128,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.7
-    nr: 23.1
-    lim: 8.5
+    nrf: 13.7
+    nr: 23.5
+    lim: 9.8
     penalties:
-      satFat: 6.5
+      satFat: 6.9
       freeSugar: 0
-      sodium: 2
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "canola oil"
@@ -146,7 +146,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 83.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -154,17 +154,17 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.006
+    load: 0.008
     ratios:
       oligos: 0.001
       fructose: 0
       polyols: 0
-      lactose: 0.005
+      lactose: 0.007
     perServing:
       fructan_g: 0
       gos_g: 0
       excessFructose_g: 0
-      lactose_g: 0.005
+      lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

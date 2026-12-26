@@ -171,7 +171,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 25 g Pecorino Romano, grated
@@ -195,15 +195,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1485
-    protein_g: 18.1
-    fat_g: 19.4
-    satFat_g: 8.1
-    carbs_g: 29.1
+    energyKcal: 356
+    energyKj: 1489
+    protein_g: 18.2
+    fat_g: 19.5
+    satFat_g: 8.2
+    carbs_g: 29.2
     fiber_g: 4
     sugar_g: 7
-    sodium_mg: 393
+    sodium_mg: 415
     availableCarb_g: 25.1
   glycemic:
     gi: 45
@@ -227,13 +227,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
+    nrf: 24.4
     nr: 40.9
-    lim: 16.2
+    lim: 16.6
     penalties:
-      satFat: 11.4
+      satFat: 11.5
       freeSugar: 0
-      sodium: 4.8
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "mozzarella"
@@ -264,7 +264,7 @@ nutrition:
     niacin: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 47.5
+    minimallyProcessedPct: 47.3
     ultraProcessedPct: 7.7
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -277,12 +277,12 @@ nutrition:
       oligos: 1.627
       fructose: 1.302
       polyols: 0.156
-      lactose: 1.017
+      lactose: 1.019
     perServing:
       fructan_g: 0.328
       gos_g: 0.042
       excessFructose_g: 0.195
-      lactose_g: 1.017
+      lactose_g: 1.019
       sorbitol_g: 0.031
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

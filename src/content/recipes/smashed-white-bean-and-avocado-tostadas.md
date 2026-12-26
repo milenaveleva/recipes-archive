@@ -100,7 +100,7 @@ ingredients:
     quantity: 3
     item: corn tostada shells
     grams: 39
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: baked
   - raw: 10 g alfalfa sprouts
@@ -114,18 +114,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 273
-    energyKj: 1143
+    energyKcal: 274
+    energyKj: 1145
     protein_g: 8.7
-    fat_g: 15.5
+    fat_g: 15.4
     satFat_g: 2.7
-    carbs_g: 29.5
-    fiber_g: 8.7
-    sugar_g: 2.4
-    sodium_mg: 53
-    availableCarb_g: 20.7
+    carbs_g: 29.7
+    fiber_g: 8.6
+    sugar_g: 2.3
+    sodium_mg: 49
+    availableCarb_g: 21.1
   glycemic:
-    gi: 36
+    gi: 37
     gl: 8
     giBand: low
     glBand: low
@@ -137,7 +137,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.93
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -148,12 +148,12 @@ nutrition:
     band: moderate
     nrf: 39
     nr: 45
-    lim: 6.1
+    lim: 5.9
     penalties:
-      satFat: 4.9
+      satFat: 4.8
       freeSugar: 0.3
       sodium: 0.8
-    coverage: 1
+    coverage: 0.93
     energySources:
       - name: "avocado"
         pct: 39
@@ -165,23 +165,23 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 39
-    manganese: 30
-    folate: 29
+    folate: 35
+    manganese: 31
     thiamin: 25
     pantothenicAcid: 24
     vitB6: 18
     vitK: 16
     magnesium: 16
     potassium: 15
-    zinc: 15
     vitE: 14
     phosphorus: 14
+    zinc: 14
     vitC: 12
     riboflavin: 12
     niacin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 88.9
+    minimallyProcessedPct: 88.8
     ultraProcessedPct: 0.7
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,7 +191,7 @@ nutrition:
     lowFodmap: false
     load: 5.99
     ratios:
-      oligos: 5.833
+      oligos: 5.834
       fructose: 0.314
       polyols: 0
       lactose: 0
@@ -208,7 +208,6 @@ nutrition:
     - USDA FoodData Central
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
-    - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Livsmedelsverket Swedish food composition database

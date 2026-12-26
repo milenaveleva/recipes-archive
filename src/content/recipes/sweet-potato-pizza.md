@@ -136,7 +136,7 @@ ingredients:
     quantity: 5
     item: black olives
     grams: 18
-    fdcId: 86000251
+    fdcId: 82013032
     matchConfidence: high
     cooking: baked
   - raw: ¼ small zucchini, sliced
@@ -170,16 +170,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 549
-    energyKj: 2298
+    energyKcal: 550
+    energyKj: 2300
     protein_g: 14.9
     fat_g: 7.1
     satFat_g: 3.4
-    carbs_g: 115.5
+    carbs_g: 116
     fiber_g: 22.7
     sugar_g: 32.8
     sodium_mg: 296
-    availableCarb_g: 92.8
+    availableCarb_g: 93.1
   glycemic:
     gi: 50
     gl: 46
@@ -202,14 +202,14 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 95.6
-    nr: 102
+    nrf: 96.9
+    nr: 103.3
     lim: 6.4
     penalties:
       satFat: 3.1
       freeSugar: 1
       sodium: 2.3
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "sweet potatoes"
         pct: 41
@@ -220,23 +220,23 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 145
+    copper: 149
     vitC: 132
     manganese: 117
     vitA: 116
-    vitK: 73
+    vitK: 74
     vitB6: 55
     iron: 53
     potassium: 53
     pantothenicAcid: 49
+    vitE: 44
     magnesium: 42
-    vitE: 36
     niacin: 31
     riboflavin: 30
     phosphorus: 29
     thiamin: 26
+    zinc: 25
     folate: 24
-    zinc: 24
     selenium: 22
     calcium: 17
     choline: 14
@@ -273,7 +273,6 @@ nutrition:
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
-    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)

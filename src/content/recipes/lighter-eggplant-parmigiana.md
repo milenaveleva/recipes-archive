@@ -56,7 +56,7 @@ ingredients:
     unit: g
     item: grated Parmesan
     grams: 100
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 720 ml marinara sauce
@@ -79,18 +79,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 270
-    energyKj: 1131
-    protein_g: 13.7
-    fat_g: 17.1
-    satFat_g: 6.2
+    energyKcal: 273
+    energyKj: 1143
+    protein_g: 14
+    fat_g: 17.4
+    satFat_g: 6.5
     carbs_g: 16.6
     fiber_g: 5.2
-    sugar_g: 9.9
-    sodium_mg: 366
+    sugar_g: 10
+    sodium_mg: 431
     availableCarb_g: 11.3
   glycemic:
-    gi: 31
+    gi: 30
     gl: 3
     giBand: low
     glBand: low
@@ -98,8 +98,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -111,28 +111,28 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 36.1
+    nrf: 34.8
     nr: 56.2
-    lim: 20
+    lim: 21.4
     penalties:
-      satFat: 11.4
+      satFat: 11.9
       freeSugar: 2.7
-      sodium: 5.9
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "part-skim mozzarella"
-        pct: 31
+        pct: 30
       - name: "garlic-infused olive oil"
         pct: 22
       - name: "grated Parmesan"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    calcium: 30
     niacin: 29
-    calcium: 29
     vitE: 26
-    phosphorus: 24
+    phosphorus: 25
     vitK: 23
     selenium: 22
     copper: 21
@@ -140,13 +140,13 @@ nutrition:
     manganese: 19
     vitB6: 17
     zinc: 16
+    vitB12: 15
     vitA: 14
-    vitB12: 14
     potassium: 14
-    magnesium: 11
+    magnesium: 12
     folate: 10
   processing:
-    minimallyProcessedPct: 32.8
+    minimallyProcessedPct: 32.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -154,17 +154,17 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.808
+    load: 1.811
     ratios:
       oligos: 1.331
       fructose: 0
       polyols: 0.626
-      lactose: 0.329
+      lactose: 0.334
     perServing:
       fructan_g: 0.377
       gos_g: 0.022
       excessFructose_g: 0
-      lactose_g: 0.329
+      lactose_g: 0.334
       sorbitol_g: 0.125
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

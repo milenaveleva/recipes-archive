@@ -99,7 +99,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: boiled
   - raw: 125 g mozzarella
@@ -129,15 +129,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2432
-    protein_g: 17.2
-    fat_g: 24.1
-    satFat_g: 7.5
+    energyKcal: 584
+    energyKj: 2441
+    protein_g: 17.5
+    fat_g: 24.3
+    satFat_g: 7.8
     carbs_g: 75.7
     fiber_g: 4.8
-    sugar_g: 8.2
-    sodium_mg: 830
+    sugar_g: 8.3
+    sodium_mg: 882
     availableCarb_g: 69.7
   glycemic:
     gi: 61
@@ -161,13 +161,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.6
+    nrf: 49
     nr: 62.5
-    lim: 12.9
+    lim: 13.4
     penalties:
-      satFat: 6.5
+      satFat: 6.7
       freeSugar: 0.2
-      sodium: 6.2
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -185,14 +185,14 @@ nutrition:
     copper: 48
     magnesium: 38
     thiamin: 34
+    vitA: 33
     phosphorus: 33
-    vitA: 32
+    vitE: 31
     niacin: 31
     pantothenicAcid: 31
-    vitE: 30
     zinc: 30
     riboflavin: 29
-    vitB12: 20
+    vitB12: 21
     calcium: 20
     folate: 17
     vitK: 15
@@ -200,7 +200,7 @@ nutrition:
     potassium: 13
     selenium: 10
   processing:
-    minimallyProcessedPct: 80.4
+    minimallyProcessedPct: 80.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,17 +208,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.98
+    load: 7.982
     ratios:
       oligos: 7.674
       fructose: 0.389
       polyols: 0.213
-      lactose: 0.011
+      lactose: 0.015
     perServing:
       fructan_g: 1.336
       gos_g: 0.284
       excessFructose_g: 0.058
-      lactose_g: 0.011
+      lactose_g: 0.015
       sorbitol_g: 0.043
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

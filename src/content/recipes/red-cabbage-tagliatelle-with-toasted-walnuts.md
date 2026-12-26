@@ -109,20 +109,20 @@ ingredients:
     item: parmesan
     note: grated
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 618
-    energyKj: 2587
-    protein_g: 19.3
-    fat_g: 31.5
-    satFat_g: 5.3
+    energyKcal: 621
+    energyKj: 2599
+    protein_g: 19.6
+    fat_g: 31.8
+    satFat_g: 5.6
     carbs_g: 71
     fiber_g: 10.7
-    sugar_g: 8.1
-    sodium_mg: 179
+    sugar_g: 8.2
+    sodium_mg: 244
     availableCarb_g: 60.3
   glycemic:
     gi: 47
@@ -146,19 +146,19 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33
-    nr: 38.6
-    lim: 5.6
+    nrf: 32.5
+    nr: 38.7
+    lim: 6.3
     penalties:
-      satFat: 4.3
+      satFat: 4.5
       freeSugar: 0
-      sodium: 1.3
+      sodium: 1.7
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 46
+        pct: 45
       - name: "extra virgin olive oil"
-        pct: 23
+        pct: 22
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -173,17 +173,17 @@ nutrition:
     niacin: 32
     magnesium: 32
     phosphorus: 32
-    zinc: 31
+    zinc: 32
     thiamin: 27
+    riboflavin: 21
     vitE: 20
-    riboflavin: 20
     iron: 20
     pantothenicAcid: 19
-    calcium: 18
+    calcium: 19
     folate: 17
     potassium: 10
   processing:
-    minimallyProcessedPct: 92.1
+    minimallyProcessedPct: 91.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -191,17 +191,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.494
+    load: 3.496
     ratios:
       oligos: 2.884
       fructose: 0.868
       polyols: 0.336
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 0.591
       gos_g: 0.067
       excessFructose_g: 0.13
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0.067
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

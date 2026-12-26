@@ -767,7 +767,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
   },
   "169126": {
-    "item": "canned crushed pineapple in juice",
+    "item": "pineapple chunks in juice",
     "image": "169126.webp",
     "file": "File:1611Del Monte Pineapple Chunks 01.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:1611Del_Monte_Pineapple_Chunks_01.jpg",
@@ -1774,7 +1774,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "170271": {
-    "item": "semisweet chocolate chunks",
+    "item": "semisweet chocolate chips",
     "image": "170271.webp",
     "file": "File:Dry-roasted macadamia nuts covered with dark chocolate, made in Guam.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Dry-roasted_macadamia_nuts_covered_with_dark_chocolate,_made_in_Guam.jpg",
@@ -2170,9 +2170,9 @@
   "170848": {
     "item": "Parmesan",
     "image": "170848.webp",
-    "file": "File:Parmigiano Reggiano, Italien, Europäische Union.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Parmigiano_Reggiano,_Italien,_Europ%C3%A4ische_Union.jpg",
-    "author": "Naturpuur",
+    "file": "File:Parmesan Cheese Crisps.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Parmesan_Cheese_Crisps.jpg",
+    "author": "HeatherMarieKosur",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
@@ -3227,6 +3227,15 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
+  "173241": {
+    "item": "corn tortillas",
+    "image": "173241.webp",
+    "file": "File:Corn tortilla, medium flour tortilla, and large flour tortilla, stacked.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Corn_tortilla,_medium_flour_tortilla,_and_large_flour_tortilla,_stacked.jpg",
+    "author": "Vigilantcosmicpenguin",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+  },
   "173414": {
     "item": "cheddar",
     "image": "173414.webp",
@@ -3252,6 +3261,15 @@
     "source": "https://commons.wikimedia.org/wiki/File:Philly_cream_cheese.jpg",
     "author": "Renee Comet (photographer)",
     "licence": "Public domain"
+  },
+  "173431": {
+    "item": "Parmesan",
+    "image": "173431.webp",
+    "file": "File:Parmigiano Reggiano, Italien, Europäische Union.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Parmigiano_Reggiano,_Italien,_Europ%C3%A4ische_Union.jpg",
+    "author": "Naturpuur",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "173469": {
     "item": "apple cider vinegar",
@@ -3808,15 +3826,6 @@
     "author": "Gpkp",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
-  },
-  "175036": {
-    "item": "corn tortillas",
-    "image": "175036.webp",
-    "file": "File:Corn tortilla, medium flour tortilla, and large flour tortilla, stacked.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Corn_tortilla,_medium_flour_tortilla,_and_large_flour_tortilla,_stacked.jpg",
-    "author": "Vigilantcosmicpenguin",
-    "licence": "CC BY 4.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
   },
   "175040": {
     "item": "baking soda",
@@ -5164,15 +5173,6 @@
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
-  "81005010": {
-    "item": "peeled roasted chestnuts",
-    "image": "81005010.webp",
-    "file": "File:Roasted Chestnuts, peeled by avlxyz.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Chestnuts,_peeled_by_avlxyz.jpg",
-    "author": "Alpha from Melbourne, Australia",
-    "licence": "CC BY-SA 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
-  },
   "81006017": {
     "item": "frozen shelled edamame",
     "image": "81006017.webp",
@@ -5591,15 +5591,6 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "82009231": {
-    "item": "popped popcorn",
-    "image": "82009231.webp",
-    "file": "File:Air-Popped Popcorn (45813595124).jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Air-Popped_Popcorn_(45813595124).jpg",
-    "author": "Tony Webster from Minneapolis, Minnesota, United States",
-    "licence": "CC BY 2.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
-  },
   "82011004": {
     "item": "pickled gherkins",
     "image": "82011004.webp",
@@ -5760,6 +5751,15 @@
     "source": "https://commons.wikimedia.org/wiki/File:Date_City_Hall.jpg",
     "author": "Ozizo",
     "licence": "Public domain"
+  },
+  "82013032": {
+    "item": "black olives",
+    "image": "82013032.webp",
+    "file": "File:Olives in bowl.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Olives_in_bowl.jpg",
+    "author": "Gphoto",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
   },
   "82013033": {
     "item": "pitted green olives",
@@ -6120,6 +6120,15 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
+  "83130527": {
+    "item": "frozen peas",
+    "image": "170419.webp",
+    "file": "File:Doperwt rijserwt peulen Pisum sativum.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg",
+    "author": "Rasbak",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
   "83130530": {
     "item": "canned whole peeled tomatoes",
     "image": "83130530.webp",
@@ -6477,7 +6486,7 @@
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "84006159": {
-    "item": "canola oil",
+    "item": "rapeseed oil",
     "image": "84006159.webp",
     "file": "File:Canola Oil (4107885913) Cropped.jpg",
     "source": "https://commons.wikimedia.org/wiki/File:Canola_Oil_(4107885913)_Cropped.jpg",
@@ -7288,6 +7297,15 @@
     "licence": "CC BY 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
   },
+  "88454512": {
+    "item": "hot sauce",
+    "image": "174527.webp",
+    "file": "File:Fermented hot sauce.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fermented_hot_sauce.jpg",
+    "author": "Veganbaking.net from USA",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
   "88477379": {
     "item": "sourdough bread",
     "image": "88477379.webp",
@@ -7769,15 +7787,6 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
-  "91001875": {
-    "item": "toffee bits",
-    "image": "91001875.webp",
-    "file": "File:Thorntonstoffee.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Thorntonstoffee.jpg",
-    "author": "Stratford490",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
   "91003786": {
     "item": "whole-grain spelt flour",
     "image": "91003786.webp",
@@ -8065,15 +8074,6 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
-  "94383025": {
-    "item": "sweetened cream of coconut",
-    "image": "94383025.webp",
-    "file": "File:Coconut milk from can01.JPG",
-    "source": "https://commons.wikimedia.org/wiki/File:Coconut_milk_from_can01.JPG",
-    "author": "Meursault2004",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
-  },
   "94402918": {
     "item": "salt",
     "image": "94402918.webp",
@@ -8271,6 +8271,15 @@
     "author": "JHistory",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "94932508": {
+    "item": "canned pears in juice",
+    "image": "92006608.webp",
+    "file": "File:Canned pear juice strawberry 🥫.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Canned_pear_juice_strawberry_%F0%9F%A5%AB.jpg",
+    "author": "Fumikas Sagisavas",
+    "licence": "CC0",
+    "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
   "94975471": {
     "item": "balsamic vinegar",
@@ -8948,16 +8957,6 @@
     "author": "Hanonimas",
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
-  },
-  "item:red gel food colouring": {
-    "item": "red gel food colouring",
-    "image": "item-red-gel-food-colouring.webp",
-    "file": "File:Rainbow of food natural food colors.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Rainbow_of_food_natural_food_colors.jpg",
-    "author": "Skoot13",
-    "licence": "CC BY-SA 3.0",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "query": "food coloring"
   },
   "item:saffron threads": {
     "item": "saffron threads",

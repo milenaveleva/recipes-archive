@@ -101,7 +101,7 @@ ingredients:
     item: buffalo hot sauce
     grams: 185
     milliliters: 180
-    fdcId: 174527
+    fdcId: 88454512
     matchConfidence: medium
     cooking: fried
   - raw: 1 large carrot, grated
@@ -164,78 +164,78 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 498
-    energyKj: 2083
-    protein_g: 27.3
-    fat_g: 22.5
-    satFat_g: 4.6
-    carbs_g: 53.3
-    fiber_g: 13.2
-    sugar_g: 11.2
-    sodium_mg: 1938
-    availableCarb_g: 40.1
+    energyKcal: 536
+    energyKj: 2243
+    protein_g: 28.6
+    fat_g: 24.1
+    satFat_g: 4.9
+    carbs_g: 59.3
+    fiber_g: 15.9
+    sugar_g: 10.4
+    sodium_mg: 3359
+    availableCarb_g: 43.4
   glycemic:
-    gi: 42
-    gl: 16
+    gi: 40
+    gl: 17
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 41
+    measuredGiPct: 38
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 8
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.86
   inflammation:
     score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 7
-    band: high
-    nrf: 53.4
-    nr: 75.3
-    lim: 21.9
+    score: 5
+    band: moderate
+    nrf: 36.6
+    nr: 68.8
+    lim: 32.2
     penalties:
-      satFat: 4.6
+      satFat: 4.5
       freeSugar: 0.4
-      sodium: 16.9
-    coverage: 1
+      sodium: 27.2
+    coverage: 0.86
     energySources:
       - name: "whole-wheat tortillas"
-        pct: 26
+        pct: 24
       - name: "extra-firm tofu"
-        pct: 22
+        pct: 20
       - name: "chickpeas"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 112
-    vitC: 89
-    copper: 89
-    vitK: 83
-    thiamin: 66
-    calcium: 55
+    manganese: 111
+    copper: 87
+    vitK: 81
+    thiamin: 64
+    calcium: 57
     selenium: 53
-    folate: 52
-    vitB6: 41
-    phosphorus: 40
-    riboflavin: 36
+    folate: 51
+    magnesium: 39
+    phosphorus: 39
+    vitC: 38
+    iron: 36
+    vitB6: 35
+    vitA: 34
     zinc: 34
-    magnesium: 33
-    iron: 32
-    vitA: 29
-    niacin: 26
-    potassium: 22
-    pantothenicAcid: 17
-    vitE: 13
+    riboflavin: 33
+    vitE: 28
+    niacin: 25
+    potassium: 23
+    pantothenicAcid: 16
     choline: 10
   processing:
-    minimallyProcessedPct: 51.2
+    minimallyProcessedPct: 47.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -243,15 +243,15 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.583
+    load: 13.671
     ratios:
-      oligos: 12.195
+      oligos: 12.283
       fructose: 2.519
       polyols: 0.257
       lactose: 0
     perServing:
-      fructan_g: 2.144
-      gos_g: 0.706
+      fructan_g: 2.157
+      gos_g: 0.711
       excessFructose_g: 0.378
       lactose_g: 0
       sorbitol_g: 0.003
@@ -265,6 +265,7 @@ nutrition:
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

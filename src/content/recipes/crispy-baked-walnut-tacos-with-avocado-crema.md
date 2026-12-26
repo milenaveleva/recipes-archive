@@ -36,7 +36,7 @@ ingredients:
     unit: small
     item: soft corn tortillas
     grams: 300
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: medium
     cooking: baked
   - raw: 1 large avocado
@@ -117,46 +117,46 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 198
-    energyKj: 830
+    energyKcal: 200
+    energyKj: 838
     protein_g: 4.1
-    fat_g: 9.1
+    fat_g: 8.9
     satFat_g: 1.5
-    carbs_g: 27.2
-    fiber_g: 5
-    sugar_g: 1.5
-    sodium_mg: 25
-    availableCarb_g: 22.3
+    carbs_g: 28.2
+    fiber_g: 4.4
+    sugar_g: 1.1
+    sodium_mg: 8
+    availableCarb_g: 23.8
   glycemic:
     gi: 49
-    gl: 11
+    gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.55
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
     score: 4
     band: low
-    nrf: 30.6
-    nr: 35.2
-    lim: 4.7
+    nrf: 30.9
+    nr: 34.9
+    lim: 4
     penalties:
-      satFat: 3.9
-      freeSugar: 0.2
-      sodium: 0.6
-    coverage: 1
+      satFat: 3.7
+      freeSugar: 0.1
+      sodium: 0.2
+    coverage: 0.55
     energySources:
       - name: "soft corn tortillas"
         pct: 55
@@ -167,14 +167,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    folate: 30
     copper: 16
     phosphorus: 14
     vitB6: 13
-    magnesium: 12
-    pantothenicAcid: 11
-    manganese: 10
+    pantothenicAcid: 12
+    manganese: 12
+    magnesium: 11
   processing:
-    minimallyProcessedPct: 45.1
+    minimallyProcessedPct: 44.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -184,7 +185,7 @@ nutrition:
     lowFodmap: true
     load: 0.553
     ratios:
-      oligos: 0.456
+      oligos: 0.457
       fructose: 0.189
       polyols: 0.004
       lactose: 0

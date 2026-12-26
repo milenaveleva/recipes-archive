@@ -31,7 +31,7 @@ ingredients:
     unit: small
     item: corn tortillas
     grams: 156
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp ground cumin
@@ -121,46 +121,46 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 677
-    energyKj: 2833
+    energyKcal: 680
+    energyKj: 2846
     protein_g: 17.4
-    fat_g: 31.4
+    fat_g: 31.1
     satFat_g: 4.8
-    carbs_g: 90
-    fiber_g: 17.9
-    sugar_g: 21.9
-    sodium_mg: 60
-    availableCarb_g: 72.1
+    carbs_g: 91.5
+    fiber_g: 17
+    sugar_g: 21.2
+    sodium_mg: 33
+    availableCarb_g: 74.5
   glycemic:
-    gi: 45
-    gl: 33
+    gi: 46
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.83
   inflammation:
-    score: -1
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
     score: 6
     band: moderate
-    nrf: 43.5
-    nr: 47.6
-    lim: 4.1
+    nrf: 43.6
+    nr: 47.4
+    lim: 3.8
     penalties:
-      satFat: 3.6
+      satFat: 3.5
       freeSugar: 0.1
-      sodium: 0.4
-    coverage: 1
+      sodium: 0.2
+    coverage: 0.83
     energySources:
       - name: "corn tortillas"
         pct: 25
@@ -171,28 +171,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 107
+    manganese: 109
+    folate: 92
     copper: 73
     vitC: 59
-    folate: 57
     vitB6: 45
     vitK: 42
-    vitE: 41
-    pantothenicAcid: 38
+    pantothenicAcid: 40
+    vitE: 39
     iron: 35
     phosphorus: 35
-    magnesium: 33
-    thiamin: 28
-    zinc: 27
+    magnesium: 32
+    thiamin: 29
     niacin: 26
     riboflavin: 25
     potassium: 25
+    zinc: 25
     vitA: 18
-    choline: 14
-    calcium: 13
-    selenium: 12
+    calcium: 18
+    choline: 12
   processing:
-    minimallyProcessedPct: 74.9
+    minimallyProcessedPct: 74.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)

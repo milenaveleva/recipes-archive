@@ -102,7 +102,7 @@ ingredients:
     quantity: 8
     item: corn tortillas
     grams: 208
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: grilled
   - raw: 10 g coriander sprigs, fresh
@@ -125,16 +125,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 329
-    energyKj: 1377
+    energyKcal: 331
+    energyKj: 1386
     protein_g: 21.9
-    fat_g: 10.5
+    fat_g: 10.3
     satFat_g: 2.2
-    carbs_g: 39.9
-    fiber_g: 5.1
-    sugar_g: 13.8
-    sodium_mg: 275
-    availableCarb_g: 34.7
+    carbs_g: 40.9
+    fiber_g: 4.6
+    sugar_g: 13.3
+    sodium_mg: 257
+    availableCarb_g: 36.3
   glycemic:
     gi: 42
     gl: 15
@@ -142,13 +142,13 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.81
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -156,39 +156,39 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.8
-    nr: 56
-    lim: 13.2
+    nrf: 41.5
+    nr: 55.7
+    lim: 14.1
     penalties:
-      satFat: 3.4
-      freeSugar: 6.2
-      sodium: 3.6
-    coverage: 1
+      satFat: 3.3
+      freeSugar: 7.5
+      sodium: 3.4
+    coverage: 0.81
     energySources:
       - name: "corn tortillas"
-        pct: 34
+        pct: 35
       - name: "medium or large prawns"
-        pct: 25
+        pct: 24
       - name: "garlic-infused olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 47
+    folate: 31
     vitC: 29
-    magnesium: 23
-    vitE: 20
-    calcium: 18
-    iron: 18
+    magnesium: 22
+    calcium: 21
+    vitE: 19
+    iron: 19
     phosphorus: 18
+    manganese: 14
     vitB6: 13
     copper: 13
-    manganese: 13
     riboflavin: 12
     potassium: 12
-    selenium: 11
   processing:
-    minimallyProcessedPct: 61.7
+    minimallyProcessedPct: 61.3
     ultraProcessedPct: 3.8
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -196,9 +196,9 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.117
+    load: 3.118
     ratios:
-      oligos: 0.7
+      oligos: 0.701
       fructose: 2.262
       polyols: 0.137
       lactose: 0.737

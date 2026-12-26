@@ -38,7 +38,7 @@ ingredients:
     item: frozen peas
     note: thawed
     grams: 60
-    fdcId: 170419
+    fdcId: 83130527
     matchConfidence: high
     cooking: blanched
   - raw: 720 ml vegetable broth, chilled
@@ -133,15 +133,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 230
-    energyKj: 963
+    energyKj: 962
     protein_g: 17.1
-    fat_g: 6.5
+    fat_g: 6.6
     satFat_g: 1
-    carbs_g: 30.5
-    fiber_g: 2.9
+    carbs_g: 30.6
+    fiber_g: 2.8
     sugar_g: 4.2
     sodium_mg: 1033
-    availableCarb_g: 27.6
+    availableCarb_g: 27.8
   glycemic:
     gi: 43
     gl: 12
@@ -149,7 +149,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 8
   nutriScore:
     grade: B
     points: 2
@@ -164,8 +164,8 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50.5
-    nr: 73.3
+    nrf: 49.2
+    nr: 72.1
     lim: 22.9
     penalties:
       satFat: 2.2
@@ -182,43 +182,42 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitK: 91
+    vitK: 88
     manganese: 57
-    copper: 40
-    calcium: 35
-    vitC: 30
-    thiamin: 24
-    magnesium: 20
-    phosphorus: 19
+    copper: 39
+    calcium: 36
+    vitC: 28
+    thiamin: 28
+    magnesium: 19
     selenium: 19
+    phosphorus: 18
     riboflavin: 16
-    zinc: 16
     iron: 15
+    zinc: 15
     vitB6: 13
     pantothenicAcid: 12
     vitA: 11
     folate: 11
     niacin: 10
-    potassium: 10
   processing:
-    minimallyProcessedPct: 58.2
+    minimallyProcessedPct: 58.1
     ultraProcessedPct: 0.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.579
+    load: 3.194
     ratios:
-      oligos: 3.127
-      fructose: 0.763
+      oligos: 2.877
+      fructose: 0.493
       polyols: 0.141
       lactose: 0
     perServing:
-      fructan_g: 0.54
+      fructan_g: 0.49
       gos_g: 0.156
-      excessFructose_g: 0.114
+      excessFructose_g: 0.074
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.029
@@ -227,9 +226,7 @@ nutrition:
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
-    - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database

@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 40
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: baked
   - raw: 1 burrata (125 g)
@@ -112,19 +112,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 1387
-    energyKj: 5802
-    protein_g: 64.8
-    fat_g: 59.6
-    satFat_g: 29.2
+    energyKcal: 1391
+    energyKj: 5821
+    protein_g: 65.2
+    fat_g: 60.1
+    satFat_g: 29.7
     carbs_g: 148.7
     fiber_g: 20.3
-    sugar_g: 0.8
-    sodium_mg: 795
-    availableCarb_g: 128.3
+    sugar_g: 0.9
+    sodium_mg: 899
+    availableCarb_g: 128.4
   glycemic:
     gi: 67
-    gl: 87
+    gl: 86
     giBand: medium
     glBand: high
     glBasis: meal
@@ -144,19 +144,19 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.5
+    nrf: 21.2
     nr: 34.6
-    lim: 13
+    lim: 13.5
     penalties:
-      satFat: 10.5
+      satFat: 10.7
       freeSugar: 0
-      sodium: 2.5
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 47
       - name: "mozzarella cheese"
-        pct: 19
+        pct: 18
       - name: "burrata"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -166,15 +166,15 @@ nutrition:
     copper: 98
     selenium: 95
     thiamin: 91
-    phosphorus: 90
-    zinc: 89
+    phosphorus: 91
+    zinc: 90
+    magnesium: 72
     niacin: 71
-    magnesium: 71
-    calcium: 63
+    calcium: 64
     riboflavin: 61
-    vitA: 51
+    vitA: 52
     vitB12: 45
-    iron: 44
+    iron: 45
     vitB6: 43
     pantothenicAcid: 34
     folate: 34
@@ -183,7 +183,7 @@ nutrition:
     potassium: 18
     choline: 10
   processing:
-    minimallyProcessedPct: 62.6
+    minimallyProcessedPct: 62.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -191,17 +191,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.41
+    load: 8.414
     ratios:
       oligos: 8.399
       fructose: 0
       polyols: 0
-      lactose: 0.022
+      lactose: 0.03
     perServing:
       fructan_g: 1.88
       gos_g: 0.639
       excessFructose_g: 0
-      lactose_g: 0.022
+      lactose_g: 0.03
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

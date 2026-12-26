@@ -74,7 +74,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 40
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp extra virgin olive oil
@@ -119,15 +119,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 355
-    energyKj: 1487
-    protein_g: 19
-    fat_g: 17.6
-    satFat_g: 7.7
+    energyKcal: 358
+    energyKj: 1496
+    protein_g: 19.2
+    fat_g: 17.8
+    satFat_g: 8
     carbs_g: 34.3
     fiber_g: 6.5
-    sugar_g: 12.9
-    sodium_mg: 454
+    sugar_g: 13
+    sodium_mg: 506
     availableCarb_g: 27.8
   glycemic:
     gi: 22
@@ -139,25 +139,25 @@ nutrition:
     measuredGiPct: 38
   nutriScore:
     grade: A
-    points: -4
+    points: -3
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
     score: 9
     band: excellent
-    nrf: 99.2
-    nr: 115.6
-    lim: 16.4
+    nrf: 98
+    nr: 115.3
+    lim: 17.3
     penalties:
-      satFat: 10.9
+      satFat: 11.1
       freeSugar: 0
-      sodium: 5.6
+      sodium: 6.2
     coverage: 1
     energySources:
       - name: "mozzarella cheese"
@@ -177,20 +177,20 @@ nutrition:
     riboflavin: 33
     folate: 26
     calcium: 25
+    phosphorus: 25
     thiamin: 24
-    phosphorus: 24
     zinc: 23
     vitK: 20
     niacin: 19
+    vitA: 18
     pantothenicAcid: 18
+    vitB12: 18
     iron: 18
-    vitA: 17
-    vitB12: 17
     potassium: 17
     magnesium: 14
     selenium: 10
   processing:
-    minimallyProcessedPct: 52.8
+    minimallyProcessedPct: 52.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -198,17 +198,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.286
+    load: 9.288
     ratios:
       oligos: 7.687
       fructose: 2.909
       polyols: 0.279
-      lactose: 0.011
+      lactose: 0.015
     perServing:
       fructan_g: 1.392
       gos_g: 0.236
       excessFructose_g: 0.436
-      lactose_g: 0.011
+      lactose_g: 0.015
       sorbitol_g: 0.056
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

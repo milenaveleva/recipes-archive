@@ -79,7 +79,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp extra virgin olive oil
@@ -102,15 +102,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 581
-    energyKj: 2430
-    protein_g: 24.6
-    fat_g: 22.3
-    satFat_g: 7.7
+    energyKcal: 584
+    energyKj: 2442
+    protein_g: 24.9
+    fat_g: 22.6
+    satFat_g: 8
     carbs_g: 76
     fiber_g: 12
-    sugar_g: 6.9
-    sodium_mg: 223
+    sugar_g: 7
+    sodium_mg: 288
     availableCarb_g: 64
   glycemic:
     gi: 46
@@ -134,13 +134,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 41.9
-    lim: 8.4
+    nrf: 32.9
+    nr: 42
+    lim: 9.1
     penalties:
-      satFat: 6.6
+      satFat: 6.8
       freeSugar: 0.1
-      sodium: 1.7
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -155,25 +155,25 @@ nutrition:
     selenium: 128
     manganese: 121
     copper: 59
-    phosphorus: 40
+    phosphorus: 41
     niacin: 38
     zinc: 37
     riboflavin: 36
     vitC: 34
     thiamin: 34
     magnesium: 32
-    calcium: 25
+    calcium: 26
+    vitB6: 23
     vitK: 22
-    vitB6: 22
     iron: 22
     pantothenicAcid: 20
     folate: 20
-    vitB12: 18
+    vitB12: 19
     vitA: 15
     vitE: 14
     potassium: 10
   processing:
-    minimallyProcessedPct: 75.4
+    minimallyProcessedPct: 75
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -181,17 +181,17 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.734
+    load: 5.736
     ratios:
       oligos: 4.754
       fructose: 1.777
       polyols: 0
-      lactose: 0.183
+      lactose: 0.188
     perServing:
       fructan_g: 0.932
       gos_g: 0.074
       excessFructose_g: 0.267
-      lactose_g: 0.183
+      lactose_g: 0.188
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

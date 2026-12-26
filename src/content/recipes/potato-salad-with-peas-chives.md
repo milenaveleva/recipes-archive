@@ -49,7 +49,7 @@ ingredients:
     item: frozen green peas
     note: thawed
     grams: 75
-    fdcId: 170419
+    fdcId: 83130527
     matchConfidence: high
     cooking: raw
   - raw: 226 g Greek yogurt
@@ -98,17 +98,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 150
-    energyKj: 627
+    energyKj: 626
     protein_g: 5.3
     fat_g: 2.9
     satFat_g: 0.8
-    carbs_g: 25.4
+    carbs_g: 25.5
     fiber_g: 2
     sugar_g: 2.3
     sodium_mg: 48
-    availableCarb_g: 23.3
+    availableCarb_g: 23.4
   glycemic:
-    gi: 69
+    gi: 68
     gl: 16
     giBand: medium
     glBand: medium
@@ -122,18 +122,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 6
     band: moderate
-    nrf: 43
-    nr: 47
-    lim: 4
+    nrf: 41.8
+    nr: 45.8
+    lim: 4.1
     penalties:
-      satFat: 2.6
+      satFat: 2.7
       freeSugar: 0
       sodium: 1.4
     coverage: 1
@@ -147,8 +147,8 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 16
     potassium: 15
+    vitC: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
@@ -158,16 +158,16 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.311
+    load: 1.118
     ratios:
-      oligos: 0.802
-      fructose: 0.178
+      oligos: 0.677
+      fructose: 0.043
       polyols: 0.25
       lactose: 0.589
     perServing:
-      fructan_g: 0.156
+      fructan_g: 0.131
       gos_g: 0.005
-      excessFructose_g: 0.027
+      excessFructose_g: 0.006
       lactose_g: 0.589
       sorbitol_g: 0
       mannitol_g: 0.05

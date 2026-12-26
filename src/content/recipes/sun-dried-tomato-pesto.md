@@ -30,7 +30,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 100
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 76 g pine nuts, lightly toasted and cooled
@@ -61,16 +61,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 368
-    energyKj: 1541
-    protein_g: 6.7
-    fat_g: 36.8
-    satFat_g: 6.1
+    energyKcal: 371
+    energyKj: 1553
+    protein_g: 7
+    fat_g: 37.1
+    satFat_g: 6.4
     carbs_g: 5.2
     fiber_g: 1.2
-    sugar_g: 2.7
-    sodium_mg: 154
-    availableCarb_g: 4
+    sugar_g: 2.8
+    sodium_mg: 219
+    availableCarb_g: 4.1
   glycemic:
     gi: 37
     gl: 1
@@ -81,7 +81,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: E
-    points: 22
+    points: 23
     category: general
     version: "2023"
     coverage: 1
@@ -92,21 +92,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.2
-    nr: 25.3
-    lim: 10.1
+    nrf: 14.4
+    nr: 25.5
+    lim: 11.2
     penalties:
-      satFat: 8.3
+      satFat: 8.6
       freeSugar: 0
-      sodium: 1.8
+      sodium: 2.6
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 65
+        pct: 64
       - name: "pine nuts"
         pct: 17
       - name: "Parmesan"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -114,12 +114,12 @@ nutrition:
     vitE: 32
     vitK: 27
     copper: 25
-    calcium: 12
-    phosphorus: 12
+    calcium: 13
+    phosphorus: 13
     magnesium: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 86.7
+    minimallyProcessedPct: 86
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -127,17 +127,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.263
+    load: 3.265
     ratios:
       oligos: 0.261
       fructose: 3.125
       polyols: 0
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 0.064
       gos_g: 0.012
       excessFructose_g: 0.469
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

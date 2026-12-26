@@ -64,20 +64,20 @@ ingredients:
     item: Parmesan cheese
     note: grated
     grams: 30
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 282
-    energyKj: 1178
-    protein_g: 4.1
-    fat_g: 29
-    satFat_g: 4.6
+    energyKcal: 283
+    energyKj: 1186
+    protein_g: 4.3
+    fat_g: 29.1
+    satFat_g: 4.8
     carbs_g: 2.4
     fiber_g: 0.9
-    sugar_g: 0.4
-    sodium_mg: 94
+    sugar_g: 0.5
+    sodium_mg: 133
     availableCarb_g: 1.5
   glycemic:
     gi: 19
@@ -89,7 +89,7 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 16
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -101,21 +101,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 17.8
-    nr: 27.5
-    lim: 9.7
+    nrf: 17.1
+    nr: 27.7
+    lim: 10.6
     penalties:
-      satFat: 8.2
+      satFat: 8.5
       freeSugar: 0.1
-      sodium: 1.5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 69
+        pct: 68
       - name: "shelled walnuts"
         pct: 19
       - name: "Parmesan cheese"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -125,7 +125,7 @@ nutrition:
     copper: 16
     manganese: 12
   processing:
-    minimallyProcessedPct: 89.6
+    minimallyProcessedPct: 89
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -133,17 +133,17 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 0.831
+    load: 0.832
     ratios:
       oligos: 0.806
       fructose: 0.04
       polyols: 0
-      lactose: 0.008
+      lactose: 0.011
     perServing:
       fructan_g: 0.161
       gos_g: 0.013
       excessFructose_g: 0.006
-      lactose_g: 0.008
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

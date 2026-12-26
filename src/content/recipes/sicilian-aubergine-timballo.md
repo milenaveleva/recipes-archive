@@ -106,7 +106,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 30 g whole-wheat breadcrumbs
@@ -130,15 +130,15 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 685
-    energyKj: 2867
-    protein_g: 30.3
-    fat_g: 28.5
-    satFat_g: 10.9
+    energyKcal: 688
+    energyKj: 2879
+    protein_g: 30.6
+    fat_g: 28.8
+    satFat_g: 11.2
     carbs_g: 85.4
     fiber_g: 16.1
-    sugar_g: 14.5
-    sodium_mg: 590
+    sugar_g: 14.6
+    sodium_mg: 656
     availableCarb_g: 69.1
   glycemic:
     gi: 45
@@ -147,7 +147,7 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: 0
@@ -160,15 +160,15 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 5
-    band: moderate
-    nrf: 32.3
-    nr: 44.1
-    lim: 11.8
+    score: 4
+    band: low
+    nrf: 31.8
+    nr: 44.2
+    lim: 12.4
     penalties:
-      satFat: 8
+      satFat: 8.2
       freeSugar: 0.1
-      sodium: 3.7
+      sodium: 4.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -184,24 +184,24 @@ nutrition:
     selenium: 132
     copper: 84
     niacin: 47
-    phosphorus: 45
+    phosphorus: 46
     zinc: 45
-    riboflavin: 40
+    riboflavin: 41
     magnesium: 38
     thiamin: 36
     vitB6: 35
     calcium: 34
-    vitK: 32
-    pantothenicAcid: 32
+    vitK: 33
+    pantothenicAcid: 33
     vitE: 29
     folate: 26
     iron: 26
     vitB12: 23
-    vitA: 20
+    vitA: 21
     potassium: 20
     vitC: 16
   processing:
-    minimallyProcessedPct: 65.2
+    minimallyProcessedPct: 64.9
     ultraProcessedPct: 4.2
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -209,17 +209,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.205
+    load: 9.208
     ratios:
       oligos: 7.506
       fructose: 2.423
       polyols: 0.963
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 1.463
       gos_g: 0.111
       excessFructose_g: 0.363
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0.193
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

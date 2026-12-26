@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch chilli flakes
@@ -93,15 +93,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 492
-    energyKj: 2057
-    protein_g: 20
-    fat_g: 15.4
-    satFat_g: 3.6
+    energyKcal: 494
+    energyKj: 2069
+    protein_g: 20.3
+    fat_g: 15.7
+    satFat_g: 3.9
     carbs_g: 76.7
     fiber_g: 12.6
-    sugar_g: 12.1
-    sodium_mg: 345
+    sugar_g: 12.2
+    sodium_mg: 410
     availableCarb_g: 64.1
   glycemic:
     gi: 51
@@ -125,13 +125,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 38.6
+    nrf: 37.9
     nr: 45.4
-    lim: 6.7
+    lim: 7.6
     penalties:
-      satFat: 3.7
+      satFat: 4
       freeSugar: 0
-      sodium: 3
+      sodium: 3.6
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -145,7 +145,7 @@ nutrition:
   micronutrients:
     manganese: 131
     selenium: 122
-    copper: 83
+    copper: 84
     vitK: 67
     niacin: 43
     phosphorus: 36
@@ -154,15 +154,15 @@ nutrition:
     thiamin: 28
     pantothenicAcid: 26
     iron: 26
+    potassium: 25
     riboflavin: 24
-    potassium: 24
     vitB6: 20
-    calcium: 18
+    calcium: 19
     vitC: 17
     folate: 17
     vitE: 15
   processing:
-    minimallyProcessedPct: 89.7
+    minimallyProcessedPct: 89.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -170,17 +170,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.42
+    load: 12.423
     ratios:
       oligos: 3.58
       fructose: 10.369
       polyols: 0.254
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 0.684
       gos_g: 0.088
       excessFructose_g: 1.555
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0.051
     method: FODMAP v1 (Varney 2017 cut-offs)

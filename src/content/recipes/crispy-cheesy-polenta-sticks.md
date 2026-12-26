@@ -42,7 +42,7 @@ ingredients:
     unit: g
     item: grated parmesan
     grams: 30
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: boiled
   - raw: 1 tbsp sunflower oil
@@ -57,15 +57,15 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 351
-    energyKj: 1468
-    protein_g: 9.2
-    fat_g: 9.8
-    satFat_g: 2.2
+    energyKcal: 353
+    energyKj: 1476
+    protein_g: 9.4
+    fat_g: 9.9
+    satFat_g: 2.4
     carbs_g: 58.9
     fiber_g: 4.8
     sugar_g: 7.9
-    sodium_mg: 156
+    sodium_mg: 195
     availableCarb_g: 54.1
   glycemic:
     gi: 62
@@ -88,20 +88,20 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 27.2
-    lim: 5.1
+    nrf: 21.5
+    nr: 27.3
+    lim: 5.9
     penalties:
-      satFat: 3.2
+      satFat: 3.4
       freeSugar: 0
-      sodium: 1.9
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "whole-grain polenta"
-        pct: 59
+        pct: 58
       - name: "oat milk"
         pct: 24
-      - name: "sunflower oil"
+      - name: "grated parmesan"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -114,30 +114,30 @@ nutrition:
     magnesium: 18
     vitE: 16
     niacin: 14
-    zinc: 13
+    zinc: 14
     riboflavin: 11
     vitB6: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 67.3
-    ultraProcessedPct: 24.3
+    minimallyProcessedPct: 67
+    ultraProcessedPct: 24.2
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.448
+    load: 0.449
     ratios:
       oligos: 0.443
       fructose: 0
       polyols: 0
-      lactose: 0.008
+      lactose: 0.011
     perServing:
       fructan_g: 0.069
       gos_g: 0.064
       excessFructose_g: 0
-      lactose_g: 0.008
+      lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

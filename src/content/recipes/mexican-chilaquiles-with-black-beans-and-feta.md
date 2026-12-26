@@ -64,7 +64,7 @@ ingredients:
     quantity: 8
     item: corn tortillas
     grams: 208
-    fdcId: 175036
+    fdcId: 173241
     matchConfidence: high
     cooking: fried
   - raw: 2 tbsp extra virgin olive oil
@@ -136,30 +136,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 357
-    energyKj: 1495
+    energyKcal: 359
+    energyKj: 1504
     protein_g: 13.6
-    fat_g: 14.9
-    satFat_g: 5
-    carbs_g: 45.4
-    fiber_g: 8.8
-    sugar_g: 6.5
-    sodium_mg: 505
-    availableCarb_g: 36.6
+    fat_g: 14.7
+    satFat_g: 4.9
+    carbs_g: 46.4
+    fiber_g: 8.2
+    sugar_g: 6
+    sodium_mg: 487
+    availableCarb_g: 38.2
   glycemic:
-    gi: 41
-    gl: 15
+    gi: 42
+    gl: 16
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 1
+    coverage: 0.84
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -168,14 +168,14 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 37
-    nr: 50.3
-    lim: 13.3
+    nrf: 37.2
+    nr: 50
+    lim: 12.8
     penalties:
-      satFat: 7
-      freeSugar: 0.2
-      sodium: 6.1
-    coverage: 1
+      satFat: 6.8
+      freeSugar: 0.1
+      sodium: 5.9
+    coverage: 0.84
     energySources:
       - name: "corn tortillas"
         pct: 32
@@ -186,28 +186,27 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    folate: 41
     copper: 37
     phosphorus: 30
+    manganese: 30
     vitC: 29
-    manganese: 28
     vitK: 25
     vitB6: 25
     riboflavin: 24
     thiamin: 21
     magnesium: 20
-    zinc: 19
-    folate: 18
+    calcium: 19
     vitB12: 18
+    zinc: 18
     iron: 17
-    calcium: 16
     potassium: 15
-    selenium: 15
-    vitE: 14
+    vitE: 13
     niacin: 13
-    pantothenicAcid: 12
+    pantothenicAcid: 13
     vitA: 10
   processing:
-    minimallyProcessedPct: 46.3
+    minimallyProcessedPct: 46
     ultraProcessedPct: 3.1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -217,13 +216,13 @@ nutrition:
     lowFodmap: false
     load: 15.07
     ratios:
-      oligos: 14.481
+      oligos: 14.482
       fructose: 1.117
       polyols: 0.007
       lactose: 0.053
     perServing:
       fructan_g: 2.658
-      gos_g: 0.39
+      gos_g: 0.391
       excessFructose_g: 0.168
       lactose_g: 0.053
       sorbitol_g: 0.001

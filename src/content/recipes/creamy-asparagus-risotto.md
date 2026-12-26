@@ -91,7 +91,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 70
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 1 pinch black pepper
@@ -117,15 +117,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 774
-    energyKj: 3239
-    protein_g: 13.2
-    fat_g: 52.2
-    satFat_g: 9.3
+    energyKcal: 778
+    energyKj: 3255
+    protein_g: 13.5
+    fat_g: 52.6
+    satFat_g: 9.8
     carbs_g: 64.3
     fiber_g: 3.6
-    sugar_g: 2
-    sodium_mg: 267
+    sugar_g: 2.2
+    sodium_mg: 358
     availableCarb_g: 60.7
   glycemic:
     gi: 69
@@ -149,13 +149,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.3
-    nr: 21.9
-    lim: 7.6
+    nrf: 13.8
+    nr: 22.1
+    lim: 8.3
     penalties:
-      satFat: 6
+      satFat: 6.3
       freeSugar: 0
-      sodium: 1.5
+      sodium: 2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -170,19 +170,20 @@ nutrition:
     manganese: 133
     vitE: 52
     vitK: 34
+    magnesium: 31
     copper: 31
-    magnesium: 30
+    phosphorus: 28
     vitB6: 27
-    phosphorus: 27
     thiamin: 26
     niacin: 24
-    pantothenicAcid: 21
-    zinc: 21
-    calcium: 19
+    pantothenicAcid: 22
+    zinc: 22
+    calcium: 20
     iron: 14
     riboflavin: 10
+    vitB12: 10
   processing:
-    minimallyProcessedPct: 91
+    minimallyProcessedPct: 90.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -190,17 +191,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.194
+    load: 7.197
     ratios:
       oligos: 6.682
       fructose: 0.869
       polyols: 0.135
-      lactose: 0.019
+      lactose: 0.026
     perServing:
       fructan_g: 1.286
       gos_g: 0.067
       excessFructose_g: 0.13
-      lactose_g: 0.019
+      lactose_g: 0.026
       sorbitol_g: 0
       mannitol_g: 0.027
     method: FODMAP v1 (Varney 2017 cut-offs)

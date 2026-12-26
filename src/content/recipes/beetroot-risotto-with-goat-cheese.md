@@ -78,7 +78,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: boiled
   - raw: 320 g brown arborio rice, dry
@@ -143,15 +143,15 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 870
-    energyKj: 3640
-    protein_g: 20.3
-    fat_g: 51.3
-    satFat_g: 17
-    carbs_g: 84.2
+    energyKcal: 873
+    energyKj: 3652
+    protein_g: 20.5
+    fat_g: 51.6
+    satFat_g: 17.4
+    carbs_g: 84.3
     fiber_g: 7.3
-    sugar_g: 14.7
-    sodium_mg: 1886
+    sugar_g: 14.8
+    sodium_mg: 1951
     availableCarb_g: 77
   glycemic:
     gi: 63
@@ -168,20 +168,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
     score: 2
     band: poor
-    nrf: 9
-    nr: 28.6
-    lim: 19.5
+    nrf: 8.7
+    nr: 28.7
+    lim: 20
     penalties:
-      satFat: 9.8
+      satFat: 9.9
       freeSugar: 0.3
-      sodium: 9.4
+      sodium: 9.7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -204,16 +204,16 @@ nutrition:
     pantothenicAcid: 32
     vitA: 29
     niacin: 29
+    zinc: 27
     vitK: 26
-    zinc: 26
     riboflavin: 25
-    calcium: 21
+    calcium: 22
     iron: 19
     potassium: 18
     vitC: 17
-    selenium: 12
+    selenium: 13
   processing:
-    minimallyProcessedPct: 72.5
+    minimallyProcessedPct: 72.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -221,17 +221,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.936
+    load: 17.938
     ratios:
       oligos: 16.422
       fructose: 1.882
       polyols: 0
-      lactose: 1.146
+      lactose: 1.151
     perServing:
       fructan_g: 3.057
       gos_g: 0.245
       excessFructose_g: 0.282
-      lactose_g: 1.146
+      lactose_g: 1.151
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

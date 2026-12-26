@@ -70,7 +70,7 @@ ingredients:
     unit: g
     item: grated parmesan
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: raw
   - raw: 15 g basil, fresh
@@ -172,15 +172,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 436
-    energyKj: 1824
-    protein_g: 37
-    fat_g: 26
-    satFat_g: 5.2
+    energyKcal: 439
+    energyKj: 1836
+    protein_g: 37.2
+    fat_g: 26.2
+    satFat_g: 5.5
     carbs_g: 13.1
     fiber_g: 4.7
-    sugar_g: 4.6
-    sodium_mg: 254
+    sugar_g: 4.7
+    sodium_mg: 319
     availableCarb_g: 8.4
   glycemic:
     gi: 26
@@ -204,13 +204,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.4
-    nr: 52.9
-    lim: 8.6
+    nrf: 43.5
+    nr: 53
+    lim: 9.5
     penalties:
-      satFat: 5.9
+      satFat: 6.3
       freeSugar: 0.1
-      sodium: 2.5
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -224,7 +224,7 @@ nutrition:
   micronutrients:
     selenium: 133
     niacin: 71
-    vitB12: 68
+    vitB12: 69
     vitB6: 55
     vitK: 51
     phosphorus: 43
@@ -232,20 +232,20 @@ nutrition:
     vitD: 32
     vitE: 28
     thiamin: 23
-    copper: 22
+    copper: 23
     manganese: 22
     choline: 21
     potassium: 19
+    zinc: 18
     folate: 17
     magnesium: 17
-    zinc: 17
     riboflavin: 16
-    calcium: 14
+    calcium: 15
+    pantothenicAcid: 13
     vitA: 12
-    pantothenicAcid: 12
     iron: 10
   processing:
-    minimallyProcessedPct: 88.8
+    minimallyProcessedPct: 88.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -253,17 +253,17 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.01
+    load: 7.012
     ratios:
       oligos: 6.252
       fructose: 1.501
       polyols: 0
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 1.195
       gos_g: 0.056
       excessFructose_g: 0.225
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

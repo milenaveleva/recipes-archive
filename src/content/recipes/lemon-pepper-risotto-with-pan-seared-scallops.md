@@ -65,7 +65,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: boiled
   - raw: 15 ml lemon juice
@@ -149,15 +149,15 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 582
-    energyKj: 2434
-    protein_g: 21.6
-    fat_g: 26.3
-    satFat_g: 5.3
+    energyKcal: 585
+    energyKj: 2446
+    protein_g: 21.9
+    fat_g: 26.6
+    satFat_g: 5.6
     carbs_g: 64.8
     fiber_g: 2.9
-    sugar_g: 2.6
-    sodium_mg: 1112
+    sugar_g: 2.7
+    sodium_mg: 1177
     availableCarb_g: 61.9
   glycemic:
     gi: 67
@@ -166,7 +166,7 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: B
     points: 2
@@ -181,13 +181,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 28.8
-    lim: 13.1
+    nrf: 15.2
+    nr: 29
+    lim: 13.8
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0.3
-      sodium: 8.3
+      sodium: 8.7
     coverage: 1
     energySources:
       - name: "brown arborio rice"
@@ -200,7 +200,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 133
-    magnesium: 33
+    magnesium: 34
     vitE: 29
     copper: 28
     thiamin: 27
@@ -209,13 +209,13 @@ nutrition:
     phosphorus: 24
     pantothenicAcid: 23
     zinc: 19
-    calcium: 15
+    calcium: 16
     iron: 15
     vitK: 14
     riboflavin: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 89
+    minimallyProcessedPct: 88.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -223,17 +223,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.533
+    load: 2.535
     ratios:
       oligos: 2.5
       fructose: 0.052
       polyols: 0
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 0.444
       gos_g: 0.072
       excessFructose_g: 0.008
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

@@ -80,7 +80,7 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 65
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
   - raw: 55 g mozzarella, shredded
@@ -138,20 +138,20 @@ ingredients:
     item: Parmesan
     note: grated
     grams: 25
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 535
-    energyKj: 2240
-    protein_g: 28.4
-    fat_g: 29.5
-    satFat_g: 14.7
+    energyKcal: 539
+    energyKj: 2255
+    protein_g: 28.7
+    fat_g: 29.8
+    satFat_g: 15.1
     carbs_g: 41.3
     fiber_g: 6.1
-    sugar_g: 8.4
-    sodium_mg: 508
+    sugar_g: 8.5
+    sodium_mg: 586
     availableCarb_g: 35.2
   glycemic:
     gi: 41
@@ -175,13 +175,13 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 28.5
-    nr: 48.2
-    lim: 19.7
+    nrf: 27.7
+    nr: 48.3
+    lim: 20.5
     penalties:
-      satFat: 13.7
+      satFat: 14
       freeSugar: 1.8
-      sodium: 4.1
+      sodium: 4.7
     coverage: 1
     energySources:
       - name: "whole-wheat manicotti shells"
@@ -194,16 +194,16 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 86
-    selenium: 77
+    selenium: 78
     manganese: 58
     riboflavin: 54
     niacin: 45
-    calcium: 44
+    calcium: 45
+    vitB12: 42
     phosphorus: 42
-    vitB12: 41
-    vitA: 39
-    zinc: 32
-    copper: 32
+    vitA: 40
+    zinc: 33
+    copper: 33
     vitE: 29
     vitB6: 26
     magnesium: 22
@@ -215,7 +215,7 @@ nutrition:
     thiamin: 13
     choline: 12
   processing:
-    minimallyProcessedPct: 34.7
+    minimallyProcessedPct: 34.5
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -223,17 +223,17 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.531
+    load: 2.534
     ratios:
       oligos: 2.289
       fructose: 0.217
       polyols: 0.058
-      lactose: 0.208
+      lactose: 0.214
     perServing:
       fructan_g: 0.608
       gos_g: 0.046
       excessFructose_g: 0.033
-      lactose_g: 0.208
+      lactose_g: 0.214
       sorbitol_g: 0.012
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

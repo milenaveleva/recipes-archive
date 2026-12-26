@@ -872,7 +872,6 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   93000559: [{ to: 95723239, when: /\bcardamom\b/i }], // Peas, green, in pod → Spices, cardamom, green
   88179650: [{ to: 95236198, unless: /\bXO\b|\bsauce\b|\bdried\b|\bconpoy\b/i }], // Dried scallop sauce (XO) → Scallops, raw
   172344: [{ to: 172470, when: /\bpeanut butter\b/i }], // Butter, light, stick → Peanut butter, smooth
-  84006579: [{ to: 172469, when: /\bchunk|\bcrunch/i }, { to: 172470 }], // Peanut butter, smooth & crunchy (AU) → the USDA chunky or smooth record
   88412597: [{ to: 2685572, when: /\bbok choy\b|\bpak choi\b/i }], // Choy sum → Cabbage, bok choy, raw
   88666779: [{ to: 2685572, when: /\bbok choy\b|\bpak choi\b/i }], // Stem lettuce → Cabbage, bok choy, raw
   81001071: [{ to: 84007493, when: /\bprotein powder\b/i, unless: /\b(wheat|gluten|pea|soy|rice|hemp|vegan|plant[- ]based|dairy[- ]free|pumpkin|seed)\b/i }], // Wheat protein (gluten), powder → whey protein powder
@@ -886,7 +885,6 @@ export const VARIANT_RECORDS: Readonly<Record<number, readonly { to: number; whe
   84009766: [{ to: 169291, unless: /\b(golden|yellow)\b/i }], // Zucchini, golden → Squash, summer, zucchini
   81006177: [{ to: 169998, unless: /\bfrozen\b/i }], // Sweet corn, on the cob, frozen → Corn, sweet, yellow, raw
   174182: [{ to: 174183, unless: /\b(fresh|raw|whole)\b/i }], // Fish, anchovy, raw → canned in oil (fillets)
-  84007879: [{ to: 94402918 }], // Salt, table, non-iodised → Common salt/table salt
   171192: [{ to: 171597, unless: /\bregular\b|\bfull[- ]sodium\b/i }], // marinara sauce → its low-sodium record (no added salt)
 };
 
@@ -1040,25 +1038,7 @@ export const SAME_FOOD_RECORDS: Readonly<Record<number, number>> = {
   170179: 84006099, // Nuts, macadamia nuts, dry roasted, without salt → Nut, macadamia, raw, unsalted
   2262074: 168588, // Almond butter, creamy → Nuts, almond butter, plain, without salt added
   94398708: 170685, // Buckwheat groats → Buckwheat groats, roasted, dry
-  91002052: 170273, // Dark chocolate cocoa >70% (SE) → Chocolate, dark, 70-85% cacao solids
-  89000160: 172023, // Flour, millet (FI) → Millet flour
-  94932508: 92006608, // Pear in juice, canned, drained (DE) → Pears, canned, in natural juice
-  83140397: 169926, // Papaya, flesh, weighed with skin and pips → Papayas, raw
-  94301630: 82011041, // Vegetable bouillon (cubes, powder) → dehydrated vegetable broth
-  89000471: 169126, // Pineapple, canned, in own juice (FI) → Pineapple, canned, juice pack
-  96120020: 174183, // Anchovy, in oil (IT) → Fish, anchovy, canned in oil
-  87007569: 84009812, // Coconut beverage, unsweetened, not fortified (CA) → Coconut beverage, unfortified
-  93000115: 170406, // Collard greens (couve-manteiga) → Collards, raw
-  89033207: 174524, // Tomato salsa, industrial (FI) → Sauce, salsa, ready-to-serve
-  83130527: 170419, // Peas, frozen, raw (UK) → Peas, green, raw
-  88705727: 169997, // Coriander, fragrant, raw → Coriander (cilantro) leaves, raw
-  173241: 175036, // Tortillas, corn, without added salt → Tortillas, corn
-  82013032: 86000251, // Olive, black, in brine (FR) → Olives, black, pitted, in brine
-  173431: 170848, // Cheese, parmesan, shredded → Cheese, parmesan, hard
-  88454512: 174527, // Hot sauce (TW) → Sauce, ready-to-serve, pepper or hot
-  83170167: 173227, // Tea, black, infusion, strong → Beverages, tea, black, brewed
-  81006310: 167758, // Rhubarb, stalks, raw → Rhubarb, raw
-  89000025: 91001219, // Gelatin (FI) → Gelatine sheet or powder
+  83140397: 169926, // Papaya, flesh, weighed with skin and pips → Papayas, raw             
   81010234: 174196, // Flounder, olive (hirame) → Fish, flatfish (flounder and sole), raw
 };
 

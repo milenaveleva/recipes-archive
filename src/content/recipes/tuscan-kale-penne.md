@@ -80,7 +80,7 @@ ingredients:
     unit: g
     item: Parmesan cheese
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp chilli flakes
@@ -116,16 +116,16 @@ ingredients:
     cooking: steamed
 nutrition:
   perServing:
-    energyKcal: 493
-    energyKj: 2061
-    protein_g: 17.9
-    fat_g: 21.2
-    satFat_g: 4.4
+    energyKcal: 495
+    energyKj: 2073
+    protein_g: 18.1
+    fat_g: 21.5
+    satFat_g: 4.7
     carbs_g: 64.3
     fiber_g: 10.6
-    sugar_g: 3.1
-    sodium_mg: 176
-    availableCarb_g: 53.6
+    sugar_g: 3.2
+    sodium_mg: 241
+    availableCarb_g: 53.7
   glycemic:
     gi: 49
     gl: 27
@@ -148,13 +148,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
+    nrf: 40.7
     nr: 47.6
-    lim: 6.1
+    lim: 6.9
     penalties:
-      satFat: 4.5
+      satFat: 4.8
       freeSugar: 0
-      sodium: 1.6
+      sodium: 2.1
     coverage: 1
     energySources:
       - name: "whole-wheat penne"
@@ -174,18 +174,18 @@ nutrition:
     niacin: 33
     riboflavin: 30
     phosphorus: 29
-    zinc: 27
+    zinc: 28
     magnesium: 26
     thiamin: 24
+    calcium: 23
     vitE: 22
-    calcium: 22
-    vitA: 20
+    vitA: 21
     vitB6: 19
     pantothenicAcid: 18
     folate: 18
     iron: 18
   processing:
-    minimallyProcessedPct: 90.1
+    minimallyProcessedPct: 89.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -193,17 +193,17 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 3.644
+    load: 3.647
     ratios:
       oligos: 3.298
       fructose: 0.412
       polyols: 0.267
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 0.668
       gos_g: 0.047
       excessFructose_g: 0.062
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0.053
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)

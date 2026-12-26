@@ -31,7 +31,7 @@ ingredients:
     unit: g
     item: frozen petite peas
     grams: 30
-    fdcId: 170419
+    fdcId: 83130527
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp olive oil
@@ -180,20 +180,20 @@ ingredients:
     note: grated
     grams: 7.5
     milliliters: 22.1802
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 352
+    energyKcal: 353
     energyKj: 1475
-    protein_g: 20
-    fat_g: 16.9
+    protein_g: 20.1
+    fat_g: 17
     satFat_g: 4.6
-    carbs_g: 31.6
+    carbs_g: 31.7
     fiber_g: 3.9
     sugar_g: 3.1
-    sodium_mg: 517
+    sodium_mg: 522
     availableCarb_g: 27.7
   glycemic:
     gi: 50
@@ -210,18 +210,18 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 3
     band: low
-    nrf: 21
-    nr: 34.3
-    lim: 13.2
+    nrf: 20.7
+    nr: 34.1
+    lim: 13.3
     penalties:
-      satFat: 6.5
+      satFat: 6.6
       freeSugar: 0.3
       sodium: 6.4
     coverage: 1
@@ -240,11 +240,11 @@ nutrition:
     niacin: 45
     vitB12: 36
     phosphorus: 26
-    copper: 26
+    copper: 25
     vitK: 24
     zinc: 19
     riboflavin: 18
-    thiamin: 16
+    thiamin: 17
     magnesium: 15
     vitE: 14
     pantothenicAcid: 14
@@ -253,7 +253,7 @@ nutrition:
     calcium: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 51.5
+    minimallyProcessedPct: 51.4
     ultraProcessedPct: 11.1
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -261,16 +261,16 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.463
+    load: 2.367
     ratios:
-      oligos: 2.184
-      fructose: 0.416
+      oligos: 2.121
+      fructose: 0.348
       polyols: 0.126
       lactose: 0.018
     perServing:
-      fructan_g: 0.421
+      fructan_g: 0.409
       gos_g: 0.057
-      excessFructose_g: 0.062
+      excessFructose_g: 0.052
       lactose_g: 0.018
       sorbitol_g: 0.005
       mannitol_g: 0.02
@@ -280,12 +280,10 @@ nutrition:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
-    - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
-    - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement

@@ -39,7 +39,7 @@ ingredients:
     unit: g
     item: parmesan cheese
     grams: 50
-    fdcId: 170848
+    fdcId: 173431
     matchConfidence: high
     cooking: raw
   - raw: 100 ml vegetable broth
@@ -144,18 +144,18 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 718
-    energyKj: 3003
-    protein_g: 36.7
-    fat_g: 37.8
-    satFat_g: 7.9
+    energyKcal: 721
+    energyKj: 3015
+    protein_g: 37
+    fat_g: 38.1
+    satFat_g: 8.2
     carbs_g: 61.9
     fiber_g: 8
-    sugar_g: 3.9
-    sodium_mg: 568
+    sugar_g: 4
+    sodium_mg: 633
     availableCarb_g: 54
   glycemic:
-    gi: 46
+    gi: 45
     gl: 25
     giBand: low
     glBand: medium
@@ -164,7 +164,7 @@ nutrition:
     measuredGiPct: 95
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -176,13 +176,13 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 24.7
-    nr: 33.8
-    lim: 9
+    nrf: 24.3
+    nr: 33.9
+    lim: 9.6
     penalties:
-      satFat: 5.5
+      satFat: 5.7
       freeSugar: 0.1
-      sodium: 3.4
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "whole-wheat garganelli or penne pasta"
@@ -196,11 +196,11 @@ nutrition:
   micronutrients:
     selenium: 162
     manganese: 109
-    vitB12: 107
+    vitB12: 108
     niacin: 84
     vitB6: 50
     copper: 50
-    phosphorus: 46
+    phosphorus: 47
     vitD: 44
     pantothenicAcid: 41
     vitE: 40
@@ -216,7 +216,7 @@ nutrition:
     vitK: 13
     potassium: 13
   processing:
-    minimallyProcessedPct: 93
+    minimallyProcessedPct: 92.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -224,17 +224,17 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.498
+    load: 2.501
     ratios:
       oligos: 1.768
       fructose: 1.448
       polyols: 0
-      lactose: 0.014
+      lactose: 0.019
     perServing:
       fructan_g: 0.378
       gos_g: 0.031
       excessFructose_g: 0.217
-      lactose_g: 0.014
+      lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0
     method: FODMAP v1 (Varney 2017 cut-offs)
