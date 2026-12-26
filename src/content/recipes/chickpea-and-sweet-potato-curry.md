@@ -134,6 +134,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 g canned diced tomatoes
     quantity: 400
     unit: g
@@ -256,20 +257,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.877
+    load: 8.053
+    estimatedShare: 0.098
     ratios:
-      oligos: 8.901
-      fructose: 1.895
+      oligos: 8.053
+      fructose: 2.199
       polyols: 0.056
       lactose: 0
     perServing:
-      fructan_g: 1.635
-      gos_g: 0.45
-      excessFructose_g: 0.284
+      fructan_g: 1.508
+      gos_g: 0.326
+      excessFructose_g: 0.33
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.175
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

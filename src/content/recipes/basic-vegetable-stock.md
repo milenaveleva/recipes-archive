@@ -23,6 +23,7 @@ ingredients:
     fdcId: 170393
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 200 g celeriac
     quantity: 200
@@ -32,6 +33,7 @@ ingredients:
     fdcId: 170400
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 200 g parsley root
     quantity: 200
@@ -41,6 +43,7 @@ ingredients:
     fdcId: 91000296
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
     proxyOk: true
   - raw: 400 g leeks
@@ -51,6 +54,7 @@ ingredients:
     fdcId: 169246
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 400 g onions
     quantity: 400
@@ -60,6 +64,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 100 g white mushrooms
     quantity: 100
@@ -69,6 +74,7 @@ ingredients:
     fdcId: 88680485
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 200 g tomatoes
     quantity: 200
@@ -78,6 +84,7 @@ ingredients:
     fdcId: 170457
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 20 g parsley, fresh
     quantity: 20
@@ -88,6 +95,7 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 10 tbsp sunflower oil (most is skimmed off)
     quantity: 10
@@ -108,6 +116,7 @@ ingredients:
     fdcId: 173470
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 3 allspice berries
     quantity: 3
@@ -116,6 +125,7 @@ ingredients:
     fdcId: 171315
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 1 bay leaf
     quantity: 1
@@ -124,6 +134,7 @@ ingredients:
     fdcId: 170917
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 8 black peppercorns
     group: Pantry staples
@@ -133,6 +144,7 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
 nutrition:
   perServing:
@@ -180,23 +192,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
-    band: low
-    lowFodmap: true
-    load: 0
+    rating: 10
+    band: high
+    lowFodmap: false
+    load: 62.558
+    estimatedShare: 0
     ratios:
-      oligos: 0
-      fructose: 0
-      polyols: 0
+      oligos: 62.558
+      fructose: 4.978
+      polyols: 11.927
       lactose: 0
     perServing:
-      fructan_g: 0
-      gos_g: 0
-      excessFructose_g: 0
+      fructan_g: 11.997
+      gos_g: 0.515
+      excessFructose_g: 0.747
       lactose_g: 0
-      sorbitol_g: 0
-      mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      sorbitol_g: 0.159
+      mannitol_g: 2.385
+      total_g: 15.802
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

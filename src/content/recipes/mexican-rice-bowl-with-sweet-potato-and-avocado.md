@@ -55,6 +55,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 100 g frozen sweetcorn
     group: Ingredients
     quantity: 100
@@ -221,23 +222,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.889
+    load: 2.216
+    estimatedShare: 0.018
     ratios:
-      oligos: 2.963
+      oligos: 2.216
       fructose: 1.241
-      polyols: 0.6
+      polyols: 0.833
       lactose: 0.01
     perServing:
-      fructan_g: 0.453
-      gos_g: 0.381
+      fructan_g: 0.335
+      gos_g: 0.274
       excessFructose_g: 0.186
       lactose_g: 0.01
       sorbitol_g: 0.167
       mannitol_g: 0.073
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.046
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

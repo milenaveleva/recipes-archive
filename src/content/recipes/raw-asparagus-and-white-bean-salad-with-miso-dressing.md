@@ -46,6 +46,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 4 g cilantro, fresh, chopped
     group: Salad
     quantity: 4
@@ -242,20 +243,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.723
+    load: 13.51
+    estimatedShare: 0.803
     ratios:
-      oligos: 14.597
+      oligos: 13.51
       fructose: 3.742
       polyols: 0.511
       lactose: 0
     perServing:
-      fructan_g: 2.857
-      gos_g: 0.305
+      fructan_g: 2.659
+      gos_g: 0.232
       excessFructose_g: 0.561
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.102
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.555
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

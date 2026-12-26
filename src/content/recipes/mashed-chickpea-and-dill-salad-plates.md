@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 40 g shallots, finely chopped
     quantity: 40
     unit: g
@@ -194,20 +195,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.321
+    load: 13.353
+    estimatedShare: 0.049
     ratios:
-      oligos: 14.679
-      fructose: 1.833
+      oligos: 13.353
+      fructose: 1.821
       polyols: 1.45
       lactose: 0
     perServing:
-      fructan_g: 2.654
-      gos_g: 0.792
-      excessFructose_g: 0.275
+      fructan_g: 2.441
+      gos_g: 0.606
+      excessFructose_g: 0.273
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.29
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.611
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

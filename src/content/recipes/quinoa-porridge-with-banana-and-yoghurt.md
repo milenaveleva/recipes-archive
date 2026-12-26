@@ -1,6 +1,6 @@
 ---
 title: Quinoa Porridge with Banana and Yoghurt
-description: Creamy quinoa flake porridge cooked in oat milk and water, topped with banana, yoghurt, honey and cinnamon.
+description: Creamy quinoa flake porridge cooked in oat milk and water, topped with banana, yoghurt, maple syrup and cinnamon.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Quinoa_Porridge_with_Banana_Yoghur.2e16d0ba.fill-720x400.png
 imageAlt: Quinoa Porridge with Banana and Yoghurt
 source:
@@ -54,21 +54,21 @@ ingredients:
     fdcId: 173944
     matchConfidence: high
     cooking: raw
-  - raw: 50 g plain yoghurt
+  - raw: 50 g lactose-free plain yoghurt
     quantity: 50
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 50
     fdcId: 81013025
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp maple syrup
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 pinch ground cinnamon (optional)
@@ -83,19 +83,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 380
-    energyKj: 1590
+    energyKcal: 376
+    energyKj: 1573
     protein_g: 11.3
     fat_g: 7.9
     satFat_g: 1.9
-    carbs_g: 69.1
+    carbs_g: 67.7
     fiber_g: 4.5
-    sugar_g: 23
-    sodium_mg: 115
-    availableCarb_g: 64.6
+    sugar_g: 21.2
+    sodium_mg: 116
+    availableCarb_g: 63.3
   glycemic:
     gi: 57
-    gl: 37
+    gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
@@ -112,14 +112,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 24.8
-    nr: 31.8
-    lim: 6.9
+    nrf: 26.3
+    nr: 32.3
+    lim: 6.1
     penalties:
-      satFat: 2.5
-      freeSugar: 3.1
+      satFat: 2.6
+      freeSugar: 2.2
       sodium: 1.3
     coverage: 1
     energySources:
@@ -127,18 +127,18 @@ nutrition:
         pct: 47
       - name: "oat milk"
         pct: 30
-      - name: "plain yoghurt"
+      - name: "lactose-free plain yoghurt"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 65
+    manganese: 73
     copper: 44
     magnesium: 29
     phosphorus: 27
+    riboflavin: 26
     vitB6: 24
     thiamin: 23
-    riboflavin: 20
     zinc: 20
     folate: 19
     vitE: 15
@@ -147,28 +147,30 @@ nutrition:
     iron: 12
     selenium: 10
   processing:
-    minimallyProcessedPct: 70.1
-    ultraProcessedPct: 29.9
-    band: minimally-processed
+    minimallyProcessedPct: 69.8
+    ultraProcessedPct: 30.2
+    band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 4.456
+    load: 1.872
+    estimatedShare: 0.137
     ratios:
       oligos: 1.872
-      fructose: 2.458
-      polyols: 0.324
-      lactose: 1.478
+      fructose: 0.001
+      polyols: 0.235
+      lactose: 0
     perServing:
       fructan_g: 0.28
       gos_g: 0.222
-      excessFructose_g: 0.369
-      lactose_g: 1.478
+      excessFructose_g: 0
+      lactose_g: 0
       sorbitol_g: 0.018
       mannitol_g: 0.047
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.567
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -200,4 +202,4 @@ createdAt: "2026-12-22"
 
 1. Bring the water and half the oat milk to the boil in a small pan, stir in the quinoa flakes, then turn the heat down and simmer for about 5 minutes, stirring, until thick.
 2. Slice the banana while it cooks.
-3. Pour the porridge into a bowl, add the rest of the oat milk and top with the yoghurt, banana, a drizzle of honey and a dusting of cinnamon.
+3. Pour the porridge into a bowl, add the rest of the oat milk and top with the yoghurt, banana, a drizzle of maple syrup and a dusting of cinnamon.

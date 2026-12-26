@@ -34,6 +34,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 455 g jicama, peeled and cut into matchsticks
     quantity: 455
     unit: g
@@ -125,20 +126,22 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.532
+    load: 0.304
+    estimatedShare: 0.013
     ratios:
-      oligos: 0.437
+      oligos: 0.304
       fructose: 0.009
-      polyols: 0.18
+      polyols: 0.217
       lactose: 0
     perServing:
-      fructan_g: 0.069
-      gos_g: 0.058
+      fructan_g: 0.048
+      gos_g: 0.039
       excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0.043
       mannitol_g: 0.029
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.161
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

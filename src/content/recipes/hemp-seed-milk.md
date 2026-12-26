@@ -1,6 +1,6 @@
 ---
 title: Hemp Seed Milk
-description: A quick blended milk of hulled hemp seeds and water, lightly sweetened with honey and vanilla, with no straining needed.
+description: A quick blended milk of hulled hemp seeds and water, lightly sweetened with maple syrup and vanilla, with no straining needed.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/02/Hemp-Milk_-4.jpg
 imageAlt: Hemp Seed Milk
 source:
@@ -31,12 +31,13 @@ ingredients:
     fdcId: 170148
     matchConfidence: medium
     cooking: raw
-  - raw: 40 g honey
-    quantity: 40
-    unit: g
-    item: honey
+  - raw: 2 tbsp maple syrup
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp vanilla extract
@@ -50,24 +51,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 144
-    energyKj: 603
+    energyKcal: 140
+    energyKj: 584
     protein_g: 6.3
     fat_g: 9.8
     satFat_g: 0.9
-    carbs_g: 10.1
+    carbs_g: 8.6
     fiber_g: 0.8
-    sugar_g: 8.6
-    sodium_mg: 6
-    availableCarb_g: 9.3
+    sugar_g: 6.5
+    sodium_mg: 7
+    availableCarb_g: 7.8
   glycemic:
-    gi: 50
-    gl: 5
+    gi: 42
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 86
   nutriScore:
     grade: B
     points: 2
@@ -81,28 +82,29 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 47.7
-    lim: 14.8
+    nrf: 37.9
+    nr: 50.1
+    lim: 12.2
     penalties:
-      satFat: 3.2
-      freeSugar: 11.4
+      satFat: 3.3
+      freeSugar: 8.7
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 77
-      - name: "honey"
-        pct: 21
+        pct: 79
+      - name: "maple syrup"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 67
+    manganese: 79
     copper: 39
     magnesium: 35
     phosphorus: 26
-    thiamin: 21
-    zinc: 18
+    thiamin: 22
+    zinc: 19
+    riboflavin: 14
     niacin: 12
   processing:
     minimallyProcessedPct: 100
@@ -110,27 +112,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 4.166
+    load: 1.104
+    estimatedShare: 0.453
     ratios:
       oligos: 1.104
-      fructose: 3.607
+      fructose: 0.147
       polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 0.15
       gos_g: 0.181
-      excessFructose_g: 0.541
+      excessFructose_g: 0.022
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.367
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Atkinson 2021 GI tables
@@ -144,7 +147,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the water, hemp seeds, honey and vanilla in a high-speed blender.
+1. Put the water, hemp seeds, maple syrup and vanilla in a high-speed blender.
 2. Blend on full speed for 1–2 minutes, until the seeds have disappeared and the milk is pale and frothy.
 3. Pour into jars and refrigerate; shake before pouring.
-4. It keeps for up to 5 days in the fridge. Adjust the honey to taste, or leave it out for an unsweetened milk.
+4. It keeps for up to 5 days in the fridge. Adjust the maple syrup to taste, or leave it out for an unsweetened milk.

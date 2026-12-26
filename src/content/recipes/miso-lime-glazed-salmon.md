@@ -25,10 +25,10 @@ ingredients:
     fdcId: 81017044
     matchConfidence: medium
     cooking: grilled
-  - raw: 60 ml vegetable broth
+  - raw: 60 ml low-FODMAP vegetable broth
     quantity: 60
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 56
     milliliters: 60
     fdcId: 171583
@@ -43,13 +43,14 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: grilled
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar, firmly packed
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 27.5
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: grilled
   - raw: 3 g fresh ginger, finely minced
@@ -90,51 +91,53 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 417
-    energyKj: 1744
+    energyKcal: 429
+    energyKj: 1796
     protein_g: 36.9
     fat_g: 23.5
     satFat_g: 5.3
-    carbs_g: 13.4
+    carbs_g: 16.4
     fiber_g: 1.5
-    sugar_g: 5.6
-    sodium_mg: 652
-    availableCarb_g: 12
+    sugar_g: 8.5
+    sodium_mg: 653
+    availableCarb_g: 14.9
   glycemic:
-    gi: 37
-    gl: 4
+    gi: 39
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 0
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 3
     band: low
-    nrf: 25.8
-    nr: 40.9
-    lim: 15.1
+    nrf: 23.7
+    nr: 39.7
+    lim: 16
     penalties:
-      satFat: 6.4
-      freeSugar: 1.9
-      sodium: 6.8
+      satFat: 6.2
+      freeSugar: 3.2
+      sodium: 6.6
     coverage: 1
     energySources:
       - name: "salmon fillets"
-        pct: 85
+        pct: 82
       - name: "white miso"
-        pct: 11
+        pct: 10
+      - name: "light brown sugar"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -156,28 +159,30 @@ nutrition:
     vitA: 10
     vitC: 10
   processing:
-    minimallyProcessedPct: 89.3
+    minimallyProcessedPct: 89.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.72
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.033
+    estimatedShare: 0.066
     ratios:
-      oligos: 0.142
-      fructose: 1.649
+      oligos: 0.033
+      fructose: 0.014
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.027
-      gos_g: 0.001
-      excessFructose_g: 0.247
+      fructan_g: 0.006
+      gos_g: 0
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.009
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -199,7 +204,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. In a large bowl, whisk the miso with the broth, lime juice, honey, ginger and lime zest. Lay the salmon in it and turn the pieces gently to coat without breaking them. Leave for 15 minutes while you get the sides ready.
+1. In a large bowl, whisk the miso with the broth, lime juice, brown sugar, ginger and lime zest. Lay the salmon in it and turn the pieces gently to coat without breaking them. Leave for 15 minutes while you get the sides ready.
 2. Set an oven shelf 10 cm below the grill and heat the grill to high. Line a roasting tin with foil.
 3. Place the fillets on the foil skin side up, spaced apart, and grill for 3 to 4 minutes, until the skin starts to colour. Turn them carefully and grill for 3 to 4 minutes more, until cooked as you like them; slightly pink in the centre is best.
 4. Serve straight away with the lime wedges for squeezing.

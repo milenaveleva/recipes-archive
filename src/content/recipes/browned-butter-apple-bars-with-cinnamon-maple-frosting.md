@@ -45,13 +45,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 160 g honey
+  - raw: 213 g light brown sugar
     group: Bars
-    quantity: 160
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -82,23 +82,24 @@ ingredients:
     fdcId: 171688
     matchConfidence: high
     cooking: baked
-  - raw: 3 tbsp honey
+  - raw: 3 tbsp maple syrup
     group: Frosting
     quantity: 3
     unit: tbsp
-    item: honey
-    grams: 63.6
+    item: maple syrup
+    grams: 60
     milliliters: 44.3604
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
-  - raw: 34 g honey
+  - raw: 45 g powdered sugar, sifted
     group: Frosting
-    quantity: 34
+    quantity: 45
     unit: g
-    item: honey
-    grams: 34
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 45
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cinnamon
@@ -118,22 +119,22 @@ nutrition:
     protein_g: 1.3
     fat_g: 8.6
     satFat_g: 1.3
-    carbs_g: 24.3
+    carbs_g: 29.5
     fiber_g: 0.8
-    sugar_g: 14.6
-    sodium_mg: 17
-    availableCarb_g: 23.3
+    sugar_g: 19.6
+    sodium_mg: 18
+    availableCarb_g: 28.6
   glycemic:
-    gi: 61
-    gl: 14
+    gi: 63
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 44
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -148,17 +149,17 @@ nutrition:
     nr: 15.9
     lim: 19.3
     penalties:
-      satFat: 3.7
-      freeSugar: 15.2
+      satFat: 3.2
+      freeSugar: 18.4
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
-      - name: "honey"
-        pct: 28
+        pct: 36
+      - name: "light brown sugar"
+        pct: 26
       - name: "brown rice flour"
-        pct: 24
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,27 +171,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 8.664
+    load: 3.08
+    estimatedShare: 0
     ratios:
-      oligos: 0.027
-      fructose: 8.463
+      oligos: 0.024
+      fructose: 2.892
       polyols: 0.188
       lactose: 0
     perServing:
-      fructan_g: 0.001
-      gos_g: 0.008
-      excessFructose_g: 1.269
+      fructan_g: 0
+      gos_g: 0.007
+      excessFructose_g: 0.434
       lactose_g: 0
       sorbitol_g: 0.038
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.478
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -213,7 +215,7 @@ createdAt: "2026-12-25"
 1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Line a 20 cm square tin with baking paper hanging over two sides, then grease the paper and the tin's sides.
 2. Brown the olive oil: melt it in a heavy saucepan over medium heat, swirling now and again, and let it keep bubbling until it smells nutty and turns a medium brown, watching that the solids settling on the bottom do not scorch. Pour it into a measuring jug, leaving the dark solids behind, and set 3 tablespoons aside in a small bowl for the frosting.
 3. Combine the dry ingredients (flour and baking powder) with a whisk in a small bowl.
-4. Pour the rest of the browned olive oil into a large bowl and whisk in the honey and vanilla, then the egg. Fold in the flour mixture until only a few dry streaks are left, add the apple and fold just until mixed. Spread the batter in the tin and level it.
+4. Pour the rest of the browned olive oil into a large bowl and whisk in the brown sugar and vanilla, then the egg. Fold in the flour mixture until only a few dry streaks are left, add the apple and fold just until mixed. Spread the batter in the tin and level it.
 5. Bake for 20 to 25 minutes, until golden, just pulling away from the sides, and a skewer comes out with a few moist crumbs. Leave in the tin on a rack for 10 minutes, then lift out by the paper and let cool fully on the rack before peeling the paper off.
-6. Frosting: whisk the reserved olive oil with the honey and cinnamon, then add honey a little at a time until it is as thick as you want: loose for drizzling, thicker for piping zigzags from a paper cone.
+6. Frosting: whisk the reserved olive oil with the maple syrup and cinnamon, then add powdered sugar a little at a time until it is as thick as you want: loose for drizzling, thicker for piping zigzags from a paper cone.
 7. Give the frosting a few minutes to set, then cut into 16 squares (4 by 4). Keep them in one layer in a sealed container at room temperature for up to 3 days; they are best fresh.

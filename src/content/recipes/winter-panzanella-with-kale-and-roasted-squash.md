@@ -141,14 +141,14 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     group: Dressing
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -158,19 +158,19 @@ nutrition:
     protein_g: 7.1
     fat_g: 35.9
     satFat_g: 5.1
-    carbs_g: 41.1
+    carbs_g: 40.1
     fiber_g: 6.8
     sugar_g: 16.3
     sodium_mg: 332
     availableCarb_g: 34.4
   glycemic:
-    gi: 51
-    gl: 18
+    gi: 50
+    gl: 17
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 43
   nutriScore:
     grade: B
     points: 2
@@ -190,7 +190,7 @@ nutrition:
     lim: 10.3
     penalties:
       satFat: 5.1
-      freeSugar: 2.3
+      freeSugar: 1.8
       sodium: 2.9
     coverage: 1
     energySources:
@@ -209,46 +209,48 @@ nutrition:
     vitC: 51
     vitB6: 29
     copper: 27
-    riboflavin: 21
+    riboflavin: 26
     vitA: 19
     thiamin: 18
     folate: 17
     selenium: 17
     niacin: 16
     pantothenicAcid: 16
+    magnesium: 15
     potassium: 15
     magnesium: 14
     calcium: 13
     iron: 12
     phosphorus: 11
-    zinc: 10
+    zinc: 11
   processing:
     minimallyProcessedPct: 85
     ultraProcessedPct: 15
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 10.604
+    load: 5.457
+    estimatedShare: 0.972
     ratios:
-      oligos: 4.746
-      fructose: 5.424
-      polyols: 2.806
+      oligos: 4.798
+      fructose: 3.586
+      polyols: 5.457
       lactose: 0.003
     perServing:
-      fructan_g: 0.884
+      fructan_g: 0.894
       gos_g: 0.11
-      excessFructose_g: 0.814
+      excessFructose_g: 0.538
       lactose_g: 0.003
       sorbitol_g: 0.031
       mannitol_g: 1.091
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.668
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)

@@ -97,14 +97,14 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp sugar
     group: Poppy Seed Dressing
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: sugar
+    grams: 13.8
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp Dijon mustard
@@ -134,11 +134,11 @@ nutrition:
     protein_g: 1.1
     fat_g: 3.9
     satFat_g: 0.5
-    carbs_g: 9.4
+    carbs_g: 8.9
     fiber_g: 2
-    sugar_g: 6.5
+    sugar_g: 6
     sodium_mg: 29
-    availableCarb_g: 7.3
+    availableCarb_g: 6.9
   glycemic:
     gi: 44
     gl: 3
@@ -146,10 +146,10 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 71
   nutriScore:
     grade: A
-    points: -3
+    points: -4
     category: general
     version: "2023"
     coverage: 1
@@ -170,11 +170,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 41
+        pct: 42
       - name: "fresh blueberries"
         pct: 17
-      - name: "honey"
-        pct: 11
+      - name: "sugar"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -188,27 +188,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.727
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.7
+    estimatedShare: 0.027
     ratios:
       oligos: 0.245
-      fructose: 1.411
-      polyols: 0.194
+      fructose: 0.582
+      polyols: 0.118
       lactose: 0
     perServing:
       fructan_g: 0.044
       gos_g: 0.008
-      excessFructose_g: 0.212
+      excessFructose_g: 0.087
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0.015
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.178
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -218,6 +219,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -230,6 +232,6 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. For the dressing, shake the oil, vinegar, honey, mustard and poppy seeds together in a small jar until they come together.
+1. For the dressing, shake the oil, vinegar, sugar, mustard and poppy seeds together in a small jar until they come together.
 2. Put both cabbages, the squash, kale, carrot and pepper strips in a large bowl and toss until the colours are evenly mixed, then fold in the blueberries gently so they stay whole. At this point the undressed slaw keeps overnight in a sealed container in the fridge.
 3. Up to 6 hours before serving, drizzle the dressing over the slaw a little at a time, lifting and turning it with tongs, and stop as soon as everything is just coated. Serve straight away or keep it covered in the fridge until needed.

@@ -16,13 +16,13 @@ course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 53 g honey
+  - raw: 71 g light brown sugar
     group: Streusel
-    quantity: 53
+    quantity: 71
     unit: g
-    item: honey
-    grams: 53
-    fdcId: 169640
+    item: light brown sugar
+    grams: 71
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 48 g brown rice flour
@@ -93,22 +93,22 @@ ingredients:
     fdcId: 169295
     matchConfidence: medium
     cooking: baked
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Quick Bread
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 107 g light brown sugar
     group: Quick Bread
-    quantity: 80
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -187,22 +187,22 @@ nutrition:
     protein_g: 3.5
     fat_g: 14.4
     satFat_g: 1.8
-    carbs_g: 41.6
+    carbs_g: 51.9
     fiber_g: 2.2
     sugar_g: 17.6
     sodium_mg: 120
     availableCarb_g: 39.4
   glycemic:
-    gi: 62
-    gl: 25
+    gi: 64
+    gl: 32
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 70
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -212,23 +212,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: 12.2
     nr: 28.2
     lim: 16
     penalties:
-      satFat: 3
-      freeSugar: 11.2
-      sodium: 1.8
+      satFat: 2.6
+      freeSugar: 15.8
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 31
-      - name: "honey"
-        pct: 21
+        pct: 27
+      - name: "light brown sugar"
+        pct: 17
       - name: "extra virgin olive oil"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -241,30 +241,31 @@ nutrition:
     thiamin: 11
     pantothenicAcid: 11
     magnesium: 10
-    phosphorus: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 9.256
+    load: 2.039
+    estimatedShare: 1
     ratios:
-      oligos: 0.299
-      fructose: 7.067
+      oligos: 0.29
+      fructose: 0.003
       polyols: 2.039
       lactose: 0
     perServing:
-      fructan_g: 0.047
-      gos_g: 0.026
-      excessFructose_g: 1.06
+      fructan_g: 0.045
+      gos_g: 0.025
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.408
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.478
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -290,7 +291,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Brown all the olive oil for the recipe at once: melt it in a small heavy pan over medium heat and let it bubble, swirling, until it turns golden brown and smells nutty. Pour it off its solids and let it cool a little.
-2. Streusel: rub the honey, flour, cinnamon, 3 tablespoons of the browned olive oil and the pecans together in a small bowl until they clump into coarse crumbs. Set aside.
+2. Streusel: rub the brown sugar, flour, cinnamon, 3 tablespoons of the browned olive oil and the pecans together in a small bowl until they clump into coarse crumbs. Set aside.
 3. Put a shelf in the centre of the oven and heat it to 180°C (350°F). Grease a 23 by 12 cm loaf tin, lay a strip of baking paper along the base and up the two short ends so it overhangs, and grease the paper too.
 4. In a small bowl, whisk the flour with the baking soda.
 5. In a large bowl, beat the squash purée with both sugars, the eggs, the remaining browned olive oil, the oil and all the spices until smooth, then whisk in the flour mixture to make an even batter.

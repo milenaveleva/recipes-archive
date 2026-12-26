@@ -34,21 +34,21 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
-  - raw: 120 ml honey
+  - raw: 120 ml maple syrup
     quantity: 120
     unit: ml
-    item: honey
-    grams: 171.9
+    item: maple syrup
+    grams: 162.3
     milliliters: 120
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
-  - raw: 41 g honey
-    quantity: 41
+  - raw: 54 g light brown sugar
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 4 tsp Worcestershire sauce
@@ -123,30 +123,30 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 94
-    energyKj: 394
+    energyKcal: 93
+    energyKj: 388
     protein_g: 1
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 23.5
-    fiber_g: 1.1
-    sugar_g: 18
-    sodium_mg: 330
-    availableCarb_g: 22.4
+    carbs_g: 22.2
+    fiber_g: 1
+    sugar_g: 15.7
+    sodium_mg: 332
+    availableCarb_g: 21.1
   glycemic:
-    gi: 52
-    gl: 12
+    gi: 49
+    gl: 10
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 52
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
-    coverage: 0.42
+    coverage: 0.43
   inflammation:
     score: 0.3
     band: neutral
@@ -155,47 +155,52 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -63.1
-    nr: 41.9
-    lim: 105
+    nrf: -50.1
+    nr: 44.4
+    lim: 94.5
     penalties:
       satFat: 0.2
-      freeSugar: 89.6
-      sodium: 15.2
+      freeSugar: 78.7
+      sodium: 15.6
     coverage: 0.99
     energySources:
-      - name: "honey"
-        pct: 69
+      - name: "maple syrup"
+        pct: 46
       - name: "canned tomato sauce"
-        pct: 22
+        pct: 23
+      - name: "light brown sugar"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 30
+    riboflavin: 21
     copper: 12
-    manganese: 10
   processing:
-    minimallyProcessedPct: 75
+    minimallyProcessedPct: 74.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 9.974
+    load: 1.936
+    estimatedShare: 0.003
     ratios:
-      oligos: 0.966
-      fructose: 9.487
+      oligos: 0.965
+      fructose: 1.932
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.183
       gos_g: 0.01
-      excessFructose_g: 1.423
+      excessFructose_g: 0.29
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.484
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -209,6 +214,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -221,7 +227,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put every sauce ingredient into a medium saucepan (the tomato sauce, honey, honey, vinegar and Worcestershire, plus the mustard, chipotle and the spices: cumin, smoked paprika and celery seed) and whisk until no streaks remain. Go lightly on the pepper and cayenne at this stage, because the taste deepens while the sauce simmers.
+1. Put every sauce ingredient into a medium saucepan (the tomato sauce, maple syrup, brown sugar, vinegar and Worcestershire, plus the mustard, chipotle and the spices: cumin, smoked paprika and celery seed) and whisk until no streaks remain. Go lightly on the pepper and cayenne at this stage, because the taste deepens while the sauce simmers.
 2. Let it simmer over medium heat for 15 to 20 minutes, whisking from time to time, until it has thickened a little.
 3. Taste and adjust the seasoning, adding more chipotle or cayenne if you want more heat, and cook for one more minute so the flavours come together.
 4. Take the pan off the heat and let the sauce cool to room temperature. Keep it in a sealed container in the fridge for up to a week.

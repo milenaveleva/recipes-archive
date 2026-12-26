@@ -25,13 +25,14 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar, packed
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 27.5
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp ketchup
@@ -73,24 +74,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 18
-    energyKj: 77
+    energyKcal: 23
+    energyKj: 98
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 2.5
+    carbs_g: 3.7
     fiber_g: 0.1
-    sugar_g: 1.9
+    sugar_g: 3
     sodium_mg: 13
-    availableCarb_g: 2.4
+    availableCarb_g: 3.5
   glycemic:
-    gi: 51
-    gl: 1
-    giBand: low
+    gi: 58
+    gl: 2
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 0
   nutriScore:
     grade: B
     points: 1
@@ -103,55 +104,55 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 10
-    nr: 30.3
-    lim: 20.4
+    nrf: -2.5
+    nr: 23.6
+    lim: 26.1
     penalties:
       satFat: 0.3
-      freeSugar: 17
-      sodium: 3.1
+      freeSugar: 23.4
+      sodium: 2.5
     coverage: 1
     energySources:
+      - name: "light brown sugar"
+        pct: 46
       - name: "apple cider vinegar"
-        pct: 56
-      - name: "honey"
-        pct: 31
-      - name: "ketchup"
-        pct: 5
+        pct: 44
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 94.5
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 1
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.505
+    load: 0.699
+    estimatedShare: 0.01
     ratios:
       oligos: 0.016
-      fructose: 0.492
+      fructose: 0.694
       polyols: 0.005
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0
-      excessFructose_g: 0.197
+      excessFructose_g: 0.104
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.108
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

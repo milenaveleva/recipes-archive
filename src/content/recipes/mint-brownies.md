@@ -36,22 +36,23 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Brownies
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 107 g light brown sugar, firmly packed
     group: Brownies
-    quantity: 80
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -103,13 +104,14 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
-  - raw: 135 g honey
+  - raw: 180 g powdered sugar, sifted
     group: Mint Layer
-    quantity: 135
+    quantity: 180
     unit: g
-    item: honey
-    grams: 135
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 180
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 30 ml oat milk, unsweetened
@@ -168,25 +170,25 @@ nutrition:
     protein_g: 1.2
     fat_g: 11.7
     satFat_g: 2.6
-    carbs_g: 18.1
+    carbs_g: 24.7
     fiber_g: 0.6
-    sugar_g: 10.8
+    sugar_g: 17.3
     sodium_mg: 8
-    availableCarb_g: 17.4
+    availableCarb_g: 24
   glycemic:
-    gi: 59
-    gl: 10
+    gi: 63
+    gl: 15
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 30
   nutriScore:
     grade: E
-    points: 19
+    points: 23
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 0.78
   inflammation:
     score: -0.1
     band: neutral
@@ -198,17 +200,17 @@ nutrition:
     nr: 15.6
     lim: 24
     penalties:
-      satFat: 7.4
-      freeSugar: 16.4
+      satFat: 6.4
+      freeSugar: 21.9
       sodium: 0.2
-    coverage: 0.76
+    coverage: 0.78
     energySources:
       - name: "extra virgin olive oil"
         pct: 44
       - name: "semisweet chocolate"
-        pct: 25
-      - name: "honey"
-        pct: 23
+        pct: 22
+      - name: "powdered sugar"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -219,27 +221,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.7
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.006
+    estimatedShare: 0
     ratios:
       oligos: 0.006
-      fructose: 1.697
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.001
-      excessFructose_g: 0.679
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.002
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -266,7 +269,7 @@ updatedAt: "2026-12-26"
 1. Heat the oven to 180°C (350°F) with a rack in the middle. Grease a 20 cm square metal tin and line it with parchment that hangs over two opposite sides, then grease the paper as well.
 2. For the brownie layer, melt the chocolate with the olive oil in a large heatproof bowl over simmering water, or in short bursts in the microwave, and whisk smooth. Whisk in both sugars and the vanilla, then the eggs one at a time until the batter is glossy. Fold in the flour and cocoa until no dry patches remain and spread it evenly in the tin.
 3. Bake for 25 to 30 minutes, until a cocktail stick comes out with a few damp crumbs and the edges are just coming away from the tin. Leave to cool completely on a rack, then chill for 15 minutes.
-4. For the mint layer, beat the olive oil with the honey and milk using an electric mixer for several minutes, until very smooth, thick and spreadable; add a few more drops of milk if it seems stiff. Beat in the peppermint extract, adding more to taste, and tint it pale green with a tiny amount of colouring.
+4. For the mint layer, beat the olive oil with the powdered sugar and milk using an electric mixer for several minutes, until very smooth, thick and spreadable; add a few more drops of milk if it seems stiff. Beat in the peppermint extract, adding more to taste, and tint it pale green with a tiny amount of colouring.
 5. Spread the mint layer evenly over the cold brownie with a small offset spatula and chill for 15 minutes.
 6. For the glaze, melt the olive oil and chocolate together gently and stir until smooth. Drop spoonfuls over the mint layer and spread them carefully into a thin, even coat. Chill for at least an hour, or overnight, until set.
 7. Run a knife round the edges, lift the slab out by the paper onto a board, peel the paper off and cut into 25 squares. Serve at room temperature or slightly cool, and keep leftovers covered in the fridge for up to 3 days.

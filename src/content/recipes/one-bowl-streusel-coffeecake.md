@@ -26,13 +26,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 49 g honey
+  - raw: 65 g sugar
     group: Streusel
-    quantity: 49
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp ground cinnamon
@@ -64,13 +64,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 98 g honey
+  - raw: 131 g sugar
     group: Cake
-    quantity: 98
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -129,22 +129,22 @@ nutrition:
     protein_g: 2.6
     fat_g: 9.3
     satFat_g: 1.5
-    carbs_g: 27.5
+    carbs_g: 32.2
     fiber_g: 1.1
-    sugar_g: 8.2
+    sugar_g: 12.9
     sodium_mg: 61
-    availableCarb_g: 26.4
+    availableCarb_g: 31.1
   glycemic:
-    gi: 65
-    gl: 17
+    gi: 66
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 99
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -159,17 +159,17 @@ nutrition:
     nr: 20.2
     lim: 12.5
     penalties:
-      satFat: 3.7
-      freeSugar: 7.5
-      sodium: 1.3
+      satFat: 3.3
+      freeSugar: 11.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 41
       - name: "extra virgin olive oil"
-        pct: 35
-      - name: "honey"
-        pct: 14
+        pct: 32
+      - name: "sugar"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -178,32 +178,33 @@ nutrition:
     phosphorus: 12
     vitB6: 10
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.9
+    ultraProcessedPct: 3.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.241
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.083
+    estimatedShare: 0
     ratios:
-      oligos: 0.096
-      fructose: 1.193
+      oligos: 0.083
+      fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.008
-      gos_g: 0.021
-      excessFructose_g: 0.477
+      fructan_g: 0.006
+      gos_g: 0.019
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.025
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -227,8 +228,8 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) with a rack in the centre and grease a 20 cm square cake tin.
-2. For the streusel, whisk the olive oil, honey and cinnamon in a large bowl, then stir in the flour until it gathers into clumps. Tip it out onto a sheet of parchment; the bowl should be almost clean, so there is no need to wash it.
-3. For the cake, put the olive oil in the same bowl and whisk in the honey and vanilla, then the eggs one at a time. Add the flour and baking powder and fold until partly mixed, then pour in the milk and switch to a whisk, beating to a smooth, pourable batter.
+2. For the streusel, whisk the olive oil, sugar and cinnamon in a large bowl, then stir in the flour until it gathers into clumps. Tip it out onto a sheet of parchment; the bowl should be almost clean, so there is no need to wash it.
+3. For the cake, put the olive oil in the same bowl and whisk in the sugar and vanilla, then the eggs one at a time. Add the flour and baking powder and fold until partly mixed, then pour in the milk and switch to a whisk, beating to a smooth, pourable batter.
 4. Spread roughly half the batter in the tin and scatter about a third of the streusel over it, squeezing it into small clumps. Cover with the rest of the batter, spreading it gently, and finish with the remaining streusel.
 5. Bake for 25 to 35 minutes, until the streusel is golden, the cake is pulling from the sides and a cocktail stick comes out with a few moist crumbs. Cool for at least 10 minutes, then cut into 16 squares. Serve warm or at room temperature; well wrapped, it keeps overnight.
 6. Variations: add 50 g chopped walnuts or pecans or a little ground cardamom to the streusel, fold 90 g blueberries or 2 tsp citrus zest into the batter, or use sliced almonds in the streusel with ½ tsp almond extract in the cake.

@@ -41,12 +41,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar, firmly packed
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tsp vanilla extract
@@ -66,10 +67,10 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 360 ml buttermilk
+  - raw: 360 ml lactose-free buttermilk
     quantity: 360
     unit: ml
-    item: buttermilk
+    item: lactose-free buttermilk
     grams: 372.8
     milliliters: 360
     fdcId: 170874
@@ -95,27 +96,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 259
-    energyKj: 1085
+    energyKcal: 281
+    energyKj: 1175
     protein_g: 7.6
     fat_g: 9.3
     satFat_g: 2
-    carbs_g: 39.2
+    carbs_g: 44.1
     fiber_g: 2.5
-    sugar_g: 13.7
+    sugar_g: 18.7
     sodium_mg: 220
-    availableCarb_g: 36.7
+    availableCarb_g: 41.7
   glycemic:
-    gi: 62
-    gl: 23
+    gi: 63
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 59
   nutriScore:
     grade: C
-    points: 6
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -126,27 +127,27 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.5
-    nr: 27.4
-    lim: 13.9
+    nrf: 8.7
+    nr: 25.1
+    lim: 16.4
     penalties:
-      satFat: 3.9
-      freeSugar: 6.3
-      sodium: 3.7
+      satFat: 3.6
+      freeSugar: 9.4
+      sodium: 3.4
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 38
+        pct: 36
       - name: "natural peanut butter"
-        pct: 26
-      - name: "honey"
-        pct: 12
+        pct: 24
+      - name: "light brown sugar"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 61
     niacin: 22
-    vitB6: 20
+    vitB6: 19
     copper: 19
     pantothenicAcid: 15
     magnesium: 15
@@ -161,23 +162,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.666
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.732
+    estimatedShare: 0.55
     ratios:
-      oligos: 0.746
-      fructose: 3.46
+      oligos: 0.732
+      fructose: 0
       polyols: 0
-      lactose: 1.665
+      lactose: 0
     perServing:
-      fructan_g: 0.158
-      gos_g: 0.033
-      excessFructose_g: 0.519
-      lactose_g: 1.665
+      fructan_g: 0.155
+      gos_g: 0.031
+      excessFructose_g: 0
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.186
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -201,7 +204,7 @@ createdAt: "2026-12-25"
 
 1. Put a shelf in the centre of the oven and heat it to 200 °C. Spray the cups and top of a standard 12-hole muffin tin with nonstick spray.
 2. Use a whisk to mix the dry ingredients (flour and baking soda) in a bowl.
-3. In a large bowl, beat the peanut butter with the honey for about 2 minutes, until smooth and creamy. Beat in the vanilla, then the eggs one by one, scraping down the bowl as needed.
+3. In a large bowl, beat the peanut butter with the brown sugar for about 2 minutes, until smooth and creamy. Beat in the vanilla, then the eggs one by one, scraping down the bowl as needed.
 4. Add the dry mixture and the buttermilk in turns, mixing gently and only until incorporated. Peel the bananas and slice one and a half of them, about 3 mm thick, straight into the bowl, then fold them through.
 5. Divide the batter between the cups (an ice-cream scoop makes this easy). Slice the remaining half banana, lay a slice or two on each muffin and sprinkle the chopped peanuts over them.
 6. Bake for 18–22 minutes, until a toothpick comes out clean and the tops spring back when pressed.

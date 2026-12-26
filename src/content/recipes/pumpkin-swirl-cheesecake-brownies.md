@@ -55,13 +55,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 186 g honey
+  - raw: 248 g sugar
     group: Brownies
-    quantity: 186
+    quantity: 248
     unit: g
-    item: honey
-    grams: 186
-    fdcId: 169640
+    item: sugar
+    grams: 248
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -83,11 +83,11 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 225 g cream cheese
+  - raw: 225 g lactose-free cream cheese
     group: Pumpkin Cheesecake Swirl
     quantity: 225
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     grams: 225
     fdcId: 173418
     matchConfidence: high
@@ -101,14 +101,14 @@ ingredients:
     fdcId: 86000422
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tbsp honey
+  - raw: 3 tbsp sugar
     group: Pumpkin Cheesecake Swirl
-    quantity: 1.5
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp brown rice flour
@@ -143,27 +143,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 560
-    protein_g: 2.1
+    energyKcal: 153
+    energyKj: 639
+    protein_g: 2
     fat_g: 8.6
     satFat_g: 3.5
-    carbs_g: 12.7
+    carbs_g: 17.2
     fiber_g: 0.8
-    sugar_g: 8
+    sugar_g: 12.5
     sodium_mg: 42
-    availableCarb_g: 11.9
+    availableCarb_g: 16.4
   glycemic:
-    gi: 60
-    gl: 7
+    gi: 63
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 90
   nutriScore:
     grade: E
-    points: 20
+    points: 24
     category: general
     version: "2023"
     coverage: 1
@@ -174,53 +174,54 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -3.4
-    nr: 21.6
-    lim: 24.9
+    nrf: -9.2
+    nr: 18.6
+    lim: 27.8
     penalties:
-      satFat: 13.1
-      freeSugar: 10.5
-      sodium: 1.4
+      satFat: 11.5
+      freeSugar: 15.1
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "cream cheese"
-        pct: 23
+      - name: "sugar"
+        pct: 29
       - name: "olive oil"
-        pct: 22
-      - name: "honey"
-        pct: 19
+        pct: 20
+      - name: "lactose-free cream cheese"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 15
     copper: 14
+    manganese: 14
   processing:
-    minimallyProcessedPct: 74.8
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.456
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.22
+    estimatedShare: 1
     ratios:
-      oligos: 0.057
-      fructose: 2.963
-      polyols: 0.304
-      lactose: 0.321
+      oligos: 0.035
+      fructose: 0.001
+      polyols: 0.22
+      lactose: 0
     perServing:
-      fructan_g: 0.008
-      gos_g: 0.004
-      excessFructose_g: 0.444
-      lactose_g: 0.321
+      fructan_g: 0.005
+      gos_g: 0.003
+      excessFructose_g: 0
+      lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.061
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.044
+      total_g: 0.052
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -243,7 +244,7 @@ createdAt: "2026-12-26"
 1. Set a shelf in the middle of the oven and heat it to 165°C (325°F). Grease a 20 cm square tin, lay a strip of parchment across the base so it hangs over two sides as handles, and grease the paper too.
 2. For the brownies, gently melt the chocolate with the olive oil in a heatproof bowl over simmering water or in the microwave, stirring until smooth.
 3. In a small bowl whisk the flour and baking powder together.
-4. Whisk the honey into the chocolate, then the vanilla, then the eggs one at a time, beating well after each. Fold in the flour mixture until just combined. Keep back about 120 ml of the batter and spread the rest evenly in the tin.
-5. For the swirl, stir the cream cheese, pumpkin, honey, flour, cinnamon and ginger together with a spatula until smooth and an even orange.
+4. Whisk the sugar into the chocolate, then the vanilla, then the eggs one at a time, beating well after each. Fold in the flour mixture until just combined. Keep back about 120 ml of the batter and spread the rest evenly in the tin.
+5. For the swirl, stir the cream cheese, pumpkin, sugar, flour, cinnamon and ginger together with a spatula until smooth and an even orange.
 6. Drop spoonfuls of the pumpkin mixture and the reserved brownie batter alternately over the batter in the tin, then pull a knife through them a few times to marble; stop before the patterns blur.
 7. Bake for 25 to 30 minutes, until slightly puffed and pulling away from the sides; a skewer in the middle should come out with a few moist crumbs. Cool on a rack, then chill briefly so they slice cleanly, lift out and cut into a 5 by 5 grid. Store in a sealed box in the fridge for up to 4 days.

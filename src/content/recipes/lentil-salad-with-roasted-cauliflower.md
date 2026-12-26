@@ -60,6 +60,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 30 g parsley, fresh
     group: Salad base
     quantity: 30
@@ -194,20 +195,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 45.148
+    load: 35.213
+    estimatedShare: 0
     ratios:
-      oligos: 5.085
-      fructose: 6.409
-      polyols: 35.215
+      oligos: 4.479
+      fructose: 6.399
+      polyols: 35.213
       lactose: 1.964
     perServing:
-      fructan_g: 0.727
-      gos_g: 0.67
-      excessFructose_g: 0.961
+      fructan_g: 0.662
+      gos_g: 0.553
+      excessFructose_g: 0.96
       lactose_g: 1.964
       sorbitol_g: 0
       mannitol_g: 7.043
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 11.182
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

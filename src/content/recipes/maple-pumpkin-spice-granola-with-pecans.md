@@ -76,13 +76,13 @@ ingredients:
     fdcId: 86000422
     matchConfidence: medium
     cooking: baked
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 75 ml canola oil
@@ -94,12 +94,13 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 41 g honey
-    quantity: 41
+  - raw: 54 g light brown sugar, packed
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -121,14 +122,14 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 145
-    energyKj: 605
+    energyKcal: 146
+    energyKj: 609
     protein_g: 2.3
     fat_g: 6.7
     satFat_g: 0.6
     carbs_g: 20.3
     fiber_g: 2.1
-    sugar_g: 9.1
+    sugar_g: 8.8
     sodium_mg: 1
     availableCarb_g: 18.2
   glycemic:
@@ -138,10 +139,10 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 62
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -153,12 +154,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 24.8
-    lim: 9.9
+    nrf: 15.6
+    nr: 25
+    lim: 9.4
     penalties:
       satFat: 2.2
-      freeSugar: 7.7
+      freeSugar: 7.2
       sodium: 0
     coverage: 1
     energySources:
@@ -171,30 +172,32 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 13
+    manganese: 19
   processing:
-    minimallyProcessedPct: 95.6
+    minimallyProcessedPct: 95.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.353
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.552
+    estimatedShare: 1
     ratios:
-      oligos: 0.498
-      fructose: 2.339
-      polyols: 0.765
+      oligos: 0.448
+      fructose: 0.004
+      polyols: 0.552
       lactose: 0
     perServing:
-      fructan_g: 0.089
-      gos_g: 0.049
-      excessFructose_g: 0.351
+      fructan_g: 0.08
+      gos_g: 0.048
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.153
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.11
+      total_g: 0.239
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -223,7 +226,7 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the middle of the oven and heat it to 165°C (325°F). Have a large rimmed baking sheet ready.
 2. In a large bowl, mix the oats, pecans, cinnamon, ginger, nutmeg and cloves.
-3. In another bowl, whisk the oil, honey, honey, vanilla and pumpkin until smooth.
+3. In another bowl, whisk the oil, brown sugar, maple syrup, vanilla and pumpkin until smooth.
 4. Pour the wet mixture over the oats and stir firmly with a wooden spoon, or mix on low in a stand mixer with the paddle, until every flake is coated.
 5. Spread it evenly on the sheet and bake for 20 minutes. Turn it over with a wide spatula so it browns evenly, then bake for about 20 minutes more, until it just begins to colour and smells toasted.
 6. Let it cool on the sheet on a rack, where it crisps up, then stir in the dried cranberries. Store airtight at room temperature for up to 3 weeks.

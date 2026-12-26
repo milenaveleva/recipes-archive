@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 150 g cherry tomatoes, halved
     quantity: 150
     unit: g
@@ -248,20 +249,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.097
+    load: 7.702
+    estimatedShare: 0.101
     ratios:
-      oligos: 8.5
-      fructose: 2.564
+      oligos: 7.702
+      fructose: 2.558
       polyols: 0.502
       lactose: 2.13
     perServing:
-      fructan_g: 1.588
-      gos_g: 0.396
-      excessFructose_g: 0.385
+      fructan_g: 1.459
+      gos_g: 0.289
+      excessFructose_g: 0.384
       lactose_g: 2.13
       sorbitol_g: 0
       mannitol_g: 0.1
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.362
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

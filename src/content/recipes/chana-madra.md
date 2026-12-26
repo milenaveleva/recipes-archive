@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 300 g Greek yogurt
     group: Ingredients
     quantity: 300
@@ -178,23 +179,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.926
+    load: 1.956
+    estimatedShare: 0
     ratios:
-      oligos: 1.912
+      oligos: 1.341
       fructose: 0.028
       polyols: 0.001
       lactose: 1.956
     perServing:
-      fructan_g: 0.274
-      gos_g: 0.296
+      fructan_g: 0.183
+      gos_g: 0.216
       excessFructose_g: 0.004
       lactose_g: 1.956
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.36
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

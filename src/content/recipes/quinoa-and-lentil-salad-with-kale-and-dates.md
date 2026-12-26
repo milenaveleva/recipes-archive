@@ -24,6 +24,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 320 g quinoa, dry
     quantity: 320
     unit: g
@@ -99,15 +100,15 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp cane sugar
     group: Vinaigrette
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: cane sugar
+    grams: 8.4
     milliliters: 9.85784
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
     group: Vinaigrette
@@ -124,7 +125,7 @@ nutrition:
     protein_g: 19.7
     fat_g: 29.4
     satFat_g: 3.5
-    carbs_g: 80.9
+    carbs_g: 80.1
     fiber_g: 11.8
     sugar_g: 15.5
     sodium_mg: 195
@@ -138,8 +139,8 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -156,12 +157,12 @@ nutrition:
     lim: 5.1
     penalties:
       satFat: 2.7
-      freeSugar: 1
+      freeSugar: 0.8
       sodium: 1.3
     coverage: 1
     energySources:
       - name: "quinoa"
-        pct: 44
+        pct: 45
       - name: "extra virgin olive oil"
         pct: 19
       - name: "walnuts"
@@ -171,7 +172,7 @@ nutrition:
   micronutrients:
     vitK: 171
     manganese: 126
-    copper: 94
+    copper: 93
     magnesium: 49
     folate: 47
     vitC: 46
@@ -195,23 +196,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.335
+    load: 2.03
+    estimatedShare: 0.573
     ratios:
-      oligos: 2.28
-      fructose: 1.631
-      polyols: 0.48
+      oligos: 2.03
+      fructose: 0.415
+      polyols: 0.586
       lactose: 0
     perServing:
-      fructan_g: 0.265
-      gos_g: 0.401
-      excessFructose_g: 0.245
+      fructan_g: 0.238
+      gos_g: 0.353
+      excessFructose_g: 0.062
       lactose_g: 0
       sorbitol_g: 0.117
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.846
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -243,7 +246,7 @@ createdAt: "2026-12-22"
 
 1. Simmer the lentils in plenty of water until tender, about 20–30 minutes; drain.
 2. Rinse the quinoa, put it in a pan with twice its volume of water, bring to the boil, then cover and simmer for 12–15 minutes until the water is absorbed. Spread it out on a plate to cool.
-3. Shake the olive oil, lemon juice, mustard, honey and pepper together in a jar to make the vinaigrette.
+3. Shake the olive oil, lemon juice, mustard, cane sugar and pepper together in a jar to make the vinaigrette.
 4. Put the kale in a large bowl with about 2 tablespoons of the vinaigrette and rub it with your hands for a minute or two until it softens and darkens.
 5. Add the cooled quinoa, the lentils, walnuts, dates and chilli flakes and mix.
 6. Pour over the remaining vinaigrette and toss just before serving; if you are making it ahead, dress it 10–15 minutes before it goes to the table.

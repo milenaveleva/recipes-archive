@@ -60,12 +60,13 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 40 g honey
-    quantity: 40
-    unit: g
-    item: honey
-    grams: 40
-    fdcId: 169640
+  - raw: 2 tbsp brown sugar
+    quantity: 2
+    unit: tbsp
+    item: brown sugar
+    grams: 27.5
+    milliliters: 29.5736
+    fdcId: 168833
     matchConfidence: high
     cooking: baked
   - raw: 112 g banana
@@ -104,13 +105,14 @@ ingredients:
     fdcId: 170273
     matchConfidence: medium
     cooking: baked
-  - raw: 16 g honey
+  - raw: 1 tbsp icing sugar
     group: Glaze (optional)
-    quantity: 16
-    unit: g
-    item: honey
-    grams: 16
-    fdcId: 169640
+    quantity: 1
+    unit: tbsp
+    item: icing sugar
+    grams: 7.8
+    milliliters: 14.7868
+    fdcId: 83170062
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp cocoa powder, unsweetened
@@ -136,87 +138,90 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 698
+    energyKcal: 161
+    energyKj: 674
     protein_g: 5.1
     fat_g: 4.7
     satFat_g: 2
-    carbs_g: 28.4
+    carbs_g: 26.5
     fiber_g: 3.9
-    sugar_g: 11.7
-    sodium_mg: 80
-    availableCarb_g: 24.6
+    sugar_g: 9.7
+    sodium_mg: 81
+    availableCarb_g: 22.7
   glycemic:
     gi: 57
-    gl: 14
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 56
+    measuredGiPct: 47
   nutriScore:
     grade: C
-    points: 9
+    points: 8
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: -0.2
     band: neutral
     method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22
-    nr: 41.2
-    lim: 19.2
+    nrf: 25.3
+    nr: 42.7
+    lim: 17.5
     penalties:
-      satFat: 6
-      freeSugar: 11.1
-      sodium: 2.1
+      satFat: 6.2
+      freeSugar: 9.1
+      sodium: 2.2
     coverage: 1
     energySources:
       - name: "buckwheat flour"
-        pct: 33
+        pct: 34
       - name: "dark chocolate chips"
-        pct: 24
-      - name: "honey"
-        pct: 17
+        pct: 25
+      - name: "brown sugar"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 27
-    manganese: 20
+    manganese: 19
     magnesium: 16
     iron: 13
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 71.4
+    ultraProcessedPct: 28.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.633
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.572
+    estimatedShare: 0.347
     ratios:
-      oligos: 0.59
-      fructose: 3.234
-      polyols: 0.104
+      oligos: 0.572
+      fructose: 0.005
+      polyols: 0.075
       lactose: 0
     perServing:
-      fructan_g: 0.115
-      gos_g: 0.03
-      excessFructose_g: 0.485
+      fructan_g: 0.112
+      gos_g: 0.028
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0.015
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.161
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -242,10 +247,10 @@ createdAt: "2026-12-22"
 1. Heat the oven to 180 °C and grease a doughnut tin well (a muffin tin works too).
 2. Stir the ground chia into the warm water and leave for 10–15 minutes until it turns into a thick gel.
 3. Mix the buckwheat flour, baking powder, pea protein, cocoa, cinnamon and chocolate chips in a large bowl.
-4. Mash the banana with a fork, then stir in the chia gel and the 40 g honey.
+4. Mash the banana with a fork, then stir in the chia gel and the 2 tbsp brown sugar.
 5. Add the banana mixture to the dry ingredients and stir to a thick, pancake-like batter.
 6. Spoon into the tin and bake for about 15 minutes, until risen and springy.
 7. Let the doughnuts cool a little before turning them out.
-8. For the glaze, stir the 16 g honey, cocoa and lemon juice together and spoon it over the cooled doughnuts.
+8. For the glaze, stir the 1 tbsp icing sugar, cocoa and lemon juice together and spoon it over the cooled doughnuts.
 9. A plain gluten-free flour can be used for the buckwheat; check it contains no lupin flour.
 10. One egg can bind the batter in place of the chia gel.

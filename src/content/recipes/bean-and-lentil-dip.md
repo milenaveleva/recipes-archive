@@ -62,6 +62,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 80 g hemp hearts
     quantity: 80
     unit: g
@@ -230,20 +231,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.804
+    load: 8.006
+    estimatedShare: 0.308
     ratios:
-      oligos: 8.618
-      fructose: 0.619
-      polyols: 1.738
+      oligos: 8.006
+      fructose: 0.318
+      polyols: 1.7
       lactose: 0.014
     perServing:
-      fructan_g: 1.371
-      gos_g: 0.868
-      excessFructose_g: 0.093
+      fructan_g: 1.274
+      gos_g: 0.783
+      excessFructose_g: 0.048
       lactose_g: 0.014
-      sorbitol_g: 0.008
+      sorbitol_g: 0.009
       mannitol_g: 0.34
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.468
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

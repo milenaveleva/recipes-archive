@@ -1,6 +1,6 @@
 ---
 title: Cranberry Sauce
-description: Cranberries simmered in a honey syrup until they burst, finished with cinnamon and nutmeg.
+description: Cranberries simmered in a sugar syrup until they burst, finished with cinnamon and nutmeg.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/AdobeStock_271097872.2e16d0ba.fill-720x400.jpg
 imageAlt: Cranberry Sauce
 source:
@@ -24,12 +24,12 @@ ingredients:
     fdcId: 171722
     matchConfidence: high
     cooking: boiled
-  - raw: 200 g honey
+  - raw: 200 g sugar
     quantity: 200
     unit: g
-    item: honey
+    item: sugar
     grams: 200
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 250 ml water
@@ -62,27 +62,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 79
-    energyKj: 332
+    energyKcal: 96
+    energyKj: 402
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 21.3
+    carbs_g: 24.8
     fiber_g: 1.5
-    sugar_g: 18.1
-    sodium_mg: 2
-    availableCarb_g: 19.8
+    sugar_g: 21.7
+    sodium_mg: 1
+    availableCarb_g: 23.4
   glycemic:
-    gi: 61
-    gl: 12
+    gi: 65
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -93,19 +93,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -20.1
-    nr: 21.3
-    lim: 41.5
+    nrf: -25.2
+    nr: 16.4
+    lim: 41.6
     penalties:
       satFat: 0
-      freeSugar: 41.4
-      sodium: 0.1
+      freeSugar: 41.6
+      sodium: 0
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 77
+      - name: "sugar"
+        pct: 81
       - name: "cranberries"
-        pct: 23
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -114,27 +114,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.595
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0
+    estimatedShare: 0.069
     ratios:
       oligos: 0
-      fructose: 2.595
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 1.038
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
@@ -152,7 +153,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Bring the water and honey to the boil in a saucepan over a medium-high heat, stirring until combined.
+1. Bring the water and sugar to the boil in a saucepan over a medium-high heat, stirring until combined.
 2. Add the cranberries and return to the boil.
 3. Lower the heat and simmer for 5–10 minutes, until most of the berries have split.
 4. Take off the heat and stir in the cinnamon and nutmeg.

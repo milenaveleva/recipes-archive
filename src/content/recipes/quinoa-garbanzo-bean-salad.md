@@ -27,6 +27,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 tsp harissa seasoning
     group: For the roasted chickpeas
     quantity: 2
@@ -309,20 +310,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.183
+    load: 20.883
+    estimatedShare: 0.483
     ratios:
-      oligos: 21.725
-      fructose: 4.373
-      polyols: 0.414
+      oligos: 20.883
+      fructose: 3.998
+      polyols: 0.355
       lactose: 2.13
     perServing:
-      fructan_g: 3.57
-      gos_g: 1.109
-      excessFructose_g: 0.656
+      fructan_g: 3.435
+      gos_g: 0.998
+      excessFructose_g: 0.6
       lactose_g: 2.13
-      sorbitol_g: 0.012
+      sorbitol_g: 0.013
       mannitol_g: 0.071
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 7.246
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

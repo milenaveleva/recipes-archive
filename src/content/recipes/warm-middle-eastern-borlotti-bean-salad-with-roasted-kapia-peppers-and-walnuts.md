@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175189
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 red kápia peppers
     group: For the salad
     quantity: 2
@@ -207,20 +208,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.256
+    load: 7.939
+    estimatedShare: 0.043
     ratios:
-      oligos: 9.02
-      fructose: 0.329
+      oligos: 7.939
+      fructose: 1.202
       polyols: 0.133
       lactose: 0.011
     perServing:
-      fructan_g: 1.62
-      gos_g: 0.519
-      excessFructose_g: 0.049
+      fructan_g: 1.449
+      gos_g: 0.371
+      excessFructose_g: 0.18
       lactose_g: 0.011
       sorbitol_g: 0.027
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.038
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

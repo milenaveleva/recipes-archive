@@ -26,22 +26,22 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Oatmeal Cookies
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Oatmeal Cookies
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -119,13 +119,14 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
-  - raw: 170 g honey
+  - raw: 226 g powdered sugar, sifted
     group: Peanut Butter Filling & Topping
-    quantity: 170
+    quantity: 226
     unit: g
-    item: honey
-    grams: 170
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 226
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 1/2 tsp vanilla extract
@@ -166,22 +167,22 @@ nutrition:
     protein_g: 5.8
     fat_g: 17.7
     satFat_g: 3.7
-    carbs_g: 42.4
+    carbs_g: 54
     fiber_g: 2.6
     sugar_g: 20.8
     sodium_mg: 68
     availableCarb_g: 39.8
   glycemic:
-    gi: 60
-    gl: 24
+    gi: 63
+    gl: 32
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 33
   nutriScore:
-    grade: D
-    points: 16
+    grade: E
+    points: 20
     category: general
     version: "2023"
     coverage: 0.9
@@ -196,9 +197,9 @@ nutrition:
     nr: 20.9
     lim: 19.3
     penalties:
-      satFat: 5.5
-      freeSugar: 12.9
-      sodium: 0.9
+      satFat: 4.8
+      freeSugar: 17.7
+      sodium: 0.8
     coverage: 0.9
     energySources:
       - name: "extra virgin olive oil"
@@ -215,32 +216,33 @@ nutrition:
     niacin: 13
     magnesium: 13
   processing:
-    minimallyProcessedPct: 87.9
-    ultraProcessedPct: 12.1
+    minimallyProcessedPct: 89.4
+    ultraProcessedPct: 10.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 8.399
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.578
+    estimatedShare: 0.489
     ratios:
-      oligos: 0.585
-      fructose: 8.106
+      oligos: 0.578
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.119
-      gos_g: 0.057
-      excessFructose_g: 1.216
+      fructan_g: 0.118
+      gos_g: 0.056
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.173
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -269,7 +271,7 @@ createdAt: "2026-12-25"
 3. On low speed, add the oats, flour, baking powder and baking soda and mix only until a dough forms.
 4. Spoon heaped tablespoons of dough onto the pans about 5 cm apart; a cookie scoop keeps them evenly round.
 5. Bake for 10 to 12 minutes, swapping and turning the pans halfway, until the edges are firm and starting to colour while the centres stay slightly soft. Let the cookies cool completely on the pans.
-6. For the filling, beat the peanut butter, butter and honey in the mixer until creamy, add the vanilla, then add milk a spoonful at a time until it spreads easily but still holds its shape.
+6. For the filling, beat the peanut butter, butter and powdered sugar in the mixer until creamy, add the vanilla, then add milk a spoonful at a time until it spreads easily but still holds its shape.
 7. Spread filling over the flat side of half the cookies and press the remaining cookies on top.
 8. If using the chocolate, pipe it over the sandwiches from a parchment cone or flick it from a fork in thin lines, then chill briefly to set.
 9. Stored airtight at room temperature, they last up to 4 days, but taste best on the day they are made.

@@ -33,13 +33,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: ⅛ tsp almond extract
@@ -96,24 +96,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 602
-    energyKj: 2519
-    protein_g: 17.6
+    energyKcal: 590
+    energyKj: 2466
+    protein_g: 17.5
     fat_g: 36.7
     satFat_g: 7.4
-    carbs_g: 60.3
-    fiber_g: 13.9
-    sugar_g: 26
-    sodium_mg: 200
-    availableCarb_g: 46.4
+    carbs_g: 56.2
+    fiber_g: 13.8
+    sugar_g: 20.7
+    sodium_mg: 202
+    availableCarb_g: 42.4
   glycemic:
-    gi: 55
-    gl: 25
+    gi: 51
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 80
   nutriScore:
     grade: B
     points: 1
@@ -127,61 +127,64 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 36.8
-    lim: 14.1
+    nrf: 25.4
+    nr: 38
+    lim: 12.6
     penalties:
-      satFat: 6.1
-      freeSugar: 6.6
-      sodium: 1.4
+      satFat: 6.2
+      freeSugar: 4.9
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "natural peanut butter"
         pct: 32
       - name: "rolled oats"
-        pct: 17
+        pct: 18
       - name: "chia seeds"
-        pct: 15
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 92
-    manganese: 87
-    magnesium: 49
+    manganese: 112
+    copper: 91
+    magnesium: 50
     niacin: 38
     vitE: 31
     iron: 31
+    riboflavin: 28
     phosphorus: 28
-    zinc: 24
-    calcium: 14
+    zinc: 26
+    calcium: 15
     folate: 13
+    potassium: 13
     vitB6: 12
-    potassium: 12
+    thiamin: 11
     pantothenicAcid: 11
-    thiamin: 10
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 16.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 8.782
+    load: 2.89
+    estimatedShare: 0.542
     ratios:
       oligos: 2.89
-      fructose: 7.337
+      fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.524
       gos_g: 0.342
-      excessFructose_g: 1.1
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.867
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -208,6 +211,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the almond milk, peanut butter, honey, almond extract and cinnamon until smooth, using a small blender or a stick blender.
+1. Blend the almond milk, peanut butter, maple syrup, almond extract and cinnamon until smooth, using a small blender or a stick blender.
 2. Put the oats, chia seeds, chocolate chips and walnuts in a 500 ml jar.
 3. Pour in the peanut milk and stir well, wait a minute, then stir again so the chia does not clump. Cover and refrigerate overnight.

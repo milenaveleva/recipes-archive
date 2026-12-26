@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 300 g cremini mushrooms
     group: Ingredients
     quantity: 300
@@ -230,20 +231,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.565
+    load: 13.876
+    estimatedShare: 0.001
     ratios:
-      oligos: 15.015
-      fructose: 1.472
-      polyols: 5.629
+      oligos: 13.876
+      fructose: 1.611
+      polyols: 10.63
       lactose: 0
     perServing:
-      fructan_g: 2.754
-      gos_g: 0.564
-      excessFructose_g: 0.221
+      fructan_g: 2.572
+      gos_g: 0.413
+      excessFructose_g: 0.242
       lactose_g: 0
       sorbitol_g: 0.125
       mannitol_g: 2.126
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.478
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1/2 cup diced ripe avocado
     group: Hummus
     quantity: 0.5
@@ -241,23 +242,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 5.113
+    load: 2.985
+    estimatedShare: 0.003
     ratios:
-      oligos: 3.603
-      fructose: 1.696
-      polyols: 1.325
+      oligos: 2.985
+      fructose: 2.475
+      polyols: 2.481
       lactose: 0
     perServing:
-      fructan_g: 0.629
-      gos_g: 0.277
-      excessFructose_g: 0.254
+      fructan_g: 0.531
+      gos_g: 0.189
+      excessFructose_g: 0.371
       lactose_g: 0
       sorbitol_g: 0.034
       mannitol_g: 0.496
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.622
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-26"
   dataSources:
     - USDA FoodData Central

@@ -121,13 +121,14 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 30 g honey
+  - raw: 1½ tbsp maple syrup
     group: Dressing
-    quantity: 30
-    unit: g
-    item: honey
+    quantity: 1.5
+    unit: tbsp
+    item: maple syrup
     grams: 30
-    fdcId: 169640
+    milliliters: 22.1802
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -152,24 +153,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1400
+    energyKcal: 332
+    energyKj: 1390
     protein_g: 9.4
     fat_g: 14.9
     satFat_g: 1.9
-    carbs_g: 47.2
+    carbs_g: 46.4
     fiber_g: 7.3
-    sugar_g: 13.1
-    sodium_mg: 20
-    availableCarb_g: 39.9
+    sugar_g: 12.1
+    sodium_mg: 21
+    availableCarb_g: 39.2
   glycemic:
-    gi: 42
-    gl: 17
+    gi: 41
+    gl: 16
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 68
   nutriScore:
     grade: A
     points: 0
@@ -189,7 +190,7 @@ nutrition:
     lim: 5.6
     penalties:
       satFat: 2.8
-      freeSugar: 2.6
+      freeSugar: 1.9
       sodium: 0.3
     coverage: 1
     energySources:
@@ -202,7 +203,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 64
+    manganese: 70
     copper: 59
     selenium: 43
     thiamin: 25
@@ -227,23 +228,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.683
+    load: 5.497
+    estimatedShare: 1
     ratios:
-      oligos: 5.255
-      fructose: 2.046
-      polyols: 2.811
+      oligos: 5.328
+      fructose: 0.309
+      polyols: 5.497
       lactose: 0
     perServing:
-      fructan_g: 0.965
+      fructan_g: 0.979
       gos_g: 0.199
-      excessFructose_g: 0.307
+      excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 1.099
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.349
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -271,6 +274,6 @@ createdAt: "2026-12-22"
 2. Halve the squash lengthwise, scrape out the seeds and cut it into 1 cm half-moons. Toss them on the tray with the oil and a little pepper.
 3. Roast for 20 minutes, turn the slices, and roast for another 15–18 minutes until browned in patches.
 4. Meanwhile, boil the orzo in water until tender, following the packet timing, then drain.
-5. Blend or whisk the tahini, cold water, lemon juice, honey, olive oil and chilli flakes until smooth.
+5. Blend or whisk the tahini, cold water, lemon juice, maple syrup, olive oil and chilli flakes until smooth.
 6. Toss the rocket and orzo with half the dressing on a large platter, then scatter over the squash, shallot, dates and almonds. Spoon over the rest of the dressing and season to taste.
 7. It serves 6 as a side or 4 as a main. A drained can of chickpeas roasted with the squash adds protein, and crumbled tofu ricotta can go on top.

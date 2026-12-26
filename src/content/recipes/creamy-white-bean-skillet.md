@@ -61,6 +61,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 145 g blanched almonds, soaked
     group: For the almond cheese sauce
     quantity: 145
@@ -259,20 +260,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.93
+    load: 8.691
+    estimatedShare: 0.106
     ratios:
-      oligos: 9.435
-      fructose: 2.979
-      polyols: 0.009
+      oligos: 8.691
+      fructose: 2.987
+      polyols: 0.011
       lactose: 0.002
     perServing:
-      fructan_g: 1.761
-      gos_g: 0.412
-      excessFructose_g: 0.447
+      fructan_g: 1.643
+      gos_g: 0.312
+      excessFructose_g: 0.448
       lactose_g: 0.002
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.407
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

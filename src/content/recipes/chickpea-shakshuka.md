@@ -79,6 +79,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 g canned whole tomatoes
     quantity: 400
     unit: g
@@ -210,20 +211,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.436
+    load: 7.316
+    estimatedShare: 0.045
     ratios:
-      oligos: 8.214
-      fructose: 2.362
+      oligos: 7.316
+      fructose: 2.795
       polyols: 0.078
       lactose: 0.004
     perServing:
-      fructan_g: 1.493
-      gos_g: 0.426
-      excessFructose_g: 0.354
+      fructan_g: 1.323
+      gos_g: 0.331
+      excessFructose_g: 0.419
       lactose_g: 0.004
       sorbitol_g: 0.016
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.092
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central

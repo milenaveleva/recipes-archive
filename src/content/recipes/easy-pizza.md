@@ -65,14 +65,14 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: baked
-  - raw: ½ tsp honey
+  - raw: 1/8 tsp sugar
     group: Pizza Dough
-    quantity: 0.5
+    quantity: 0.125
     unit: tsp
-    item: honey
-    grams: 0.4
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 0.6
+    milliliters: 0.616115
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 360 ml warm water
@@ -96,11 +96,11 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: baked
-  - raw: 240 g tomato sauce
+  - raw: 240 g low-FODMAP tomato sauce
     group: Sauce & Toppings
     quantity: 240
     unit: g
-    item: tomato sauce
+    item: low-FODMAP tomato sauce
     grams: 240
     fdcId: 169074
     matchConfidence: medium
@@ -212,27 +212,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.193
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.653
+    estimatedShare: 0.147
     ratios:
-      oligos: 0.758
-      fructose: 0.174
-      polyols: 0.067
+      oligos: 0.224
+      fructose: 0.579
+      polyols: 0.075
       lactose: 0.63
     perServing:
-      fructan_g: 0.105
-      gos_g: 0.079
-      excessFructose_g: 0.026
+      fructan_g: 0.005
+      gos_g: 0.059
+      excessFructose_g: 0.087
       lactose_g: 0.63
-      sorbitol_g: 0.013
+      sorbitol_g: 0.015
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.796
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -251,7 +252,7 @@ updatedAt: "2026-12-25"
 ## Method
 
 1. Oil two heavy rimmed half-sheet pans generously, lay a piece of parchment cut to size over the oil in each, and dust the parchment lightly with flour.
-2. By hand: in a large bowl, whisk the flour, yeast, baking powder, xanthan gum and honey until evenly mixed. Add the warm water, vinegar and 2 teaspoons of the oil, stir with a strong wooden spoon into a wet dough, then beat hard until it is a soft, rather wet batter with a bit of stretch.
+2. By hand: in a large bowl, whisk the flour, yeast, baking powder, xanthan gum and sugar until evenly mixed. Add the warm water, vinegar and 2 teaspoons of the oil, stir with a strong wooden spoon into a wet dough, then beat hard until it is a soft, rather wet batter with a bit of stretch.
 3. With a stand mixer: blend the same dry ingredients on low with the paddle, add the water, vinegar and 2 teaspoons of oil, mix on low-medium until it comes together, then beat on medium-high until soft, wet and slightly elastic.
 4. Split the dough in two and scrape each half into the middle of a lined pan as a rounded heap. With oiled hands, smooth each heap into a squat ball. Press plastic wrap directly onto the dough and leave it somewhere warm and draught-free for 1 hour to rise.
 5. While it rises, cook the pepper slices in a little oil until soft and let the sauce come to room temperature.

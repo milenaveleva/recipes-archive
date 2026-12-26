@@ -1,6 +1,6 @@
 ---
 title: Pumpkin Pie
-description: A spiced pumpkin custard baked in a short rice-flour crust, sweetened with honey and set until just wobbly in the middle.
+description: A spiced pumpkin custard baked in a short rice-flour crust, sweetened with brown and white sugar and set until just wobbly in the middle.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Screen_Shot_2021-11-08_at_2.15.35_.2e16d0ba.fill-720x400.png
 imageAlt: Pumpkin Pie
 source:
@@ -55,22 +55,22 @@ ingredients:
     fdcId: 86000422
     matchConfidence: medium
     cooking: baked
-  - raw: 115 g honey
+  - raw: 115 g brown sugar
     group: Filling
     quantity: 115
     unit: g
-    item: honey
+    item: brown sugar
     grams: 115
-    fdcId: 169640
+    fdcId: 168833
     matchConfidence: high
     cooking: baked
-  - raw: 70 g honey
+  - raw: 70 g white sugar
     group: Filling
     quantity: 70
     unit: g
-    item: honey
+    item: white sugar
     grams: 70
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp ground cinnamon
@@ -146,22 +146,22 @@ nutrition:
     protein_g: 4.1
     fat_g: 14.1
     satFat_g: 2.2
-    carbs_g: 41.2
+    carbs_g: 44.2
     fiber_g: 1.4
     sugar_g: 25.4
     sodium_mg: 27
     availableCarb_g: 39.7
   glycemic:
-    gi: 63
-    gl: 25
+    gi: 64
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 73
   nutriScore:
     grade: C
-    points: 7
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -177,48 +177,50 @@ nutrition:
     nr: 30.7
     lim: 14.1
     penalties:
-      satFat: 3.6
-      freeSugar: 10.1
+      satFat: 3.5
+      freeSugar: 11.5
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 22
-      - name: "brown rice flour"
         pct: 21
-      - name: "honey"
-        pct: 19
+      - name: "brown rice flour"
+        pct: 20
+      - name: "plant-based cooking cream"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 42
+    manganese: 41
     vitA: 32
     vitE: 25
     pantothenicAcid: 12
     copper: 12
   processing:
-    minimallyProcessedPct: 68.7
-    ultraProcessedPct: 16.7
-    band: moderately-processed
+    minimallyProcessedPct: 70.1
+    ultraProcessedPct: 15.9
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 12.471
+    load: 3.825
+    estimatedShare: 1
     ratios:
-      oligos: 1.531
-      fructose: 6.41
-      polyols: 5.295
+      oligos: 1.11
+      fructose: 0.009
+      polyols: 3.825
       lactose: 0.001
     perServing:
-      fructan_g: 0.168
-      gos_g: 0.142
-      excessFructose_g: 0.961
+      fructan_g: 0.089
+      gos_g: 0.199
+      excessFructose_g: 0.001
       lactose_g: 0.001
       sorbitol_g: 0
-      mannitol_g: 1.059
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.765
+      total_g: 1.055
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -248,6 +250,6 @@ createdAt: "2026-12-22"
 3. Gather the dough into a disc about 1 cm thick, wrap it and chill for at least 30 minutes (or up to 2 days).
 4. Roll the pastry out on a lightly floured surface to fit your pie tin and ease it in so the edges just hang over. Patch any cracks with trimmings from the overhang.
 5. Heat the oven to 170 °C.
-6. Filling: whisk the pumpkin purée with the honey and all the spices, then whisk in the cream. Add the eggs and yolk one at a time, mixing only until blended.
+6. Filling: whisk the pumpkin purée with the brown and white sugars and all the spices, then whisk in the cream. Add the eggs and yolk one at a time, mixing only until blended.
 7. Pour the filling into the pastry case and bake for 45–55 minutes, until set at the edges with a slight wobble in the centre.
 8. Cool on a wire rack for about 3 hours before slicing.

@@ -60,9 +60,9 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 vegetable stock cube
+  - raw: 1 low-FODMAP vegetable stock cube
     quantity: 1
-    item: vegetable stock cube
+    item: low-FODMAP vegetable stock cube
     grams: 10
     fdcId: 82011041
     matchConfidence: medium
@@ -76,10 +76,10 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tbsp hot sauce
+  - raw: 1 tbsp low-FODMAP hot sauce
     quantity: 1
     unit: tbsp
-    item: hot sauce
+    item: low-FODMAP hot sauce
     grams: 15
     milliliters: 14.7868
     fdcId: 9000165
@@ -171,23 +171,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.407
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.826
+    estimatedShare: 0.543
     ratios:
-      oligos: 2.119
+      oligos: 0.826
       fructose: 0.37
       polyols: 0.206
       lactose: 0
     perServing:
-      fructan_g: 0.335
-      gos_g: 0.137
+      fructan_g: 0.078
+      gos_g: 0.142
       excessFructose_g: 0.056
       lactose_g: 0
       sorbitol_g: 0.041
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.316
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

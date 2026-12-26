@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 500 g sweet potatoes
     group: Salad base and toppings
     quantity: 500
@@ -214,20 +215,22 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 5.499
+    load: 4.72
+    estimatedShare: 0.135
     ratios:
-      oligos: 5.428
-      fructose: 0.13
+      oligos: 4.72
+      fructose: 0.119
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 0.906
-      gos_g: 0.513
-      excessFructose_g: 0.02
+      fructan_g: 0.795
+      gos_g: 0.412
+      excessFructose_g: 0.018
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.236
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -33,12 +33,12 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 240 g honey
-    quantity: 240
+  - raw: 320 g light brown sugar
+    quantity: 320
     unit: g
-    item: honey
-    grams: 240
-    fdcId: 169640
+    item: light brown sugar
+    grams: 320
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 268 g creamy peanut butter
@@ -65,13 +65,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp golden syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: golden syrup
+    grams: 42
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 86001098
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -94,30 +94,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 153
-    energyKj: 639
+    energyKcal: 170
+    energyKj: 711
     protein_g: 3.2
     fat_g: 8.1
     satFat_g: 2
-    carbs_g: 19.2
+    carbs_g: 23
     fiber_g: 1
-    sugar_g: 8.7
-    sodium_mg: 49
-    availableCarb_g: 18.1
+    sugar_g: 12.6
+    sodium_mg: 51
+    availableCarb_g: 22
   glycemic:
-    gi: 61
-    gl: 11
+    gi: 63
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 30
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 20
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 0.85
   inflammation:
     score: 0.2
     band: neutral
@@ -129,49 +129,50 @@ nutrition:
     nr: 21.2
     lim: 20
     penalties:
-      satFat: 6.5
-      freeSugar: 12
-      sodium: 1.4
-    coverage: 0.84
+      satFat: 5.9
+      freeSugar: 16.1
+      sodium: 1.3
+    coverage: 0.85
     energySources:
       - name: "creamy peanut butter"
-        pct: 35
-      - name: "honey"
-        pct: 19
-      - name: "semisweet chocolate"
-        pct: 18
+        pct: 31
+      - name: "light brown sugar"
+        pct: 24
+      - name: "brown rice flour"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 20
+    manganese: 19
     niacin: 10
   processing:
-    minimallyProcessedPct: 82.4
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 84.2
+    ultraProcessedPct: 15.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.373
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.228
+    estimatedShare: 0.933
     ratios:
-      oligos: 0.232
-      fructose: 3.257
+      oligos: 0.228
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.056
-      gos_g: 0.014
-      excessFructose_g: 0.489
+      fructan_g: 0.055
+      gos_g: 0.013
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.068
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -191,7 +192,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 180 °C with racks in the upper and lower thirds. Line baking sheets with baking paper (four is ideal; with two, bake in batches).
 2. Whisk the flour and baking soda in a small bowl and set aside.
-3. In a large bowl, whisk the honey, peanut butter, eggs, olive oil, honey and vanilla until smooth. Stir in the flour mixture until only a few dry streaks remain, then add the chocolate and keep mixing until evenly combined.
+3. In a large bowl, whisk the brown sugar, peanut butter, eggs, olive oil, golden syrup and vanilla until smooth. Stir in the flour mixture until only a few dry streaks remain, then add the chocolate and keep mixing until evenly combined.
 4. Roll the dough into balls the size of a golf ball and space about 8 on each tray. Press each one down with your palm to about 12 mm thick.
 5. Bake for about 12 minutes, swapping the trays between racks and turning them halfway. Take them out when the edges are set but the middles are still soft, which keeps them chewy. Cool on the trays on a rack.
 6. Store in layers separated by baking paper in an airtight tin at room temperature for up to 3 days.

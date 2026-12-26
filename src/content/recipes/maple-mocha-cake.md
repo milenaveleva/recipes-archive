@@ -42,13 +42,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 480 ml honey
+  - raw: 480 ml pure maple syrup
     quantity: 480
     unit: ml
-    item: honey
-    grams: 687.8
+    item: pure maple syrup
+    grams: 649.2
     milliliters: 480
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -100,16 +100,16 @@ nutrition:
     sodium_mg: 169
     availableCarb_g: 34.5
   glycemic:
-    gi: 62
-    gl: 21
+    gi: 58
+    gl: 17
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
-    grade: E
-    points: 20
+    grade: D
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -124,22 +124,24 @@ nutrition:
     nr: 22.7
     lim: 28.5
     penalties:
-      satFat: 9.9
-      freeSugar: 16.1
-      sodium: 2.5
+      satFat: 10.5
+      freeSugar: 11.9
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "baking chocolate"
-        pct: 31
-      - name: "honey"
-        pct: 30
+        pct: 33
+      - name: "pure maple syrup"
+        pct: 26
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 56
-    manganese: 48
+    manganese: 81
+    copper: 55
+    riboflavin: 31
+    zinc: 19
     iron: 16
     zinc: 16
     magnesium: 15
@@ -150,27 +152,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.74
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.028
+    estimatedShare: 0.066
     ratios:
-      oligos: 0.042
-      fructose: 3.718
+      oligos: 0.028
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.003
-      gos_g: 0.01
-      excessFructose_g: 1.487
+      fructan_g: 0
+      gos_g: 0.008
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.008
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -190,7 +193,7 @@ createdAt: "2026-12-25"
 1. Heat the oven to 180°C with a shelf in the centre. Choose two 23 cm round tins or one 33 × 23 cm tin and grease the bases. Line rounds with circles of baking paper; line the rectangular tin with a sheet that hangs over the two short ends, or simply flour it if you plan to serve the cake from the tin.
 2. Melt the chocolate and olive oil together in a large bowl in the microwave (or over a pan of simmering water), whisk until smooth and leave to cool until lukewarm.
 3. Whisk the flour together in another large bowl.
-4. Beat the honey, eggs and vanilla into the cooled chocolate. Dissolve the baking soda in the warm coffee and whisk that in as well.
+4. Beat the maple syrup, eggs and vanilla into the cooled chocolate. Dissolve the baking soda in the warm coffee and whisk that in as well.
 5. Add the chocolate mixture to the flour and whisk thoroughly, checking for hidden pockets of dry flour; the batter will be thin. Pour it into the tin or tins.
 6. Bake for about 30 minutes, a little longer for the single large tin, until a skewer just comes out clean. Cool the tins on racks. If you are turning the cakes out, do it while they are barely warm and support them on cake boards, as they are fragile; then let them cool completely before frosting or serving.
 7. Wrapped well, the cake keeps at room temperature for up to 4 days; the fridge tends to dry it out.

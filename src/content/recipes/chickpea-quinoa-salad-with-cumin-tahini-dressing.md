@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 160 g quinoa, dry
     group: Salad
     quantity: 160
@@ -224,20 +225,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.774
+    load: 16.729
+    estimatedShare: 0.232
     ratios:
-      oligos: 18.831
-      fructose: 1.457
-      polyols: 0.43
+      oligos: 16.729
+      fructose: 1.568
+      polyols: 0.7
       lactose: 0
     perServing:
-      fructan_g: 2.847
-      gos_g: 1.972
-      excessFructose_g: 0.218
+      fructan_g: 2.508
+      gos_g: 1.689
+      excessFructose_g: 0.235
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0.14
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.604
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central

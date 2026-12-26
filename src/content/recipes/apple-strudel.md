@@ -25,12 +25,12 @@ ingredients:
     fdcId: 171688
     matchConfidence: high
     cooking: baked
-  - raw: 41 g honey
-    quantity: 41
+  - raw: 54 g light brown sugar
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp raisins, chopped
@@ -108,27 +108,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 70
-    energyKj: 291
+    energyKcal: 74
+    energyKj: 309
     protein_g: 1.2
     fat_g: 2.9
     satFat_g: 0.4
-    carbs_g: 10.4
+    carbs_g: 11.4
     fiber_g: 0.9
-    sugar_g: 4.3
+    sugar_g: 5.3
     sodium_mg: 51
-    availableCarb_g: 9.4
+    availableCarb_g: 10.4
   glycemic:
-    gi: 54
-    gl: 5
+    gi: 55
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 31
   nutriScore:
     grade: C
-    points: 7
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -143,42 +143,44 @@ nutrition:
     nr: 20.2
     lim: 11.1
     penalties:
-      satFat: 2.8
-      freeSugar: 5.1
-      sodium: 3.2
+      satFat: 2.6
+      freeSugar: 7.5
+      sodium: 3
     coverage: 1
     energySources:
       - name: "sheets filo dough"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 26
-      - name: "apples"
-        pct: 11
+        pct: 24
+      - name: "light brown sugar"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 5.6
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 5.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.881
+    load: 4.074
+    estimatedShare: 0
     ratios:
-      oligos: 0.195
-      fructose: 4.559
+      oligos: 0.192
+      fructose: 3.849
       polyols: 0.225
       lactose: 0
     perServing:
-      fructan_g: 0.034
+      fructan_g: 0.033
       gos_g: 0.023
-      excessFructose_g: 0.684
+      excessFructose_g: 0.577
       lactose_g: 0
       sorbitol_g: 0.045
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.679
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -208,7 +210,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Line a rimmed half-sheet pan with parchment.
-2. In a small bowl, mix the diced apple with the honey, raisins, walnuts, cornstarch, cinnamon and lemon zest until evenly combined.
+2. In a small bowl, mix the diced apple with the brown sugar, raisins, walnuts, cornstarch, cinnamon and lemon zest until evenly combined.
 3. Lay one filo sheet with its long side towards you, on a clean sheet of parchment if you like, and brush it with olive oil. Stack on three more sheets, buttering each one, including the top.
 4. Scatter half the breadcrumbs over the stack, then spoon half the apple mixture in a line along the long edge nearest you. Roll it up tightly away from you, tucking in the ends as you reach the halfway point, and set it seam down on the pan. Build and roll the second strudel the same way, spacing the two apart, and brush the tops with the rest of the olive oil.
 5. The rolls can be covered and chilled overnight at this stage; bring them back to room temperature before baking.

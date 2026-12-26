@@ -69,15 +69,16 @@ ingredients:
     fdcId: 170182
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp light corn syrup
     group: Candied Spiced Pecans
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: light corn syrup
+    grams: 20.6
     milliliters: 14.7868
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: baked
   - raw: ¼ tsp ground cinnamon
     group: Candied Spiced Pecans
@@ -102,17 +103,17 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 205
-    energyKj: 857
+    energyKj: 856
     protein_g: 3.9
     fat_g: 7.3
     satFat_g: 0.8
-    carbs_g: 33.3
+    carbs_g: 33.1
     fiber_g: 3.6
     sugar_g: 6.7
     sodium_mg: 11
     availableCarb_g: 29.7
   glycemic:
-    gi: 68
+    gi: 69
     gl: 20
     giBand: medium
     glBand: high
@@ -138,8 +139,8 @@ nutrition:
     lim: 4.3
     penalties:
       satFat: 1.9
-      freeSugar: 2.1
-      sodium: 0.2
+      freeSugar: 1.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "russet potatoes"
@@ -165,23 +166,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 1.139
+    load: 0.442
+    estimatedShare: 0.359
     ratios:
       oligos: 0.442
-      fructose: 0.918
+      fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.095
       gos_g: 0.01
-      excessFructose_g: 0.138
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.106
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -209,7 +212,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. For the pecans, heat the oven to 165°C (325°F) and line a small baking tray with parchment. Toss the pecans with the honey, cinnamon and cayenne until glossy, spread them out with space between them and bake for 15 to 20 minutes, stirring once, until glazed and golden. Cool completely on the tray, then chop roughly.
+1. For the pecans, heat the oven to 165°C (325°F) and line a small baking tray with parchment. Toss the pecans with the corn syrup, cinnamon and cayenne until glossy, spread them out with space between them and bake for 15 to 20 minutes, stirring once, until glazed and golden. Cool completely on the tray, then chop roughly.
 2. Put both kinds of potato in a large pan, cover generously with cold water and bring to the boil. Turn down to a simmer, half-cover and cook until all the chunks are tender to the tip of a knife.
 3. Drain well, return everything to the pan and stir over low heat for a minute or two to dry the potatoes out, then take the pan off the heat.
 4. Add half the milk and the olive oil and mash, finishing with a balloon whisk until smooth and fluffy. Add the rest of the milk if the mash is stiff, season with pepper and serve hot with the candied pecans scattered over.

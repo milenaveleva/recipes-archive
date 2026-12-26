@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175189
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 onions
     group: Bean stew base
     quantity: 2
@@ -218,20 +219,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.35
+    load: 18.172
+    estimatedShare: 0.001
     ratios:
-      oligos: 19.562
-      fructose: 1.453
+      oligos: 18.172
+      fructose: 1.445
       polyols: 0.121
       lactose: 0
     perServing:
-      fructan_g: 3.718
-      gos_g: 0.937
-      excessFructose_g: 0.218
+      fructan_g: 3.497
+      gos_g: 0.751
+      excessFructose_g: 0.217
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.489
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

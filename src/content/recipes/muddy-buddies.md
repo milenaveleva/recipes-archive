@@ -33,13 +33,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 120 g puffed rice cereal squares
@@ -51,12 +51,12 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 17.3 g honey
-    quantity: 17.3
+  - raw: 23 g icing sugar
+    quantity: 23
     unit: g
-    item: honey
-    grams: 17.3
-    fdcId: 169640
+    item: icing sugar
+    grams: 23
+    fdcId: 83170062
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp cocoa powder
@@ -70,27 +70,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 62
-    energyKj: 258
+    energyKcal: 61
+    energyKj: 256
     protein_g: 1.2
     fat_g: 2.4
     satFat_g: 0.7
-    carbs_g: 9.9
+    carbs_g: 9.6
     fiber_g: 0.5
-    sugar_g: 3.8
+    sugar_g: 3.3
     sodium_mg: 1
-    availableCarb_g: 9.4
+    availableCarb_g: 9.1
   glycemic:
-    gi: 71
-    gl: 7
+    gi: 70
+    gl: 6
     giBand: high
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 0.51
@@ -101,12 +101,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.4
-    nr: 19.7
-    lim: 28.1
+    nrf: -4.4
+    nr: 20.5
+    lim: 24.8
     penalties:
-      satFat: 5.5
-      freeSugar: 22.5
+      satFat: 5.6
+      freeSugar: 19.2
       sodium: 0.1
     coverage: 0.51
     energySources:
@@ -114,33 +114,35 @@ nutrition:
         pct: 31
       - name: "smooth peanut butter"
         pct: 27
-      - name: "honey"
-        pct: 21
+      - name: "semisweet chocolate"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 82.4
-    ultraProcessedPct: 17.6
+    minimallyProcessedPct: 82.2
+    ultraProcessedPct: 17.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.597
+    load: 0.078
+    estimatedShare: 0.856
     ratios:
       oligos: 0.078
-      fructose: 0.558
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.017
       gos_g: 0.006
-      excessFructose_g: 0.223
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.023
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -160,6 +162,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Line a large rimmed baking tray with foil and grease it lightly.
-2. Melt the chocolate in a large microwave-safe bowl, then whisk in the peanut butter and honey until smooth. Fold in the cereal until every piece is coated and spread it over the tray in an even layer.
-3. Leave it at cool room temperature for a few minutes, just until the coating feels tacky. Tip it into a large zip-top bag with the honey and cocoa, seal and shake hard until everything is dusted. Spread back out on the tray to cool completely.
+2. Melt the chocolate in a large microwave-safe bowl, then whisk in the peanut butter and maple syrup until smooth. Fold in the cereal until every piece is coated and spread it over the tray in an even layer.
+3. Leave it at cool room temperature for a few minutes, just until the coating feels tacky. Tip it into a large zip-top bag with the icing sugar and cocoa, seal and shake hard until everything is dusted. Spread back out on the tray to cool completely.
 4. Eat straight away or keep in an airtight container at cool room temperature for up to 3 days.

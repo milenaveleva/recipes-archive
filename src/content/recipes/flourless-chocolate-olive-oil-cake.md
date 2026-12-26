@@ -70,12 +70,12 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 200 g honey
+  - raw: 200 g caster sugar
     quantity: 200
     unit: g
-    item: honey
+    item: caster sugar
     grams: 200
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -96,27 +96,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1122
-    protein_g: 5.4
+    energyKcal: 284
+    energyKj: 1189
+    protein_g: 5.3
     fat_g: 20.1
     satFat_g: 3
-    carbs_g: 19.1
+    carbs_g: 22
     fiber_g: 2.9
-    sugar_g: 14.8
-    sodium_mg: 74
-    availableCarb_g: 16.1
+    sugar_g: 17.8
+    sodium_mg: 73
+    availableCarb_g: 19.1
   glycemic:
-    gi: 55
-    gl: 9
-    giBand: low
-    glBand: low
+    gi: 60
+    gl: 11
+    giBand: medium
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -127,60 +127,62 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 33.4
-    lim: 17
+    nrf: 13
+    nr: 31.2
+    lim: 18.1
     penalties:
-      satFat: 5.6
-      freeSugar: 10.2
-      sodium: 1.2
+      satFat: 5.3
+      freeSugar: 11.7
+      sodium: 1.1
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 37
+        pct: 35
       - name: "almond flour"
-        pct: 28
-      - name: "honey"
-        pct: 19
+        pct: 27
+      - name: "caster sugar"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 34
     vitE: 33
-    manganese: 21
+    copper: 33
+    manganese: 20
     magnesium: 14
-    riboflavin: 13
+    riboflavin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 6.311
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.34
+    estimatedShare: 0
     ratios:
-      oligos: 0.305
-      fructose: 6.107
+      oligos: 0.3
+      fructose: 0.34
       polyols: 0.052
       lactose: 0
     perServing:
-      fructan_g: 0.076
-      gos_g: 0.016
-      excessFructose_g: 0.916
+      fructan_g: 0.075
+      gos_g: 0.015
+      excessFructose_g: 0.051
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.01
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.151
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
+    - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -198,7 +200,7 @@ createdAt: "2026-12-22"
 1. Heat the oven to 170 °C. Oil a 23 cm springform tin and line the base with baking paper.
 2. Whisk the boiling water into the cocoa in a jug to make a smooth, slightly runny paste, then stir in the vanilla and set aside.
 3. In a small bowl, mix the almond flour with the baking soda.
-4. Beat the honey, olive oil and eggs with an electric mixer or a whisk for about 3 minutes, until thick, pale and airy.
+4. Beat the caster sugar, olive oil and eggs with an electric mixer or a whisk for about 3 minutes, until thick, pale and airy.
 5. With the mixer on low, pour in the cocoa paste, then add the almond mixture and beat just until combined.
 6. Pour into the tin and bake for 40–45 minutes. The edges should be firm while the middle still looks slightly damp; a skewer will come out with a few sticky crumbs.
 7. Leave in the tin on a rack for 10 minutes, then serve warm or cool with the raspberries.

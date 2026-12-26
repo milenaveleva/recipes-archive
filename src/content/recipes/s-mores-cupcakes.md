@@ -26,14 +26,14 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 1½ tbsp honey
+  - raw: 3 tbsp sugar
     group: Graham Crust
-    quantity: 1.5
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tbsp olive oil
@@ -55,13 +55,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Chocolate Cake
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 28 g natural cocoa powder
@@ -133,13 +133,13 @@ ingredients:
     fdcId: 172183
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Marshmallow Frosting & Decor
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp cream of tartar
@@ -195,27 +195,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 245
-    energyKj: 1024
-    protein_g: 2.9
+    energyKcal: 286
+    energyKj: 1198
+    protein_g: 2.8
     fat_g: 10.5
     satFat_g: 2.1
-    carbs_g: 36.5
-    fiber_g: 2
-    sugar_g: 20.5
+    carbs_g: 46.5
+    fiber_g: 1.9
+    sugar_g: 30.5
     sodium_mg: 126
-    availableCarb_g: 34.5
+    availableCarb_g: 44.6
   glycemic:
-    gi: 62
-    gl: 21
+    gi: 64
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 87
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 23
     category: general
     version: "2023"
     coverage: 1
@@ -226,49 +226,51 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.8
-    nr: 16.4
-    lim: 23.2
+    nrf: -13.2
+    nr: 13.6
+    lim: 26.8
     penalties:
-      satFat: 4.3
-      freeSugar: 16.6
-      sodium: 2.2
-    coverage: 0.86
+      satFat: 3.7
+      freeSugar: 21.2
+      sodium: 1.9
+    coverage: 0.87
     energySources:
-      - name: "honey"
-        pct: 26
+      - name: "sugar"
+        pct: 35
       - name: "brown rice flour"
-        pct: 20
+        pct: 17
       - name: "canola oil"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 30
+    manganese: 29
     copper: 18
   processing:
-    minimallyProcessedPct: 92.7
-    ultraProcessedPct: 7.3
+    minimallyProcessedPct: 93.7
+    ultraProcessedPct: 6.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 7.495
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.705
+    estimatedShare: 0
     ratios:
-      oligos: 0.242
-      fructose: 7.372
+      oligos: 0.234
+      fructose: 0.705
       polyols: 0
       lactose: 0.005
     perServing:
-      fructan_g: 0.037
-      gos_g: 0.035
-      excessFructose_g: 1.106
+      fructan_g: 0.036
+      gos_g: 0.034
+      excessFructose_g: 0.106
       lactose_g: 0.005
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.18
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

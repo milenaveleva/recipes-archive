@@ -16,12 +16,12 @@ course: Dessert
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 371 g honey
-    quantity: 371
+  - raw: 495 g granulated sugar
+    quantity: 495
     unit: g
-    item: honey
-    grams: 371
-    fdcId: 169640
+    item: granulated sugar
+    grams: 495
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp water
@@ -34,14 +34,15 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 4 tsp honey
+  - raw: 4 tsp light corn syrup
     quantity: 4
     unit: tsp
-    item: honey
-    grams: 28.3
+    item: light corn syrup
+    grams: 27.5
     milliliters: 19.71568
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: boiled
   - raw: 8 eggs
     quantity: 8
@@ -90,27 +91,27 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 953
-    protein_g: 6.1
+    energyKcal: 293
+    energyKj: 1227
+    protein_g: 6
     fat_g: 7.6
     satFat_g: 1.8
-    carbs_g: 35.6
-    fiber_g: 0.7
-    sugar_g: 30.8
-    sodium_mg: 83
-    availableCarb_g: 35
+    carbs_g: 51.2
+    fiber_g: 0.6
+    sugar_g: 46.4
+    sodium_mg: 84
+    availableCarb_g: 50.6
   glycemic:
-    gi: 62
-    gl: 22
+    gi: 65
+    gl: 33
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: C
-    points: 6
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -121,66 +122,67 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.2
-    nr: 22.4
-    lim: 29.6
+    nrf: -16.6
+    nr: 17
+    lim: 33.6
     penalties:
-      satFat: 4
-      freeSugar: 24
-      sodium: 1.6
+      satFat: 3.1
+      freeSugar: 29.3
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 44
+      - name: "granulated sugar"
+        pct: 54
       - name: "eggs"
-        pct: 21
-      - name: "oat milk"
         pct: 16
+      - name: "oat milk"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 20
-    copper: 20
+    copper: 19
     choline: 14
     riboflavin: 13
-    manganese: 12
     vitE: 11
+    manganese: 11
     pantothenicAcid: 10
     vitB12: 10
-    phosphorus: 10
   processing:
-    minimallyProcessedPct: 70.7
-    ultraProcessedPct: 29.3
+    minimallyProcessedPct: 77.2
+    ultraProcessedPct: 22.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 11.817
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.564
+    estimatedShare: 0
     ratios:
-      oligos: 0.608
-      fructose: 11.513
+      oligos: 0.564
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.046
-      gos_g: 0.094
-      excessFructose_g: 1.727
+      fructan_g: 0.036
+      gos_g: 0.133
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.169
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -194,9 +196,9 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Heat the oven to 165°C. For the caramel, put 149 g of the honey in a medium saucepan with the water and honey. Wipe the inside of the pan with a damp paper towel and keep a pastry brush in a cup of water close by.
+1. Heat the oven to 165°C. For the caramel, put 149 g of the sugar in a medium saucepan with the water and syrup. Wipe the inside of the pan with a damp paper towel and keep a pastry brush in a cup of water close by.
 2. Boil hard over high heat, brushing any crystals off the sides with the wet brush. Once the edges start to turn golden, lower the heat and keep cooking, swirling the pan often, until the caramel is a deep amber. Pour it straight into a 23 cm round cake tin and leave it to cool and harden.
-3. In a large bowl, whisk the eggs just to break them up, then whisk in the rest of the honey.
+3. In a large bowl, whisk the eggs just to break them up, then whisk in the rest of the sugar.
 4. Warm the milk and cream in a saucepan over medium-high heat until steaming. Off the heat, whisk in the cocoa, scraping the sides of the pan, until no lumps of cocoa remain.
 5. Whisking all the time, trickle the hot chocolate milk into the eggs, then stir in the almond extract.
 6. Pour the custard over the set caramel. Stand the cake tin in a larger, deeper roasting tin, pour about 2 cm of water into the outer tin, and cover everything tightly with foil so it does not touch the custard.

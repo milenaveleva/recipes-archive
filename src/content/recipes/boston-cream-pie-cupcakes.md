@@ -47,13 +47,13 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.55
     cooking: boiled
-  - raw: 74 g honey
+  - raw: 99 g sugar
     group: Pastry Cream
-    quantity: 74
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     eatenFraction: 0.55
     cooking: boiled
@@ -166,13 +166,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 223 g honey
+  - raw: 297 g sugar
     group: White Cupcakes
-    quantity: 223
+    quantity: 297
     unit: g
-    item: honey
-    grams: 223
-    fdcId: 169640
+    item: sugar
+    grams: 297
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp vanilla extract
@@ -212,25 +212,25 @@ nutrition:
     protein_g: 2.7
     fat_g: 9.6
     satFat_g: 2.1
-    carbs_g: 26.2
+    carbs_g: 31.8
     fiber_g: 0.8
-    sugar_g: 10.2
+    sugar_g: 15.8
     sodium_mg: 84
-    availableCarb_g: 25.4
+    availableCarb_g: 31
   glycemic:
-    gi: 62
-    gl: 16
+    gi: 63
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 80
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 11
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 0.92
   inflammation:
     score: 0
     band: neutral
@@ -242,49 +242,50 @@ nutrition:
     nr: 18.8
     lim: 17.2
     penalties:
-      satFat: 5.3
-      freeSugar: 10.1
-      sodium: 1.9
-    coverage: 0.91
+      satFat: 4.7
+      freeSugar: 14.6
+      sodium: 1.7
+    coverage: 0.92
     energySources:
-      - name: "extra virgin olive oil"
+      - name: "sugar"
         pct: 26
+      - name: "extra virgin olive oil"
+        pct: 23
       - name: "brown rice flour"
-        pct: 20
-      - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 21
     vitE: 12
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 75.3
+    ultraProcessedPct: 24.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.935
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.198
+    estimatedShare: 0
     ratios:
-      oligos: 0.25
-      fructose: 3.808
+      oligos: 0.198
+      fructose: 0.006
       polyols: 0
       lactose: 0.004
     perServing:
-      fructan_g: 0.023
-      gos_g: 0.039
-      excessFructose_g: 0.571
+      fructan_g: 0.011
+      gos_g: 0.048
+      excessFructose_g: 0.001
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.064
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -307,9 +308,9 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. For the pastry cream, bring the milk just to the boil, take it off the heat and leave it for 15 minutes. Whisk the eggs, honey and cornstarch in a heatproof bowl until smooth, whisk in a quarter of the warm milk in a thin stream and then the rest, and pour it all back into the pan. Whisk constantly over medium-low heat until bubbles appear at the edge, then 1 minute more until thick. Off the heat, whisk in the olive oil and vanilla. Cool, stirring gently now and then, press cling film onto the surface and chill for at least 4 hours.
+1. For the pastry cream, bring the milk just to the boil, take it off the heat and leave it for 15 minutes. Whisk the eggs, sugar and cornstarch in a heatproof bowl until smooth, whisk in a quarter of the warm milk in a thin stream and then the rest, and pour it all back into the pan. Whisk constantly over medium-low heat until bubbles appear at the edge, then 1 minute more until thick. Off the heat, whisk in the olive oil and vanilla. Cool, stirring gently now and then, press cling film onto the surface and chill for at least 4 hours.
 2. For the cupcakes, heat the oven to 180°C and line 24 muffin cups with paper cases. Stir the lemon juice into the milk and let it thicken for 5 minutes, then whisk in the egg whites and whole egg.
-3. Whisk the flour, cornstarch, baking powder and baking soda in another bowl. In a large bowl, beat the olive oil with an electric mixer for about 3 minutes until very creamy, add the honey gradually and beat about 4 minutes more until fluffy, then beat in the vanilla.
+3. Whisk the flour, cornstarch, baking powder and baking soda in another bowl. In a large bowl, beat the olive oil with an electric mixer for about 3 minutes until very creamy, add the sugar gradually and beat about 4 minutes more until fluffy, then beat in the vanilla.
 4. Add the milk mixture and the dry mix to the olive oil in three alternating rounds, beating until smooth each time. Share the batter between the cases and bake for 15–20 minutes, turning the trays once, until the tops spring back and a skewer shows a few moist crumbs. Rest 5 minutes, then lift the cupcakes onto a rack to cool upright.
 5. For the ganache, heat the cream until it just boils, take it off the heat and add the chopped chocolate. Cover for 5 minutes, then stir gently until smooth. Leave it until it flows easily but is no longer hot.
 6. Spoon the pastry cream into a piping bag with a plain 6 mm nozzle. Push the nozzle into the centre of each cupcake from the top and squeeze gently, easing off as soon as the top swells and starts to crack; about 1 tbsp fills each one. Wipe away any that leaks out. You will have pastry cream left over.

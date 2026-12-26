@@ -1,6 +1,6 @@
 ---
 title: Sesame, Ginger and Lime Dressing
-description: A sharp, tangy shake-in-a-jar dressing of lime juice, toasted sesame oil, soy sauce, honey and fresh ginger for salads, noodles and bowls.
+description: A sharp, tangy shake-in-a-jar dressing of lime juice, toasted sesame oil, soy sauce, maple syrup and fresh ginger for salads, noodles and bowls.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/01/ginger-dressing-4.jpg
 imageAlt: Sesame, Ginger and Lime Dressing
 source:
@@ -41,12 +41,13 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 40 g honey
-    quantity: 40
-    unit: g
-    item: honey
+  - raw: 2 tbsp maple syrup
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 12 g fresh ginger, grated
@@ -60,27 +61,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 344
+    energyKcal: 80
+    energyKj: 335
     protein_g: 0.5
     fat_g: 6.8
     satFat_g: 1
-    carbs_g: 5.6
+    carbs_g: 4.9
     fiber_g: 0.1
-    sugar_g: 4.4
+    sugar_g: 3.3
     sodium_mg: 183
-    availableCarb_g: 5.5
+    availableCarb_g: 4.8
   glycemic:
-    gi: 52
-    gl: 3
+    gi: 45
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 70
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -92,44 +93,46 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -14.5
-    nr: 11.5
-    lim: 26
+    nrf: -11.5
+    nr: 12.5
+    lim: 24
     penalties:
-      satFat: 5.9
-      freeSugar: 10.5
-      sodium: 9.7
+      satFat: 6.1
+      freeSugar: 8
+      sodium: 9.9
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
-        pct: 73
-      - name: "honey"
-        pct: 18
+        pct: 75
+      - name: "maple syrup"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 96.5
+    minimallyProcessedPct: 96.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.701
+    load: 0.074
+    estimatedShare: 0.006
     ratios:
-      oligos: 0.091
-      fructose: 0.655
+      oligos: 0.074
+      fructose: 0.018
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.02
-      gos_g: 0.005
-      excessFructose_g: 0.262
+      gos_g: 0
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.022
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -147,7 +150,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the lime juice, sesame oil, soy sauce, honey and ginger in a jar of about 250 ml.
+1. Put the lime juice, sesame oil, soy sauce, maple syrup and ginger in a jar of about 250 ml.
 2. Close the lid tightly and shake hard until combined.
 3. It keeps for up to a week in the fridge.
 4. For a milder, more classic vinaigrette, shake in a neutral oil a tablespoon at a time until it tastes right to you.

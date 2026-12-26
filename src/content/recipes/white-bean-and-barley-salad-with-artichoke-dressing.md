@@ -34,6 +34,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 113 g frozen shelled edamame
     quantity: 113
     unit: g
@@ -249,20 +250,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.403
+    load: 17.778
+    estimatedShare: 0.254
     ratios:
-      oligos: 18.521
-      fructose: 5.729
-      polyols: 0.033
+      oligos: 17.778
+      fructose: 5.509
+      polyols: 0.042
       lactose: 0.002
     perServing:
-      fructan_g: 3.276
-      gos_g: 0.935
-      excessFructose_g: 0.859
+      fructan_g: 3.159
+      gos_g: 0.832
+      excessFructose_g: 0.826
       lactose_g: 0.002
-      sorbitol_g: 0.007
+      sorbitol_g: 0.008
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.828
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

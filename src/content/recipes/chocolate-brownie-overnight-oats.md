@@ -42,12 +42,13 @@ ingredients:
     fdcId: 168588
     matchConfidence: medium
     cooking: raw
-  - raw: 20 g honey
-    quantity: 20
-    unit: g
-    item: honey
+  - raw: 1 tbsp maple syrup
+    quantity: 1
+    unit: tbsp
+    item: maple syrup
     grams: 20
-    fdcId: 169640
+    milliliters: 14.7868
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp vanilla extract
@@ -97,24 +98,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 600
-    energyKj: 2512
+    energyKcal: 592
+    energyKj: 2475
     protein_g: 16.7
     fat_g: 32.9
     satFat_g: 6.2
-    carbs_g: 62.5
-    fiber_g: 17.8
-    sugar_g: 24
-    sodium_mg: 201
-    availableCarb_g: 44.7
+    carbs_g: 59.4
+    fiber_g: 17.7
+    sugar_g: 19.7
+    sodium_mg: 202
+    availableCarb_g: 41.7
   glycemic:
-    gi: 54
-    gl: 24
+    gi: 51
+    gl: 21
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: 0
@@ -128,60 +129,63 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.3
-    nr: 45.2
-    lim: 12.9
+    nrf: 34.7
+    nr: 46.3
+    lim: 11.7
     penalties:
-      satFat: 5.2
-      freeSugar: 6.3
+      satFat: 5.3
+      freeSugar: 4.9
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 18
+        pct: 19
+      - name: "almond butter"
+        pct: 17
       - name: "rolled oats"
         pct: 17
-      - name: "almond butter"
-        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 147
-    manganese: 103
-    magnesium: 63
+    manganese: 128
+    magnesium: 64
     iron: 39
+    riboflavin: 38
     vitE: 37
     phosphorus: 35
-    zinc: 30
-    riboflavin: 19
+    zinc: 32
+    calcium: 21
     niacin: 19
-    calcium: 19
     potassium: 16
     selenium: 11
+    thiamin: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 83.4
-    ultraProcessedPct: 16.6
+    minimallyProcessedPct: 83.2
+    ultraProcessedPct: 16.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 8.292
+    load: 2.74
+    estimatedShare: 0.474
     ratios:
       oligos: 2.74
-      fructose: 6.92
-      polyols: 0.002
+      fructose: 0
+      polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.455
       gos_g: 0.367
-      excessFructose_g: 1.038
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.822
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -208,7 +212,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the almond butter, honey and vanilla together in a bowl or jug, then whisk in the cocoa and the almond milk until no lumps remain.
+1. Whisk the almond butter, maple syrup and vanilla together in a bowl or jug, then whisk in the cocoa and the almond milk until no lumps remain.
 2. Stir in the oats and chia seeds, pour everything into a 500 ml jar, close it and refrigerate for at least 3 hours.
 3. Stir well to loosen any clumps of chia, then top with the walnuts and chocolate.
 4. The jar keeps for up to 4 days in the fridge.

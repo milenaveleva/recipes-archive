@@ -78,13 +78,13 @@ ingredients:
     matchConfidence: medium
     cooking: fried
     proxyOk: true
-  - raw: 4 tbsp honey
+  - raw: 4 tbsp maple syrup
     quantity: 4
     unit: tbsp
-    item: honey
-    grams: 84.8
+    item: maple syrup
+    grams: 80
     milliliters: 59.1472
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -94,14 +94,14 @@ nutrition:
     protein_g: 7.3
     fat_g: 21.1
     satFat_g: 6
-    carbs_g: 61.2
+    carbs_g: 57.1
     fiber_g: 2.7
-    sugar_g: 20.2
-    sodium_mg: 425
-    availableCarb_g: 58.4
+    sugar_g: 14.8
+    sodium_mg: 427
+    availableCarb_g: 54.4
   glycemic:
-    gi: 64
-    gl: 38
+    gi: 63
+    gl: 34
     giBand: medium
     glBand: high
     glBasis: portion
@@ -109,7 +109,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -124,13 +124,13 @@ nutrition:
     nr: 25.4
     lim: 18.5
     penalties:
-      satFat: 6.7
-      freeSugar: 7.7
-      sodium: 4.1
+      satFat: 6.9
+      freeSugar: 5.5
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 37
+        pct: 38
       - name: "extra virgin olive oil"
         pct: 27
       - name: "honey"
@@ -138,19 +138,18 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 90
+    manganese: 114
     phosphorus: 55
     calcium: 28
     vitE: 27
     vitB6: 22
     copper: 21
     pantothenicAcid: 19
+    thiamin: 17
     niacin: 17
+    zinc: 17
+    magnesium: 16
     selenium: 16
-    thiamin: 15
-    magnesium: 15
-    zinc: 15
-    riboflavin: 12
     choline: 12
     iron: 11
   processing:
@@ -159,27 +158,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 7.571
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.364
+    estimatedShare: 0.292
     ratios:
-      oligos: 0.472
-      fructose: 7.335
+      oligos: 0.364
+      fructose: 0.174
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.073
-      gos_g: 0.069
-      excessFructose_g: 1.1
+      fructan_g: 0.054
+      gos_g: 0.055
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.135
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -205,4 +205,4 @@ createdAt: "2026-12-25"
 2. In a mixing bowl, whisk together the flour, coconut and baking powder, then hollow out a well in the middle.
 3. In another bowl, beat the milk with the eggs, browned olive oil and almond extract. Pour this into the well and stir just until no dry flour remains; do not overwork it. If the batter is very stiff, loosen it with extra milk, a spoonful at a time.
 4. Heat a griddle or non-stick pan, grease it lightly and wait until a drop of water skitters across the surface. Ladle in about 60 ml of batter per pancake and cook over medium heat for 1 to 2 minutes, until bubbles start to show and the underside is golden.
-5. Flip and give them about 1 minute more until golden on the second side. Serve straight away with honey.
+5. Flip and give them about 1 minute more until golden on the second side. Serve straight away with maple syrup.

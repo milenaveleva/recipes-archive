@@ -94,14 +94,14 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp maple syrup
     group: Tahini dressing
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: black pepper, a few grinds
@@ -182,24 +182,24 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: fried
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     group: Sticky tofu
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: fried
-  - raw: 2 tsp honey
+  - raw: 2 tsp brown sugar
     group: Sticky tofu
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: brown sugar
+    grams: 9.2
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 168833
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp water
@@ -256,19 +256,19 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 827
-    energyKj: 3461
+    energyKcal: 815
+    energyKj: 3410
     protein_g: 32.8
     fat_g: 27
     satFat_g: 3.9
-    carbs_g: 123.2
+    carbs_g: 119.2
     fiber_g: 14.2
-    sugar_g: 31.1
-    sodium_mg: 129
-    availableCarb_g: 108.3
+    sugar_g: 26.2
+    sodium_mg: 131
+    availableCarb_g: 104.3
   glycemic:
     gi: 61
-    gl: 66
+    gl: 63
     giBand: medium
     glBand: high
     glBasis: meal
@@ -298,56 +298,58 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice"
-        pct: 35
+        pct: 36
       - name: "firm tofu"
         pct: 22
       - name: "garlic-infused olive oil"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 197
-    copper: 120
+    manganese: 213
+    copper: 119
     vitA: 99
     vitK: 94
-    calcium: 76
-    thiamin: 67
+    calcium: 78
+    thiamin: 68
     selenium: 67
-    magnesium: 55
+    magnesium: 56
     niacin: 54
     phosphorus: 52
     vitB6: 51
-    zinc: 44
-    folate: 38
+    zinc: 46
+    riboflavin: 45
+    folate: 37
     pantothenicAcid: 36
     iron: 36
     vitC: 33
-    riboflavin: 33
     potassium: 32
     vitE: 22
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 77.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 10.707
+    load: 3.994
+    estimatedShare: 0.53
     ratios:
-      oligos: 4.355
-      fructose: 7.808
-      polyols: 0.721
+      oligos: 3.994
+      fructose: 0.495
+      polyols: 0.7
       lactose: 0
     perServing:
-      fructan_g: 0.661
-      gos_g: 0.366
-      excessFructose_g: 1.171
+      fructan_g: 0.587
+      gos_g: 0.362
+      excessFructose_g: 0.074
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.14
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.167
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -381,8 +383,8 @@ createdAt: "2026-12-22"
 1. Cook the brown rice in plenty of boiling water until tender; drain.
 2. Heat the oven to 180 °C fan and line a roasting tin with baking paper.
 3. Peel the parsnip, carrot and sweet potato and cut into bite-sized chunks. Toss with the olive oil and pepper, spread in the tin and roast for about 20 minutes, turning once, until tender and golden.
-4. Meanwhile, whisk the tahini, garlic-infused oil, lemon juice, honey and a grind of pepper in a small jar to make the dressing.
+4. Meanwhile, whisk the tahini, garlic-infused oil, lemon juice, maple syrup and a grind of pepper in a small jar to make the dressing.
 5. Pat the tofu dry with a clean tea towel, tear it into bite-sized pieces and toss with the cornflour.
-6. Stir the paprika, cumin, coriander, chilli, lemon juice, both measures of honey and the water together for the glaze.
+6. Stir the paprika, cumin, coriander, chilli, lemon juice, the 1 tbsp maple syrup, the brown sugar and the water together for the glaze.
 7. Heat the garlic-infused oil in a large non-stick frying pan over a medium-high heat and fry the tofu until golden all over. Pour in the glaze and keep turning for 1–2 minutes, until the tofu is sticky and coated.
 8. Warm the rice and divide it between two bowls. Add the roasted vegetables and spinach, pile the tofu on top, scatter with spring onion greens and spoon over the dressing.

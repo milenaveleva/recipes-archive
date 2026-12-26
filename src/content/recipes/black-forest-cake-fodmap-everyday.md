@@ -24,13 +24,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 297 g honey
+  - raw: 396 g sugar
     group: Chocolate Cake
-    quantity: 297
+    quantity: 396
     unit: g
-    item: honey
-    grams: 297
-    fdcId: 169640
+    item: sugar
+    grams: 396
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 56 g natural cocoa powder, sifted
@@ -115,13 +115,14 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: raw
-  - raw: 23 g honey
+  - raw: 30 g powdered sugar, sifted
     group: Filling and Cream
-    quantity: 23
+    quantity: 30
     unit: g
-    item: honey
-    grams: 23
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 30
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 21 g cocoa powder, sifted
@@ -156,86 +157,87 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 258
-    energyKj: 1080
-    protein_g: 3.2
+    energyKcal: 292
+    energyKj: 1222
+    protein_g: 3.1
     fat_g: 13.2
     satFat_g: 1.8
-    carbs_g: 33.3
-    fiber_g: 2.1
-    sugar_g: 15.2
+    carbs_g: 41.4
+    fiber_g: 2
+    sugar_g: 23.2
     sodium_mg: 135
-    availableCarb_g: 31.2
+    availableCarb_g: 39.4
   glycemic:
-    gi: 63
-    gl: 20
+    gi: 64
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: 6.3
-    nr: 22.5
-    lim: 16.2
+    nrf: -0.3
+    nr: 19.6
+    lim: 19.9
     penalties:
-      satFat: 3.6
-      freeSugar: 10.4
-      sodium: 2.3
+      satFat: 3.1
+      freeSugar: 14.7
+      sodium: 2
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 26
       - name: "brown rice flour"
-        pct: 28
+        pct: 25
       - name: "canola oil"
-        pct: 27
-      - name: "honey"
-        pct: 19
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 45
+    manganese: 44
     copper: 28
     vitE: 20
     magnesium: 12
   processing:
-    minimallyProcessedPct: 81.4
-    ultraProcessedPct: 16.4
+    minimallyProcessedPct: 83.6
+    ultraProcessedPct: 14.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 6.577
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.7
+    estimatedShare: 0.978
     ratios:
-      oligos: 0.684
-      fructose: 5.556
+      oligos: 0.62
+      fructose: 0.02
       polyols: 0.68
       lactose: 0
     perServing:
-      fructan_g: 0.046
-      gos_g: 0.096
-      excessFructose_g: 0.833
+      fructan_g: 0.032
+      gos_g: 0.141
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0.136
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.312
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -256,11 +258,11 @@ createdAt: "2026-12-25"
 ## Method
 
 1. For the cake, heat the oven to 180°C. Grease two 20 cm round tins, line the bases with baking paper and grease the paper.
-2. Whisk the flour, honey, cocoa and baking soda in a large bowl. In another bowl, whisk the water, oil, vinegar and vanilla. Pour the liquid into the dry mix and whisk until smooth, divide between the tins and rap them on the counter to knock out air bubbles.
+2. Whisk the flour, sugar, cocoa and baking soda in a large bowl. In another bowl, whisk the water, oil, vinegar and vanilla. Pour the liquid into the dry mix and whisk until smooth, divide between the tins and rap them on the counter to knock out air bubbles.
 3. Bake for 25–35 minutes, until a skewer comes out with a few moist crumbs. Cool in the tins for 15 minutes, turn out, peel off the paper and let the layers cool completely.
 4. Level the tops of the cooled layers with a serrated knife, keeping the trimmings and crumbling them for decoration.
 5. Set aside 8 whole cherries for the top and blot them very dry. Chop the remaining cherries.
-6. Put the cream, honey, cocoa and vanilla into a chilled bowl and beat with an electric mixer to soft peaks, then a few seconds longer until stiff; stop before it turns grainy.
+6. Put the cream, sugar, cocoa and vanilla into a chilled bowl and beat with an electric mixer to soft peaks, then a few seconds longer until stiff; stop before it turns grainy.
 7. Move about a third of the chocolate cream to a small bowl and fold the chopped cherries into it for the filling.
 8. Put one layer on a serving plate, spread the cherry filling over it to within about 6 mm of the edge, and set the second layer on top. Cover the top and sides with most of the remaining chocolate cream, smoothing it with a palette knife, and press cake crumbs around the base if you like.
 9. Spoon the rest of the cream into a piping bag fitted with a star nozzle and pipe rosettes over the top. Scatter shaved chocolate in the centre. The cake can be chilled under a cover overnight; set a reserved cherry on each rosette just before serving.

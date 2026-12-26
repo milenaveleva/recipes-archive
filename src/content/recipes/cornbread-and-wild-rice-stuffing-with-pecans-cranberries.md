@@ -55,13 +55,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 50 g honey
+  - raw: 66 g sugar
     group: Cornbread
-    quantity: 50
+    quantity: 66
     unit: g
-    item: honey
-    grams: 50
-    fdcId: 169640
+    item: sugar
+    grams: 66
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 4 tsp baking powder
@@ -122,11 +122,11 @@ ingredients:
     fdcId: 94263009
     matchConfidence: high
     cooking: boiled
-  - raw: 480 ml vegetable broth
+  - raw: 480 ml low-FODMAP vegetable broth
     group: Stuffing
     quantity: 480
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 448.4
     milliliters: 480
     fdcId: 171583
@@ -207,19 +207,19 @@ nutrition:
     protein_g: 2.9
     fat_g: 14.7
     satFat_g: 1.9
-    carbs_g: 23.8
+    carbs_g: 24.8
     fiber_g: 1.8
     sugar_g: 4.4
     sodium_mg: 106
     availableCarb_g: 21.9
   glycemic:
-    gi: 60
-    gl: 13
+    gi: 61
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 37
   nutriScore:
     grade: C
     points: 6
@@ -237,16 +237,16 @@ nutrition:
     nr: 21.5
     lim: 7.6
     penalties:
-      satFat: 4.1
-      freeSugar: 1.5
+      satFat: 4
+      freeSugar: 2.4
       sodium: 2
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 29
+        pct: 28
       - name: "fine yellow cornmeal"
         pct: 15
-      - name: "brown rice flour"
+      - name: "wild rice"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -256,28 +256,30 @@ nutrition:
     vitK: 15
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 96.8
+    minimallyProcessedPct: 96.9
     ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.965
+    load: 0.149
+    estimatedShare: 0.447
     ratios:
-      oligos: 0.39
-      fructose: 0.77
+      oligos: 0.149
+      fructose: 0.049
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.071
-      gos_g: 0.021
-      excessFructose_g: 0.115
+      fructan_g: 0.024
+      gos_g: 0.017
+      excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.049
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -305,7 +307,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Make the cornbread up to 2 days ahead: heat the oven to 200°C (400°F) and grease a 20 to 23 cm square tin. Stir the lemon juice into the milk and leave it 5 minutes to thicken. Whisk the cornmeal, flour, honey and baking powder in a large bowl. Beat the olive oil, oil and eggs into the soured milk, pour it into the dry mix and whisk just until combined. Bake in the tin for 20 to 25 minutes, until a toothpick comes out clean, then cool and keep wrapped.
+1. Make the cornbread up to 2 days ahead: heat the oven to 200°C (400°F) and grease a 20 to 23 cm square tin. Stir the lemon juice into the milk and leave it 5 minutes to thicken. Whisk the cornmeal, flour, sugar and baking powder in a large bowl. Beat the olive oil, oil and eggs into the soured milk, pour it into the dry mix and whisk just until combined. Bake in the tin for 20 to 25 minutes, until a toothpick comes out clean, then cool and keep wrapped.
 2. These directions bake the stuffing in its own dish; if you want to cook it inside a bird, follow your roasting recipe for that. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Grease a 2.8-litre (33 x 23 cm) ovenproof dish with olive oil.
 3. Put the wild rice and 720 ml water in a medium pot, bring to the boil, then cover and simmer for about 40 minutes, until the grains are tender and the water has gone. Take it off the heat and leave it covered for 10 minutes, then let it cool.
 4. While the rice cooks, bring the broth to a simmer in a small pot, take it off the heat, add the cranberries, cover and leave them 5 minutes to swell.

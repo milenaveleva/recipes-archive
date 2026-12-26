@@ -52,12 +52,12 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 60 ml rice vinegar
@@ -96,27 +96,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 179
+    energyKcal: 47
+    energyKj: 197
     protein_g: 0.6
     fat_g: 0.9
     satFat_g: 0.1
-    carbs_g: 8.9
+    carbs_g: 9.9
     fiber_g: 0.5
-    sugar_g: 7.2
+    sugar_g: 8.3
     sodium_mg: 85
-    availableCarb_g: 8.4
+    availableCarb_g: 9.4
   glycemic:
-    gi: 55
+    gi: 57
     gl: 5
-    giBand: low
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 66
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 0.95
@@ -127,46 +127,48 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.5
-    nr: 20.3
-    lim: 17.8
+    nrf: -2.1
+    nr: 18.3
+    lim: 20.4
     penalties:
-      satFat: 1.5
-      freeSugar: 7.7
-      sodium: 8.6
+      satFat: 1.3
+      freeSugar: 11.2
+      sodium: 7.9
     coverage: 0.95
     energySources:
       - name: "raisins"
-        pct: 58
+        pct: 53
+      - name: "light brown sugar"
+        pct: 22
       - name: "garlic-infused olive oil"
-        pct: 14
-      - name: "honey"
-        pct: 14
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 92
+    minimallyProcessedPct: 92.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.795
+    load: 3.016
+    estimatedShare: 0
     ratios:
-      oligos: 0.175
-      fructose: 3.707
+      oligos: 0.094
+      fructose: 3.015
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.029
-      gos_g: 0.006
-      excessFructose_g: 0.556
+      fructan_g: 0.013
+      gos_g: 0.005
+      excessFructose_g: 0.452
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.471
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -187,5 +189,5 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Warm the oil in a medium saucepan over medium heat until it shimmers gently. Add the spring onion greens and cook for a minute or two, until soft but not coloured.
-2. Stir in the raisins, water, honey, rice vinegar, miso and mustard and bring to a simmer. Grind in some pepper and cook, stirring now and then, for about 10 minutes, until thick and shiny. Let it cool.
+2. Stir in the raisins, water, brown sugar, rice vinegar, miso and mustard and bring to a simmer. Grind in some pepper and cook, stirring now and then, for about 10 minutes, until thick and shiny. Let it cool.
 3. Serve warm or at room temperature. It keeps in a sealed jar in the fridge for up to 2 weeks; take it out a little ahead so it loses its chill.

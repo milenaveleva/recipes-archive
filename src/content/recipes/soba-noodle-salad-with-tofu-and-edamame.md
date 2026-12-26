@@ -97,14 +97,14 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp maple syrup
     group: Dressing
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: maple syrup
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 3 tbsp rice vinegar
@@ -140,24 +140,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 638
-    energyKj: 2669
-    protein_g: 39.3
+    energyKcal: 634
+    energyKj: 2652
+    protein_g: 39.2
     fat_g: 20.4
     satFat_g: 2.9
-    carbs_g: 85.7
+    carbs_g: 84.3
     fiber_g: 7.7
-    sugar_g: 12.9
-    sodium_mg: 1606
-    availableCarb_g: 78
+    sugar_g: 11.2
+    sodium_mg: 1607
+    availableCarb_g: 76.6
   glycemic:
     gi: 46
-    gl: 36
+    gl: 35
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 12
   nutriScore:
     grade: A
     points: 0
@@ -172,13 +172,13 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 57.3
-    lim: 15.9
+    nrf: 42.5
+    nr: 57.8
+    lim: 15.2
     penalties:
       satFat: 2.3
-      freeSugar: 2.7
-      sodium: 10.9
+      freeSugar: 1.9
+      sodium: 11
     coverage: 0.67
     energySources:
       - name: "soba noodles"
@@ -190,48 +190,50 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 137
+    manganese: 145
     copper: 88
     vitA: 71
-    calcium: 60
+    calcium: 61
+    thiamin: 48
     folate: 48
     magnesium: 48
-    thiamin: 47
     phosphorus: 43
-    zinc: 39
+    riboflavin: 40
+    zinc: 40
     iron: 35
-    riboflavin: 34
     selenium: 34
     pantothenicAcid: 29
     vitB6: 29
     vitK: 27
     niacin: 24
-    potassium: 20
+    potassium: 21
     vitE: 14
     vitC: 11
   processing:
-    minimallyProcessedPct: 74.4
+    minimallyProcessedPct: 74.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 5.838
+    load: 3.159
+    estimatedShare: 0.387
     ratios:
-      oligos: 3.268
-      fructose: 3.456
-      polyols: 0.748
+      oligos: 3.159
+      fructose: 1.024
+      polyols: 1.34
       lactose: 0
     perServing:
       fructan_g: 0.492
-      gos_g: 0.398
-      excessFructose_g: 0.518
+      gos_g: 0.365
+      excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0.031
       mannitol_g: 0.268
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.31
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -256,5 +258,5 @@ createdAt: "2026-12-22"
 
 1. Heat the garlic-infused oil in a large frying pan, add the tofu and cook for 4–5 minutes without moving it, then turn and brown the other side. Splash in a little of the tamari and cook for a minute more.
 2. Boil the noodles and edamame together for 4–5 minutes, then drain and rinse under cold water.
-3. Whisk the remaining tamari with the garlic replacer, honey, rice vinegar, ginger and chilli.
+3. Whisk the remaining tamari with the garlic replacer, maple syrup, rice vinegar, ginger and chilli.
 4. Toss the noodles, edamame, carrot, cucumber and tofu in a large bowl with the dressing and scatter the sesame seeds over.

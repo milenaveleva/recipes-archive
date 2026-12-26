@@ -30,6 +30,7 @@ ingredients:
     fdcId: 82020990
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 3 cups katsuobushi
     quantity: 3
@@ -136,20 +137,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.621
+    load: 6.83
+    estimatedShare: 0
     ratios:
-      oligos: 1.397
+      oligos: 1.154
       fructose: 6.83
-      polyols: 0.093
+      polyols: 2.352
       lactose: 0
     perServing:
-      fructan_g: 0.188
-      gos_g: 0.138
+      fructan_g: 0.121
+      gos_g: 0.165
       excessFructose_g: 1.024
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.019
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.47
+      total_g: 1.781
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-06-28"
   dataSources:
     - USDA FoodData Central

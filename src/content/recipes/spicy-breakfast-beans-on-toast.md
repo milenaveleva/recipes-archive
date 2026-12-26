@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 shallots
     quantity: 2
     item: shallots
@@ -195,20 +196,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.423
+    load: 11.946
+    estimatedShare: 0.109
     ratios:
-      oligos: 12.869
-      fructose: 5.052
+      oligos: 11.946
+      fructose: 4.978
       polyols: 0.044
       lactose: 0.012
     perServing:
-      fructan_g: 2.409
-      gos_g: 0.499
-      excessFructose_g: 0.758
+      fructan_g: 2.263
+      gos_g: 0.369
+      excessFructose_g: 0.747
       lactose_g: 0.012
       sorbitol_g: 0.009
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.399
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

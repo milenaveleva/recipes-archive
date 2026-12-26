@@ -93,13 +93,13 @@ ingredients:
     fdcId: 86000422
     matchConfidence: medium
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 60 ml vegetable oil
@@ -122,43 +122,43 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 237
-    energyKj: 990
-    protein_g: 4.9
+    energyKcal: 232
+    energyKj: 969
+    protein_g: 4.8
     fat_g: 11.3
     satFat_g: 1.3
-    carbs_g: 31.2
-    fiber_g: 3
-    sugar_g: 14.2
-    sodium_mg: 21
-    availableCarb_g: 28.2
+    carbs_g: 29.5
+    fiber_g: 2.9
+    sugar_g: 12
+    sodium_mg: 22
+    availableCarb_g: 26.6
   glycemic:
-    gi: 60
-    gl: 17
+    gi: 59
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
     score: 3
     band: low
-    nrf: 22.7
-    nr: 31.8
-    lim: 9
+    nrf: 25.5
+    nr: 32.8
+    lim: 7.4
     penalties:
       satFat: 2.7
-      freeSugar: 6
+      freeSugar: 4.2
       sodium: 0.4
     coverage: 1
     energySources:
@@ -171,38 +171,41 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 42
-    copper: 22
-    magnesium: 19
+    manganese: 52
+    copper: 21
+    magnesium: 20
     vitE: 12
     phosphorus: 12
+    riboflavin: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 94.7
+    minimallyProcessedPct: 94.6
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 5.014
+    load: 1.098
+    estimatedShare: 1
     ratios:
-      oligos: 0.987
-      fructose: 3
-      polyols: 1.52
+      oligos: 0.882
+      fructose: 0.024
+      polyols: 1.098
       lactose: 0.001
     perServing:
-      fructan_g: 0.15
-      gos_g: 0.123
-      excessFructose_g: 0.45
+      fructan_g: 0.131
+      gos_g: 0.12
+      excessFructose_g: 0.004
       lactose_g: 0.001
       sorbitol_g: 0
-      mannitol_g: 0.304
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.22
+      total_g: 0.476
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -227,7 +230,7 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the middle of the oven, heat it to 165°C (325°F) and line a large baking sheet with parchment.
 2. Whisk the oats, flour, cranberries, pumpkin seeds, flax, hemp seeds, cinnamon and baking powder together in a large bowl and hollow out the centre.
-3. In a second bowl beat the pumpkin, honey, oil and vanilla until smooth, tip it into the dry mixture and fold thoroughly so no dry pockets remain.
+3. In a second bowl beat the pumpkin, maple syrup, oil and vanilla until smooth, tip it into the dry mixture and fold thoroughly so no dry pockets remain.
 4. Portion the dough into 10 mounds of just under 60 ml each, spaced out on the sheet. They hardly spread, so flatten each one with your palm to about 1 cm thick so they bake through evenly.
 5. Bake for 15 to 20 minutes, until the undersides are dry enough to lift and the edges are starting to colour. Leave them to cool fully on the sheet.
 6. Keep them in an airtight tin at room temperature for up to 4 days, or freeze them and thaw overnight in the fridge.

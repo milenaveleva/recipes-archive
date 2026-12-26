@@ -72,6 +72,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: fried
   - raw: 1 tsp basil, fresh, chopped
     group: Main ingredients
@@ -196,23 +197,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
-    band: low
-    lowFodmap: true
-    load: 0.703
+    rating: 5
+    band: moderate
+    lowFodmap: false
+    load: 1.82
+    estimatedShare: 0
     ratios:
-      oligos: 0.057
-      fructose: 0.675
+      oligos: 1.397
+      fructose: 1.82
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.011
-      gos_g: 0
-      excessFructose_g: 0.27
+      fructan_g: 0.274
+      gos_g: 0.005
+      excessFructose_g: 0.273
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.553
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

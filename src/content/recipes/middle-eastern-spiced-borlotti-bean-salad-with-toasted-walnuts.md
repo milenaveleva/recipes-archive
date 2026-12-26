@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175189
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 250 g cherry tomatoes
     group: Salad base
     quantity: 250
@@ -215,20 +216,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.372
+    load: 8.007
+    estimatedShare: 0.044
     ratios:
-      oligos: 9.088
-      fructose: 2.557
+      oligos: 8.007
+      fructose: 2.553
       polyols: 0
       lactose: 0.011
     perServing:
-      fructan_g: 1.632
-      gos_g: 0.522
-      excessFructose_g: 0.384
+      fructan_g: 1.46
+      gos_g: 0.374
+      excessFructose_g: 0.383
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.228
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

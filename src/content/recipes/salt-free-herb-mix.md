@@ -78,10 +78,10 @@ ingredients:
     fdcId: 170938
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp onion powder
+  - raw: 1 tsp low-FODMAP onion powder
     quantity: 1
     unit: tsp
-    item: onion powder
+    item: low-FODMAP onion powder
     grams: 2.3
     milliliters: 4.92892
     fdcId: 171327
@@ -96,10 +96,10 @@ ingredients:
     fdcId: 171329
     matchConfidence: medium
     cooking: raw
-  - raw: 1/2 tsp garlic powder
+  - raw: 1/2 tsp low-FODMAP garlic powder
     quantity: 0.5
     unit: tsp
-    item: garlic powder
+    item: low-FODMAP garlic powder
     grams: 1.6
     milliliters: 2.46446
     fdcId: 171325
@@ -162,23 +162,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.548
+    load: 0.071
+    estimatedShare: 0.579
     ratios:
-      oligos: 0.521
+      oligos: 0.071
       fructose: 0.05
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.096
-      gos_g: 0.015
+      fructan_g: 0.009
+      gos_g: 0.011
       excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.029
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

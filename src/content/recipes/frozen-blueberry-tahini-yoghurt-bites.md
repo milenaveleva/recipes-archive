@@ -32,14 +32,14 @@ ingredients:
     fdcId: 169410
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     group: Clusters
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp vanilla extract
@@ -93,24 +93,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 161
-    energyKj: 673
+    energyKcal: 159
+    energyKj: 664
     protein_g: 3.3
     fat_g: 10.9
     satFat_g: 4.3
-    carbs_g: 13.4
+    carbs_g: 12.7
     fiber_g: 2.5
-    sugar_g: 8
+    sugar_g: 7.1
     sodium_mg: 12
-    availableCarb_g: 10.9
+    availableCarb_g: 10.3
   glycemic:
-    gi: 47
+    gi: 44
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 85
   nutriScore:
     grade: D
     points: 14
@@ -122,14 +122,14 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: 7.7
     nr: 29.3
     lim: 21.6
     penalties:
-      satFat: 13.4
-      freeSugar: 7.8
+      satFat: 13.6
+      freeSugar: 6.8
       sodium: 0.3
     coverage: 1
     energySources:
@@ -137,42 +137,43 @@ nutrition:
         pct: 53
       - name: "tahini"
         pct: 24
-      - name: "honey"
-        pct: 7
+      - name: "Greek yogurt"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 41
-    manganese: 18
+    manganese: 23
     iron: 11
     magnesium: 10
   processing:
-    minimallyProcessedPct: 47.3
-    ultraProcessedPct: 52.7
+    minimallyProcessedPct: 46.6
+    ultraProcessedPct: 53.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.628
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.392
+    estimatedShare: 0.434
     ratios:
       oligos: 0.392
-      fructose: 1.302
+      fructose: 0.075
       polyols: 0
       lactose: 0.261
     perServing:
       fructan_g: 0.051
       gos_g: 0.067
-      excessFructose_g: 0.195
+      excessFructose_g: 0.011
       lactose_g: 0.261
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.39
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -188,7 +189,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the yoghurt, tahini, honey, vanilla and cardamom together in a bowl until smooth, then fold in the blueberries so they are all coated.
+1. Whisk the yoghurt, tahini, maple syrup, vanilla and cardamom together in a bowl until smooth, then fold in the blueberries so they are all coated.
 2. Line a baking tray with baking paper and drop the mixture onto it in heaps of 2–3 tablespoons, keeping them fairly tall so they are easier to dip later.
 3. Freeze for about 2 hours, until hard.
 4. Melt the chocolate with the oil, either in short bursts in the microwave, stirring between each, or in a heatproof bowl set over a pan of barely simmering water.

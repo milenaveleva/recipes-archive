@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 300 g savoy cabbage
     group: Main ingredients
     quantity: 300
@@ -225,20 +226,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.901
+    load: 9.097
+    estimatedShare: 0.035
     ratios:
-      oligos: 10.1
-      fructose: 1.114
+      oligos: 9.097
+      fructose: 1.108
       polyols: 0.488
       lactose: 0
     perServing:
-      fructan_g: 1.821
-      gos_g: 0.53
-      excessFructose_g: 0.167
+      fructan_g: 1.659
+      gos_g: 0.396
+      excessFructose_g: 0.166
       lactose_g: 0
       sorbitol_g: 0.098
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.319
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

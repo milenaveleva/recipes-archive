@@ -70,6 +70,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 78 g walnuts
     quantity: 78
     unit: g
@@ -254,20 +255,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.033
+    load: 13.934
+    estimatedShare: 0.135
     ratios:
-      oligos: 14.61
-      fructose: 2.169
+      oligos: 13.934
+      fructose: 2.18
       polyols: 0.678
       lactose: 0
     perServing:
-      fructan_g: 2.77
-      gos_g: 0.412
-      excessFructose_g: 0.325
+      fructan_g: 2.659
+      gos_g: 0.33
+      excessFructose_g: 0.327
       lactose_g: 0
       sorbitol_g: 0.136
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.452
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

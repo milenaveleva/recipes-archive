@@ -50,10 +50,10 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: fried
-  - raw: 2 l vegetable stock
+  - raw: 2 l low-FODMAP vegetable stock
     quantity: 2
     unit: l
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 1868.2
     milliliters: 2000
     fdcId: 171583
@@ -194,7 +194,7 @@ nutrition:
         pct: 35
       - name: "red potatoes"
         pct: 23
-      - name: "vegetable stock"
+      - name: "low-FODMAP vegetable stock"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -217,23 +217,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 4.259
+    load: 1.733
+    estimatedShare: 0.193
     ratios:
-      oligos: 3.477
+      oligos: 1.466
       fructose: 1.081
-      polyols: 0.48
+      polyols: 0.652
       lactose: 0.004
     perServing:
-      fructan_g: 0.651
-      gos_g: 0.044
+      fructan_g: 0.266
+      gos_g: 0.027
       excessFructose_g: 0.162
       lactose_g: 0.004
       sorbitol_g: 0.13
       mannitol_g: 0.062
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.651
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

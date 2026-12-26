@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 300 g red bell pepper, cut into strips
     quantity: 300
     unit: g
@@ -168,23 +169,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.431
+    load: 3
+    estimatedShare: 1
     ratios:
-      oligos: 1.058
-      fructose: 0.1
-      polyols: 3.802
+      oligos: 0.648
+      fructose: 0.393
+      polyols: 3
       lactose: 0
     perServing:
-      fructan_g: 0.178
-      gos_g: 0.081
-      excessFructose_g: 0.015
+      fructan_g: 0.109
+      gos_g: 0.052
+      excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0.009
-      mannitol_g: 0.752
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.6
+      total_g: 0.829
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

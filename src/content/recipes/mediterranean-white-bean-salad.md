@@ -23,6 +23,7 @@ ingredients:
     fdcId: 175190
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 3 sun-dried tomatoes, diced
     quantity: 3
     item: sun-dried tomatoes
@@ -195,20 +196,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.593
+    load: 12.776
+    estimatedShare: 0.004
     ratios:
-      oligos: 15.105
+      oligos: 12.776
       fructose: 3.227
-      polyols: 1.751
+      polyols: 1.75
       lactose: 0
     perServing:
-      fructan_g: 2.639
-      gos_g: 1.055
+      fructan_g: 2.269
+      gos_g: 0.735
       excessFructose_g: 0.484
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.35
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.838
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central

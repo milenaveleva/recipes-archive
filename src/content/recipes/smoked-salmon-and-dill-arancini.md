@@ -16,19 +16,19 @@ course: Main Course
 lists:
   - Monash FODMAP
 ingredients:
-  - raw: 600 ml vegetable stock
+  - raw: 600 ml low-FODMAP vegetable stock
     quantity: 600
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 560.5
     milliliters: 600
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
-  - raw: 200 ml vegetable stock
+  - raw: 200 ml low-FODMAP vegetable stock
     quantity: 200
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 186.8
     milliliters: 200
     fdcId: 171583
@@ -232,23 +232,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.385
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.307
+    estimatedShare: 0.277
     ratios:
-      oligos: 2.293
+      oligos: 0.307
       fructose: 0.184
       polyols: 0
-      lactose: 0
+      lactose: 0.124
     perServing:
-      fructan_g: 0.412
-      gos_g: 0.077
+      fructan_g: 0.023
+      gos_g: 0.055
       excessFructose_g: 0.028
-      lactose_g: 0
+      lactose_g: 0.124
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.23
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

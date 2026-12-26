@@ -36,13 +36,13 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
+  - raw: 99 g sugar
     group: Strawberry Rhubarb Filling
-    quantity: 74
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp ground cinnamon
@@ -85,13 +85,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Crisp Topping
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 82 g brown rice flour
@@ -125,27 +125,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 192
-    energyKj: 805
+    energyKcal: 234
+    energyKj: 980
     protein_g: 2
     fat_g: 7.2
     satFat_g: 1
-    carbs_g: 32.4
+    carbs_g: 42.1
     fiber_g: 2.5
-    sugar_g: 18.2
+    sugar_g: 28
     sodium_mg: 4
-    availableCarb_g: 29.8
+    availableCarb_g: 39.6
   glycemic:
-    gi: 58
-    gl: 17
+    gi: 62
+    gl: 24
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 54
   nutriScore:
     grade: C
-    points: 4
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -154,22 +154,22 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 13.2
-    nr: 32.5
-    lim: 19.3
+    nrf: 2.1
+    nr: 26.4
+    lim: 24.3
     penalties:
-      satFat: 2.7
-      freeSugar: 16.6
+      satFat: 2.2
+      freeSugar: 22
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 31
+      - name: "light brown sugar"
+        pct: 27
       - name: "olive oil"
-        pct: 29
-      - name: "brown rice flour"
+        pct: 24
+      - name: "sugar"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -183,27 +183,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 7.826
+    load: 1.025
+    estimatedShare: 0
     ratios:
-      oligos: 0.179
-      fructose: 7.737
+      oligos: 0.162
+      fructose: 1.025
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.028
-      gos_g: 0.023
-      excessFructose_g: 1.161
+      fructan_g: 0.024
+      gos_g: 0.022
+      excessFructose_g: 0.154
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.2
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -225,7 +226,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 190°C (375°F). Grease a 23 cm glass or ceramic pie dish.
-2. Filling: combine both fruits with the honey and cinnamon in a medium pan over medium heat. Cook for about 5 minutes, stirring often, until the fruit releases its juice and starts to simmer. Stir the cornstarch into the lemon juice, add it to the pan and simmer for a minute or two more, stirring, until the juices look glossy and slightly thick. Scrape into the pie dish.
-3. Topping: in a medium bowl, whisk the olive oil with the honey, then stir in the flour, oats and cinnamon until evenly mixed. Squeeze it into clumps with your hands and scatter them over the fruit.
+2. Filling: combine both fruits with the sugar and cinnamon in a medium pan over medium heat. Cook for about 5 minutes, stirring often, until the fruit releases its juice and starts to simmer. Stir the cornstarch into the lemon juice, add it to the pan and simmer for a minute or two more, stirring, until the juices look glossy and slightly thick. Scrape into the pie dish.
+3. Topping: in a medium bowl, whisk the olive oil with the brown sugar, then stir in the flour, oats and cinnamon until evenly mixed. Squeeze it into clumps with your hands and scatter them over the fruit.
 4. Bake for 35 to 45 minutes, until the crumble is browned and juices bubble up around the edge. Let it rest for 5 minutes so the juices can set a little, then serve warm or at room temperature.
 5. The topping is crispest on the day it is baked; if you need to keep it overnight, cover it loosely with foil at cool room temperature rather than in the fridge.

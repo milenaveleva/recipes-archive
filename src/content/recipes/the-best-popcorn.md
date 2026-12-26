@@ -26,14 +26,14 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     group: Topping
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 85 g popcorn kernels
@@ -63,22 +63,22 @@ nutrition:
     protein_g: 1.6
     fat_g: 8.5
     satFat_g: 1
-    carbs_g: 12.8
+    carbs_g: 11.7
     fiber_g: 1.1
-    sugar_g: 5.1
-    sodium_mg: 0
-    availableCarb_g: 11.7
+    sugar_g: 3.6
+    sodium_mg: 1
+    availableCarb_g: 10.6
   glycemic:
-    gi: 60
-    gl: 7
+    gi: 57
+    gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 36
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -99,11 +99,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "popcorn kernels"
-        pct: 33
+        pct: 34
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 27
       - name: "sunflower oil"
-        pct: 26
+        pct: 27
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -114,23 +114,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.787
+    load: 0.001
+    estimatedShare: 0
     ratios:
       oligos: 0.001
-      fructose: 0.786
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.314
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -150,7 +152,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. For the glaze, put the olive oil and honey in a small saucepan over the lowest heat and warm just until the oil has melted; do not let it get hot.
+1. For the glaze, put the olive oil and maple syrup in a small saucepan over the lowest heat and warm just until the oil has melted; do not let it get hot.
 2. While that warms, pop the corn. On the stove: pour the sunflower oil into a heavy pot, add the kernels and cover tightly. Set it over medium heat and, after about a minute, start sliding the pot back and forth over the burner.
 3. Once the kernels start popping, keep the pot moving with an occasional shake. When the popping slows to a few seconds between pops, take it off the heat and let it finish, then lift the lid away from you straight away to let the steam out. An air popper works too, with the same quantity of kernels.
 4. Tip the popcorn into a large bowl, pour the warm glaze over and stir well with a spoon. Stir again, then taste and only if it needs it.

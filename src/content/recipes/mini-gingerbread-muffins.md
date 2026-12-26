@@ -56,24 +56,24 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     group: Muffins
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml molasses
     group: Muffins
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: molasses
+    grams: 85.5
     milliliters: 60
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, at room temperature
@@ -180,24 +180,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 559
-    protein_g: 1.6
+    energyKcal: 130
+    energyKj: 545
+    protein_g: 1.5
     fat_g: 5.5
     satFat_g: 1.3
-    carbs_g: 20.5
+    carbs_g: 19.2
     fiber_g: 0.7
-    sugar_g: 10.7
-    sodium_mg: 81
-    availableCarb_g: 19.7
+    sugar_g: 9.1
+    sodium_mg: 83
+    availableCarb_g: 18.5
   glycemic:
-    gi: 64
-    gl: 13
+    gi: 63
+    gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 65
   nutriScore:
     grade: D
     points: 14
@@ -212,48 +212,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -7.4
-    nr: 14.4
-    lim: 21.8
+    nrf: -0.3
+    nr: 19.8
+    lim: 20.1
     penalties:
-      satFat: 4.7
-      freeSugar: 14.4
-      sodium: 2.6
+      satFat: 4.9
+      freeSugar: 12.4
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 30
-      - name: "honey"
-        pct: 22
       - name: "olive oil"
-        pct: 21
+        pct: 22
+      - name: "white chocolate"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 26
+    manganese: 34
   processing:
-    minimallyProcessedPct: 84.3
-    ultraProcessedPct: 15.7
+    minimallyProcessedPct: 83.8
+    ultraProcessedPct: 16.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.275
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.28
+    estimatedShare: 0
     ratios:
-      oligos: 0.066
-      fructose: 1.242
+      oligos: 0.06
+      fructose: 0.28
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.008
-      gos_g: 0.012
-      excessFructose_g: 0.497
+      fructan_g: 0.007
+      gos_g: 0.011
+      excessFructose_g: 0.042
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.06
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -285,7 +287,7 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 180°C (350°F) with a shelf in the middle, and grease 18 holes of a mini muffin tin.
 2. Whisk the flour and baking soda together in a large bowl.
-3. In a second bowl, whisk the oat milk, olive oil, honey, molasses, egg, cinnamon, vanilla, ginger, cloves and espresso powder, if using, until evenly blended.
+3. In a second bowl, whisk the oat milk, olive oil, maple syrup, molasses, egg, cinnamon, vanilla, ginger, cloves and espresso powder, if using, until evenly blended.
 4. Pour the wet mixture into the dry and whisk just until smooth. Spoon into the tin, levelling the tops.
 5. Bake for 12 to 15 minutes, until a skewer pushed into the centre comes out clean. Leave in the tin for 5 minutes, then turn out onto a rack to cool completely.
 6. Melt the white chocolate with the olive oil over simmering water or in the microwave and stir until smooth. Drizzle it over the muffins with a fork and, while it is still wet, scatter with the cranberries and walnuts. Let the chocolate set before serving. They keep in an airtight box at room temperature for 3 days, or freeze them undecorated for up to a month and decorate once thawed.

@@ -73,14 +73,14 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
-  - raw: 65 g honey
+  - raw: 67 g cane sugar
     group: Cookies
-    quantity: 65
+    quantity: 67
     unit: g
-    item: honey
-    grams: 65
-    fdcId: 169640
-    matchConfidence: high
+    item: cane sugar
+    grams: 67
+    fdcId: 169655
+    matchConfidence: medium
     cooking: baked
   - raw: ½ tsp peppermint extract
     group: Cookies
@@ -111,27 +111,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 559
+    energyKcal: 137
+    energyKj: 573
     protein_g: 2.8
     fat_g: 10.1
     satFat_g: 2.5
-    carbs_g: 10
+    carbs_g: 10.8
     fiber_g: 2.3
-    sugar_g: 5.7
-    sodium_mg: 12
-    availableCarb_g: 6
+    sugar_g: 6.4
+    sodium_mg: 11
+    availableCarb_g: 6.8
   glycemic:
-    gi: 53
-    gl: 3
-    giBand: low
+    gi: 57
+    gl: 4
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 49
+    measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -154,9 +154,9 @@ nutrition:
       - name: "almond flour"
         pct: 30
       - name: "extra virgin olive oil"
-        pct: 25
+        pct: 24
       - name: "dark chocolate chips"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -165,28 +165,30 @@ nutrition:
     manganese: 14
     magnesium: 12
   processing:
-    minimallyProcessedPct: 81.6
-    ultraProcessedPct: 18.4
+    minimallyProcessedPct: 82
+    ultraProcessedPct: 18
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.344
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.188
+    estimatedShare: 0.987
     ratios:
-      oligos: 0.19
-      fructose: 1.249
+      oligos: 0.188
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.047
       gos_g: 0.01
-      excessFructose_g: 0.187
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.056
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -200,6 +202,7 @@ nutrition:
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -215,7 +218,7 @@ createdAt: "2026-12-22"
 1. Heat the oven to 180 °C and line a rimmed baking tray with baking paper.
 2. Warm the olive oil and almond milk together in a small pan over a medium-low heat.
 3. In a small bowl, whisk the almond flour, arrowroot and baking powder.
-4. In a larger bowl, stir the cocoa, honey, ½ tsp peppermint extract and the warm oil mixture into a smooth paste. Fork in the dry ingredients, then bring everything together into a dough with your hands.
+4. In a larger bowl, stir the cocoa, cane sugar, ½ tsp peppermint extract and the warm oil mixture into a smooth paste. Fork in the dry ingredients, then bring everything together into a dough with your hands.
 5. Scoop level tablespoons of dough, roll them into balls and flatten each into a round about 1 cm thick and 3–4 cm wide on the tray.
 6. Bake for 9–10 minutes, until the tops feel dry and set; they firm up further as they cool. Slide the paper onto a wire rack and let them cool completely.
 7. Melt the chocolate in a heatproof bowl over a pan of barely simmering water, or in short bursts in the microwave, then stir in the remaining peppermint extract and let it cool slightly.

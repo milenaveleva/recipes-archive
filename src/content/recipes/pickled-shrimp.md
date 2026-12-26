@@ -36,11 +36,11 @@ ingredients:
     matchConfidence: none
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1 tbsp vegetable bouillon powder
+  - raw: 1 tbsp low-FODMAP vegetable bouillon powder
     group: Shrimp
     quantity: 1
     unit: tbsp
-    item: vegetable bouillon powder
+    item: low-FODMAP vegetable bouillon powder
     milliliters: 14.7868
     fdcId: 82011041
     matchConfidence: medium
@@ -206,20 +206,22 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.395
+    load: 0.223
+    estimatedShare: 0.087
     ratios:
-      oligos: 0.332
+      oligos: 0.223
       fructose: 0.127
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.063
+      fructan_g: 0.042
       gos_g: 0.003
       excessFructose_g: 0.019
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.064
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

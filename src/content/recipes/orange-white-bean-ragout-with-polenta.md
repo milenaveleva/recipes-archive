@@ -27,6 +27,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 120 g cornmeal
     quantity: 120
     unit: g
@@ -233,20 +234,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 33.123
+    load: 29.376
+    estimatedShare: 0.056
     ratios:
-      oligos: 30.348
-      fructose: 3.53
-      polyols: 2.02
+      oligos: 29.376
+      fructose: 3.408
+      polyols: 2
       lactose: 0
     perServing:
-      fructan_g: 5.741
-      gos_g: 0.697
-      excessFructose_g: 0.53
+      fructan_g: 5.579
+      gos_g: 0.57
+      excessFructose_g: 0.511
       lactose_g: 0
-      sorbitol_g: 0.004
+      sorbitol_g: 0.006
       mannitol_g: 0.4
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 7.067
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central

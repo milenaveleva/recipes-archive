@@ -111,11 +111,11 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: baked
-  - raw: 720 ml marinara sauce
+  - raw: 720 ml low-FODMAP marinara sauce
     group: Assembly & Topping
     quantity: 720
     unit: ml
-    item: marinara sauce
+    item: low-FODMAP marinara sauce
     grams: 760.8
     milliliters: 720
     fdcId: 171597
@@ -223,20 +223,22 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 2.534
+    load: 3.226
+    estimatedShare: 0.993
     ratios:
-      oligos: 2.289
+      oligos: 0.399
       fructose: 0.217
       polyols: 0.058
-      lactose: 0.214
+      lactose: 3.226
     perServing:
-      fructan_g: 0.608
-      gos_g: 0.046
+      fructan_g: 0.082
+      gos_g: 0.021
       excessFructose_g: 0.033
-      lactose_g: 0.214
+      lactose_g: 3.226
       sorbitol_g: 0.012
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.374
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

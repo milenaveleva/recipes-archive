@@ -37,6 +37,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 medium sweet potatoes, cut into 1 cm pieces
     group: For the Sweet Potato Chickpea Grain Bowl
     quantity: 2
@@ -224,20 +225,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.588
+    load: 6.79
+    estimatedShare: 0.584
     ratios:
-      oligos: 7.171
-      fructose: 0.289
-      polyols: 0.545
+      oligos: 6.79
+      fructose: 0.269
+      polyols: 0.507
       lactose: 0
     perServing:
-      fructan_g: 0.902
-      gos_g: 0.996
-      excessFructose_g: 0.043
+      fructan_g: 0.841
+      gos_g: 0.943
+      excessFructose_g: 0.04
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0.101
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.933
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

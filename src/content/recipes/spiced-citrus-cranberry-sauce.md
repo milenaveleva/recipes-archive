@@ -26,12 +26,12 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 340 g fresh cranberries
@@ -60,27 +60,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 34
-    energyKj: 143
+    energyKcal: 51
+    energyKj: 215
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 9.1
+    carbs_g: 13.3
     fiber_g: 0.7
-    sugar_g: 7.6
-    sodium_mg: 1
-    availableCarb_g: 8.4
+    sugar_g: 11.8
+    sodium_mg: 0
+    availableCarb_g: 12.6
   glycemic:
-    gi: 61
-    gl: 5
+    gi: 65
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -91,19 +91,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -15.7
-    nr: 24.3
-    lim: 40
+    nrf: -27.6
+    nr: 15.2
+    lim: 42.7
     penalties:
       satFat: 0
-      freeSugar: 39.9
-      sodium: 0.1
+      freeSugar: 42.7
+      sodium: 0
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 74
+      - name: "sugar"
+        pct: 83
       - name: "fresh cranberries"
-        pct: 26
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -112,29 +112,31 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.076
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.003
+    estimatedShare: 0
     ratios:
       oligos: 0.001
-      fructose: 1.075
+      fructose: 0.003
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.43
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.001
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -147,9 +149,9 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put the water and honey in a medium non-reactive saucepan over medium heat and stir now and then as it warms towards a simmer.
+1. Put the water and sugar in a medium non-reactive saucepan over medium heat and stir now and then as it warms towards a simmer.
 2. While it heats, rinse and drain the cranberries, picking out any soft or shrivelled ones.
-3. Once the honey is clear, tip in the berries along with the zest and cinnamon. Bring to the boil over medium-high heat, then lower to a simmer and cook for about 10 minutes, stirring from time to time, until most of the berries have split.
+3. Once the syrup is clear, tip in the berries along with the zest and cinnamon. Bring to the boil over medium-high heat, then lower to a simmer and cook for about 10 minutes, stirring from time to time, until most of the berries have split.
 4. Cool to room temperature before serving. It keeps in a sealed container in the fridge for a week at its best, and up to two weeks, though it firms up as it sits; let it come back to room temperature before serving.
 5. Leave the zest and cinnamon in the bowl and in storage: they keep releasing flavour, and the zest turns into a candied peel that some people love to eat.
 6. Cranberries freeze well for up to a year, so buy a few extra bags in season and keep them for sauce later on.

@@ -1,6 +1,6 @@
 ---
 title: Seed and Coconut Muesli Bars
-description: No-bake bars of toasted oats, coconut and four kinds of seeds held together with honey and olive oil, set in the freezer.
+description: No-bake bars of toasted oats, coconut and four kinds of seeds held together with rice malt syrup and olive oil, set in the freezer.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Muesli_Bar_Website.2e16d0ba.fill-720x400.png
 imageAlt: Seed and Coconut Muesli Bars
 source:
@@ -82,12 +82,12 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
-  - raw: 170 g honey
+  - raw: 170 g rice malt syrup
     quantity: 170
     unit: g
-    item: honey
+    item: rice malt syrup
     grams: 170
-    fdcId: 169640
+    fdcId: 169660
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -97,19 +97,19 @@ nutrition:
     protein_g: 4.5
     fat_g: 16.1
     satFat_g: 4.2
-    carbs_g: 17
-    fiber_g: 3
-    sugar_g: 9.9
-    sodium_mg: 5
-    availableCarb_g: 14
+    carbs_g: 15.7
+    fiber_g: 2.9
+    sugar_g: 8.6
+    sodium_mg: 8
+    availableCarb_g: 12.8
   glycemic:
-    gi: 59
+    gi: 62
     gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 31
   nutriScore:
     grade: D
     points: 18
@@ -128,8 +128,8 @@ nutrition:
     lim: 18.1
     penalties:
       satFat: 9.5
-      freeSugar: 8.5
-      sodium: 0.1
+      freeSugar: 7.3
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
@@ -151,23 +151,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.368
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.882
+    estimatedShare: 0.484
     ratios:
       oligos: 0.882
-      fructose: 3.927
+      fructose: 0.138
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.148
       gos_g: 0.117
-      excessFructose_g: 0.589
+      excessFructose_g: 0.021
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.285
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -191,9 +193,9 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Warm the olive oil, honey and cinnamon together in a small saucepan, stirring until blended.
+1. Warm the olive oil, rice malt syrup and cinnamon together in a small saucepan, stirring until blended.
 2. Toast the oats, all the seeds and the coconut in a large dry non-stick frying pan over a low heat for 5–10 minutes, stirring often, until lightly golden.
-3. Tip the toasted mixture into the warm honey and stir until every bit is coated.
+3. Tip the toasted mixture into the warm rice malt syrup and stir until every bit is coated.
 4. Press firmly into a slice tin lined with baking paper and freeze for about 20 minutes, until set.
 5. Cut into 15 bars. Wrap them individually in strips of baking paper and keep them in the freezer.
 6. Pulse the mixture in a food processor before pressing it into the tin for a smoother bar.

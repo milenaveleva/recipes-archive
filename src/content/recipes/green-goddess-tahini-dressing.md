@@ -1,6 +1,6 @@
 ---
 title: Green Goddess Tahini Dressing
-description: A thick, herby dressing of tahini and Greek yogurt blended with dill, chives, lemon juice and a touch of honey.
+description: A thick, herby dressing of tahini and Greek yogurt blended with dill, chives, lemon juice and a touch of maple syrup.
 imageUrl: https://desireerd.com/wp-content/uploads/2026/06/GreenGoddessDressing-2518.jpg
 imageAlt: Green Goddess Tahini Dressing
 source:
@@ -57,13 +57,13 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp maple syrup
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -75,24 +75,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 113
-    energyKj: 473
+    energyKcal: 112
+    energyKj: 469
     protein_g: 4.6
     fat_g: 8.2
     satFat_g: 1.5
-    carbs_g: 7.1
+    carbs_g: 6.7
     fiber_g: 1.6
-    sugar_g: 2.7
-    sodium_mg: 19
-    availableCarb_g: 5.5
+    sugar_g: 2.2
+    sodium_mg: 20
+    availableCarb_g: 5.1
   glycemic:
-    gi: 26
+    gi: 23
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 23
   nutriScore:
     grade: B
     points: 2
@@ -107,28 +107,26 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.9
-    nr: 37.1
-    lim: 10.2
+    nrf: 28.1
+    nr: 37.6
+    lim: 9.5
     penalties:
       satFat: 6.5
-      freeSugar: 2.9
-      sodium: 0.7
+      freeSugar: 2.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "tahini"
         pct: 76
       - name: "Greek yogurt"
         pct: 16
-      - name: "honey"
-        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 29
     thiamin: 17
-    manganese: 12
-    riboflavin: 11
+    manganese: 14
+    riboflavin: 13
     phosphorus: 11
   processing:
     minimallyProcessedPct: 100
@@ -136,23 +134,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.378
+    load: 1.757
+    estimatedShare: 0.653
     ratios:
       oligos: 1.757
-      fructose: 0.752
+      fructose: 0.086
       polyols: 0
       lactose: 0.489
     perServing:
       fructan_g: 0.29
       gos_g: 0.15
-      excessFructose_g: 0.113
+      excessFructose_g: 0.013
       lactose_g: 0.489
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.942
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

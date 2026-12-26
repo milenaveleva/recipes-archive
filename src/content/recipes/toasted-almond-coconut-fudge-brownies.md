@@ -51,12 +51,12 @@ ingredients:
     fdcId: 170273
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 21 g Dutch-process cocoa powder, sifted
@@ -97,27 +97,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 964
+    energyKcal: 250
+    energyKj: 1046
     protein_g: 4
     fat_g: 17.6
     satFat_g: 7.1
-    carbs_g: 15.5
+    carbs_g: 20.2
     fiber_g: 2.9
-    sugar_g: 10.9
+    sugar_g: 15.7
     sodium_mg: 19
-    availableCarb_g: 12.6
+    availableCarb_g: 17.3
   glycemic:
-    gi: 54
-    gl: 7
-    giBand: low
+    gi: 59
+    gl: 10
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 93
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 22
     category: general
     version: "2023"
     coverage: 1
@@ -128,60 +128,62 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.6
-    nr: 29.2
-    lim: 24.6
+    nrf: 0.3
+    nr: 26.7
+    lim: 26.4
     penalties:
-      satFat: 15.4
-      freeSugar: 8.8
-      sodium: 0.4
+      satFat: 14.2
+      freeSugar: 11.9
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "dark chocolate (70 % cocoa)"
-        pct: 28
+        pct: 25
       - name: "olive oil"
-        pct: 20
-      - name: "almond flour"
-        pct: 16
+        pct: 19
+      - name: "sugar"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 39
-    manganese: 23
+    manganese: 22
     vitE: 16
     magnesium: 13
     iron: 11
   processing:
-    minimallyProcessedPct: 72.4
-    ultraProcessedPct: 27.6
+    minimallyProcessedPct: 74.6
+    ultraProcessedPct: 25.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.359
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.274
+    estimatedShare: 0.917
     ratios:
       oligos: 0.274
-      fructose: 3.222
+      fructose: 0.176
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.068
       gos_g: 0.014
-      excessFructose_g: 0.483
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.109
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Livsmedelsverket Swedish food composition database
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -196,7 +198,7 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the centre of the oven and heat it to 180°C (350°F). Line a 20 cm square tin with foil or baking paper and grease it.
 2. Mix the almond flour with 75 g of the coconut, spread it on a baking sheet and toast in the oven for a few minutes, just until it starts to colour. Let it cool.
-3. Meanwhile, melt the chocolate gently with the olive oil in a large heatproof bowl over simmering water or in the microwave. Whisk in the honey, then the cocoa, vanilla and almond extract. Let it cool a little if it is still hot, then whisk in the eggs one by one.
+3. Meanwhile, melt the chocolate gently with the olive oil in a large heatproof bowl over simmering water or in the microwave. Whisk in the sugar, then the cocoa, vanilla and almond extract. Let it cool a little if it is still hot, then whisk in the eggs one by one.
 4. Stir in the toasted almond and coconut mixture, scrape the batter into the tin and sprinkle the remaining raw coconut over the top.
 5. Bake for 20 to 25 minutes, until a toothpick comes out with a few moist crumbs. Cool in the tin on a rack for at least 20 minutes, then lift out and let cool completely before cutting into 16 squares. They keep for 3 days airtight at room temperature, or about a week in the fridge.
 6. These stay moist for days, which makes them a good choice for baking ahead for a party or bake sale.

@@ -55,13 +55,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Lemon Loaf
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp lemon zest (from 1 lemon)
@@ -104,13 +104,14 @@ ingredients:
     fdcId: 81013025
     matchConfidence: high
     cooking: baked
-  - raw: 68 g honey
+  - raw: 90 g powdered sugar, sifted
     group: Lemon Glaze, optional
-    quantity: 68
+    quantity: 90
     unit: g
-    item: honey
-    grams: 68
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 90
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 30 ml fresh lemon juice
@@ -125,27 +126,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 228
-    energyKj: 954
+    energyKcal: 266
+    energyKj: 1113
     protein_g: 3.7
     fat_g: 10.6
     satFat_g: 1.8
-    carbs_g: 31.2
+    carbs_g: 40.3
     fiber_g: 0.8
-    sugar_g: 15.9
+    sugar_g: 24.9
     sodium_mg: 97
-    availableCarb_g: 30.4
+    availableCarb_g: 39.5
   glycemic:
-    gi: 62
-    gl: 19
+    gi: 64
+    gl: 25
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 80
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -156,21 +157,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.8
-    nr: 20.6
-    lim: 18.9
+    nrf: -5.6
+    nr: 17.3
+    lim: 22.9
     penalties:
-      satFat: 3.9
-      freeSugar: 13.1
-      sodium: 1.9
+      satFat: 3.3
+      freeSugar: 18
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 29
-      - name: "honey"
+        pct: 25
+      - name: "sugar"
         pct: 24
       - name: "canola oil"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,23 +184,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 6.625
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.603
+    estimatedShare: 0
     ratios:
-      oligos: 0.067
-      fructose: 6.29
+      oligos: 0.047
+      fructose: 0.033
       polyols: 0
       lactose: 0.603
     perServing:
-      fructan_g: 0.005
-      gos_g: 0.014
-      excessFructose_g: 0.943
+      fructan_g: 0.002
+      gos_g: 0.011
+      excessFructose_g: 0.005
       lactose_g: 0.603
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.621
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -226,9 +229,9 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 180°C (350°F) with a shelf in the middle. Grease a 21.5 × 11 cm loaf tin, line the base and short ends with a strip of baking paper that overhangs, and grease the paper too.
 2. Whisk the flour and baking powder together in a bowl.
-3. In a large bowl, whisk the canola oil, olive oil and honey, then the zest and lemon juice. Whisk in the eggs one at a time, then the yogurt.
+3. In a large bowl, whisk the canola oil, olive oil and sugar, then the zest and lemon juice. Whisk in the eggs one at a time, then the yogurt.
 4. Add the dry ingredients and stir just until combined, then scrape the batter into the tin.
 5. Bake for 45 to 55 minutes, until a skewer comes out clean. Cool in the tin on a rack until just warm, then lift the loaf out, peel off the paper and stand it upright.
-6. For the glaze, whisk the honey and lemon juice until completely smooth and pour it over the loaf so it runs down the sides. Store at cool room temperature for up to 3 days.
+6. For the glaze, whisk the powdered sugar and lemon juice until completely smooth and pour it over the loaf so it runs down the sides. Store at cool room temperature for up to 3 days.
 7. The loaf is even better the next day: wrap it unglazed and keep it at room temperature overnight, then glaze just before serving.
 8. For an opaque white glaze rather than a translucent one, warm the glaze gently in a small pan for a moment before pouring.

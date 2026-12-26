@@ -65,12 +65,12 @@ ingredients:
     fdcId: 171410
     matchConfidence: high
     cooking: baked
-  - raw: 84 g honey
+  - raw: 84 g pure maple syrup
     quantity: 84
     unit: g
-    item: honey
+    item: pure maple syrup
     grams: 84
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 150 g mixed berries
@@ -99,27 +99,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 808
-    protein_g: 5.5
+    energyKcal: 190
+    energyKj: 796
+    protein_g: 5.4
     fat_g: 8.6
     satFat_g: 3.1
-    carbs_g: 25.8
+    carbs_g: 24.7
     fiber_g: 3.6
-    sugar_g: 10.3
-    sodium_mg: 15
-    availableCarb_g: 22.2
+    sugar_g: 8.8
+    sodium_mg: 16
+    availableCarb_g: 21.1
   glycemic:
-    gi: 58
-    gl: 13
+    gi: 57
+    gl: 12
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 8
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -130,53 +130,55 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.5
-    nr: 28.4
-    lim: 16.9
+    nrf: 13.7
+    nr: 29.3
+    lim: 15.6
     penalties:
-      satFat: 8.1
-      freeSugar: 8.5
-      sodium: 0.3
+      satFat: 8.2
+      freeSugar: 7
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 40
       - name: "white chocolate"
         pct: 12
-      - name: "honey"
-        pct: 11
+      - name: "peanut oil"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 12
+    manganese: 21
+    riboflavin: 13
     magnesium: 10
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 88.2
+    ultraProcessedPct: 11.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.207
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.633
+    estimatedShare: 0.187
     ratios:
       oligos: 0.633
-      fructose: 2.672
+      fructose: 0.313
       polyols: 0
       lactose: 0.437
     perServing:
       fructan_g: 0.105
       gos_g: 0.084
-      excessFructose_g: 0.401
+      excessFructose_g: 0.047
       lactose_g: 0.437
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.672
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -201,7 +203,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C and line a 16 × 26 cm slice tin with baking paper.
-2. Mix the oats, coconut, ground macadamias, chia, egg white, peanut oil, honey, berries and yoghurt together in a large bowl.
+2. Mix the oats, coconut, ground macadamias, chia, egg white, peanut oil, maple syrup, berries and yoghurt together in a large bowl.
 3. Press the mixture firmly and evenly into the tin.
 4. Bake for about 30 minutes, until golden, and let it cool in the tin.
 5. Melt the white chocolate, drizzle it over the slice and cut into 12 bars once set.

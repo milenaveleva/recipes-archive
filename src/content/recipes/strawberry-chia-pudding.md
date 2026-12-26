@@ -1,6 +1,6 @@
 ---
 title: Strawberry Chia Pudding
-description: Almond milk blended with fresh strawberries, sweetened with honey and set overnight with chia seeds.
+description: Almond milk blended with fresh strawberries, sweetened with maple syrup and set overnight with chia seeds.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Strawberry_Chia_Pudding_Website.2e16d0ba.fill-720x400.png
 imageAlt: Strawberry Chia Pudding
 source:
@@ -42,38 +42,38 @@ ingredients:
     fdcId: 84008209
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 179
-    energyKj: 750
-    protein_g: 5.6
+    energyKcal: 173
+    energyKj: 724
+    protein_g: 5.5
     fat_g: 9.6
     satFat_g: 0.9
-    carbs_g: 23.3
+    carbs_g: 21.3
     fiber_g: 10
-    sugar_g: 12.4
+    sugar_g: 9.8
     sodium_mg: 101
-    availableCarb_g: 13.3
+    availableCarb_g: 11.3
   glycemic:
-    gi: 49
-    gl: 7
+    gi: 42
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 84
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -82,62 +82,64 @@ nutrition:
     band: anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 63
-    nr: 77.5
-    lim: 14.6
+    nrf: 69
+    nr: 81
+    lim: 12
     penalties:
-      satFat: 2.4
-      freeSugar: 9.7
-      sodium: 2.4
+      satFat: 2.5
+      freeSugar: 7
+      sodium: 2.5
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 61
-      - name: "honey"
-        pct: 18
+        pct: 64
+      - name: "maple syrup"
+        pct: 15
       - name: "almond milk"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 56
-    copper: 52
+    manganese: 68
+    copper: 51
     vitC: 33
     magnesium: 22
     phosphorus: 18
-    iron: 14
+    zinc: 15
     niacin: 13
-    zinc: 13
-    calcium: 12
+    calcium: 13
+    iron: 13
+    riboflavin: 12
   processing:
-    minimallyProcessedPct: 88.4
-    ultraProcessedPct: 11.6
+    minimallyProcessedPct: 88
+    ultraProcessedPct: 12
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 5.907
+    load: 1.5
+    estimatedShare: 0
     ratios:
       oligos: 1.479
-      fructose: 5.168
+      fructose: 1.5
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.208
       gos_g: 0.236
-      excessFructose_g: 0.775
+      excessFructose_g: 0.225
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.669
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -160,5 +162,5 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Blend the almond milk and strawberries until smooth.
-2. Pour into a bowl and stir in the honey and chia seeds.
+2. Pour into a bowl and stir in the maple syrup and chia seeds.
 3. Cover and chill for at least 2 hours, stirring once after the first 15 minutes, until thick and set.

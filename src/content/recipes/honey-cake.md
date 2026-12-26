@@ -52,12 +52,12 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 240 ml strong brewed black tea
@@ -69,21 +69,23 @@ ingredients:
     fdcId: 173227
     matchConfidence: medium
     cooking: baked
-  - raw: 180 ml honey
+  - raw: 180 ml light corn syrup
     quantity: 180
     unit: ml
-    item: honey
-    grams: 257.9
+    item: light corn syrup
+    grams: 251.1
     milliliters: 180
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar, firmly packed
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 120 ml canola oil
@@ -139,13 +141,13 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: ½ tbsp honey
-    quantity: 0.5
+  - raw: 2 tbsp powdered sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 11.8
-    milliliters: 7.3934
-    fdcId: 169640
+    item: powdered sugar
+    grams: 12.5
+    milliliters: 29.5736
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -155,22 +157,22 @@ nutrition:
     protein_g: 3.3
     fat_g: 14.2
     satFat_g: 1.7
-    carbs_g: 53
-    fiber_g: 1.4
-    sugar_g: 30.6
-    sodium_mg: 130
-    availableCarb_g: 51.6
+    carbs_g: 59.1
+    fiber_g: 1.3
+    sugar_g: 36.7
+    sodium_mg: 141
+    availableCarb_g: 57.8
   glycemic:
-    gi: 63
-    gl: 32
+    gi: 64
+    gl: 37
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 87
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -193,9 +195,11 @@ nutrition:
       - name: "honey"
         pct: 32
       - name: "brown rice flour"
-        pct: 29
+        pct: 27
       - name: "canola oil"
-        pct: 19
+        pct: 17
+      - name: "extra virgin olive oil"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -204,31 +208,31 @@ nutrition:
     vitB6: 12
     phosphorus: 12
     niacin: 10
-    pantothenicAcid: 10
-    copper: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 4.836
+    load: 1.992
+    estimatedShare: 0
     ratios:
-      oligos: 0.089
-      fructose: 4.791
+      oligos: 0.072
+      fructose: 1.992
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.006
-      gos_g: 0.019
-      excessFructose_g: 1.916
+      fructan_g: 0.003
+      gos_g: 0.017
+      excessFructose_g: 0.299
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.319
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -238,6 +242,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -254,6 +259,6 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 180°C with a shelf in the middle. Grease a 2.8-litre decorative ring tin thoroughly, dust every surface with flour and knock out the excess.
 2. Whisk the 435 g of flour with the baking powder and baking soda in a large bowl and make a hollow in the centre.
-3. In a large bowl that can go in the microwave, heat the olive oil. Add the liquids (tea, oil, orange juice and eggs), the sweeteners (both sugars, honey and corn honey) and the cinnamon and vanilla, and whisk until everything is uniformly combined.
+3. In a large bowl that can go in the microwave, heat the olive oil. Add the liquids (tea, oil, orange juice and eggs), the sweeteners (both sugars, honey and corn syrup) and the cinnamon and vanilla, and whisk until everything is uniformly combined.
 4. Pour the wet mixture into the dry ingredients and whisk hard until completely smooth; the batter will be quite runny. Pour it into the tin and bake for 35 to 45 minutes, until a skewer comes out clean.
-5. Leave the cake in the tin on a rack for 15 minutes, then turn it out and let it cool fully. Dust with honey just before serving. Under a cake cover it keeps for 4 days at room temperature.
+5. Leave the cake in the tin on a rack for 15 minutes, then turn it out and let it cool fully. Dust with powdered sugar just before serving. Under a cake cover it keeps for 4 days at room temperature.

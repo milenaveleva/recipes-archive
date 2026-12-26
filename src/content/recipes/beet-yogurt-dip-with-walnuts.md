@@ -24,10 +24,10 @@ ingredients:
     fdcId: 89000305
     matchConfidence: high
     cooking: baked
-  - raw: 327 g plain yogurt, divided
+  - raw: 327 g lactose-free plain yogurt, divided
     quantity: 327
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     note: divided
     grams: 327
     fdcId: 81013025
@@ -131,7 +131,7 @@ nutrition:
     energySources:
       - name: "walnut halves"
         pct: 44
-      - name: "plain yogurt"
+      - name: "lactose-free plain yogurt"
         pct: 29
       - name: "garlic-infused olive oil"
         pct: 20
@@ -147,23 +147,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.734
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.569
+    estimatedShare: 0.253
     ratios:
       oligos: 0.569
       fructose: 0.482
       polyols: 0.002
-      lactose: 1.208
+      lactose: 0
     perServing:
       fructan_g: 0.104
       gos_g: 0.02
       excessFructose_g: 0.072
-      lactose_g: 1.208
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.197
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

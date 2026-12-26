@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 4 eggs
     group: For the salad
     quantity: 4
@@ -218,20 +219,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.865
+    load: 8.963
+    estimatedShare: 0.049
     ratios:
-      oligos: 10.295
-      fructose: 1.139
+      oligos: 8.963
+      fructose: 1.127
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.787
-      gos_g: 0.732
-      excessFructose_g: 0.171
+      fructan_g: 1.576
+      gos_g: 0.548
+      excessFructose_g: 0.169
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.293
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

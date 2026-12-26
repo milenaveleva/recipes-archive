@@ -70,10 +70,10 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: fried
-  - raw: 475 ml vegetable stock
+  - raw: 475 ml low-FODMAP vegetable stock
     quantity: 475
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 443.7
     milliliters: 475
     fdcId: 171583
@@ -123,38 +123,38 @@ ingredients:
     fdcId: 170273
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp honey
+  - raw: ½ tsp light brown sugar
     quantity: 0.5
     unit: tsp
-    item: honey
-    grams: 3.5
+    item: light brown sugar
+    grams: 2.1
     milliliters: 2.46446
-    fdcId: 169640
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
     energyKcal: 153
-    energyKj: 640
+    energyKj: 639
     protein_g: 3.7
     fat_g: 12.2
     satFat_g: 3.1
-    carbs_g: 9.3
+    carbs_g: 9.2
     fiber_g: 2.5
-    sugar_g: 4.6
+    sugar_g: 4.5
     sodium_mg: 258
-    availableCarb_g: 6.7
+    availableCarb_g: 6.6
   glycemic:
     gi: 38
-    gl: 3
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 27
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -166,17 +166,17 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 26.9
-    nr: 46.8
-    lim: 19.9
+    nrf: 27.1
+    nr: 46.9
+    lim: 19.7
     penalties:
-      satFat: 10.1
-      freeSugar: 2.4
-      sodium: 7.3
+      satFat: 10.2
+      freeSugar: 2.2
+      sodium: 7.4
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 36
+        pct: 37
       - name: "garlic-infused olive oil"
         pct: 26
       - name: "dark chocolate (70 %)"
@@ -192,27 +192,29 @@ nutrition:
     magnesium: 10
   processing:
     minimallyProcessedPct: 73.2
-    ultraProcessedPct: 19.5
+    ultraProcessedPct: 19.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.53
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.459
+    estimatedShare: 0.96
     ratios:
-      oligos: 1.265
-      fructose: 0.497
+      oligos: 0.459
+      fructose: 0.345
       polyols: 0.034
       lactose: 0
     perServing:
-      fructan_g: 0.252
-      gos_g: 0.018
-      excessFructose_g: 0.075
+      fructan_g: 0.101
+      gos_g: 0.013
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.173
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -240,7 +242,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the garlic-infused oil in a large non-stick frying pan over a medium-high heat. Once hot, add the chili powder, paprika, cinnamon, cumin and pepper and stir for a minute.
-2. Pour in the stock and stir, then turn the heat to medium and add the tomatoes, spring onion greens, peanut butter, cocoa, chocolate and honey. Stir and scrape the base of the pan until the chocolate melts and the sauce reaches a gentle boil, then take it off the heat.
+2. Pour in the stock and stir, then turn the heat to medium and add the tomatoes, spring onion greens, peanut butter, cocoa, chocolate, light brown sugar. Stir and scrape the base of the pan until the chocolate melts and the sauce reaches a gentle boil, then take it off the heat.
 3. Transfer to a blender, cover the lid with a thick tea towel to guard against splashes, and blend on high for about 2 minutes until silky.
 4. Pour back into the pan and simmer over a medium heat, stirring constantly, for about 3 minutes until it thickens to a gravy-like consistency. Loosen with a spoonful of hot water if needed and season to taste.
 5. Use a plain chile powder whose only ingredient is red chile.

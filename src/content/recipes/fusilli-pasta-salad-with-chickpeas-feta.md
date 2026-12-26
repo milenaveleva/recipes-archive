@@ -74,6 +74,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 225 g feta, drained and cubed
     group: Pasta Salad
     quantity: 225
@@ -227,23 +228,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.038
+    load: 1.149
+    estimatedShare: 0.039
     ratios:
-      oligos: 1.49
-      fructose: 0.896
-      polyols: 0.193
+      oligos: 0.971
+      fructose: 1.115
+      polyols: 0.159
       lactose: 0.008
     perServing:
-      fructan_g: 0.273
-      gos_g: 0.149
-      excessFructose_g: 0.134
+      fructan_g: 0.183
+      gos_g: 0.104
+      excessFructose_g: 0.167
       lactose_g: 0.008
       sorbitol_g: 0.007
       mannitol_g: 0.032
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.501
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

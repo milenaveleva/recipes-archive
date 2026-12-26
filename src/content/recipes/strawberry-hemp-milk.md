@@ -1,6 +1,6 @@
 ---
 title: Strawberry Hemp Milk
-description: A pink, lightly sweet plant milk made by blending strawberries and hemp seeds with water, honey and vanilla.
+description: A pink, lightly sweet plant milk made by blending strawberries and hemp seeds with water, maple syrup and vanilla.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/07/Milk-4.jpg
 imageAlt: Strawberry Hemp Milk
 source:
@@ -40,13 +40,13 @@ ingredients:
     fdcId: 170148
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp vanilla extract
@@ -60,24 +60,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 173
-    energyKj: 723
+    energyKcal: 167
+    energyKj: 697
     protein_g: 6.8
     fat_g: 10
     satFat_g: 0.9
-    carbs_g: 16.5
+    carbs_g: 14.5
     fiber_g: 2.3
-    sugar_g: 12.9
-    sodium_mg: 6
-    availableCarb_g: 14.2
+    sugar_g: 10.3
+    sodium_mg: 7
+    availableCarb_g: 12.2
   glycemic:
-    gi: 49
-    gl: 7
+    gi: 43
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 1
@@ -89,33 +89,34 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
+    score: 8
     band: high
-    nrf: 62.7
-    nr: 76.6
-    lim: 14
+    nrf: 68.8
+    nr: 80.2
+    lim: 11.3
     penalties:
-      satFat: 2.7
-      freeSugar: 11.1
+      satFat: 2.8
+      freeSugar: 8.4
       sodium: 0.2
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 64
-      - name: "honey"
-        pct: 19
+        pct: 66
+      - name: "maple syrup"
+        pct: 16
       - name: "ripe strawberries"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 79
+    manganese: 92
     vitC: 49
     copper: 42
     magnesium: 37
     phosphorus: 28
     thiamin: 23
-    zinc: 19
+    zinc: 20
+    riboflavin: 15
     niacin: 13
     iron: 11
     folate: 10
@@ -125,27 +126,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 6.623
+    load: 2.397
+    estimatedShare: 0
     ratios:
       oligos: 1.104
-      fructose: 6.064
+      fructose: 2.397
       polyols: 0
       lactose: 0.014
     perServing:
       fructan_g: 0.15
       gos_g: 0.181
-      excessFructose_g: 0.91
+      excessFructose_g: 0.36
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.705
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Atkinson 2021 GI tables
@@ -159,6 +161,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend the water, strawberries, hemp seeds, honey and vanilla on high for about 45 seconds until smooth.
+1. Blend the water, strawberries, hemp seeds, maple syrup and vanilla on high for about 45 seconds until smooth.
 2. Pour into jars and refrigerate; give it a shake before pouring, as it separates on standing.
 3. It keeps for up to 4 days in the fridge, and leftovers can be frozen in ice-cube trays for smoothies.

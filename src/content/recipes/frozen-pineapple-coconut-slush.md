@@ -24,14 +24,15 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp simple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: simple syrup
+    grams: 41.3
     milliliters: 29.5736
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 170 g pineapple
     quantity: 170
@@ -52,27 +53,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 155
-    energyKj: 648
+    energyKcal: 154
+    energyKj: 644
     protein_g: 1
     fat_g: 5.3
     satFat_g: 4.6
-    carbs_g: 29.3
+    carbs_g: 27.7
     fiber_g: 1.2
-    sugar_g: 26.4
-    sodium_mg: 8
-    availableCarb_g: 28.1
+    sugar_g: 24.8
+    sodium_mg: 23
+    availableCarb_g: 26.5
   glycemic:
-    gi: 59
-    gl: 17
+    gi: 60
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
     grade: E
-    points: 11
+    points: 10
     category: beverage
     version: "2023"
     coverage: 1
@@ -81,57 +82,59 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 5.5
-    nr: 45.7
-    lim: 40.3
+    nrf: 10.7
+    nr: 49.6
+    lim: 38.9
     penalties:
-      satFat: 14.9
-      freeSugar: 25.2
-      sodium: 0.2
+      satFat: 15
+      freeSugar: 23.3
+      sodium: 0.6
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 42
+      - name: "simple syrup"
+        pct: 41
       - name: "reduced-fat coconut milk"
         pct: 31
       - name: "pineapple"
-        pct: 27
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    vitC: 46
+    vitC: 45
     manganese: 43
-    copper: 19
+    copper: 18
   processing:
-    minimallyProcessedPct: 69
+    minimallyProcessedPct: 68.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 9.629
+    load: 2.21
+    estimatedShare: 0
     ratios:
       oligos: 0.167
-      fructose: 9.545
+      fructose: 2.21
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.041
       gos_g: 0.009
-      excessFructose_g: 1.432
+      excessFructose_g: 0.332
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.382
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -143,5 +146,5 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Pour the coconut milk into a blender, then add the simple honey and pineapple and blend until combined.
+1. Pour the coconut milk into a blender, then add the simple syrup and pineapple and blend until combined.
 2. Add plenty of ice and blend on high, pulsing as needed, until thick and frosty. Pour into glasses and serve straight away, with a paper umbrella if you have one.

@@ -129,11 +129,11 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 2 tsp garlic-flavour seasoning
+  - raw: 2 tsp low-FODMAP garlic-flavour seasoning
     group: Peanut Sauce
     quantity: 2
     unit: tsp
-    item: garlic-flavour seasoning
+    item: low-FODMAP garlic-flavour seasoning
     milliliters: 9.85784
     fdcId: 93000519
     matchConfidence: medium
@@ -276,23 +276,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.044
+    load: 1.585
+    estimatedShare: 0.756
     ratios:
-      oligos: 1.327
-      fructose: 1.051
-      polyols: 0.329
+      oligos: 1.585
+      fructose: 1.24
+      polyols: 0.342
       lactose: 0
     perServing:
-      fructan_g: 0.305
-      gos_g: 0.083
-      excessFructose_g: 0.158
+      fructan_g: 0.373
+      gos_g: 0.093
+      excessFructose_g: 0.186
       lactose_g: 0
       sorbitol_g: 0.068
       mannitol_g: 0.063
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.784
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

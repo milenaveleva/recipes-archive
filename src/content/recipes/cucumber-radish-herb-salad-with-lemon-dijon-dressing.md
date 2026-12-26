@@ -44,15 +44,15 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 2 tsp cane sugar
     group: Dressing
-    quantity: 1
+    quantity: 2
     unit: tsp
-    item: honey
+    item: cane sugar
     grams: 8
-    milliliters: 4.92892
-    fdcId: 169640
-    matchConfidence: high
+    milliliters: 9.85784
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
     group: Dressing
@@ -127,19 +127,19 @@ nutrition:
     protein_g: 2.7
     fat_g: 16.5
     satFat_g: 2.2
-    carbs_g: 8.8
+    carbs_g: 9.2
     fiber_g: 2.6
     sugar_g: 4.1
     sodium_mg: 226
     availableCarb_g: 6.2
   glycemic:
-    gi: 29
+    gi: 32
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 28
+    measuredGiPct: 32
   nutriScore:
     grade: B
     points: 1
@@ -158,13 +158,13 @@ nutrition:
     nr: 69.3
     lim: 13.4
     penalties:
-      satFat: 6
-      freeSugar: 2.2
-      sodium: 5.3
+      satFat: 5.9
+      freeSugar: 2.5
+      sodium: 5.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 64
+        pct: 63
       - name: "salted sunflower seeds"
         pct: 12
       - name: "Dijon mustard"
@@ -187,23 +187,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.6
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.744
+    estimatedShare: 0.001
     ratios:
       oligos: 0.155
-      fructose: 1.172
-      polyols: 0.35
+      fructose: 0.48
+      polyols: 0.438
       lactose: 0
     perServing:
       fructan_g: 0.037
       gos_g: 0.006
-      excessFructose_g: 0.176
+      excessFructose_g: 0.072
       lactose_g: 0
       sorbitol_g: 0.053
       mannitol_g: 0.088
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.255
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -213,6 +215,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -225,7 +228,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Shake the olive oil, lemon juice, mustard, honey and pepper together in a jar until emulsified.
+1. Shake the olive oil, lemon juice, mustard, cane sugar and pepper together in a jar until emulsified.
 2. Trim the radishes and slice them and the cucumber very thinly, with a sharp knife or a mandoline; the thinner the slices, the softer the salad.
 3. Toss the radish and cucumber with the parsley, mint and dill in a serving bowl and scatter over the sunflower seeds.
 4. Pour the dressing over just before serving so the salad stays crisp, or pass it separately at the table.

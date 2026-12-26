@@ -83,6 +83,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 50 g canned sweetcorn, drained
     group: Salad
     quantity: 50
@@ -226,20 +227,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 46.156
+    load: 43.905
+    estimatedShare: 0.027
     ratios:
-      oligos: 4.454
+      oligos: 3.062
       fructose: 43.011
       polyols: 0.894
       lactose: 0.048
     perServing:
-      fructan_g: 0.701
-      gos_g: 0.607
+      fructan_g: 0.482
+      gos_g: 0.409
       excessFructose_g: 6.452
       lactose_g: 0.048
       sorbitol_g: 0.179
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 7.569
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

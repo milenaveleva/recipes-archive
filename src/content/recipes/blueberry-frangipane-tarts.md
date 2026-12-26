@@ -1,6 +1,6 @@
 ---
 title: Blueberry Frangipane Tarts
-description: Small crustless almond tarts baked with blueberries pressed into the top, finished with a thin drizzle of honey.
+description: Small crustless almond tarts baked with blueberries pressed into the top, finished with a dusting of icing sugar.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/berry_franjipane_small.2e16d0ba.fill-720x400.png
 imageAlt: Blueberry Frangipane Tarts
 source:
@@ -34,12 +34,12 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 68 g honey
+  - raw: 68 g caster sugar
     quantity: 68
     unit: g
-    item: honey
+    item: caster sugar
     grams: 68
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -74,14 +74,15 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: baked
-  - raw: 32 g honey, to drizzle
-    quantity: 32
-    unit: g
-    item: honey
-    note: to drizzle
-    grams: 32
-    fdcId: 169640
-    matchConfidence: high
+  - raw: 2 tbsp pure icing sugar, for dusting
+    quantity: 2
+    unit: tbsp
+    item: pure icing sugar
+    note: for dusting
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 83170062
+    matchConfidence: medium
     cooking: raw
 nutrition:
   perServing:
@@ -90,22 +91,22 @@ nutrition:
     protein_g: 4
     fat_g: 16.1
     satFat_g: 2
-    carbs_g: 21
+    carbs_g: 23.1
     fiber_g: 1.8
-    sugar_g: 16.7
+    sugar_g: 18.9
     sodium_mg: 14
-    availableCarb_g: 19.1
+    availableCarb_g: 21.4
   glycemic:
-    gi: 57
-    gl: 11
+    gi: 61
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 14
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -126,41 +127,43 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 32
       - name: "almond flour"
-        pct: 31
-      - name: "honey"
-        pct: 21
+        pct: 29
+      - name: "caster sugar"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 35
     copper: 16
-    manganese: 14
-    riboflavin: 11
+    manganese: 13
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 6.072
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.288
+    estimatedShare: 1
     ratios:
-      oligos: 0.31
-      fructose: 5.917
+      oligos: 0.288
+      fructose: 0.15
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.077
-      gos_g: 0.015
-      excessFructose_g: 0.887
+      fructan_g: 0.072
+      gos_g: 0.014
+      excessFructose_g: 0.022
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.109
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -184,8 +187,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C. Oil six small loose-bottomed tart tins (or one large shallow one) and set them on a baking tray.
-2. Beat the olive oil, vanilla and 68 g of honey together with an electric mixer until smooth, then beat in the egg.
+2. Beat the olive oil, vanilla and 68 g of caster sugar together with an electric mixer until smooth, then beat in the egg.
 3. Fold in the almond flour and cornstarch until the batter is even.
 4. Divide the batter between the tins, level the tops with the back of a warm spoon and scatter the blueberries over, pressing them in lightly.
 5. Bake for about 30 minutes, until golden on top and springy when touched. Leave to settle for a few minutes before lifting the tarts out of the tins.
-6. Serve with a thin drizzle of the remaining honey.
+6. Serve with a dusting of the icing sugar.

@@ -25,13 +25,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Chocolate Baked Doughnuts
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 43 g cocoa powder, sifted
@@ -104,13 +104,14 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 68 g honey
+  - raw: 90 g powdered sugar, sifted
     group: Cocoa Doughnut Glaze
-    quantity: 68
+    quantity: 90
     unit: g
-    item: honey
-    grams: 68
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 90
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 21 g cocoa powder, sifted
@@ -146,27 +147,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 280
-    energyKj: 1172
+    energyKcal: 318
+    energyKj: 1331
     protein_g: 4.1
     fat_g: 12.5
     satFat_g: 1.8
-    carbs_g: 39.5
+    carbs_g: 48.6
     fiber_g: 2.3
-    sugar_g: 16.3
+    sugar_g: 25.2
     sodium_mg: 140
-    availableCarb_g: 37.2
+    availableCarb_g: 46.3
   glycemic:
-    gi: 64
-    gl: 24
+    gi: 65
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 81
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -177,25 +178,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.3
-    nr: 22.4
-    lim: 16.1
+    nrf: -0.4
+    nr: 19.4
+    lim: 19.8
     penalties:
-      satFat: 3.3
-      freeSugar: 10.6
-      sodium: 2.2
+      satFat: 2.9
+      freeSugar: 15
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 32
+        pct: 28
       - name: "canola oil"
-        pct: 30
-      - name: "honey"
+        pct: 27
+      - name: "sugar"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 54
+    manganese: 53
     copper: 31
     phosphorus: 18
     vitE: 14
@@ -204,32 +205,33 @@ nutrition:
     niacin: 10
     zinc: 10
   processing:
-    minimallyProcessedPct: 94.7
-    ultraProcessedPct: 5.3
+    minimallyProcessedPct: 95.4
+    ultraProcessedPct: 4.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 6.332
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.127
+    estimatedShare: 0
     ratios:
-      oligos: 0.149
-      fructose: 6.257
+      oligos: 0.127
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.016
-      gos_g: 0.029
-      excessFructose_g: 0.939
+      fructan_g: 0.012
+      gos_g: 0.026
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.038
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -253,11 +255,11 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Spray two 6-hole doughnut pans with oil.
-2. Whisk the dry ingredients (flour, cocoa, honey and the two leaveners, baking soda and baking powder) in a large bowl until uniform.
+2. Whisk the dry ingredients (flour, cocoa, sugar and the two leaveners, baking soda and baking powder) in a large bowl until uniform.
 3. In a second bowl, whisk the milk, oil, eggs and vanilla together. Pour this over the dry mix and whisk only until combined, switching to a spatula if it gets stiff (a stand mixer with the paddle works too). If the batter is very thick, loosen it with up to 120 ml more milk; cocoas vary in how much liquid they take.
 4. Spoon the batter into a piping bag with a 12 mm plain nozzle and pipe it evenly into the 12 wells.
 5. Bake for 10 to 12 minutes, until a toothpick pushed into the middle comes out with a few moist crumbs.
-6. While they bake, whisk the honey, cocoa, vanilla and 2 tablespoons of milk into a thick but runny glaze, adding a little more milk if needed.
+6. While they bake, whisk the icing sugar, cocoa, vanilla and 2 tablespoons of milk into a thick but runny glaze, adding a little more milk if needed.
 7. Rest the pans on a rack for a minute, then turn the doughnuts out onto the rack and let them cool almost completely.
 8. Dip each doughnut top-down at least halfway into the glaze, lift it, turn it right way up and set it on the rack to firm. They are best eaten the same day, as soon as possible.
 9. Instead of the glaze, the doughnuts can be rolled while still very warm in a shallow bowl of 198 g sugar mixed with 1 1/2 teaspoons cinnamon, or in 90 g sifted icing sugar.

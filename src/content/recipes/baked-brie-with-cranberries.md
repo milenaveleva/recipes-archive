@@ -33,12 +33,12 @@ ingredients:
     fdcId: 171722
     matchConfidence: high
     cooking: boiled
-  - raw: 41 g honey
-    quantity: 41
+  - raw: 55 g sugar
+    quantity: 55
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: sugar
+    grams: 55
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 65 ml water
@@ -83,24 +83,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 116
-    energyKj: 487
+    energyKcal: 122
+    energyKj: 510
     protein_g: 5.4
     fat_g: 8.5
     satFat_g: 5.3
-    carbs_g: 5
+    carbs_g: 6.4
     fiber_g: 0.3
-    sugar_g: 2.6
-    sodium_mg: 156
-    availableCarb_g: 4.7
+    sugar_g: 3.9
+    sodium_mg: 155
+    availableCarb_g: 6
   glycemic:
-    gi: 31
-    gl: 1
+    gi: 39
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 67
   nutriScore:
     grade: E
     points: 19
@@ -114,19 +114,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.6
-    nr: 30.7
-    lim: 32.3
+    nrf: -3.8
+    nr: 29.2
+    lim: 33
     penalties:
-      satFat: 22.9
-      freeSugar: 3.6
-      sodium: 5.8
+      satFat: 21.9
+      freeSugar: 5.6
+      sodium: 5.5
     coverage: 1
     energySources:
       - name: "Brie"
-        pct: 88
-      - name: "honey"
-        pct: 7
+        pct: 84
+      - name: "sugar"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -134,7 +134,7 @@ nutrition:
     calcium: 12
     vitB12: 11
   processing:
-    minimallyProcessedPct: 12.3
+    minimallyProcessedPct: 16.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -142,20 +142,22 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.339
+    load: 0.013
+    estimatedShare: 1
     ratios:
       oligos: 0.013
-      fructose: 0.332
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0.001
-      excessFructose_g: 0.133
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.004
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -167,6 +169,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
     - Tabelle di composizione degli alimenti, Aggiornamento 2019 (CREA Centro di ricerca Alimenti e Nutrizione, L. Marletta e E. Camilli)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -181,6 +184,6 @@ createdAt: "2026-12-25"
 
 1. Set a shelf in the middle of the oven and heat it to 190°C (375°F). Line a rimmed half-sheet pan with parchment and spray it lightly with oil.
 2. Put the Brie on the pan and bake for 10 to 15 minutes, until the top gives noticeably under a gentle fingertip and the centre feels melted.
-3. Meanwhile, combine the cranberries with the water, honey, rosemary and orange zest in a small saucepan. Heat to a simmer over medium, stirring frequently, and cook 6–8 minutes, until roughly half of the berries have popped.
+3. Meanwhile, combine the cranberries with the water, sugar, rosemary and orange zest in a small saucepan. Heat to a simmer over medium, stirring frequently, and cook 6–8 minutes, until roughly half of the berries have popped.
 4. Slide a wide spatula under the hot cheese and move it to a serving plate. Fish out the orange zest, spoon the sauce over the top, scatter on the almonds and serve with crackers or sliced baguette.
 5. For a festive garnish, brush small rosemary sprigs with beaten egg white, roll them in superfine sugar and shake off the excess.

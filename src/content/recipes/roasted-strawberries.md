@@ -25,29 +25,29 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: baked
-  - raw: 27 g honey
-    quantity: 27
+  - raw: 36 g sugar
+    quantity: 36
     unit: g
-    item: honey
-    grams: 27
-    fdcId: 169640
+    item: sugar
+    grams: 36
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 47
-    energyKj: 195
+    energyKcal: 54
+    energyKj: 225
     protein_g: 0.8
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 11.5
+    carbs_g: 13.2
     fiber_g: 2.3
-    sugar_g: 8.3
+    sugar_g: 10.1
     sodium_mg: 1
-    availableCarb_g: 9.2
+    availableCarb_g: 11
   glycemic:
-    gi: 46
-    gl: 4
+    gi: 50
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
@@ -66,19 +66,19 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 136.9
-    nr: 149.1
-    lim: 12.2
+    nrf: 125.3
+    nr: 142.3
+    lim: 16.9
     penalties:
       satFat: 0.2
-      freeSugar: 11.9
+      freeSugar: 16.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "strawberries"
-        pct: 78
-      - name: "honey"
-        pct: 22
+        pct: 68
+      - name: "sugar"
+        pct: 32
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -90,28 +90,30 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.718
+    load: 1.28
+    estimatedShare: 0
     ratios:
       oligos: 0
-      fructose: 1.718
+      fructose: 1.28
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.687
+      excessFructose_g: 0.512
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.512
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -126,7 +128,7 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 220°C (425°F) with a rack in its hottest spot.
 2. Hull the strawberries and halve or quarter only the very big ones; they shrink a lot as they roast, so keep the pieces chunky.
-3. Spread them out in a large roasting tin with room between them, sprinkle with the honey and toss.
+3. Spread them out in a large roasting tin with room between them, sprinkle with the sugar and toss.
 4. Roast for 20 to 25 minutes, shaking the tin halfway, until the berries have released plenty of juice and it has thickened and lightly caramelised.
 5. Use warm, at room temperature or cold. They keep in a sealed container in the fridge for 3 days.
 6. Taste a berry before you buy if you can: sweet, ripe fruit makes all the difference here.

@@ -132,6 +132,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 30 ml lime juice
     quantity: 30
     unit: ml
@@ -227,20 +228,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.739
+    load: 11.783
+    estimatedShare: 0.06
     ratios:
-      oligos: 12.966
-      fructose: 1.54
+      oligos: 11.783
+      fructose: 1.562
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 2.362
-      gos_g: 0.565
-      excessFructose_g: 0.231
+      fructan_g: 2.174
+      gos_g: 0.406
+      excessFructose_g: 0.234
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.815
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

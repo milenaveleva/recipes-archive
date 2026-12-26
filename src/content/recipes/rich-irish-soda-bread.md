@@ -43,13 +43,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tbsp honey
-    quantity: 1.5
+  - raw: 3 tbsp sugar
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp caraway seeds
@@ -106,19 +106,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 174
-    energyKj: 729
+    energyKcal: 182
+    energyKj: 760
     protein_g: 2.9
     fat_g: 5.5
     satFat_g: 0.9
-    carbs_g: 30
+    carbs_g: 31.8
     fiber_g: 1.5
-    sugar_g: 8.4
+    sugar_g: 10.2
     sodium_mg: 116
-    availableCarb_g: 28.5
+    availableCarb_g: 30.3
   glycemic:
-    gi: 63
-    gl: 18
+    gi: 64
+    gl: 19
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -126,7 +126,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -137,19 +137,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.8
-    nr: 22
-    lim: 8.2
+    nrf: 11.1
+    nr: 21
+    lim: 9.8
     penalties:
-      satFat: 2.6
-      freeSugar: 2.7
-      sodium: 2.9
+      satFat: 2.5
+      freeSugar: 4.6
+      sodium: 2.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 51
+        pct: 49
       - name: "olive oil"
-        pct: 21
+        pct: 20
       - name: "raisins"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,32 +160,33 @@ nutrition:
     vitB6: 11
     copper: 10
   processing:
-    minimallyProcessedPct: 95.7
-    ultraProcessedPct: 4.3
+    minimallyProcessedPct: 95.9
+    ultraProcessedPct: 4.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.376
+    load: 2.31
+    estimatedShare: 0
     ratios:
-      oligos: 0.195
-      fructose: 3.278
+      oligos: 0.178
+      fructose: 2.309
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.02
-      gos_g: 0.029
-      excessFructose_g: 0.492
+      fructan_g: 0.018
+      gos_g: 0.027
+      excessFructose_g: 0.346
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.391
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -209,7 +210,7 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 190°C (375°F) with a rack in the middle and line a rimmed baking sheet with baking paper.
 2. Stir the lemon juice into the oat milk and leave it for 5 minutes to thicken a little.
-3. In a mixing bowl, whisk the flour, honey, caraway seeds, baking powder and baking soda, then toss the raisins through.
+3. In a mixing bowl, whisk the flour, sugar, caraway seeds, baking powder and baking soda, then toss the raisins through.
 4. Stir in the beaten egg with a large spatula, then pour in the soured milk and olive oil gradually, stirring until a sticky dough forms with no dry flour hiding at the bottom.
 5. Scrape the dough onto the baking sheet in one mound and, with wet hands, shape it into a flat round about 15 to 17 cm (6 to 7 inches) wide. Cut a deep cross across the top with a serrated knife, running right to the edges.
 6. Bake for 30 to 35 minutes, until lightly browned and hollow-sounding when tapped underneath. Cool on the sheet for 5 minutes, then on a rack. Serve warm or at room temperature.

@@ -25,14 +25,14 @@ ingredients:
     fdcId: 167758
     matchConfidence: high
     cooking: baked
-  - raw: 150 g honey
+  - raw: 150 g cane sugar
     group: Rhubarb
     quantity: 150
     unit: g
-    item: honey
+    item: cane sugar
     grams: 150
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: baked
   - raw: 16 g cornstarch
     group: Rhubarb
@@ -111,14 +111,14 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 50 g honey
+  - raw: 50 g cane sugar
     group: Topping
     quantity: 50
     unit: g
-    item: honey
+    item: cane sugar
     grams: 50
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: baked
   - raw: ½ tsp vanilla extract
     group: Topping
@@ -147,22 +147,22 @@ nutrition:
     protein_g: 6.5
     fat_g: 15.1
     satFat_g: 1.8
-    carbs_g: 38.1
-    fiber_g: 4.2
-    sugar_g: 22.3
-    sodium_mg: 7
-    availableCarb_g: 34
+    carbs_g: 42.5
+    fiber_g: 4.1
+    sugar_g: 26.7
+    sodium_mg: 6
+    availableCarb_g: 38.4
   glycemic:
-    gi: 55
-    gl: 19
-    giBand: low
-    glBand: medium
+    gi: 59
+    gl: 22
+    giBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 85
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: general
     version: "2023"
     coverage: 1
@@ -178,53 +178,55 @@ nutrition:
     nr: 35.2
     lim: 16.9
     penalties:
-      satFat: 3.1
-      freeSugar: 13.7
+      satFat: 2.9
+      freeSugar: 15.6
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 25
+      - name: "cane sugar"
+        pct: 30
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 19
       - name: "hulled hemp seeds"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 52
+    manganese: 51
     vitK: 31
-    copper: 28
+    copper: 27
     magnesium: 26
     vitE: 14
     phosphorus: 13
-    zinc: 12
     thiamin: 11
     potassium: 11
     iron: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 9.219
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.944
+    estimatedShare: 0.377
     ratios:
-      oligos: 0.972
-      fructose: 8.73
+      oligos: 0.944
+      fructose: 0.08
       polyols: 0
       lactose: 0.007
     perServing:
-      fructan_g: 0.15
-      gos_g: 0.136
-      excessFructose_g: 1.309
+      fructan_g: 0.143
+      gos_g: 0.134
+      excessFructose_g: 0.012
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.296
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -255,8 +257,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and line a 23 cm square baking tin with baking paper.
-2. In a large bowl, toss the rhubarb with the honey, cornstarch, ginger, vanilla and cinnamon until coated, then scrape it into the tin.
-3. Without washing the bowl, mix the oats, hemp seeds, walnuts, olive oil, honey, vanilla and cinnamon for the topping.
+2. In a large bowl, toss the rhubarb with the cane sugar, cornstarch, ginger, vanilla and cinnamon until coated, then scrape it into the tin.
+3. Without washing the bowl, mix the oats, hemp seeds, walnuts, olive oil, cane sugar, vanilla and cinnamon for the topping.
 4. Scatter the topping evenly over the rhubarb and bake for 45–55 minutes, until the top is golden and the fruit is bubbling and thick.
 5. Let it cool for at least 10 minutes; it is good warm, at room temperature or cold.
 6. Covered, it keeps for a day at room temperature or up to 4 days in the fridge.

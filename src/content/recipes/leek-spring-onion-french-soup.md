@@ -70,10 +70,10 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: fried
-  - raw: 2 litres vegetable stock
+  - raw: 2 litres low-FODMAP vegetable stock
     quantity: 2
     unit: litres
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 1868.2
     milliliters: 2000
     fdcId: 171583
@@ -205,20 +205,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 13.881
+    load: 10.183
+    estimatedShare: 0.01
     ratios:
-      oligos: 13.386
+      oligos: 10.183
       fructose: 0.989
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.583
-      gos_g: 0.138
+      fructan_g: 1.954
+      gos_g: 0.127
       excessFructose_g: 0.148
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.229
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

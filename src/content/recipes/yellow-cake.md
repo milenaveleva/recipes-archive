@@ -42,12 +42,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 248 g honey
-    quantity: 248
+  - raw: 330 g granulated sugar
+    quantity: 330
     unit: g
-    item: honey
-    grams: 248
-    fdcId: 169640
+    item: granulated sugar
+    grams: 330
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -79,19 +79,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 167
-    energyKj: 698
+    energyKcal: 189
+    energyKj: 789
     protein_g: 2.2
     fat_g: 8.4
     satFat_g: 1.3
-    carbs_g: 21.7
+    carbs_g: 26.9
     fiber_g: 0.6
-    sugar_g: 8.9
-    sodium_mg: 55
-    availableCarb_g: 21
+    sugar_g: 14.2
+    sodium_mg: 54
+    availableCarb_g: 26.3
   glycemic:
-    gi: 64
-    gl: 13
+    gi: 65
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -99,7 +99,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -110,52 +110,53 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.8
-    nr: 17.4
-    lim: 15.6
+    nrf: -4.3
+    nr: 15.1
+    lim: 19.4
     penalties:
-      satFat: 4
-      freeSugar: 10.2
-      sodium: 1.4
+      satFat: 3.6
+      freeSugar: 14.6
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 37
-      - name: "brown rice flour"
         pct: 33
-      - name: "honey"
-        pct: 19
+      - name: "brown rice flour"
+        pct: 29
+      - name: "granulated sugar"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 27
   processing:
-    minimallyProcessedPct: 97.3
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.374
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.055
+    estimatedShare: 0
     ratios:
-      oligos: 0.066
-      fructose: 1.341
+      oligos: 0.055
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.006
-      gos_g: 0.014
-      excessFructose_g: 0.536
+      fructan_g: 0.004
+      gos_g: 0.013
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.017
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -179,7 +180,7 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the centre of the oven and heat it to 180°C (350°F). Spray two 20 or 23 cm round cake tins with oil, line the bases with parchment circles and spray the paper too.
 2. Whisk the flour and baking powder together in a medium bowl and set aside.
-3. In a large bowl, beat the olive oil and honey with an electric mixer on medium-high for about 3 minutes, until pale and thick, scraping the bowl down once or twice. Beat in the vanilla, then the eggs one by one, letting each blend in fully before adding the next.
+3. In a large bowl, beat the olive oil and sugar with an electric mixer on medium-high for about 3 minutes, until pale and thick, scraping the bowl down once or twice. Beat in the vanilla, then the eggs one by one, letting each blend in fully before adding the next.
 4. Add the flour mixture in four parts, alternating with the oat milk and starting and finishing with flour, beating briefly after each until just smooth. Share the batter evenly between the tins.
 5. Bake for 25 to 35 minutes, until a toothpick pushed into the centre comes out with only a few moist crumbs and the edges have started to shrink from the tins. Both tin sizes bake in about the same time; the larger ones just give thinner layers.
 6. Cool in the tins on racks for 10 minutes, then turn the layers out onto the racks, peel off the paper and let them cool completely before filling and frosting. Wrapped well in cling film, they keep at room temperature for a day.

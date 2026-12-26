@@ -68,10 +68,10 @@ ingredients:
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
-  - raw: 1/2 tsp garlic powder
+  - raw: 1/2 tsp low-FODMAP garlic powder
     quantity: 0.5
     unit: tsp
-    item: garlic powder
+    item: low-FODMAP garlic powder
     grams: 1.6
     milliliters: 2.46446
     fdcId: 171325
@@ -96,13 +96,13 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp low-sodium soy sauce
@@ -134,24 +134,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 408
+    energyKcal: 103
+    energyKj: 430
     protein_g: 1.1
     fat_g: 7.7
     satFat_g: 1.1
-    carbs_g: 6.8
+    carbs_g: 8
     fiber_g: 1.5
-    sugar_g: 4.3
+    sugar_g: 5.5
     sodium_mg: 76
-    availableCarb_g: 5.2
+    availableCarb_g: 6.3
   glycemic:
-    gi: 35
-    gl: 2
+    gi: 42
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 11
   nutriScore:
     grade: B
     points: 2
@@ -165,21 +165,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 64.8
-    nr: 77.8
-    lim: 13
+    nrf: 59.2
+    nr: 73.9
+    lim: 14.7
     penalties:
-      satFat: 5.7
-      freeSugar: 4
-      sodium: 3.4
+      satFat: 5.4
+      freeSugar: 6.1
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 31
+        pct: 29
       - name: "toasted sesame oil"
-        pct: 31
-      - name: "green cabbage"
-        pct: 8
+        pct: 29
+      - name: "light brown sugar"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -187,32 +187,33 @@ nutrition:
     vitK: 32
     vitA: 13
   processing:
-    minimallyProcessedPct: 99
+    minimallyProcessedPct: 99.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.563
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.464
+    estimatedShare: 0.078
     ratios:
-      oligos: 0.713
-      fructose: 0.988
-      polyols: 0.218
+      oligos: 0.3
+      fructose: 0.346
+      polyols: 0.118
       lactose: 0
     perServing:
-      fructan_g: 0.128
-      gos_g: 0.024
-      excessFructose_g: 0.148
+      fructan_g: 0.049
+      gos_g: 0.019
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0.024
       mannitol_g: 0.02
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.164
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -230,6 +231,6 @@ updatedAt: "2026-12-25"
 ## Method
 
 1. Toss the cabbage, carrot, pepper strips, spring onion greens and coriander together in a large bowl.
-2. In a small non-reactive bowl, whisk the rice vinegar with the garlic powder until it dissolves, then whisk in both oils, the honey and the soy sauce. Taste and add chili oil until it has the heat you like.
+2. In a small non-reactive bowl, whisk the rice vinegar with the garlic powder until it dissolves, then whisk in both oils, the brown sugar and the soy sauce. Taste and add chili oil until it has the heat you like.
 3. Pour over only as much dressing as it takes to coat the vegetables lightly and evenly, and toss well. Scatter a few sesame seeds, or chopped toasted peanuts, on top just before serving.
 4. The slaw is crunchiest within a few hours, but it will keep in the fridge overnight if you hold back the topping.

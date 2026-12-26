@@ -48,12 +48,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 1/4 tsp vanilla extract
@@ -94,27 +94,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 68
-    energyKj: 283
+    energyKcal: 74
+    energyKj: 310
     protein_g: 1.6
     fat_g: 3.3
     satFat_g: 1
-    carbs_g: 8.7
+    carbs_g: 10.2
     fiber_g: 1.1
-    sugar_g: 3.2
+    sugar_g: 4.7
     sodium_mg: 31
-    availableCarb_g: 7.6
+    availableCarb_g: 9.1
   glycemic:
-    gi: 61
-    gl: 5
+    gi: 63
+    gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: D
-    points: 13
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -125,53 +125,54 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.1
-    nr: 33.3
-    lim: 18.2
+    nrf: 9.6
+    nr: 30.2
+    lim: 20.7
     penalties:
-      satFat: 7.3
-      freeSugar: 8.9
-      sodium: 2
+      satFat: 6.7
+      freeSugar: 12.2
+      sodium: 1.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 28
+        pct: 25
+      - name: "sugar"
+        pct: 21
       - name: "hazelnuts"
-        pct: 23
-      - name: "dark chocolate chips"
-        pct: 20
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 20
     copper: 17
   processing:
-    minimallyProcessedPct: 79.7
-    ultraProcessedPct: 20.3
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 18.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.429
+    load: 0.082
+    estimatedShare: 0.743
     ratios:
-      oligos: 0.084
-      fructose: 0.387
+      oligos: 0.082
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.019
-      gos_g: 0.007
-      excessFructose_g: 0.155
+      fructan_g: 0.018
+      gos_g: 0.006
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.025
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -192,7 +193,7 @@ updatedAt: "2026-12-25"
 
 1. Heat the oven to 180 °C with racks in the upper and lower thirds and line two baking sheets with baking paper.
 2. Whisk the flour, cocoa and baking soda in a small bowl.
-3. Using an electric mixer, beat the eggs with the honey, vanilla and almond extract in a large bowl. Mix in the dry ingredients a little at a time, then add the hazelnuts and chocolate and mix until evenly combined.
+3. Using an electric mixer, beat the eggs with the sugar, vanilla and almond extract in a large bowl. Mix in the dry ingredients a little at a time, then add the hazelnuts and chocolate and mix until evenly combined.
 4. Halve the dough and shape each half into a long log almost the length of one of the trays, leaving space between them, then press them down slightly.
 5. Bake for about 25 minutes, until firm and dry on the surface, and let the logs cool on the tray set on a rack.
 6. With a sharp straight-edged knife, slice the logs slightly on the diagonal into 12 mm pieces. Lay them cut side down across both trays.

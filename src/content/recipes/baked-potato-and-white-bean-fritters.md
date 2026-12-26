@@ -26,6 +26,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 3 scallions, thinly sliced
     quantity: 3
     item: scallions
@@ -158,23 +159,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.406
+    load: 3.324
+    estimatedShare: 0
     ratios:
-      oligos: 4.202
-      fructose: 0.408
-      polyols: 0
+      oligos: 3.324
+      fructose: 0.358
+      polyols: 0.002
       lactose: 0
     perServing:
-      fructan_g: 0.767
-      gos_g: 0.233
-      excessFructose_g: 0.061
+      fructan_g: 0.594
+      gos_g: 0.209
+      excessFructose_g: 0.054
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.857
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

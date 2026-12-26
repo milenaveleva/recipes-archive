@@ -33,12 +33,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -60,19 +60,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 66
-    energyKj: 274
+    energyKcal: 74
+    energyKj: 311
     protein_g: 0.8
     fat_g: 2.7
     satFat_g: 0.4
-    carbs_g: 9.9
+    carbs_g: 12
     fiber_g: 0.3
-    sugar_g: 3.4
+    sugar_g: 5.5
     sodium_mg: 3
-    availableCarb_g: 9.6
+    availableCarb_g: 11.7
   glycemic:
-    gi: 64
-    gl: 6
+    gi: 66
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
@@ -80,7 +80,7 @@ nutrition:
     measuredGiPct: 100
   nutriScore:
     grade: D
-    points: 13
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -91,21 +91,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.4
-    nr: 15.1
-    lim: 13.7
+    nrf: -4.7
+    nr: 13
+    lim: 17.7
     penalties:
-      satFat: 3.2
-      freeSugar: 10.4
-      sodium: 0.2
+      satFat: 2.8
+      freeSugar: 14.8
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 45
+        pct: 40
+      - name: "sugar"
+        pct: 29
       - name: "olive oil"
-        pct: 32
-      - name: "honey"
-        pct: 19
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -116,27 +116,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.546
+    load: 0.017
+    estimatedShare: 0
     ratios:
       oligos: 0.017
-      fructose: 0.537
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.005
-      excessFructose_g: 0.215
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.005
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -152,10 +153,10 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. In a stand mixer with the paddle, or with a hand mixer, beat the olive oil and honey on medium-high for about 3 minutes until thick and well blended, scraping the bowl once or twice. Beat in the vanilla, then the egg, scraping down again.
+1. In a stand mixer with the paddle, or with a hand mixer, beat the olive oil and sugar on medium-high for about 3 minutes until thick and well blended, scraping the bowl once or twice. Beat in the vanilla, then the egg, scraping down again.
 2. Stop the mixer, add a third of the flour, then mix on low while adding the rest gradually, just until the dough comes together. Pat it into a very flat disc, wrap it and chill for at least an hour, until firm enough to roll (it can stay overnight, but rolls best just chilled).
 3. Heat the oven to 180°C (350°F) with racks in the upper and lower thirds, and line two baking sheets with baking paper.
-4. Roll the dough out 6 mm thick on lightly floured baking paper, flouring the pin too. Cut out shapes and set them 4 cm apart on the sheets. Sprinkle with coloured or plain honey now, or leave them bare if you plan to ice them.
+4. Roll the dough out 6 mm thick on lightly floured baking paper, flouring the pin too. Cut out shapes and set them 4 cm apart on the sheets. Sprinkle with coloured or plain sugar now, or leave them bare if you plan to ice them.
 5. Bake for 8 to 10 minutes, just until the edges turn pale gold. Slide the paper onto racks and let the cookies cool completely. Let the sheets cool before baking the next batch.
 6. Stored airtight at room temperature, they keep for up to a month.
 7. Bake cookies of a similar size together on each sheet so they are all done at the same time.

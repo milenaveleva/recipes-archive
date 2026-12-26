@@ -24,12 +24,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tbsp fine cornmeal
@@ -114,27 +114,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 143
-    energyKj: 598
+    energyKcal: 153
+    energyKj: 639
     protein_g: 1.8
     fat_g: 6.6
     satFat_g: 1.4
-    carbs_g: 20
+    carbs_g: 22.4
     fiber_g: 1.5
-    sugar_g: 9.7
+    sugar_g: 12.1
     sodium_mg: 31
-    availableCarb_g: 18.6
+    availableCarb_g: 20.9
   glycemic:
-    gi: 64
-    gl: 12
+    gi: 65
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 68
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
     coverage: 0.98
@@ -143,50 +143,52 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 11.1
-    nr: 24.2
-    lim: 13.2
+    nrf: 7
+    nr: 22.5
+    lim: 15.5
     penalties:
-      satFat: 4.7
-      freeSugar: 7.5
-      sodium: 1
+      satFat: 4.4
+      freeSugar: 10.2
+      sodium: 0.9
     coverage: 0.98
     energySources:
       - name: "brown rice flour"
-        pct: 27
+        pct: 25
       - name: "olive oil"
-        pct: 21
-      - name: "macadamia nuts"
-        pct: 14
+        pct: 20
+      - name: "sugar"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 24
   processing:
-    minimallyProcessedPct: 95.9
-    ultraProcessedPct: 4.1
+    minimallyProcessedPct: 96.2
+    ultraProcessedPct: 3.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.68
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.125
+    estimatedShare: 0.578
     ratios:
-      oligos: 0.131
-      fructose: 1.615
+      oligos: 0.125
+      fructose: 0.021
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.026
-      gos_g: 0.012
-      excessFructose_g: 0.242
+      fructan_g: 0.024
+      gos_g: 0.011
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.038
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -213,7 +215,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set two shelves in the upper and lower thirds of the oven and heat it to 165°C (325°F). Line two large baking trays with baking paper.
-2. In a stand mixer with the paddle, mix the flour, honey, cornmeal and baking powder. With the mixer on medium, drizzle in the olive oil and keep mixing for about 2 minutes, until the mixture looks like damp crumbs.
+2. In a stand mixer with the paddle, mix the flour, sugar, cornmeal and baking powder. With the mixer on medium, drizzle in the olive oil and keep mixing for about 2 minutes, until the mixture looks like damp crumbs.
 3. Turn the speed down and add the eggs one by one, mixing each in fully, until a firm dough forms. Add the nuts, dried fruit, coconut and ginger and mix them in; if the machine struggles for the machine, turn it out and knead the fruit and nuts through by hand.
 4. Halve the dough and roll each half into a log about 30 cm long. Set both logs on one tray, well apart, and flatten them to about 5 cm wide.
 5. Bake for 35 to 45 minutes, until golden, dry on the surface and firm when pressed. Leave the logs on the tray on a rack until completely cold, which can take half an hour; cutting them warm makes them crumble.

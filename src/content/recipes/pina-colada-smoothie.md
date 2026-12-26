@@ -60,13 +60,13 @@ ingredients:
     fdcId: 2262075
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 130 g ice
@@ -79,27 +79,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 336
-    energyKj: 1406
+    energyKcal: 324
+    energyKj: 1354
     protein_g: 3.9
     fat_g: 15.6
     satFat_g: 11.3
-    carbs_g: 50.3
+    carbs_g: 46.2
     fiber_g: 4.2
-    sugar_g: 36.1
-    sodium_mg: 132
-    availableCarb_g: 46.1
+    sugar_g: 30.8
+    sodium_mg: 133
+    availableCarb_g: 42
   glycemic:
-    gi: 51
-    gl: 23
+    gi: 47
+    gl: 20
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 78
   nutriScore:
     grade: D
-    points: 9
+    points: 8
     category: beverage
     version: "2023"
     coverage: 1
@@ -108,64 +108,65 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 51.5
-    lim: 31.3
+    score: 3
+    band: low
+    nrf: 24.9
+    nr: 54.1
+    lim: 29.2
     penalties:
-      satFat: 16.8
-      freeSugar: 12.8
-      sodium: 1.7
+      satFat: 17.5
+      freeSugar: 10
+      sodium: 1.8
     coverage: 1
     energySources:
+      - name: "coconut yogurt"
+        pct: 26
       - name: "pineapple"
         pct: 25
-      - name: "coconut yogurt"
-        pct: 25
-      - name: "honey"
-        pct: 19
+      - name: "maple syrup"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 110
     vitC: 88
-    manganese: 85
-    copper: 42
-    magnesium: 19
+    copper: 41
+    riboflavin: 25
+    magnesium: 20
+    calcium: 18
     selenium: 18
-    calcium: 16
-    thiamin: 15
+    thiamin: 16
     vitB6: 13
     iron: 12
-    pantothenicAcid: 10
     folate: 10
   processing:
-    minimallyProcessedPct: 54.4
-    ultraProcessedPct: 31.3
+    minimallyProcessedPct: 52.7
+    ultraProcessedPct: 32.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 12.285
+    load: 4.29
+    estimatedShare: 0
     ratios:
       oligos: 0.612
-      fructose: 11.625
+      fructose: 4.29
       polyols: 0
       lactose: 0.708
     perServing:
       fructan_g: 0.121
       gos_g: 0.063
-      excessFructose_g: 1.744
+      excessFructose_g: 0.644
       lactose_g: 0.708
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.535
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
@@ -180,4 +181,4 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Put everything in a blender and blend for about a minute until smooth and frothy, then pour into a tall glass.
-2. With frozen pineapple, leave out the ice. A handful of baby spinach can go in too, and the honey can be skipped if the fruit is very sweet.
+2. With frozen pineapple, leave out the ice. A handful of baby spinach can go in too, and the maple syrup can be skipped if the fruit is very sweet.

@@ -42,20 +42,21 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar, firmly packed
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs, at room temperature
@@ -100,22 +101,22 @@ nutrition:
     protein_g: 2
     fat_g: 9.5
     satFat_g: 3
-    carbs_g: 17.3
+    carbs_g: 22.1
     fiber_g: 1.1
-    sugar_g: 10.7
+    sugar_g: 15.6
     sodium_mg: 13
-    availableCarb_g: 16.2
+    availableCarb_g: 21
   glycemic:
-    gi: 60
-    gl: 10
+    gi: 63
+    gl: 13
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 61
   nutriScore:
     grade: E
-    points: 20
+    points: 23
     category: general
     version: "2023"
     coverage: 1
@@ -130,49 +131,50 @@ nutrition:
     nr: 21
     lim: 23.1
     penalties:
-      satFat: 9.3
-      freeSugar: 13.4
-      sodium: 0.4
+      satFat: 8.2
+      freeSugar: 17.3
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 30
+        pct: 26
       - name: "dark chocolate"
-        pct: 22
-      - name: "honey"
-        pct: 18
+        pct: 19
+      - name: "light brown sugar"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 18
+    copper: 17
     manganese: 17
   processing:
-    minimallyProcessedPct: 70.3
-    ultraProcessedPct: 29.7
+    minimallyProcessedPct: 73.7
+    ultraProcessedPct: 26.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.261
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.013
+    estimatedShare: 0
     ratios:
       oligos: 0.013
-      fructose: 1.254
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.004
-      excessFructose_g: 0.502
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.004
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

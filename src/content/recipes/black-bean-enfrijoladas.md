@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 onion
     group: Spiced black bean sauce
     quantity: 1
@@ -214,20 +215,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.135
+    load: 13.251
+    estimatedShare: 0.001
     ratios:
-      oligos: 14.094
-      fructose: 0.029
+      oligos: 13.251
+      fructose: 0.025
       polyols: 0
       lactose: 0.053
     perServing:
-      fructan_g: 2.559
-      gos_g: 0.496
+      fructan_g: 2.427
+      gos_g: 0.386
       excessFructose_g: 0.004
       lactose_g: 0.053
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.869
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

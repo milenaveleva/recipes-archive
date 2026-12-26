@@ -15,13 +15,13 @@ course: Sauce
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 120 ml honey
+  - raw: 120 ml maple syrup
     quantity: 120
     unit: ml
-    item: honey
-    grams: 171.9
+    item: maple syrup
+    grams: 162.3
     milliliters: 120
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp wholegrain mustard
@@ -44,27 +44,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 87
-    energyKj: 365
-    protein_g: 1.2
+    energyKcal: 75
+    energyKj: 312
+    protein_g: 1.1
     fat_g: 1.6
     satFat_g: 0.1
-    carbs_g: 18.3
-    fiber_g: 0.4
-    sugar_g: 18.1
-    sodium_mg: 295
-    availableCarb_g: 18
+    carbs_g: 14.2
+    fiber_g: 0.3
+    sugar_g: 12.7
+    sodium_mg: 296
+    availableCarb_g: 13.9
   glycemic:
-    gi: 60
-    gl: 11
-    giBand: medium
-    glBand: medium
+    gi: 53
+    gl: 7
+    giBand: low
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
     grade: E
-    points: 26
+    points: 22
     category: general
     version: "2023"
     coverage: 0.79
@@ -75,46 +75,51 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -40.1
-    nr: 15.8
-    lim: 55.9
+    nrf: -29.4
+    nr: 21.6
+    lim: 51
     penalties:
-      satFat: 0.7
-      freeSugar: 40.5
-      sodium: 14.7
+      satFat: 0.9
+      freeSugar: 32.9
+      sodium: 17.3
     coverage: 0.79
     energySources:
-      - name: "honey"
-        pct: 75
+      - name: "maple syrup"
+        pct: 71
       - name: "Dijon mustard"
-        pct: 13
+        pct: 15
       - name: "wholegrain mustard"
-        pct: 12
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 29
+    riboflavin: 20
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.789
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.001
+    estimatedShare: 1
     ratios:
       oligos: 0
-      fructose: 2.788
+      fructose: 0
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 1.115
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -131,7 +136,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put the honey and both mustards in a bowl and whisk until smooth and evenly blended.
+1. Put the syrup and both mustards in a bowl and whisk until smooth and evenly blended.
 2. Brush it over salmon, tofu or vegetables before roasting as a glaze, or spoon it alongside as a sauce once they are cooked.
 3. It keeps in a sealed jar in the fridge for up to a week, though it takes so little time that it is easy to mix just before you need it.
 4. The two mustards together give the sauce both texture and bite, so use both rather than doubling one of them.

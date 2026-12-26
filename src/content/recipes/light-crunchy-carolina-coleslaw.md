@@ -84,12 +84,12 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: raw
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp celery seed
@@ -128,24 +128,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 77
-    energyKj: 322
+    energyKcal: 81
+    energyKj: 338
     protein_g: 0.6
     fat_g: 6.3
     satFat_g: 0.5
-    carbs_g: 4.8
+    carbs_g: 5.7
     fiber_g: 1.1
-    sugar_g: 3.1
+    sugar_g: 4
     sodium_mg: 25
-    availableCarb_g: 3.7
+    availableCarb_g: 4.6
   glycemic:
-    gi: 36
-    gl: 1
+    gi: 43
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 60
   nutriScore:
     grade: A
     points: 0
@@ -159,21 +159,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 63.9
-    nr: 72.2
-    lim: 8.3
+    nrf: 58.6
+    nr: 68.8
+    lim: 10.2
     penalties:
-      satFat: 3
-      freeSugar: 3.9
-      sodium: 1.4
+      satFat: 2.9
+      freeSugar: 5.9
+      sodium: 1.3
     coverage: 0.97
     energySources:
       - name: "canola oil"
-        pct: 71
+        pct: 68
+      - name: "sugar"
+        pct: 11
       - name: "red cabbage"
-        pct: 7
-      - name: "honey"
-        pct: 7
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -185,27 +185,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.964
+    load: 0.31
+    estimatedShare: 0.04
     ratios:
       oligos: 0.102
-      fructose: 0.738
-      polyols: 0.175
+      fructose: 0.2
+      polyols: 0.109
       lactose: 0
     perServing:
       fructan_g: 0.015
       gos_g: 0.005
-      excessFructose_g: 0.111
+      excessFructose_g: 0.03
       lactose_g: 0
       sorbitol_g: 0.022
       mannitol_g: 0.013
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.085
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -213,6 +214,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -225,6 +227,6 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Put both cabbages, the carrots and the pepper strips into a large bowl and toss them together.
-2. For the dressing, whisk the vinegar, canola oil, honey, celery seed, mustard and tarragon in a small bowl, then season it well with pepper to taste.
+2. For the dressing, whisk the vinegar, canola oil, sugar, celery seed, mustard and tarragon in a small bowl, then season it well with pepper to taste.
 3. Pour the dressing over the vegetables a little at a time, tossing as you go, until everything is coated but not swimming; there may be some dressing left over.
 4. It can be eaten straight away but tastes better after resting 30 minutes to an hour, and it keeps overnight in a sealed container in the fridge. Serve cool rather than fridge-cold.

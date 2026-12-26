@@ -41,12 +41,12 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp vanilla extract
@@ -77,29 +77,39 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
+  - raw: 1 tbsp powdered sugar, for dusting
+    quantity: 1
+    unit: tbsp
+    item: powdered sugar
+    note: for dusting
+    grams: 6.3
+    milliliters: 14.7868
+    fdcId: 169656
+    matchConfidence: high
+    cooking: raw
 nutrition:
   perServing:
-    energyKcal: 229
-    energyKj: 959
+    energyKcal: 245
+    energyKj: 1027
     protein_g: 9.8
     fat_g: 9.9
     satFat_g: 1.8
-    carbs_g: 25.2
+    carbs_g: 29.1
     fiber_g: 2.6
-    sugar_g: 8.4
+    sugar_g: 12.4
     sodium_mg: 239
-    availableCarb_g: 22.5
+    availableCarb_g: 26.5
   glycemic:
-    gi: 65
-    gl: 15
+    gi: 66
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -108,27 +118,27 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.7
-    nr: 39.6
-    lim: 14.9
+    score: 2
+    band: poor
+    nrf: 19.7
+    nr: 36.8
+    lim: 17.1
     penalties:
-      satFat: 3.9
-      freeSugar: 6.4
-      sodium: 4.5
+      satFat: 3.7
+      freeSugar: 9.2
+      sodium: 4.2
     coverage: 1
     energySources:
       - name: "whole-wheat sandwich bread"
-        pct: 47
+        pct: 44
       - name: "plant-based cooking cream"
-        pct: 27
+        pct: 25
       - name: "eggs"
-        pct: 16
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 45
+    manganese: 44
     selenium: 34
     vitE: 24
     copper: 18
@@ -139,35 +149,35 @@ nutrition:
     phosphorus: 13
     niacin: 12
     zinc: 11
-    iron: 10
     magnesium: 10
   processing:
-    minimallyProcessedPct: 26.3
-    ultraProcessedPct: 73.7
+    minimallyProcessedPct: 31.2
+    ultraProcessedPct: 68.8
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.399
+    load: 3.23
+    estimatedShare: 0
     ratios:
-      oligos: 1.489
-      fructose: 5.652
+      oligos: 1.4
+      fructose: 3.23
       polyols: 0
       lactose: 0.004
     perServing:
-      fructan_g: 0.143
-      gos_g: 0.218
-      excessFructose_g: 0.848
+      fructan_g: 0.123
+      gos_g: 0.297
+      excessFructose_g: 0.485
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.909
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -186,8 +196,8 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Grease a 33 x 23 cm ovenproof dish. Lay the bread slices in it in overlapping rows; you may have a few slices, such as the crusty ends, left over for another use.
-2. In a large bowl, whisk the eggs until evenly blended, then whisk in the half-and-half and honey, followed by the vanilla and half of the nutmeg. Pour the custard evenly over the bread, cover the dish tightly and refrigerate overnight.
+2. In a large bowl, whisk the eggs until evenly blended, then whisk in the half-and-half and sugar, followed by the vanilla and half of the nutmeg. Pour the custard evenly over the bread, cover the dish tightly and refrigerate overnight.
 3. In the morning, take the dish out of the fridge so it can lose some of its chill while the oven heats. Sprinkle the top with the rest of the nutmeg and a light dusting of cinnamon.
 4. Heat the oven to 180°C (350°F) with a shelf in the middle.
-5. Bake for 40 to 50 minutes, until the custard has set and the top is golden. Drizzle with a little honey, or leave it plain and pass honey at the table, and serve hot.
+5. Bake for 40 to 50 minutes, until the custard has set and the top is golden. Dust with powdered sugar, or leave it plain and pass maple syrup at the table, and serve hot.
 6. For a less sweet bake, cut the sugar to 99 g.

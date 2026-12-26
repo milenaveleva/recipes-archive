@@ -43,12 +43,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar, firmly packed
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1½ tsp ground cinnamon
@@ -86,13 +87,13 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 180 ml honey
+  - raw: 180 ml molasses
     quantity: 180
     unit: ml
-    item: honey
-    grams: 257.9
+    item: molasses
+    grams: 256.4
     milliliters: 180
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
 nutrition:
@@ -102,22 +103,22 @@ nutrition:
     protein_g: 0.6
     fat_g: 1.6
     satFat_g: 0.3
-    carbs_g: 10.7
-    fiber_g: 0.4
-    sugar_g: 4.8
-    sodium_mg: 21
-    availableCarb_g: 10.4
+    carbs_g: 11.3
+    fiber_g: 0.3
+    sugar_g: 5.4
+    sodium_mg: 23
+    availableCarb_g: 11
   glycemic:
-    gi: 64
+    gi: 65
     gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 50
   nutriScore:
     grade: D
-    points: 15
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -133,44 +134,46 @@ nutrition:
     nr: 15.7
     lim: 20.4
     penalties:
-      satFat: 2.2
-      freeSugar: 16.5
+      satFat: 2.1
+      freeSugar: 17.6
       sodium: 1.6
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 46
-      - name: "honey"
-        pct: 31
+        pct: 44
       - name: "extra virgin olive oil"
-        pct: 21
+        pct: 20
+      - name: "molasses"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 15
+    manganese: 17
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.764
+    load: 0.231
+    estimatedShare: 0
     ratios:
-      oligos: 0.017
-      fructose: 0.755
+      oligos: 0.015
+      fructose: 0.231
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0.005
-      excessFructose_g: 0.302
+      excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.039
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -195,7 +198,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Whisk the flour and baking soda together in a bowl and set aside.
-2. In a stand mixer with the paddle, beat the olive oil on medium-high for about 2 minutes, until creamy. Add the honey a little at a time and beat for about 3 minutes more, until light, scraping the bowl once or twice. Mix in the cinnamon, ginger and cloves, then the egg and the molasses.
+2. In a stand mixer with the paddle, beat the olive oil on medium-high for about 2 minutes, until creamy. Add the brown sugar a little at a time and beat for about 3 minutes more, until light, scraping the bowl once or twice. Mix in the cinnamon, ginger and cloves, then the egg and the molasses.
 3. Add roughly a third of the flour mixture, switch to low speed and work in the rest gradually, stopping as soon as it is incorporated. Turn the dough out onto cling film, shape it into a flat disc, wrap it and refrigerate overnight so the flavour deepens. It can also be frozen for a month and thawed in the fridge.
 4. Heat the oven to 190°C with shelves in the upper and lower thirds, and line two large baking trays with baking paper.
 5. Working with a third of the dough at a time, roll it a little under 6 mm thick on a floured surface, flouring the pin too. Stamp out shapes and space them 2.5 cm apart on the trays; reroll the scraps.

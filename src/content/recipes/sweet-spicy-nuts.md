@@ -33,13 +33,13 @@ ingredients:
     fdcId: 170585
     matchConfidence: high
     cooking: fried
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: fried
   - raw: 1 tbsp dried rosemary, crushed
@@ -79,10 +79,10 @@ ingredients:
     fdcId: 171610
     matchConfidence: high
     cooking: fried
-  - raw: 1/2 tsp hot sauce
+  - raw: 1/2 tsp low-FODMAP hot sauce
     quantity: 0.5
     unit: tsp
-    item: hot sauce
+    item: low-FODMAP hot sauce
     grams: 3.3
     milliliters: 2.46446
     fdcId: 171186
@@ -111,22 +111,22 @@ nutrition:
     protein_g: 4.4
     fat_g: 15.2
     satFat_g: 2.3
-    carbs_g: 6.9
+    carbs_g: 7.7
     fiber_g: 1.7
-    sugar_g: 2.7
+    sugar_g: 3.5
     sodium_mg: 13
-    availableCarb_g: 5.2
+    availableCarb_g: 6
   glycemic:
-    gi: 36
+    gi: 40
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 60
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -142,15 +142,17 @@ nutrition:
     nr: 31.7
     lim: 8.5
     penalties:
-      satFat: 6.6
-      freeSugar: 1.6
+      satFat: 6.5
+      freeSugar: 2.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "mixed nuts"
-        pct: 78
+        pct: 76
       - name: "extra virgin olive oil"
         pct: 17
+      - name: "light brown sugar"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -164,23 +166,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.253
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.942
+    estimatedShare: 1
     ratios:
-      oligos: 0.953
-      fructose: 0.596
+      oligos: 0.942
+      fructose: 0.076
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.171
+      fructan_g: 0.169
       gos_g: 0.113
-      excessFructose_g: 0.089
+      excessFructose_g: 0.011
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.294
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -207,7 +211,7 @@ updatedAt: "2026-12-25"
 ## Method
 
 1. Cover a baking sheet with foil and keep it ready.
-2. Set a large (30 cm) pan, non-stick for preference, over medium heat and heat the olive oil in it. Add the nuts, toss until they are coated, then stir in the flavourings: the honey, the spices (chipotle, paprika and cinnamon), the rosemary, and the hot sauce and Worcestershire sauce.
+2. Set a large (30 cm) pan, non-stick for preference, over medium heat and heat the olive oil in it. Add the nuts, toss until they are coated, then stir in the flavourings: the sugar, the spices (chipotle, paprika and cinnamon), the rosemary, and the hot sauce and Worcestershire sauce.
 3. Keep cooking, stirring frequently, until the nuts look shiny, have darkened to a deep brown and smell toasted; watch closely so they do not scorch. Season with pepper and stir again.
 4. Spread the nuts out on the foil in one layer and let them cool and harden. Store airtight for up to 3 days.
 5. Nuts are rich in oil and turn rancid fairly quickly: buy only what you need, freeze the rest, and discard any that smell musty.

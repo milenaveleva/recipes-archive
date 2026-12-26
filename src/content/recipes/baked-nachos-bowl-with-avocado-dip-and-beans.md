@@ -93,6 +93,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 60 g pickled jalapeños (optional)
     quantity: 60
     unit: g
@@ -186,23 +187,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 3.528
+    load: 2.634
+    estimatedShare: 0.01
     ratios:
-      oligos: 3.147
-      fructose: 0.061
+      oligos: 2.634
+      fructose: 0.303
       polyols: 0.662
       lactose: 0.038
     perServing:
-      fructan_g: 0.51
-      gos_g: 0.429
-      excessFructose_g: 0.009
+      fructan_g: 0.43
+      gos_g: 0.355
+      excessFructose_g: 0.045
       lactose_g: 0.038
       sorbitol_g: 0.132
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.001
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

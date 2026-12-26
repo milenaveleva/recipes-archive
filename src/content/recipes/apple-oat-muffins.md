@@ -84,12 +84,13 @@ ingredients:
     fdcId: 173573
     matchConfidence: high
     cooking: baked
-  - raw: 160 g honey
-    quantity: 160
-    unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+  - raw: 125 ml maple syrup
+    quantity: 125
+    unit: ml
+    item: maple syrup
+    grams: 169.1
+    milliliters: 125
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp apple cider vinegar
@@ -121,19 +122,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 223
-    energyKj: 932
-    protein_g: 3.5
+    energyKcal: 219
+    energyKj: 916
+    protein_g: 3.4
     fat_g: 10.7
     satFat_g: 1.3
-    carbs_g: 30.1
-    fiber_g: 3.3
-    sugar_g: 14.2
-    sodium_mg: 85
-    availableCarb_g: 26.7
+    carbs_g: 28.5
+    fiber_g: 3.2
+    sugar_g: 11.7
+    sodium_mg: 86
+    availableCarb_g: 25.2
   glycemic:
-    gi: 63
-    gl: 17
+    gi: 60
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -141,7 +142,7 @@ nutrition:
     measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 7
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -152,12 +153,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.5
-    nr: 31.3
-    lim: 14.7
+    nrf: 19.8
+    nr: 32.6
+    lim: 12.8
     penalties:
-      satFat: 2.8
-      freeSugar: 10.3
+      satFat: 2.9
+      freeSugar: 8.2
       sodium: 1.7
     coverage: 1
     energySources:
@@ -165,17 +166,19 @@ nutrition:
         pct: 36
       - name: "whole-wheat flour"
         pct: 25
-      - name: "honey"
-        pct: 18
+      - name: "maple syrup"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 46
     vitE: 29
-    manganese: 29
-    selenium: 13
-    copper: 13
+    riboflavin: 16
+    selenium: 12
+    copper: 12
+    magnesium: 10
   processing:
-    minimallyProcessedPct: 96.2
+    minimallyProcessedPct: 96.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -183,24 +186,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.524
+    load: 7.437
+    estimatedShare: 0
     ratios:
-      oligos: 0.947
-      fructose: 11.894
+      oligos: 0.933
+      fructose: 7.281
       polyols: 0.156
       lactose: 0
     perServing:
-      fructan_g: 0.201
-      gos_g: 0.081
-      excessFructose_g: 1.784
+      fructan_g: 0.198
+      gos_g: 0.08
+      excessFructose_g: 1.092
       lactose_g: 0
       sorbitol_g: 0.031
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.401
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -223,7 +227,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 200 °C and line a 12-hole muffin tin with paper cases.
 2. Whisk the flour, oats, flaxseed, cinnamon, baking powder and baking soda in a large bowl.
-3. In a second bowl, stir together the applesauce, oil, honey, vinegar and vanilla.
+3. In a second bowl, stir together the applesauce, oil, maple syrup, vinegar and vanilla.
 4. Pour the wet mixture into the dry one and stir only until no dry flour shows, then fold in the diced apple.
 5. Divide the batter between the cases, about a third of a cup each.
 6. Bake for 16–20 minutes, until a skewer pushed into the middle comes out clean.

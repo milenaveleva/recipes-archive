@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 pinch five-spice powder
     quantity: 1
     unit: pinch
@@ -255,20 +256,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.522
+    load: 9.487
+    estimatedShare: 0.221
     ratios:
-      oligos: 10.29
-      fructose: 0.201
-      polyols: 0.262
+      oligos: 9.487
+      fructose: 0.589
+      polyols: 0.32
       lactose: 0
     perServing:
-      fructan_g: 2.029
-      gos_g: 0.712
-      excessFructose_g: 0.03
+      fructan_g: 1.907
+      gos_g: 0.592
+      excessFructose_g: 0.088
       lactose_g: 0
       sorbitol_g: 0.041
       mannitol_g: 0.064
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.693
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -39,12 +39,12 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: boiled
-  - raw: 50 g honey
-    quantity: 50
+  - raw: 66 g sugar
+    quantity: 66
     unit: g
-    item: honey
-    grams: 50
-    fdcId: 169640
+    item: sugar
+    grams: 66
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 1 tsp vanilla extract
@@ -68,27 +68,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 518
-    protein_g: 4.4
+    energyKcal: 134
+    energyKj: 561
+    protein_g: 4.3
     fat_g: 9.4
     satFat_g: 1.6
-    carbs_g: 5.4
+    carbs_g: 7.9
     fiber_g: 0
-    sugar_g: 5
+    sugar_g: 7.5
     sodium_mg: 41
-    availableCarb_g: 5.4
+    availableCarb_g: 7.8
   glycemic:
-    gi: 43
-    gl: 2
+    gi: 52
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 84
   nutriScore:
     grade: E
-    points: 10
+    points: 13
     category: beverage
     version: "2023"
     coverage: 1
@@ -97,23 +97,23 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 21.8
-    nr: 36.4
-    lim: 14.5
+    score: 2
+    band: poor
+    nrf: 16.2
+    nr: 33.3
+    lim: 17.1
     penalties:
-      satFat: 6.4
-      freeSugar: 6.6
-      sodium: 1.5
+      satFat: 5.9
+      freeSugar: 9.8
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "plant-based cooking cream"
-        pct: 59
+        pct: 54
       - name: "eggs"
-        pct: 23
-      - name: "honey"
-        pct: 12
+        pct: 21
+      - name: "sugar"
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -121,35 +121,37 @@ nutrition:
     selenium: 13
     choline: 11
   processing:
-    minimallyProcessedPct: 41
-    ultraProcessedPct: 59
+    minimallyProcessedPct: 45.6
+    ultraProcessedPct: 54.4
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.236
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.905
+    estimatedShare: 0
     ratios:
-      oligos: 1.011
-      fructose: 1.73
+      oligos: 0.905
+      fructose: 0
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.039
-      gos_g: 0.163
-      excessFructose_g: 0.259
+      fructan_g: 0.015
+      gos_g: 0.257
+      excessFructose_g: 0
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.273
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -163,7 +165,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Warm the half-and-half in a saucepan until it is hot to the touch but not boiling, then take it off the heat.
-2. In a second, medium saucepan, whisk the eggs, egg yolk and honey together until smooth and a shade paler. Pour in the warm half-and-half a little at a time, whisking all the while, so the eggs heat gently and do not curdle.
+2. In a second, medium saucepan, whisk the eggs, egg yolk and sugar together until smooth and a shade paler. Pour in the warm half-and-half a little at a time, whisking all the while, so the eggs heat gently and do not curdle.
 3. Set the pan over medium-low heat and keep whisking, never letting it come to a boil, until a thermometer reads 71°C (160°F) and the custard clings to the back of a spoon.
 4. Take it off the heat, let it cool to room temperature and whisk in the vanilla. Pour it into an airtight container and chill until cold; it keeps for a day at this stage.
 5. Pour into glasses and grate a little nutmeg over each one just before serving.

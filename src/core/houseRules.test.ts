@@ -5,6 +5,7 @@ import {
   normalizeRecipe,
   normalizeIngredient,
   forbiddenReason,
+  isLowFodmapRecipe,
   isKitchenKit,
   meatSuggestions,
   findDuplicateRecipes,
@@ -147,6 +148,13 @@ describe('house rules: each mistake the owner caught is flagged and auto-fixed',
     // 400 g × (100 − 66.9) / (100 − 11.5) dry matter of canned-drained vs raw chickpeas
     const dry = Math.round((400 * (100 - foodById.get(173801)!.n.water_g!)) / (100 - foodById.get(173756)!.n.water_g!));
     expect(value.raw).toBe(`${dry} g chickpeas, dry`);
+  });
+
+  it('marks a canned pulse converted to dry as canned, and a cooked one not', () => {
+    expect(normalizeIngredient({ raw: '400 g canned chickpeas, drained and rinsed' }, { foodById }).value.canned).toBe(true);
+    expect(normalizeIngredient({ raw: '1 can chickpeas' }, { foodById }).value.canned).toBe(true);
+    expect(normalizeIngredient({ raw: '250 g cooked chickpeas' }, { foodById }).value.canned).toBeUndefined();
+    expect(normalizeIngredient({ raw: '200 g dried chickpeas' }, { foodById }).value.canned).toBeUndefined();
   });
 
   it('"(in place of butter)" annotation is removed', () => {
@@ -866,6 +874,46 @@ describe('sugar becomes honey by weight', () => {
     expect(spoon.raw).toBe('1 tsp honey');
     expect(spoon.grams).toBeLessThan(8);
     expect(fix('2 tbsp maple syrup').raw).toBe('2 tbsp honey');
+  });
+});
+
+describe('low-FODMAP recipes keep their sugars as written', () => {
+  const monash = { source: { name: 'monashfodmap.com', url: 'https://www.monashfodmap.com/recipe/anzac-biscuits/' }, lists: ['Monash FODMAP'] };
+  it('defines a low-FODMAP recipe by its source, list, title or source page', () => {
+    expect(isLowFodmapRecipe(monash)).toBe(true);
+    expect(isLowFodmapRecipe({ source: { name: 'FODMAP Everyday' } })).toBe(true);
+    expect(isLowFodmapRecipe({ lists: ['Desiree Nielsen'] })).toBe(true);
+    expect(isLowFodmapRecipe({ lists: ['My low-FODMAP dinners'] })).toBe(true);
+    expect(isLowFodmapRecipe({ title: 'Low FODMAP Pancakes' })).toBe(true);
+    expect(isLowFodmapRecipe({ source: { name: 'x', url: 'https://example.com/vegan-low-fodmap-cookies/' } })).toBe(true);
+    expect(isLowFodmapRecipe({ source: { name: 'kifli.hu', url: 'https://www.kifli.hu/sef/1' }, lists: ['Kifli favourites'], title: 'Pancakes' })).toBe(false);
+  });
+  it('swaps wine for a low-FODMAP broth in a low-FODMAP recipe, and for plain broth elsewhere', () => {
+    const low = normalizeRecipe({ ...main([{ raw: '100 ml dry white wine' }]), ...monash }, foodById);
+    expect(low.value.ingredients.map((l) => l.raw)).toEqual(['100 ml low-FODMAP vegetable broth', '1 tbsp lemon juice']);
+    const plain = normalizeRecipe(main([{ raw: '100 ml dry white wine' }]), foodById);
+    expect(plain.value.ingredients[0].raw).toBe('100 ml vegetable broth');
+  });
+  it('keeps sugar, maple, golden and rice malt syrup and molasses; still swaps agave and polyols', () => {
+    for (const raw of ['100 g caster sugar', '2 tbsp pure maple syrup', '2½ tbsp golden syrup', '170 g rice malt syrup', '60 ml molasses', '2 tbsp light brown sugar, firmly packed', '1 tbsp icing sugar, for dusting', '60 ml light corn syrup']) {
+      const r = normalizeRecipe(main([{ raw }], { title: 'Biscuits', course: 'Dessert', ...monash }), foodById);
+      expect(r.value.ingredients.map((l) => l.raw), raw).toEqual([raw]);
+    }
+    for (const raw of ['2 tbsp agave syrup', '20 g xylitol']) {
+      const r = normalizeRecipe(main([{ raw }], { title: 'Biscuits', course: 'Dessert', ...monash }), foodById);
+      expect(r.value.ingredients[0]?.raw ?? '', raw).toMatch(/honey/);
+    }
+  });
+  it('leaves the method sugar as written and passes the gate', () => {
+    const r = normalizeRecipe(main([{ raw: '100 g brown sugar' }], { title: 'Biscuits', course: 'Dessert', steps: ['Melt the brown sugar.'], ...monash }), foodById);
+    expect(r.value.steps).toEqual(['Melt the brown sugar.']);
+    expect(forbiddenReason('caster sugar', undefined, null, { lowFodmap: true })).toBeNull();
+    expect(forbiddenReason('caster sugar')).toMatch(/^sweetener/);
+    expect(forbiddenReason('agave syrup', undefined, null, { lowFodmap: true })).toMatch(/^sweetener/);
+  });
+  it('swaps sugar to honey in every other recipe', () => {
+    const r = normalizeRecipe(main([{ raw: '100 g sugar' }], { title: 'Sponge', course: 'Dessert' }), foodById);
+    expect(r.value.ingredients[0].raw).toBe('75 g honey');
   });
 });
 

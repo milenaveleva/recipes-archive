@@ -33,21 +33,21 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 186 g honey
-    quantity: 186
+  - raw: 248 g sugar
+    quantity: 248
     unit: g
-    item: honey
-    grams: 186
-    fdcId: 169640
+    item: sugar
+    grams: 248
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -117,22 +117,22 @@ nutrition:
     protein_g: 2.5
     fat_g: 5
     satFat_g: 1
-    carbs_g: 23.7
+    carbs_g: 32.1
     fiber_g: 1
-    sugar_g: 13.9
-    sodium_mg: 40
-    availableCarb_g: 22.7
+    sugar_g: 22.3
+    sodium_mg: 39
+    availableCarb_g: 31.1
   glycemic:
-    gi: 61
-    gl: 14
+    gi: 64
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 7
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -147,48 +147,49 @@ nutrition:
     nr: 24
     lim: 22.7
     penalties:
-      satFat: 3.3
-      freeSugar: 18.3
-      sodium: 1.2
+      satFat: 2.6
+      freeSugar: 24
+      sodium: 0.9
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 34
+      - name: "sugar"
+        pct: 47
       - name: "brown rice flour"
-        pct: 27
+        pct: 21
       - name: "extra virgin olive oil"
-        pct: 20
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 22
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.7
+    ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.164
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.079
+    estimatedShare: 0.129
     ratios:
-      oligos: 0.091
-      fructose: 2.114
+      oligos: 0.079
+      fructose: 0.002
       polyols: 0
       lactose: 0.01
     perServing:
-      fructan_g: 0.005
-      gos_g: 0.021
-      excessFructose_g: 0.845
+      fructan_g: 0.004
+      gos_g: 0.018
+      excessFructose_g: 0
       lactose_g: 0.01
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.033
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -209,7 +210,7 @@ createdAt: "2026-12-25"
 
 1. Put a shelf in the middle of the oven and heat it to 180 °C. Spray a 23 cm springform tin with nonstick spray, dust it with a little extra flour and tap out the excess.
 2. Whisk the flour and baking powder together in a small bowl.
-3. With an electric mixer, beat the 248 g honey with the eggs and yolk for a few minutes, until thick, pale and fluffy. Mix in the vanilla and lemon zest, then gently beat in the olive oil and the sour cream.
-4. Fold in the dry ingredients and spread the batter evenly in the tin. Lay the rhubarb stalks side by side across the top in stripes, trimming them to fit so each stripe runs from edge to edge (join two pieces if needed). Sprinkle the remaining 1 tbsp honey over the top.
+3. With an electric mixer, beat the 248 g sugar with the eggs and yolk for a few minutes, until thick, pale and fluffy. Mix in the vanilla and lemon zest, then gently beat in the olive oil and the sour cream.
+4. Fold in the dry ingredients and spread the batter evenly in the tin. Lay the rhubarb stalks side by side across the top in stripes, trimming them to fit so each stripe runs from edge to edge (join two pieces if needed). Sprinkle the remaining 1 tbsp sugar over the top.
 5. Bake for 40–50 minutes, until golden and a toothpick from the centre comes out clean. Rest on a rack for 10 minutes, then run a thin spatula around the inside of the tin, pressing towards the metal, and release the sides. Serve barely warm or at room temperature, ideally on the day it is baked; it will keep overnight loosely covered with foil.
 6. Rhubarb of any colour tastes good here, but red or pink stalks give the prettiest stripes.

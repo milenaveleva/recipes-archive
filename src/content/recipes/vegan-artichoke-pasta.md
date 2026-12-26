@@ -35,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tsp olive oil
     quantity: 1
     unit: tsp
@@ -228,20 +229,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 71.874
+    load: 71.124
+    estimatedShare: 0.744
     ratios:
-      oligos: 71.587
-      fructose: 0.569
+      oligos: 71.124
+      fructose: 0.564
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 11.011
-      gos_g: 3.914
+      fructan_g: 10.936
+      gos_g: 3.85
       excessFructose_g: 0.085
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 14.872
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

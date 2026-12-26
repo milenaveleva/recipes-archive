@@ -107,6 +107,18 @@ const ingredient = z.object({
    * (FODMAP estimate, src/core/fodmap.ts).
    */
   liquid: z.enum(['kept', 'drained']).optional(),
+  /**
+   * The pulse was bought canned: the line holds its dry equivalent (`cooking: boiled`, the house
+   * rule for staples), and the FODMAP estimate reads it with the GOS a canned pulse keeps after
+   * its brine is poured off (src/core/fodmap.ts).
+   */
+  canned: z.literal(true).optional(),
+  /**
+   * An aromatic left out of nutrition (`excludeFromNutrition`) because it is lifted out, but
+   * simmered in the dish's water-based liquid first (an onion in a stock, garlic in a broth): its
+   * water-soluble fructans stay in the dish, so the FODMAP estimate counts it.
+   */
+  infused: z.literal(true).optional(),
 });
 
 const perServing = z
@@ -204,13 +216,16 @@ const nutrition = z.object({
     })
     .optional(),
   /** FODMAP estimate per serving (src/core/fodmap.ts): 1–10 rating, band, the low-FODMAP
-   *  verdict, the dish load, each group's ratio to its Varney 2017 cut-off and the grams. */
+   *  verdict, the dish load, each group's ratio to its Varney 2017 cut-off, and the grams of each
+   *  group and of all of them together. */
   fodmap: z
     .object({
       rating: z.number().int().min(1).max(10),
       band: z.enum(['low', 'moderate', 'high']),
       lowFodmap: z.boolean(),
       load: z.number(),
+      /** Share of the leading channel's grams resting on a single-source or estimated food value. */
+      estimatedShare: z.number().min(0).max(1),
       ratios: z.object({ oligos: z.number(), fructose: z.number(), polyols: z.number(), lactose: z.number() }),
       perServing: z.object({
         fructan_g: z.number(),
@@ -219,6 +234,7 @@ const nutrition = z.object({
         lactose_g: z.number(),
         sorbitol_g: z.number(),
         mannitol_g: z.number(),
+        total_g: z.number(),
       }),
       method: z.string(),
     })

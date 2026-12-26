@@ -34,14 +34,15 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: fried
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp brown rice syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: brown rice syrup
+    grams: 41.3
     milliliters: 29.5736
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169660
+    matchConfidence: medium
+    proxyOk: true
     cooking: fried
   - raw: 198 g rolled oats
     quantity: 198
@@ -67,19 +68,19 @@ nutrition:
     protein_g: 4.5
     fat_g: 5.7
     satFat_g: 0.9
-    carbs_g: 34.9
+    carbs_g: 34
     fiber_g: 3.4
-    sugar_g: 12
-    sodium_mg: 1
-    availableCarb_g: 31.5
+    sugar_g: 11.1
+    sodium_mg: 3
+    availableCarb_g: 30.6
   glycemic:
-    gi: 59
-    gl: 19
+    gi: 60
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 100
+    measuredGiPct: 84
   nutriScore:
     grade: C
     points: 7
@@ -98,43 +99,45 @@ nutrition:
     lim: 13.9
     penalties:
       satFat: 2.2
-      freeSugar: 11.6
-      sodium: 0
+      freeSugar: 10.7
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 63
-      - name: "honey"
-        pct: 22
       - name: "extra virgin olive oil"
         pct: 15
+      - name: "honey"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    magnesium: 11
+    magnesium: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 5.253
+    load: 2.446
+    estimatedShare: 0
     ratios:
       oligos: 0.725
-      fructose: 4.891
+      fructose: 2.446
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.115
       gos_g: 0.102
-      excessFructose_g: 0.734
+      excessFructose_g: 0.367
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.584
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -157,6 +160,6 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Heat the olive oil in a large frying pan over low to medium heat. Stir in the honey and honey, then add the oats and cinnamon.
+1. Heat the olive oil in a large frying pan over low to medium heat. Stir in the honey and rice syrup, then add the oats and cinnamon.
 2. Keep the pan on the same gentle heat and stir constantly for 3 to 5 minutes, until the oats are an even light golden brown.
 3. Take the pan off the heat and let the granola cool completely. It keeps in an airtight container at room temperature for up to a month, though this quick batch is meant to be eaten while fresh, with milk, yogurt or by the handful.

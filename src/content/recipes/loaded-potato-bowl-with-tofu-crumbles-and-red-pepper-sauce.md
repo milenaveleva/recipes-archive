@@ -84,6 +84,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1½ tbsp white miso
     group: For the sauce
     quantity: 1.5
@@ -250,23 +251,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.013
+    load: 5.418
+    estimatedShare: 0.166
     ratios:
-      oligos: 6.011
-      fructose: 1.717
-      polyols: 0.287
+      oligos: 5.418
+      fructose: 1.5
+      polyols: 0.297
       lactose: 0
     perServing:
-      fructan_g: 0.999
-      gos_g: 0.471
-      excessFructose_g: 0.258
+      fructan_g: 0.906
+      gos_g: 0.389
+      excessFructose_g: 0.225
       lactose_g: 0
-      sorbitol_g: 0.057
+      sorbitol_g: 0.059
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.58
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

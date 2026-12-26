@@ -26,13 +26,14 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 107 g light brown sugar, packed
     group: Pear topping
-    quantity: 80
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: ⅛ tsp ground allspice
@@ -95,13 +96,14 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 53 g honey
+  - raw: 71 g light brown sugar, packed
     group: Cake
-    quantity: 53
+    quantity: 71
     unit: g
-    item: honey
-    grams: 53
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 71
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, at room temperature
@@ -123,14 +125,14 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 180 ml honey
+  - raw: 180 ml molasses
     group: Cake
     quantity: 180
     unit: ml
-    item: honey
-    grams: 257.9
+    item: molasses
+    grams: 256.4
     milliliters: 180
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
   - raw: 180 ml boiling water
@@ -186,24 +188,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 162
-    energyKj: 676
+    energyKcal: 172
+    energyKj: 719
     protein_g: 1.1
     fat_g: 7.3
     satFat_g: 1.1
-    carbs_g: 24.5
+    carbs_g: 26.4
     fiber_g: 0.9
-    sugar_g: 15.2
-    sodium_mg: 57
-    availableCarb_g: 23.4
+    sugar_g: 17.1
+    sodium_mg: 61
+    availableCarb_g: 25.3
   glycemic:
-    gi: 61
-    gl: 14
+    gi: 64
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 36
   nutriScore:
     grade: D
     points: 16
@@ -218,48 +220,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.2
-    nr: 13.2
-    lim: 22.3
+    nrf: -3.4
+    nr: 20
+    lim: 23.4
     penalties:
-      satFat: 3.3
-      freeSugar: 17.5
+      satFat: 3.1
+      freeSugar: 18.7
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 37
-      - name: "honey"
-        pct: 31
+        pct: 35
       - name: "brown rice flour"
-        pct: 24
+        pct: 23
+      - name: "molasses"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 22
+    manganese: 29
   processing:
-    minimallyProcessedPct: 94.4
-    ultraProcessedPct: 1.7
+    minimallyProcessedPct: 94.7
+    ultraProcessedPct: 1.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 8.394
+    load: 3.364
+    estimatedShare: 0
     ratios:
-      oligos: 0.027
-      fructose: 7.149
+      oligos: 0.022
+      fructose: 2.133
       polyols: 1.231
       lactose: 0
     perServing:
-      fructan_g: 0.001
+      fructan_g: 0
       gos_g: 0.007
-      excessFructose_g: 1.072
+      excessFructose_g: 0.32
       lactose_g: 0
       sorbitol_g: 0.246
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.573
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -285,9 +289,9 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Have ready a flat serving plate at least 30 cm across.
-2. For the topping, spray a 25 cm round cake tin with oil. Warm the olive oil, honey and allspice in a small pan over medium heat, stirring, until it simmers, then whisk hard for about 30 seconds until it looks creamy. Pour it into the tin and lay the pear wedges over it in a neat pattern.
+2. For the topping, spray a 25 cm round cake tin with oil. Warm the olive oil, brown sugar and allspice in a small pan over medium heat, stirring, until it simmers, then whisk hard for about 30 seconds until it looks creamy. Pour it into the tin and lay the pear wedges over it in a neat pattern.
 3. For the cake, whisk the flour, candied ginger and baking soda together in a bowl. In a jug, whisk the molasses into the boiling water, then whisk in the cinnamon, ground ginger, allspice and cloves.
-4. Beat the olive oil and honey with an electric mixer for a couple of minutes until thick, scrape down the bowl, then beat in the egg and the vanilla.
+4. Beat the olive oil and brown sugar with an electric mixer for a couple of minutes until thick, scrape down the bowl, then beat in the egg and the vanilla.
 5. Add the flour mixture and the molasses mixture alternately in three rounds, beating well each time, until the batter is smooth.
 6. Pour the batter gently over the pears and bake for 35 to 45 minutes, until the cake starts to shrink from the sides and a toothpick in the centre comes out clean.
 7. Leave it in the tin for 10 minutes, run a thin spatula around the edge and turn it out onto the plate; press back any pear or glaze that sticks. Serve warm or at room temperature, ideally within a day; it keeps covered at room temperature overnight.

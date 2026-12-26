@@ -58,12 +58,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp vanilla extract
@@ -75,13 +75,14 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 34 g honey
-    quantity: 34
+  - raw: 45 g confectioners' sugar, sifted
+    quantity: 45
     unit: g
-    item: honey
-    grams: 34
-    fdcId: 169640
-    matchConfidence: high
+    item: confectioners' sugar
+    note: sifted
+    grams: 45
+    fdcId: 94655630
+    matchConfidence: medium
     cooking: baked
 nutrition:
   perServing:
@@ -90,22 +91,22 @@ nutrition:
     protein_g: 1.7
     fat_g: 4.5
     satFat_g: 1.6
-    carbs_g: 14.5
+    carbs_g: 19.1
     fiber_g: 0.9
-    sugar_g: 7.6
+    sugar_g: 12.2
     sodium_mg: 27
-    availableCarb_g: 13.6
+    availableCarb_g: 18.2
   glycemic:
-    gi: 63
-    gl: 8
+    gi: 65
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 85
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 23
     category: general
     version: "2023"
     coverage: 1
@@ -120,17 +121,17 @@ nutrition:
     nr: 23.8
     lim: 23.7
     penalties:
-      satFat: 7.9
-      freeSugar: 14.7
-      sodium: 1.1
+      satFat: 6.6
+      freeSugar: 19.9
+      sodium: 1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 27
+      - name: "sugar"
+        pct: 31
       - name: "brown rice flour"
-        pct: 26
-      - name: "chocolate"
         pct: 22
+      - name: "chocolate"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,27 +143,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.198
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.015
+    estimatedShare: 0
     ratios:
-      oligos: 0.021
-      fructose: 1.187
+      oligos: 0.015
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.001
+      fructan_g: 0
       gos_g: 0.005
-      excessFructose_g: 0.475
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.005
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -181,9 +183,9 @@ createdAt: "2026-12-25"
 
 1. Melt the chocolate with the olive oil over a pan of simmering water or in the microwave; stop when it is about three-quarters melted and stir off the heat until smooth.
 2. Stir the flour and baking powder together in a bowl.
-3. With an electric mixer on high, beat the eggs, honey and vanilla until pale and thick. Whisk the chocolate mixture smooth again and beat it in until combined, scraping the bowl down as needed.
+3. With an electric mixer on high, beat the eggs, sugar and vanilla until pale and thick. Whisk the chocolate mixture smooth again and beat it in until combined, scraping the bowl down as needed.
 4. Switch off the mixer, add about a third of the flour mixture, then mix on low while adding the rest, just until blended. Cover and chill for at least 6 hours or overnight, until firm enough to shape.
-5. Heat the oven to 180 °C with racks in the upper and lower thirds and line three baking sheets with baking paper. Sift the confectioners' honey into a small bowl.
-6. Roll the dough into balls about 3 cm across (a small scoop helps), roll each one in the confectioners' honey until fully coated and set them 5 cm apart on the trays.
+5. Heat the oven to 180 °C with racks in the upper and lower thirds and line three baking sheets with baking paper. Sift the confectioners' sugar into a small bowl.
+6. Roll the dough into balls about 3 cm across (a small scoop helps), roll each one in the confectioners' sugar until fully coated and set them 5 cm apart on the trays.
 7. Bake two trays at a time for 10 to 12 minutes, swapping and turning them halfway, until puffed and crackled with dry tops but still soft in the middle. Slide the paper onto racks to cool. They keep in layers in an airtight tin for up to a week.
 8. Flavour variations: add 1 tsp grated orange zest, ¼ tsp cinnamon or ¼ tsp allspice to the egg and sugar mixture, or roll the balls in cocoa instead of confectioners' sugar.

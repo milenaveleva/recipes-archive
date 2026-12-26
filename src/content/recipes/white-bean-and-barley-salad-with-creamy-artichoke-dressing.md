@@ -44,6 +44,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 3 tbsp mint, fresh, chopped
     quantity: 3
     unit: tbsp
@@ -255,20 +256,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.221
+    load: 18.937
+    estimatedShare: 0.336
     ratios:
-      oligos: 19.591
-      fructose: 3.23
-      polyols: 0.03
+      oligos: 18.937
+      fructose: 3.213
+      polyols: 0.036
       lactose: 0
     perServing:
-      fructan_g: 3.596
-      gos_g: 1.114
-      excessFructose_g: 0.484
+      fructan_g: 3.512
+      gos_g: 1.003
+      excessFructose_g: 0.482
       lactose_g: 0
-      sorbitol_g: 0.006
+      sorbitol_g: 0.007
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.004
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -36,14 +36,14 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     group: Tempeh
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     eatenFraction: 0.5
     cooking: raw
@@ -213,19 +213,19 @@ nutrition:
     protein_g: 16.8
     fat_g: 35
     satFat_g: 10.8
-    carbs_g: 33.6
+    carbs_g: 32.6
     fiber_g: 10.4
-    sugar_g: 13.1
-    sodium_mg: 699
-    availableCarb_g: 23.2
+    sugar_g: 11.8
+    sodium_mg: 700
+    availableCarb_g: 22.2
   glycemic:
-    gi: 40
-    gl: 9
+    gi: 38
+    gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 19
+    measuredGiPct: 15
   nutriScore:
     grade: B
     points: 1
@@ -250,7 +250,7 @@ nutrition:
     coverage: 0.86
     energySources:
       - name: "extra virgin olive oil"
-        pct: 24
+        pct: 25
       - name: "tempeh"
         pct: 22
       - name: "plant-based feta"
@@ -259,8 +259,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 133
-    copper: 59
-    manganese: 59
+    manganese: 66
+    copper: 58
     vitA: 57
     folate: 49
     vitE: 43
@@ -271,34 +271,35 @@ nutrition:
     niacin: 23
     iron: 22
     potassium: 21
-    thiamin: 20
     vitC: 16
     pantothenicAcid: 16
     zinc: 16
-    calcium: 11
+    calcium: 12
   processing:
     minimallyProcessedPct: 59.8
     ultraProcessedPct: 17.7
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.261
+    load: 5.196
+    estimatedShare: 0.274
     ratios:
-      oligos: 3.166
-      fructose: 5.936
-      polyols: 0.742
+      oligos: 3.144
+      fructose: 4.05
+      polyols: 1.146
       lactose: 0
     perServing:
       fructan_g: 0.291
-      gos_g: 0.37
-      excessFructose_g: 0.89
+      gos_g: 0.364
+      excessFructose_g: 0.607
       lactose_g: 0
       sorbitol_g: 0.229
       mannitol_g: 0.068
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.558
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -326,7 +327,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the tamari, honey, cider vinegar, cumin and smoked paprika in a lidded container. Lay the tempeh slices in it, close the lid and turn it over a few times so every slice is coated. Leave it for up to an hour at room temperature, or up to a day in the fridge.
+1. Whisk the tamari, maple syrup, cider vinegar, cumin and smoked paprika in a lidded container. Lay the tempeh slices in it, close the lid and turn it over a few times so every slice is coated. Leave it for up to an hour at room temperature, or up to a day in the fridge.
 2. Heat the avocado oil in a non-stick frying pan over a medium heat. Lift the tempeh out of the marinade and fry it for 2–4 minutes on each side, until browned.
 3. Put the red wine vinegar, olive oil, mustard, oregano and pepper in a jar, close it and shake well.
 4. Toss the romaine with half of the dressing and spread it over a large platter.

@@ -25,12 +25,12 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 98 g honey
-    quantity: 98
+  - raw: 131 g sugar
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 49 g brown rice flour
@@ -69,27 +69,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 132
-    energyKj: 554
+    energyKcal: 141
+    energyKj: 590
     protein_g: 1.9
     fat_g: 10.7
     satFat_g: 9.5
-    carbs_g: 9
+    carbs_g: 11.1
     fiber_g: 2.8
-    sugar_g: 4.6
+    sugar_g: 6.7
     sodium_mg: 15
-    availableCarb_g: 6.2
+    availableCarb_g: 8.3
   glycemic:
-    gi: 63
-    gl: 4
+    gi: 65
+    gl: 5
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 85
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -100,53 +100,54 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22.5
-    nr: 18.8
-    lim: 41.3
+    nrf: -24.2
+    nr: 17.5
+    lim: 41.7
     penalties:
-      satFat: 35.7
-      freeSugar: 5.1
+      satFat: 33.5
+      freeSugar: 7.7
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "flaked coconut"
-        pct: 82
-      - name: "honey"
-        pct: 9
+        pct: 77
+      - name: "sugar"
+        pct: 15
       - name: "brown rice flour"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 23
-    copper: 16
+    copper: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.619
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.545
+    estimatedShare: 0
     ratios:
       oligos: 0.409
-      fructose: 1.413
+      fructose: 0.545
       polyols: 0
       lactose: 0.004
     perServing:
       fructan_g: 0.1
       gos_g: 0.022
-      excessFructose_g: 0.212
+      excessFructose_g: 0.082
       lactose_g: 0.004
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.208
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -164,6 +165,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set racks in the upper and lower thirds of the oven and heat it to 180°C (350°F). Line two rimmed baking sheets with parchment and give them a light coat of oil spray.
-2. In a mixing bowl, combine the coconut, honey, flour, vanilla and almond extract. Add the egg whites and stir until every shred is moistened.
+2. In a mixing bowl, combine the coconut, sugar, flour, vanilla and almond extract. Add the egg whites and stir until every shred is moistened.
 3. Scoop heaped 2-tablespoon mounds onto the sheets, leaving space between them; there is no need to press them flat.
 4. Bake for 15 to 18 minutes, until the edges and the tips of the coconut are pale golden. Let them cool completely on the sheets on a rack. Stored airtight at room temperature they keep for up to 4 days.

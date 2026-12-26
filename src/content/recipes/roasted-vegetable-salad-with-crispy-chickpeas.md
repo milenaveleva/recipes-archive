@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 70 g cashews, raw
     quantity: 70
     unit: g
@@ -217,23 +218,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.756
+    load: 5.204
+    estimatedShare: 0.544
     ratios:
-      oligos: 5.774
-      fructose: 3.159
-      polyols: 0.806
+      oligos: 5.204
+      fructose: 3.659
+      polyols: 1.009
       lactose: 0
     perServing:
-      fructan_g: 0.641
-      gos_g: 0.988
-      excessFructose_g: 0.474
+      fructan_g: 0.549
+      gos_g: 0.909
+      excessFructose_g: 0.549
       lactose_g: 0
       sorbitol_g: 0.202
       mannitol_g: 0.121
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.329
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

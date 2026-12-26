@@ -25,20 +25,20 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 213 g honey
-    quantity: 213
+  - raw: 284 g light brown sugar
+    quantity: 284
     unit: g
-    item: honey
-    grams: 213
-    fdcId: 169640
+    item: light brown sugar
+    grams: 284
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, at room temperature
@@ -108,25 +108,25 @@ nutrition:
     protein_g: 2
     fat_g: 10.4
     satFat_g: 2.5
-    carbs_g: 29.2
+    carbs_g: 35.7
     fiber_g: 1.1
-    sugar_g: 10.9
-    sodium_mg: 69
-    availableCarb_g: 28.1
+    sugar_g: 17.4
+    sodium_mg: 70
+    availableCarb_g: 34.6
   glycemic:
-    gi: 61
-    gl: 17
+    gi: 63
+    gl: 22
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 41
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 19
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 0.8
   inflammation:
     score: 0
     band: neutral
@@ -138,17 +138,17 @@ nutrition:
     nr: 16.3
     lim: 20.7
     penalties:
-      satFat: 6.1
-      freeSugar: 13.2
-      sodium: 1.4
-    coverage: 0.78
+      satFat: 5.3
+      freeSugar: 18.3
+      sodium: 1.3
+    coverage: 0.8
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
-      - name: "brown rice flour"
-        pct: 26
-      - name: "mini semisweet chocolate chips"
         pct: 24
+      - name: "light brown sugar"
+        pct: 23
+      - name: "brown rice flour"
+        pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -160,27 +160,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.718
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.03
+    estimatedShare: 0
     ratios:
-      oligos: 0.036
-      fructose: 1.7
+      oligos: 0.03
+      fructose: 0
       polyols: 0
       lactose: 0.001
     perServing:
-      fructan_g: 0.001
-      gos_g: 0.01
-      excessFructose_g: 0.68
+      fructan_g: 0
+      gos_g: 0.009
+      excessFructose_g: 0
       lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.01
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

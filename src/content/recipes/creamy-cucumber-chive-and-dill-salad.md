@@ -42,10 +42,10 @@ ingredients:
     fdcId: 172233
     matchConfidence: high
     cooking: raw
-  - raw: 125 g plain yoghurt
+  - raw: 125 g lactose-free plain yoghurt
     quantity: 125
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 125
     fdcId: 81013025
     matchConfidence: high
@@ -101,7 +101,7 @@ nutrition:
       sodium: 2.4
     coverage: 1
     energySources:
-      - name: "plain yoghurt"
+      - name: "lactose-free plain yoghurt"
         pct: 68
       - name: "cucumber"
         pct: 20
@@ -117,23 +117,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 2.6
+    load: 1.794
+    estimatedShare: 1
     ratios:
       oligos: 1.794
-      fructose: 0.47
+      fructose: 0.381
       polyols: 0.219
-      lactose: 0.923
+      lactose: 0
     perServing:
       fructan_g: 0.359
       gos_g: 0
-      excessFructose_g: 0.07
-      lactose_g: 0.923
+      excessFructose_g: 0.057
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.044
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.46
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

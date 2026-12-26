@@ -67,23 +67,24 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: boiled
-  - raw: 113 g honey
+  - raw: 150 g sugar
     group: Sherbet
-    quantity: 113
+    quantity: 150
     unit: g
-    item: honey
-    grams: 113
-    fdcId: 169640
+    item: sugar
+    grams: 150
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
-  - raw: 100 g honey
+  - raw: 100 g glucose syrup
     group: Sherbet
     quantity: 100
     unit: g
-    item: honey
+    item: glucose syrup
     grams: 100
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: boiled
   - raw: 10 g cornstarch
     group: Sherbet
@@ -107,27 +108,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 184
-    energyKj: 770
+    energyKcal: 224
+    energyKj: 938
     protein_g: 1.9
     fat_g: 3.3
     satFat_g: 0.5
-    carbs_g: 39.6
+    carbs_g: 48.1
     fiber_g: 1
-    sugar_g: 34.5
-    sodium_mg: 49
-    availableCarb_g: 38.5
+    sugar_g: 43
+    sodium_mg: 60
+    availableCarb_g: 47.1
   glycemic:
-    gi: 60
-    gl: 23
+    gi: 63
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
     grade: C
-    points: 6
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -138,53 +139,54 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.5
-    nr: 32.6
-    lim: 34.1
+    nrf: -7.6
+    nr: 28.3
+    lim: 35.9
     penalties:
-      satFat: 1.3
-      freeSugar: 31.7
-      sodium: 1.1
+      satFat: 1.1
+      freeSugar: 33.7
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 59
+      - name: "sugar"
+        pct: 43
+      - name: "glucose syrup"
+        pct: 23
       - name: "plant-based cream"
-        pct: 14
-      - name: "oat milk"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitC: 31
-    manganese: 13
+    manganese: 12
   processing:
-    minimallyProcessedPct: 73.9
-    ultraProcessedPct: 26.1
+    minimallyProcessedPct: 78.6
+    ultraProcessedPct: 21.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 14.382
+    load: 1.406
+    estimatedShare: 0
     ratios:
-      oligos: 0.492
-      fructose: 13.689
+      oligos: 0.432
+      fructose: 1.406
       polyols: 0
       lactose: 0.893
     perServing:
-      fructan_g: 0.038
-      gos_g: 0.074
-      excessFructose_g: 2.053
+      fructan_g: 0.024
+      gos_g: 0.106
+      excessFructose_g: 0.211
       lactose_g: 0.893
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.234
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -193,6 +195,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -209,7 +212,7 @@ createdAt: "2026-12-26"
 1. Purée: halve the hulled strawberries (quarter very large ones), spread them on a tray and freeze for about 4 hours, until rock hard. Tip them into a blender and let them thaw there for 30 to 45 minutes, until about three-quarters soft; the freezing breaks down the fruit and deepens its flavour. If you are short of time, simply blend the fresh berries.
 2. Blend on medium, then on high until completely liquid, pressing the fruit down if it sticks. Pass it through a fine sieve to remove the seeds and measure out 250 g of purée.
 3. Stir the purée with the buttermilk and lemon juice in a small bowl and keep it in the fridge.
-4. Base: put the oat milk, cream, honey and glucose honey in a heavy saucepan over medium-high heat and whisk now and then until it reaches a full boil. Mix the cornstarch with the cold water, whisk it in and let the base bubble gently for 1 to 2 minutes, then take it off the heat.
+4. Base: put the oat milk, cream, sugar and glucose syrup in a heavy saucepan over medium-high heat and whisk now and then until it reaches a full boil. Mix the cornstarch with the cold water, whisk it in and let the base bubble gently for 1 to 2 minutes, then take it off the heat.
 5. Pour the hot base straight into a shallow metal or glass bowl and set it in a larger bowl of iced water, stirring occasionally, until it is cold to the touch (10°C / 50°F or below).
 6. Whisk the strawberry mixture into the cold base, then pour it through a fine sieve for the smoothest result. Chill for at least 4 hours, or overnight, to improve the texture.
 7. Churn in an ice cream machine following the maker's instructions, usually 20 to 30 minutes, until it is as thick as soft-serve. Eat it straight away, or pack it into an airtight container, press a sheet of cling film onto the surface and freeze for 4 to 12 hours until firm enough to scoop.

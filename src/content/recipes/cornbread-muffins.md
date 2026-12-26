@@ -51,12 +51,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 50 g honey
-    quantity: 50
+  - raw: 66 g sugar
+    quantity: 66
     unit: g
-    item: honey
-    grams: 50
-    fdcId: 169640
+    item: sugar
+    grams: 66
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 4 tsp baking powder
@@ -101,22 +101,22 @@ nutrition:
     protein_g: 3.9
     fat_g: 10.3
     satFat_g: 1.4
-    carbs_g: 30.7
+    carbs_g: 32.8
     fiber_g: 2.1
-    sugar_g: 4.9
+    sugar_g: 7
     sodium_mg: 145
-    availableCarb_g: 28.6
+    availableCarb_g: 30.7
   glycemic:
-    gi: 62
-    gl: 18
+    gi: 63
+    gl: 19
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 56
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -131,17 +131,17 @@ nutrition:
     nr: 25.9
     lim: 8.9
     penalties:
-      satFat: 3
-      freeSugar: 3.1
-      sodium: 2.8
+      satFat: 2.9
+      freeSugar: 4.7
+      sodium: 2.7
     coverage: 1
     energySources:
       - name: "fine yellow cornmeal"
-        pct: 31
+        pct: 30
       - name: "brown rice flour"
-        pct: 20
-      - name: "canola oil"
         pct: 19
+      - name: "canola oil"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -151,32 +151,33 @@ nutrition:
     thiamin: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 94
-    ultraProcessedPct: 6
+    minimallyProcessedPct: 94.2
+    ultraProcessedPct: 5.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.522
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.1
+    estimatedShare: 0
     ratios:
-      oligos: 0.136
-      fructose: 1.454
+      oligos: 0.1
+      fructose: 0.013
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.018
-      gos_g: 0.023
-      excessFructose_g: 0.218
+      fructan_g: 0.012
+      gos_g: 0.018
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.032
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -201,7 +202,7 @@ createdAt: "2026-12-25"
 
 1. Set a shelf in the centre of the oven and heat it to 200°C (400°F). Spray 12 muffin cups with oil.
 2. Stir the lemon juice into the milk in a medium bowl and leave it for 5 minutes to thicken while the oven heats.
-3. In a large bowl, whisk the cornmeal, flour, honey and baking powder until evenly mixed, then make a small hollow in the middle.
+3. In a large bowl, whisk the cornmeal, flour, sugar and baking powder until evenly mixed, then make a small hollow in the middle.
 4. Beat the olive oil, oil and eggs into the soured milk. Pour this into the hollow and whisk only until the batter comes together, then share it between the muffin cups.
 5. Bake for 14 to 18 minutes, until a toothpick in the centre comes out clean. Leave in the tin on a rack for 2 minutes, then turn the muffins out onto the rack. Eat them warm or cooled; they keep airtight at room temperature for 2 days, or frozen for a month.
 6. For less sweet muffins, use only 2 to 3 tablespoons of sugar.

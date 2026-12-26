@@ -25,12 +25,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 213 g honey
-    quantity: 213
+  - raw: 284 g light brown sugar
+    quantity: 284
     unit: g
-    item: honey
-    grams: 213
-    fdcId: 169640
+    item: light brown sugar
+    grams: 284
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -111,30 +111,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 623
+    energyKcal: 162
+    energyKj: 676
     protein_g: 2.1
     fat_g: 8.3
     satFat_g: 1.6
-    carbs_g: 18.2
+    carbs_g: 21.1
     fiber_g: 1.3
-    sugar_g: 6.5
+    sugar_g: 9.5
     sodium_mg: 41
-    availableCarb_g: 16.8
+    availableCarb_g: 19.8
   glycemic:
-    gi: 59
-    gl: 10
+    gi: 61
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 46
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 0.87
   inflammation:
     score: 0.1
     band: neutral
@@ -142,48 +142,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.4
-    nr: 18.5
-    lim: 14.1
+    nrf: -0.2
+    nr: 16.9
+    lim: 17.2
     penalties:
-      satFat: 5.3
-      freeSugar: 7.6
-      sodium: 1.2
-    coverage: 0.86
+      satFat: 4.9
+      freeSugar: 11.2
+      sodium: 1.1
+    coverage: 0.87
     energySources:
       - name: "olive oil"
-        pct: 28
+        pct: 26
+      - name: "light brown sugar"
+        pct: 19
       - name: "rolled oats"
-        pct: 15
-      - name: "mini semisweet chocolate chips"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 13
   processing:
-    minimallyProcessedPct: 84.9
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 86.1
+    ultraProcessedPct: 13.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.786
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.64
+    estimatedShare: 0
     ratios:
-      oligos: 0.197
-      fructose: 2.687
+      oligos: 0.194
+      fructose: 0.64
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.031
-      gos_g: 0.026
-      excessFructose_g: 0.403
+      gos_g: 0.025
+      excessFructose_g: 0.096
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.152
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -214,7 +216,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set shelves in the upper and lower thirds of the oven and heat it to 165°C (325°F). Line two baking sheets with parchment.
-2. Whisk the olive oil and honey together in a large bowl until blended, then whisk in the vanilla, cinnamon and eggs until smooth.
+2. Whisk the olive oil and brown sugar together in a large bowl until blended, then whisk in the vanilla, cinnamon and eggs until smooth.
 3. With a sturdy wooden spoon, stir in the oats, flour and baking soda until no dry patches remain. Mix in the chocolate chips, raisins and the walnuts, if using.
 4. Drop generous tablespoons of dough onto the sheets about 5 cm apart and flatten them slightly.
 5. Bake for 10 to 12 minutes, swapping and turning the sheets halfway, until the edges and tops are just turning pale golden; the middles stay a little soft. Let them cool completely on the sheets set on racks, then keep them airtight at room temperature for up to 5 days.

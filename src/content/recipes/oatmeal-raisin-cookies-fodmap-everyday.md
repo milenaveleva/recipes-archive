@@ -59,12 +59,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, at room temperature
@@ -94,27 +94,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 146
-    energyKj: 610
+    energyKcal: 163
+    energyKj: 682
     protein_g: 2.2
     fat_g: 6.5
     satFat_g: 0.9
-    carbs_g: 21.1
+    carbs_g: 25.1
     fiber_g: 1.4
-    sugar_g: 9.3
+    sugar_g: 13.3
     sodium_mg: 37
-    availableCarb_g: 19.7
+    availableCarb_g: 23.7
   glycemic:
-    gi: 61
-    gl: 12
+    gi: 62
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 55
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -125,21 +125,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.7
-    nr: 19
-    lim: 13.3
+    nrf: 0.1
+    nr: 16.8
+    lim: 16.8
     penalties:
-      satFat: 3.2
-      freeSugar: 9
-      sodium: 1.1
+      satFat: 2.8
+      freeSugar: 12.9
+      sodium: 1
     coverage: 1
     energySources:
+      - name: "light brown sugar"
+        pct: 25
       - name: "olive oil"
-        pct: 27
+        pct: 24
       - name: "rolled oats"
-        pct: 20
-      - name: "brown rice flour"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -150,23 +150,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 4.001
+    load: 1.11
+    estimatedShare: 0
     ratios:
-      oligos: 0.247
-      fructose: 3.878
+      oligos: 0.244
+      fructose: 1.11
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.038
+      fructan_g: 0.037
       gos_g: 0.032
-      excessFructose_g: 0.582
+      excessFructose_g: 0.166
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.236
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -196,7 +198,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Whisk the oats, flour, cinnamon and baking soda together in a bowl and set aside.
-2. Pour the olive oil into a large mixing bowl, add the honey and whisk until well blended. Whisk in the egg until smooth.
+2. Pour the olive oil into a large mixing bowl, add the brown sugar and whisk until well blended. Whisk in the egg until smooth.
 3. Stir in the oat and flour mixture until just a few dry streaks are left, then fold in the raisins and the walnuts, if using. Cover the bowl and chill the dough for at least 2 hours, or overnight.
 4. Set shelves in the upper and lower thirds of the oven and heat it to 180°C (350°F). Line two baking sheets with parchment. Roll the dough into balls the size of a golf ball, set them about 5 cm apart and press each one down to roughly 2 cm thick.
 5. Bake for 12 to 15 minutes, until the cookies have spread and are just turning pale golden. The tops should feel dry but the middles still soft; they firm up as they cool on the sheet, and a minute too long makes them crisp.

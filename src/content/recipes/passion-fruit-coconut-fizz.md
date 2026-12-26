@@ -23,14 +23,15 @@ ingredients:
     fdcId: 169108
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp simple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: simple syrup
+    grams: 41.3
     milliliters: 29.5736
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
   - raw: 180 ml coconut-flavoured sparkling water
     quantity: 180
@@ -51,24 +52,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 164
-    energyKj: 685
+    energyKcal: 162
+    energyKj: 678
     protein_g: 0.9
     fat_g: 0.3
     satFat_g: 0
-    carbs_g: 43.4
-    fiber_g: 3.8
-    sugar_g: 38.9
-    sodium_mg: 15
-    availableCarb_g: 39.5
+    carbs_g: 40.1
+    fiber_g: 3.7
+    sugar_g: 35.7
+    sodium_mg: 45
+    availableCarb_g: 36.3
   glycemic:
-    gi: 61
-    gl: 24
+    gi: 63
+    gl: 23
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 87
   nutriScore:
     grade: E
     points: 15
@@ -76,25 +77,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -16.6
-    nr: 26.3
-    lim: 43
+    nrf: -7
+    nr: 33.4
+    lim: 40.4
     penalties:
       satFat: 0.1
-      freeSugar: 42.5
-      sodium: 0.4
+      freeSugar: 39.1
+      sodium: 1.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 79
+      - name: "simple syrup"
+        pct: 78
       - name: "passion fruit pulp"
-        pct: 21
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -105,27 +106,29 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.54
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.077
+    estimatedShare: 0
     ratios:
       oligos: 0.077
-      fructose: 5.501
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.015
       gos_g: 0
-      excessFructose_g: 2.201
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.015
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -137,6 +140,6 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Whisk the passion fruit pulp with the simple honey in a glass, adding a little more honey if you like it sweeter.
+1. Whisk the passion fruit pulp with the simple syrup in a glass, adding a little more syrup if you like it sweeter.
 2. Pour in the coconut sparkling water, hang the lime slice on the rim and serve.
 3. Choose passion fruit with deeply wrinkled skins; smooth ones are not yet ripe.

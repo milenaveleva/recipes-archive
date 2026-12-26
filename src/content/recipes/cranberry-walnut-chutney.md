@@ -51,12 +51,12 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 165 ml orange juice
@@ -150,10 +150,10 @@ ingredients:
     fdcId: 170926
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp garlic seasoning
+  - raw: ½ tsp low-FODMAP garlic seasoning
     quantity: 0.5
     unit: tsp
-    item: garlic seasoning
+    item: low-FODMAP garlic seasoning
     milliliters: 2.46446
     fdcId: 93000519
     matchConfidence: medium
@@ -188,27 +188,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 52
-    energyKj: 219
-    protein_g: 0.5
+    energyKcal: 61
+    energyKj: 253
+    protein_g: 0.4
     fat_g: 0.7
     satFat_g: 0.1
-    carbs_g: 12.2
+    carbs_g: 14.1
     fiber_g: 0.9
-    sugar_g: 10.1
-    sodium_mg: 2
-    availableCarb_g: 11.3
+    sugar_g: 11.9
+    sodium_mg: 3
+    availableCarb_g: 13.2
   glycemic:
-    gi: 57
-    gl: 6
+    gi: 59
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 60
   nutriScore:
     grade: C
-    points: 7
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -220,21 +220,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.6
-    nr: 28.4
-    lim: 22.8
+    nrf: -1.6
+    nr: 24.3
+    lim: 25.9
     penalties:
-      satFat: 0.7
-      freeSugar: 21.9
+      satFat: 0.6
+      freeSugar: 25.2
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 37
+      - name: "light brown sugar"
+        pct: 32
       - name: "raisins"
-        pct: 30
-      - name: "walnuts"
-        pct: 12
+        pct: 26
+      - name: "honey"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -243,23 +243,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.955
+    load: 3.478
+    estimatedShare: 0
     ratios:
-      oligos: 0.361
-      fructose: 4.72
+      oligos: 0.259
+      fructose: 3.424
       polyols: 0.054
       lactose: 0
     perServing:
-      fructan_g: 0.067
+      fructan_g: 0.047
       gos_g: 0.006
-      excessFructose_g: 0.708
+      excessFructose_g: 0.514
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.578
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

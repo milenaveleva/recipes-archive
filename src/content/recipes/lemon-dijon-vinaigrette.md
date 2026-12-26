@@ -1,6 +1,6 @@
 ---
 title: Lemon Dijon Vinaigrette
-description: A bright, mustardy everyday dressing of olive oil and fresh lemon juice with a touch of honey, shaken together in a jar.
+description: A bright, mustardy everyday dressing of olive oil and fresh lemon juice with a touch of cane sugar, shaken together in a jar.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/01/lemondijonDressing-5.jpg
 imageAlt: Lemon Dijon Vinaigrette
 source:
@@ -41,14 +41,14 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp cane sugar
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: cane sugar
+    grams: 8.4
     milliliters: 9.85784
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
     item: black pepper
@@ -64,11 +64,11 @@ nutrition:
     protein_g: 0.6
     fat_g: 14.2
     satFat_g: 2
-    carbs_g: 4.4
+    carbs_g: 3.6
     fiber_g: 0.4
-    sugar_g: 3.4
+    sugar_g: 2.6
     sodium_mg: 173
-    availableCarb_g: 4
+    availableCarb_g: 3.2
   glycemic:
     gi: 49
     gl: 2
@@ -76,7 +76,7 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 67
   nutriScore:
     grade: D
     points: 15
@@ -95,17 +95,17 @@ nutrition:
     nr: 24.5
     lim: 16.4
     penalties:
-      satFat: 6.7
-      freeSugar: 4.5
-      sodium: 5.2
+      satFat: 6.9
+      freeSugar: 3.5
+      sodium: 5.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 82
+        pct: 84
       - name: "Dijon mustard"
         pct: 8
-      - name: "honey"
-        pct: 7
+      - name: "cane sugar"
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -119,24 +119,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.514
+    load: 0.114
+    estimatedShare: 0.007
     ratios:
       oligos: 0.027
-      fructose: 0.5
+      fructose: 0.113
       polyols: 0.001
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0
-      excessFructose_g: 0.2
+      excessFructose_g: 0.017
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.023
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -152,5 +153,5 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the olive oil, lemon juice, mustard, honey and pepper in a jar, close it and shake hard until creamy (or whisk it in a bowl).
+1. Put the olive oil, lemon juice, mustard, cane sugar and pepper in a jar, close it and shake hard until creamy (or whisk it in a bowl).
 2. It keeps in the fridge for up to a week; shake again before using.

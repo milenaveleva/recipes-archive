@@ -78,37 +78,37 @@ ingredients:
     fdcId: 82011007
     matchConfidence: medium
     cooking: boiled
-  - raw: 98 g honey
-    quantity: 98
+  - raw: 131 g sugar
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 304
+    energyKcal: 94
+    energyKj: 392
     protein_g: 1.8
     fat_g: 0.4
     satFat_g: 0
-    carbs_g: 17.3
+    carbs_g: 22.3
     fiber_g: 2.1
-    sugar_g: 13.3
+    sugar_g: 18.4
     sodium_mg: 7
-    availableCarb_g: 15.2
+    availableCarb_g: 20.2
   glycemic:
-    gi: 49
-    gl: 7
+    gi: 54
+    gl: 11
     giBand: low
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -2
+    points: 0
     category: general
     version: "2023"
     coverage: 0.8
@@ -117,23 +117,23 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: high
-    nrf: 54.5
-    nr: 79.5
-    lim: 25
+    score: 4
+    band: low
+    nrf: 31
+    nr: 61.2
+    lim: 30.2
     penalties:
       satFat: 0.1
-      freeSugar: 24.5
-      sodium: 0.4
+      freeSugar: 29.8
+      sodium: 0.3
     coverage: 0.8
     energySources:
-      - name: "honey"
-        pct: 41
+      - name: "sugar"
+        pct: 54
       - name: "fresh strawberries"
-        pct: 20
+        pct: 16
       - name: "fresh blueberries"
-        pct: 13
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -148,28 +148,30 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.026
+    load: 1.854
+    estimatedShare: 0
     ratios:
       oligos: 0.003
-      fructose: 1.967
+      fructose: 1.854
       polyols: 0.057
       lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0
-      excessFructose_g: 0.787
+      excessFructose_g: 0.278
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.012
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.29
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -184,7 +186,7 @@ createdAt: "2026-12-26"
 
 1. Mix the berries together and tip them into a 1.4 litre loaf tin (about 21 by 11 cm) or a glass bowl; no greasing is needed. The fruit should come almost to the rim.
 2. Combine the cranberry juice, sparkling water and lemon juice. Pour about 120 ml into a small bowl, sprinkle the gelatin over it and leave for 5 minutes to swell.
-3. Heat the rest of the liquid with the honey in a saucepan, stirring, until very hot and the honey has dissolved; keep stirring gently so most of the fizz escapes. Take off the heat, add the softened gelatin and whisk until it has completely melted.
+3. Heat the rest of the liquid with the sugar in a saucepan, stirring, until very hot and the sugar has dissolved; keep stirring gently so most of the fizz escapes. Take off the heat, add the softened gelatin and whisk until it has completely melted.
 4. Pour the liquid evenly over the berries; there is just enough to fill the gaps. Tap the tin on the worktop a few times to burst any bubbles.
 5. Chill for at least 4 hours, or covered overnight, until firmly set.
 6. To turn it out, dip the outside of the tin very briefly in a bowl of hot tap water without letting any water reach the top. Check it moves when you jiggle it, put a flat platter over the top, flip both over and give a little shake to release it. Slice and serve, with whipped cream if you like.

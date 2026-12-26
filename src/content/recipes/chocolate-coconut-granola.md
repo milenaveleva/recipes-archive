@@ -42,21 +42,21 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 53 g honey
-    quantity: 53
+  - raw: 71 g light brown sugar
+    quantity: 71
     unit: g
-    item: honey
-    grams: 53
-    fdcId: 169640
+    item: light brown sugar
+    grams: 71
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -88,16 +88,16 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 388
-    energyKj: 1621
+    energyKcal: 392
+    energyKj: 1640
     protein_g: 7.2
     fat_g: 21.5
-    satFat_g: 5.2
-    carbs_g: 44
+    satFat_g: 5.3
+    carbs_g: 44.5
     fiber_g: 5.7
     sugar_g: 12
-    sodium_mg: 4
-    availableCarb_g: 38.2
+    sodium_mg: 5
+    availableCarb_g: 38.7
   glycemic:
     gi: 58
     gl: 22
@@ -105,7 +105,7 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 82
   nutriScore:
     grade: C
     points: 9
@@ -119,13 +119,13 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 14
-    nr: 26.5
-    lim: 12.5
+    nrf: 14.1
+    nr: 26.4
+    lim: 12.3
     penalties:
-      satFat: 6.8
-      freeSugar: 5.7
-      sodium: 0
+      satFat: 6.7
+      freeSugar: 5.6
+      sodium: 0.1
     coverage: 1
     energySources:
       - name: "rolled oats"
@@ -137,35 +137,38 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 35
-    manganese: 25
-    magnesium: 22
+    manganese: 35
+    copper: 34
+    magnesium: 23
     vitE: 19
     iron: 18
-    zinc: 10
+    riboflavin: 11
+    zinc: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.162
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.95
+    estimatedShare: 0.098
     ratios:
       oligos: 0.95
-      fructose: 4.628
-      polyols: 0.059
+      fructose: 0.083
+      polyols: 0.043
       lactose: 0
     perServing:
       fructan_g: 0.149
       gos_g: 0.136
-      excessFructose_g: 0.694
+      excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0.009
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.309
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

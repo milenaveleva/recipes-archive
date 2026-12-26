@@ -42,12 +42,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 158 g honey
-    quantity: 158
+  - raw: 211 g sugar
+    quantity: 211
     unit: g
-    item: honey
-    grams: 158
-    fdcId: 169640
+    item: sugar
+    grams: 211
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking powder
@@ -61,27 +61,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 106
-    energyKj: 446
+    energyKcal: 120
+    energyKj: 504
     protein_g: 4
     fat_g: 6.6
     satFat_g: 0.8
-    carbs_g: 9.3
+    carbs_g: 12.7
     fiber_g: 1.5
-    sugar_g: 7.2
+    sugar_g: 10.6
     sodium_mg: 33
-    availableCarb_g: 7.8
+    availableCarb_g: 11.2
   glycemic:
-    gi: 51
-    gl: 4
-    giBand: low
+    gi: 58
+    gl: 7
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 70
+    measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -90,61 +90,63 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
-    band: moderate
-    nrf: 40.1
-    nr: 56
-    lim: 15.9
+    score: 4
+    band: low
+    nrf: 29.5
+    nr: 49.1
+    lim: 19.6
     penalties:
-      satFat: 3.8
-      freeSugar: 10.7
-      sodium: 1.4
+      satFat: 3.3
+      freeSugar: 15.1
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "sliced almonds"
-        pct: 58
-      - name: "honey"
-        pct: 19
+        pct: 52
+      - name: "sugar"
+        pct: 28
       - name: "eggs"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 19
     riboflavin: 14
     copper: 14
-    manganese: 11
+    manganese: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.479
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.293
+    estimatedShare: 0.915
     ratios:
-      oligos: 0.298
-      fructose: 2.33
+      oligos: 0.293
+      fructose: 0.052
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.072
       gos_g: 0.013
-      excessFructose_g: 0.349
+      excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.092
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -161,7 +163,7 @@ createdAt: "2026-12-25"
 2. Set a shelf in the middle of the oven, heat it to 190°C (375°F) and spray a 23 cm springform tin with oil.
 3. Grind the almonds in a food processor, pulsing and then running the machine, until very fine but still with a little texture rather than a powder. Tip them into a bowl and wipe the processor bowl clean.
 4. Lift the clementines out of the water, quarter them on a board and remove any seeds. Put them and their juice in the processor and blend to a thick purée.
-5. Whisk the eggs and honey with an electric mixer on high until thick enough that a trail drizzled from the beaters sits on the surface. Fold in the ground almonds and baking powder until nearly combined, then fold in the clementine purée until even. Scrape the batter into the tin.
+5. Whisk the eggs and sugar with an electric mixer on high until thick enough that a trail drizzled from the beaters sits on the surface. Fold in the ground almonds and baking powder until nearly combined, then fold in the clementine purée until even. Scrape the batter into the tin.
 6. Bake for 20 minutes, lay a sheet of foil over the top, reduce the oven to 180°C (350°F) and bake about 40 minutes longer, until a toothpick pushed into the centre comes out clean.
 7. Cool in the tin on a rack for about 20 minutes, run a thin spatula around the edge and remove the ring. Let the cake cool completely. It is good the same day and even better after a day or two, wrapped and kept at room temperature; serve plain or with a few berries.
 8. Blanched almonds give a paler cake.

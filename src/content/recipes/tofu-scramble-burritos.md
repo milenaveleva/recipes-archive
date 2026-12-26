@@ -94,6 +94,7 @@ ingredients:
     fdcId: 175199
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 tsp taco seasoning
     group: Beans
     quantity: 1
@@ -230,23 +231,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 4.747
+    load: 3.646
+    estimatedShare: 0.302
     ratios:
-      oligos: 4.184
-      fructose: 0.984
-      polyols: 0.067
+      oligos: 3.646
+      fructose: 1.133
+      polyols: 0.075
       lactose: 0.076
     perServing:
-      fructan_g: 0.648
-      gos_g: 0.527
-      excessFructose_g: 0.148
+      fructan_g: 0.563
+      gos_g: 0.452
+      excessFructose_g: 0.17
       lactose_g: 0.076
-      sorbitol_g: 0.013
+      sorbitol_g: 0.015
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.276
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

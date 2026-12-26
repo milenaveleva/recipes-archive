@@ -49,13 +49,13 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp maple syrup
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: maple syrup
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -81,19 +81,19 @@ nutrition:
     protein_g: 1.9
     fat_g: 11.6
     satFat_g: 1.6
-    carbs_g: 3.9
+    carbs_g: 3.5
     fiber_g: 0.9
-    sugar_g: 2.1
+    sugar_g: 1.5
     sodium_mg: 225
-    availableCarb_g: 3
+    availableCarb_g: 2.6
   glycemic:
-    gi: 48
+    gi: 42
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 59
   nutriScore:
     grade: D
     points: 17
@@ -118,18 +118,18 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 79
+        pct: 80
       - name: "nutritional yeast"
         pct: 9
-      - name: "honey"
-        pct: 6
+      - name: "maple syrup"
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     thiamin: 33
     vitE: 17
   processing:
-    minimallyProcessedPct: 98
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -137,24 +137,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.473
+    load: 0.142
+    estimatedShare: 0.084
     ratios:
-      oligos: 0.08
-      fructose: 0.433
-      polyols: 0
+      oligos: 0.044
+      fructose: 0.133
+      polyols: 0.009
       lactose: 0
     perServing:
-      fructan_g: 0.016
-      gos_g: 0.005
-      excessFructose_g: 0.173
+      fructan_g: 0.013
+      gos_g: 0
+      excessFructose_g: 0.02
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.035
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -171,7 +172,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the nutritional yeast, vinegar, tamari, mustard and honey in a small blender cup or a wide jar.
+1. Put the nutritional yeast, vinegar, tamari, mustard and maple syrup in a small blender cup or a wide jar.
 2. Blend until creamy, then trickle in the olive oil while blending until just combined. A whisk or a shaken jar also works.
-3. Season with pepper and adjust the vinegar, honey or tamari to taste.
+3. Season with pepper and adjust the vinegar, maple syrup or tamari to taste.
 4. Keep it in the fridge for up to two weeks; it thickens and may separate when cold, so bring it back to room temperature and shake before using.

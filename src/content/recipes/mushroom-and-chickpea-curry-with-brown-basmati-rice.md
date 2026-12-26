@@ -36,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 onion
     group: Main ingredients
     quantity: 1
@@ -227,20 +228,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.565
+    load: 8.986
+    estimatedShare: 0.035
     ratios:
-      oligos: 9.937
-      fructose: 1.114
-      polyols: 2.143
+      oligos: 8.986
+      fructose: 1.108
+      polyols: 4.063
       lactose: 0
     perServing:
-      fructan_g: 1.794
-      gos_g: 0.508
-      excessFructose_g: 0.167
+      fructan_g: 1.641
+      gos_g: 0.381
+      excessFructose_g: 0.166
       lactose_g: 0
       sorbitol_g: 0.045
       mannitol_g: 0.813
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.045
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central

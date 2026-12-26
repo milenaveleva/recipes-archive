@@ -15,10 +15,10 @@ course: Sauce
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 490 g plain yogurt
+  - raw: 490 g lactose-free plain yogurt
     quantity: 490
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 490
     fdcId: 81013025
     matchConfidence: high
@@ -112,7 +112,7 @@ nutrition:
       sodium: 2.2
     coverage: 1
     energySources:
-      - name: "plain yogurt"
+      - name: "lactose-free plain yogurt"
         pct: 69
       - name: "garlic-infused olive oil"
         pct: 24
@@ -129,23 +129,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.656
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.294
+    estimatedShare: 0
     ratios:
       oligos: 0.005
       fructose: 0.294
       polyols: 0.188
-      lactose: 2.413
+      lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0
       excessFructose_g: 0.044
-      lactose_g: 2.413
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.038
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.083
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

@@ -22,6 +22,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 60 g almond flour
     group: Main ingredients
     quantity: 60
@@ -141,23 +142,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.67
+    load: 2.307
+    estimatedShare: 0
     ratios:
-      oligos: 0.727
+      oligos: 0.537
       fructose: 2.307
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.127
-      gos_g: 0.091
+      fructan_g: 0.097
+      gos_g: 0.064
       excessFructose_g: 0.346
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.507
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

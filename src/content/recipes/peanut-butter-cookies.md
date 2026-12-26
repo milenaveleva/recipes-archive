@@ -43,12 +43,20 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: 100 g honey
-    quantity: 100
+  - raw: 50 g cane sugar
+    quantity: 50
     unit: g
-    item: honey
-    grams: 100
-    fdcId: 169640
+    item: cane sugar
+    grams: 50
+    fdcId: 169655
+    matchConfidence: medium
+    cooking: baked
+  - raw: 55 g brown sugar
+    quantity: 55
+    unit: g
+    item: brown sugar
+    grams: 55
+    fdcId: 168833
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -79,52 +87,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 114
-    energyKj: 476
+    energyKcal: 119
+    energyKj: 499
     protein_g: 3.6
     fat_g: 8.2
     satFat_g: 1.6
-    carbs_g: 8.2
-    fiber_g: 1
-    sugar_g: 6.2
-    sodium_mg: 13
-    availableCarb_g: 7.3
+    carbs_g: 9.4
+    fiber_g: 0.9
+    sugar_g: 7.3
+    sodium_mg: 14
+    availableCarb_g: 8.5
   glycemic:
-    gi: 54
-    gl: 4
-    giBand: low
+    gi: 58
+    gl: 5
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 68
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 14.9
-    nr: 30.2
-    lim: 15.3
+    nrf: 12.3
+    nr: 28.9
+    lim: 16.6
     penalties:
-      satFat: 6.8
-      freeSugar: 8
+      satFat: 6.5
+      freeSugar: 9.6
       sodium: 0.5
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 75
-      - name: "honey"
-        pct: 15
-      - name: "almond flour"
-        pct: 7
+        pct: 72
+      - name: "brown sugar"
+        pct: 10
+      - name: "cane sugar"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -137,29 +145,33 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.119
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.391
+    estimatedShare: 1
     ratios:
-      oligos: 0.394
-      fructose: 1.922
+      oligos: 0.391
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.1
-      gos_g: 0.018
-      excessFructose_g: 0.288
+      gos_g: 0.017
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.117
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Livsmedelsverket Swedish food composition database
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -174,7 +186,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 190 °C and line a large baking tray with baking paper.
 2. Mix the ground flaxseed with the warm water in a mixing bowl and leave it for about 5 minutes until it turns gel-like.
-3. Add the peanut butter, honey and vanilla and beat with a fork until smooth. Scatter the almond flour and baking powder over the top and work them in until you have a thick, even dough.
+3. Add the peanut butter, cane sugar, brown sugar and vanilla and beat with a fork until smooth. Scatter the almond flour and baking powder over the top and work them in until you have a thick, even dough.
 4. Roll level tablespoons of dough into balls, set them on the tray with a little space between them and press each one into a disc about 5 cm across and just under 1 cm thick.
 5. Bake for 8–10 minutes, until the tops crack and the undersides are golden. Leave them on the tray for at least 10 minutes, as they firm up while cooling.
 6. Kept loosely covered at room temperature they last 3–4 days, and they freeze well.

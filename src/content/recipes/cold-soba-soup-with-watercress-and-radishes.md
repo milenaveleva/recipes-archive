@@ -41,10 +41,10 @@ ingredients:
     fdcId: 83130527
     matchConfidence: high
     cooking: blanched
-  - raw: 720 ml vegetable broth, chilled
+  - raw: 720 ml low-FODMAP vegetable broth, chilled
     quantity: 720
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     note: chilled
     grams: 672.6
     milliliters: 720
@@ -78,13 +78,13 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: raw
-  - raw: ½ tsp honey
-    quantity: 0.5
+  - raw: 1 tsp sugar
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 3 g fresh ginger, minced
@@ -132,24 +132,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 962
+    energyKcal: 232
+    energyKj: 970
     protein_g: 17.1
     fat_g: 6.6
     satFat_g: 1
-    carbs_g: 30.6
+    carbs_g: 31.1
     fiber_g: 2.8
-    sugar_g: 4.2
+    sugar_g: 4.7
     sodium_mg: 1033
-    availableCarb_g: 27.8
+    availableCarb_g: 28.3
   glycemic:
-    gi: 43
+    gi: 44
     gl: 12
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 8
+    measuredGiPct: 9
   nutriScore:
     grade: B
     points: 2
@@ -164,13 +164,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 49.2
-    nr: 72.1
-    lim: 22.9
+    nrf: 48.2
+    nr: 71.4
+    lim: 23.2
     penalties:
       satFat: 2.2
-      freeSugar: 1.2
-      sodium: 19.5
+      freeSugar: 1.7
+      sodium: 19.4
     coverage: 0.79
     energySources:
       - name: "soba noodles"
@@ -200,28 +200,30 @@ nutrition:
     folate: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 58.1
+    minimallyProcessedPct: 58.5
     ultraProcessedPct: 0.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.197
+    load: 1.24
+    estimatedShare: 0.743
     ratios:
-      oligos: 2.88
-      fructose: 0.493
-      polyols: 0.141
+      oligos: 1.24
+      fructose: 0.225
+      polyols: 0.145
       lactose: 0
     perServing:
-      fructan_g: 0.49
-      gos_g: 0.157
-      excessFructose_g: 0.074
+      fructan_g: 0.182
+      gos_g: 0.134
+      excessFructose_g: 0.034
       lactose_g: 0
       sorbitol_g: 0.027
       mannitol_g: 0.029
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.406
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -245,5 +247,5 @@ createdAt: "2026-12-25"
 
 1. Halve the tofu block lengthwise into two slabs. Sandwich them between thick layers of kitchen paper on a board, set another board with a heavy pan on top and leave for about 10 minutes to press out the extra water so the tofu stays firm. Unwrap and cut into cubes.
 2. Meanwhile, boil the soba in a large pan of water until just tender. Add the peas for the last 10 seconds, then drain everything and rinse under cold water until fully chilled. Divide the noodles and peas between 4 bowls.
-3. Combine the cold broth with the ginger, honey, sesame oil, rice vinegar and soy sauce, whisking until no sugar remains undissolved, and pour this over the noodles.
+3. Combine the cold broth with the ginger, sugar, sesame oil, rice vinegar and soy sauce, whisking until no sugar remains undissolved, and pour this over the noodles.
 4. Top with the tofu, watercress, daikon and spring onion greens and serve straight away, with sriracha at the table.

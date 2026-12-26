@@ -1,6 +1,6 @@
 ---
 title: Strawberry Coconut Sorbet
-description: Frozen strawberries and cubes of coconut cream blitzed in a food processor with honey, lemon and vanilla into a soft-serve sorbet.
+description: Frozen strawberries and cubes of coconut cream blitzed in a food processor with maple syrup, lemon and vanilla into a soft-serve sorbet.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/06/Ice-Cream-5.jpg
 imageAlt: Strawberry Coconut Sorbet
 source:
@@ -33,12 +33,13 @@ ingredients:
     fdcId: 170580
     matchConfidence: medium
     cooking: raw
-  - raw: 80 g honey
-    quantity: 80
-    unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+  - raw: 60 ml maple syrup
+    quantity: 60
+    unit: ml
+    item: maple syrup
+    grams: 81.2
+    milliliters: 60
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 15 ml lemon juice
@@ -62,27 +63,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 193
-    energyKj: 808
+    energyKcal: 188
+    energyKj: 786
     protein_g: 1.8
     fat_g: 14
     satFat_g: 12.3
-    carbs_g: 17.8
+    carbs_g: 15.9
     fiber_g: 1.9
-    sugar_g: 15.5
-    sodium_mg: 3
-    availableCarb_g: 15.9
+    sugar_g: 12.8
+    sodium_mg: 4
+    availableCarb_g: 14
   glycemic:
-    gi: 52
-    gl: 8
+    gi: 46
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 85
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -93,54 +94,56 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.6
-    nr: 33.7
-    lim: 43.3
+    nrf: -6.1
+    nr: 35.6
+    lim: 41.6
     penalties:
-      satFat: 31.9
-      freeSugar: 11.4
+      satFat: 32.8
+      freeSugar: 8.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "coconut cream"
-        pct: 68
-      - name: "honey"
-        pct: 21
+        pct: 70
+      - name: "maple syrup"
+        pct: 19
       - name: "strawberries"
-        pct: 8
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 48
     vitC: 35
-    manganese: 32
     copper: 20
+    riboflavin: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 6.368
+    load: 1.519
+    estimatedShare: 0
     ratios:
       oligos: 0.471
-      fructose: 6.132
+      fructose: 1.519
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.117
       gos_g: 0.024
-      excessFructose_g: 0.92
+      excessFructose_g: 0.228
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.369
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -156,6 +159,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. The night before, spread the halved strawberries on a lined tray and freeze them, and stir the coconut cream well before pouring it into an ice-cube tray to freeze.
-2. Put the frozen strawberries and coconut cubes in a food processor with the honey, lemon juice and vanilla.
+2. Put the frozen strawberries and coconut cubes in a food processor with the maple syrup, lemon juice and vanilla.
 3. Process for about 5 minutes, stopping often to scrape down the bowl, until it suddenly turns into a thick, smooth sorbet.
 4. Serve straight away as soft-serve, or spread it in a lined loaf tin and freeze for 30 minutes to 3 hours for a firmer scoop. Frozen longer, it sets hard and needs 10–20 minutes at room temperature before scooping.

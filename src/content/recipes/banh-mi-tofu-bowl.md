@@ -73,14 +73,14 @@ ingredients:
     fdcId: 174531
     matchConfidence: high
     cooking: raw
-  - raw: ½ tbsp honey
+  - raw: 5 tsp sugar
     group: Tofu & Rice Bowl
-    quantity: 0.5
-    unit: tbsp
-    item: honey
-    grams: 15.7
-    milliliters: 7.3934
-    fdcId: 169640
+    quantity: 5
+    unit: tsp
+    item: sugar
+    grams: 23
+    milliliters: 24.644599999999997
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp garlic-infused olive oil
@@ -186,27 +186,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 785
-    energyKj: 3284
+    energyKcal: 806
+    energyKj: 3370
     protein_g: 45.9
     fat_g: 30.8
     satFat_g: 5
-    carbs_g: 89.7
+    carbs_g: 94.7
     fiber_g: 11.5
-    sugar_g: 18.2
+    sugar_g: 23.2
     sodium_mg: 1469
-    availableCarb_g: 78.2
+    availableCarb_g: 83.2
   glycemic:
-    gi: 57
-    gl: 45
+    gi: 58
+    gl: 48
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 89
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -217,21 +217,21 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 50
-    nr: 63.1
-    lim: 13.1
+    nrf: 47.4
+    nr: 61.4
+    lim: 14
     penalties:
-      satFat: 3.2
-      freeSugar: 1.7
-      sodium: 8.1
+      satFat: 3.1
+      freeSugar: 2.9
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "firm tofu"
-        pct: 37
+        pct: 36
       - name: "brown rice"
-        pct: 37
+        pct: 36
       - name: "toasted sesame oil"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -250,38 +250,39 @@ nutrition:
     iron: 41
     vitK: 40
     riboflavin: 36
-    pantothenicAcid: 27
-    potassium: 27
+    pantothenicAcid: 26
     folate: 26
+    potassium: 26
     vitE: 11
     vitB12: 11
   processing:
-    minimallyProcessedPct: 62.2
+    minimallyProcessedPct: 63.1
     ultraProcessedPct: 0.4
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 5.776
+    load: 2.706
+    estimatedShare: 0.551
     ratios:
-      oligos: 3.339
-      fructose: 3.241
-      polyols: 0.5
+      oligos: 2.706
+      fructose: 0.568
+      polyols: 0.61
       lactose: 0.73
     perServing:
-      fructan_g: 0.412
-      gos_g: 0.425
-      excessFructose_g: 0.486
+      fructan_g: 0.294
+      gos_g: 0.414
+      excessFructose_g: 0.085
       lactose_g: 0.73
       sorbitol_g: 0.078
       mannitol_g: 0.122
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.724
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
@@ -303,6 +304,6 @@ createdAt: "2026-12-25"
 1. Cook the brown rice in plenty of boiling water until tender; drain.
 2. Stir the Greek yogurt with sriracha to your taste and keep it aside.
 3. Halve the tofu block lengthwise into two slabs. Sandwich them between thick layers of kitchen paper on a board, weigh them down with something heavy, such as a second board and a pot, and leave for about 10 minutes to press out the excess water.
-4. Meanwhile, in a non-reactive bowl big enough for the tofu, whisk the sesame oil, soy sauce, fish sauce, 2 tsp of the honey and the garlic-infused oil. Cube the pressed tofu, toss it through this marinade and leave it for 10 minutes.
-5. For the quick pickle, whisk the vinegar with the remaining honey and the salt in another non-reactive bowl until dissolved, toss in the carrot and daikon, and let them pickle for 10 minutes.
+4. Meanwhile, in a non-reactive bowl big enough for the tofu, whisk the sesame oil, soy sauce, fish sauce, 2 tsp of the sugar and the garlic-infused oil. Cube the pressed tofu, toss it through this marinade and leave it for 10 minutes.
+5. For the quick pickle, whisk the vinegar with the remaining sugar and the salt in another non-reactive bowl until dissolved, toss in the carrot and daikon, and let them pickle for 10 minutes.
 6. Divide the rice between two bowls and arrange the tofu with a spoonful of its marinade, the drained pickled vegetables and the cabbage in sections on top. Scatter over the cilantro, spring onion greens and chilli, drizzle with the spicy sauce and serve.

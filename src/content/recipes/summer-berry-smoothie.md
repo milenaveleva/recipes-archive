@@ -43,10 +43,10 @@ ingredients:
     fdcId: 9000102
     matchConfidence: high
     cooking: raw
-  - raw: 250 g plain yoghurt
+  - raw: 250 g lactose-free plain yoghurt
     quantity: 250
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 250
     fdcId: 81013025
     matchConfidence: high
@@ -110,7 +110,7 @@ nutrition:
       sodium: 2.5
     coverage: 1
     energySources:
-      - name: "plain yoghurt"
+      - name: "lactose-free plain yoghurt"
         pct: 43
       - name: "soy milk"
         pct: 29
@@ -131,23 +131,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.095
+    load: 2.141
+    estimatedShare: 0.18
     ratios:
       oligos: 2.141
       fructose: 0.06
       polyols: 0
-      lactose: 1.847
+      lactose: 0
     perServing:
       fructan_g: 0.193
       gos_g: 0.407
       excessFructose_g: 0.009
-      lactose_g: 1.847
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.609
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

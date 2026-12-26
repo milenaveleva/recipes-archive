@@ -52,13 +52,13 @@ ingredients:
     fdcId: 170918
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking soda
@@ -88,18 +88,18 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 191
-    energyKj: 800
+    energyKcal: 193
+    energyKj: 809
     protein_g: 4
     fat_g: 2
     satFat_g: 0.4
-    carbs_g: 40.9
+    carbs_g: 41.4
     fiber_g: 2.1
-    sugar_g: 6.6
+    sugar_g: 7.1
     sodium_mg: 127
-    availableCarb_g: 38.8
+    availableCarb_g: 39.3
   glycemic:
-    gi: 64
+    gi: 65
     gl: 25
     giBand: medium
     glBand: high
@@ -119,12 +119,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 18.2
-    nr: 23
-    lim: 4.8
+    nrf: 17.5
+    nr: 22.7
+    lim: 5.2
     penalties:
       satFat: 1.1
-      freeSugar: 0.7
+      freeSugar: 1.2
       sodium: 2.9
     coverage: 1
     energySources:
@@ -147,32 +147,33 @@ nutrition:
     pantothenicAcid: 11
     zinc: 10
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 91.8
+    ultraProcessedPct: 8.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 2.332
+    load: 1.934
+    estimatedShare: 0
     ratios:
-      oligos: 0.254
-      fructose: 2.205
+      oligos: 0.245
+      fructose: 1.934
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.025
-      gos_g: 0.044
-      excessFructose_g: 0.331
+      fructan_g: 0.023
+      gos_g: 0.042
+      excessFructose_g: 0.29
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.355
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -196,6 +197,6 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 200°C (400°F) and line a rimmed baking sheet with parchment.
 2. Stir the lemon juice into the milk and leave it for 5 minutes to thicken.
-3. In a mixing bowl, whisk the flour, caraway, honey and baking soda, then toss in the raisins. Mix in the egg with a large spatula and add the soured milk gradually; you will probably need between 360 ml and all of it. Stop as soon as the mixture forms a ragged dough that holds together when you squeeze a little between your fingers.
+3. In a mixing bowl, whisk the flour, caraway, sugar and baking soda, then toss in the raisins. Mix in the egg with a large spatula and add the soured milk gradually; you will probably need between 360 ml and all of it. Stop as soon as the mixture forms a ragged dough that holds together when you squeeze a little between your fingers.
 4. Tip it onto a sheet of parchment, gather it into a tidy ball and put it on the baking sheet. Press it into a round about 15 cm wide and 4 cm high and cut a deep cross over the top with a serrated knife, right out to the edges.
 5. Bake for 40 to 50 minutes, until lightly browned and hollow-sounding when tapped underneath. Leave it on the sheet for 5 minutes, then cool it on a wire rack. Eat it warm or at room temperature, preferably the same day.

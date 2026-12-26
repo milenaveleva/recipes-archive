@@ -81,14 +81,15 @@ ingredients:
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp light brown sugar, firmly packed
     group: Sauce
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 27.5
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp spring onion greens, chopped
@@ -134,24 +135,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 599
-    energyKj: 2504
+    energyKcal: 611
+    energyKj: 2557
     protein_g: 31.4
     fat_g: 20.9
     satFat_g: 4.4
-    carbs_g: 69.4
+    carbs_g: 72.3
     fiber_g: 3.5
-    sugar_g: 6.2
-    sodium_mg: 698
-    availableCarb_g: 65.7
+    sugar_g: 9.2
+    sodium_mg: 699
+    availableCarb_g: 68.6
   glycemic:
-    gi: 64
-    gl: 42
+    gi: 65
+    gl: 44
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 85
   nutriScore:
     grade: B
     points: 2
@@ -164,21 +165,21 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.007
   balance:
-    score: 4
+    score: 3
     band: low
-    nrf: 27.1
-    nr: 37.2
-    lim: 10.1
+    nrf: 25.6
+    nr: 36.4
+    lim: 10.8
     penalties:
-      satFat: 3.7
-      freeSugar: 1.3
-      sodium: 5.1
+      satFat: 3.6
+      freeSugar: 2.2
+      sodium: 5
     coverage: 1
     energySources:
       - name: "brown jasmine rice"
-        pct: 48
+        pct: 47
       - name: "skinless salmon fillet"
-        pct: 40
+        pct: 39
       - name: "toasted sesame oil"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
@@ -195,7 +196,7 @@ nutrition:
     phosphorus: 39
     vitC: 38
     magnesium: 38
-    copper: 34
+    copper: 33
     vitE: 28
     riboflavin: 21
     zinc: 21
@@ -210,23 +211,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.399
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.551
+    estimatedShare: 0.28
     ratios:
-      oligos: 0.912
-      fructose: 1.909
+      oligos: 0.551
+      fructose: 0.379
       polyols: 0.033
       lactose: 0
     perServing:
-      fructan_g: 0.146
-      gos_g: 0.076
-      excessFructose_g: 0.286
+      fructan_g: 0.086
+      gos_g: 0.058
+      excessFructose_g: 0.057
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.208
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -250,5 +253,5 @@ createdAt: "2026-12-26"
 
 1. Combine the water and rice in a 30 cm frying pan with a lid. Cover, bring to the boil, then lower the heat to the gentlest simmer and cook for 10 minutes.
 2. Set the salmon pieces on the rice, cover and cook on low for 8 minutes. Add the snap peas and red pepper around the fish, cover and cook for about 5 minutes more, until the salmon is just done.
-3. While it cooks, whisk the soy sauce, rice vinegar, honey, spring onion greens, ginger and sesame oil together, adding hot sauce to taste.
+3. While it cooks, whisk the soy sauce, rice vinegar, brown sugar, spring onion greens, ginger and sesame oil together, adding hot sauce to taste.
 4. Spoon some of the sauce over the salmon and vegetables and serve at once, with the rest on the side.

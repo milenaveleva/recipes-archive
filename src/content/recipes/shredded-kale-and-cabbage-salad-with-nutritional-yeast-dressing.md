@@ -92,14 +92,14 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp maple syrup
     group: Dressing
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: maple syrup
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -127,22 +127,22 @@ nutrition:
     protein_g: 9.4
     fat_g: 23
     satFat_g: 3
-    carbs_g: 23
+    carbs_g: 22.4
     fiber_g: 6.6
-    sugar_g: 5.9
+    sugar_g: 5
     sodium_mg: 361
-    availableCarb_g: 16.4
+    availableCarb_g: 15.8
   glycemic:
-    gi: 47
-    gl: 8
+    gi: 46
+    gl: 7
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 18
+    measuredGiPct: 14
   nutriScore:
     grade: B
-    points: 2
+    points: 1
     category: general
     version: "2023"
     coverage: 1
@@ -159,12 +159,12 @@ nutrition:
     lim: 11.3
     penalties:
       satFat: 4.7
-      freeSugar: 1.8
+      freeSugar: 1.3
       sodium: 4.9
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 46
+        pct: 47
       - name: "hemp hearts"
         pct: 17
       - name: "corn nuts"
@@ -173,8 +173,8 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 134
-    thiamin: 65
-    manganese: 56
+    thiamin: 66
+    manganese: 60
     vitC: 48
     vitE: 29
     magnesium: 29
@@ -194,27 +194,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.467
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.673
+    estimatedShare: 0.382
     ratios:
-      oligos: 0.727
-      fructose: 1.805
-      polyols: 0.295
+      oligos: 0.673
+      fructose: 0.273
+      polyols: 0.308
       lactose: 0.007
     perServing:
-      fructan_g: 0.1
-      gos_g: 0.11
-      excessFructose_g: 0.271
+      fructan_g: 0.095
+      gos_g: 0.102
+      excessFructose_g: 0.041
       lactose_g: 0.007
-      sorbitol_g: 0.059
+      sorbitol_g: 0.062
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.306
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -238,7 +239,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Blend or whisk the nutritional yeast, vinegar, tamari, mustard and honey until creamy, then pour in the olive oil while mixing until just combined. Season with pepper.
+1. Blend or whisk the nutritional yeast, vinegar, tamari, mustard and maple syrup until creamy, then pour in the olive oil while mixing until just combined. Season with pepper.
 2. Cut the cabbage into wedges and slice them thinly, or run them through a food processor, so the shreds stay short.
 3. Strip the kale from its stems and slice the leaves very finely.
 4. Put the cabbage and kale in a large bowl, pour over about half the dressing and rub it in with your hands for a minute until the leaves soften.

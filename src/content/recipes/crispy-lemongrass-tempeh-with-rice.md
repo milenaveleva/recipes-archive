@@ -71,11 +71,11 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tsp vegetable stock powder
+  - raw: 1 tsp low-FODMAP vegetable stock powder
     group: Batter
     quantity: 1
     unit: tsp
-    item: vegetable stock powder
+    item: low-FODMAP vegetable stock powder
     grams: 1.3
     milliliters: 4.92892
     fdcId: 82011041
@@ -227,23 +227,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.366
+    load: 1.454
+    estimatedShare: 0.12
     ratios:
-      oligos: 2.278
+      oligos: 1.454
       fructose: 0.177
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.398
-      gos_g: 0.219
+      fructan_g: 0.223
+      gos_g: 0.203
       excessFructose_g: 0.027
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.452
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

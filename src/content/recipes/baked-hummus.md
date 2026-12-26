@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 80 ml fresh lemon juice
     quantity: 80
     unit: ml
@@ -176,23 +177,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.582
+    load: 6.005
+    estimatedShare: 0.113
     ratios:
-      oligos: 7.332
-      fructose: 0.501
+      oligos: 6.005
+      fructose: 0.481
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 1.223
-      gos_g: 0.769
-      excessFructose_g: 0.075
+      fructan_g: 1.011
+      gos_g: 0.584
+      excessFructose_g: 0.072
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.667
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

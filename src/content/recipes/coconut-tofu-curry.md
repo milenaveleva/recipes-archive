@@ -133,35 +133,35 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp honey
-    quantity: 1
+  - raw: 2 tsp sugar
+    quantity: 2
     unit: tsp
-    item: honey
-    grams: 6.3
-    milliliters: 4.92892
-    fdcId: 169640
+    item: sugar
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 333
-    energyKj: 1393
+    energyKcal: 337
+    energyKj: 1410
     protein_g: 20.1
     fat_g: 24.7
     satFat_g: 10
-    carbs_g: 14.4
+    carbs_g: 15.4
     fiber_g: 5.5
-    sugar_g: 7.6
+    sugar_g: 8.6
     sodium_mg: 533
-    availableCarb_g: 8.9
+    availableCarb_g: 9.9
   glycemic:
-    gi: 22
+    gi: 25
     gl: 2
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 55
   nutriScore:
     grade: A
     points: 0
@@ -176,13 +176,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 57.8
-    nr: 80.6
-    lim: 22.8
+    nrf: 56.5
+    nr: 79.6
+    lim: 23.1
     penalties:
-      satFat: 15
-      freeSugar: 0.8
-      sodium: 7
+      satFat: 14.8
+      freeSugar: 1.4
+      sodium: 6.9
     coverage: 1
     energySources:
       - name: "extra-firm tofu"
@@ -194,46 +194,48 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 82
+    manganese: 81
     copper: 63
     calcium: 58
     vitA: 52
     vitK: 35
     selenium: 34
-    iron: 28
+    iron: 27
     magnesium: 26
     phosphorus: 22
     zinc: 20
     thiamin: 18
     vitC: 17
     folate: 17
-    potassium: 15
     vitE: 14
+    potassium: 14
     vitB6: 13
     riboflavin: 12
   processing:
-    minimallyProcessedPct: 31.5
+    minimallyProcessedPct: 32.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.389
+    load: 1.77
+    estimatedShare: 0.583
     ratios:
-      oligos: 2.596
-      fructose: 1.062
-      polyols: 0.525
+      oligos: 1.77
+      fructose: 0.517
+      polyols: 0.458
       lactose: 0
     perServing:
-      fructan_g: 0.416
-      gos_g: 0.207
-      excessFructose_g: 0.159
+      fructan_g: 0.258
+      gos_g: 0.198
+      excessFructose_g: 0.077
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0.092
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.639
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -260,4 +262,4 @@ createdAt: "2026-12-25"
 3. Unwrap the tofu and cut it into cubes.
 4. Heat 1 1/2 tbsp of the oil in a large, deep frying pan over medium heat until it shimmers. Add the tofu, raise the heat to medium-high and let it brown undisturbed for a few minutes, then toss and keep cooking until golden on most sides. Lift it out and keep warm.
 5. Lower the heat to medium, add the rest of the oil and cook the spring onion greens for a minute or two until soft but not coloured. Stir in the curry powder and ginger for 30 seconds.
-6. Next goes in the rest: the vegetables (carrots, tomatoes and bok choy), the basil, the coconut milk and the seasonings (soy sauce, fish sauce, lime juice and honey). Stir everything together and let it simmer roughly 3 minutes. Put the tofu back in, coat it in the sauce and give it another 5 minutes at a simmer so it heats through. Accompany with basmati rice.
+6. Next goes in the rest: the vegetables (carrots, tomatoes and bok choy), the basil, the coconut milk and the seasonings (soy sauce, fish sauce, lime juice and sugar). Stir everything together and let it simmer roughly 3 minutes. Put the tofu back in, coat it in the sauce and give it another 5 minutes at a simmer so it heats through. Accompany with basmati rice.

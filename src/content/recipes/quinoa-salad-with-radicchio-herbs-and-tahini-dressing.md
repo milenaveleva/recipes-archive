@@ -105,13 +105,14 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 30 g honey
+  - raw: 1½ tbsp maple syrup
     group: Dressing
-    quantity: 30
-    unit: g
-    item: honey
+    quantity: 1.5
+    unit: tbsp
+    item: maple syrup
     grams: 30
-    fdcId: 169640
+    milliliters: 22.1802
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp extra virgin olive oil
@@ -147,16 +148,16 @@ nutrition:
     sodium_mg: 27
     availableCarb_g: 26
   glycemic:
-    gi: 46
-    gl: 12
+    gi: 43
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
-    grade: C
-    points: 3
+    grade: B
+    points: 2
     category: general
     version: "2023"
     coverage: 1
@@ -172,8 +173,8 @@ nutrition:
     lim: 8
     penalties:
       satFat: 4
-      freeSugar: 3.7
-      sodium: 0.3
+      freeSugar: 2.8
+      sodium: 0.4
     coverage: 1
     energySources:
       - name: "tahini"
@@ -187,9 +188,10 @@ nutrition:
   micronutrients:
     copper: 89
     vitK: 86
-    manganese: 57
+    manganese: 66
     thiamin: 32
     phosphorus: 25
+    riboflavin: 24
     folate: 24
     magnesium: 22
     zinc: 21
@@ -200,31 +202,33 @@ nutrition:
     vitC: 13
     niacin: 12
     pantothenicAcid: 11
-    calcium: 10
-    potassium: 10
+    calcium: 11
+    potassium: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 4.58
+    load: 2.074
+    estimatedShare: 0.548
     ratios:
       oligos: 2.074
-      fructose: 3.254
-      polyols: 0.289
+      fructose: 0.649
+      polyols: 0.25
       lactose: 0
     perServing:
       fructan_g: 0.274
       gos_g: 0.309
-      excessFructose_g: 0.488
+      excessFructose_g: 0.097
       lactose_g: 0
       sorbitol_g: 0.008
       mannitol_g: 0.05
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.738
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -254,7 +258,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Rinse the quinoa, put it in a small pan with 240 ml water and bring it to the boil. Turn the heat down, set the lid slightly ajar and simmer for 10–15 minutes until the water has gone. Spread it out on a plate or baking paper so it cools quickly.
-2. While the quinoa cooks, blend or whisk the tahini, cold water, lemon juice, honey, olive oil and chilli flakes until smooth, and slice the vegetables and herbs.
+2. While the quinoa cooks, blend or whisk the tahini, cold water, lemon juice, maple syrup, olive oil and chilli flakes until smooth, and slice the vegetables and herbs.
 3. Put the cooled quinoa in a salad bowl with the radicchio, cucumber, dill, mint and walnuts. Pour over the dressing just before serving and toss.
 4. Covered in the fridge, it keeps for up to 3 days. Two cups of leftover cooked quinoa can stand in for the dry quinoa.
 5. It makes 4 side portions, or 2–3 more generous main-course bowls.

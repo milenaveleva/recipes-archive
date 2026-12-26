@@ -96,32 +96,32 @@ ingredients:
     fdcId: 170148
     matchConfidence: high
     cooking: raw
-  - raw: 4 tsp honey, to serve
+  - raw: 4 tsp maple syrup, to serve
     quantity: 4
     unit: tsp
-    item: honey
+    item: maple syrup
     note: to serve
-    grams: 28.3
+    grams: 26.7
     milliliters: 19.71568
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 325
-    energyKj: 1358
+    energyKcal: 320
+    energyKj: 1341
     protein_g: 10
     fat_g: 14
     satFat_g: 1.5
-    carbs_g: 44.6
+    carbs_g: 43.2
     fiber_g: 6.6
-    sugar_g: 16
-    sodium_mg: 41
-    availableCarb_g: 37.9
+    sugar_g: 14.3
+    sodium_mg: 42
+    availableCarb_g: 36.6
   glycemic:
-    gi: 56
-    gl: 21
-    giBand: medium
+    gi: 55
+    gl: 20
+    giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
@@ -139,17 +139,17 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 46
-    lim: 6.4
+    nrf: 41.4
+    nr: 46.9
+    lim: 5.4
     penalties:
       satFat: 2.3
-      freeSugar: 3.6
-      sodium: 0.5
+      freeSugar: 2.5
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 35
+        pct: 36
       - name: "hulled hemp seeds"
         pct: 17
       - name: "walnuts"
@@ -157,14 +157,15 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 58
+    manganese: 67
     copper: 43
     magnesium: 35
     vitA: 31
+    thiamin: 19
     phosphorus: 19
-    thiamin: 18
     iron: 16
-    zinc: 14
+    zinc: 15
+    riboflavin: 13
     vitB6: 11
     potassium: 11
     niacin: 10
@@ -175,23 +176,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.73
+    load: 2.85
+    estimatedShare: 0
     ratios:
       oligos: 2.107
-      fructose: 5.298
+      fructose: 2.85
       polyols: 0.375
       lactose: 0.007
     perServing:
       fructan_g: 0.347
       gos_g: 0.231
-      excessFructose_g: 0.795
+      excessFructose_g: 0.427
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.087
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -224,4 +227,4 @@ createdAt: "2026-12-22"
 2. As soon as it starts to bubble, lower the heat and stir in the carrot and cinnamon.
 3. Keep cooking gently, stirring often, for 10–12 minutes in total, until the porridge is as soft and thick as you like it.
 4. Take the pan off the heat and stir in the flaxseeds, raisins and walnuts.
-5. Divide between four bowls, pour over the oat milk, drizzle each with a teaspoon of honey and scatter a tablespoon of hemp seeds on top.
+5. Divide between four bowls, pour over the oat milk, drizzle each with a teaspoon of maple syrup and scatter a tablespoon of hemp seeds on top.

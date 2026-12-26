@@ -35,6 +35,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 40 g red onion, diced
     quantity: 40
     unit: g
@@ -189,20 +190,22 @@ nutrition:
     rating: 9
     band: high
     lowFodmap: false
-    load: 6.325
+    load: 5.107
+    estimatedShare: 0.015
     ratios:
-      oligos: 5.84
-      fructose: 0.708
+      oligos: 5.107
+      fructose: 0.622
       polyols: 0.263
       lactose: 0
     perServing:
-      fructan_g: 1.044
-      gos_g: 0.333
-      excessFructose_g: 0.106
+      fructan_g: 0.927
+      gos_g: 0.233
+      excessFructose_g: 0.093
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0.053
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.307
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

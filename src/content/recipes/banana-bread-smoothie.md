@@ -78,28 +78,28 @@ ingredients:
     fdcId: 171326
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp honey (optional)
+  - raw: ½ tsp maple syrup (optional)
     quantity: 0.5
     unit: tsp
-    item: honey
+    item: maple syrup
     note: optional
-    grams: 3.5
+    grams: 3.3
     milliliters: 2.46446
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1210
+    energyKcal: 287
+    energyKj: 1201
     protein_g: 9.3
     fat_g: 5.2
     satFat_g: 1.6
-    carbs_g: 54.3
+    carbs_g: 53.6
     fiber_g: 6.3
-    sugar_g: 20.9
+    sugar_g: 20
     sodium_mg: 102
-    availableCarb_g: 48
+    availableCarb_g: 47.3
   glycemic:
     gi: 51
     gl: 24
@@ -121,58 +121,60 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.2
-    nr: 40.8
-    lim: 8.6
+    nrf: 33.2
+    nr: 41.2
+    lim: 8
     penalties:
       satFat: 2.7
-      freeSugar: 4.4
+      freeSugar: 3.8
       sodium: 1.5
     coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 40
       - name: "firm banana"
-        pct: 34
+        pct: 35
       - name: "plain low-fat Greek yoghurt"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitB6: 24
+    manganese: 22
     magnesium: 21
-    manganese: 18
     potassium: 14
-    copper: 14
-    iron: 13
+    copper: 13
+    iron: 12
     vitC: 11
+    riboflavin: 10
   processing:
     minimallyProcessedPct: 92.8
     ultraProcessedPct: 7.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.601
+    load: 2.727
+    estimatedShare: 0.048
     ratios:
       oligos: 2.727
-      fructose: 1.212
+      fructose: 0.001
       polyols: 0
       lactose: 2.535
     perServing:
       fructan_g: 0.515
       gos_g: 0.114
-      excessFructose_g: 0.182
+      excessFructose_g: 0
       lactose_g: 2.535
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.164
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)

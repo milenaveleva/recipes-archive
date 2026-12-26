@@ -27,13 +27,14 @@ ingredients:
     fdcId: 92008112
     matchConfidence: medium
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar, packed
     group: Cinnamon Streusel
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    note: packed
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp ground cinnamon
@@ -95,13 +96,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: medium
     cooking: baked
-  - raw: 223 g honey
+  - raw: 297 g sugar
     group: Cake
-    quantity: 223
+    quantity: 297
     unit: g
-    item: honey
-    grams: 223
-    fdcId: 169640
+    item: sugar
+    grams: 297
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 1/4 tsp vanilla extract
@@ -132,13 +133,14 @@ ingredients:
     fdcId: 82019693
     matchConfidence: medium
     cooking: baked
-  - raw: 68 g honey
+  - raw: 90 g powdered sugar, sifted
     group: Glaze (optional)
-    quantity: 68
+    quantity: 90
     unit: g
-    item: honey
-    grams: 68
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 90
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp water
@@ -159,22 +161,22 @@ nutrition:
     protein_g: 2.5
     fat_g: 12.6
     satFat_g: 1.9
-    carbs_g: 27.5
+    carbs_g: 34.4
     fiber_g: 1
-    sugar_g: 11.4
+    sugar_g: 18.3
     sodium_mg: 94
-    availableCarb_g: 26.4
+    availableCarb_g: 33.3
   glycemic:
-    gi: 63
-    gl: 17
+    gi: 65
+    gl: 22
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 74
   nutriScore:
     grade: D
-    points: 13
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -197,41 +199,42 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 45
       - name: "brown rice flour"
-        pct: 31
-      - name: "honey"
-        pct: 18
+        pct: 28
+      - name: "sugar"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 37
     vitE: 19
   processing:
-    minimallyProcessedPct: 97.8
-    ultraProcessedPct: 2.2
+    minimallyProcessedPct: 98
+    ultraProcessedPct: 2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 4.83
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.133
+    estimatedShare: 0
     ratios:
-      oligos: 0.156
-      fructose: 4.741
+      oligos: 0.133
+      fructose: 0.001
       polyols: 0
       lactose: 0.02
     perServing:
-      fructan_g: 0.003
-      gos_g: 0.043
-      excessFructose_g: 0.711
+      fructan_g: 0.002
+      gos_g: 0.038
+      excessFructose_g: 0
       lactose_g: 0.02
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.061
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -251,11 +254,11 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 165°C (325°F). Spray a 2.9 litre (12-cup) tube pan generously with oil.
-2. For the streusel, heat the olive oil in a medium bowl in the microwave or in a small pan. Whisk in the honey and cinnamon, stir in the flour, then pinch the mixture between your fingers into crumbs. Keep it to one side.
+2. For the streusel, heat the olive oil in a medium bowl in the microwave or in a small pan. Whisk in the brown sugar and cinnamon, stir in the flour, then pinch the mixture between your fingers into crumbs. Keep it to one side.
 3. For the cake, whisk the flour, baking powder and baking soda together in a bowl.
-4. In a stand mixer with the paddle, beat the olive oil on medium-high for about 2 minutes until creamy. Add the honey gradually and keep beating for about 3 minutes, until pale and fluffy, then beat in the vanilla. Add the eggs one by one, beating well each time and scraping the bowl; a slightly curdled look is fine.
+4. In a stand mixer with the paddle, beat the olive oil on medium-high for about 2 minutes until creamy. Add the sugar gradually and keep beating for about 3 minutes, until pale and fluffy, then beat in the vanilla. Add the eggs one by one, beating well each time and scraping the bowl; a slightly curdled look is fine.
 5. Add the dry mix in three parts, alternating with the sour cream and starting and finishing with the dry mix, beating only until smooth.
 6. Spread just over half of the thick batter in the pan and level it with an offset spatula. Scatter a little under half of the streusel over it in an even layer. Carefully spread the remaining batter over the crumbs, then cover the top with the rest of the streusel and press it in lightly.
 7. Bake 55–65 minutes. It is done when the top has risen into a slight dome, the crumble topping is golden and a skewer pushed in comes out carrying a few moist crumbs. Set the pan on a rack and wait at least 20 minutes, until it feels barely warm, before inverting the cake, turning it right side up on the rack and letting it cool fully; only then transfer it to a plate.
-8. For the glaze, if using, whisk the honey and water in a small pan; it will be very stiff at first. Warm it over medium heat for about 15 seconds, whisking, just until it turns fluid, smooth and warm without simmering.
+8. For the glaze, if using, whisk the powdered sugar and water in a small pan; it will be very stiff at first. Warm it over medium heat for about 15 seconds, whisking, just until it turns fluid, smooth and warm without simmering.
 9. Drizzle the warm glaze over the cake straight away with a spoon or fork; it sets almost at once. Keep the cake airtight at room temperature for up to 3 days.

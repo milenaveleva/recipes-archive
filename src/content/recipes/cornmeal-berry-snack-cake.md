@@ -51,13 +51,13 @@ ingredients:
     fdcId: 167755
     matchConfidence: high
     cooking: baked
-  - raw: 117 g honey, divided
-    quantity: 117
+  - raw: 156 g sugar, divided
+    quantity: 156
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 117
-    fdcId: 169640
+    grams: 156
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 145 g brown rice flour
@@ -118,22 +118,22 @@ nutrition:
     protein_g: 4.3
     fat_g: 20.4
     satFat_g: 2.7
-    carbs_g: 40.4
+    carbs_g: 47.9
     fiber_g: 2.7
-    sugar_g: 14.3
+    sugar_g: 21.8
     sodium_mg: 116
-    availableCarb_g: 37.7
+    availableCarb_g: 45.2
   glycemic:
-    gi: 61
-    gl: 23
+    gi: 63
+    gl: 28
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 79
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -142,23 +142,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: 10.6
     nr: 22.7
     lim: 12
     penalties:
-      satFat: 3.8
-      freeSugar: 6.8
-      sodium: 1.4
+      satFat: 3.5
+      freeSugar: 10.1
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 28
       - name: "brown rice flour"
-        pct: 19
-      - name: "canola oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,35 +169,34 @@ nutrition:
     copper: 11
     thiamin: 10
     niacin: 10
-    pantothenicAcid: 10
-    magnesium: 10
   processing:
-    minimallyProcessedPct: 98.1
-    ultraProcessedPct: 1.9
+    minimallyProcessedPct: 98.2
+    ultraProcessedPct: 1.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.578
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.413
+    estimatedShare: 0
     ratios:
-      oligos: 0.104
-      fructose: 5.473
+      oligos: 0.077
+      fructose: 0.413
       polyols: 0.053
       lactose: 0
     perServing:
-      fructan_g: 0.011
-      gos_g: 0.02
-      excessFructose_g: 0.821
+      fructan_g: 0.006
+      gos_g: 0.017
+      excessFructose_g: 0.062
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.011
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.095
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -223,8 +220,8 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set a rack in the centre of the oven and heat it to 180°C. Grease a 23 cm springform pan with a little spray oil.
-2. In a large bowl, stir the lemon juice into the milk and leave it for 5 minutes so it thickens slightly. While it stands, put all the berries in a non-metallic bowl, sprinkle over 2 tablespoons (25 g) of the honey and press them lightly with a potato masher so they start to release juice.
+2. In a large bowl, stir the lemon juice into the milk and leave it for 5 minutes so it thickens slightly. While it stands, put all the berries in a non-metallic bowl, sprinkle over 2 tablespoons (25 g) of the sugar and press them lightly with a potato masher so they start to release juice.
 3. In another bowl, whisk the flour, cornmeal and baking powder until evenly mixed.
-4. Whisk the olive oil and the oil into the soured milk, followed by the remaining 131 g honey and the eggs, until smooth. Add the dry mix and whisk only until a few streaks of flour are left. Tip in roughly three quarters of the berries with their juice and fold everything together with a spatula.
+4. Whisk the olive oil and the oil into the soured milk, followed by the remaining 131 g sugar and the eggs, until smooth. Add the dry mix and whisk only until a few streaks of flour are left. Tip in roughly three quarters of the berries with their juice and fold everything together with a spatula.
 5. Spread the batter in the pan and spoon the rest of the berries and juice over the surface.
 6. Bake for 35 to 40 minutes, until golden and a toothpick pushed into the middle comes out clean. Leave on a rack for 5 minutes, then release the sides of the pan. Serve warm or at room temperature; it is at its best on the day of baking, though leftovers keep a day or two wrapped in foil at room temperature.

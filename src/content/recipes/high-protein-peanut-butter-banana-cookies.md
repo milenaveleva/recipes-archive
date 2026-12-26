@@ -74,13 +74,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp chia seeds
@@ -112,27 +112,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 584
+    energyKcal: 138
+    energyKj: 578
     protein_g: 5.8
     fat_g: 6
     satFat_g: 1.3
-    carbs_g: 17.9
-    fiber_g: 2.3
-    sugar_g: 5.8
-    sodium_mg: 8
-    availableCarb_g: 15.6
+    carbs_g: 17.4
+    fiber_g: 2.2
+    sugar_g: 5.2
+    sodium_mg: 9
+    availableCarb_g: 15.2
   glycemic:
-    gi: 56
-    gl: 9
-    giBand: medium
+    gi: 55
+    gl: 8
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 82
   nutriScore:
-    grade: C
-    points: 8
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 0.92
@@ -147,8 +147,8 @@ nutrition:
     nr: 32.6
     lim: 8
     penalties:
-      satFat: 4.7
-      freeSugar: 3
+      satFat: 4.8
+      freeSugar: 2.1
       sodium: 0.3
     coverage: 0.92
     energySources:
@@ -160,29 +160,33 @@ nutrition:
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 10
   processing:
-    minimallyProcessedPct: 89.4
-    ultraProcessedPct: 10.6
+    minimallyProcessedPct: 89.3
+    ultraProcessedPct: 10.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.799
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.647
+    estimatedShare: 0
     ratios:
       oligos: 0.631
-      fructose: 1.462
+      fructose: 0.647
       polyols: 0
       lactose: 0.042
     perServing:
       fructan_g: 0.12
       gos_g: 0.045
-      excessFructose_g: 0.219
+      excessFructose_g: 0.097
       lactose_g: 0.042
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.304
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -212,7 +216,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 165°C and line two large baking sheets with baking paper.
-2. In a big bowl, mash the bananas to a smooth pulp. Add the oats, protein powder, peanut butter, chocolate chips, raisins, olive oil, honey, chia seeds, vanilla and cinnamon and stir until evenly combined.
+2. In a big bowl, mash the bananas to a smooth pulp. Add the oats, protein powder, peanut butter, chocolate chips, raisins, olive oil, maple syrup, chia seeds, vanilla and cinnamon and stir until evenly combined.
 3. Scoop the mixture into 18 mounds, 9 to each sheet, and press each one down a little with damp fingers or the back of the scoop; they keep their shape in the oven.
 4. Bake for about 10 minutes, until they are only just starting to colour and the bases are firm enough to lift. Leave them to cool on the sheets on a rack.
 5. Keep them airtight at room temperature for up to 4 days, or freeze for up to a month.

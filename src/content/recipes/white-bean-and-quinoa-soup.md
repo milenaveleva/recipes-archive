@@ -149,6 +149,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 32 g kale, chopped, ribs removed
     quantity: 32
     unit: g
@@ -264,20 +265,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.347
+    load: 20.599
+    estimatedShare: 0.189
     ratios:
-      oligos: 21.39
-      fructose: 1.564
-      polyols: 2.351
+      oligos: 20.599
+      fructose: 1.472
+      polyols: 4.542
       lactose: 0
     perServing:
-      fructan_g: 3.901
-      gos_g: 0.665
-      excessFructose_g: 0.235
+      fructan_g: 3.774
+      gos_g: 0.564
+      excessFructose_g: 0.221
       lactose_g: 0
-      sorbitol_g: 0.032
+      sorbitol_g: 0.033
       mannitol_g: 0.908
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.5
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

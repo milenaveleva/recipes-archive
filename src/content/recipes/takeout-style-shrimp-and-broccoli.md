@@ -33,10 +33,10 @@ ingredients:
     fdcId: 81006263
     matchConfidence: high
     cooking: blanched
-  - raw: 120 ml low-sodium vegetable stock
+  - raw: 120 ml low-FODMAP low-sodium vegetable stock
     quantity: 120
     unit: ml
-    item: low-sodium vegetable stock
+    item: low-FODMAP low-sodium vegetable stock
     grams: 121.7
     milliliters: 120
     fdcId: 9000130
@@ -51,10 +51,10 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tbsp oyster sauce
+  - raw: 1 tbsp low-FODMAP oyster sauce
     quantity: 1
     unit: tbsp
-    item: oyster sauce
+    item: low-FODMAP oyster sauce
     grams: 18
     milliliters: 14.7868
     fdcId: 174529
@@ -87,10 +87,10 @@ ingredients:
     fdcId: 171413
     matchConfidence: medium
     cooking: fried
-  - raw: 1 tbsp vegetable stock
+  - raw: 1 tbsp low-FODMAP vegetable stock
     quantity: 1
     unit: tbsp
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 13.8
     milliliters: 14.7868
     fdcId: 171583
@@ -189,20 +189,22 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.606
+    load: 3.999
+    estimatedShare: 0.488
     ratios:
-      oligos: 1.214
+      oligos: 0.889
       fructose: 2.333
       polyols: 1.666
       lactose: 0
     perServing:
-      fructan_g: 0.104
-      gos_g: 0.152
+      fructan_g: 0.044
+      gos_g: 0.141
       excessFructose_g: 0.35
       lactose_g: 0
       sorbitol_g: 0.333
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.867
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

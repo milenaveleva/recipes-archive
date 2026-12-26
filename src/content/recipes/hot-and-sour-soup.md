@@ -43,11 +43,11 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 2 L vegetable stock
+  - raw: 2 L low-FODMAP vegetable stock
     group: Soup
     quantity: 2
     unit: L
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 1868.2
     milliliters: 2000
     fdcId: 171583
@@ -83,14 +83,14 @@ ingredients:
     fdcId: 170933
     matchConfidence: medium
     cooking: boiled
-  - raw: ½ tsp honey
+  - raw: 1/4 tsp sugar
     group: Soup
-    quantity: 0.5
+    quantity: 0.25
     unit: tsp
-    item: honey
-    grams: 0.8
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 1.2
+    milliliters: 1.23223
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 1 small fresh red chilli, deseeded and chopped
@@ -175,15 +175,15 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 102
-    energyKj: 427
+    energyKj: 428
     protein_g: 7.2
     fat_g: 3.9
     satFat_g: 0.7
-    carbs_g: 11.4
+    carbs_g: 11.5
     fiber_g: 2.7
-    sugar_g: 2.4
+    sugar_g: 2.5
     sodium_mg: 799
-    availableCarb_g: 8.5
+    availableCarb_g: 8.6
   glycemic:
     gi: 41
     gl: 3
@@ -191,7 +191,7 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 1
+    measuredGiPct: 2
   nutriScore:
     grade: C
     points: 3
@@ -205,20 +205,20 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 31.9
-    nr: 70.7
+    nrf: 31.7
+    nr: 70.5
     lim: 38.8
     penalties:
       satFat: 3.6
-      freeSugar: 1.1
-      sodium: 34.1
+      freeSugar: 1.3
+      sodium: 34
     coverage: 1
     energySources:
       - name: "firm tofu"
         pct: 40
       - name: "cornstarch"
         pct: 15
-      - name: "vegetable stock"
+      - name: "low-FODMAP vegetable stock"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -231,28 +231,30 @@ nutrition:
     riboflavin: 11
     iron: 11
   processing:
-    minimallyProcessedPct: 44.2
+    minimallyProcessedPct: 44.3
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.556
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.297
+    estimatedShare: 0.741
     ratios:
-      oligos: 2.322
-      fructose: 0.101
-      polyols: 0.367
+      oligos: 0.297
+      fructose: 0.077
+      polyols: 0.284
       lactose: 0
     perServing:
-      fructan_g: 0.426
-      gos_g: 0.062
-      excessFructose_g: 0.015
+      fructan_g: 0.03
+      gos_g: 0.052
+      excessFructose_g: 0.012
       lactose_g: 0
       sorbitol_g: 0.017
       mannitol_g: 0.057
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.167
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -276,7 +278,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Put the wood ears and the shiitake in two separate heatproof bowls and pour boiling water over each; weigh the shiitake down with a small saucer so they stay under. Soak for 1 hour, then drain. Cut the wood ears into bite-sized pieces, cut off and discard any hard shiitake stems and slice the caps thinly.
-2. Pour the stock into a large pot and add the soy sauce, sesame oil, white pepper, honey and chilli. Bring it to a simmer, then add the tofu, bamboo shoots and both mushrooms and simmer for a few minutes. Stir in the vinegar.
-3. Taste and balance the soup to your liking with a little more vinegar, pepper, chilli or honey.
+2. Pour the stock into a large pot and add the soy sauce, sesame oil, white pepper, sugar and chilli. Bring it to a simmer, then add the tofu, bamboo shoots and both mushrooms and simmer for a few minutes. Stir in the vinegar.
+3. Taste and balance the soup to your liking with a little more vinegar, pepper, chilli or sugar.
 4. Mix the water and cornstarch into a smooth slurry. Stir the simmering soup so it swirls, pour in the slurry in a thin stream and simmer for 30 seconds until it thickens.
 5. Set the soup swirling again and drizzle in the beaten egg, which sets into fine ribbons almost at once. Ladle into bowls and scatter over the spring onion greens.

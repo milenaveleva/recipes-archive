@@ -42,13 +42,13 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 60 ml sunflower oil
@@ -62,19 +62,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 327
-    energyKj: 1369
-    protein_g: 6.1
+    energyKcal: 319
+    energyKj: 1334
+    protein_g: 6
     fat_g: 18.8
     satFat_g: 2
-    carbs_g: 36.7
-    fiber_g: 4.3
-    sugar_g: 12.5
-    sodium_mg: 1
-    availableCarb_g: 32.4
+    carbs_g: 34
+    fiber_g: 4.2
+    sugar_g: 8.9
+    sodium_mg: 2
+    availableCarb_g: 29.7
   glycemic:
-    gi: 59
-    gl: 19
+    gi: 56
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
@@ -82,7 +82,7 @@ nutrition:
     measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 9
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -93,28 +93,29 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.4
-    nr: 26.6
-    lim: 10.3
+    nrf: 19.5
+    nr: 27.8
+    lim: 8.3
     penalties:
       satFat: 3.1
-      freeSugar: 7.2
+      freeSugar: 5.1
       sodium: 0
     coverage: 1
     energySources:
       - name: "rolled oats"
-        pct: 39
+        pct: 40
       - name: "sunflower oil"
-        pct: 25
+        pct: 26
       - name: "walnuts"
-        pct: 23
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 36
     vitE: 28
-    copper: 20
-    manganese: 20
-    magnesium: 15
+    copper: 19
+    magnesium: 16
+    riboflavin: 14
     iron: 10
   processing:
     minimallyProcessedPct: 100
@@ -122,23 +123,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.413
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.903
+    estimatedShare: 0.198
     ratios:
       oligos: 0.903
-      fructose: 4.961
+      fructose: 0.002
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.154
       gos_g: 0.117
-      excessFructose_g: 0.744
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.271
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -167,6 +170,6 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 165°C (325°F).
-2. Combine the oats, walnuts and cinnamon in a big bowl, then pour in the honey and oil and stir until every flake is coated.
+2. Combine the oats, walnuts and cinnamon in a big bowl, then pour in the maple syrup and oil and stir until every flake is coated.
 3. Spread the mixture in an even layer over a large rimmed baking sheet. Bake for about 30 minutes, giving it a stir at the halfway mark, until it is lightly golden, dry, crisp and smells toasty.
 4. Leave the granola to cool fully on the sheet; it crisps further as it cools. Keep it in an airtight container at room temperature for up to 2 weeks, and eat it with milk or yogurt or straight from the jar.

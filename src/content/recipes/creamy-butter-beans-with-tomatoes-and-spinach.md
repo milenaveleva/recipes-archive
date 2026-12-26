@@ -61,6 +61,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 30 g hummus
     quantity: 30
     unit: g
@@ -181,23 +182,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.343
+    load: 4.612
+    estimatedShare: 0.13
     ratios:
-      oligos: 5.308
-      fructose: 2.068
+      oligos: 4.612
+      fructose: 2.077
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.955
-      gos_g: 0.357
-      excessFructose_g: 0.31
+      fructan_g: 0.846
+      gos_g: 0.258
+      excessFructose_g: 0.312
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.416
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

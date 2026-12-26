@@ -41,13 +41,13 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 10 g fresh ginger, peeled
@@ -71,27 +71,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 463
+    energyKcal: 109
+    energyKj: 454
     protein_g: 3.9
     fat_g: 8.3
     satFat_g: 1.7
-    carbs_g: 7.1
+    carbs_g: 6.4
     fiber_g: 0.9
-    sugar_g: 4.7
-    sodium_mg: 124
-    availableCarb_g: 6.2
+    sugar_g: 3.8
+    sodium_mg: 125
+    availableCarb_g: 5.5
   glycemic:
-    gi: 49
-    gl: 3
+    gi: 45
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 40
   nutriScore:
     grade: E
-    points: 20
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -103,48 +103,50 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13
-    nr: 30.8
-    lim: 17.8
+    nrf: 15.2
+    nr: 31.7
+    lim: 16.5
     penalties:
-      satFat: 7.6
-      freeSugar: 5.3
-      sodium: 4.9
+      satFat: 7.7
+      freeSugar: 3.8
+      sodium: 5
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 87
-      - name: "honey"
-        pct: 10
+        pct: 89
+      - name: "maple syrup"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 17
     niacin: 14
-    manganese: 13
     vitE: 10
   processing:
-    minimallyProcessedPct: 98.3
+    minimallyProcessedPct: 98.2
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.447
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.424
+    estimatedShare: 0.913
     ratios:
-      oligos: 0.435
-      fructose: 1.23
+      oligos: 0.424
+      fructose: 0.007
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.111
-      gos_g: 0.019
-      excessFructose_g: 0.184
+      gos_g: 0.016
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.128
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -162,8 +164,8 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the peanut butter, soy sauce, lime juice, honey, ginger and water in a small blender jar. If you are whisking by hand instead, grate the ginger finely first.
+1. Put the peanut butter, soy sauce, lime juice, maple syrup, ginger and water in a small blender jar. If you are whisking by hand instead, grate the ginger finely first.
 2. Blend or whisk hard for about a minute until glossy and smooth.
-3. Adjust to taste: loosen with a spoonful of water at a time, or add more lime for tang, chilli flakes for heat, honey for sweetness or soy sauce for savouriness.
+3. Adjust to taste: loosen with a spoonful of water at a time, or add more lime for tang, chilli flakes for heat, maple syrup for sweetness or soy sauce for salt.
 4. A serving is 2 tablespoons. Kept in a jar in the fridge it lasts about a week; it firms up when cold and loosens again when warmed or stirred.
 5. Almond or cashew butter can replace the peanut butter.

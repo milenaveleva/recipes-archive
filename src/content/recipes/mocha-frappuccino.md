@@ -133,20 +133,22 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.517
+    load: 0.468
+    estimatedShare: 0.064
     ratios:
-      oligos: 0.517
+      oligos: 0.468
       fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.025
-      gos_g: 0.078
+      fructan_g: 0.014
+      gos_g: 0.122
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.136
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -171,4 +173,4 @@ createdAt: "2026-12-26"
 2. For the ganache, warm the 1 1/2 tsp of cream until steaming, pour it over the chopped chocolate and stir until smooth and runny.
 3. In a tall glass, whisk the cooled coffee with the melted ganache and the tablespoon of cream until evenly blended.
 4. Drop in the coffee ice cubes, scatter the chocolate shavings over the top and drink straight away.
-5. If you like it sweeter, stir in a little honey while the coffee is still warm so it dissolves.
+5. If you like it sweeter, stir in a little simple syrup while the coffee is still warm so it dissolves.

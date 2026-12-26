@@ -77,6 +77,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tsp ground cumin
     group: For the chickpeas
     quantity: 1
@@ -297,20 +298,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.693
+    load: 9.754
+    estimatedShare: 0.049
     ratios:
-      oligos: 10.324
-      fructose: 2.542
+      oligos: 9.754
+      fructose: 2.643
       polyols: 0.193
       lactose: 0.004
     perServing:
-      fructan_g: 1.926
-      gos_g: 0.372
-      excessFructose_g: 0.381
+      fructan_g: 1.835
+      gos_g: 0.292
+      excessFructose_g: 0.396
       lactose_g: 0.004
       sorbitol_g: 0.039
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.565
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

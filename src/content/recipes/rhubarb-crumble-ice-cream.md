@@ -25,13 +25,13 @@ ingredients:
     fdcId: 167758
     matchConfidence: high
     cooking: boiled
-  - raw: 210 g honey, divided
-    quantity: 210
+  - raw: 280 g sugar, divided
+    quantity: 280
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 210
-    fdcId: 169640
+    grams: 280
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp water
@@ -60,13 +60,13 @@ ingredients:
     fdcId: 89000153
     matchConfidence: high
     cooking: fried
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp light brown sugar
+    quantity: 1
+    unit: tbsp
+    item: light brown sugar
+    grams: 12.6
+    milliliters: 14.7868
+    fdcId: 81003004
     matchConfidence: high
     cooking: fried
   - raw: 1/4 tsp ground cinnamon
@@ -109,27 +109,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 981
+    energyKcal: 293
+    energyKj: 1225
     protein_g: 3.4
     fat_g: 11.8
     satFat_g: 1.4
-    carbs_g: 30.9
+    carbs_g: 44.8
     fiber_g: 1.3
-    sugar_g: 25.1
-    sodium_mg: 28
-    availableCarb_g: 29.5
+    sugar_g: 39
+    sodium_mg: 27
+    availableCarb_g: 43.6
   glycemic:
-    gi: 57
-    gl: 17
+    gi: 62
+    gl: 27
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 5
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -140,55 +140,56 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 28
-    lim: 22.7
+    nrf: -5.8
+    nr: 21.9
+    lim: 27.7
     penalties:
-      satFat: 3
-      freeSugar: 19.2
-      sodium: 0.5
+      satFat: 2.4
+      freeSugar: 24.9
+      sodium: 0.4
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 46
       - name: "plant-based whipping cream"
-        pct: 44
-      - name: "honey"
-        pct: 36
+        pct: 35
       - name: "rolled oats"
-        pct: 7
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 27
     vitK: 16
-    manganese: 12
-    copper: 11
+    manganese: 11
+    copper: 10
   processing:
-    minimallyProcessedPct: 51.9
-    ultraProcessedPct: 48.1
+    minimallyProcessedPct: 61.5
+    ultraProcessedPct: 38.5
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 10.283
+    load: 1.44
+    estimatedShare: 0.011
     ratios:
-      oligos: 1.588
-      fructose: 9.489
+      oligos: 1.44
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.082
-      gos_g: 0.25
-      excessFructose_g: 1.423
+      fructan_g: 0.048
+      gos_g: 0.381
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.43
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -211,8 +212,8 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put the rhubarb, 131 g of the honey and the water in a non-reactive pan and bring to a simmer over medium heat. Cook, stirring often, for about 10 minutes, until the rhubarb has collapsed into a thick sauce. Leave to cool completely.
-2. Warm the olive oil in a small non-stick pan over low to medium heat, add the oats, honey and cinnamon and stir for a minute or two until the oats smell toasty. Tip onto a plate and let cool.
-3. Whisk the cream, oat milk, vanilla and the remaining 149 g honey in a bowl, chilled if possible, until the honey has dissolved. Churn in an ice cream maker following its instructions, adding the cooled oat crumbs, broken into small pieces, in the last few minutes.
+1. Put the rhubarb, 131 g of the sugar and the water in a non-reactive pan and bring to a simmer over medium heat. Cook, stirring often, for about 10 minutes, until the rhubarb has collapsed into a thick sauce. Leave to cool completely.
+2. Warm the olive oil in a small non-stick pan over low to medium heat, add the oats, brown sugar and cinnamon and stir for a minute or two until the oats smell toasty. Tip onto a plate and let cool.
+3. Whisk the cream, oat milk, vanilla and the remaining 149 g sugar in a bowl, chilled if possible, until the sugar has dissolved. Churn in an ice cream maker following its instructions, adding the cooled oat crumbs, broken into small pieces, in the last few minutes.
 4. Spread half the ice cream in a wide, shallow freezer container of at least 1.4 litres, or a 25 cm metal cake tin. Spoon over half the rhubarb and swirl it through with a knife. Add the rest of the ice cream and the rest of the rhubarb, swirling only lightly this time.
 5. Cover tightly and freeze for about 4 hours or overnight, until firm enough to scoop.

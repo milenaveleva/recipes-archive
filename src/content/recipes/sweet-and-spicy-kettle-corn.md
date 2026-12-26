@@ -33,12 +33,12 @@ ingredients:
     fdcId: 89000167
     matchConfidence: medium
     cooking: fried
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: 1/2 tsp ground cinnamon
@@ -61,52 +61,52 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 403
+    energyKcal: 105
+    energyKj: 438
     protein_g: 1.5
     fat_g: 5.5
     satFat_g: 0.5
-    carbs_g: 11
-    fiber_g: 1.2
-    sugar_g: 3.5
+    carbs_g: 13.1
+    fiber_g: 1.1
+    sugar_g: 5.5
     sodium_mg: 0
-    availableCarb_g: 9.9
+    availableCarb_g: 11.9
   glycemic:
-    gi: 60
-    gl: 6
+    gi: 62
+    gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 34
+    measuredGiPct: 46
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.8
-    nr: 18.2
-    lim: 9.3
+    nrf: 4
+    nr: 16.5
+    lim: 12.5
     penalties:
-      satFat: 2.3
-      freeSugar: 7
+      satFat: 2.2
+      freeSugar: 10.3
       sodium: 0
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 44
+        pct: 40
       - name: "popcorn kernels"
-        pct: 43
-      - name: "honey"
-        pct: 13
+        pct: 39
+      - name: "sugar"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -118,24 +118,25 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.531
+    load: 0.001
+    estimatedShare: 0
     ratios:
       oligos: 0.001
-      fructose: 0.53
+      fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.212
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -156,6 +157,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Pour the oil into a large lidded pot (at least 6 litres), add a few kernels, cover and set over low heat.
-2. Once those kernels pop, add the rest of the kernels and the honey, put the lid back on and keep cooking, shaking the pot often. Stay with it: as the popping slows, tilt the lid slightly to let steam out.
-3. Take the pot off the heat while there is still a little popping, before the honey has a chance to scorch.
+2. Once those kernels pop, add the rest of the kernels and the sugar, put the lid back on and keep cooking, shaking the pot often. Stay with it: as the popping slows, tilt the lid slightly to let steam out.
+3. Take the pot off the heat while there is still a little popping, before the sugar has a chance to scorch.
 4. Tip the popcorn into a large bowl, sprinkle over the cinnamon and chipotle and toss well. It is best eaten fresh, but keeps for a few days in an airtight container at room temperature.

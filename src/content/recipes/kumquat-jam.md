@@ -1,6 +1,6 @@
 ---
 title: Kumquat Jam
-description: Whole kumquats blanched three times to tame their bitterness, then simmered in a honey syrup with a squeeze of lime until translucent.
+description: Whole kumquats blanched three times to tame their bitterness, then simmered in a sugar syrup with a squeeze of lime until translucent.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Kumquat_Jam.2e16d0ba.fill-720x400.png
 imageAlt: Kumquat Jam
 source:
@@ -24,12 +24,12 @@ ingredients:
     fdcId: 168154
     matchConfidence: high
     cooking: boiled
-  - raw: 200 g honey
+  - raw: 200 g sugar
     quantity: 200
     unit: g
-    item: honey
+    item: sugar
     grams: 200
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 15 ml lime juice
@@ -53,27 +53,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 25
-    energyKj: 106
+    energyKcal: 31
+    energyKj: 128
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 6.6
+    carbs_g: 7.7
     fiber_g: 0.6
-    sugar_g: 6
+    sugar_g: 7.1
     sodium_mg: 1
-    availableCarb_g: 6
+    availableCarb_g: 7.1
   glycemic:
-    gi: 61
-    gl: 4
+    gi: 65
+    gl: 5
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -84,19 +84,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.1
-    nr: 34.9
-    lim: 41
+    nrf: -13.5
+    nr: 27.7
+    lim: 41.2
     penalties:
-      satFat: 0.2
-      freeSugar: 40.6
-      sodium: 0.2
+      satFat: 0.1
+      freeSugar: 40.9
+      sodium: 0.1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 75
+      - name: "sugar"
+        pct: 79
       - name: "kumquats"
-        pct: 25
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -105,28 +105,30 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.831
+    load: 0.039
+    estimatedShare: 0
     ratios:
       oligos: 0.039
-      fructose: 0.811
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.008
       gos_g: 0
-      excessFructose_g: 0.324
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.008
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -141,7 +143,7 @@ createdAt: "2026-12-22"
 
 1. Rinse the kumquats and pull off any leaves or stalks. Prick each one a couple of times with a toothpick.
 2. Put them in a small pan, cover with boiling water, bring back to the boil and simmer for 10 minutes. Drain, then repeat the covering and simmering twice more, draining each time.
-3. In a clean pan, heat the honey with the measured water for about 10 minutes, stirring now and then, until it thickens into a syrup. Watch that it does not catch.
+3. In a clean pan, heat the sugar with the measured water for about 10 minutes, stirring now and then, until it thickens into a syrup. Watch that it does not catch.
 4. Add the kumquats and keep on a low heat for about 15 minutes, until they turn translucent.
 5. Stir in the lime juice, cook for another minute or two, then take off the heat and leave to cool.
 6. Spread it on toast or serve it with a cheese board.

@@ -42,12 +42,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 167 g honey
-    quantity: 167
+  - raw: 223 g sugar
+    quantity: 223
     unit: g
-    item: honey
-    grams: 167
-    fdcId: 169640
+    item: sugar
+    grams: 223
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking powder
@@ -61,87 +61,88 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 108
-    energyKj: 452
+    energyKcal: 123
+    energyKj: 514
     protein_g: 4
     fat_g: 6.7
     satFat_g: 0.8
-    carbs_g: 10.1
+    carbs_g: 13.7
     fiber_g: 2.1
-    sugar_g: 6.6
+    sugar_g: 10.2
     sodium_mg: 34
-    availableCarb_g: 8
+    availableCarb_g: 11.6
   glycemic:
-    gi: 45
-    gl: 4
+    gi: 54
+    gl: 6
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 7
-    band: high
-    nrf: 52.7
-    nr: 68.5
-    lim: 15.9
+    score: 6
+    band: moderate
+    nrf: 40.2
+    nr: 59.9
+    lim: 19.7
     penalties:
-      satFat: 3.7
-      freeSugar: 10.8
-      sodium: 1.4
+      satFat: 3.3
+      freeSugar: 15.3
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "sliced almonds"
-        pct: 58
-      - name: "honey"
-        pct: 20
+        pct: 51
+      - name: "sugar"
+        pct: 29
       - name: "eggs"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 21
-    vitC: 17
-    copper: 14
+    vitC: 16
     riboflavin: 13
-    manganese: 11
+    copper: 13
+    manganese: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.565
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.31
+    estimatedShare: 0.881
     ratios:
-      oligos: 0.315
-      fructose: 2.408
+      oligos: 0.31
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.076
+      fructan_g: 0.075
       gos_g: 0.013
-      excessFructose_g: 0.361
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.088
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Fineli Finnish food composition database Release 20 (THL)
     - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
@@ -161,7 +162,7 @@ createdAt: "2026-12-25"
 2. Heat the oven to 190°C with a rack in the middle and grease a 23 cm springform tin.
 3. Grind the almonds in a food processor, pulsing first and then letting it run, until very fine but still with a trace of texture; stop before they turn to powder. Tip them into a bowl and wipe the processor bowl clean.
 4. Lift the lemons out of the water (the water is not used) onto a board, cut them into quarters and remove the seeds. Purée the lemons with any juice on the board in the processor until you have a thick paste.
-5. With an electric mixer on high, whisk the eggs and honey until pale and thick enough that a trail from the beaters sits on the surface. Fold in the almonds and baking powder until nearly combined, then fold in the lemon purée until the batter is uniform. Spread it into the tin.
+5. With an electric mixer on high, whisk the eggs and sugar until pale and thick enough that a trail from the beaters sits on the surface. Fold in the almonds and baking powder until nearly combined, then fold in the lemon purée until the batter is uniform. Spread it into the tin.
 6. Bake for 20 minutes, lay a sheet of foil over the top, lower the oven to 180°C and bake about 40 minutes longer, until a skewer pushed into the centre comes out clean.
-7. Cool in the tin on a rack for about 20 minutes, loosen the edge with a thin spatula and remove the ring. Let the cake cool fully. It tastes even better after a day or two wrapped in cling film at room temperature. Serve plain, with a dusting of honey or with a few berries.
+7. Cool in the tin on a rack for about 20 minutes, loosen the edge with a thin spatula and remove the ring. Let the cake cool fully. It tastes even better after a day or two wrapped in cling film at room temperature. Serve plain, with a dusting of icing sugar or with a few berries.
 8. A stray seed or two in the purée does no harm, so only fuss over seeding if the lemons are very seedy.

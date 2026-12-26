@@ -114,14 +114,14 @@ ingredients:
     fdcId: 82011013
     matchConfidence: high
     cooking: raw
-  - raw: 2 tsp honey
+  - raw: 2 tsp maple syrup
     group: Vinaigrette
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: maple syrup
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: black pepper, to taste
@@ -139,19 +139,19 @@ nutrition:
     protein_g: 3.4
     fat_g: 8.3
     satFat_g: 2.4
-    carbs_g: 8.5
+    carbs_g: 8.2
     fiber_g: 1.6
-    sugar_g: 4.6
+    sugar_g: 4.3
     sodium_mg: 54
-    availableCarb_g: 6.9
+    availableCarb_g: 6.6
   glycemic:
-    gi: 38
-    gl: 3
+    gi: 36
+    gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 11
   nutriScore:
     grade: B
     points: 1
@@ -170,8 +170,8 @@ nutrition:
     nr: 48.5
     lim: 13.9
     penalties:
-      satFat: 10.2
-      freeSugar: 1.7
+      satFat: 10.3
+      freeSugar: 1.2
       sodium: 2
     coverage: 1
     energySources:
@@ -185,31 +185,33 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 16
+    manganese: 12
     copper: 11
-    manganese: 11
   processing:
     minimallyProcessedPct: 76.3
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.708
+    load: 1.981
+    estimatedShare: 1
     ratios:
-      oligos: 0.517
-      fructose: 1.395
+      oligos: 0.544
+      fructose: 0.989
       polyols: 1.981
       lactose: 0.148
     perServing:
-      fructan_g: 0.077
+      fructan_g: 0.082
       gos_g: 0.04
-      excessFructose_g: 0.209
+      excessFructose_g: 0.148
       lactose_g: 0.148
       sorbitol_g: 0
       mannitol_g: 0.396
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.815
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -237,5 +239,5 @@ createdAt: "2026-12-26"
 1. Set a shelf in the upper third of the oven and heat it to 220°C (425°F). Wash the squash well, since the skin stays on, cut it crosswise into 12 mm rings and scoop the seeds out of each one; weigh out 490 g.
 2. Brush half the oil over a large baking sheet, lay the rings on it in one layer (a little overlap is fine) and brush the tops with the remaining oil. Grind over a little pepper.
 3. Roast for 30 to 35 minutes, turning the rings halfway, until tender and golden. They can wait loosely covered at room temperature for a few hours.
-4. Just before serving, shake the oil, vinegar and mustard together in a jar, then whisk in the honey and a little pepper.
+4. Just before serving, shake the oil, vinegar and mustard together in a jar, then whisk in the maple syrup and a little pepper.
 5. Toss the rocket, pomegranate seeds and pumpkin seeds with some of the dressing. Spread half on a platter, dot with half the goat cheese and lay half the squash on top, then drizzle with a little more dressing, mostly over the squash. Repeat with the remaining salad, cheese, squash and dressing and serve.

@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 240 ml vegetable broth
     quantity: 240
     unit: ml
@@ -228,23 +229,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 5.006
+    load: 3.262
+    estimatedShare: 0.11
     ratios:
-      oligos: 3.741
-      fructose: 2.526
-      polyols: 0.005
+      oligos: 3.262
+      fructose: 2.457
+      polyols: 0.009
       lactose: 0
     perServing:
-      fructan_g: 0.737
-      gos_g: 0.285
-      excessFructose_g: 0.379
+      fructan_g: 0.661
+      gos_g: 0.22
+      excessFructose_g: 0.369
       lactose_g: 0
-      sorbitol_g: 0.001
+      sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.251
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

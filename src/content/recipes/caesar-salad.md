@@ -62,11 +62,11 @@ ingredients:
     fdcId: 171304
     matchConfidence: medium
     cooking: raw
-  - raw: 94 g plain low-fat yoghurt
+  - raw: 94 g lactose-free plain low-fat yoghurt
     group: Dressing
     quantity: 94
     unit: g
-    item: plain low-fat yoghurt
+    item: lactose-free plain low-fat yoghurt
     grams: 94
     fdcId: 170886
     matchConfidence: high
@@ -186,23 +186,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 2.787
+    load: 1.791
+    estimatedShare: 0
     ratios:
       oligos: 0.447
       fructose: 1.79
       polyols: 0
-      lactose: 1.545
+      lactose: 0.515
     perServing:
       fructan_g: 0.043
       gos_g: 0.071
       excessFructose_g: 0.269
-      lactose_g: 1.545
+      lactose_g: 0.515
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.898
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

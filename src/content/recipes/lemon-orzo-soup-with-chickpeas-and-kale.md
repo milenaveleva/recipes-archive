@@ -80,6 +80,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 85 g whole-wheat orzo, dry
     quantity: 85
     unit: g
@@ -201,20 +202,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.192
+    load: 9.064
+    estimatedShare: 0.144
     ratios:
-      oligos: 9.863
-      fructose: 0.263
-      polyols: 0.395
+      oligos: 9.064
+      fructose: 0.257
+      polyols: 0.333
       lactose: 0
     perServing:
-      fructan_g: 1.823
-      gos_g: 0.397
+      fructan_g: 1.694
+      gos_g: 0.29
       excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0.012
       mannitol_g: 0.067
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.102
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

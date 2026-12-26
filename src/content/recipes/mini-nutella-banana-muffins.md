@@ -26,13 +26,14 @@ ingredients:
     fdcId: 170581
     matchConfidence: medium
     cooking: raw
-  - raw: 46 g honey
+  - raw: 61 g icing sugar, sifted
     group: Chocolate Hazelnut Spread
-    quantity: 46
+    quantity: 61
     unit: g
-    item: honey
-    grams: 46
-    fdcId: 169640
+    item: icing sugar
+    note: sifted
+    grams: 61
+    fdcId: 83170062
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp Dutch-process cocoa powder, sifted
@@ -95,22 +96,23 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Muffins
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 41 g honey
+  - raw: 54 g light brown sugar, firmly packed
     group: Muffins
-    quantity: 41
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -144,52 +146,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 196
-    energyKj: 821
-    protein_g: 3.3
+    energyKcal: 211
+    energyKj: 883
+    protein_g: 3.2
     fat_g: 11.8
     satFat_g: 1.2
-    carbs_g: 21.3
+    carbs_g: 24.7
     fiber_g: 2
-    sugar_g: 8.2
-    sodium_mg: 79
-    availableCarb_g: 19.2
+    sugar_g: 11.6
+    sodium_mg: 80
+    availableCarb_g: 22.6
   glycemic:
-    gi: 61
-    gl: 12
+    gi: 62
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 68
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 16.1
-    nr: 26.8
-    lim: 10.6
+    nrf: 11.7
+    nr: 24.8
+    lim: 13.1
     penalties:
-      satFat: 3.1
-      freeSugar: 5.8
-      sodium: 1.8
+      satFat: 2.9
+      freeSugar: 8.6
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "hazelnuts"
-        pct: 27
+        pct: 25
       - name: "brown rice flour"
-        pct: 23
+        pct: 21
       - name: "canola oil"
-        pct: 18
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -203,23 +205,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.68
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.549
+    estimatedShare: 0.453
     ratios:
-      oligos: 0.555
-      fructose: 2.403
+      oligos: 0.549
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.119
-      gos_g: 0.019
-      excessFructose_g: 0.36
+      fructan_g: 0.118
+      gos_g: 0.018
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.136
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -243,7 +247,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. For the spread, grind the hazelnuts in a food processor, scraping down the sides, until as fine and oily as you can get them. Add the honey, cocoa, oil and vanilla and process until completely smooth, adding a drop more oil if it is too stiff.
+1. For the spread, grind the hazelnuts in a food processor, scraping down the sides, until as fine and oily as you can get them. Add the icing sugar, cocoa, oil and vanilla and process until completely smooth, adding a drop more oil if it is too stiff.
 2. Heat the oven to 180°C (350°F) with a shelf in the centre, and grease 36 mini muffin holes.
 3. Whisk the flour and baking soda in a large bowl.
 4. In a medium bowl, whisk the oil with both sugars until well mixed, then whisk in the eggs one at a time, followed by the banana and vanilla.

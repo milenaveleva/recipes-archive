@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 whole-wheat pitas
     group: Salad base and vegetables
     quantity: 2
@@ -253,20 +254,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 23.56
+    load: 14.908
+    estimatedShare: 0.002
     ratios:
-      oligos: 16.134
-      fructose: 14.082
-      polyols: 0.746
+      oligos: 14.908
+      fructose: 14.074
+      polyols: 1.05
       lactose: 0.023
     perServing:
-      fructan_g: 2.858
-      gos_g: 0.82
-      excessFructose_g: 2.112
+      fructan_g: 2.66
+      gos_g: 0.66
+      excessFructose_g: 2.111
       lactose_g: 0.023
       sorbitol_g: 0.089
       mannitol_g: 0.21
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.752
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

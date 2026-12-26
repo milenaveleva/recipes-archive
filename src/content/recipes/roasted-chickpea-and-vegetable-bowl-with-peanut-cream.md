@@ -56,14 +56,14 @@ ingredients:
     fdcId: 172237
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp white sugar
     group: Peanut cream
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: white sugar
+    grams: 4.2
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 6 g fresh ginger, crushed
@@ -173,6 +173,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 121 g quinoa, dry
     group: Bowl
     quantity: 121
@@ -194,16 +195,16 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 478
-    energyKj: 2002
+    energyKcal: 477
+    energyKj: 1996
     protein_g: 21.8
     fat_g: 26.5
     satFat_g: 3.4
-    carbs_g: 46.5
+    carbs_g: 46.1
     fiber_g: 11
-    sugar_g: 9.7
+    sugar_g: 9.2
     sodium_mg: 544
-    availableCarb_g: 35.3
+    availableCarb_g: 34.9
   glycemic:
     gi: 43
     gl: 15
@@ -226,13 +227,13 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 54.8
-    nr: 64
-    lim: 9.1
+    nrf: 55.1
+    nr: 64.1
+    lim: 9
     penalties:
       satFat: 3.6
-      freeSugar: 0.6
-      sodium: 4.9
+      freeSugar: 0.5
+      sodium: 5
     coverage: 1
     energySources:
       - name: "raw peanuts"
@@ -245,7 +246,7 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 103
-    copper: 90
+    copper: 89
     vitC: 54
     folate: 51
     magnesium: 42
@@ -269,23 +270,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.501
+    load: 3.037
+    estimatedShare: 0.429
     ratios:
-      oligos: 3.485
-      fructose: 1.318
-      polyols: 0.714
+      oligos: 3.037
+      fructose: 0.88
+      polyols: 0.795
       lactose: 0
     perServing:
-      fructan_g: 0.609
-      gos_g: 0.375
-      excessFructose_g: 0.198
+      fructan_g: 0.544
+      gos_g: 0.306
+      excessFructose_g: 0.132
       lactose_g: 0
       sorbitol_g: 0.159
       mannitol_g: 0.127
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.268
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -315,7 +318,7 @@ createdAt: "2026-12-22"
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Cook the quinoa in plenty of boiling water until tender; drain.
 3. Cover the peanuts with water and leave them to soak for at least 2 hours.
-4. Drain the peanuts and blend them with the soy sauce, chilli paste, vinegar, honey and ginger, adding water a little at a time until smooth and pourable. Add the coriander and pulse until evenly mixed.
+4. Drain the peanuts and blend them with the soy sauce, chilli paste, vinegar, white sugar and ginger, adding water a little at a time until smooth and pourable. Add the coriander and pulse until evenly mixed.
 5. Heat the oven to 180 °C. Cut the carrots and red pepper into bite-sized pieces and toss them in a roasting tin with the beans, broccoli, oil, pepper and sesame seeds.
 6. Roast for 15 minutes, stir in the chickpeas and roast for another 15–20 minutes, until the vegetables are tender.
 7. Toss the roasted vegetables with the quinoa and sprouts, divide between bowls and drizzle with the peanut cream.

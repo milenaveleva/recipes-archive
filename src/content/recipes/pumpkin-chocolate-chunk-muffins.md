@@ -25,12 +25,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -95,84 +95,85 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 252
-    energyKj: 1054
-    protein_g: 3.1
+    energyKcal: 272
+    energyKj: 1136
+    protein_g: 3
     fat_g: 11.9
     satFat_g: 2.9
-    carbs_g: 36.2
+    carbs_g: 41
     fiber_g: 1.7
-    sugar_g: 13.4
-    sodium_mg: 121
-    availableCarb_g: 34.6
+    sugar_g: 18.1
+    sodium_mg: 120
+    availableCarb_g: 39.3
   glycemic:
-    gi: 62
-    gl: 22
+    gi: 64
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 0.86
   inflammation:
     score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.7
-    nr: 23.6
-    lim: 14.9
+    nrf: 3.9
+    nr: 21.7
+    lim: 17.9
     penalties:
-      satFat: 5.7
-      freeSugar: 7.1
-      sodium: 2.1
-    coverage: 0.85
+      satFat: 5.3
+      freeSugar: 10.6
+      sodium: 1.9
+    coverage: 0.86
     energySources:
       - name: "brown rice flour"
-        pct: 26
-      - name: "olive oil"
         pct: 25
+      - name: "olive oil"
+        pct: 23
       - name: "semisweet chocolate chunks"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 34
     vitA: 18
   processing:
-    minimallyProcessedPct: 67.8
-    ultraProcessedPct: 22
-    band: moderately-processed
+    minimallyProcessedPct: 70.1
+    ultraProcessedPct: 20.4
+    band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 6.604
+    load: 2.25
+    estimatedShare: 1
     ratios:
-      oligos: 0.518
-      fructose: 3.23
-      polyols: 3.115
+      oligos: 0.304
+      fructose: 0.001
+      polyols: 2.25
       lactose: 0
     perServing:
-      fructan_g: 0.085
-      gos_g: 0.024
-      excessFructose_g: 0.485
+      fructan_g: 0.046
+      gos_g: 0.018
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.623
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.45
+      total_g: 0.515
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -194,7 +195,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Grease 12 muffin cups or line them with paper cases.
-2. Beat the olive oil, honey and vanilla in a large bowl with an electric mixer until well blended, scraping the bowl down as needed. Add the eggs singly, beating well after each, then the pumpkin; it is fine if it looks slightly split.
+2. Beat the olive oil, sugar and vanilla in a large bowl with an electric mixer until well blended, scraping the bowl down as needed. Add the eggs singly, beating well after each, then the pumpkin; it is fine if it looks slightly split.
 3. Sprinkle the flour, baking soda and cinnamon over the top and beat until only a few dry streaks remain. Add roughly three-quarters of the chocolate and mix until the batter is even.
 4. Divide the batter between the cups and scatter the rest of the chocolate over the tops. Bake for 25 to 35 minutes, until risen and golden and a skewer comes out with a few moist crumbs.
 5. Cool in the tin for 5 minutes, then turn out. Eat warm, or keep in an airtight container for up to 3 days, or freeze in zip-top bags for up to a month.

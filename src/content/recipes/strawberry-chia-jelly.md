@@ -34,13 +34,13 @@ ingredients:
     fdcId: 84008209
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp pure maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: pure maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
   - raw: 60 ml water
@@ -55,27 +55,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 34
-    energyKj: 144
-    protein_g: 0.7
+    energyKcal: 31
+    energyKj: 131
+    protein_g: 0.6
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 6.8
-    fiber_g: 1.4
-    sugar_g: 5.3
-    sodium_mg: 0
-    availableCarb_g: 5.4
+    carbs_g: 5.8
+    fiber_g: 1.3
+    sugar_g: 4
+    sodium_mg: 1
+    availableCarb_g: 4.4
   glycemic:
-    gi: 57
-    gl: 3
-    giBand: medium
+    gi: 51
+    gl: 2
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -84,52 +84,55 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
-    band: moderate
-    nrf: 37.3
-    nr: 63.9
-    lim: 26.6
+    score: 7
+    band: high
+    nrf: 51.3
+    nr: 72.1
+    lim: 20.8
     penalties:
-      satFat: 1.2
-      freeSugar: 25.4
+      satFat: 1.4
+      freeSugar: 19.4
       sodium: 0.1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 47
+      - name: "pure maple syrup"
+        pct: 42
       - name: "chia seeds"
-        pct: 36
+        pct: 39
       - name: "strawberries"
-        pct: 17
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 14
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.469
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.563
+    estimatedShare: 0
     ratios:
       oligos: 0.145
-      fructose: 2.396
+      fructose: 0.563
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.02
       gos_g: 0.024
-      excessFructose_g: 0.359
+      excessFructose_g: 0.084
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.128
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

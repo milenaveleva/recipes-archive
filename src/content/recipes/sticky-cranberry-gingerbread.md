@@ -25,12 +25,12 @@ ingredients:
     fdcId: 171722
     matchConfidence: high
     cooking: boiled
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp water
@@ -52,12 +52,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 106 g honey
-    quantity: 106
+  - raw: 141 g light brown sugar
+    quantity: 141
     unit: g
-    item: honey
-    grams: 106
-    fdcId: 169640
+    item: light brown sugar
+    grams: 141
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 120 ml oat milk, unsweetened
@@ -70,22 +70,23 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: baked
-  - raw: 120 ml honey
+  - raw: 120 ml brown rice syrup
     quantity: 120
     unit: ml
-    item: honey
-    grams: 171.9
+    item: brown rice syrup
+    grams: 167.4
     milliliters: 120
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169660
+    matchConfidence: medium
+    proxyOk: true
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml unsulphured molasses
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: unsulphured molasses
+    grams: 85.5
     milliliters: 60
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
   - raw: 194 g brown rice flour
@@ -170,27 +171,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 210
-    energyKj: 880
-    protein_g: 1.9
+    energyKcal: 244
+    energyKj: 1021
+    protein_g: 2.5
     fat_g: 6.3
     satFat_g: 1
-    carbs_g: 39.2
-    fiber_g: 1.3
-    sugar_g: 27.4
-    sodium_mg: 46
-    availableCarb_g: 38
+    carbs_g: 45.3
+    fiber_g: 1.2
+    sugar_g: 33.6
+    sodium_mg: 51
+    availableCarb_g: 44.2
   glycemic:
-    gi: 62
-    gl: 24
+    gi: 65
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 54
   nutriScore:
     grade: D
-    points: 14
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -202,48 +203,53 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -14
-    nr: 14.4
-    lim: 28.4
+    nrf: -13.1
+    nr: 16.6
+    lim: 29.7
     penalties:
-      satFat: 2.4
-      freeSugar: 25
-      sodium: 1
+      satFat: 2.1
+      freeSugar: 26.7
+      sodium: 0.9
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 46
+      - name: "sugar"
+        pct: 20
       - name: "olive oil"
-        pct: 22
+        pct: 19
       - name: "brown rice flour"
-        pct: 21
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 30
+    manganese: 33
+    vitB6: 11
+    copper: 11
+    niacin: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.6
+    ultraProcessedPct: 1.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.189
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.325
+    estimatedShare: 0
     ratios:
-      oligos: 0.048
-      fructose: 4.165
+      oligos: 0.043
+      fructose: 0.325
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.004
-      gos_g: 0.011
-      excessFructose_g: 1.666
+      fructan_g: 0.003
+      gos_g: 0.01
+      excessFructose_g: 0.049
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.062
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -273,8 +279,8 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Put a rack in the centre of the oven and heat it to 180°C (350°F). Grease a 23 cm (9 inch) square tin and line it with a strip of parchment that hangs over two sides.
-2. In a saucepan, combine the cranberries, honey and water. Simmer over medium heat for 8 to 10 minutes, until most berries have popped and the mixture is thick and syrupy.
-3. In a second saucepan, warm the olive oil, honey, oat milk, honey and molasses over medium heat, stirring, just until it reaches a simmer; take it off the heat.
+2. In a saucepan, combine the cranberries, sugar and water. Simmer over medium heat for 8 to 10 minutes, until most berries have popped and the mixture is thick and syrupy.
+3. In a second saucepan, warm the olive oil, brown sugar, oat milk, rice syrup and molasses over medium heat, stirring, just until it reaches a simmer; take it off the heat.
 4. In a large bowl, whisk the flour with the ground ginger, baking powder, cinnamon, allspice, baking soda and pepper. Beat in the warm molasses mixture, then the eggs and fresh ginger, until the batter is smooth.
 5. Pour the batter into the tin. Dollop the cranberry mixture over the top and drag a table knife through it, down into the batter, to marble it.
 6. Bake for 30 to 40 minutes, until the top feels firm and a toothpick in the centre comes out clean. Cool in the tin on a rack until just warm, then serve warm or at room temperature. Wrapped in foil in its tin, it keeps overnight.

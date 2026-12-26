@@ -32,12 +32,12 @@ ingredients:
     fdcId: 93000043
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp baking powder
@@ -76,30 +76,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 562
+    energyKcal: 144
+    energyKj: 604
     protein_g: 2.1
     fat_g: 4.4
     satFat_g: 0.8
-    carbs_g: 22.4
+    carbs_g: 24.8
     fiber_g: 0.9
-    sugar_g: 7.6
-    sodium_mg: 79
-    availableCarb_g: 21.5
+    sugar_g: 10
+    sodium_mg: 78
+    availableCarb_g: 23.9
   glycemic:
-    gi: 63
-    gl: 14
+    gi: 64
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 55
   nutriScore:
     grade: C
     points: 9
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 0.83
   inflammation:
     score: -0.2
     band: neutral
@@ -107,21 +107,21 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 29
-    lim: 12.2
+    nrf: 11.5
+    nr: 26.8
+    lim: 15.3
     penalties:
-      satFat: 2.8
-      freeSugar: 6.9
-      sodium: 2.5
-    coverage: 0.82
+      satFat: 2.6
+      freeSugar: 10.3
+      sodium: 2.4
+    coverage: 0.83
     energySources:
       - name: "brown rice flour"
-        pct: 25
-      - name: "fine stone-ground cornmeal"
         pct: 23
+      - name: "fine stone-ground cornmeal"
+        pct: 21
       - name: "olive oil"
-        pct: 22
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -129,32 +129,33 @@ nutrition:
     vitA: 12
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 87.1
+    minimallyProcessedPct: 88
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.873
+    load: 1.513
+    estimatedShare: 1
     ratios:
-      oligos: 0.357
-      fructose: 1.6
-      polyols: 2.095
+      oligos: 0.198
+      fructose: 0
+      polyols: 1.513
       lactose: 0
     perServing:
-      fructan_g: 0.059
-      gos_g: 0.016
-      excessFructose_g: 0.24
+      fructan_g: 0.031
+      gos_g: 0.011
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.419
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.303
+      total_g: 0.344
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -173,7 +174,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 200°C (400°F) with a shelf in the centre and grease a 20 cm square tin.
-2. Whisk the flour, cornmeal, honey and baking powder together in a large bowl and make a well in the middle.
+2. Whisk the flour, cornmeal, sugar and baking powder together in a large bowl and make a well in the middle.
 3. In a small bowl, whisk the pumpkin, olive oil and eggs until smooth. Pour them into the well and whisk just until combined, then scrape the batter into the tin.
 4. Bake for 20 to 25 minutes, until a toothpick comes out clean. Cool on a rack and serve warm or at room temperature. Wrapped well, it keeps for 3 days at room temperature.
 5. In a hurry, put the dry ingredients in a stand mixer bowl, add all the wet ones on top and mix with the paddle just until a few dry streaks remain, then finish with a couple of folds of a spatula.

@@ -27,6 +27,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 320 g dry whole-wheat short pasta
     group: Main ingredients
     quantity: 320
@@ -208,20 +209,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.686
+    load: 10.228
+    estimatedShare: 0.175
     ratios:
-      oligos: 11.149
-      fructose: 0.406
+      oligos: 10.228
+      fructose: 0.4
       polyols: 0.65
       lactose: 0.019
     perServing:
-      fructan_g: 2.073
-      gos_g: 0.474
-      excessFructose_g: 0.061
+      fructan_g: 1.926
+      gos_g: 0.349
+      excessFructose_g: 0.06
       lactose_g: 0.019
       sorbitol_g: 0
       mannitol_g: 0.13
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.484
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central

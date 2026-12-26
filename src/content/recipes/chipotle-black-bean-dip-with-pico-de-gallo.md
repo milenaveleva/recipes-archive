@@ -27,6 +27,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 195 g tomato salsa
     group: For the dip
     quantity: 195
@@ -229,20 +230,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.331
+    load: 14.136
+    estimatedShare: 0.1
     ratios:
-      oligos: 15.338
-      fructose: 3.977
+      oligos: 14.136
+      fructose: 3.966
       polyols: 0.009
       lactose: 0
     perServing:
-      fructan_g: 2.814
-      gos_g: 0.594
-      excessFructose_g: 0.597
+      fructan_g: 2.622
+      gos_g: 0.432
+      excessFructose_g: 0.595
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.651
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

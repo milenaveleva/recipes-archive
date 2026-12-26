@@ -145,7 +145,11 @@ const ORIGINAL_FIELDS = ['hu', 'orig'];
  * en ingredient entries: an untouched line keeps its entry (and its `food` / `grams` hints);
  * a changed one becomes a new entry with the pinned food (`fdcId`) and weight (`forceGrams`).
  */
-export function normalizeEn(en, house, foodById, addLib) {
+export function normalizeEn(en, house, foodById, addLib, form = {}) {
+  // The list and source decide whether the recipe is low FODMAP (it keeps its sugars as written).
+  const lists = (form.lists ?? '').split(',').map((l) => l.trim()).filter(Boolean);
+  const source = { name: form.sourceName || undefined, url: form.sourceUrl || undefined };
+  const lowFodmap = house.isLowFodmapRecipe({ title: en.title, lists, source });
   // The rules see the food each line will match (its pin, else the matcher's pick with the
   // `food` hint), as in /add, so a generic line's variant record is re-pointed too.
   const matched = addLib ? buildRows(en, addLib, null) : null;
@@ -159,9 +163,10 @@ export function normalizeEn(en, house, foodById, addLib) {
     proxyOk: !!ing.proxyOk,
     eatenFraction: typeof ing.eatenFraction === 'number' ? ing.eatenFraction : null,
     group: ing.group,
+    canned: !!ing.canned,
   }));
   const { value, changes } = house.normalizeRecipe(
-    { title: en.title, course: en.course, servings: Number(en.servings), ingredients: lines, steps: en.steps ?? [], tips: en.tips ?? [] },
+    { title: en.title, course: en.course, servings: Number(en.servings), ingredients: lines, steps: en.steps ?? [], tips: en.tips ?? [], lists, source },
     foodById,
   );
   const same = (a, b) =>
@@ -178,13 +183,15 @@ export function normalizeEn(en, house, foodById, addLib) {
     const entry = {};
     for (const f of ORIGINAL_FIELDS) if (orig?.[f]) entry[f] = orig[f];
     Object.assign(entry, { en: line.raw, group: line.group });
-    if (orig?.food && line.fdcId == null && !house.lineForbiddenReason(orig.en, foodById.get(orig.fdcId))) entry.food = orig.food;
+    if (orig?.food && line.fdcId == null && !house.lineForbiddenReason(orig.en, foodById.get(orig.fdcId), { lowFodmap })) entry.food = orig.food;
     if (line.fdcId != null) entry.fdcId = line.fdcId;
     if (line.grams != null) entry.forceGrams = line.grams;
     if (line.cooking) entry.cooking = line.cooking;
     if (line.exclude) entry.exclude = true;
     if (line.proxyOk) entry.proxyOk = true;
     if (typeof line.eatenFraction === 'number') entry.eatenFraction = line.eatenFraction;
+    if (line.canned) entry.canned = true;
+    if (orig?.infused) entry.infused = true;
     return entry;
   });
   return { en: { ...en, course: value.course ?? en.course, ingredients, steps: value.steps ?? en.steps, tips: value.tips ?? en.tips }, changes };
@@ -226,6 +233,8 @@ export function buildRows(en, addLib, units) {
     }
     if (ing.exclude) row.excludeFromNutrition = true;
     if (ing.proxyOk) row.proxyFdcId = row.selectedFdcId;
+    if (ing.canned) row.canned = true;
+    if (ing.infused) row.infused = true;
     // A line none of which is eaten (e.g. vinegar in poaching water) is left out of nutrition.
     if (ing.eatenFraction === 0) row.excludeFromNutrition = true;
     else if (typeof ing.eatenFraction === 'number') row.eatenFraction = ing.eatenFraction;
@@ -240,7 +249,7 @@ export function buildRows(en, addLib, units) {
  */
 export function compileRecipe(enIn, form, engine, foodById, { createdAt, replaces, today }) {
   const { addLib, house, units } = engine;
-  const fixed = normalizeEn(enIn, house, foodById, addLib);
+  const fixed = normalizeEn(enIn, house, foodById, addLib, form);
   const en = fixed.en;
   if (!en.title) throw new Error('en JSON has no title');
   const servings = addLib.clampServings(Number(en.servings));

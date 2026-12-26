@@ -24,13 +24,13 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 60 ml orange juice
@@ -53,27 +53,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 149
-    energyKj: 622
-    protein_g: 0.4
+    energyKcal: 124
+    energyKj: 517
+    protein_g: 0.3
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 40
-    fiber_g: 0.2
-    sugar_g: 38.2
-    sodium_mg: 11
-    availableCarb_g: 39.8
+    carbs_g: 31.8
+    fiber_g: 0.1
+    sugar_g: 27.4
+    sodium_mg: 14
+    availableCarb_g: 31.7
   glycemic:
-    gi: 59
-    gl: 23
-    giBand: medium
-    glBand: high
+    gi: 52
+    gl: 16
+    giBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 96
   nutriScore:
-    grade: D
-    points: 8
+    grade: C
+    points: 6
     category: beverage
     version: "2023"
     coverage: 1
@@ -84,22 +84,24 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -27.5
-    nr: 24.3
-    lim: 51.7
+    nrf: -12
+    nr: 33
+    lim: 45
     penalties:
       satFat: 0
-      freeSugar: 51.4
-      sodium: 0.3
+      freeSugar: 44.4
+      sodium: 0.5
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 88
+      - name: "maple syrup"
+        pct: 85
       - name: "orange juice"
-        pct: 10
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 52
+    riboflavin: 41
     vitC: 23
   processing:
     minimallyProcessedPct: 100
@@ -107,23 +109,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 15.785
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.849
+    estimatedShare: 0
     ratios:
       oligos: 0.116
-      fructose: 15.727
+      fructose: 0.849
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.023
       gos_g: 0
-      excessFructose_g: 2.359
+      excessFructose_g: 0.127
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.151
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -140,5 +144,5 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Whisk or shake the water, honey, orange juice and lime juice together until the honey has fully dissolved.
+1. Whisk or shake the water, maple syrup, orange juice and lime juice together until the syrup has fully dissolved.
 2. Drink it cool rather than ice-cold, at about 10 to 20°C (50 to 68°F). A larger batch keeps in a sealed bottle in the fridge.

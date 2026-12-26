@@ -97,14 +97,14 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: fried
-  - raw: ½ tbsp honey
+  - raw: 1 1/2 tbsp sugar
     group: Sauce
-    quantity: 0.5
+    quantity: 1.5
     unit: tbsp
-    item: honey
-    grams: 14.1
-    milliliters: 7.3934
-    fdcId: 169640
+    item: sugar
+    grams: 20.7
+    milliliters: 22.1802
+    fdcId: 169655
     matchConfidence: high
     cooking: fried
   - raw: 15 ml lime juice
@@ -169,19 +169,19 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 676
-    energyKj: 2828
+    energyKcal: 685
+    energyKj: 2867
     protein_g: 33.9
     fat_g: 26.3
     satFat_g: 4.9
-    carbs_g: 78.3
+    carbs_g: 80.6
     fiber_g: 5.5
-    sugar_g: 12.8
+    sugar_g: 15.1
     sodium_mg: 2152
-    availableCarb_g: 72.7
+    availableCarb_g: 75
   glycemic:
-    gi: 60
-    gl: 44
+    gi: 61
+    gl: 46
     giBand: medium
     glBand: high
     glBasis: meal
@@ -198,21 +198,21 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 21.2
-    nr: 40.5
-    lim: 19.3
+    score: 2
+    band: poor
+    nrf: 20.2
+    nr: 39.9
+    lim: 19.7
     penalties:
       satFat: 3.6
-      freeSugar: 1.9
-      sodium: 13.8
+      freeSugar: 2.5
+      sodium: 13.7
     coverage: 1
     energySources:
       - name: "brown rice stick noodles"
         pct: 43
       - name: "garlic-infused olive oil"
-        pct: 18
+        pct: 17
       - name: "large prawns"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -245,23 +245,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.38
+    load: 2.043
+    estimatedShare: 0.002
     ratios:
-      oligos: 1.121
-      fructose: 2.817
+      oligos: 0.712
+      fructose: 2.039
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.192
-      gos_g: 0.07
-      excessFructose_g: 0.423
+      fructan_g: 0.113
+      gos_g: 0.067
+      excessFructose_g: 0.306
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.487
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -286,7 +288,7 @@ createdAt: "2026-12-26"
 
 1. Put the noodles in a large, deep bowl, cover them with the hottest water from the tap and leave them to soften for 6 to 8 minutes.
 2. Get the garnishes ready: chop the coriander, peanuts and spring onion greens, squeeze one tablespoon of juice from a lime and cut the rest into wedges.
-3. In a small bowl, whisk the fish sauce, ketchup, water, honey, lime juice and as much chilli powder as you like into a sauce.
+3. In a small bowl, whisk the fish sauce, ketchup, water, sugar, lime juice and as much chilli powder as you like into a sauce.
 4. Heat 1 tbsp of the oil in a wok or large, deep frying pan over medium-high heat until it shimmers. Stir-fry the prawns for 1 to 2 minutes, just until they turn pink, then lift them out onto a plate.
 5. Check the noodles: they should bend easily. Drain them well in a colander, shaking off the water.
 6. Add the rest of the oil to the wok and heat until shimmering. Pour in the eggs and let them sit for 15 to 30 seconds until they start to set, then stir them about until they are about three-quarters cooked and still moist. Add the sauce and the noodles and toss for 2 to 3 minutes, until the noodles are tender and coated.

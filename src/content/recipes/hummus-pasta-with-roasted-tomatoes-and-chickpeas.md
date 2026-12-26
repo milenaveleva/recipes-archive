@@ -42,6 +42,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 6 cloves garlic
     quantity: 6
     unit: cloves
@@ -172,20 +173,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.954
+    load: 7.533
+    estimatedShare: 0.359
     ratios:
-      oligos: 8.103
-      fructose: 3.701
+      oligos: 7.533
+      fructose: 3.692
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.535
-      gos_g: 0.487
-      excessFructose_g: 0.555
+      fructan_g: 1.443
+      gos_g: 0.408
+      excessFructose_g: 0.554
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.405
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

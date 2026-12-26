@@ -36,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 60 ml lemon juice
     group: For the lemon pepper chickpeas
     quantity: 60
@@ -251,20 +252,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.698
+    load: 13.923
+    estimatedShare: 0.096
     ratios:
-      oligos: 15.128
-      fructose: 2.755
-      polyols: 0.377
+      oligos: 13.923
+      fructose: 2.64
+      polyols: 0.376
       lactose: 0.007
     perServing:
-      fructan_g: 2.813
-      gos_g: 0.69
-      excessFructose_g: 0.413
+      fructan_g: 2.618
+      gos_g: 0.53
+      excessFructose_g: 0.396
       lactose_g: 0.007
       sorbitol_g: 0
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.627
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

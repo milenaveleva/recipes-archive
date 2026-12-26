@@ -50,12 +50,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 120 ml canola oil
@@ -105,27 +105,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 201
-    energyKj: 841
-    protein_g: 2.7
+    energyKcal: 223
+    energyKj: 934
+    protein_g: 2.6
     fat_g: 11.7
     satFat_g: 1.1
-    carbs_g: 22.3
+    carbs_g: 27.7
     fiber_g: 1.1
-    sugar_g: 9.1
+    sugar_g: 14.5
     sodium_mg: 64
-    availableCarb_g: 21.2
+    availableCarb_g: 26.6
   glycemic:
-    gi: 63
-    gl: 13
+    gi: 65
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -136,25 +136,25 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 18.2
-    lim: 12.9
+    nrf: -0.3
+    nr: 16.1
+    lim: 16.4
     penalties:
-      satFat: 2.8
-      freeSugar: 8.7
-      sodium: 1.4
+      satFat: 2.5
+      freeSugar: 12.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 36
+        pct: 33
       - name: "brown rice flour"
-        pct: 28
-      - name: "honey"
-        pct: 16
+        pct: 26
+      - name: "sugar"
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 36
+    manganese: 35
     vitE: 12
     copper: 12
   processing:
@@ -163,23 +163,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.93
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.171
+    estimatedShare: 0
     ratios:
-      oligos: 0.154
-      fructose: 3.853
+      oligos: 0.148
+      fructose: 0.171
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.025
+      fructan_g: 0.024
       gos_g: 0.015
-      excessFructose_g: 0.578
+      excessFructose_g: 0.026
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.064
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -210,7 +212,7 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 180°C (350°F) with a shelf in the middle. Oil a 20 x 10 cm loaf tin and line it with a strip of parchment that hangs over both short ends, then oil the paper.
 2. Whisk the flour, baking soda and baking powder together in a small bowl.
-3. In a larger bowl, whisk the eggs, honey, oil, cinnamon and vanilla until smooth. Stir in the dry mix until nearly combined, then add the zucchini and walnuts and fold until evenly mixed. Scrape into the tin and level the top.
+3. In a larger bowl, whisk the eggs, sugar, oil, cinnamon and vanilla until smooth. Stir in the dry mix until nearly combined, then add the zucchini and walnuts and fold until evenly mixed. Scrape into the tin and level the top.
 4. Bake for 45 to 55 minutes, until a skewer in the centre comes out with a few moist crumbs; the top will dome a little and the sides pull away from the tin.
 5. Cool in the tin on a rack for 10 minutes, then lift the loaf out, peel off the paper and let it cool completely. Wrapped, it keeps 3 days at room temperature or a month in the freezer.
 6. Take the loaf out while a few crumbs still cling to the skewer: it keeps cooking from its own heat as it cools.

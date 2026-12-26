@@ -69,6 +69,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 onion
     group: For the spiced black bean ragout
     quantity: 1
@@ -227,20 +228,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.048
+    load: 7.116
+    estimatedShare: 0.002
     ratios:
-      oligos: 7.62
-      fructose: 0.797
+      oligos: 7.116
+      fructose: 0.793
       polyols: 0.007
       lactose: 0.053
     perServing:
-      fructan_g: 1.364
-      gos_g: 0.312
-      excessFructose_g: 0.12
+      fructan_g: 1.287
+      gos_g: 0.243
+      excessFructose_g: 0.119
       lactose_g: 0.053
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.703
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

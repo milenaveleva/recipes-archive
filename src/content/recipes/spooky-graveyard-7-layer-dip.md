@@ -76,10 +76,10 @@ ingredients:
     fdcId: 9000176
     matchConfidence: high
     cooking: raw
-  - raw: 906 g tomato salsa
+  - raw: 906 g low-FODMAP tomato salsa
     quantity: 906
     unit: g
-    item: tomato salsa
+    item: low-FODMAP tomato salsa
     grams: 906
     fdcId: 174524
     matchConfidence: medium
@@ -149,23 +149,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.985
+    load: 1.271
+    estimatedShare: 0
     ratios:
-      oligos: 1.318
+      oligos: 0.369
       fructose: 1.271
       polyols: 0
       lactose: 0.063
     perServing:
-      fructan_g: 0.198
-      gos_g: 0.099
+      fructan_g: 0.022
+      gos_g: 0.082
       excessFructose_g: 0.191
       lactose_g: 0.063
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.358
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

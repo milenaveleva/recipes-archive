@@ -25,6 +25,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: grilled
   - raw: 25 g piece fresh ginger, halved lengthwise
     group: Broth
@@ -36,6 +37,7 @@ ingredients:
     fdcId: 169231
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: grilled
   - raw: 5 cloves garlic
     group: Broth
@@ -46,6 +48,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: grilled
   - raw: 2 cinnamon sticks
     group: Broth
@@ -55,6 +58,7 @@ ingredients:
     fdcId: 171320
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 2 star anise pods
     group: Broth
@@ -64,6 +68,7 @@ ingredients:
     fdcId: 88713412
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
     proxyOk: true
   - raw: 5 cardamom pods
@@ -74,6 +79,7 @@ ingredients:
     fdcId: 170919
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 1 tbsp coriander seeds
     group: Broth
@@ -85,6 +91,7 @@ ingredients:
     fdcId: 92006194
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 1 tsp fennel seeds
     group: Broth
@@ -96,6 +103,7 @@ ingredients:
     fdcId: 171323
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: ½ tsp whole cloves
     group: Broth
@@ -107,6 +115,7 @@ ingredients:
     fdcId: 171321
     matchConfidence: medium
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 2 l vegetable broth
     group: Broth
@@ -287,20 +296,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 7.115
+    load: 16.869
+    estimatedShare: 0.225
     ratios:
-      oligos: 4.137
-      fructose: 4.709
-      polyols: 0.337
+      oligos: 16.869
+      fructose: 4.82
+      polyols: 0.291
       lactose: 0
     perServing:
-      fructan_g: 0.792
-      gos_g: 0.036
-      excessFructose_g: 0.706
+      fructan_g: 3.21
+      gos_g: 0.164
+      excessFructose_g: 0.723
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 0.058
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.165
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

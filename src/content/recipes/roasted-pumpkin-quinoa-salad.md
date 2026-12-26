@@ -46,14 +46,14 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 1 tbsp honey
+  - raw: 1 tbsp maple syrup
     group: Roasted Pumpkin
     quantity: 1
     unit: tbsp
-    item: honey
-    grams: 21.2
+    item: maple syrup
+    grams: 20
     milliliters: 14.7868
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground coriander
@@ -205,13 +205,13 @@ nutrition:
     protein_g: 4.7
     fat_g: 10.7
     satFat_g: 1.4
-    carbs_g: 30.8
+    carbs_g: 30.2
     fiber_g: 5
-    sugar_g: 11.4
+    sugar_g: 10.6
     sodium_mg: 5
-    availableCarb_g: 25.8
+    availableCarb_g: 25.1
   glycemic:
-    gi: 53
+    gi: 52
     gl: 13
     giBand: low
     glBand: low
@@ -220,7 +220,7 @@ nutrition:
     measuredGiPct: 88
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -246,7 +246,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
       - name: "quinoa"
-        pct: 18
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -267,20 +267,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.262
+    load: 6.878
+    estimatedShare: 1
     ratios:
-      oligos: 2.524
-      fructose: 2.377
-      polyols: 8.623
+      oligos: 1.273
+      fructose: 1.155
+      polyols: 6.878
       lactose: 0
     perServing:
-      fructan_g: 0.44
-      gos_g: 0.102
-      excessFructose_g: 0.357
+      fructan_g: 0.209
+      gos_g: 0.083
+      excessFructose_g: 0.173
       lactose_g: 0
       sorbitol_g: 0.004
-      mannitol_g: 1.72
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 1.376
+      total_g: 1.845
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -310,7 +312,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 220°C (425°F) with a shelf in the middle, and line a large rimmed baking tray with foil.
-2. In a bowl, toss the squash cubes and spring onion greens with the oil, honey, coriander, ground fennel and cumin, plus some pepper. Tip onto the tray and spread into a single layer.
+2. In a bowl, toss the squash cubes and spring onion greens with the oil, maple syrup, coriander, ground fennel and cumin, plus some pepper. Tip onto the tray and spread into a single layer.
 3. Roast for 15 minutes, turn everything with a spatula and roast for another 10 to 15 minutes, until a knife slides easily into the squash. Leave to cool to room temperature.
 4. While the squash roasts, put the quinoa and water in a small lidded pan and bring to the boil. Turn the heat right down and cook, covered, for about 10 minutes, until the water has been absorbed. Take off the heat, leave covered for 5 minutes, then fluff with a fork and let it cool.
 5. Put the warm or cooled squash and quinoa in a large bowl with the coriander, mint, lemon juice, olive oil and sumac and fold together gently. Check for pepper, spoon onto a platter and finish with the pomegranate seeds, pumpkin seeds and hazelnuts.

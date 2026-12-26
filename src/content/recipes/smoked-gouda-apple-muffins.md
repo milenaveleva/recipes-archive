@@ -69,12 +69,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 5 tbsp extra virgin olive oil
@@ -120,22 +120,22 @@ nutrition:
     protein_g: 6.9
     fat_g: 14.1
     satFat_g: 4.1
-    carbs_g: 29.9
-    fiber_g: 1.9
-    sugar_g: 8.3
+    carbs_g: 33.3
+    fiber_g: 1.8
+    sugar_g: 11.7
     sodium_mg: 215
-    availableCarb_g: 28
+    availableCarb_g: 31.4
   glycemic:
-    gi: 64
-    gl: 18
+    gi: 65
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 64
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -144,23 +144,23 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: 11.8
     nr: 27
     lim: 15.2
     penalties:
-      satFat: 7.6
-      freeSugar: 4.1
-      sodium: 3.5
+      satFat: 7.2
+      freeSugar: 6.3
+      sodium: 3.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 33
+        pct: 31
       - name: "extra virgin olive oil"
-        pct: 19
+        pct: 18
       - name: "smoked gouda"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -176,32 +176,33 @@ nutrition:
     magnesium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 79.5
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 80.5
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.51
+    load: 5.084
+    estimatedShare: 0
     ratios:
-      oligos: 0.237
-      fructose: 7.016
+      oligos: 0.219
+      fructose: 4.709
       polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 0.041
-      gos_g: 0.029
-      excessFructose_g: 1.052
+      fructan_g: 0.038
+      gos_g: 0.027
+      excessFructose_g: 0.706
       lactose_g: 0
       sorbitol_g: 0.075
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.847
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -227,7 +228,7 @@ createdAt: "2026-12-26"
 1. Put a rack in the middle of the oven and heat it to 220°C (425°F). Line a 12-cup muffin tin with paper cases or grease it.
 2. Stir the lemon juice into the milk in a jug and leave it for about 5 minutes to thicken slightly.
 3. In a large bowl, whisk the flour, baking powder and baking soda together, then make a hollow in the middle.
-4. In a second bowl, whisk the eggs with the honey, then whisk in the soured milk and the olive oil until smooth.
+4. In a second bowl, whisk the eggs with the brown sugar, then whisk in the soured milk and the olive oil until smooth.
 5. Pour the wet mixture into the dry and fold with a spatula only until no dry flour shows. Fold in roughly three-quarters of the apple, hazelnuts and gouda.
 6. Divide the batter between the cups and scatter the rest of the apple, nuts and cheese on top.
 7. Bake for 12 to 15 minutes, until the tops are golden, spring back when pressed and a toothpick comes out clean. Rest in the tin for 3 minutes, then lift onto a rack. They are best warm on the day of baking; frozen in a sealed bag they keep for a month and reheat well.

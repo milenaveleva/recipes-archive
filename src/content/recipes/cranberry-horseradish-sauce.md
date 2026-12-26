@@ -32,12 +32,12 @@ ingredients:
     fdcId: 173472
     matchConfidence: high
     cooking: boiled
-  - raw: 98 g honey
-    quantity: 98
+  - raw: 131 g sugar
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 120 ml water
@@ -52,27 +52,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 27
-    energyKj: 112
+    energyKcal: 37
+    energyKj: 156
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 7
+    carbs_g: 9.5
     fiber_g: 0.9
-    sugar_g: 5.4
+    sugar_g: 7.9
     sodium_mg: 36
-    availableCarb_g: 6.1
+    availableCarb_g: 8.7
   glycemic:
-    gi: 62
-    gl: 4
+    gi: 65
+    gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 5
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -81,23 +81,23 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 8.6
-    nr: 44.7
-    lim: 36.1
+    nrf: -8
+    nr: 31.4
+    lim: 39.4
     penalties:
-      satFat: 0.2
-      freeSugar: 30
-      sodium: 5.9
+      satFat: 0.1
+      freeSugar: 35.1
+      sodium: 4.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 56
+      - name: "sugar"
+        pct: 68
       - name: "fresh cranberries"
-        pct: 29
+        pct: 21
       - name: "prepared horseradish"
-        pct: 15
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -106,28 +106,30 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.636
+    load: 0
+    estimatedShare: 1
     ratios:
       oligos: 0
-      fructose: 0.636
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.254
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

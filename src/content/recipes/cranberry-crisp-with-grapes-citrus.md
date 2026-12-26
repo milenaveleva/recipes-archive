@@ -44,13 +44,13 @@ ingredients:
     fdcId: 169097
     matchConfidence: medium
     cooking: baked
-  - raw: 41 g honey
+  - raw: 54 g light brown sugar
     group: Fruit Filling
-    quantity: 41
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp cornstarch
@@ -73,13 +73,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 75 g honey
+  - raw: 100 g light brown sugar
     group: Crisp Topping
-    quantity: 75
+    quantity: 100
     unit: g
-    item: honey
-    grams: 75
-    fdcId: 169640
+    item: light brown sugar
+    grams: 100
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 49 g brown rice flour
@@ -117,25 +117,25 @@ nutrition:
     protein_g: 1.8
     fat_g: 5.6
     satFat_g: 0.8
-    carbs_g: 34
+    carbs_g: 41.1
     fiber_g: 3.1
-    sugar_g: 22.2
-    sodium_mg: 2
-    availableCarb_g: 30.9
+    sugar_g: 29.3
+    sodium_mg: 3
+    availableCarb_g: 38
   glycemic:
-    gi: 59
-    gl: 18
+    gi: 61
+    gl: 23
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 47
   nutriScore:
     grade: C
-    points: 4
+    points: 6
     category: general
     version: "2023"
-    coverage: 0.73
+    coverage: 0.74
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -147,10 +147,10 @@ nutrition:
     nr: 40.6
     lim: 16.1
     penalties:
-      satFat: 3
-      freeSugar: 13
-      sodium: 0
-    coverage: 0.73
+      satFat: 2.5
+      freeSugar: 17.8
+      sodium: 0.1
+    coverage: 0.74
     energySources:
       - name: "extra virgin olive oil"
         pct: 25
@@ -170,23 +170,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 7.486
+    load: 1.257
+    estimatedShare: 0
     ratios:
-      oligos: 0.323
-      fructose: 7.324
+      oligos: 0.309
+      fructose: 1.257
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.059
-      gos_g: 0.018
-      excessFructose_g: 1.099
+      fructan_g: 0.055
+      gos_g: 0.017
+      excessFructose_g: 0.189
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.261
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -214,8 +216,8 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 190°C with a rack in the middle. Lightly grease a 20 cm square ceramic or glass baking dish.
-2. Fruit: combine the grapes, cranberries and orange pieces in a bowl, then fold in the honey and cornstarch until the fruit is coated. Leave it to stand while you prepare the topping.
-3. Topping: heat the olive oil gently, either in a microwave-safe bowl on low power or in a small pan before moving it to a bowl. Whisk in the honey, then the flour, oats and cinnamon. Squeeze the mixture with your fingers so it forms small clumps.
+2. Fruit: combine the grapes, cranberries and orange pieces in a bowl, then fold in the brown sugar and cornstarch until the fruit is coated. Leave it to stand while you prepare the topping.
+3. Topping: heat the olive oil gently, either in a microwave-safe bowl on low power or in a small pan before moving it to a bowl. Whisk in the brown sugar, then the flour, oats and cinnamon. Squeeze the mixture with your fingers so it forms small clumps.
 4. Tip the fruit into the dish and scatter the topping over it evenly. Bake for 30 to 35 minutes, until the juices bubble and the top is golden. Rest for 5 minutes before serving.
 5. Serve warm, at room temperature or reheated. It is best on the day it is baked; covered loosely with foil, it keeps overnight at room temperature, though the topping softens a little.
 6. A spoonful of thick plain yogurt makes it a good warm breakfast.

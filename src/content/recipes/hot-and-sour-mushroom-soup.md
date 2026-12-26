@@ -94,19 +94,19 @@ ingredients:
     fdcId: 94975471
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tsp honey
+  - raw: 2 tsp maple syrup
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: maple syrup
+    grams: 13.3
     milliliters: 9.85784
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
-  - raw: 1000 ml vegetable stock
+  - raw: 1000 ml low-FODMAP vegetable stock
     quantity: 1000
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 934.1
     milliliters: 1000
     fdcId: 171583
@@ -156,24 +156,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 248
-    energyKj: 1040
+    energyKcal: 246
+    energyKj: 1031
     protein_g: 17.6
     fat_g: 11.5
     satFat_g: 1.7
-    carbs_g: 25
+    carbs_g: 24.3
     fiber_g: 7.8
-    sugar_g: 8.8
-    sodium_mg: 1446
-    availableCarb_g: 17.1
+    sugar_g: 7.9
+    sodium_mg: 1447
+    availableCarb_g: 16.4
   glycemic:
-    gi: 34
-    gl: 6
+    gi: 32
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 17
+    measuredGiPct: 14
   nutriScore:
     grade: B
     points: 1
@@ -188,13 +188,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.6
-    nr: 65
-    lim: 31.4
+    nrf: 34.7
+    nr: 65.7
+    lim: 31
     penalties:
       satFat: 3.4
-      freeSugar: 2.7
-      sodium: 25.3
+      freeSugar: 2
+      sodium: 25.5
     coverage: 1
     energySources:
       - name: "firm tofu"
@@ -206,25 +206,25 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 46
+    manganese: 50
     copper: 45
     calcium: 24
+    riboflavin: 21
     folate: 21
     vitB6: 20
     iron: 19
-    riboflavin: 18
-    zinc: 17
+    zinc: 18
     thiamin: 16
     magnesium: 16
     vitC: 15
     phosphorus: 14
     selenium: 13
+    potassium: 12
     vitK: 11
-    potassium: 11
     vitE: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 55.3
+    minimallyProcessedPct: 55
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -232,20 +232,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.735
+    load: 9.031
+    estimatedShare: 1
     ratios:
-      oligos: 2.65
-      fructose: 2.637
-      polyols: 4.773
+      oligos: 0.79
+      fructose: 1.539
+      polyols: 9.031
       lactose: 0
     perServing:
-      fructan_g: 0.423
-      gos_g: 0.186
-      excessFructose_g: 0.396
+      fructan_g: 0.06
+      gos_g: 0.172
+      excessFructose_g: 0.231
       lactose_g: 0
       sorbitol_g: 0.103
       mannitol_g: 1.806
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.373
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -273,7 +275,7 @@ createdAt: "2026-12-22"
 2. Drain the mushrooms, rinse them well, drain again and slice thinly. Drain and rinse the bamboo shoots and cut them into strips if they are large.
 3. Heat the sesame oil in a wok or large heavy pan over a medium-high heat and stir-fry the mushrooms for 4–5 minutes until lightly browned.
 4. Add the chilli paste and bamboo shoots and stir-fry for 1–2 minutes more.
-5. Whisk the soy sauce, both vinegars and the honey together, pour into the pan and let it bubble for a minute, then add the stock and some black pepper.
+5. Whisk the soy sauce, both vinegars and the maple syrup together, pour into the pan and let it bubble for a minute, then add the stock and some black pepper.
 6. Turn the heat down. Mix the cornstarch with the warm water, stir it into the soup and simmer for 3 minutes, then add the edamame and simmer for 6 minutes more.
 7. Add the tofu cubes for the last minute to warm through. Taste, adding more soy sauce, vinegar or chilli if needed, and serve topped with the reserved chilli slices.
 8. Canned button mushrooms and bamboo shoots are easiest to find in Asian grocers.

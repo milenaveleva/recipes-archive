@@ -122,6 +122,7 @@ ingredients:
     fdcId: 86001805
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 4 green onions, thinly sliced
     quantity: 4
     item: green onions
@@ -245,20 +246,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.645
+    load: 6.82
+    estimatedShare: 0.161
     ratios:
-      oligos: 9.288
-      fructose: 4.287
-      polyols: 0.42
+      oligos: 6.82
+      fructose: 4.831
+      polyols: 0.338
       lactose: 0.007
     perServing:
-      fructan_g: 1.53
-      gos_g: 0.584
-      excessFructose_g: 0.643
+      fructan_g: 1.041
+      gos_g: 0.554
+      excessFructose_g: 0.725
       lactose_g: 0.007
       sorbitol_g: 0.017
       mannitol_g: 0.068
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.411
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

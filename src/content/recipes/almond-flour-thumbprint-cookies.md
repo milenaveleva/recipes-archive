@@ -1,6 +1,6 @@
 ---
 title: Almond Flour Thumbprint Cookies
-description: Tender almond and brown rice flour cookies sweetened with honey, each pressed with a small well and filled with strawberry jam before baking.
+description: Tender almond and brown rice flour cookies sweetened with maple syrup, each pressed with a small well and filled with strawberry jam before baking.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/12/JamThumbprintCookies-7286-e1701980020913.jpg
 imageAlt: Almond Flour Thumbprint Cookies
 source:
@@ -40,12 +40,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 105 g honey
-    quantity: 105
-    unit: g
-    item: honey
-    grams: 105
-    fdcId: 169640
+  - raw: 80 ml maple syrup
+    quantity: 80
+    unit: ml
+    item: maple syrup
+    grams: 108.2
+    milliliters: 80
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -72,22 +73,22 @@ nutrition:
     protein_g: 2.7
     fat_g: 9.3
     satFat_g: 1
-    carbs_g: 15.1
+    carbs_g: 14.4
     fiber_g: 1.3
-    sugar_g: 6.7
+    sugar_g: 5.6
     sodium_mg: 3
-    availableCarb_g: 13.8
+    availableCarb_g: 13.1
   glycemic:
-    gi: 61
+    gi: 59
     gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 74
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -119,29 +120,32 @@ nutrition:
     vitE: 23
     manganese: 22
     copper: 13
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 92.6
+    minimallyProcessedPct: 92.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.94
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.247
+    estimatedShare: 0.933
     ratios:
       oligos: 0.247
-      fructose: 1.816
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.058
       gos_g: 0.017
-      excessFructose_g: 0.272
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.074
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -164,7 +168,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and line a baking tray with baking paper.
-2. Whisk the olive oil, honey and vanilla together in a large bowl.
+2. Whisk the olive oil, maple syrup and vanilla together in a large bowl.
 3. Scatter the almond flour and rice flour over the top and mix until the dough clings together when pinched, then knead it briefly by hand into one firm ball.
 4. Roll level tablespoons of dough into tight balls so they crack less, flatten each into a disc about 1 cm thick and set them on the tray.
 5. Press a shallow well into the centre of each with your thumb or the back of a half-teaspoon measure and fill it with half a teaspoon of jam; a thick jam spreads less.

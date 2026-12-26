@@ -37,7 +37,7 @@ Same shape as the Monash and Medical Medium rewrites, with `id` the file name an
 
 ## Ingredient rules
 
-The kifli ingredient rules apply unchanged (`scripts/kifli/README.md` § Ingredient rules), including the house-rule swaps (dairy milk → unsweetened oat milk while a named plant milk stays, unsweetened; butter and coconut oil → olive oil, cream → plant-based cream, sugar and maple syrup → honey, refined grains → whole grain). Points specific to this source:
+The kifli ingredient rules apply unchanged (`scripts/kifli/README.md` § Ingredient rules), including the house-rule swaps (dairy milk → unsweetened oat milk while a named plant milk stays, unsweetened; butter and coconut oil → olive oil, cream → plant-based cream, refined grains → whole grain); her recipes come from her low-FODMAP category, so their sugars and syrups stay as written (`isLowFodmapRecipe`). Points specific to this source:
 
 - **Weights**: the cards give US cups, spoons and ounces only. Spices and salt stay in tsp/tbsp/pinch, juices in ml, olive oil in tablespoons; liquids stay in ml or spoons and are weighed by the engine. A solid given in cups is written in grams (USDA household weights), or keeps its cup line with the weight as `grams` when the cup reads better; ounces become grams (a 14 oz / 398 ml can is 400 g).
 - **Servings** are never changed from the source; a range takes the lower end. A whole cake, tray bake or batch the card gives as 1 gets a sensible slice count; a dressing, sauce or spice blend given as one batch is counted in 2-tbsp servings.

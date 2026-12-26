@@ -1,6 +1,6 @@
 ---
 title: Instant Blueberry Sorbet
-description: Frozen blueberries blitzed with lemon juice and a little honey into a thick, scoopable sorbet in a couple of minutes.
+description: Frozen blueberries blitzed with lemon juice and a little maple syrup into a thick, scoopable sorbet in a couple of minutes.
 imageUrl: https://desireerd.com/wp-content/uploads/2022/08/SORBET-5.jpg
 imageAlt: Instant Blueberry Sorbet
 source:
@@ -32,12 +32,13 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: 40 g honey
-    quantity: 40
-    unit: g
-    item: honey
+  - raw: 2 tbsp maple syrup
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 60 ml water
@@ -52,19 +53,19 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 98
-    energyKj: 412
+    energyKcal: 94
+    energyKj: 393
     protein_g: 0.9
     fat_g: 0.4
     satFat_g: 0
-    carbs_g: 25.6
+    carbs_g: 24.1
     fiber_g: 2.8
-    sugar_g: 20
+    sugar_g: 17.8
     sodium_mg: 2
-    availableCarb_g: 22.8
+    availableCarb_g: 21.3
   glycemic:
-    gi: 55
-    gl: 13
+    gi: 52
+    gl: 11
     giBand: low
     glBand: medium
     glBasis: portion
@@ -72,7 +73,7 @@ nutrition:
     measuredGiPct: 98
   nutriScore:
     grade: A
-    points: -1
+    points: -2
     category: general
     version: "2023"
     coverage: 1
@@ -81,54 +82,56 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 3
+    score: 4
     band: low
-    nrf: 22.7
-    nr: 40.1
-    lim: 17.3
+    nrf: 29.6
+    nr: 43.2
+    lim: 13.6
     penalties:
       satFat: 0.2
-      freeSugar: 17.1
+      freeSugar: 13.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "frozen blueberries"
-        pct: 67
-      - name: "honey"
-        pct: 31
+        pct: 71
+      - name: "maple syrup"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 30
     vitK: 19
-    manganese: 18
     vitC: 16
+    riboflavin: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.587
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.754
+    estimatedShare: 0
     ratios:
       oligos: 0.014
-      fructose: 1.58
+      fructose: 0.754
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.003
       gos_g: 0
-      excessFructose_g: 0.632
+      excessFructose_g: 0.113
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.116
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Atkinson 2021 GI tables
@@ -142,7 +145,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the blueberries, lemon juice, honey and water in a high-speed blender.
+1. Put the blueberries, lemon juice, maple syrup and water in a high-speed blender.
 2. Blend, starting slowly and working up to medium-high, for 1–2 minutes, pushing the fruit down with the tamper, until smooth and deep purple. Stop as soon as it is smooth so it doesn't start to melt.
 3. Eat it straight away, or freeze it; if it has been in the freezer more than a couple of hours, leave it out for 10–15 minutes to soften before scooping.
 4. Try a teaspoon of vanilla, some lemon zest, a little grated ginger or 2 tablespoons of cocoa powder for a different flavour, or swap the water for cold chamomile tea.

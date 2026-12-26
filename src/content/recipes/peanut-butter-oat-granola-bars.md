@@ -1,6 +1,6 @@
 ---
 title: Peanut Butter Oat Granola Bars
-description: Chewy baked oat bars bound with peanut butter and honey, with flax, hemp seeds and cinnamon, plus pumpkin seeds and dried cranberries folded through.
+description: Chewy baked oat bars bound with peanut butter and maple syrup, with flax, hemp seeds and cinnamon, plus pumpkin seeds and dried cranberries folded through.
 imageUrl: https://desireerd.com/wp-content/uploads/2022/03/Granola-Bar-10.jpg
 imageAlt: Peanut Butter Oat Granola Bars
 source:
@@ -24,13 +24,13 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: ⅓ cup honey
-    quantity: 0.333
-    unit: cup
-    item: honey
-    grams: 112.9
-    milliliters: 78.783804
-    fdcId: 169640
+  - raw: 80 ml maple syrup
+    quantity: 80
+    unit: ml
+    item: maple syrup
+    grams: 108.2
+    milliliters: 80
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -94,27 +94,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 203
-    energyKj: 848
+    energyKcal: 197
+    energyKj: 826
     protein_g: 6.6
     fat_g: 10.4
     satFat_g: 1.8
-    carbs_g: 23.7
+    carbs_g: 22
     fiber_g: 3
-    sugar_g: 10.9
-    sodium_mg: 3
-    availableCarb_g: 20.7
+    sugar_g: 8.6
+    sodium_mg: 4
+    availableCarb_g: 19
   glycemic:
-    gi: 58
-    gl: 12
-    giBand: medium
-    glBand: medium
+    gi: 55
+    gl: 10
+    giBand: low
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 10
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -125,55 +125,58 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.8
-    nr: 33.8
-    lim: 12
+    nrf: 25.2
+    nr: 35.3
+    lim: 10.1
     penalties:
-      satFat: 4.3
-      freeSugar: 7.6
+      satFat: 4.5
+      freeSugar: 5.5
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 32
+        pct: 33
       - name: "rolled oats"
-        pct: 25
-      - name: "honey"
-        pct: 14
+        pct: 26
+      - name: "maple syrup"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 32
+    manganese: 43
     magnesium: 21
-    copper: 21
+    copper: 20
+    riboflavin: 12
     niacin: 12
+    zinc: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.78
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.987
+    estimatedShare: 0.513
     ratios:
       oligos: 0.987
-      fructose: 3.285
+      fructose: 0.029
       polyols: 0
       lactose: 0.002
     perServing:
       fructan_g: 0.177
       gos_g: 0.12
-      excessFructose_g: 0.493
+      excessFructose_g: 0.004
       lactose_g: 0.002
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.303
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -195,7 +198,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and line a 23 cm square baking tin with baking paper, leaving some overhang.
-2. Whisk the peanut butter, honey and vanilla together in a mixing bowl.
+2. Whisk the peanut butter, maple syrup and vanilla together in a mixing bowl.
 3. Add the oats, flaxseed, hemp seeds and cinnamon and stir hard with a fork until every oat is coated; if it seems dry, knead it with your hands. Fold in the pumpkin seeds and cranberries.
 4. With damp hands, press the mixture firmly and evenly into the tin, rinsing your hands whenever it starts to stick.
 5. Bake for 30 minutes, until golden at the edges. Cool in the tin for 10 minutes, lift out by the paper and cut into 12 bars, then let them cool completely before eating, as they are soft while warm.

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175189
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 carrots
     group: Beans and vegetables
     quantity: 2
@@ -192,20 +193,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.158
+    load: 10.381
+    estimatedShare: 0
     ratios:
-      oligos: 11.728
-      fructose: 0.51
+      oligos: 10.381
+      fructose: 0.501
       polyols: 0.35
       lactose: 0
     perServing:
-      fructan_g: 2.114
-      gos_g: 0.619
-      excessFructose_g: 0.076
+      fructan_g: 1.9
+      gos_g: 0.435
+      excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.07
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.48
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

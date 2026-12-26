@@ -33,12 +33,12 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 53 g honey
-    quantity: 53
+  - raw: 71 g light brown sugar
+    quantity: 71
     unit: g
-    item: honey
-    grams: 53
-    fdcId: 169640
+    item: light brown sugar
+    grams: 71
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 40 g hemp seeds
@@ -76,27 +76,27 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 268
-    energyKj: 1119
+    energyKcal: 271
+    energyKj: 1135
     protein_g: 5.2
     fat_g: 15.1
     satFat_g: 1.3
-    carbs_g: 30.4
-    fiber_g: 3.5
+    carbs_g: 30.8
+    fiber_g: 3.4
     sugar_g: 10
-    sodium_mg: 1
-    availableCarb_g: 26.9
+    sodium_mg: 2
+    availableCarb_g: 27.4
   glycemic:
     gi: 58
     gl: 16
@@ -104,10 +104,10 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 81
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -118,25 +118,25 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 16.8
-    nr: 26.4
-    lim: 9.5
+    nrf: 16.9
+    nr: 26.2
+    lim: 9.4
     penalties:
-      satFat: 2.5
-      freeSugar: 7
+      satFat: 2.4
+      freeSugar: 6.9
       sodium: 0
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 38
+        pct: 37
       - name: "rolled oats"
         pct: 30
-      - name: "honey"
-        pct: 13
+      - name: "quinoa flakes"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 21
+    manganese: 30
     magnesium: 17
     vitE: 16
     copper: 13
@@ -146,23 +146,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.448
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.816
+    estimatedShare: 0.178
     ratios:
       oligos: 0.816
-      fructose: 3.988
-      polyols: 0.051
+      fructose: 0.022
+      polyols: 0.037
       lactose: 0.002
     perServing:
       fructan_g: 0.117
       gos_g: 0.127
-      excessFructose_g: 0.598
+      excessFructose_g: 0.003
       lactose_g: 0.002
       sorbitol_g: 0.003
       mannitol_g: 0.007
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.26
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -193,6 +195,6 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 165°C with a shelf in the middle.
-2. Combine the oats, quinoa flakes, honey, hemp and chia seeds and cinnamon in a large bowl. Pour in the oil and honey and stir until every flake is coated.
+2. Combine the oats, quinoa flakes, brown sugar, hemp and chia seeds and cinnamon in a large bowl. Pour in the oil and maple syrup and stir until every flake is coated.
 3. Spread the mixture in an even layer on a large baking sheet and bake for about 30 minutes, stirring once at the halfway mark, until it is pale gold, dry, crisp and smells toasty.
 4. Let it cool completely on the sheet. It keeps for a month in an airtight jar at room temperature, or 3 months in the freezer. Serve with milk or yogurt, or eat it by the handful.

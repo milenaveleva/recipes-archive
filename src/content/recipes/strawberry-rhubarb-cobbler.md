@@ -36,13 +36,13 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
+  - raw: 99 g sugar
     group: Filling
-    quantity: 74
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp cornstarch
@@ -73,14 +73,14 @@ ingredients:
     fdcId: 93000043
     matchConfidence: high
     cooking: baked
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp sugar
     group: Cobbler Biscuits
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tsp baking powder
@@ -125,27 +125,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 221
-    energyKj: 927
+    energyKcal: 247
+    energyKj: 1035
     protein_g: 3.4
     fat_g: 8.3
     satFat_g: 1.3
-    carbs_g: 35.6
-    fiber_g: 3
-    sugar_g: 12.5
+    carbs_g: 41.8
+    fiber_g: 2.9
+    sugar_g: 18.7
     sodium_mg: 86
-    availableCarb_g: 32.6
+    availableCarb_g: 38.9
   glycemic:
-    gi: 59
-    gl: 19
+    gi: 61
+    gl: 24
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 84
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 3
     category: general
     version: "2023"
     coverage: 0.97
@@ -154,27 +154,27 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.3
-    nr: 37.8
-    lim: 13.5
+    score: 2
+    band: poor
+    nrf: 16.3
+    nr: 33.6
+    lim: 17.3
     penalties:
-      satFat: 3
-      freeSugar: 8.9
-      sodium: 1.7
+      satFat: 2.7
+      freeSugar: 13.1
+      sodium: 1.5
     coverage: 0.97
     energySources:
       - name: "brown rice flour"
-        pct: 30
-      - name: "olive oil"
         pct: 27
-      - name: "honey"
-        pct: 16
+      - name: "sugar"
+        pct: 25
+      - name: "olive oil"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 45
+    manganese: 44
     vitC: 23
     vitK: 21
     phosphorus: 14
@@ -182,32 +182,33 @@ nutrition:
     vitB6: 10
     calcium: 10
   processing:
-    minimallyProcessedPct: 97.7
-    ultraProcessedPct: 2.3
+    minimallyProcessedPct: 97.9
+    ultraProcessedPct: 2.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 5.135
+    load: 1.05
+    estimatedShare: 0
     ratios:
-      oligos: 0.135
-      fructose: 5.068
+      oligos: 0.101
+      fructose: 1.05
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.018
-      gos_g: 0.019
-      excessFructose_g: 0.76
+      fructan_g: 0.011
+      gos_g: 0.015
+      excessFructose_g: 0.157
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.184
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -233,7 +234,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set a shelf in the middle of the oven and heat it to 190°C (375°F).
-2. Filling: in a 2-litre ovenproof baking dish, toss the rhubarb and strawberries with the honey and cornstarch, then set aside.
-3. Biscuits: whisk the flour, cornmeal, honey and baking powder together in a mixing bowl. Drizzle in the olive oil and rub it through with your fingertips until the mixture looks like damp crumbs. Add the oat milk and egg and stir just until everything is moistened.
+2. Filling: in a 2-litre ovenproof baking dish, toss the rhubarb and strawberries with the sugar and cornstarch, then set aside.
+3. Biscuits: whisk the flour, cornmeal, sugar and baking powder together in a mixing bowl. Drizzle in the olive oil and rub it through with your fingertips until the mixture looks like damp crumbs. Add the oat milk and egg and stir just until everything is moistened.
 4. Drop spoonfuls of the dough over the fruit, leaving gaps where the filling shows through. Bake for 45 to 55 minutes, until the fruit is bubbling at the edges and the biscuit topping is golden brown.
 5. Rhubarb is very sour, so the sugar in the filling is needed for balance; taste the fruit and adjust slightly if yours is especially tart or sweet.

@@ -35,14 +35,14 @@ ingredients:
     fdcId: 175043
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp honey
+  - raw: 1 tsp sugar
     group: Pizza Dough
-    quantity: 0.5
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 420 ml warm water
@@ -66,11 +66,11 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 360 ml tomato sauce
+  - raw: 360 ml low-FODMAP tomato sauce
     group: Sauce & Toppings
     quantity: 360
     unit: ml
-    item: tomato sauce
+    item: low-FODMAP tomato sauce
     grams: 372.8
     milliliters: 360
     fdcId: 169074
@@ -144,12 +144,12 @@ nutrition:
     lim: 10.4
     penalties:
       satFat: 7
-      freeSugar: 0.3
+      freeSugar: 0.5
       sodium: 3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 55
+        pct: 54
       - name: "low-moisture mozzarella"
         pct: 30
       - name: "extra virgin olive oil"
@@ -183,27 +183,28 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.683
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.952
+    estimatedShare: 0
     ratios:
-      oligos: 0.986
-      fructose: 0.375
-      polyols: 0.067
+      oligos: 0.303
+      fructose: 0.545
+      polyols: 0.072
       lactose: 0.952
     perServing:
-      fructan_g: 0.138
-      gos_g: 0.09
-      excessFructose_g: 0.056
+      fructan_g: 0.008
+      gos_g: 0.079
+      excessFructose_g: 0.082
       lactose_g: 0.952
-      sorbitol_g: 0.013
+      sorbitol_g: 0.014
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.135
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -221,8 +222,8 @@ updatedAt: "2026-12-25"
 
 ## Method
 
-1. By hand: whisk the flour, yeast and honey together in a large bowl. Add the warm water and 2 tablespoons of the oil and stir with a sturdy wooden spoon until it turns into a wet dough, then beat it hard until it looks like a soft, damp batter with a little stretch.
-2. With a stand mixer: combine the flour, yeast and honey in the bowl on low with the paddle or hook. Pour in the warm water and 2 tablespoons of oil, mix on low-medium until a wet dough forms, then beat on medium-high until soft, moist and slightly elastic.
+1. By hand: whisk the flour, yeast and sugar together in a large bowl. Add the warm water and 2 tablespoons of the oil and stir with a sturdy wooden spoon until it turns into a wet dough, then beat it hard until it looks like a soft, damp batter with a little stretch.
+2. With a stand mixer: combine the flour, yeast and sugar in the bowl on low with the paddle or hook. Pour in the warm water and 2 tablespoons of oil, mix on low-medium until a wet dough forms, then beat on medium-high until soft, moist and slightly elastic.
 3. Oil a bowl or container lightly, scrape the dough into it and turn it to coat. Cover and refrigerate for 24 hours.
 4. Cut two sheets of parchment about 35 cm across and keep them ready.
 5. Tip the cold dough onto a floured surface and split it in two with a bench scraper. Knead each half, flouring it all over, until it forms a very smooth, soft, springy ball. Cover the balls and leave them for at least 3 hours to relax and warm to room temperature. Meanwhile cook the pepper slices in a little oil until tender and set out the sauce and cheese so they lose their chill.

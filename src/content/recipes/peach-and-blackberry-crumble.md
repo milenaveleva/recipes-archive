@@ -34,14 +34,15 @@ ingredients:
     fdcId: 173946
     matchConfidence: high
     cooking: baked
-  - raw: 25 g honey
+  - raw: 2 tbsp cane sugar
     group: Fruit
-    quantity: 25
-    unit: g
-    item: honey
-    grams: 25
-    fdcId: 169640
-    matchConfidence: high
+    quantity: 2
+    unit: tbsp
+    item: cane sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 169655
+    matchConfidence: medium
     cooking: baked
   - raw: 8 g arrowroot flour
     group: Fruit
@@ -120,13 +121,14 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
+  - raw: 60 ml maple syrup
     group: Crumble
-    quantity: 80
-    unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    quantity: 60
+    unit: ml
+    item: maple syrup
+    grams: 81.2
+    milliliters: 60
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp vanilla extract
@@ -156,19 +158,19 @@ nutrition:
     protein_g: 8.3
     fat_g: 20.2
     satFat_g: 2.4
-    carbs_g: 41.8
+    carbs_g: 40.6
     fiber_g: 5.8
-    sugar_g: 24.9
-    sodium_mg: 2
-    availableCarb_g: 34.6
+    sugar_g: 22.9
+    sodium_mg: 3
+    availableCarb_g: 33.5
   glycemic:
-    gi: 60
-    gl: 21
+    gi: 58
+    gl: 19
     giBand: medium
-    glBand: high
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 70
   nutriScore:
     grade: B
     points: 2
@@ -188,7 +190,7 @@ nutrition:
     lim: 11.4
     penalties:
       satFat: 3.3
-      freeSugar: 8
+      freeSugar: 7
       sodium: 0
     coverage: 1
     energySources:
@@ -201,13 +203,11 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 67
+    manganese: 83
     copper: 42
     magnesium: 33
     vitE: 22
     phosphorus: 17
-    zinc: 17
-    thiamin: 16
     iron: 14
     niacin: 13
     vitC: 12
@@ -222,20 +222,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.864
+    load: 7.568
+    estimatedShare: 0
     ratios:
       oligos: 3.135
-      fructose: 6.321
-      polyols: 3.97
+      fructose: 0.266
+      polyols: 7.302
       lactose: 0.009
     perServing:
       fructan_g: 0.571
       gos_g: 0.179
-      excessFructose_g: 0.948
+      excessFructose_g: 0.04
       lactose_g: 0.009
       sorbitol_g: 1.46
       mannitol_g: 0.128
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.387
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -261,9 +263,9 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 175 °C and brush a 23 cm square baking dish with a little of the olive oil.
-2. In a bowl, mix the peaches and blackberries with the honey, arrowroot, lemon juice, ginger and cinnamon, then tip them into the dish.
-3. Wipe the bowl and use it to combine the oats, hemp seeds, pecans, the rest of the olive oil, honey, vanilla and cinnamon.
+2. In a bowl, mix the peaches and blackberries with the cane sugar, arrowroot, lemon juice, ginger and cinnamon, then tip them into the dish.
+3. Wipe the bowl and use it to combine the oats, hemp seeds, pecans, the rest of the olive oil, maple syrup, vanilla and cinnamon.
 4. Spread the crumble evenly over the fruit and bake for 40–45 minutes, until the top is golden and the fruit is bubbling at the edges.
 5. Cool for at least 10 minutes, then serve warm or at room temperature.
-6. For a lower-FODMAP version, use a mix of rhubarb and strawberries in place of the peaches and blackberries and add a little extra honey to the fruit.
-7. Taste the fruit first: very sweet fruit needs little or no honey. Loosely covered, it keeps 2 days at room temperature or 3–4 days in the fridge.
+6. For a lower-FODMAP version, use a mix of rhubarb and strawberries in place of the peaches and blackberries and add a little extra cane sugar to the fruit.
+7. Taste the fruit first: very sweet fruit needs little or no cane sugar. Loosely covered, it keeps 2 days at room temperature or 3–4 days in the fridge.

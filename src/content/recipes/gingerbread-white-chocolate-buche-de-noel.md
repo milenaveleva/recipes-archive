@@ -26,13 +26,13 @@ ingredients:
     fdcId: 167571
     matchConfidence: medium
     cooking: raw
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Sugared Cranberries
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     eatenFraction: 0.6
     cooking: raw
@@ -93,13 +93,13 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Gingerbread Cake
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tsp ground ginger
@@ -142,14 +142,14 @@ ingredients:
     fdcId: 171321
     matchConfidence: medium
     cooking: baked
-  - raw: 75 ml honey
+  - raw: 75 ml molasses
     group: Gingerbread Cake
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: molasses
+    grams: 106.8
     milliliters: 75
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp plant-based crème fraîche
@@ -162,6 +162,16 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: baked
+  - raw: 10 g powdered sugar, for dusting
+    group: Gingerbread Cake
+    quantity: 10
+    unit: g
+    item: powdered sugar
+    note: for dusting
+    grams: 10
+    fdcId: 169656
+    matchConfidence: high
+    cooking: raw
   - raw: 480 ml plant-based cooking cream
     group: Crème Fraîche Filling & Frosting
     quantity: 480
@@ -181,14 +191,14 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 3 tbsp powdered sugar
     group: Crème Fraîche Filling & Frosting
-    quantity: 1
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 17.6
-    milliliters: 14.7868
-    fdcId: 169640
+    item: powdered sugar
+    grams: 18.8
+    milliliters: 44.3604
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 1/4 tsp vanilla extract
@@ -203,27 +213,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 921
+    energyKcal: 251
+    energyKj: 1049
     protein_g: 3.6
     fat_g: 9.9
     satFat_g: 3
-    carbs_g: 31.1
-    fiber_g: 0.7
-    sugar_g: 24.4
-    sodium_mg: 112
-    availableCarb_g: 30.4
+    carbs_g: 38
+    fiber_g: 0.6
+    sugar_g: 31.2
+    sodium_mg: 115
+    availableCarb_g: 37.4
   glycemic:
-    gi: 61
-    gl: 19
+    gi: 64
+    gl: 24
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 76
+    measuredGiPct: 36
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -235,49 +245,52 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.5
-    nr: 19.9
-    lim: 30.3
+    nrf: -11.7
+    nr: 20.5
+    lim: 32.2
     penalties:
-      satFat: 6.8
-      freeSugar: 21.3
-      sodium: 2.2
+      satFat: 6
+      freeSugar: 24.2
+      sodium: 2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 29
       - name: "white chocolate"
-        pct: 26
+        pct: 23
       - name: "plant-based cooking cream"
-        pct: 21
+        pct: 18
+      - name: "light brown sugar"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 21
+    manganese: 24
     vitE: 15
+    copper: 12
   processing:
-    minimallyProcessedPct: 48.8
-    ultraProcessedPct: 51.2
+    minimallyProcessedPct: 55
+    ultraProcessedPct: 45
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 7.635
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.704
+    estimatedShare: 0
     ratios:
-      oligos: 0.791
-      fructose: 7.24
+      oligos: 0.704
+      fructose: 0.394
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.031
-      gos_g: 0.129
-      excessFructose_g: 1.086
+      fructan_g: 0.011
+      gos_g: 0.2
+      excessFructose_g: 0.059
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.27
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -303,14 +316,14 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Bark (up to a week ahead): melt the white chocolate in the microwave or over a pan of simmering water and spread it very thinly over a big sheet of baking parchment. Roll the sheet up loosely into a tube, keeping it as round as you can, and chill until set.
-2. Sugared cranberries (the night before, optional): heat half the honey with the water in a small pan until it boils and the honey has dissolved. Off the heat, stir in the cranberries and leave them to soak overnight. Drain them very well (the honey can be saved for drinks), roll them in the remaining honey and leave them on a wire rack overnight to dry.
+2. Sugared cranberries (the night before, optional): heat half the sugar with the water in a small pan until it boils and the sugar has dissolved. Off the heat, stir in the cranberries and leave them to soak overnight. Drain them very well (the syrup can be saved for drinks), roll them in the remaining sugar and leave them on a wire rack overnight to dry.
 3. Cake: heat the oven to 180°C (350°F) with a rack in the middle. Line the base and sides of a half-sheet pan with parchment, spray it with oil and dust it with a little flour.
 4. Whisk the flour, baking soda and xanthan gum together in a small bowl.
-5. With an electric mixer, beat the eggs, honey, spices and molasses until combined, then gently mix in the crème fraîche. Add the flour mixture in a few lots, beating gently until just a few dry streaks are left, then finish folding with a large spatula until the thin batter is even.
+5. With an electric mixer, beat the eggs, brown sugar, spices and molasses until combined, then gently mix in the crème fraîche. Add the flour mixture in a few lots, beating gently until just a few dry streaks are left, then finish folding with a large spatula until the thin batter is even.
 6. Rest the batter for 5 minutes, then pour it into the pan and nudge it into the corners with a small offset spatula; it will only just cover the base.
 7. Bake for 5 minutes, turn the pan around and bake about 5 minutes more, until a toothpick pushed into the centre comes out clean. Leave it on a rack for 5 minutes.
-8. Drizzle a little honey over the top of the cake, lay a fresh sheet of parchment over it and flip it out onto the work surface. Lift off the pan, peel away the baking parchment and dust this side with honey too. Starting from a long side, roll the warm cake up with the new parchment inside it and let it cool completely; wrapped in cling film it can wait at room temperature for up to 2 days.
-9. Filling and frosting (on the day or the day before): whip the cream with the crème fraîche, honey and vanilla until it holds firm peaks. Have a long serving platter and any decorations ready.
+8. Sift powdered sugar over the top of the cake, lay a fresh sheet of parchment over it and flip it out onto the work surface. Lift off the pan, peel away the baking parchment and dust this side with powdered sugar too. Starting from a long side, roll the warm cake up with the new parchment inside it and let it cool completely; wrapped in cling film it can wait at room temperature for up to 2 days.
+9. Filling and frosting (on the day or the day before): whip the cream with the crème fraîche, powdered sugar and vanilla until it holds firm peaks. Have a long serving platter and any decorations ready.
 10. Unroll the cake, spread it generously with some of the cream and roll it up again, this time without the parchment. Trim both ends at an angle and keep the offcuts to make little branches.
 11. Set the log on the platter with strips of parchment tucked under its sides to catch drips. Cover the whole log, ends included, with the remaining cream, attach the angled offcuts as branches and frost those too. Draw rings into the cut ends with a fork and drag a small spatula along the length to make bark-like lines.
 12. Unroll the chilled chocolate tube so the chocolate cracks into shards and press them onto the log as bark. Pull away the parchment strips and, just before serving, scatter the sugared cranberries over and around it.

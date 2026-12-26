@@ -89,13 +89,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 40 g honey
+  - raw: 2 tbsp maple syrup
     group: Dressing
-    quantity: 40
-    unit: g
-    item: honey
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
     grams: 40
-    fdcId: 169640
+    milliliters: 29.5736
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 12 g fresh ginger, grated
@@ -110,27 +111,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 563
-    energyKj: 2356
+    energyKcal: 559
+    energyKj: 2338
     protein_g: 17.7
     fat_g: 24.5
     satFat_g: 3.6
-    carbs_g: 77.7
+    carbs_g: 76.2
     fiber_g: 2.7
-    sugar_g: 11
-    sodium_mg: 770
-    availableCarb_g: 75
+    sugar_g: 8.8
+    sodium_mg: 771
+    availableCarb_g: 73.5
   glycemic:
-    gi: 50
-    gl: 38
+    gi: 49
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 11
+    measuredGiPct: 9
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
     coverage: 0.42
@@ -142,62 +143,64 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 10.3
-    nr: 26.7
-    lim: 16.4
+    nrf: 12.5
+    nr: 27.2
+    lim: 14.7
     penalties:
       satFat: 3.2
-      freeSugar: 7.3
-      sodium: 5.9
+      freeSugar: 5.5
+      sodium: 6
     coverage: 0.42
     energySources:
       - name: "soba noodles"
         pct: 48
       - name: "toasted sesame oil"
-        pct: 21
+        pct: 22
       - name: "salted roasted peanuts"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 70
+    manganese: 82
     vitK: 33
     vitC: 32
     copper: 32
     niacin: 29
-    magnesium: 27
-    thiamin: 26
+    magnesium: 28
+    thiamin: 27
+    riboflavin: 24
     phosphorus: 22
     pantothenicAcid: 21
     vitB6: 21
-    zinc: 19
+    zinc: 20
     folate: 17
-    riboflavin: 14
     iron: 14
     vitE: 13
   processing:
-    minimallyProcessedPct: 80
+    minimallyProcessedPct: 79.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 4.396
+    load: 1.094
+    estimatedShare: 0.846
     ratios:
-      oligos: 1.127
-      fructose: 3.495
-      polyols: 0.337
+      oligos: 1.094
+      fructose: 0.035
+      polyols: 0.403
       lactose: 0
     perServing:
       fructan_g: 0.293
-      gos_g: 0.038
-      excessFructose_g: 0.524
+      gos_g: 0.028
+      excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0.054
       mannitol_g: 0.081
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.461
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -221,7 +224,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Cook the soba in boiling water as the packet directs. Drain, then rinse under cold running water, lifting and turning the noodles until they are cool. Toss them with the oil so they do not stick.
-2. Shake the lime juice, sesame oil, soy sauce, honey and ginger together in a jar.
+2. Shake the lime juice, sesame oil, soy sauce, maple syrup and ginger together in a jar.
 3. Put the noodles, cabbage and coriander in a large serving dish, pour over the dressing and toss.
 4. Scatter with the peanuts and serve.
 5. Cubed smoked tofu or shelled edamame turn it into a heartier meal.

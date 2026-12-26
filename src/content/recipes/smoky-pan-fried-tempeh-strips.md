@@ -34,13 +34,13 @@ ingredients:
     matchConfidence: medium
     eatenFraction: 0.5
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     eatenFraction: 0.5
     cooking: raw
@@ -83,27 +83,27 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 284
-    energyKj: 1187
+    energyKcal: 278
+    energyKj: 1161
     protein_g: 20.1
     fat_g: 15.7
     satFat_g: 2
-    carbs_g: 20.1
+    carbs_g: 18.1
     fiber_g: 7.3
-    sugar_g: 9.8
-    sodium_mg: 503
-    availableCarb_g: 12.8
+    sugar_g: 7.1
+    sodium_mg: 504
+    availableCarb_g: 10.8
   glycemic:
-    gi: 33
-    gl: 4
+    gi: 28
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 69
+    measuredGiPct: 63
   nutriScore:
     grade: A
-    points: -2
+    points: -3
     category: general
     version: "2023"
     coverage: 1
@@ -112,61 +112,64 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.4
-    nr: 55.7
-    lim: 17.3
+    nrf: 41.6
+    nr: 57.4
+    lim: 15.8
     penalties:
       satFat: 3.5
-      freeSugar: 6.1
-      sodium: 7.7
+      freeSugar: 4.4
+      sodium: 7.9
     coverage: 1
     energySources:
       - name: "tempeh"
-        pct: 62
+        pct: 64
       - name: "avocado oil"
         pct: 21
-      - name: "honey"
-        pct: 11
+      - name: "maple syrup"
+        pct: 9
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 78
     copper: 65
-    manganese: 65
+    riboflavin: 41
     vitE: 31
-    riboflavin: 31
     phosphorus: 24
     magnesium: 22
-    iron: 19
     niacin: 18
+    iron: 18
     vitK: 17
     vitB6: 15
-    zinc: 12
+    zinc: 13
+    calcium: 10
     potassium: 10
   processing:
-    minimallyProcessedPct: 34.8
+    minimallyProcessedPct: 33.4
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.004
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.467
+    estimatedShare: 0.285
     ratios:
-      oligos: 0.511
-      fructose: 3.736
+      oligos: 0.467
+      fructose: 0.146
       polyols: 0.012
       lactose: 0
     perServing:
       fructan_g: 0.098
-      gos_g: 0.052
-      excessFructose_g: 0.56
+      gos_g: 0.039
+      excessFructose_g: 0.022
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.162
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -191,7 +194,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Whisk the soy sauce, honey, vinegar, cumin and paprika together in a lidded container.
+1. Whisk the soy sauce, maple syrup, vinegar, cumin and paprika together in a lidded container.
 2. Lay the tempeh slices in the marinade, close the lid and turn the container over gently a few times so every slice is coated.
 3. Leave to soak for up to an hour at room temperature, or up to a day in the fridge.
 4. Warm the avocado oil in a non-stick frying pan over a medium heat, lift the slices out of the marinade and fry them for 2–4 minutes on each side until deep golden.

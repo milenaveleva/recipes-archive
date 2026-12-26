@@ -1,6 +1,6 @@
 ---
 title: Cookie Dough Bliss Balls
-description: No-bake balls of peanut butter, almond meal and honey with dark chocolate chips folded through.
+description: No-bake balls of peanut butter, almond meal and maple syrup with dark chocolate chips folded through.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/AdobeStock_205722319.2e16d0ba.fill-720x400.jpg
 imageAlt: Cookie Dough Bliss Balls
 source:
@@ -31,13 +31,13 @@ ingredients:
     fdcId: 91006087
     matchConfidence: high
     cooking: raw
-  - raw: 3 tbsp honey
+  - raw: 3 tbsp maple syrup
     quantity: 3
     unit: tbsp
-    item: honey
-    grams: 63.6
+    item: maple syrup
+    grams: 60
     milliliters: 44.3604
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp vanilla extract
@@ -59,27 +59,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 226
-    energyKj: 947
+    energyKcal: 223
+    energyKj: 934
     protein_g: 7.2
     fat_g: 17.8
     satFat_g: 3.4
-    carbs_g: 13
+    carbs_g: 12
     fiber_g: 2.7
-    sugar_g: 9
+    sugar_g: 7.7
     sodium_mg: 5
-    availableCarb_g: 8.7
+    availableCarb_g: 7.7
   glycemic:
-    gi: 45
-    gl: 4
+    gi: 40
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 50
+    measuredGiPct: 44
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -90,58 +90,59 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 27.2
-    nr: 40.6
-    lim: 13.4
+    nrf: 29.1
+    nr: 41.4
+    lim: 12.4
     penalties:
-      satFat: 7.4
-      freeSugar: 5.9
+      satFat: 7.6
+      freeSugar: 4.7
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "peanut butter"
-        pct: 44
+        pct: 45
       - name: "almond flour"
-        pct: 38
+        pct: 39
       - name: "dark chocolate chips"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 34
+    manganese: 30
     copper: 23
-    manganese: 23
     magnesium: 18
     niacin: 17
-    riboflavin: 11
+    riboflavin: 16
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 89.8
-    ultraProcessedPct: 10.2
+    minimallyProcessedPct: 89.6
+    ultraProcessedPct: 10.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.202
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.737
+    estimatedShare: 1
     ratios:
       oligos: 0.737
-      fructose: 1.834
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.188
       gos_g: 0.033
-      excessFructose_g: 0.275
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.221
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
@@ -158,6 +159,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the peanut butter, almond flour, honey and vanilla together until they form a soft dough.
+1. Stir the peanut butter, almond flour, maple syrup and vanilla together until they form a soft dough.
 2. Gently work in the chocolate chips.
 3. Roll into 12 balls and chill for an hour before eating. They also freeze well.

@@ -570,6 +570,23 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
+  "168820": {
+    "item": "molasses",
+    "image": "168820.webp",
+    "file": "File:Blackstrapmolasses.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Blackstrapmolasses.JPG",
+    "author": "Badagnani",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "168833": {
+    "item": "brown sugar",
+    "image": "168833.webp",
+    "file": "File:Sucre blanc cassonade complet rapadura.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg",
+    "author": "Romain Behar",
+    "licence": "Public domain"
+  },
   "168872": {
     "item": "oat bran",
     "image": "168872.webp",
@@ -1163,6 +1180,40 @@
     "author": "ドングリ",
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "169655": {
+    "item": "sugar",
+    "image": "169655.webp",
+    "file": "File:Sugar 2xmacro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sugar_2xmacro.jpg",
+    "author": "Lauri Andler (Phantom)",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "169656": {
+    "item": "powdered sugar",
+    "image": "83170062.webp",
+    "file": "File:Powdered Sugar - Macro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Powdered_Sugar_-_Macro.jpg",
+    "author": "Atm100",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "169660": {
+    "item": "rice malt syrup",
+    "image": "169660.webp",
+    "file": "File:Rice syrup.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Rice_syrup.JPG",
+    "author": "Evilphil77",
+    "licence": "Public domain"
+  },
+  "169661": {
+    "item": "maple syrup",
+    "image": "169661.webp",
+    "file": "File:Maple syrup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maple_syrup.jpg",
+    "author": "User:Miguel Andrade",
+    "licence": "Public domain"
   },
   "169697": {
     "item": "whole-grain cornmeal",
@@ -2139,6 +2190,15 @@
     "author": "Rita",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "170674": {
+    "item": "raw sugar",
+    "image": "170674.webp",
+    "file": "File:Sugar 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sugar_1.jpg",
+    "author": "Gaurav Dhwaj Khadka",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "170685": {
     "item": "buckwheat groats",
@@ -5146,6 +5206,14 @@
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
   },
+  "81003004": {
+    "item": "light brown sugar",
+    "image": "168833.webp",
+    "file": "File:Sucre blanc cassonade complet rapadura.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg",
+    "author": "Romain Behar",
+    "licence": "Public domain"
+  },
   "81004040": {
     "item": "aburaage",
     "image": "81004040.webp",
@@ -6219,6 +6287,15 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "83170062": {
+    "item": "icing sugar",
+    "image": "83170062.webp",
+    "file": "File:Powdered Sugar - Macro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Powdered_Sugar_-_Macro.jpg",
+    "author": "Atm100",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
   "83170364": {
     "item": "English mustard",
     "image": "83170364.webp",
@@ -7004,6 +7081,14 @@
     "licence": "CC BY-SA 3.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
   },
+  "86000876": {
+    "item": "soft brown sugar",
+    "image": "168833.webp",
+    "file": "File:Sucre blanc cassonade complet rapadura.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg",
+    "author": "Romain Behar",
+    "licence": "Public domain"
+  },
   "86001088": {
     "item": "canned tuna in oil",
     "image": "86001088.webp",
@@ -7012,6 +7097,15 @@
     "author": "Daderot",
     "licence": "CC0",
     "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "86001098": {
+    "item": "light corn syrup",
+    "image": "86001098.webp",
+    "file": "File:Maltose syrup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Maltose_syrup.jpg",
+    "author": "FotoosVanRobin from Netherlands",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
   },
   "86001100": {
     "item": "mixed wild mushrooms",
@@ -7938,6 +8032,15 @@
     "licence": "CC BY-SA 4.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
+  "92009002": {
+    "item": "caster sugar",
+    "image": "169655.webp",
+    "file": "File:Sugar 2xmacro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Sugar_2xmacro.jpg",
+    "author": "Lauri Andler (Phantom)",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/"
+  },
   "93000043": {
     "item": "fine cornmeal",
     "image": "93000043.webp",
@@ -8172,6 +8275,15 @@
     "author": "Veganbaking.net from USA",
     "licence": "CC BY-SA 2.0",
     "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "94655630": {
+    "item": "confectioners' sugar",
+    "image": "83170062.webp",
+    "file": "File:Powdered Sugar - Macro.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Powdered_Sugar_-_Macro.jpg",
+    "author": "Atm100",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
   },
   "94662726": {
     "item": "dark chocolate chips",

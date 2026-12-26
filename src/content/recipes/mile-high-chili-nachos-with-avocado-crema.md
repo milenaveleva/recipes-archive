@@ -125,6 +125,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 57 g butternut squash, peeled and diced
     group: Chili
     quantity: 57
@@ -356,23 +357,25 @@ nutrition:
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.903
+    load: 1.003
+    estimatedShare: 0.066
     ratios:
-      oligos: 0.766
-      fructose: 0.965
-      polyols: 0.517
+      oligos: 0.497
+      fructose: 0.976
+      polyols: 0.49
       lactose: 0.078
     perServing:
-      fructan_g: 0.111
-      gos_g: 0.071
-      excessFructose_g: 0.145
+      fructan_g: 0.065
+      gos_g: 0.059
+      excessFructose_g: 0.146
       lactose_g: 0.078
       sorbitol_g: 0.005
       mannitol_g: 0.098
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.452
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

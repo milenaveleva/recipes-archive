@@ -24,13 +24,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 4 tsp baking powder
@@ -95,14 +95,14 @@ nutrition:
     protein_g: 6.4
     fat_g: 18.9
     satFat_g: 3
-    carbs_g: 47.8
+    carbs_g: 49.8
     fiber_g: 2.4
     sugar_g: 5.1
     sodium_mg: 290
     availableCarb_g: 45.4
   glycemic:
     gi: 66
-    gl: 30
+    gl: 31
     giBand: medium
     glBand: high
     glBasis: portion
@@ -125,21 +125,21 @@ nutrition:
     nr: 27.4
     lim: 8.7
     penalties:
-      satFat: 4
-      freeSugar: 1.4
+      satFat: 3.9
+      freeSugar: 2.4
       sodium: 3.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 47
+        pct: 46
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 33
       - name: "oat milk"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 94
+    manganese: 93
     phosphorus: 43
     vitE: 28
     vitB6: 21
@@ -152,32 +152,33 @@ nutrition:
     zinc: 15
     selenium: 10
   processing:
-    minimallyProcessedPct: 92.8
-    ultraProcessedPct: 7.2
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.305
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.322
+    estimatedShare: 0.232
     ratios:
-      oligos: 0.394
-      fructose: 1.104
+      oligos: 0.322
+      fructose: 0.013
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.05
-      gos_g: 0.068
-      excessFructose_g: 0.166
+      fructan_g: 0.037
+      gos_g: 0.059
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.099
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -200,9 +201,9 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Switch on the waffle iron to heat. If you want to hold finished waffles, heat the oven to 95°C as well.
-2. Combine the dry ingredients in a large bowl (flour, honey and baking powder) along with the lemon zest and poppy seeds, whisk them, and form a well in the centre.
+2. Combine the dry ingredients in a large bowl (flour, sugar and baking powder) along with the lemon zest and poppy seeds, whisk them, and form a well in the centre.
 3. Warm the milk with the olive oil in a small pan over low to medium heat, or in a large heatproof jug in the microwave, until the olive oil has melted. Whisk, then let it cool until only just warm.
 4. Beat the eggs into the warm milk mixture, pour it into the well and stir gently, only until no dry flour remains.
 5. Lightly grease the waffle iron (once is usually enough). Ladle in enough batter to cover the plates without overflowing, close and cook for about 4 minutes, until golden and crisp on both sides; timing depends on the machine.
-6. Serve straight away, or keep the waffles warm directly on the oven rack while you cook the rest. Honey, lemon curd or a lemony yogurt cream all go well on top.
+6. Serve straight away, or keep the waffles warm directly on the oven rack while you cook the rest. Maple syrup, lemon curd or a lemony yogurt cream all go well on top.
 7. Let the melted butter and milk cool before the eggs go in, or the eggs may set; but do not add anything cold to it either, or the butter firms into little lumps and the batter thickens.

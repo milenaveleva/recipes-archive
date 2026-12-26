@@ -42,20 +42,20 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -167,24 +167,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1163
+    energyKcal: 302
+    energyKj: 1263
     protein_g: 3.5
     fat_g: 16.2
     satFat_g: 4
-    carbs_g: 32.8
+    carbs_g: 38.4
     fiber_g: 3.1
-    sugar_g: 15.7
-    sodium_mg: 109
-    availableCarb_g: 29.7
+    sugar_g: 21.3
+    sodium_mg: 110
+    availableCarb_g: 35.3
   glycemic:
-    gi: 60
-    gl: 18
+    gi: 62
+    gl: 22
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 76
   nutriScore:
     grade: D
     points: 15
@@ -197,29 +197,29 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 11
-    nr: 26.7
-    lim: 15.7
+    nrf: 6.2
+    nr: 24.5
+    lim: 18.2
     penalties:
-      satFat: 7.2
-      freeSugar: 6.9
-      sodium: 1.7
+      satFat: 6.6
+      freeSugar: 10
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "sunflower oil"
-        pct: 25
+        pct: 23
       - name: "brown rice flour"
-        pct: 21
+        pct: 19
       - name: "pecans"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 53
+    manganese: 52
     vitE: 25
-    copper: 22
+    copper: 21
     vitB6: 13
     magnesium: 10
   processing:
@@ -228,23 +228,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 5.825
+    load: 1.733
+    estimatedShare: 0.002
     ratios:
-      oligos: 0.728
-      fructose: 5.394
-      polyols: 0.067
+      oligos: 0.72
+      fructose: 1.73
+      polyols: 0.064
       lactose: 0
     perServing:
-      fructan_g: 0.146
-      gos_g: 0.032
-      excessFructose_g: 0.809
+      fructan_g: 0.144
+      gos_g: 0.031
+      excessFructose_g: 0.259
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.013
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.449
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

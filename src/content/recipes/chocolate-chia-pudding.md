@@ -33,13 +33,13 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: raw
-  - raw: 3 tbsp honey
+  - raw: 3 tbsp maple syrup
     quantity: 3
     unit: tbsp
-    item: honey
-    grams: 63.6
+    item: maple syrup
+    grams: 60
     milliliters: 44.3604
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 40 g plain soy yoghurt
@@ -89,27 +89,27 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 338
-    energyKj: 1414
-    protein_g: 9.2
+    energyKcal: 319
+    energyKj: 1336
+    protein_g: 9.1
     fat_g: 15.5
     satFat_g: 2.3
-    carbs_g: 48.9
-    fiber_g: 15
-    sugar_g: 31.7
-    sodium_mg: 110
-    availableCarb_g: 33.9
+    carbs_g: 42.8
+    fiber_g: 14.9
+    sugar_g: 23.7
+    sodium_mg: 113
+    availableCarb_g: 27.9
   glycemic:
-    gi: 56
-    gl: 19
-    giBand: medium
+    gi: 49
+    gl: 14
+    giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 86
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -118,62 +118,66 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
-    band: low
-    nrf: 29.4
-    nr: 50
-    lim: 20.6
+    score: 5
+    band: moderate
+    nrf: 37.1
+    nr: 54
+    lim: 16.8
     penalties:
-      satFat: 3.4
-      freeSugar: 15.7
-      sodium: 1.4
+      satFat: 3.6
+      freeSugar: 11.7
+      sodium: 1.5
     coverage: 1
     energySources:
       - name: "chia seeds"
-        pct: 48
-      - name: "honey"
-        pct: 29
+        pct: 50
+      - name: "maple syrup"
+        pct: 24
       - name: "almond milk"
-        pct: 6
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 93
-    manganese: 81
-    magnesium: 36
+    manganese: 118
+    copper: 92
+    magnesium: 37
+    riboflavin: 33
     phosphorus: 27
+    zinc: 25
     iron: 22
-    zinc: 22
+    calcium: 21
     niacin: 19
-    calcium: 18
+    thiamin: 10
+    potassium: 10
     selenium: 10
   processing:
-    minimallyProcessedPct: 90.3
-    ultraProcessedPct: 9.7
+    minimallyProcessedPct: 89.8
+    ultraProcessedPct: 10.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 12.321
+    load: 2.307
+    estimatedShare: 0.419
     ratios:
-      oligos: 2.336
-      fructose: 11.153
+      oligos: 2.307
+      fructose: 0.15
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.293
-      gos_g: 0.407
-      excessFructose_g: 1.673
+      gos_g: 0.399
+      excessFructose_g: 0.022
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.714
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -196,7 +200,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the chia seeds into the almond milk in a large bowl, then add the cocoa, yoghurt, vanilla and honey and keep stirring until it starts to thicken.
+1. Stir the chia seeds into the almond milk in a large bowl, then add the cocoa, yoghurt, vanilla and maple syrup and keep stirring until it starts to thicken.
 2. Cover and refrigerate for 2–3 hours or overnight.
 3. Spoon into two bowls and top with the blueberries and cacao nibs.
 4. Make it the evening before for a ready breakfast.

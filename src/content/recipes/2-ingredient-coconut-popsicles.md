@@ -24,29 +24,30 @@ ingredients:
     fdcId: 9000104
     matchConfidence: high
     cooking: raw
-  - raw: 60 ml honey
+  - raw: 60 ml light corn syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: light corn syrup
+    grams: 83.7
     milliliters: 60
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
 nutrition:
   perServing:
     energyKcal: 92
-    energyKj: 386
+    energyKj: 383
     protein_g: 0.5
     fat_g: 5.3
     satFat_g: 4.7
-    carbs_g: 12.5
+    carbs_g: 11.4
     fiber_g: 0
-    sugar_g: 12.4
-    sodium_mg: 4
-    availableCarb_g: 12.5
+    sugar_g: 11.3
+    sodium_mg: 14
+    availableCarb_g: 11.4
   glycemic:
-    gi: 58
+    gi: 60
     gl: 7
     giBand: medium
     glBand: low
@@ -66,48 +67,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -38.7
-    nr: 12.3
-    lim: 51
+    nrf: -33.1
+    nr: 16.5
+    lim: 49.5
     penalties:
-      satFat: 25.3
-      freeSugar: 25.5
-      sodium: 0.2
+      satFat: 25.5
+      freeSugar: 23.4
+      sodium: 0.6
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
         pct: 53
-      - name: "honey"
+      - name: "light corn syrup"
         pct: 47
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 47.3
+    minimallyProcessedPct: 46.9
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.044
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.169
+    estimatedShare: 0.826
     ratios:
       oligos: 0.169
-      fructose: 4.959
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.042
       gos_g: 0.009
-      excessFructose_g: 0.744
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.051
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -119,7 +122,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Put the cold coconut milk and the honey in a blender, cover and blend until completely smooth.
+1. Put the cold coconut milk and the syrup in a blender, cover and blend until completely smooth.
 2. Divide between ice-pop moulds, push in the sticks and freeze overnight.
 3. To unmould, hold the outside of the mould under warm running water for a few seconds. Serve at once; they keep in the freezer for up to 4 days.
 4. Light coconut milk also works, though the pops come out less creamy.

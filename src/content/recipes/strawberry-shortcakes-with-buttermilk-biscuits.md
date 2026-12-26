@@ -55,14 +55,14 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 1½ tbsp honey
+  - raw: 3 tbsp sugar
     group: Biscuits
-    quantity: 1.5
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp baking powder
@@ -106,14 +106,14 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: boiled
-  - raw: 38 g honey, divided
+  - raw: 50 g sugar, divided
     group: Strawberry Filling
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 38
-    fdcId: 169640
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 7.5 ml lemon juice
@@ -137,64 +137,64 @@ ingredients:
     fdcId: 82011214
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp sugar
     group: Whipped Cream Topping
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 335
-    energyKj: 1400
-    protein_g: 4.9
+    energyKcal: 360
+    energyKj: 1506
+    protein_g: 4.8
     fat_g: 18.9
     satFat_g: 2.6
-    carbs_g: 39
+    carbs_g: 45.1
     fiber_g: 2.6
-    sugar_g: 13.7
+    sugar_g: 19.8
     sodium_mg: 243
-    availableCarb_g: 36.4
+    availableCarb_g: 42.5
   glycemic:
-    gi: 60
-    gl: 22
+    gi: 62
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 25.1
-    nr: 37.4
-    lim: 12.3
+    score: 2
+    band: poor
+    nrf: 19.8
+    nr: 34.6
+    lim: 14.8
     penalties:
-      satFat: 3.9
-      freeSugar: 5.2
-      sodium: 3.2
+      satFat: 3.6
+      freeSugar: 8.3
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 30
-      - name: "olive oil"
         pct: 28
+      - name: "olive oil"
+        pct: 26
       - name: "plant-based whipping cream"
-        pct: 20
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -202,41 +202,41 @@ nutrition:
     vitC: 35
     vitE: 30
     phosphorus: 26
-    copper: 18
+    copper: 17
     vitB6: 15
-    niacin: 12
     calcium: 12
     magnesium: 12
+    niacin: 11
     pantothenicAcid: 11
     thiamin: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 77.5
-    ultraProcessedPct: 22.5
+    minimallyProcessedPct: 79.1
+    ultraProcessedPct: 20.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 6.444
+    load: 2.227
+    estimatedShare: 0
     ratios:
-      oligos: 1.091
-      fructose: 5.899
+      oligos: 0.945
+      fructose: 2.227
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.051
-      gos_g: 0.181
-      excessFructose_g: 0.885
+      fructan_g: 0.02
+      gos_g: 0.263
+      excessFructose_g: 0.334
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.617
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -261,11 +261,11 @@ createdAt: "2026-12-26"
 
 1. Biscuits: heat the oven to 220°C (425°F) with a shelf in the centre and line a baking sheet with baking paper.
 2. Stir the cold oat milk with the lemon juice in a small bowl and leave for 5 minutes, then whisk in the egg.
-3. In a large bowl, whisk the flour, honey, baking powder and baking soda together. Drizzle in the cold olive oil and toss with a fork until the mixture forms small, uneven crumbs.
+3. In a large bowl, whisk the flour, sugar, baking powder and baking soda together. Drizzle in the cold olive oil and toss with a fork until the mixture forms small, uneven crumbs.
 4. Pour in the milk mixture and stir gently with a wooden spoon only until it comes together. Pat the dough lightly on a floured surface into a rectangle about 17 x 10 cm, cut it into 8 pieces and gently round each into a biscuit 2 to 2.5 cm thick. Space them out on the sheet.
 5. Bake for 8 to 12 minutes, until lightly coloured top and bottom and cooked through. Cool on the sheet on a rack. They keep, loosely wrapped in foil, for up to 8 hours.
-6. Filling: roughly chop half the strawberries and cook them with 3 tablespoons of the honey in a saucepan over medium heat, stirring often, for about 5 minutes, until bubbling and the juice has darkened. Let it cool completely.
-7. Cut the rest of the berries into bite-size pieces and toss them with the remaining honey and the lemon juice. Leave for about 15 minutes, stirring now and then, until juicy, then fold in the cooked berries. Use straight away or chill for up to 3 hours.
-8. Just before serving, whip the cream with the honey on high until it starts to thicken, then on a lower speed until it holds very soft peaks; stop before it turns stiff.
+6. Filling: roughly chop half the strawberries and cook them with 3 tablespoons of the sugar in a saucepan over medium heat, stirring often, for about 5 minutes, until bubbling and the juice has darkened. Let it cool completely.
+7. Cut the rest of the berries into bite-size pieces and toss them with the remaining sugar and the lemon juice. Leave for about 15 minutes, stirring now and then, until juicy, then fold in the cooked berries. Use straight away or chill for up to 3 hours.
+8. Just before serving, whip the cream with the sugar on high until it starts to thicken, then on a lower speed until it holds very soft peaks; stop before it turns stiff.
 9. Split the biscuits in half with a fork. Set the bases cut side up on 8 plates, spoon over plenty of berries and juice, add a big spoonful of cream and put the lids on top. Let them sit for about 5 minutes so the juice soaks in, then serve.
 10. Keep the milk, egg and fat cold and handle the dough as little as possible for the lightest biscuits.

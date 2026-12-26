@@ -45,13 +45,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 160 g honey
+  - raw: 213 g light brown sugar
     group: Biscotti
-    quantity: 160
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 120 ml canola oil
@@ -104,80 +104,82 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 140
-    energyKj: 587
+    energyKcal: 155
+    energyKj: 647
     protein_g: 1.9
     fat_g: 5.8
     satFat_g: 0.6
-    carbs_g: 20.8
+    carbs_g: 24.1
     fiber_g: 0.7
-    sugar_g: 8.4
+    sugar_g: 11.7
     sodium_mg: 33
-    availableCarb_g: 20.1
+    availableCarb_g: 23.4
   glycemic:
-    gi: 64
-    gl: 13
+    gi: 65
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 49
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 1
     band: poor
-    nrf: 3.2
-    nr: 18.3
-    lim: 15.1
+    nrf: -1.6
+    nr: 16.4
+    lim: 18
     penalties:
-      satFat: 2.3
-      freeSugar: 11.8
-      sodium: 1
+      satFat: 2.1
+      freeSugar: 15
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 36
       - name: "canola oil"
-        pct: 30
-      - name: "honey"
-        pct: 14
+        pct: 28
+      - name: "light brown sugar"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 28
   processing:
-    minimallyProcessedPct: 91.6
-    ultraProcessedPct: 8.4
+    minimallyProcessedPct: 92.4
+    ultraProcessedPct: 7.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.887
+    load: 0.032
+    estimatedShare: 0.002
     ratios:
-      oligos: 0.039
-      fructose: 0.867
+      oligos: 0.032
+      fructose: 0.006
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.001
+      fructan_g: 0
       gos_g: 0.01
-      excessFructose_g: 0.347
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.01
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -202,7 +204,7 @@ createdAt: "2026-12-25"
 
 1. Cover a rimmed half-sheet pan with baking parchment and give it a light spray of oil.
 2. In one bowl, whisk the flour with the crystallised ginger and baking powder.
-3. In a second, larger bowl, beat the honey, oil, eggs, fresh and ground ginger and vanilla together until smooth. Add the flour mixture and mix thoroughly, using a sturdy spatula once it gets stiff; the dough stays sticky. Chill it for an hour.
+3. In a second, larger bowl, beat the brown sugar, oil, eggs, fresh and ground ginger and vanilla together until smooth. Add the flour mixture and mix thoroughly, using a sturdy spatula once it gets stiff; the dough stays sticky. Chill it for an hour.
 4. Set a rack in the centre of the oven and heat it to 180°C (350°F).
 5. Halve the dough and, with damp hands and a spatula, shape each half into a long log running the full length of the pan, leaving space between them. They will be soft and will spread as they bake.
 6. Bake for 30 to 35 minutes, until dry on top and only just starting to colour. Let them rest on the pan for a full 5 minutes, then move the logs to a board and slice them across with a serrated knife into pieces about 2 cm thick.

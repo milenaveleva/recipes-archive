@@ -42,13 +42,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 167 g honey, divided
-    quantity: 167
+  - raw: 223 g sugar, divided
+    quantity: 223
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 167
-    fdcId: 169640
+    grams: 223
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -89,19 +89,19 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 230
-    energyKj: 964
+    energyKcal: 260
+    energyKj: 1087
     protein_g: 3.1
     fat_g: 8.7
     satFat_g: 1.4
-    carbs_g: 36.6
-    fiber_g: 1.8
-    sugar_g: 15.1
+    carbs_g: 43.7
+    fiber_g: 1.7
+    sugar_g: 22.2
     sodium_mg: 78
-    availableCarb_g: 34.9
+    availableCarb_g: 42
   glycemic:
-    gi: 63
-    gl: 22
+    gi: 64
+    gl: 27
     giBand: medium
     glBand: high
     glBasis: portion
@@ -109,7 +109,7 @@ nutrition:
     measuredGiPct: 99
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -120,21 +120,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6
-    nr: 20.4
-    lim: 14.5
+    nrf: -0.5
+    nr: 17.8
+    lim: 18.3
     penalties:
-      satFat: 3.1
-      freeSugar: 9.9
-      sodium: 1.5
+      satFat: 2.7
+      freeSugar: 14.3
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 39
+        pct: 34
+      - name: "sugar"
+        pct: 28
       - name: "olive oil"
-        pct: 27
-      - name: "honey"
-        pct: 18
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -142,35 +142,34 @@ nutrition:
     phosphorus: 14
     vitE: 11
     vitB6: 11
-    niacin: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 98
-    ultraProcessedPct: 2
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.924
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.191
+    estimatedShare: 0
     ratios:
-      oligos: 0.092
-      fructose: 1.877
+      oligos: 0.074
+      fructose: 0.191
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.007
-      gos_g: 0.021
-      excessFructose_g: 0.751
+      fructan_g: 0.004
+      gos_g: 0.019
+      excessFructose_g: 0.029
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.051
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -194,9 +193,9 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the middle of the oven and heat it to 200°C (400°F). Grease a 12-cup muffin tin or line it with paper cases.
 2. Whisk the flour and baking powder together in a medium bowl.
-3. In a large bowl, beat the olive oil with 198 g of the honey on medium-high for about 2 minutes, scraping down the bowl, until thick and pale. Beat in the vanilla, then the eggs one at a time, letting each one blend in before the next.
+3. In a large bowl, beat the olive oil with 198 g of the sugar on medium-high for about 2 minutes, scraping down the bowl, until thick and pale. Beat in the vanilla, then the eggs one at a time, letting each one blend in before the next.
 4. Add the flour mixture in three parts, alternating with the oat milk, and stop as soon as only a few streaks of flour remain.
 5. Crush 113 g of the berries with a fork or masher and fold them, juice and all, into the batter along with the whole berries.
-6. Share the batter between the cups and sprinkle the tops with the remaining 2 tablespoons of honey.
+6. Share the batter between the cups and sprinkle the tops with the remaining 2 tablespoons of sugar.
 7. Put the tin in the oven and immediately lower the heat to 190°C (375°F). Bake for 20 to 25 minutes, until a toothpick in the centre comes out with a few moist crumbs. Leave in the tin for 5 minutes, then cool on a rack. Eat warm or at room temperature, the same day, or freeze for up to a month.
 8. Frozen blueberries work too: add them still frozen, expect the mashing to take more effort and allow a few extra minutes in the oven.

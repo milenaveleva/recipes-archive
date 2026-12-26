@@ -24,12 +24,12 @@ ingredients:
     fdcId: 170581
     matchConfidence: medium
     cooking: baked
-  - raw: 188 g honey
-    quantity: 188
+  - raw: 250 g sugar
+    quantity: 250
     unit: g
-    item: honey
-    grams: 188
-    fdcId: 169640
+    item: sugar
+    grams: 250
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp ground cinnamon
@@ -60,27 +60,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 310
+    energyKcal: 87
+    energyKj: 366
     protein_g: 1.7
     fat_g: 5.1
     satFat_g: 0.4
-    carbs_g: 6.7
+    carbs_g: 9.8
     fiber_g: 0.9
-    sugar_g: 5.6
+    sugar_g: 8.7
     sodium_mg: 7
-    availableCarb_g: 5.8
+    availableCarb_g: 9
   glycemic:
-    gi: 57
-    gl: 3
+    gi: 63
+    gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 93
   nutriScore:
     grade: D
-    points: 13
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -89,21 +89,21 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 14.9
-    nr: 31.7
-    lim: 16.8
+    nrf: 5
+    nr: 26.5
+    lim: 21.5
     penalties:
-      satFat: 2.5
-      freeSugar: 13.9
-      sodium: 0.4
+      satFat: 2.1
+      freeSugar: 19
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "whole shelled hazelnuts"
-        pct: 71
-      - name: "honey"
-        pct: 26
+        pct: 60
+      - name: "sugar"
+        pct: 37
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -115,27 +115,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.289
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.238
+    estimatedShare: 0.854
     ratios:
       oligos: 0.238
-      fructose: 2.169
+      fructose: 0
       polyols: 0
       lactose: 0.003
     perServing:
       fructan_g: 0.061
       gos_g: 0.01
-      excessFructose_g: 0.325
+      excessFructose_g: 0
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.074
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -155,7 +156,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Chop the hazelnuts coarsely.
-2. In a bowl, mix the honey, vanilla, cinnamon and chopped nuts, then stir in the egg whites.
+2. In a bowl, mix the sugar, vanilla, cinnamon and chopped nuts, then stir in the egg whites.
 3. Transfer the mixture to a saucepan and stir it vigorously with a wooden spoon over medium heat until it reaches 70°C (160°F). Take it off the heat and let it cool completely, stirring now and again.
 4. Heat the oven to 190°C (365°F) and lay a silicone mat on a baking sheet.
 5. Using a soup spoon, drop small mounds of batter about 3 cm across onto the mat.

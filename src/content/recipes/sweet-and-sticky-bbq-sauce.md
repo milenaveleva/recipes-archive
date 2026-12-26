@@ -34,10 +34,10 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp garlic seasoning
+  - raw: ½ tsp low-FODMAP garlic seasoning
     quantity: 0.5
     unit: tsp
-    item: garlic seasoning
+    item: low-FODMAP garlic seasoning
     milliliters: 2.46446
     fdcId: 93000519
     matchConfidence: medium
@@ -51,21 +51,21 @@ ingredients:
     fdcId: 9000121
     matchConfidence: high
     cooking: boiled
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
-  - raw: 60 ml honey
+  - raw: 60 ml molasses
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: molasses
+    grams: 85.5
     milliliters: 60
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: boiled
   - raw: 1 tbsp Worcestershire sauce
@@ -115,27 +115,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 45
-    energyKj: 186
-    protein_g: 0.2
+    energyKcal: 58
+    energyKj: 244
+    protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 11
-    fiber_g: 0.2
-    sugar_g: 9.8
-    sodium_mg: 108
-    availableCarb_g: 10.9
+    carbs_g: 14
+    fiber_g: 0.1
+    sugar_g: 12.8
+    sodium_mg: 110
+    availableCarb_g: 13.9
   glycemic:
-    gi: 60
-    gl: 7
+    gi: 64
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 2
   nutriScore:
     grade: D
-    points: 14
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -147,44 +147,48 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -25.2
-    nr: 24.3
-    lim: 49.4
+    nrf: -22.6
+    nr: 25.7
+    lim: 48.3
     penalties:
       satFat: 0.1
-      freeSugar: 38.7
-      sodium: 10.6
+      freeSugar: 40
+      sodium: 8.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 70
+      - name: "light brown sugar"
+        pct: 59
+      - name: "molasses"
+        pct: 18
       - name: "ketchup"
-        pct: 21
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 77
+    minimallyProcessedPct: 82.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.724
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.33
+    estimatedShare: 0.016
     ratios:
-      oligos: 0.16
-      fructose: 3.64
+      oligos: 0.159
+      fructose: 0.326
       polyols: 0.004
       lactose: 0
     perServing:
       fructan_g: 0.029
       gos_g: 0.003
-      excessFructose_g: 0.546
+      excessFructose_g: 0.049
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.082
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -195,6 +199,8 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -209,7 +215,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Stir the garlic seasoning into the water and pour it into a blender with the pineapple. Blend until completely liquid, then push it through a fine sieve and measure off 60 ml of the juice; drink or save the rest.
-2. Combine the measured pineapple juice, ketchup, honey, molasses, Worcestershire sauce, mustard powder, smoked paprika, black pepper and cayenne in a non-reactive saucepan and whisk smooth.
+2. Combine the measured pineapple juice, ketchup, brown sugar, molasses, Worcestershire sauce, mustard powder, smoked paprika, black pepper and cayenne in a non-reactive saucepan and whisk smooth.
 3. Bring to a gentle simmer over medium heat and let it bubble for 5 minutes, whisking frequently. Take off the heat and let it cool.
 4. Use it right away, or keep it airtight in the fridge for up to a week; whisk it again before brushing it on.
 5. For a smokier version, whisk in a teaspoon or so of liquid smoke (one made only of smoke and water) once the sauce comes off the heat.

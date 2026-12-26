@@ -15,10 +15,10 @@ course: Sauce
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 453 g tomato salsa
+  - raw: 453 g low-FODMAP tomato salsa
     quantity: 453
     unit: g
-    item: tomato salsa
+    item: low-FODMAP tomato salsa
     grams: 453
     fdcId: 174524
     matchConfidence: medium
@@ -132,23 +132,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.952
+    load: 0.642
+    estimatedShare: 0
     ratios:
-      oligos: 0.588
+      oligos: 0.147
       fructose: 0.642
       polyols: 0
       lactose: 0.031
     perServing:
-      fructan_g: 0.086
-      gos_g: 0.045
+      fructan_g: 0.005
+      gos_g: 0.037
       excessFructose_g: 0.096
       lactose_g: 0.031
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.169
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -25,13 +25,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 74 g honey
+  - raw: 99 g sugar
     group: Crumb Topping
-    quantity: 74
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp lemon zest
@@ -85,14 +85,14 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 167 g honey, divided
+  - raw: 223 g sugar, divided
     group: Cake
-    quantity: 167
+    quantity: 223
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 167
-    fdcId: 169640
+    grams: 223
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tbsp lemon zest
@@ -125,11 +125,11 @@ ingredients:
     fdcId: 171287
     matchConfidence: medium
     cooking: baked
-  - raw: 128 g plain Greek yogurt
+  - raw: 128 g lactose-free plain Greek yogurt
     group: Cake
     quantity: 128
     unit: g
-    item: plain Greek yogurt
+    item: lactose-free plain Greek yogurt
     grams: 128
     fdcId: 171304
     matchConfidence: high
@@ -150,13 +150,13 @@ ingredients:
     fdcId: 172184
     matchConfidence: high
     cooking: baked
-  - raw: 56 g honey
+  - raw: 75 g sugar
     group: Lemon Curd
-    quantity: 56
+    quantity: 75
     unit: g
-    item: honey
-    grams: 56
-    fdcId: 169640
+    item: sugar
+    grams: 75
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 30 ml fresh lemon juice
@@ -181,27 +181,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
-    protein_g: 4.4
+    energyKcal: 337
+    energyKj: 1412
+    protein_g: 4.3
     fat_g: 15.7
     satFat_g: 2.7
-    carbs_g: 36.8
-    fiber_g: 1.2
-    sugar_g: 15.9
-    sodium_mg: 63
-    availableCarb_g: 35.6
+    carbs_g: 46.3
+    fiber_g: 1.1
+    sugar_g: 25.4
+    sodium_mg: 62
+    availableCarb_g: 45.2
   glycemic:
-    gi: 63
-    gl: 22
+    gi: 65
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -212,29 +212,28 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.1
-    nr: 16.7
-    lim: 15.6
+    nrf: -5
+    nr: 14.5
+    lim: 19.4
     penalties:
-      satFat: 4.4
-      freeSugar: 10.3
-      sodium: 0.9
+      satFat: 3.9
+      freeSugar: 14.7
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 39
+        pct: 34
       - name: "brown rice flour"
-        pct: 32
-      - name: "honey"
-        pct: 19
+        pct: 28
+      - name: "sugar"
+        pct: 28
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 46
+    manganese: 45
     vitE: 16
     vitB6: 12
-    pantothenicAcid: 11
-    niacin: 10
+    pantothenicAcid: 10
     phosphorus: 10
     selenium: 10
   processing:
@@ -243,27 +242,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 6.588
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.063
+    estimatedShare: 0
     ratios:
-      oligos: 0.067
-      fructose: 6.45
+      oligos: 0.063
+      fructose: 0.027
       polyols: 0
-      lactose: 0.209
+      lactose: 0.001
     perServing:
       fructan_g: 0.002
-      gos_g: 0.017
-      excessFructose_g: 0.967
-      lactose_g: 0.209
+      gos_g: 0.016
+      excessFructose_g: 0.004
+      lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.023
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -281,10 +281,10 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Make the curd first so it can chill: whisk the egg, yolk, honey and lemon juice in a small heavy pan, add the olive oil and cook over medium-low heat, whisking constantly once it starts to steam, until it thickens to 82°C without boiling. Cool, then refrigerate until cold.
-2. For the crumb, whisk the flour, honey and lemon zest in a bowl, then work in the cold olive oil with a fork or your fingertips until the mixture looks like coarse, damp sand. Set aside.
+1. Make the curd first so it can chill: whisk the egg, yolk, sugar and lemon juice in a small heavy pan, add the olive oil and cook over medium-low heat, whisking constantly once it starts to steam, until it thickens to 82°C without boiling. Cool, then refrigerate until cold.
+2. For the crumb, whisk the flour, sugar and lemon zest in a bowl, then work in the cold olive oil with a fork or your fingertips until the mixture looks like coarse, damp sand. Set aside.
 3. For the cake, heat the oven to 180°C (350°F) with a shelf in the middle. Line a 23 cm square tin with baking paper that overhangs two sides and grease the paper and tin.
-4. Whisk the flour and baking soda together. In a large bowl, beat the olive oil with 198 g of the honey for 2 to 3 minutes until pale, then beat in the zest and vanilla and the yolks one by one. On low speed, add the flour in two or three goes, alternating with the yogurt, stopping while a few streaks of flour remain.
-5. In a clean bowl with clean beaters, whisk the egg whites to soft peaks, then add the remaining 2 tbsp honey a little at a time and beat to firm but not dry peaks. Fold a quarter into the batter to loosen it, then fold in the rest and spread the batter in the tin.
+4. Whisk the flour and baking soda together. In a large bowl, beat the olive oil with 198 g of the sugar for 2 to 3 minutes until pale, then beat in the zest and vanilla and the yolks one by one. On low speed, add the flour in two or three goes, alternating with the yogurt, stopping while a few streaks of flour remain.
+5. In a clean bowl with clean beaters, whisk the egg whites to soft peaks, then add the remaining 2 tbsp sugar a little at a time and beat to firm but not dry peaks. Fold a quarter into the batter to loosen it, then fold in the rest and spread the batter in the tin.
 6. Drop spoonfuls of the cold curd over the batter and swirl them in about 1 cm deep with a table knife. Scatter over all the crumb, even though it looks like a lot, and pat it down lightly.
 7. Bake for 40 to 45 minutes, until a toothpick pushed into the centre comes out clean. Cool in the tin on a rack, lift out by the paper and cut into squares. It is best on the day, but keeps 2 days airtight at room temperature.

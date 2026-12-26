@@ -75,13 +75,13 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp celery seed
@@ -111,24 +111,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 59
-    energyKj: 247
+    energyKcal: 61
+    energyKj: 255
     protein_g: 2.3
     fat_g: 1
     satFat_g: 0.4
-    carbs_g: 11.3
+    carbs_g: 11.7
     fiber_g: 1.4
-    sugar_g: 8.5
+    sugar_g: 8.9
     sodium_mg: 33
-    availableCarb_g: 9.9
+    availableCarb_g: 10.3
   glycemic:
-    gi: 46
+    gi: 47
     gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 78
   nutriScore:
     grade: B
     points: 1
@@ -142,21 +142,21 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78
-    nr: 85.9
-    lim: 7.9
+    nrf: 74.2
+    nr: 83.3
+    lim: 9.1
     penalties:
-      satFat: 3.5
-      freeSugar: 1.9
-      sodium: 2.4
+      satFat: 3.4
+      freeSugar: 3.3
+      sodium: 2.3
     coverage: 0.97
     energySources:
       - name: "raisins"
-        pct: 45
+        pct: 44
       - name: "Greek yogurt"
         pct: 26
       - name: "red cabbage"
-        pct: 9
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -171,28 +171,30 @@ nutrition:
     rating: 7
     band: high
     lowFodmap: false
-    load: 3.233
+    load: 2.649
+    estimatedShare: 0.001
     ratios:
       oligos: 0.186
-      fructose: 2.762
-      polyols: 0.167
+      fructose: 2.547
+      polyols: 0.102
       lactose: 0.421
     perServing:
       fructan_g: 0.027
       gos_g: 0.01
-      excessFructose_g: 0.414
+      excessFructose_g: 0.382
       lactose_g: 0.421
       sorbitol_g: 0.02
       mannitol_g: 0.013
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.874
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -205,6 +207,6 @@ createdAt: "2026-12-25"
 ## Method
 
 1. In a large bowl, toss both cabbages with the carrots, green pepper and raisins.
-2. In a smaller bowl, whisk the Greek yogurt with the vinegar, honey, celery seed and mustard, then taste and season generously with pepper.
+2. In a smaller bowl, whisk the Greek yogurt with the vinegar, sugar, celery seed and mustard, then taste and season generously with pepper.
 3. Pour the dressing over the vegetables a little at a time, tossing, until everything is evenly coated but not swimming; there may be some dressing left over.
 4. It can be served at once, but tastes better after resting for 30 minutes to an hour, and keeps overnight in a sealed container in the fridge. Serve it cool rather than fridge-cold.

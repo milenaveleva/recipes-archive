@@ -86,23 +86,23 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
-  - raw: 2 tbsp honey, for brushing
+  - raw: 2 tbsp maple syrup, for brushing
     quantity: 2
     unit: tbsp
-    item: honey
+    item: maple syrup
     note: for brushing
-    grams: 42.4
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, beaten
@@ -115,27 +115,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 241
-    energyKj: 1008
+    energyKcal: 235
+    energyKj: 981
     protein_g: 3
     fat_g: 12.9
     satFat_g: 1.7
-    carbs_g: 30.5
-    fiber_g: 1.7
-    sugar_g: 9.6
+    carbs_g: 28.4
+    fiber_g: 1.6
+    sugar_g: 6.9
     sodium_mg: 103
-    availableCarb_g: 28.8
+    availableCarb_g: 26.8
   glycemic:
-    gi: 64
-    gl: 18
+    gi: 62
+    gl: 17
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -146,17 +146,17 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.8
-    nr: 17.4
-    lim: 12.6
+    nrf: 7.7
+    nr: 18.3
+    lim: 10.7
     penalties:
-      satFat: 3.4
-      freeSugar: 7.3
+      satFat: 3.5
+      freeSugar: 5.2
       sodium: 1.9
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 37
+        pct: 38
       - name: "olive oil"
         pct: 25
       - name: "pecans"
@@ -164,35 +164,39 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 57
-    copper: 17
+    manganese: 69
+    copper: 16
+    riboflavin: 13
     phosphorus: 12
     thiamin: 11
     vitB6: 11
     vitE: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 97.4
-    ultraProcessedPct: 2.6
+    minimallyProcessedPct: 97.3
+    ultraProcessedPct: 2.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.842
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.251
+    estimatedShare: 0.549
     ratios:
-      oligos: 0.267
-      fructose: 3.708
+      oligos: 0.251
+      fructose: 0.006
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.049
-      gos_g: 0.03
-      excessFructose_g: 0.556
+      fructan_g: 0.047
+      gos_g: 0.029
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.076
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -221,7 +225,7 @@ createdAt: "2026-12-26"
 1. Set shelves in the upper and lower thirds of the oven and heat it to 190°C (375°F). Line two baking sheets with parchment.
 2. Stir the lemon juice into the oat milk and leave it for about 5 minutes to thicken slightly.
 3. In a large bowl, whisk the flour, ground pecans, baking powder and baking soda together. Drizzle in the olive oil and rub it through with your fingertips until the mixture looks like coarse, damp crumbs.
-4. Pour in the soured milk, the 60 ml honey and the egg and stir just until combined; don't overwork it.
-5. Drop 12 mounds of dough, about 60 ml each, onto the sheets with an ice cream scoop or measuring cup, spaced apart. Press a pecan half into the top of each and flatten them with your palm to about 12 mm thick. Brush the tops with the remaining 2 tablespoons of honey.
+4. Pour in the soured milk, the 60 ml maple syrup and the egg and stir just until combined; don't overwork it.
+5. Drop 12 mounds of dough, about 60 ml each, onto the sheets with an ice cream scoop or measuring cup, spaced apart. Press a pecan half into the top of each and flatten them with your palm to about 12 mm thick. Brush the tops with the remaining 2 tablespoons of maple syrup.
 6. Bake for 25 to 35 minutes, until lightly golden on top and underneath and a toothpick comes out clean. Cool on the sheets for 5 minutes and serve warm, or at least on the day they are baked.
 7. Walnuts work just as well as pecans, in the same amounts, and the recipe doubles easily.

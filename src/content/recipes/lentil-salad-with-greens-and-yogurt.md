@@ -43,10 +43,10 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: fried
-  - raw: 255 g plain Greek yogurt
+  - raw: 255 g lactose-free plain Greek yogurt
     quantity: 255
     unit: g
-    item: plain Greek yogurt
+    item: lactose-free plain Greek yogurt
     grams: 255
     fdcId: 171304
     matchConfidence: high
@@ -83,6 +83,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 30 ml fresh lemon juice
     quantity: 30
     unit: ml
@@ -139,7 +140,7 @@ nutrition:
         pct: 27
       - name: "walnut halves"
         pct: 24
-      - name: "plain Greek yogurt"
+      - name: "lactose-free plain Greek yogurt"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -155,23 +156,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.51
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.466
+    estimatedShare: 0.951
     ratios:
-      oligos: 0.603
+      oligos: 0.466
       fructose: 0.2
       polyols: 0
-      lactose: 1.108
+      lactose: 0
     perServing:
-      fructan_g: 0.078
-      gos_g: 0.096
+      fructan_g: 0.063
+      gos_g: 0.07
       excessFructose_g: 0.03
-      lactose_g: 1.108
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.163
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

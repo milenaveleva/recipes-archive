@@ -113,10 +113,10 @@ ingredients:
     fdcId: 170685
     matchConfidence: medium
     cooking: boiled
-  - raw: 480 ml vegetable stock
+  - raw: 480 ml low-FODMAP vegetable stock
     quantity: 480
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 448.4
     milliliters: 480
     fdcId: 171583
@@ -140,10 +140,10 @@ ingredients:
     fdcId: 170416
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp onion seasoning
+  - raw: 1 tsp low-FODMAP onion seasoning
     quantity: 1
     unit: tsp
-    item: onion seasoning
+    item: low-FODMAP onion seasoning
     grams: 2.4
     milliliters: 4.92892
     fdcId: 9000112
@@ -222,23 +222,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.283
+    load: 1.395
+    estimatedShare: 0.221
     ratios:
-      oligos: 1.957
+      oligos: 1.395
       fructose: 0.32
-      polyols: 0.334
+      polyols: 0.523
       lactose: 0
     perServing:
-      fructan_g: 0.392
-      gos_g: 0.021
+      fructan_g: 0.284
+      gos_g: 0.016
       excessFructose_g: 0.048
       lactose_g: 0
       sorbitol_g: 0.029
       mannitol_g: 0.105
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.482
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

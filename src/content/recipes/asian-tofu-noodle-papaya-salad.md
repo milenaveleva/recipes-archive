@@ -38,14 +38,14 @@ ingredients:
     matchConfidence: high
     eatenFraction: 0.75
     cooking: raw
-  - raw: 1½ tbsp honey
+  - raw: 3 tbsp sugar
     group: Dressing
-    quantity: 1.5
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     eatenFraction: 0.75
     cooking: raw
@@ -222,27 +222,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 635
-    energyKj: 2655
+    energyKcal: 649
+    energyKj: 2714
     protein_g: 30.8
     fat_g: 27.5
     satFat_g: 3.9
-    carbs_g: 77.3
+    carbs_g: 80.7
     fiber_g: 12.7
-    sugar_g: 13.9
+    sugar_g: 17.3
     sodium_mg: 733
-    availableCarb_g: 64.5
+    availableCarb_g: 68
   glycemic:
-    gi: 49
-    gl: 31
+    gi: 50
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: A
-    points: -1
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -252,23 +252,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.005
   balance:
-    score: 7
-    band: high
-    nrf: 47.8
-    nr: 57.4
-    lim: 9.6
+    score: 6
+    band: moderate
+    nrf: 45.7
+    nr: 56.1
+    lim: 10.4
     penalties:
-      satFat: 3.1
-      freeSugar: 1.5
-      sodium: 5
+      satFat: 3
+      freeSugar: 2.5
+      sodium: 4.9
     coverage: 1
     energySources:
       - name: "whole-wheat spaghetti"
-        pct: 44
+        pct: 43
       - name: "extra-firm tofu"
-        pct: 23
+        pct: 22
       - name: "garlic-infused olive oil"
-        pct: 19
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -277,7 +277,7 @@ nutrition:
     copper: 93
     vitK: 83
     vitC: 60
-    calcium: 60
+    calcium: 59
     magnesium: 46
     zinc: 39
     phosphorus: 38
@@ -292,28 +292,30 @@ nutrition:
     vitE: 20
     potassium: 15
   processing:
-    minimallyProcessedPct: 76.5
+    minimallyProcessedPct: 77
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.908
+    load: 1.765
+    estimatedShare: 0.699
     ratios:
-      oligos: 2.588
-      fructose: 2.408
-      polyols: 0.206
+      oligos: 1.765
+      fructose: 0.591
+      polyols: 0.26
       lactose: 0
     perServing:
-      fructan_g: 0.423
-      gos_g: 0.225
-      excessFructose_g: 0.361
+      fructan_g: 0.265
+      gos_g: 0.217
+      excessFructose_g: 0.089
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0.031
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.654
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -324,6 +326,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

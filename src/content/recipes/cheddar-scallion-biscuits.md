@@ -61,13 +61,13 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tsp honey
-    quantity: 1
+  - raw: 2 tsp sugar
+    quantity: 2
     unit: tsp
-    item: honey
-    grams: 6.3
-    milliliters: 4.92892
-    fdcId: 169640
+    item: sugar
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp baking soda
@@ -112,11 +112,11 @@ nutrition:
     protein_g: 4.4
     fat_g: 9.8
     satFat_g: 2.6
-    carbs_g: 21.4
+    carbs_g: 21.6
     fiber_g: 1
-    sugar_g: 1
+    sugar_g: 1.2
     sodium_mg: 168
-    availableCarb_g: 20.3
+    availableCarb_g: 20.6
   glycemic:
     gi: 65
     gl: 13
@@ -142,9 +142,9 @@ nutrition:
     nr: 27.2
     lim: 11.2
     penalties:
-      satFat: 7
-      freeSugar: 0.4
-      sodium: 3.9
+      satFat: 6.9
+      freeSugar: 0.7
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
@@ -169,20 +169,22 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.475
+    load: 0.121
+    estimatedShare: 0.2
     ratios:
-      oligos: 0.36
-      fructose: 0.221
+      oligos: 0.121
+      fructose: 0.076
       polyols: 0
       lactose: 0.009
     perServing:
-      fructan_g: 0.057
-      gos_g: 0.025
-      excessFructose_g: 0.033
+      fructan_g: 0.011
+      gos_g: 0.021
+      excessFructose_g: 0.011
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.053
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -210,7 +212,7 @@ createdAt: "2026-12-25"
 
 1. Set a rack in the centre of the oven and heat it to 230 °C. Line a rimmed baking sheet with baking paper and grease it lightly.
 2. Stir the lemon juice into the milk and leave it for 5 minutes to curdle and thicken.
-3. In a large bowl, whisk the flour, spring onion greens, baking powder, honey and baking soda together. Cut in the olive oil with a pastry blender until you have a mix of pieces from about 3 mm to 12 mm.
+3. In a large bowl, whisk the flour, spring onion greens, baking powder, sugar and baking soda together. Cut in the olive oil with a pastry blender until you have a mix of pieces from about 3 mm to 12 mm.
 4. Stir in the soured milk and the eggs just until everything is damp, then add half the cheddar and keep stirring only until the dough clings together.
 5. Sprinkle the rest of the cheese over the lined tray; the biscuits sit on top of it and it bakes into crunchy, lacy bases.
 6. Tip the dough onto a floured sheet of baking paper and, with floured hands, gather it and press or roll it about 12 mm thick. Fold it in half, then in half again (a bench scraper helps with the sticky dough), and pat it out once more to about 2.5 cm thick.

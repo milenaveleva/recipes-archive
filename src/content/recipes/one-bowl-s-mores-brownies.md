@@ -34,12 +34,12 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -96,27 +96,27 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 99
-    energyKj: 416
-    protein_g: 1.5
+    energyKcal: 109
+    energyKj: 455
+    protein_g: 1.4
     fat_g: 5.3
     satFat_g: 1.4
-    carbs_g: 12.4
+    carbs_g: 14.7
     fiber_g: 0.8
-    sugar_g: 8
+    sugar_g: 10.3
     sodium_mg: 22
-    availableCarb_g: 11.6
+    availableCarb_g: 13.9
   glycemic:
-    gi: 62
-    gl: 7
+    gi: 63
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 86
   nutriScore:
     grade: E
-    points: 19
+    points: 21
     category: general
     version: "2023"
     coverage: 1
@@ -127,49 +127,51 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -4.4
-    nr: 19.4
-    lim: 23.9
+    nrf: -8.4
+    nr: 17.5
+    lim: 25.9
     penalties:
-      satFat: 7
-      freeSugar: 15.9
-      sodium: 1
+      satFat: 6.4
+      freeSugar: 18.7
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 30
-      - name: "honey"
-        pct: 24
+        pct: 27
+      - name: "sugar"
+        pct: 21
       - name: "milk chocolate"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 11
     manganese: 10
   processing:
-    minimallyProcessedPct: 78
-    ultraProcessedPct: 15.1
+    minimallyProcessedPct: 79.9
+    ultraProcessedPct: 13.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.045
+    load: 1.176
+    estimatedShare: 0
     ratios:
       oligos: 0.044
-      fructose: 1.022
+      fructose: 1.176
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.007
       gos_g: 0.007
-      excessFructose_g: 0.409
+      excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.19
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

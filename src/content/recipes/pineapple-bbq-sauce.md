@@ -25,12 +25,12 @@ ingredients:
     fdcId: 9000121
     matchConfidence: high
     cooking: boiled
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 150 g fresh pineapple, very finely chopped, with its juice
@@ -42,10 +42,10 @@ ingredients:
     fdcId: 169124
     matchConfidence: high
     cooking: boiled
-  - raw: 60 ml vegetable broth
+  - raw: 60 ml low-FODMAP vegetable broth
     quantity: 60
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 56
     milliliters: 60
     fdcId: 171583
@@ -60,28 +60,28 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
-  - raw: 3 tbsp honey
+  - raw: 3 tbsp molasses
     quantity: 3
     unit: tbsp
-    item: honey
-    grams: 63.6
+    item: molasses
+    grams: 63.2
     milliliters: 44.3604
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: boiled
-  - raw: 1/2 tsp garlic-flavour seasoning
+  - raw: 1/2 tsp low-FODMAP garlic-flavour seasoning
     quantity: 0.5
     unit: tsp
-    item: garlic-flavour seasoning
+    item: low-FODMAP garlic-flavour seasoning
     milliliters: 2.46446
     fdcId: 93000519
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1/2 tsp onion-flavour seasoning
+  - raw: 1/2 tsp low-FODMAP onion-flavour seasoning
     quantity: 0.5
     unit: tsp
-    item: onion-flavour seasoning
+    item: low-FODMAP onion-flavour seasoning
     milliliters: 2.46446
     fdcId: 93000519
     matchConfidence: medium
@@ -105,27 +105,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 42
-    energyKj: 176
+    energyKcal: 57
+    energyKj: 240
     protein_g: 0.1
     fat_g: 0
     satFat_g: 0
-    carbs_g: 10.8
+    carbs_g: 14.2
     fiber_g: 0.1
-    sugar_g: 9.8
-    sodium_mg: 86
-    availableCarb_g: 10.7
+    sugar_g: 13.2
+    sodium_mg: 87
+    availableCarb_g: 14.1
   glycemic:
-    gi: 60
-    gl: 6
+    gi: 64
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 6
   nutriScore:
     grade: D
-    points: 13
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -136,52 +136,56 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -27.1
-    nr: 21.8
-    lim: 48.8
+    nrf: -26.1
+    nr: 21.7
+    lim: 47.8
     penalties:
       satFat: 0
-      freeSugar: 40
-      sodium: 8.8
+      freeSugar: 41.2
+      sodium: 6.6
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 73
+      - name: "light brown sugar"
+        pct: 66
+      - name: "molasses"
+        pct: 15
       - name: "ketchup"
-        pct: 18
-      - name: "fresh pineapple"
-        pct: 8
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 82.1
+    minimallyProcessedPct: 86.8
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.764
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.346
+    estimatedShare: 0
     ratios:
-      oligos: 0.136
-      fructose: 3.696
+      oligos: 0.116
+      fructose: 0.346
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.025
+      fructan_g: 0.021
       gos_g: 0.002
-      excessFructose_g: 0.554
+      excessFructose_g: 0.052
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.075
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

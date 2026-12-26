@@ -24,13 +24,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp baking powder
@@ -70,16 +70,16 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 120
-    energyKj: 503
+    energyKcal: 122
+    energyKj: 511
     protein_g: 1.8
     fat_g: 5.2
     satFat_g: 0.8
-    carbs_g: 17.2
+    carbs_g: 17.7
     fiber_g: 0.8
-    sugar_g: 3.6
+    sugar_g: 4
     sodium_mg: 63
-    availableCarb_g: 16.4
+    availableCarb_g: 16.9
   glycemic:
     gi: 66
     gl: 11
@@ -87,10 +87,10 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 74
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -101,17 +101,17 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.1
-    nr: 29.2
-    lim: 7.1
+    nrf: 21
+    nr: 28.7
+    lim: 7.7
     penalties:
-      satFat: 3.5
-      freeSugar: 1.3
+      satFat: 3.4
+      freeSugar: 2
       sodium: 2.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 50
+        pct: 49
       - name: "olive oil"
         pct: 31
       - name: "canned pumpkin purée"
@@ -122,32 +122,33 @@ nutrition:
     manganese: 29
     phosphorus: 11
   processing:
-    minimallyProcessedPct: 89.5
+    minimallyProcessedPct: 89.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.987
+    load: 1.098
+    estimatedShare: 1
     ratios:
-      oligos: 0.28
-      fructose: 0.327
-      polyols: 1.52
+      oligos: 0.164
+      fructose: 0
+      polyols: 1.098
       lactose: 0
     perServing:
-      fructan_g: 0.043
-      gos_g: 0.018
-      excessFructose_g: 0.049
+      fructan_g: 0.023
+      gos_g: 0.014
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.304
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.22
+      total_g: 0.256
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -165,7 +166,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Set shelves in the upper and lower thirds of the oven and heat it to 200°C (400°F). Line two rimmed half-sheet trays with baking paper.
-2. Whisk the flour, honey and baking powder together in a mixing bowl.
+2. Whisk the flour, brown sugar and baking powder together in a mixing bowl.
 3. Drizzle in the olive oil and rub it through the flour with your fingertips until the mixture looks like coarse crumbs. Add the pumpkin and beaten eggs and stir just until evenly moistened and the dough holds together.
 4. Turn the dough onto a very lightly floured surface and gently bring it together by hand. Pat or roll it to about 2 cm thick and stamp out rounds with a 5 cm cutter, dipping the cutter in flour to stop it sticking. Press the scraps together lightly to cut more, and space the biscuits out on the trays.
 5. Bake for 15 to 20 minutes, until lightly browned underneath. Cool on the trays for 5 minutes and serve warm or at room temperature, as soon as possible.

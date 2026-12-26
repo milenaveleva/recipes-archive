@@ -33,12 +33,12 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 107 g honey
-    quantity: 107
+  - raw: 143 g sugar
+    quantity: 143
     unit: g
-    item: honey
-    grams: 107
-    fdcId: 169640
+    item: sugar
+    grams: 143
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs, at room temperature
@@ -86,85 +86,86 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 105
-    energyKj: 441
+    energyKcal: 117
+    energyKj: 489
     protein_g: 3
     fat_g: 3.9
     satFat_g: 0.5
-    carbs_g: 15.5
+    carbs_g: 18.2
     fiber_g: 1.2
-    sugar_g: 4.7
+    sugar_g: 7.5
     sodium_mg: 21
-    availableCarb_g: 14.2
+    availableCarb_g: 17
   glycemic:
-    gi: 62
-    gl: 9
+    gi: 64
+    gl: 11
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 4
+    points: 10
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 24.2
-    nr: 35.9
-    lim: 11.7
+    score: 2
+    band: poor
+    nrf: 16.9
+    nr: 32.1
+    lim: 15.2
     penalties:
-      satFat: 2.5
-      freeSugar: 8.3
-      sodium: 0.9
+      satFat: 2.3
+      freeSugar: 12.2
+      sodium: 0.8
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 42
+        pct: 38
       - name: "sliced almonds"
-        pct: 32
-      - name: "honey"
-        pct: 15
+        pct: 28
+      - name: "sugar"
+        pct: 24
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 27
     vitE: 11
-    copper: 11
+    copper: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.935
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.164
+    estimatedShare: 0.845
     ratios:
-      oligos: 0.167
-      fructose: 1.851
+      oligos: 0.164
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.035
+      fructan_g: 0.034
       gos_g: 0.015
-      excessFructose_g: 0.278
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.049
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -184,8 +185,8 @@ createdAt: "2026-12-25"
 
 1. Set a shelf in the centre of the oven and heat it to 180°C (350°F). Line a baking sheet with parchment and give the paper a light spray of oil.
 2. Whisk the flour and baking powder together in a small bowl.
-3. In a larger bowl, whisk 131 g of the honey with the eggs, by hand or with a mixer, until thick, pale and creamy. Beat in the vanilla, almond extract and anise seed. Fold in the flour mixture until only a few dry streaks remain, then fold in the almonds.
-4. Scrape half the batter onto one side of the sheet and, with wet hands, shape it into a thick log about 30 cm long and 5 cm wide. Make a second log with the rest, leaving space between them. Sprinkle the remaining honey over the tops if you like.
+3. In a larger bowl, whisk 131 g of the sugar with the eggs, by hand or with a mixer, until thick, pale and creamy. Beat in the vanilla, almond extract and anise seed. Fold in the flour mixture until only a few dry streaks remain, then fold in the almonds.
+4. Scrape half the batter onto one side of the sheet and, with wet hands, shape it into a thick log about 30 cm long and 5 cm wide. Make a second log with the rest, leaving space between them. Sprinkle the remaining sugar over the tops if you like.
 5. Bake for 20 to 25 minutes, until the logs are a very light gold; a few cracks on top are fine. Turn the oven down to 150°C (300°F) and let the logs cool on the sheet for about 15 minutes, until only just warm.
 6. Move the logs to a board and cut them on a sharp diagonal into 1.2 cm slices with a very sharp knife. Lay the slices cut side down on the sheet and bake for 10 to 12 minutes, until they colour a little more. Turn each one over and bake 10 to 12 minutes longer.
 7. Let them cool completely on the sheet, then store them airtight at room temperature for up to a week.

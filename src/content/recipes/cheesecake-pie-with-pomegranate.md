@@ -36,11 +36,11 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 455 g cream cheese, divided
+  - raw: 455 g lactose-free cream cheese, divided
     group: Filling
     quantity: 455
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     note: divided
     grams: 455
     fdcId: 173418
@@ -55,13 +55,13 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
+  - raw: 99 g sugar
     group: Filling
-    quantity: 74
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 15 ml lemon juice
@@ -101,22 +101,22 @@ nutrition:
     protein_g: 5.6
     fat_g: 19.4
     satFat_g: 8.7
-    carbs_g: 16.8
+    carbs_g: 20
     fiber_g: 1.5
-    sugar_g: 7.3
+    sugar_g: 10.4
     sodium_mg: 229
-    availableCarb_g: 15.3
+    availableCarb_g: 18.5
   glycemic:
-    gi: 52
-    gl: 8
-    giBand: low
+    gi: 56
+    gl: 10
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 85
   nutriScore:
     grade: E
-    points: 19
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -131,15 +131,15 @@ nutrition:
     nr: 21.7
     lim: 24.4
     penalties:
-      satFat: 16.6
-      freeSugar: 3.9
-      sodium: 3.8
+      satFat: 15.8
+      freeSugar: 6.1
+      sodium: 3.6
     coverage: 1
     energySources:
-      - name: "cream cheese"
-        pct: 51
+      - name: "lactose-free cream cheese"
+        pct: 48
       - name: "whole-wheat crackers"
-        pct: 21
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
@@ -156,27 +156,28 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.247
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.307
+    estimatedShare: 0
     ratios:
       oligos: 0.307
-      fructose: 2.418
+      fructose: 0.284
       polyols: 0
-      lactose: 1.351
+      lactose: 0
     perServing:
       fructan_g: 0.054
       gos_g: 0.037
-      excessFructose_g: 0.363
-      lactose_g: 1.351
+      excessFructose_g: 0.043
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.134
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -197,6 +198,6 @@ createdAt: "2026-12-25"
 
 1. Mix the cracker crumbs with the olive oil, press them firmly over the base and sides of a 23 cm pie dish and bake at 180°C for about 8 minutes until just set. Let the crust cool.
 2. Keep the oven at 180°C with a rack in the middle.
-3. Beat roughly half the cream cheese with an electric mixer until smooth. Add the eggs, honey, lemon juice and vanilla and beat only until blended, then beat in the rest of the cream cheese until the filling is smooth and creamy. Pour it into the crust.
+3. Beat roughly half the cream cheese with an electric mixer until smooth. Add the eggs, sugar, lemon juice and vanilla and beat only until blended, then beat in the rest of the cream cheese until the filling is smooth and creamy. Pour it into the crust.
 4. Bake for 20 minutes, then lower the heat to 165°C and bake for another 10 to 15 minutes, until the edges are set but the centre still wobbles slightly; it firms as it cools. Let the pie cool.
 5. Scatter the pomegranate seeds over the top and chill for at least 2 hours. Serve cold; it keeps, loosely covered, for up to 2 days in the fridge.

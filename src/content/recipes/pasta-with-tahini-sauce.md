@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tsp sesame oil
     quantity: 1
     unit: tsp
@@ -197,20 +198,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.636
+    load: 7.996
+    estimatedShare: 0.329
     ratios:
-      oligos: 7.313
-      fructose: 5.831
+      oligos: 6.509
+      fructose: 5.848
       polyols: 2.148
       lactose: 0
     perServing:
-      fructan_g: 1.114
-      gos_g: 0.807
-      excessFructose_g: 0.875
+      fructan_g: 0.992
+      gos_g: 0.687
+      excessFructose_g: 0.877
       lactose_g: 0
       sorbitol_g: 0.43
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.987
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

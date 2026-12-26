@@ -121,14 +121,14 @@ ingredients:
     fdcId: 170923
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tsp honey
+  - raw: 2 tsp cane sugar
     quantity: 2
     unit: tsp
-    item: honey
-    grams: 14.1
+    item: cane sugar
+    grams: 8.4
     milliliters: 9.85784
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: boiled
   - raw: ¼ tsp chilli flakes, optional
     quantity: 0.25
@@ -188,13 +188,13 @@ nutrition:
     sodium_mg: 723
     availableCarb_g: 28.8
   glycemic:
-    gi: 39
+    gi: 38
     gl: 11
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 66
   nutriScore:
     grade: A
     points: -2
@@ -214,7 +214,7 @@ nutrition:
     lim: 13.4
     penalties:
       satFat: 3.6
-      freeSugar: 1.7
+      freeSugar: 1.3
       sodium: 8.2
     coverage: 1
     energySources:
@@ -252,27 +252,28 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 5.105
+    load: 2.745
+    estimatedShare: 0.009
     ratios:
-      oligos: 2.067
-      fructose: 4.057
-      polyols: 0.014
+      oligos: 1.237
+      fructose: 2.726
+      polyols: 0.019
       lactose: 0
     perServing:
-      fructan_g: 0.328
-      gos_g: 0.183
-      excessFructose_g: 0.609
+      fructan_g: 0.176
+      gos_g: 0.165
+      excessFructose_g: 0.409
       lactose_g: 0
-      sorbitol_g: 0.003
+      sorbitol_g: 0.004
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.753
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -281,6 +282,7 @@ nutrition:
     - Fineli Finnish food composition database Release 20 (THL)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -296,7 +298,7 @@ createdAt: "2026-12-22"
 
 1. Pat the tofu dry with kitchen paper and crumble it into a bowl. Add the tomato paste and half the soy sauce and work them through the tofu with your hands.
 2. Warm the olive oil in a large saucepan over a medium heat. Spread the tofu across the base in an even layer, scatter the spring onion greens on top and leave it untouched for about 7 minutes until it crisps and browns in places.
-3. Pour in the water and tomatoes with the rest of the soy sauce, the dried herbs, paprika, cumin, honey and chilli flakes. Scrape up anything stuck to the pan, turn the heat to high and bring to the boil.
+3. Pour in the water and tomatoes with the rest of the soy sauce, the dried herbs, paprika, cumin, cane sugar and chilli flakes. Scrape up anything stuck to the pan, turn the heat to high and bring to the boil.
 4. Break the lasagna sheets into bite-sized pieces, add them to the pan and simmer over a medium heat for about 15 minutes until tender, adding a splash of water if the soup gets too thick.
 5. Stir in the nutritional yeast and spinach until the leaves wilt, then serve topped with basil.
 6. The soup thickens as it stands, so add water when reheating leftovers.

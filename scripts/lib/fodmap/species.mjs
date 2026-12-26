@@ -13,10 +13,16 @@
  * species borrows from its family, for a processing step the family's raw foods have not had
  * (yeast-leavened bread keeps about half the flour's fructans, Laurent 2020). `derived` marks a species that is
  * itself a drink (soy milk): its drinks lend their values, which other drinks and sauces do not.
+ * `borrow` names species whose values come before the family's (a whole spring onion takes the
+ * onion bulb's); `estimate` gives per-100 g values, with `estimateNote` saying why, for a
+ * species no source has measured, used before any family value.
  */
 
 /** [id, family, pattern, options] */
 export const SPECIES = [
+  // Yeast is a fungus: no plant fructans or raffinose-family sugars (build-fodmap.mjs), and its
+  // sugars come only from yeast records.
+  ['yeast', 'yeast', /^(leavening agents?, )?yeast\b|\b(nutritional|brewer'?s|baker'?s|dried|fresh|active dry|instant) yeast\b|\byeast (flakes|extract)\b/],
   // Seed spices, before the vegetables that share their names
   // Fenugreek is a legume: its seed carries pulse GOS, not a seed spice's.
   ['fenugreek', 'pulse', /\bfenugreek\b(?!,? (leaves|greens))/],
@@ -35,8 +41,15 @@ export const SPECIES = [
   ['pasta-gf', 'maize', /\b(gluten[- ]free|corn|maize|quinoa|brown rice|rice) (pasta|spaghetti|penne|fusilli|macaroni|lasagn\w*)\b|\bpasta,? (gluten[- ]free|corn|rice)\b/],
   // Onion family (fructans)
   ['garlic-chive', 'allium', /\b(garlic chives?|chinese chives?|nira)\b/],
+  // The green leaves of spring onion are the low-FODMAP swap for onion (Iacovou 2015, Monash);
+  // no open source publishes their fructans, so they carry a stated estimate (build-fodmap.mjs)
+  // and never borrow the bulb's.
+  ['spring-onion-green', 'allium', /\bonions?, young green, tops only\b|\b(spring onions?|scallions?|green onions?|welsh onions?|negi)[, ]+(greens?|green tops?|tops?( only)?|green parts?|leaves|leaf[- ]type)\b|\bgreen (parts?|tops?) of (spring onions?|scallions?|green onions?)\b|\bha-?negi\b/,
+    { estimate: { fructan_g: 0.3 }, estimateNote: 'no published total-fructan value for the green leaves is open; set at the level of the low-FODMAP vegetables Monash lists the greens with (Iacovou 2015), an estimate' }],
   // AFCD's "Shallot" is the Australian name for spring onion (92 % water); wakegi is a leaf onion.
-  ['spring-onion', 'allium', /\b(spring onions?|scallions?|green onions?|welsh onions?|negi|salad onions?|wakegi)\b|^shallot, peeled, fresh, raw$/],
+  // A whole spring onion (bulb and leaves) borrows the onion bulb's values, never the allium
+  // family's, whose median is lifted by garlic, shallot and chives.
+  ['spring-onion', 'allium', /\b(spring onions?|scallions?|green onions?|welsh onions?|negi|salad onions?|wakegi)\b|^shallot, peeled, fresh, raw$/, { borrow: ['onion'] }],
   ['chive', 'allium', /\bchives?\b/],
   ['shallot', 'allium', /\bshallots?\b/],
   ['leek', 'allium', /\bleeks?\b/],
@@ -62,7 +75,7 @@ export const SPECIES = [
   ['tofu-silken', 'soymilk', /\b(silken|silky|soft|kinugoshi) tofu\b|\btofu,? (silken|silky|soft)\b|\bdouhua\b/],
   ['tofu', 'soy-product', /\b(tofu|bean ?curd|aburaage|atsuage|yuba|douhua|okara)\b/],
   ['tempeh', 'soy-product', /\btempeh\b/],
-  ['soy-milk', 'soymilk', /\bso(y|ya)[- ](milk|drink|beverage|yog\w*|cream|cuisine|dessert)\b|\bso(y|ya)-based\b/, { derived: true }],
+  ['soy-milk', 'soymilk', /\bso(y|ya)[- ]["“]?(milk|drink|beverage|yog\w*|cream|cuisine|dessert)\b|\bso(y|ya)-based\b/, { derived: true }],
   ['soybean', 'pulse', /\b(soy ?beans?|soya ?beans?|soya\b|kinako|natto)\b/],
   ['chana-dal', 'pulse', /\b(chana dal|chickpeas?,? split|split chickpeas?|bengal gram,? dal)\b/],
   ['chickpea', 'pulse', /\b(chick ?peas?|garbanzos?|bengal gram|chana)\b/],
@@ -115,8 +128,8 @@ export const SPECIES = [
   ['teff', 'millet', /\bteff\b/],
   ['bread-sourdough', 'wheat', /\bsourdough\b/, { factor: 0.3 }],
   ['bread-rye', 'wheat', /\b(rye bread|pumpernickel|bread,? rye|rye,? bread|crispbread)\b/, { factor: 0.5 }],
-  ['bread', 'wheat', /\b(bread|rolls?|bagels?|baguettes?|buns?|pita|naan|focaccia|ciabatta|brioche|croissants?|mantou|tortillas?|chapati|roti|crackers?|grissini|breadcrumbs?|croutons?|pastry|wonton)\b/, { factor: 0.5 }],
-  ['pasta', 'wheat', /\b(pasta|spaghetti|macaroni|penne|fusilli|lasagn\w*|noodles?|udon|somen|ramen|vermicelli|tagliatelle|linguine|orzo)\b/],
+  ['bread', 'wheat', /^(?!.*\bsauce\b).*\b(bread|rolls?|bagels?|baguettes?|buns?|pita|naan|focaccia|ciabatta|brioche|croissants?|mantou|tortillas?|chapati|roti|crackers?|grissini|breadcrumbs?|croutons?|pastry|wonton)\b/, { factor: 0.5 }],
+  ['pasta', 'wheat', /^(?!.*\bsauce\b).*\b(pasta|spaghetti|macaroni|penne|fusilli|lasagn\w*|noodles?|udon|somen|ramen|vermicelli|tagliatelle|linguine|orzo)\b/],
   ['rye', 'wheat', /\brye\b/],
   ['barley', 'wheat', /\b(barley|pearl barley)\b/],
   ['spelt', 'wheat', /\b(spelt|einkorn|emmer|farro|khorasan|kamut|dinkel)\b/],
@@ -148,6 +161,10 @@ export const SPECIES = [
   ['fennel', 'other-veg', /\bfennel\b/],
   ['okra', 'other-veg', /\bokra\b/],
   ['chicory-leaf', 'other-veg', /\b(radicchio|endive|chicory|witlof|whitlof)\b/],
+  // Kabocha and the other dense Cucurbita maxima squashes (Hokkaido, red kuri, Japanese pumpkin)
+  // are their own species: they hold about 75 % water against about 90 % in the watery pumpkins
+  // and butternut, so a pumpkin value scaled to their dry matter would be another variety's.
+  ['kabocha', 'squash', /\b(kabocha|hokkaido|red kuri|japanese pumpkin)\b/],
   ['butternut', 'squash', /\bbutternut\b/],
   ['bitter-gourd', 'other-veg', /\b(bitter (gourd|melon)|karela)\b/],
   ['zucchini', 'squash', /\b(zucchini|courgettes?|summer squash|squash,? summer|marrows?|chayote|pattypan)\b/],
@@ -207,7 +224,10 @@ export const FAMILY_FALLBACK = {
 };
 // microalgae, agar, seaweeds and olives borrow from nothing: their own measured values or the category.
 
-const compiled = SPECIES.map(([id, family, re, opts = {}]) => ({ id, family, re, cat: opts.cat ?? null, factor: opts.factor ?? 1, derived: opts.derived ?? false }));
+const compiled = SPECIES.map(([id, family, re, opts = {}]) => ({
+  id, family, re, cat: opts.cat ?? null, factor: opts.factor ?? 1, derived: opts.derived ?? false,
+  borrow: opts.borrow ?? [], estimate: opts.estimate ?? null, estimateNote: opts.estimateNote ?? null,
+}));
 
 /** The species a food name (and USDA category, when known) resolves to, or null. */
 export function speciesOf(name, category = null) {

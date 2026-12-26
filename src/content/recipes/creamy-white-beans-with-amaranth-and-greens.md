@@ -53,6 +53,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 120 ml soy milk, unsweetened
     quantity: 120
     unit: ml
@@ -265,20 +266,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 27.518
+    load: 25.556
+    estimatedShare: 0.127
     ratios:
-      oligos: 26.616
-      fructose: 1.746
-      polyols: 0.044
+      oligos: 25.556
+      fructose: 1.549
+      polyols: 0.052
       lactose: 0.014
     perServing:
-      fructan_g: 4.791
-      gos_g: 1.218
-      excessFructose_g: 0.262
+      fructan_g: 4.625
+      gos_g: 1.068
+      excessFructose_g: 0.232
       lactose_g: 0.014
-      sorbitol_g: 0.009
+      sorbitol_g: 0.01
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.95
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

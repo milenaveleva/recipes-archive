@@ -71,6 +71,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 blood oranges
     quantity: 2
     item: blood oranges
@@ -140,23 +141,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.903
+    load: 0.567
+    estimatedShare: 0.104
     ratios:
-      oligos: 0.713
-      fructose: 0.301
-      polyols: 0.079
+      oligos: 0.567
+      fructose: 0.296
+      polyols: 0.057
       lactose: 0
     perServing:
-      fructan_g: 0.102
-      gos_g: 0.101
-      excessFructose_g: 0.045
+      fructan_g: 0.079
+      gos_g: 0.081
+      excessFructose_g: 0.044
       lactose_g: 0
       sorbitol_g: 0.004
       mannitol_g: 0.011
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.22
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

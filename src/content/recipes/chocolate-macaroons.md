@@ -23,12 +23,12 @@ ingredients:
     fdcId: 172183
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp plus 2 tsp Dutch-processed cocoa powder
@@ -59,27 +59,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 169
-    energyKj: 707
+    energyKcal: 179
+    energyKj: 748
     protein_g: 2.5
     fat_g: 14.6
     satFat_g: 12.9
-    carbs_g: 9.4
-    fiber_g: 3.8
-    sugar_g: 5.5
+    carbs_g: 11.7
+    fiber_g: 3.7
+    sugar_g: 7.9
     sodium_mg: 22
-    availableCarb_g: 5.6
+    availableCarb_g: 8
   glycemic:
-    gi: 62
-    gl: 3
+    gi: 65
+    gl: 5
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 77
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -90,23 +90,23 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -23.7
-    nr: 19.6
-    lim: 43.3
+    nrf: -25.2
+    nr: 18.3
+    lim: 43.6
     penalties:
-      satFat: 38.2
-      freeSugar: 4.5
-      sodium: 0.6
+      satFat: 36.1
+      freeSugar: 6.9
+      sodium: 0.5
     coverage: 1
     energySources:
       - name: "sweetened shredded coconut"
-        pct: 88
-      - name: "honey"
-        pct: 8
+        pct: 83
+      - name: "sugar"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 28
+    manganese: 27
     copper: 22
     selenium: 11
   processing:
@@ -115,31 +115,33 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.879
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.744
+    estimatedShare: 0
     ratios:
       oligos: 0.552
-      fructose: 1.6
+      fructose: 0.744
       polyols: 0
       lactose: 0.006
     perServing:
       fructan_g: 0.137
       gos_g: 0.029
-      excessFructose_g: 0.24
+      excessFructose_g: 0.112
       lactose_g: 0.006
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.283
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -153,7 +155,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Set one oven shelf in the upper third and one in the lower third and heat the oven to 180°C (350°F). Cover two rimmed baking sheets with baking paper and give the paper a light film of oil spray.
-2. In a mixing bowl, beat the egg whites thoroughly with the honey, cocoa and vanilla, then fold the coconut through until the mixture holds together.
+2. In a mixing bowl, beat the egg whites thoroughly with the sugar, cocoa and vanilla, then fold the coconut through until the mixture holds together.
 3. Scoop rounded mounds of about 2 tablespoons each onto the sheets, leaving space between them.
 4. Bake for 15 to 20 minutes, swapping the sheets between shelves and turning them around at the halfway mark. They are ready when the outsides feel dry and slightly firm while the centres still give a little.
 5. Let them cool on the sheets set on wire racks. Eat them right away or keep them in an airtight tin at room temperature for up to 3 days.

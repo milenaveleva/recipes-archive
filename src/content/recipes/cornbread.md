@@ -41,12 +41,12 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 70 g honey
+  - raw: 70 g white sugar
     quantity: 70
     unit: g
-    item: honey
+    item: white sugar
     grams: 70
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 270 g canned creamed corn
@@ -91,19 +91,19 @@ nutrition:
     protein_g: 4.9
     fat_g: 11.8
     satFat_g: 1.9
-    carbs_g: 41
+    carbs_g: 42.3
     fiber_g: 2.9
-    sugar_g: 7.8
+    sugar_g: 9.1
     sodium_mg: 188
-    availableCarb_g: 38.1
+    availableCarb_g: 39.4
   glycemic:
     gi: 64
-    gl: 24
+    gl: 25
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 4
@@ -121,21 +121,21 @@ nutrition:
     nr: 24.3
     lim: 10.3
     penalties:
-      satFat: 3.4
-      freeSugar: 4.1
-      sodium: 2.9
+      satFat: 3.3
+      freeSugar: 4.8
+      sodium: 2.8
     coverage: 1
     energySources:
-      - name: "extra virgin olive oil"
-        pct: 30
       - name: "brown rice flour"
+        pct: 29
+      - name: "extra virgin olive oil"
         pct: 29
       - name: "polenta"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
+    manganese: 40
     phosphorus: 19
     vitE: 18
     vitB6: 10
@@ -146,27 +146,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 5.185
+    load: 2.7
+    estimatedShare: 0
     ratios:
-      oligos: 0.126
-      fructose: 5.122
+      oligos: 0.094
+      fructose: 2.7
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.013
-      gos_g: 0.025
-      excessFructose_g: 0.768
+      fructan_g: 0.007
+      gos_g: 0.021
+      excessFructose_g: 0.405
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.433
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -191,7 +192,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 200 °C and grease or line a 23 cm square baking tin.
 2. Stir the polenta, rice flour and baking powder together in a large bowl.
-3. In a second bowl mix the creamed corn, honey, olive oil, eggs and oat milk.
+3. In a second bowl mix the creamed corn, white sugar, olive oil, eggs and oat milk.
 4. Pour the wet mixture into the dry one and stir just until no dry patches remain.
 5. Scrape into the tin and bake for 25–30 minutes, until a skewer pushed into the middle comes out clean.
 6. Cool for 10 minutes before cutting.

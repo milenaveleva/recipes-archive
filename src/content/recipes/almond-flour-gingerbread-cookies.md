@@ -40,20 +40,22 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
-    unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+  - raw: 60 ml maple syrup
+    quantity: 60
+    unit: ml
+    item: maple syrup
+    grams: 81.2
+    milliliters: 60
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
-  - raw: 60 g honey
-    quantity: 60
-    unit: g
-    item: honey
-    grams: 60
-    fdcId: 169640
+  - raw: 3 tbsp blackstrap molasses
+    quantity: 3
+    unit: tbsp
+    item: blackstrap molasses
+    grams: 63.2
+    milliliters: 44.3604
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
   - raw: 4 tsp ground ginger
@@ -99,22 +101,22 @@ nutrition:
     protein_g: 3.4
     fat_g: 13.3
     satFat_g: 1.4
-    carbs_g: 14.2
+    carbs_g: 13.3
     fiber_g: 1.7
-    sugar_g: 8.3
-    sodium_mg: 24
-    availableCarb_g: 12.4
+    sugar_g: 7
+    sodium_mg: 26
+    availableCarb_g: 11.5
   glycemic:
-    gi: 56
-    gl: 7
-    giBand: medium
+    gi: 54
+    gl: 6
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 62
+    measuredGiPct: 32
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -124,14 +126,14 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.009
   balance:
-    score: 3
+    score: 4
     band: low
     nrf: 23.6
     nr: 36.3
     lim: 12.7
     penalties:
       satFat: 3.8
-      freeSugar: 8.4
+      freeSugar: 7.1
       sodium: 0.6
     coverage: 1
     energySources:
@@ -154,23 +156,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.456
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.415
+    estimatedShare: 1
     ratios:
-      oligos: 0.417
-      fructose: 3.247
+      oligos: 0.415
+      fructose: 0.262
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.104
       gos_g: 0.021
-      excessFructose_g: 0.487
+      excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.164
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -196,7 +200,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the almond flour, arrowroot, ginger, cinnamon, cloves and baking soda together in a large bowl. Add the olive oil and honey and mix into a soft, sticky dough.
+1. Stir the almond flour, arrowroot, ginger, cinnamon, cloves and baking soda together in a large bowl. Add the olive oil, maple syrup and molasses and mix into a soft, sticky dough.
 2. For cut-out shapes, firm the dough in the freezer for about an hour (or the fridge overnight). Roll it out to about 6 mm thick between sheets of baking paper, dusting with a little arrowroot to stop it sticking, and stamp out shapes, re-rolling the trimmings.
 3. For simple rounds, skip the chilling: roll tablespoons of dough into balls and flatten them with your palm.
 4. Heat the oven to 175 °C and lay the cookies on a tray lined with baking paper.

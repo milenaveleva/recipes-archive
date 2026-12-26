@@ -1,6 +1,6 @@
 ---
 title: Buckwheat Granola
-description: Crunchy oven-baked granola of buckwheat groats, almonds and sunflower seeds, bound with mashed banana, honey and cinnamon.
+description: Crunchy oven-baked granola of buckwheat groats, almonds and sunflower seeds, bound with mashed banana, maple syrup and cinnamon.
 imageUrl: https://desireerd.com/wp-content/uploads/2024/04/Granola-7.jpg
 imageAlt: Buckwheat Granola
 source:
@@ -48,12 +48,13 @@ ingredients:
     fdcId: 173944
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
-    unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+  - raw: 60 ml maple syrup
+    quantity: 60
+    unit: ml
+    item: maple syrup
+    grams: 81.2
+    milliliters: 60
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 4 tbsp avocado oil
@@ -85,27 +86,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 353
-    energyKj: 1476
+    energyKcal: 350
+    energyKj: 1463
     protein_g: 10.1
     fat_g: 19.1
     satFat_g: 1.9
-    carbs_g: 39.9
+    carbs_g: 38.8
     fiber_g: 7.3
-    sugar_g: 10.1
-    sodium_mg: 4
-    availableCarb_g: 32.6
+    sugar_g: 8.4
+    sodium_mg: 5
+    availableCarb_g: 31.5
   glycemic:
-    gi: 57
-    gl: 19
+    gi: 56
+    gl: 18
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 25
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 1
@@ -114,19 +115,19 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
-    band: moderate
-    nrf: 46
-    nr: 52.4
-    lim: 6.5
+    score: 7
+    band: high
+    nrf: 47.6
+    nr: 53.2
+    lim: 5.6
     penalties:
       satFat: 2.7
-      freeSugar: 3.7
+      freeSugar: 2.8
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "buckwheat groats"
-        pct: 33
+        pct: 34
       - name: "sunflower seeds"
         pct: 23
       - name: "almonds"
@@ -135,13 +136,13 @@ nutrition:
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 76
-    copper: 67
-    manganese: 52
+    copper: 66
+    manganese: 62
     magnesium: 39
-    thiamin: 21
-    riboflavin: 20
+    riboflavin: 28
+    thiamin: 22
     phosphorus: 19
-    zinc: 17
+    zinc: 18
     niacin: 16
     vitB6: 15
     pantothenicAcid: 12
@@ -153,27 +154,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.544
+    load: 1.085
+    estimatedShare: 0.861
     ratios:
       oligos: 1.085
-      fructose: 2.769
-      polyols: 0.233
+      fructose: 0.001
+      polyols: 0.168
       lactose: 0
     perServing:
       fructan_g: 0.276
       gos_g: 0.029
-      excessFructose_g: 0.415
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.013
       mannitol_g: 0.034
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.352
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -195,7 +197,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 160 °C and line a rimmed baking tray with baking paper.
-2. Mash the banana in a large bowl, then whisk in the oil, honey, vanilla and cinnamon until smooth.
+2. Mash the banana in a large bowl, then whisk in the oil, maple syrup, vanilla and cinnamon until smooth.
 3. Stir in the buckwheat, almonds and sunflower seeds until everything is coated.
 4. Spread the mixture evenly over the tray and bake for 15 minutes, then stir, moving the edges into the middle so they don't scorch.
 5. Bake for another 15–25 minutes, checking from the 15-minute mark, until golden, dry and toasted.

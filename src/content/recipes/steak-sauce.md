@@ -77,19 +77,19 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: raw
-  - raw: pinch of garlic-flavour seasoning
+  - raw: pinch of low-FODMAP garlic-flavour seasoning
     quantity: 1
     unit: pinch
-    item: garlic-flavour seasoning
+    item: low-FODMAP garlic-flavour seasoning
     milliliters: 0.3080575
     fdcId: 93000519
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: pinch of onion-flavour seasoning
+  - raw: pinch of low-FODMAP onion-flavour seasoning
     quantity: 1
     unit: pinch
-    item: onion-flavour seasoning
+    item: low-FODMAP onion-flavour seasoning
     milliliters: 0.3080575
     fdcId: 93000519
     matchConfidence: medium
@@ -164,9 +164,10 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.237
+    load: 1.132
+    estimatedShare: 0
     ratios:
-      oligos: 0.211
+      oligos: 0.21
       fructose: 1.131
       polyols: 0
       lactose: 0
@@ -177,7 +178,8 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.212
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

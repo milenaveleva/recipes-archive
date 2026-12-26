@@ -59,13 +59,13 @@ ingredients:
     fdcId: 2747663
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp honey
-    quantity: 1
+  - raw: 2 tsp sugar
+    quantity: 2
     unit: tsp
-    item: honey
-    grams: 6.3
-    milliliters: 4.92892
-    fdcId: 169640
+    item: sugar
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp garam masala
@@ -79,27 +79,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 39
-    energyKj: 164
+    energyKcal: 41
+    energyKj: 172
     protein_g: 0.3
     fat_g: 3.5
     satFat_g: 0.5
-    carbs_g: 2.2
+    carbs_g: 2.7
     fiber_g: 0.5
-    sugar_g: 1.2
+    sugar_g: 1.7
     sodium_mg: 3
-    availableCarb_g: 1.7
+    availableCarb_g: 2.2
   glycemic:
-    gi: 37
+    gi: 45
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 40
+    measuredGiPct: 55
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
     coverage: 0.94
@@ -108,23 +108,23 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 44
-    nr: 55.3
-    lim: 11.3
+    nrf: 39.3
+    nr: 52.4
+    lim: 13.2
     penalties:
-      satFat: 6.7
-      freeSugar: 4.3
+      satFat: 6.4
+      freeSugar: 6.5
       sodium: 0.3
     coverage: 0.94
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 76
+        pct: 72
+      - name: "sugar"
+        pct: 11
       - name: "spring onion greens"
-        pct: 6
-      - name: "honey"
-        pct: 6
+        pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -135,29 +135,32 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.274
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.315
+    estimatedShare: 0.011
     ratios:
-      oligos: 0.98
-      fructose: 0.585
+      oligos: 0.164
+      fructose: 0.313
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.185
-      gos_g: 0.011
-      excessFructose_g: 0.088
+      fructan_g: 0.027
+      gos_g: 0.006
+      excessFructose_g: 0.047
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.08
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -169,7 +172,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Pour about 60 ml of the lemon juice into a blender first, then add the oil, mint, spring onion greens, chillies, honey and garam masala.
-2. Blend, stopping to scrape down the sides, until it is as smooth or as coarse as you like. Taste and sharpen with a little more lemon or sweeten with a pinch more honey if needed.
+1. Pour about 60 ml of the lemon juice into a blender first, then add the oil, mint, spring onion greens, chillies, sugar and garam masala.
+2. Blend, stopping to scrape down the sides, until it is as smooth or as coarse as you like. Taste and sharpen with a little more lemon or sweeten with a pinch more sugar if needed.
 3. Use straight away or keep it in a sealed jar in the fridge for up to 5 days.
 4. Swap the mint for the same weight of coriander leaves to make a coriander chutney.

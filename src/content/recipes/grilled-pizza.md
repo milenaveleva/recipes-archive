@@ -25,11 +25,11 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
-  - raw: 1/2 tsp garlic seasoning
+  - raw: 1/2 tsp low-FODMAP garlic seasoning
     group: Sauce
     quantity: 0.5
     unit: tsp
-    item: garlic seasoning
+    item: low-FODMAP garlic seasoning
     milliliters: 2.46446
     fdcId: 93000519
     matchConfidence: medium
@@ -83,14 +83,14 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: grilled
-  - raw: ½ tsp honey
+  - raw: 1 pinch sugar
     group: Dough
-    quantity: 0.5
-    unit: tsp
-    item: honey
-    grams: 0.2
-    milliliters: 2.46446
-    fdcId: 169640
+    quantity: 1
+    unit: pinch
+    item: sugar
+    grams: 0.3
+    milliliters: 0.3080575
+    fdcId: 169655
     matchConfidence: high
     cooking: grilled
   - raw: 285 ml warm water
@@ -229,24 +229,25 @@ nutrition:
     rating: 5
     band: moderate
     lowFodmap: false
-    load: 1.796
+    load: 1.643
+    estimatedShare: 0.002
     ratios:
-      oligos: 0.124
-      fructose: 1.648
-      polyols: 0
+      oligos: 0.119
+      fructose: 1.641
+      polyols: 0.002
       lactose: 0.172
     perServing:
-      fructan_g: 0.009
+      fructan_g: 0.008
       gos_g: 0.023
-      excessFructose_g: 0.247
+      excessFructose_g: 0.246
       lactose_g: 0.172
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.45
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -266,7 +267,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. For the sauce, break up whole tomatoes briefly in a blender or food mill (crushed or puréed tomatoes can go straight in). Tip them into a saucepan, whisk in the garlic seasoning and the oil, and let it bubble gently over low-medium heat for about 5 minutes, stirring often, until a little thicker. Let it cool; it keeps 3 days in the fridge.
-2. For the dough, stir the flour, cornmeal, yeast, xanthan gum and honey together in a large bowl (or in a stand mixer with the paddle on low). Pour in the warm water and the oil and mix until a wet dough comes together, then beat hard, by hand with a wooden spoon or at medium to medium-high speed, until it looks like a thick, sticky batter.
+2. For the dough, stir the flour, cornmeal, yeast, xanthan gum and sugar together in a large bowl (or in a stand mixer with the paddle on low). Pour in the warm water and the oil and mix until a wet dough comes together, then beat hard, by hand with a wooden spoon or at medium to medium-high speed, until it looks like a thick, sticky batter.
 3. Scrape the dough into a lightly oiled bowl, turn it to coat, cover tightly and leave somewhere warm and still for about 2 hours, until clearly risen. Knock it back, cover again and give it a second rise of 45 minutes to an hour, while you prepare the toppings and the grill.
 4. Build a hot hardwood charcoal fire with the coals banked on one side, the grate about 7.5 to 10 cm above them. It is ready once all the coals are covered in grey ash.
 5. Put a small piece of dough on a floured baking sheet and press it out with floured fingers and palms into a very thin round about 15 to 17 cm across; an uneven shape is fine, but keep the edge as thin as the middle and the dough just sturdy enough to lift.

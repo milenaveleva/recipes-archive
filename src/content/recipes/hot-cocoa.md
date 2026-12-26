@@ -26,13 +26,13 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: boiled
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 480 ml oat milk, unsweetened
@@ -56,27 +56,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 73
-    energyKj: 304
+    energyKcal: 79
+    energyKj: 330
     protein_g: 1.5
     fat_g: 1.9
     satFat_g: 0.5
-    carbs_g: 12.7
-    fiber_g: 0.7
-    sugar_g: 6.4
+    carbs_g: 14.2
+    fiber_g: 0.6
+    sugar_g: 7.9
     sodium_mg: 44
-    availableCarb_g: 12
+    availableCarb_g: 13.6
   glycemic:
     gi: 67
-    gl: 8
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: D
-    points: 7
+    grade: E
+    points: 10
     category: beverage
     version: "2023"
     coverage: 1
@@ -85,61 +85,63 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 12
-    nr: 23.7
-    lim: 11.7
+    nrf: 7.1
+    nr: 21.7
+    lim: 14.6
     penalties:
-      satFat: 3.7
-      freeSugar: 5.3
-      sodium: 2.6
+      satFat: 3.5
+      freeSugar: 8.7
+      sodium: 2.4
     coverage: 1
     energySources:
       - name: "oat milk"
-        pct: 75
+        pct: 69
+      - name: "sugar"
+        pct: 17
       - name: "cocoa powder"
-        pct: 15
-      - name: "honey"
-        pct: 10
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 16
     manganese: 12
   processing:
-    minimallyProcessedPct: 25
-    ultraProcessedPct: 75
+    minimallyProcessedPct: 30.9
+    ultraProcessedPct: 69.1
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.953
+    load: 0.28
+    estimatedShare: 0
     ratios:
       oligos: 0.28
-      fructose: 0.813
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.044
       gos_g: 0.04
-      excessFructose_g: 0.122
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.084
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -152,7 +154,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. In a saucepan, whisk the cocoa and honey with a splash of the milk to a smooth paste, then gradually whisk in the rest of the milk.
+1. In a saucepan, whisk the cocoa and sugar with a splash of the milk to a smooth paste, then gradually whisk in the rest of the milk.
 2. Heat over low to medium heat, whisking now and then, until it is steaming hot and just starting to simmer.
 3. Stir in the vanilla, pour into cups and drink it straight away.
 4. For a mint version, use a drop of peppermint extract in place of the vanilla. Doubling the cocoa and sugar gives a richer cup.

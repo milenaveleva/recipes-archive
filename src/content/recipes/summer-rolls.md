@@ -16,13 +16,13 @@ course: Appetizer
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Sweet Chili Sauce
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 5 tbsp water
@@ -128,14 +128,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 1½ tbsp honey
+  - raw: 3 tbsp sugar
     group: Hoisin Dipping Sauce
-    quantity: 1.5
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp smooth peanut butter
@@ -257,27 +257,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 168
-    energyKj: 702
-    protein_g: 5.8
+    energyKcal: 200
+    energyKj: 838
+    protein_g: 5.7
     fat_g: 1.3
     satFat_g: 0.3
-    carbs_g: 34.8
-    fiber_g: 1.1
-    sugar_g: 13.7
+    carbs_g: 42.6
+    fiber_g: 1
+    sugar_g: 21.5
     sodium_mg: 490
-    availableCarb_g: 33.7
+    availableCarb_g: 41.5
   glycemic:
-    gi: 55
-    gl: 18
-    giBand: low
-    glBand: medium
+    gi: 58
+    gl: 24
+    giBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 71
+    measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -288,21 +288,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 7.9
-    nr: 36.1
-    lim: 28.2
+    nrf: -1.6
+    nr: 29.9
+    lim: 31.4
     penalties:
-      satFat: 0.9
-      freeSugar: 14.7
-      sodium: 12.7
-    coverage: 0.83
+      satFat: 0.7
+      freeSugar: 20.1
+      sodium: 10.6
+    coverage: 0.84
     energySources:
+      - name: "sugar"
+        pct: 39
       - name: "brown rice vermicelli"
-        pct: 30
-      - name: "honey"
-        pct: 27
+        pct: 25
       - name: "rice paper wrappers"
-        pct: 19
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -311,28 +311,30 @@ nutrition:
     vitB12: 16
     selenium: 11
   processing:
-    minimallyProcessedPct: 97.5
+    minimallyProcessedPct: 97.9
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 6.014
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.324
+    estimatedShare: 0.34
     ratios:
-      oligos: 0.848
-      fructose: 5.409
-      polyols: 0.181
+      oligos: 0.324
+      fructose: 0.306
+      polyols: 0.164
       lactose: 0
     perServing:
-      fructan_g: 0.159
-      gos_g: 0.019
-      excessFructose_g: 0.811
+      fructan_g: 0.061
+      gos_g: 0.012
+      excessFructose_g: 0.046
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0.033
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.155
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -357,9 +359,9 @@ updatedAt: "2026-12-26"
 
 ## Method
 
-1. Sweet chilli sauce: stir the honey, water and sambal oelek together in a small pan and boil over medium-high heat until the honey dissolves. Off the heat, whisk in the rice vinegar and lime juice and leave to cool.
+1. Sweet chilli sauce: stir the sugar, water and sambal oelek together in a small pan and boil over medium-high heat until the sugar dissolves. Off the heat, whisk in the rice vinegar and lime juice and leave to cool.
 2. Pickled carrots: in a non-reactive bowl, whisk the rice vinegar, water, soy sauce and sesame oil. Add the carrot matchsticks and leave them for 5 to 10 minutes while you prepare everything else.
-3. Hoisin dip: whisk the soy sauce, honey, peanut butter, mirin and ginger together in a small bowl. It can be made a day ahead and chilled.
+3. Hoisin dip: whisk the soy sauce, sugar, peanut butter, mirin and ginger together in a small bowl. It can be made a day ahead and chilled.
 4. Bring a large pot of water to the boil, add the vermicelli and cook for about 3 minutes after it returns to the boil, until tender but with a little bite. Drain.
 5. Lay out all the fillings within reach. Dip one rice paper in lukewarm water just until it softens, then lay it flat on a smooth plate. Place three prawn halves a quarter of the way down from the top edge, add a lettuce leaf, then some herbs, drained carrot, cucumber, cabbage, spring onion greens and a small bundle of noodles.
 6. Fold the top of the wrapper over the filling, tuck in both sides and roll it up snugly. Press gently and set it on a platter, seam side down. Repeat with the rest.

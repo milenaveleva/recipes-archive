@@ -24,6 +24,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 4 whole-wheat tortillas
     quantity: 4
     item: whole-wheat tortillas
@@ -190,20 +191,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.049
+    load: 17.644
+    estimatedShare: 0.005
     ratios:
-      oligos: 19.237
-      fructose: 0.059
+      oligos: 17.644
+      fructose: 0.05
       polyols: 1.341
       lactose: 0.225
     perServing:
-      fructan_g: 3.345
-      gos_g: 1.201
-      excessFructose_g: 0.009
+      fructan_g: 3.104
+      gos_g: 0.974
+      excessFructose_g: 0.008
       lactose_g: 0.225
       sorbitol_g: 0.268
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.579
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -33,6 +33,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 plum tomato
     quantity: 1
     item: plum tomato
@@ -219,20 +220,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.637
+    load: 6.582
+    estimatedShare: 0
     ratios:
-      oligos: 5.91
-      fructose: 6.678
+      oligos: 5.501
+      fructose: 6.582
       polyols: 0
       lactose: 0.009
     perServing:
-      fructan_g: 1.043
-      gos_g: 0.521
-      excessFructose_g: 1.002
+      fructan_g: 0.977
+      gos_g: 0.466
+      excessFructose_g: 0.987
       lactose_g: 0.009
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.439
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

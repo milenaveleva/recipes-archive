@@ -41,38 +41,38 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: raw
-  - raw: 120 ml honey
+  - raw: 120 ml maple syrup
     quantity: 120
     unit: ml
-    item: honey
-    grams: 171.9
+    item: maple syrup
+    grams: 162.3
     milliliters: 120
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 103
-    energyKj: 430
+    energyKcal: 98
+    energyKj: 409
     protein_g: 0.9
     fat_g: 7.2
     satFat_g: 4.3
-    carbs_g: 9.7
+    carbs_g: 8
     fiber_g: 1.2
-    sugar_g: 7.7
-    sodium_mg: 2
-    availableCarb_g: 8.5
+    sugar_g: 5.5
+    sodium_mg: 3
+    availableCarb_g: 6.8
   glycemic:
-    gi: 61
-    gl: 5
-    giBand: medium
+    gi: 55
+    gl: 4
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 80
   nutriScore:
     grade: E
-    points: 22
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -83,48 +83,51 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -17.8
-    nr: 16.9
-    lim: 34.7
+    nrf: -13.4
+    nr: 18.7
+    lim: 32.1
     penalties:
-      satFat: 20.9
-      freeSugar: 13.7
+      satFat: 22
+      freeSugar: 10
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "cacao butter"
-        pct: 55
-      - name: "honey"
-        pct: 25
+        pct: 58
+      - name: "maple syrup"
+        pct: 22
       - name: "raw cacao powder"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 19
+    manganese: 18
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.217
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.261
+    estimatedShare: 0
     ratios:
       oligos: 0.008
-      fructose: 1.213
+      fructose: 0.261
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.002
       gos_g: 0
-      excessFructose_g: 0.485
+      excessFructose_g: 0.039
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.041
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -147,7 +150,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Line a rimmed baking tray with baking paper and spread the pomegranate seeds over it in a roughly 30 cm square.
-2. Melt the cacao butter gently in a small pan over low heat. Off the heat, whisk in the cacao powder and honey until glossy and completely smooth.
+2. Melt the cacao butter gently in a small pan over low heat. Off the heat, whisk in the cacao powder and syrup until glossy and completely smooth.
 3. Straight away, pour the chocolate over the seeds and spread it with a spatula to cover the square evenly.
 4. Chill for about an hour, until firm, then snap it into pieces of 2.5–7.5 cm.
 5. Keep the bark in a sealed container in the fridge and eat it within 3 to 5 days, while the seeds are still fresh.

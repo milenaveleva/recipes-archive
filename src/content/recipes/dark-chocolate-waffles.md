@@ -51,12 +51,12 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
-  - raw: 41 g honey
-    quantity: 41
+  - raw: 54 g light brown sugar
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp baking powder
@@ -105,27 +105,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 218
-    energyKj: 913
+    energyKcal: 225
+    energyKj: 943
     protein_g: 3.8
     fat_g: 12.1
     satFat_g: 1.5
-    carbs_g: 24.2
+    carbs_g: 25.9
     fiber_g: 1.3
-    sugar_g: 4.5
-    sodium_mg: 199
-    availableCarb_g: 22.9
+    sugar_g: 6.1
+    sodium_mg: 200
+    availableCarb_g: 24.6
   glycemic:
     gi: 65
-    gl: 15
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 79
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -136,19 +136,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.5
-    nr: 23.6
-    lim: 10
+    nrf: 11.6
+    nr: 22.8
+    lim: 11.2
     penalties:
-      satFat: 3.4
-      freeSugar: 2.6
-      sodium: 4
+      satFat: 3.3
+      freeSugar: 4
+      sodium: 3.8
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 39
+        pct: 38
       - name: "brown rice flour"
-        pct: 36
+        pct: 34
       - name: "oat milk"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
@@ -160,32 +160,33 @@ nutrition:
     copper: 15
     vitB6: 10
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 8.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.286
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.142
+    estimatedShare: 0
     ratios:
-      oligos: 0.17
-      fructose: 1.201
+      oligos: 0.142
+      fructose: 0.019
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.02
-      gos_g: 0.03
-      excessFructose_g: 0.18
+      fructan_g: 0.016
+      gos_g: 0.027
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.045
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -210,7 +211,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 95 °C (200 °F) with a rack in the middle, and stand a wire rack inside a rimmed baking sheet for holding the cooked waffles.
 2. Stir the lemon juice into the milk and leave it for about 5 minutes until it thickens slightly.
-3. In a large bowl, whisk the flour, cocoa, honey, baking powder and baking soda. Hollow out the centre, pour in the eggs, soured milk, oil and vanilla, and whisk until the batter is completely smooth.
+3. In a large bowl, whisk the flour, cocoa, brown sugar, baking powder and baking soda. Hollow out the centre, pour in the eggs, soured milk, oil and vanilla, and whisk until the batter is completely smooth.
 4. Get the waffle iron very hot and brush or spray it lightly with oil. Cook the batter in batches until each waffle is done all the way through, then move them to the rack in the oven to stay warm.
 5. Serve warm with your choice of toppings.
 6. Black cocoa gives the darkest colour and flavour; Dutch-processed cocoa also works.

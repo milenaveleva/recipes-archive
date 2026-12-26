@@ -83,6 +83,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 10 g fresh parsley
     quantity: 10
     unit: g
@@ -167,23 +168,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.608
+    load: 6.276
+    estimatedShare: 0.405
     ratios:
-      oligos: 7.155
-      fructose: 0.772
-      polyols: 0.133
+      oligos: 6.276
+      fructose: 1.144
+      polyols: 0.143
       lactose: 0
     perServing:
-      fructan_g: 0.749
-      gos_g: 1.304
-      excessFructose_g: 0.116
+      fructan_g: 0.609
+      gos_g: 1.183
+      excessFructose_g: 0.172
       lactose_g: 0
-      sorbitol_g: 0.027
+      sorbitol_g: 0.029
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.992
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-22"
   dataSources:
     - USDA FoodData Central

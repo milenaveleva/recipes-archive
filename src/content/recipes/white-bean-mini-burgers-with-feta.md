@@ -33,6 +33,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 eggs
     group: Main ingredients
     quantity: 2
@@ -238,20 +239,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.905
+    load: 21.885
+    estimatedShare: 0
     ratios:
-      oligos: 23.854
-      fructose: 1.427
+      oligos: 21.885
+      fructose: 1.414
       polyols: 0.059
       lactose: 2.616
     perServing:
-      fructan_g: 4.357
-      gos_g: 1.107
-      excessFructose_g: 0.214
+      fructan_g: 4.043
+      gos_g: 0.843
+      excessFructose_g: 0.212
       lactose_g: 2.616
       sorbitol_g: 0.012
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 7.726
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

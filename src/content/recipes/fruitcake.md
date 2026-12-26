@@ -113,12 +113,12 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 98 g honey
-    quantity: 98
+  - raw: 131 g sugar
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 0.5 tsp ground cinnamon
@@ -139,27 +139,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 100
-    energyKj: 419
+    energyKcal: 104
+    energyKj: 437
     protein_g: 0.8
     fat_g: 3.6
     satFat_g: 0.5
-    carbs_g: 17
+    carbs_g: 18.1
     fiber_g: 0.9
-    sugar_g: 13.1
+    sugar_g: 14.1
     sodium_mg: 8
-    availableCarb_g: 16.1
+    availableCarb_g: 17.1
   glycemic:
-    gi: 61
-    gl: 10
+    gi: 62
+    gl: 11
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 56
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 1
@@ -174,15 +174,15 @@ nutrition:
     nr: 17.1
     lim: 20.5
     penalties:
-      satFat: 2.3
-      freeSugar: 17.8
-      sodium: 0.4
+      satFat: 2.2
+      freeSugar: 19.1
+      sodium: 0.3
     coverage: 1
     energySources:
       - name: "candied mixed citrus peel"
-        pct: 24
+        pct: 23
       - name: "extra virgin olive oil"
-        pct: 16
+        pct: 15
       - name: "pecans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
@@ -190,28 +190,30 @@ nutrition:
   micronutrients:
     manganese: 12
   processing:
-    minimallyProcessedPct: 76.4
-    ultraProcessedPct: 23.6
+    minimallyProcessedPct: 77.4
+    ultraProcessedPct: 22.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.094
+    load: 1.337
+    estimatedShare: 0.021
     ratios:
       oligos: 0.102
-      fructose: 2.019
+      fructose: 1.312
       polyols: 0.024
       lactose: 0
     perServing:
       fructan_g: 0.019
       gos_g: 0.007
-      excessFructose_g: 0.303
+      excessFructose_g: 0.197
       lactose_g: 0
       sorbitol_g: 0.005
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.228
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -241,6 +243,6 @@ createdAt: "2026-12-25"
 
 1. Mix all the candied and dried fruit in a large bowl, pour over the honey and orange juice and stir. Cover and leave at room temperature overnight to plump up, or speed things up by microwaving on high for 2 minutes, stirring and letting it cool.
 2. Heat the oven to 165°C (325°F) and grease 48 mini-muffin cups (four 12-cup tins).
-3. In a bowl, stir the flour and baking soda together, then mix in the pecans. In a stand mixer with the paddle, beat the olive oil on medium-high for about 2 minutes until creamy, add the honey gradually and beat for 3 minutes more until light, scraping down the bowl as needed, then beat in the cinnamon. Add the eggs one by one, beating well after each.
+3. In a bowl, stir the flour and baking soda together, then mix in the pecans. In a stand mixer with the paddle, beat the olive oil on medium-high for about 2 minutes until creamy, add the sugar gradually and beat for 3 minutes more until light, scraping down the bowl as needed, then beat in the cinnamon. Add the eggs one by one, beating well after each.
 4. Stop the mixer, add about a third of the flour mixture, then mix on low while adding the rest, just until combined. Beat in the soaked fruit with any liquid. Fill each cup right to the top, as the batter barely rises.
 5. Bake for about 25 minutes, until pale golden and a skewer pushed into the centre of one comes out clean. Leave in the tins for a couple of minutes, then run a small spatula around each cake and turn them out to cool completely on a rack. Store in an airtight tin.

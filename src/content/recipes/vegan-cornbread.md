@@ -71,12 +71,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp baking powder
@@ -108,27 +108,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 107
-    energyKj: 447
+    energyKcal: 113
+    energyKj: 474
     protein_g: 1.6
     fat_g: 3.4
     satFat_g: 0.5
-    carbs_g: 18.4
+    carbs_g: 19.9
     fiber_g: 1.3
-    sugar_g: 2.9
-    sodium_mg: 101
-    availableCarb_g: 17.1
+    sugar_g: 4.4
+    sodium_mg: 100
+    availableCarb_g: 18.7
   glycemic:
-    gi: 61
-    gl: 10
+    gi: 62
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 55
+    measuredGiPct: 59
   nutriScore:
     grade: C
-    points: 5
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -139,52 +139,53 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 13.4
-    nr: 24.7
-    lim: 11.2
+    nrf: 9.8
+    nr: 23.1
+    lim: 13.3
     penalties:
-      satFat: 2.4
-      freeSugar: 4.8
-      sodium: 4.1
+      satFat: 2.2
+      freeSugar: 7.2
+      sodium: 3.9
     coverage: 1
     energySources:
       - name: "fine yellow cornmeal"
-        pct: 35
+        pct: 33
       - name: "brown rice flour"
-        pct: 31
+        pct: 29
       - name: "olive oil"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 19
   processing:
-    minimallyProcessedPct: 97.1
-    ultraProcessedPct: 2.9
+    minimallyProcessedPct: 97.2
+    ultraProcessedPct: 2.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.432
+    load: 0.047
+    estimatedShare: 0.324
     ratios:
-      oligos: 0.064
-      fructose: 0.4
+      oligos: 0.047
+      fructose: 0.007
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.008
-      gos_g: 0.011
-      excessFructose_g: 0.16
+      fructan_g: 0.005
+      gos_g: 0.009
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.015
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -205,6 +206,6 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 200°C (400°F) with a shelf in the middle and oil a 20 cm square metal baking tin.
 2. Stir the lemon juice into the almond milk and leave it for 5 minutes. In a small bowl, whisk the warm water with the egg replacer.
-3. Whisk the cornmeal, flour, honey, baking powder and baking soda together in a large bowl. In another bowl, whisk the soured almond milk, the egg replacer mixture and the olive oil, then pour the wet mix into the dry and whisk only until no streaks remain.
+3. Whisk the cornmeal, flour, sugar, baking powder and baking soda together in a large bowl. In another bowl, whisk the soured almond milk, the egg replacer mixture and the olive oil, then pour the wet mix into the dry and whisk only until no streaks remain.
 4. Spread the batter evenly in the tin and bake for 20 to 25 minutes, until a skewer pushed into the middle comes out clean.
 5. Cool in the tin on a rack for 5 minutes, then cut into 16 squares and serve warm if you can. Once cold it keeps in an airtight box for 2 days, or wrapped well in the freezer for a month.

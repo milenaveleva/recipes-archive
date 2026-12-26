@@ -125,14 +125,14 @@ ingredients:
     fdcId: 171016
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tsp maple syrup
     group: Sauce
     quantity: 1
     unit: tsp
-    item: honey
-    grams: 7.1
+    item: maple syrup
+    grams: 6.7
     milliliters: 4.92892
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp sriracha
@@ -163,14 +163,14 @@ nutrition:
     protein_g: 36.3
     fat_g: 34.1
     satFat_g: 5.5
-    carbs_g: 90.5
+    carbs_g: 89.2
     fiber_g: 9.2
-    sugar_g: 15.4
-    sodium_mg: 689
-    availableCarb_g: 81.3
+    sugar_g: 13.6
+    sodium_mg: 690
+    availableCarb_g: 80
   glycemic:
-    gi: 52
-    gl: 42
+    gi: 51
+    gl: 41
     giBand: low
     glBand: high
     glBasis: meal
@@ -193,8 +193,8 @@ nutrition:
     nr: 46.6
     lim: 9.1
     penalties:
-      satFat: 3.5
-      freeSugar: 1.7
+      satFat: 3.6
+      freeSugar: 1.3
       sodium: 3.9
     coverage: 1
     energySources:
@@ -207,7 +207,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 99
+    manganese: 108
     copper: 80
     calcium: 60
     vitA: 51
@@ -217,6 +217,7 @@ nutrition:
     vitK: 36
     selenium: 35
     phosphorus: 34
+    riboflavin: 33
     thiamin: 30
     niacin: 30
     iron: 30
@@ -225,30 +226,32 @@ nutrition:
     riboflavin: 27
     vitB6: 26
     pantothenicAcid: 21
-    potassium: 19
+    potassium: 20
   processing:
-    minimallyProcessedPct: 79.7
+    minimallyProcessedPct: 79.6
     ultraProcessedPct: 0.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.033
+    load: 2.92
+    estimatedShare: 0.534
     ratios:
-      oligos: 3.575
-      fructose: 3.945
-      polyols: 0.3
+      oligos: 2.92
+      fructose: 1.488
+      polyols: 0.5
       lactose: 0
     perServing:
-      fructan_g: 0.55
-      gos_g: 0.362
-      excessFructose_g: 0.592
+      fructan_g: 0.431
+      gos_g: 0.346
+      excessFructose_g: 0.223
       lactose_g: 0
       sorbitol_g: 0.02
       mannitol_g: 0.1
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.12
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -273,6 +276,6 @@ createdAt: "2026-12-22"
 
 1. Cook the noodles as directed on the packet, drain and set aside.
 2. Heat the oil in a small frying pan and fry the tofu for about 5 minutes, turning, until browned on all sides.
-3. Whisk the peanut butter, soy sauce, sesame oil, honey, sriracha and water together, adding a little more water for a runnier sauce.
+3. Whisk the peanut butter, soy sauce, sesame oil, maple syrup, sriracha and water together, adding a little more water for a runnier sauce.
 4. Arrange the noodles, cabbage, carrot, edamame and tofu in a bowl.
 5. Spoon the sauce over and finish with the peanuts and spring onion greens.

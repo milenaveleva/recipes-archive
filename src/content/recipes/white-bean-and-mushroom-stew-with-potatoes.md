@@ -167,6 +167,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 90 g frozen green peas
     quantity: 90
     unit: g
@@ -281,20 +282,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 18.235
+    load: 14.772
+    estimatedShare: 0.167
     ratios:
-      oligos: 15.376
-      fructose: 0.51
-      polyols: 5.206
+      oligos: 14.772
+      fructose: 0.502
+      polyols: 9.89
       lactose: 0
     perServing:
-      fructan_g: 2.917
-      gos_g: 0.434
-      excessFructose_g: 0.077
+      fructan_g: 2.824
+      gos_g: 0.352
+      excessFructose_g: 0.075
       lactose_g: 0
       sorbitol_g: 0.104
       mannitol_g: 1.978
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.334
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

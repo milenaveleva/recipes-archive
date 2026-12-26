@@ -116,6 +116,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 tsp sriracha
     quantity: 2
     unit: tsp
@@ -237,20 +238,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.42
+    load: 13.334
+    estimatedShare: 0.293
     ratios:
-      oligos: 13.811
-      fructose: 1.147
-      polyols: 0.07
+      oligos: 13.334
+      fructose: 1.496
+      polyols: 0.074
       lactose: 0
     perServing:
-      fructan_g: 2.311
-      gos_g: 0.788
-      excessFructose_g: 0.172
+      fructan_g: 2.234
+      gos_g: 0.727
+      excessFructose_g: 0.224
       lactose_g: 0
-      sorbitol_g: 0.014
+      sorbitol_g: 0.015
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.201
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -37,13 +37,13 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Peach Syrup
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 2880 ml black tea, brewed and chilled
@@ -68,24 +68,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 30
-    energyKj: 125
+    energyKcal: 45
+    energyKj: 187
     protein_g: 0.2
     fat_g: 0
     satFat_g: 0
-    carbs_g: 8
+    carbs_g: 11.5
     fiber_g: 0.3
-    sugar_g: 7.2
+    sugar_g: 10.8
     sodium_mg: 8
-    availableCarb_g: 7.6
+    availableCarb_g: 11.2
   glycemic:
-    gi: 58
-    gl: 4
+    gi: 63
+    gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 83
   nutriScore:
     grade: C
     points: 3
@@ -99,21 +99,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.5
-    nr: 31.2
-    lim: 39.7
+    nrf: -22.4
+    nr: 20
+    lim: 42.5
     penalties:
       satFat: 0.1
-      freeSugar: 38.4
-      sodium: 1.2
+      freeSugar: 41.6
+      sodium: 0.8
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 71
+      - name: "sugar"
+        pct: 81
       - name: "peaches"
-        pct: 23
-      - name: "black tea"
-        pct: 6
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -124,28 +122,30 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.776
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.338
+    estimatedShare: 1
     ratios:
       oligos: 0.338
-      fructose: 2.422
-      polyols: 0.185
+      fructose: 0
+      polyols: 0.262
       lactose: 0
     perServing:
       fructan_g: 0.067
       gos_g: 0.001
-      excessFructose_g: 0.363
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0.053
       mannitol_g: 0.022
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.142
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -158,7 +158,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Wash, pit and chop the peaches; you need 400 g of fruit. Put them in a non-reactive saucepan with the water and honey, stir and heat gently over medium heat until bubbling. Let it bubble softly for 5 minutes, stirring now and then, then take off the heat and leave to steep for 30 minutes.
+1. Wash, pit and chop the peaches; you need 400 g of fruit. Put them in a non-reactive saucepan with the water and sugar, stir and heat gently over medium heat until bubbling. Let it bubble softly for 5 minutes, stirring now and then, then take off the heat and leave to steep for 30 minutes.
 2. Mash the fruit as finely as you can with a potato masher, then push it through a fine sieve set over a bowl with a spatula, pressing hard to get out as much purée as possible. Discard the solids, or stir them into porridge or yogurt.
-3. You should have just under 480 ml of honey; it keeps in a sealed container in the fridge for up to a week.
-4. For each drink, fill a glass with ice, pour in about 180 ml of chilled tea and stir in about 2 tablespoons of the peach honey. Serve straight away.
+3. You should have just under 480 ml of syrup; it keeps in a sealed container in the fridge for up to a week.
+4. For each drink, fill a glass with ice, pour in about 180 ml of chilled tea and stir in about 2 tablespoons of the peach syrup. Serve straight away.

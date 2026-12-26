@@ -86,6 +86,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 105 g frozen corn, thawed
     group: For the salad
     quantity: 105
@@ -200,23 +201,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.587
+    load: 5.032
+    estimatedShare: 0.129
     ratios:
-      oligos: 5.461
+      oligos: 5.032
       fructose: 1.587
       polyols: 0.665
       lactose: 0
     perServing:
-      fructan_g: 1.043
-      gos_g: 0.234
+      fructan_g: 0.975
+      gos_g: 0.173
       excessFructose_g: 0.238
       lactose_g: 0
       sorbitol_g: 0.133
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.519
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

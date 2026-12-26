@@ -80,11 +80,11 @@ ingredients:
     fdcId: 168409
     matchConfidence: medium
     cooking: raw
-  - raw: 122 g plain yogurt
+  - raw: 122 g lactose-free plain yogurt
     group: Yogurt dill sauce
     quantity: 122
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 122
     fdcId: 81013025
     matchConfidence: high
@@ -184,7 +184,7 @@ nutrition:
     energySources:
       - name: "salmon fillet"
         pct: 91
-      - name: "plain yogurt"
+      - name: "lactose-free plain yogurt"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -207,23 +207,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.991
+    load: 0.318
+    estimatedShare: 0.001
     ratios:
-      oligos: 0.264
-      fructose: 0.325
+      oligos: 0.162
+      fructose: 0.318
       polyols: 0.192
-      lactose: 0.601
+      lactose: 0
     perServing:
-      fructan_g: 0.051
+      fructan_g: 0.032
       gos_g: 0.001
-      excessFructose_g: 0.049
-      lactose_g: 0.601
+      excessFructose_g: 0.048
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.038
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.119
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

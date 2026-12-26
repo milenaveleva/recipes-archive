@@ -38,6 +38,10 @@ export interface DraftIngredient {
   prep?: Prep;
   /** Cooking water kept in the dish or poured off (FODMAP retention). */
   liquid?: 'kept' | 'drained';
+  /** The pulse was bought canned (stored as its dry equivalent; FODMAP retention). */
+  canned?: boolean;
+  /** An excluded aromatic simmered in the dish's liquid: counted by the FODMAP estimate. */
+  infused?: boolean;
 }
 
 export interface DraftNutrition {
@@ -200,6 +204,8 @@ function cleanIngredient(ing: DraftIngredient): Record<string, unknown> {
   if (ing.starchForm) out.starchForm = ing.starchForm;
   if (ing.prep) out.prep = ing.prep;
   if (ing.liquid) out.liquid = ing.liquid;
+  if (ing.canned) out.canned = true;
+  if (ing.infused) out.infused = true;
   return out;
 }
 

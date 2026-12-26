@@ -59,13 +59,13 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 1 tsp honey
+  - raw: 1 tbsp powdered sugar
     quantity: 1
-    unit: tsp
-    item: honey
-    grams: 5.9
-    milliliters: 4.92892
-    fdcId: 169640
+    unit: tbsp
+    item: powdered sugar
+    grams: 6.3
+    milliliters: 14.7868
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 75 g blueberries, to serve
@@ -90,13 +90,13 @@ nutrition:
     sodium_mg: 47
     availableCarb_g: 19.7
   glycemic:
-    gi: 63
-    gl: 12
+    gi: 64
+    gl: 13
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 2
@@ -115,14 +115,14 @@ nutrition:
     lim: 7.4
     penalties:
       satFat: 4.7
-      freeSugar: 1.5
+      freeSugar: 1.9
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 37
+        pct: 36
       - name: "extra virgin olive oil"
-        pct: 26
+        pct: 25
       - name: "eggs"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
@@ -136,32 +136,33 @@ nutrition:
     riboflavin: 10
     vitB6: 10
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 92.3
+    ultraProcessedPct: 7.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.708
+    load: 0.141
+    estimatedShare: 0
     ratios:
       oligos: 0.114
-      fructose: 0.651
+      fructose: 0.141
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0.021
-      excessFructose_g: 0.098
+      excessFructose_g: 0.021
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.055
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -187,4 +188,4 @@ createdAt: "2026-12-25"
 2. Beat the eggs thoroughly in a bowl, then whisk in the milk and flour until smooth.
 3. Heat the olive oil in a 25 to 30 cm ovenproof skillet (cast iron holds the heat best) and tilt the pan so the fat coats the base and sides. Pour in the batter and put the pan straight into the oven.
 4. Lower the temperature to 220°C and bake for 12 to 15 minutes, until puffed high and golden brown.
-5. Take it out, sprinkle at once with lemon juice and dust with honey, and serve straight away with the berries.
+5. Take it out, sprinkle at once with lemon juice and dust with powdered sugar, and serve straight away with the berries.

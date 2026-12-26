@@ -25,12 +25,12 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
-  - raw: 668 g honey
-    quantity: 668
+  - raw: 891 g sugar
+    quantity: 891
     unit: g
-    item: honey
-    grams: 668
-    fdcId: 169640
+    item: sugar
+    grams: 891
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 2.5 kg fresh rhubarb stalks, chopped
@@ -55,27 +55,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 96
-    energyKj: 400
-    protein_g: 0.6
+    energyKcal: 155
+    energyKj: 647
+    protein_g: 0.5
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 25.3
-    fiber_g: 1
-    sugar_g: 23.4
-    sodium_mg: 4
-    availableCarb_g: 24.3
+    carbs_g: 39.5
+    fiber_g: 0.9
+    sugar_g: 37.6
+    sodium_mg: 3
+    availableCarb_g: 38.5
   glycemic:
-    gi: 58
-    gl: 14
+    gi: 63
+    gl: 24
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 96
   nutriScore:
     grade: C
-    points: 5
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -86,19 +86,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -28
-    nr: 20.2
-    lim: 48.2
+    nrf: -36.7
+    nr: 11.5
+    lim: 48.1
     penalties:
       satFat: 0.1
-      freeSugar: 47.8
-      sodium: 0.2
+      freeSugar: 47.9
+      sodium: 0.1
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 89
+      - name: "sugar"
+        pct: 93
       - name: "fresh rhubarb stalks"
-        pct: 11
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -109,29 +109,31 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.625
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.026
+    estimatedShare: 1
     ratios:
       oligos: 0.026
-      fructose: 3.611
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0
-      excessFructose_g: 1.445
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.005
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -144,7 +146,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Stir the water and honey together in a large pot, then add the rhubarb and ginger.
+1. Stir the water and sugar together in a large pot, then add the rhubarb and ginger.
 2. Cover and bring to a simmer, then cook for 20 to 25 minutes, stirring once or twice, until the rhubarb has completely broken down.
-3. Let it cool a little, then pour it through a fine sieve, pressing lightly on the pulp. Bottle the honey and keep it in the fridge for up to 2 weeks.
+3. Let it cool a little, then pour it through a fine sieve, pressing lightly on the pulp. Bottle the syrup and keep it in the fridge for up to 2 weeks.
 4. To serve, pour a measure over ice and top up with sparkling water or cold tea.

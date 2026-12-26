@@ -15,19 +15,19 @@ course: Condiment
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 1 tbsp garlic seasoning
+  - raw: 1 tbsp low-FODMAP garlic seasoning
     quantity: 1
     unit: tbsp
-    item: garlic seasoning
+    item: low-FODMAP garlic seasoning
     milliliters: 14.7868
     fdcId: 93000519
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tbsp onion seasoning
+  - raw: 1 tbsp low-FODMAP onion seasoning
     quantity: 1
     unit: tbsp
-    item: onion seasoning
+    item: low-FODMAP onion seasoning
     grams: 7.2
     milliliters: 14.7868
     fdcId: 9000112
@@ -79,13 +79,13 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp honey
-    quantity: 0.5
+  - raw: 1 tsp dark brown sugar
+    quantity: 1
     unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
+    item: dark brown sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 168833
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cumin
@@ -136,26 +136,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 3
-    energyKj: 12
+    energyKj: 14
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 0.6
+    carbs_g: 0.7
     fiber_g: 0.2
     sugar_g: 0.2
-    sodium_mg: 0
-    availableCarb_g: 0.3
+    sodium_mg: 1
+    availableCarb_g: 0.4
   glycemic:
-    gi: 57
+    gi: 59
     gl: 0
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 36
+    measuredGiPct: 50
   nutriScore:
-    grade: B
-    points: 1
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 0.99
@@ -165,23 +165,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.002
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 158
-    nr: 171.1
-    lim: 13
+    nrf: 137.5
+    nr: 154.2
+    lim: 16.7
     penalties:
-      satFat: 5
-      freeSugar: 7.3
+      satFat: 4.5
+      freeSugar: 11.5
       sodium: 0.7
     coverage: 1
     energySources:
+      - name: "dark brown sugar"
+        pct: 22
       - name: "smoked paprika"
-        pct: 18
+        pct: 17
       - name: "ground cayenne pepper"
-        pct: 16
-      - name: "honey"
-        pct: 13
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -193,10 +193,11 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.03
+    load: 0.069
+    estimatedShare: 0.141
     ratios:
       oligos: 0.002
-      fructose: 0.021
+      fructose: 0.061
       polyols: 0.008
       lactose: 0
     perServing:
@@ -206,7 +207,8 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.011
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

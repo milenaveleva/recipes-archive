@@ -35,28 +35,28 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp honey
-    quantity: 0.5
-    unit: tsp
-    item: honey
-    grams: 3.1
-    milliliters: 2.46446
-    fdcId: 169640
-    matchConfidence: high
-    cooking: raw
-  - raw: 1 tsp garlic seasoning
+  - raw: 1 tsp sugar
     quantity: 1
     unit: tsp
-    item: garlic seasoning
+    item: sugar
+    grams: 4.6
+    milliliters: 4.92892
+    fdcId: 169655
+    matchConfidence: high
+    cooking: raw
+  - raw: 1 tsp low-FODMAP garlic seasoning
+    quantity: 1
+    unit: tsp
+    item: low-FODMAP garlic seasoning
     milliliters: 4.92892
     fdcId: 93000519
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 1 tsp onion seasoning
+  - raw: 1 tsp low-FODMAP onion seasoning
     quantity: 1
     unit: tsp
-    item: onion seasoning
+    item: low-FODMAP onion seasoning
     grams: 2.4
     milliliters: 4.92892
     fdcId: 9000112
@@ -76,16 +76,16 @@ nutrition:
     sodium_mg: 0
     availableCarb_g: 0.2
   glycemic:
-    gi: 45
+    gi: 49
     gl: 0
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 24
+    measuredGiPct: 37
   nutriScore:
     grade: A
-    points: -6
+    points: -5
     category: general
     version: "2023"
     coverage: 1
@@ -97,21 +97,21 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 117
-    nr: 128.3
-    lim: 11.3
+    nrf: 95
+    nr: 111.2
+    lim: 16.2
     penalties:
-      satFat: 1.9
-      freeSugar: 9.2
-      sodium: 0.3
+      satFat: 1.6
+      freeSugar: 14.4
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "black pepper"
-        pct: 62
+        pct: 54
+      - name: "sugar"
+        pct: 28
       - name: "dried lemon peel"
-        pct: 21
-      - name: "honey"
-        pct: 17
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -123,26 +123,28 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.008
+    load: 0.002
+    estimatedShare: 0
     ratios:
       oligos: 0.002
-      fructose: 0.007
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.003
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

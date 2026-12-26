@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 g potatoes
     group: Curry
     quantity: 400
@@ -228,20 +229,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.915
+    load: 8.838
+    estimatedShare: 0.001
     ratios:
-      oligos: 9.842
-      fructose: 2.145
+      oligos: 8.838
+      fructose: 2.139
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 1.756
-      gos_g: 0.516
-      excessFructose_g: 0.322
+      fructan_g: 1.594
+      gos_g: 0.382
+      excessFructose_g: 0.321
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.296
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

@@ -33,12 +33,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 158 g honey
-    quantity: 158
+  - raw: 157.5 g caster sugar
+    quantity: 157.5
     unit: g
-    item: honey
-    grams: 158
-    fdcId: 169640
+    item: caster sugar
+    grams: 157.5
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 45 g cocoa powder
@@ -77,12 +77,12 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 78 g honey
-    quantity: 78
+  - raw: 77.5 g brown sugar
+    quantity: 77.5
     unit: g
-    item: honey
-    grams: 78
-    fdcId: 169640
+    item: brown sugar
+    grams: 77.5
+    fdcId: 168833
     matchConfidence: high
     cooking: baked
   - raw: 440 ml boiling water
@@ -108,16 +108,16 @@ nutrition:
     sodium_mg: 16
     availableCarb_g: 54.9
   glycemic:
-    gi: 63
-    gl: 34
+    gi: 65
+    gl: 40
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 54
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -132,50 +132,52 @@ nutrition:
     nr: 23.6
     lim: 25.1
     penalties:
-      satFat: 2.8
-      freeSugar: 22.1
+      satFat: 2.5
+      freeSugar: 23.7
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 41
+      - name: "caster sugar"
+        pct: 32
       - name: "brown rice flour"
-        pct: 31
-      - name: "cocoa powder"
-        pct: 10
+        pct: 28
+      - name: "brown sugar"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 61
-    copper: 40
+    manganese: 60
+    copper: 39
     magnesium: 18
     phosphorus: 12
     vitB6: 11
     zinc: 11
     niacin: 10
   processing:
-    minimallyProcessedPct: 96.8
-    ultraProcessedPct: 3.2
+    minimallyProcessedPct: 97.1
+    ultraProcessedPct: 2.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 13.734
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.25
+    estimatedShare: 0.595
     ratios:
       oligos: 0.25
-      fructose: 13.609
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.034
       gos_g: 0.041
-      excessFructose_g: 2.041
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.075
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -203,8 +205,8 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C and lightly oil an 8-cup baking dish or six 150 ml ramekins. Cover the wattleseed with boiling water, leave for 20 minutes, then drain.
-2. Mix the flour, the first measure of honey and 2 tablespoons of the cocoa in a bowl, then stir in the oat milk, vanilla, drained wattleseed and oil. Spread the batter evenly in the dish or ramekins.
-3. Stir the rest of the cocoa into the second measure of honey, spoon it over the batter, then gently pour the boiling water over the top.
+2. Mix the flour, the first measure of caster sugar and 2 tablespoons of the cocoa in a bowl, then stir in the oat milk, vanilla, drained wattleseed and oil. Spread the batter evenly in the dish or ramekins.
+3. Stir the rest of the cocoa into the brown sugar, spoon it over the batter, then gently pour the boiling water over the top.
 4. Bake for 30–35 minutes, until the top feels firm. Leave for about 10 minutes before serving, with a little extra cocoa dusted over.
 5. Without wattleseed, 1–2 tablespoons of instant coffee gives a similar roasted flavour.
 6. Good with a spoonful of thick yoghurt.

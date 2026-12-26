@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 spring onions
     group: Ta'ameya (white bean falafel)
     quantity: 2
@@ -231,20 +232,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 16.622
+    load: 11.444
+    estimatedShare: 0.094
     ratios:
-      oligos: 14.525
-      fructose: 3.445
+      oligos: 11.444
+      fructose: 3.423
       polyols: 0.75
       lactose: 0
     perServing:
-      fructan_g: 2.524
-      gos_g: 1.183
-      excessFructose_g: 0.517
+      fructan_g: 1.97
+      gos_g: 0.945
+      excessFructose_g: 0.514
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.15
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.579
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

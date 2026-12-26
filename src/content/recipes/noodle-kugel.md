@@ -50,20 +50,20 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 455 g cottage cheese
+  - raw: 455 g lactose-free cottage cheese
     quantity: 455
     unit: g
-    item: cottage cheese
+    item: lactose-free cottage cheese
     grams: 455
     fdcId: 172179
     matchConfidence: high
     cooking: baked
-  - raw: 98 g honey
-    quantity: 98
+  - raw: 131 g sugar
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: ¾ tsp ground cinnamon
@@ -95,32 +95,32 @@ ingredients:
     proxyOk: true
 nutrition:
   perServing:
-    energyKcal: 181
-    energyKj: 756
+    energyKcal: 189
+    energyKj: 792
     protein_g: 8.5
     fat_g: 4
     satFat_g: 1
-    carbs_g: 29.6
+    carbs_g: 31.7
     fiber_g: 3
-    sugar_g: 8.2
+    sugar_g: 10.3
     sodium_mg: 86
-    availableCarb_g: 26.6
+    availableCarb_g: 28.7
   glycemic:
-    gi: 51
-    gl: 13
+    gi: 52
+    gl: 15
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 96
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
@@ -130,16 +130,16 @@ nutrition:
     nr: 31.9
     lim: 8.6
     penalties:
-      satFat: 2.8
-      freeSugar: 3.7
-      sodium: 2.1
+      satFat: 2.6
+      freeSugar: 5.8
+      sodium: 2
     coverage: 1
     energySources:
       - name: "whole-wheat tagliatelle"
-        pct: 55
-      - name: "eggs"
-        pct: 10
-      - name: "cottage cheese"
+        pct: 53
+      - name: "sugar"
+        pct: 11
+      - name: "lactose-free cottage cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -149,35 +149,36 @@ nutrition:
     copper: 19
     phosphorus: 12
     riboflavin: 11
-    zinc: 11
     niacin: 10
+    zinc: 10
   processing:
-    minimallyProcessedPct: 85
-    ultraProcessedPct: 4.7
+    minimallyProcessedPct: 85.7
+    ultraProcessedPct: 4.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 3.452
+    load: 1.558
+    estimatedShare: 0
     ratios:
-      oligos: 0.421
-      fructose: 2.971
+      oligos: 0.401
+      fructose: 1.558
       polyols: 0
-      lactose: 0.54
+      lactose: 0.034
     perServing:
       fructan_g: 0.059
-      gos_g: 0.062
-      excessFructose_g: 0.446
-      lactose_g: 0.54
+      gos_g: 0.056
+      excessFructose_g: 0.234
+      lactose_g: 0.034
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.383
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -198,7 +199,7 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 180°C (350°F) with a rack just below the middle, and grease a 33 by 23 cm baking dish.
 2. Bring a very large pan of water to the boil. Break the noodles into shorter lengths as you drop them in and cook, stirring often, until slightly softer than al dente, adding the raisins for the last couple of minutes so they plump up. Drain, return to the hot pan and toss with the olive oil.
-3. While the noodles cook, pulse the eggs, cottage cheese, honey, ½ tsp of the cinnamon and the vanilla in a blender until smooth, then add the sour cream and pulse briefly just to combine.
+3. While the noodles cook, pulse the eggs, cottage cheese, sugar, ½ tsp of the cinnamon and the vanilla in a blender until smooth, then add the sour cream and pulse briefly just to combine.
 4. Pour the custard over the noodles, fold until everything is coated, and spread it in the dish. Dust the top with the remaining cinnamon.
 5. Bake for 30 to 40 minutes, until the custard has set and the top and edges are lightly browned. Rest for at least 10 minutes before cutting; it is good warm or at room temperature, as a sweet side or a dessert.
 6. Wide ribbon noodles such as tagliatelle give the best texture; other pasta shapes change the dish noticeably.

@@ -76,24 +76,24 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tbsp vegetable stock
+  - raw: 2 tbsp low-FODMAP vegetable stock
     group: Hot & Sour Sauce
     quantity: 2
     unit: tbsp
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 27.6
     milliliters: 29.5736
     fdcId: 171583
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tbsp honey
+  - raw: 2 tbsp sugar
     group: Hot & Sour Sauce
-    quantity: 1
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 2 tsp toasted sesame oil, for the sauce
@@ -107,11 +107,11 @@ ingredients:
     fdcId: 171016
     matchConfidence: medium
     cooking: boiled
-  - raw: 360 ml vegetable stock, at room temperature
+  - raw: 360 ml low-FODMAP vegetable stock, at room temperature
     group: Hot & Sour Sauce
     quantity: 360
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     note: at room temperature
     grams: 336.3
     milliliters: 360
@@ -190,24 +190,24 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 516
-    energyKj: 2160
+    energyKcal: 524
+    energyKj: 2194
     protein_g: 24.4
     fat_g: 13.5
     satFat_g: 2.3
-    carbs_g: 75.6
+    carbs_g: 77.7
     fiber_g: 5.2
-    sugar_g: 8.9
+    sugar_g: 10.9
     sodium_mg: 784
-    availableCarb_g: 70.4
+    availableCarb_g: 72.4
   glycemic:
-    gi: 64
-    gl: 45
+    gi: 65
+    gl: 47
     giBand: medium
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 87
   nutriScore:
     grade: B
     points: 1
@@ -222,21 +222,21 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 33.5
-    nr: 44.6
-    lim: 11.2
+    nrf: 32.1
+    nr: 43.9
+    lim: 11.8
     penalties:
       satFat: 2.2
-      freeSugar: 2.3
-      sodium: 6.6
+      freeSugar: 3.1
+      sodium: 6.5
     coverage: 1
     energySources:
       - name: "wide brown rice noodles"
-        pct: 57
+        pct: 56
       - name: "medium prawns"
-        pct: 16
+        pct: 15
       - name: "garlic-infused olive oil"
-        pct: 12
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -263,23 +263,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.841
+    load: 1.873
+    estimatedShare: 0.429
     ratios:
-      oligos: 1.756
-      fructose: 2.288
+      oligos: 0.679
+      fructose: 1.198
       polyols: 0.674
       lactose: 0
     perServing:
-      fructan_g: 0.256
-      gos_g: 0.13
-      excessFructose_g: 0.343
+      fructan_g: 0.054
+      gos_g: 0.11
+      excessFructose_g: 0.18
       lactose_g: 0
       sorbitol_g: 0.135
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.478
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -307,7 +309,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Toss the prawns in a glass or ceramic bowl with the rice vinegar, ginger and sesame oil and leave them to marinate for at least 10 minutes while you get everything else ready.
-2. For the sauce, whisk the soy sauce, black vinegar, 2 tbsp stock, honey and sesame oil in a bowl until the honey has gone. In a cup, stir about 1 tbsp of the remaining stock into the cornstarch to a smooth slurry; whisk the rest of the stock into the sauce and keep the slurry separate.
+2. For the sauce, whisk the soy sauce, black vinegar, 2 tbsp stock, sugar and sesame oil in a bowl until the sugar has gone. In a cup, stir about 1 tbsp of the remaining stock into the cornstarch to a smooth slurry; whisk the rest of the stock into the sauce and keep the slurry separate.
 3. Bring a big pot of water to the boil, drop in the noodles and stir to separate them. Put the lid on, take the pot off the heat and let them soak for 6 to 8 minutes, stirring now and then, until just tender. Tip into a colander, rinse with cool water and leave to drain.
 4. Heat a wok or large heavy frying pan over medium-high heat with half the garlic oil. When it shimmers, stir-fry the prawns just until pink and opaque, then lift them out onto a plate and wipe the wok clean.
 5. Return the wok to the heat with the rest of the oil. Toss the spring onion greens and sambal in the hot oil for half a minute, tip in the water chestnuts and broccoli and keep tossing for a minute, until coated and starting to soften.

@@ -71,6 +71,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 cans (2 × 400 ml) reduced-fat coconut milk
     quantity: 2
     unit: cans
@@ -243,20 +244,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.466
+    load: 7.265
+    estimatedShare: 0.186
     ratios:
-      oligos: 7.57
-      fructose: 1.314
-      polyols: 0.416
+      oligos: 7.265
+      fructose: 1.603
+      polyols: 0.632
       lactose: 0.062
     perServing:
-      fructan_g: 1.406
-      gos_g: 0.221
-      excessFructose_g: 0.197
+      fructan_g: 1.354
+      gos_g: 0.185
+      excessFructose_g: 0.24
       lactose_g: 0.062
       sorbitol_g: 0.126
       mannitol_g: 0.04
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.007
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-14"
   dataSources:
     - USDA FoodData Central

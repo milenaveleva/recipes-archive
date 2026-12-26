@@ -497,3 +497,19 @@ describe('fodmapLoadLabel', () => {
     expect(fodmapLoadLabel(14.03)).toBe('14×');
   });
 });
+
+describe('fodmapCaption', () => {
+  it('names the groups over their cut-off, or the fructose + sorbitol pair when only they together are over', async () => {
+    const { fodmapCaption } = await import('./recipe');
+    expect(fodmapCaption({ lowFodmap: true, ratios: { oligos: 0.5 } })).toBe('Low FODMAP');
+    expect(fodmapCaption({ lowFodmap: false, ratios: { oligos: 2, lactose: 1.5, fructose: 0.2 } })).toBe('Over: fructans/GOS, lactose');
+    expect(fodmapCaption({ lowFodmap: false, ratios: { fructose: 0.7, polyols: 0.6 } })).toBe('Over: fructose + sorbitol together');
+  });
+
+  it('marks a caption resting mostly on single-source or estimated values', async () => {
+    const { fodmapCaption } = await import('./recipe');
+    expect(fodmapCaption({ lowFodmap: false, ratios: { oligos: 2 }, estimatedShare: 0.8 })).toBe('Over: fructans/GOS (estimated)');
+    expect(fodmapCaption({ lowFodmap: true, ratios: { oligos: 0.5 }, estimatedShare: 0.5 })).toBe('Low FODMAP (estimated)');
+    expect(fodmapCaption({ lowFodmap: true, ratios: { oligos: 0.5 }, estimatedShare: 0.49 })).toBe('Low FODMAP');
+  });
+});

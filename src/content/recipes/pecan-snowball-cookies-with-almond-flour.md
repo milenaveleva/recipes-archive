@@ -40,13 +40,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp arrowroot flour
@@ -83,22 +83,22 @@ nutrition:
     protein_g: 2.4
     fat_g: 12.1
     satFat_g: 1.2
-    carbs_g: 5.8
+    carbs_g: 5.1
     fiber_g: 1.4
-    sugar_g: 3.6
+    sugar_g: 2.7
     sodium_mg: 9
-    availableCarb_g: 4.4
+    availableCarb_g: 3.7
   glycemic:
-    gi: 48
+    gi: 41
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 66
+    measuredGiPct: 60
   nutriScore:
     grade: D
-    points: 12
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -136,23 +136,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.401
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.354
+    estimatedShare: 0.925
     ratios:
-      oligos: 0.356
-      fructose: 1.223
+      oligos: 0.354
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.088
       gos_g: 0.018
-      excessFructose_g: 0.183
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.106
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -176,5 +178,5 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 160 °C and line a small baking tray with baking paper.
 2. Grind two-thirds of the pecans to a coarse flour in a small food processor and chop the rest finely. Tip them into a bowl with the almond flour, arrowroot and baking powder and mix.
-3. Add the oil, honey and vanilla and stir until it all comes together. Roll level tablespoons of the dough into balls and set them on the tray.
+3. Add the oil, maple syrup and vanilla and stir until it all comes together. Roll level tablespoons of the dough into balls and set them on the tray.
 4. Bake for 13–15 minutes until the bases are lightly golden and the tops just begin to crack. Leave them to cool completely on the tray, pinching any cracks closed.

@@ -50,6 +50,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 g canned peeled tomatoes
     quantity: 400
     unit: g
@@ -167,23 +168,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.079
+    load: 6.169
+    estimatedShare: 0
     ratios:
-      oligos: 6.942
-      fructose: 2.257
+      oligos: 6.169
+      fructose: 2.287
       polyols: 0.016
       lactose: 0
     perServing:
-      fructan_g: 0.992
-      gos_g: 0.584
-      excessFructose_g: 0.339
+      fructan_g: 0.856
+      gos_g: 0.65
+      excessFructose_g: 0.343
       lactose_g: 0
       sorbitol_g: 0.003
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.852
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

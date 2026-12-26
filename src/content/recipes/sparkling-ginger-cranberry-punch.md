@@ -16,13 +16,13 @@ course: Drink
 lists:
   - FODMAP Everyday
 ingredients:
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Simple Syrup
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 60 ml water
@@ -110,30 +110,30 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 312
+    energyKcal: 86
+    energyKj: 358
     protein_g: 0.2
     fat_g: 0.5
     satFat_g: 0
-    carbs_g: 18.3
+    carbs_g: 21
     fiber_g: 0.2
-    sugar_g: 12.5
-    sodium_mg: 10
-    availableCarb_g: 18.1
+    sugar_g: 15.1
+    sodium_mg: 9
+    availableCarb_g: 20.8
   glycemic:
-    gi: 34
-    gl: 6
+    gi: 39
+    gl: 8
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 52
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: beverage
     version: "2023"
-    coverage: 0.43
+    coverage: 0.44
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
@@ -141,21 +141,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11.7
-    nr: 13.6
-    lim: 25.3
+    nrf: -16.8
+    nr: 11.5
+    lim: 28.2
     penalties:
       satFat: 0.2
-      freeSugar: 24.5
-      sodium: 0.6
-    coverage: 0.43
+      freeSugar: 27.6
+      sodium: 0.5
+    coverage: 0.44
     energySources:
       - name: "cranberry juice"
-        pct: 58
-      - name: "honey"
-        pct: 22
+        pct: 50
+      - name: "sugar"
+        pct: 32
       - name: "red seedless grapes"
-        pct: 20
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -169,26 +169,28 @@ nutrition:
     rating: 4
     band: moderate
     lowFodmap: false
-    load: 1.221
+    load: 1.329
+    estimatedShare: 0
     ratios:
       oligos: 0.037
-      fructose: 1.203
+      fructose: 1.329
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.007
       gos_g: 0
-      excessFructose_g: 0.481
+      excessFructose_g: 0.199
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.207
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -200,8 +202,8 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Honey: put the honey and water in a small pan and bring to the boil over high heat, swirling once or twice. Let it bubble for about a minute, until clear, then take it off the heat and leave to cool.
+1. Syrup: put the sugar and water in a small pan and bring to the boil over high heat, swirling once or twice. Let it bubble for about a minute, until clear, then take it off the heat and leave to cool.
 2. Tea: put the tea bags in a heatproof jug, pour over 480 ml of just-boiled water and steep for 3 minutes. Lift out the bags and chill the tea.
-3. In a large glass pitcher, stir the cold tea into the cranberry juice. Slice the clementines, lemon and lime into thin rounds and drop them in with the halved grapes. Add honey a little at a time to taste, keeping in mind that the ginger ale brings its own sweetness. The punch can be served now, but a few hours in the fridge lets the fruit flavour the liquid.
+3. In a large glass pitcher, stir the cold tea into the cranberry juice. Slice the clementines, lemon and lime into thin rounds and drop them in with the halved grapes. Add syrup a little at a time to taste, keeping in mind that the ginger ale brings its own sweetness. The punch can be served now, but a few hours in the fridge lets the fruit flavour the liquid.
 4. Pour into clear glasses and top each one with ginger ale just before serving. Whole grapes threaded on bamboo skewers make pretty stirrers.
 5. For a big party the quantities double or quadruple without any other change.

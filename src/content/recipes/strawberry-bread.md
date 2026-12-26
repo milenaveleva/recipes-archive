@@ -68,12 +68,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1/2 tsp baking soda
@@ -96,27 +96,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 298
-    energyKj: 1246
-    protein_g: 3.7
+    energyKcal: 324
+    energyKj: 1355
+    protein_g: 3.6
     fat_g: 20
     satFat_g: 1.8
-    carbs_g: 27.2
+    carbs_g: 33.5
     fiber_g: 1.7
-    sugar_g: 11.1
+    sugar_g: 17.4
     sodium_mg: 66
-    availableCarb_g: 25.5
+    availableCarb_g: 31.8
   glycemic:
-    gi: 62
-    gl: 16
+    gi: 64
+    gl: 20
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 98
   nutriScore:
     grade: D
-    points: 12
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -127,20 +127,20 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 8
-    nr: 18.9
-    lim: 10.9
+    nrf: 3.3
+    nr: 17.2
+    lim: 13.9
     penalties:
-      satFat: 3.1
-      freeSugar: 6.8
-      sodium: 1
+      satFat: 2.8
+      freeSugar: 10.2
+      sodium: 0.9
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 39
+        pct: 36
       - name: "brown rice flour"
-        pct: 22
-      - name: "toasted walnuts"
+        pct: 21
+      - name: "sugar"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -155,23 +155,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 4.739
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.352
+    estimatedShare: 0
     ratios:
-      oligos: 0.182
-      fructose: 4.648
+      oligos: 0.178
+      fructose: 0.352
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.032
+      fructan_g: 0.031
       gos_g: 0.023
-      excessFructose_g: 0.697
+      excessFructose_g: 0.053
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.106
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -202,6 +204,6 @@ createdAt: "2026-12-26"
 
 1. Set a rack in the lower third of the oven and heat it to 180°C (350°F). Grease a 23 x 12 cm (9 x 5 inch) loaf tin and line the base and long sides with parchment, leaving some overhang.
 2. In a medium bowl, crush the strawberries to a coarse purée with a fork, then whisk in the oil, eggs, cinnamon and vanilla.
-3. In a larger bowl, whisk the flour, honey, baking soda and walnuts together.
+3. In a larger bowl, whisk the flour, sugar, baking soda and walnuts together.
 4. Pour the strawberry mixture into the dry ingredients and fold until no pockets of flour remain, then scrape into the tin.
 5. Bake for 40 to 45 minutes, until a skewer in the centre comes out clean. Cool in the tin for 10 minutes, lift out by the parchment and finish cooling on a rack. Well wrapped, it keeps at room temperature for up to 3 days.

@@ -129,10 +129,10 @@ ingredients:
     fdcId: 172231
     matchConfidence: medium
     cooking: boiled
-  - raw: 40 g plain yoghurt
+  - raw: 40 g lactose-free plain yoghurt
     quantity: 40
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 40
     fdcId: 81013025
     matchConfidence: high
@@ -219,23 +219,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 2.852
+    load: 2.287
+    estimatedShare: 0.913
     ratios:
-      oligos: 2.279
-      fructose: 0.072
-      polyols: 0.483
-      lactose: 0.591
+      oligos: 2.287
+      fructose: 0.363
+      polyols: 0.731
+      lactose: 0
     perServing:
-      fructan_g: 0.476
+      fructan_g: 0.477
       gos_g: 0.054
-      excessFructose_g: 0.011
-      lactose_g: 0.591
+      excessFructose_g: 0.054
+      lactose_g: 0
       sorbitol_g: 0.047
       mannitol_g: 0.146
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.779
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

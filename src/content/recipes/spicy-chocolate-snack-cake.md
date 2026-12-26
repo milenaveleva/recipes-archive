@@ -42,10 +42,10 @@ ingredients:
     fdcId: 172804
     matchConfidence: medium
     cooking: baked
-  - raw: 240 ml buttermilk, at room temperature
+  - raw: 240 ml lactose-free buttermilk, at room temperature
     quantity: 240
     unit: ml
-    item: buttermilk
+    item: lactose-free buttermilk
     note: at room temperature
     grams: 248.5
     milliliters: 240
@@ -106,12 +106,12 @@ ingredients:
     fdcId: 170932
     matchConfidence: medium
     cooking: baked
-  - raw: 297 g honey
-    quantity: 297
+  - raw: 396 g sugar
+    quantity: 396
     unit: g
-    item: honey
-    grams: 297
-    fdcId: 169640
+    item: sugar
+    grams: 396
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 75 ml canola oil
@@ -131,32 +131,41 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
+  - raw: 45 g powdered sugar, for dusting
+    quantity: 45
+    unit: g
+    item: powdered sugar
+    note: for dusting
+    grams: 45
+    fdcId: 169656
+    matchConfidence: high
+    cooking: raw
 nutrition:
   perServing:
-    energyKcal: 134
-    energyKj: 562
+    energyKcal: 168
+    energyKj: 703
     protein_g: 2.6
     fat_g: 4.6
     satFat_g: 0.9
-    carbs_g: 21.9
+    carbs_g: 30.1
     fiber_g: 1.2
-    sugar_g: 10.8
-    sodium_mg: 147
-    availableCarb_g: 20.7
+    sugar_g: 19
+    sodium_mg: 146
+    availableCarb_g: 28.9
   glycemic:
-    gi: 63
-    gl: 13
+    gi: 65
+    gl: 19
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 89
   nutriScore:
     grade: D
-    points: 11
+    points: 14
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 0.84
   inflammation:
     score: 0.1
     band: neutral
@@ -164,53 +173,54 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.3
-    nr: 24.2
-    lim: 26.4
+    nrf: -13.4
+    nr: 18.9
+    lim: 32.4
     penalties:
-      satFat: 3.3
-      freeSugar: 18.3
-      sodium: 4.7
-    coverage: 0.82
+      satFat: 2.7
+      freeSugar: 25.9
+      sodium: 3.8
+    coverage: 0.84
     energySources:
+      - name: "sugar"
+        pct: 38
       - name: "brown rice flour"
-        pct: 33
-      - name: "honey"
-        pct: 28
+        pct: 26
       - name: "canola oil"
-        pct: 20
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 27
-    copper: 16
+    manganese: 26
+    copper: 15
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.584
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.033
+    estimatedShare: 0.168
     ratios:
-      oligos: 0.047
-      fructose: 4.282
+      oligos: 0.033
+      fructose: 0.002
       polyols: 0
-      lactose: 0.555
+      lactose: 0
     perServing:
-      fructan_g: 0.004
-      gos_g: 0.01
-      excessFructose_g: 0.642
-      lactose_g: 0.555
+      fructan_g: 0.001
+      gos_g: 0.008
+      excessFructose_g: 0
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.009
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -234,8 +244,8 @@ createdAt: "2026-12-26"
 
 1. Set a shelf in the middle of the oven and heat it to 180°C (350°F). Grease a 33 x 23 cm cake tin.
 2. In a large bowl, whisk the flour, baking soda and baking powder together, then make a hollow in the centre.
-3. In a second bowl, whisk the buttermilk and coffee with the cocoa until no lumps remain. Add the vanilla, cinnamon, chipotle and cayenne, then the honey and oil, and finally the eggs one by one, whisking until smooth.
+3. In a second bowl, whisk the buttermilk and coffee with the cocoa until no lumps remain. Add the vanilla, cinnamon, chipotle and cayenne, then the sugar and oil, and finally the eggs one by one, whisking until smooth.
 4. Pour the wet mixture into the dry and whisk until you have a smooth, quite runny batter. Pour it into the tin; it will settle level on its own.
 5. Bake for 25 to 35 minutes, until a toothpick pushed into the middle comes out clean. Let the cake cool completely on a rack.
-6. Just before serving, drizzle the top with a little honey through a fine sieve if you like, then cut into 24 squares (6 by 4).
+6. Just before serving, dust the top with powdered sugar through a fine sieve if you like, then cut into 24 squares (6 by 4).
 7. For a pattern, lay paper strips, a doily or leaves on the cooled cake before dusting; the moist surface holds them in place. Lift them off cleanly in one quick movement.

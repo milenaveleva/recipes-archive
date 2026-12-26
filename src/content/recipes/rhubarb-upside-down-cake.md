@@ -35,13 +35,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Rhubarb Topping
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 120 ml oat milk, unsweetened
@@ -104,13 +104,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Cake
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -134,27 +134,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 331
-    energyKj: 1384
-    protein_g: 4
+    energyKcal: 393
+    energyKj: 1643
+    protein_g: 3.9
     fat_g: 15.2
     satFat_g: 2.4
-    carbs_g: 47.5
+    carbs_g: 62
     fiber_g: 2.2
-    sugar_g: 25.2
+    sugar_g: 39.7
     sodium_mg: 119
-    availableCarb_g: 45.3
+    availableCarb_g: 59.9
   glycemic:
-    gi: 61
-    gl: 28
+    gi: 64
+    gl: 38
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 63
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -165,60 +165,60 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 1.9
-    nr: 21.5
-    lim: 19.6
+    nrf: -6.2
+    nr: 17.8
+    lim: 23.9
     penalties:
-      satFat: 3.6
-      freeSugar: 14.4
-      sodium: 1.6
+      satFat: 3.1
+      freeSugar: 19.6
+      sodium: 1.3
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 35
-      - name: "honey"
-        pct: 27
+        pct: 29
       - name: "brown rice flour"
-        pct: 26
+        pct: 22
+      - name: "light brown sugar"
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 51
+    manganese: 50
     vitK: 21
-    phosphorus: 19
+    phosphorus: 18
     vitE: 17
-    vitB6: 12
+    vitB6: 11
     calcium: 11
     niacin: 10
     pantothenicAcid: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 97.9
-    ultraProcessedPct: 2.1
+    minimallyProcessedPct: 98.3
+    ultraProcessedPct: 1.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 10.113
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.115
+    estimatedShare: 0.182
     ratios:
-      oligos: 0.142
-      fructose: 10.042
+      oligos: 0.115
+      fructose: 0.008
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.016
-      gos_g: 0.023
-      excessFructose_g: 1.506
+      fructan_g: 0.012
+      gos_g: 0.02
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.033
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -244,9 +244,9 @@ createdAt: "2026-12-26"
 
 1. Heat the oven to 180°C (350°F) with a rack in the middle.
 2. Topping: lay the rhubarb stalks across the base of a 25 cm (10 inch) ovenproof skillet, ideally nonstick, cutting them so they fit side by side like logs and fill the pan in stripes. Lift them out again and keep them in order.
-3. Heat the olive oil in the empty skillet over medium heat, stir in the honey and let it bubble for a minute or two until the honey starts to melt. Pack the rhubarb back in (a few pieces may form a second layer) and cook gently for 3 to 5 minutes, just until it begins to soften and the pan is juicy. Take it off the heat.
+3. Heat the olive oil in the empty skillet over medium heat, stir in the sugar and let it bubble for a minute or two until the sugar starts to melt. Pack the rhubarb back in (a few pieces may form a second layer) and cook gently for 3 to 5 minutes, just until it begins to soften and the pan is juicy. Take it off the heat.
 4. Cake: stir the lemon juice into the oat milk and leave it for 5 minutes. Whisk the flour, baking powder and cinnamon in a small bowl.
-5. Beat the olive oil and honey together with an electric mixer until smooth, then beat in the vanilla and the eggs one at a time, scraping the bowl as needed. Add the flour mixture and soured milk and beat only until combined; the batter will be thick.
+5. Beat the olive oil and brown sugar together with an electric mixer until smooth, then beat in the vanilla and the eggs one at a time, scraping the bowl as needed. Add the flour mixture and soured milk and beat only until combined; the batter will be thick.
 6. Drop spoonfuls of batter all over the rhubarb, then spread it out very gently with a damp offset spatula so the fruit stays in place.
 7. Bake for 30 to 35 minutes, until a skewer in the centre comes out clean. Run a knife around the edge, set a large flat plate over the skillet and, wearing oven gloves, flip it over in one quick move. Press back any rhubarb that sticks to the pan.
 8. Serve warm or at room temperature, on the day it is made.

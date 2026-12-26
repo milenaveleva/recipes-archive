@@ -108,6 +108,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tbsp honey
     quantity: 1
     unit: tbsp
@@ -196,20 +197,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.041
+    load: 12.09
+    estimatedShare: 0.143
     ratios:
-      oligos: 13.209
-      fructose: 3.664
+      oligos: 12.09
+      fructose: 3.46
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 2.389
-      gos_g: 0.568
-      excessFructose_g: 0.55
+      fructan_g: 2.21
+      gos_g: 0.418
+      excessFructose_g: 0.519
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.147
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

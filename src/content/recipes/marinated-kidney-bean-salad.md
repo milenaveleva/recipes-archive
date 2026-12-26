@@ -67,6 +67,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 medium shallot, minced
     quantity: 1
     unit: medium
@@ -168,20 +169,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.393
+    load: 8.834
+    estimatedShare: 0
     ratios:
-      oligos: 11.055
-      fructose: 0.665
+      oligos: 8.834
+      fructose: 0.725
       polyols: 0.01
       lactose: 0
     perServing:
-      fructan_g: 2.1
-      gos_g: 0.279
-      excessFructose_g: 0.1
+      fructan_g: 1.665
+      gos_g: 0.214
+      excessFructose_g: 0.109
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.99
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

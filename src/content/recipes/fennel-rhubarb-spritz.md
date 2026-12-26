@@ -28,13 +28,13 @@ ingredients:
     eatenFraction: 0.25
     cooking: boiled
     prep: blended
-  - raw: 74 g honey
+  - raw: 99 g sugar
     group: Rhubarb Purée
-    quantity: 74
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     eatenFraction: 0.25
     cooking: boiled
@@ -82,27 +82,27 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 65
-    energyKj: 273
+    energyKcal: 105
+    energyKj: 438
     protein_g: 0.4
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 17.2
-    fiber_g: 0.9
-    sugar_g: 15.6
+    carbs_g: 26.7
+    fiber_g: 0.8
+    sugar_g: 25.1
     sodium_mg: 4
-    availableCarb_g: 16.4
+    availableCarb_g: 25.9
   glycemic:
-    gi: 59
-    gl: 9
+    gi: 63
+    gl: 16
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 97
   nutriScore:
     grade: E
-    points: 13
+    points: 17
     category: beverage
     version: "2023"
     coverage: 1
@@ -113,19 +113,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22
-    nr: 25.3
-    lim: 47.3
+    nrf: -32.8
+    nr: 14.8
+    lim: 47.6
     penalties:
       satFat: 0.1
-      freeSugar: 46.9
-      sodium: 0.3
+      freeSugar: 47.3
+      sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 86
+      - name: "sugar"
+        pct: 91
       - name: "rhubarb"
-        pct: 9
+        pct: 6
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -134,23 +134,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.419
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.036
+    estimatedShare: 0.706
     ratios:
       oligos: 0.036
-      fructose: 2.4
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.002
-      excessFructose_g: 0.96
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.007
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -159,6 +161,7 @@ nutrition:
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -171,7 +174,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. For the purée, combine the water, honey and rhubarb in a saucepan over medium heat. Once it reaches a gentle simmer, cook 12–15 minutes, until the mixture turns pink and slightly syrupy.
+1. For the purée, combine the water, sugar and rhubarb in a saucepan over medium heat. Once it reaches a gentle simmer, cook 12–15 minutes, until the mixture turns pink and slightly syrupy.
 2. Let it cool, then blend until smooth; you should have about 120 ml. Only 2 tbsp go into one drink, and the rest keeps airtight in the fridge for a few weeks.
 3. In a highball glass, crush the fennel seeds with a muddler.
 4. Stir in 2 tbsp of the rhubarb purée, top up with the sparkling water and add ice. Garnish with the lime wedge and serve.

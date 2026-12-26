@@ -46,6 +46,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 onion
     group: Spiced black bean filling
     quantity: 1
@@ -209,20 +210,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.747
+    load: 7.682
+    estimatedShare: 0.002
     ratios:
-      oligos: 8.466
-      fructose: 0.509
+      oligos: 7.682
+      fructose: 0.505
       polyols: 0
       lactose: 0.053
     perServing:
-      fructan_g: 1.496
-      gos_g: 0.433
+      fructan_g: 1.375
+      gos_g: 0.324
       excessFructose_g: 0.076
       lactose_g: 0.053
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.827
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

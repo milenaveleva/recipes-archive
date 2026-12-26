@@ -145,6 +145,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 small avocados, cut into 2 cm pieces
     group: Salad
     quantity: 2
@@ -280,20 +281,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.757
+    load: 7.154
+    estimatedShare: 0.069
     ratios:
-      oligos: 7.603
-      fructose: 0.593
-      polyols: 1.714
+      oligos: 7.154
+      fructose: 0.539
+      polyols: 1.716
       lactose: 0
     perServing:
-      fructan_g: 1.173
-      gos_g: 0.632
-      excessFructose_g: 0.089
+      fructan_g: 1.117
+      gos_g: 0.555
+      excessFructose_g: 0.081
       lactose_g: 0
       sorbitol_g: 0.343
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.095
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

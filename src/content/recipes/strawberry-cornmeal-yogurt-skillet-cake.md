@@ -25,13 +25,13 @@ ingredients:
     fdcId: 167762
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey, divided
-    quantity: 149
+  - raw: 198 g sugar, divided
+    quantity: 198
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 149
-    fdcId: 169640
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 5 ml lemon juice
@@ -94,10 +94,10 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 120 ml low-fat plain yogurt
+  - raw: 120 ml lactose-free low-fat plain yogurt
     quantity: 120
     unit: ml
-    item: low-fat plain yogurt
+    item: lactose-free low-fat plain yogurt
     grams: 124.3
     milliliters: 120
     fdcId: 170886
@@ -110,25 +110,25 @@ nutrition:
     protein_g: 4.6
     fat_g: 13
     satFat_g: 2.2
-    carbs_g: 40.3
+    carbs_g: 49.7
     fiber_g: 1.7
-    sugar_g: 17.9
+    sugar_g: 27.3
     sodium_mg: 76
-    availableCarb_g: 38.5
+    availableCarb_g: 48
   glycemic:
-    gi: 62
-    gl: 24
+    gi: 64
+    gl: 30
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 84
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 0.93
   inflammation:
     score: -0.2
     band: neutral
@@ -140,16 +140,16 @@ nutrition:
     nr: 25.9
     lim: 16.5
     penalties:
-      satFat: 3.8
-      freeSugar: 11.5
-      sodium: 1.1
-    coverage: 0.92
+      satFat: 3.4
+      freeSugar: 16.3
+      sodium: 1
+    coverage: 0.93
     energySources:
       - name: "extra virgin olive oil"
-        pct: 34
+        pct: 30
+      - name: "sugar"
+        pct: 29
       - name: "brown rice flour"
-        pct: 23
-      - name: "honey"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -166,23 +166,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 7.66
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.849
+    estimatedShare: 0
     ratios:
-      oligos: 0.054
-      fructose: 7.293
+      oligos: 0.04
+      fructose: 0.849
       polyols: 0
-      lactose: 0.681
+      lactose: 0
     perServing:
-      fructan_g: 0.003
-      gos_g: 0.013
-      excessFructose_g: 1.094
-      lactose_g: 0.681
+      fructan_g: 0
+      gos_g: 0.012
+      excessFructose_g: 0.127
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.139
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -207,8 +209,8 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 180°C with a shelf in the middle. Lightly grease a 20 to 23 cm ovenproof skillet; stainless steel or enamelled cast iron is best, and check the handle can go in the oven.
-2. In a small bowl, combine the strawberries with the lemon juice and 1 teaspoon of the honey and leave them to macerate.
+2. In a small bowl, combine the strawberries with the lemon juice and 1 teaspoon of the sugar and leave them to macerate.
 3. In another bowl, whisk the flour, cornmeal and baking powder so they are evenly mixed.
-4. With an electric mixer, beat the olive oil until soft and pale, then add the rest of the honey and keep beating for 1 to 2 minutes. Mix in the vanilla, then the eggs one by one, beating each in fully and scraping the bowl down as needed.
+4. With an electric mixer, beat the olive oil until soft and pale, then add the rest of the sugar and keep beating for 1 to 2 minutes. Mix in the vanilla, then the eggs one by one, beating each in fully and scraping the bowl down as needed.
 5. Add the dry mix and the yogurt in three alternating additions, beating only until the batter is smooth. Fold in the strawberries together with their juice, spread the batter in the skillet and level the top with a spatula.
 6. Bake for 40 to 50 minutes, until a skewer pushed into the middle comes out clean. Let the cake rest on a rack for 5 minutes, then serve it warm or at room temperature, ideally the same day.

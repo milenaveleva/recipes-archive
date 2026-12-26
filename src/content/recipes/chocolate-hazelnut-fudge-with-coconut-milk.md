@@ -127,6 +127,7 @@ nutrition:
     band: low
     lowFodmap: true
     load: 0.254
+    estimatedShare: 0.848
     ratios:
       oligos: 0.254
       fructose: 0
@@ -139,7 +140,8 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.076
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

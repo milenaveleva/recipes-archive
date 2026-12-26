@@ -134,6 +134,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 tomatoes
     group: Ingredients
     quantity: 2
@@ -265,23 +266,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.313
+    load: 4.149
+    estimatedShare: 0.108
     ratios:
-      oligos: 4.956
-      fructose: 2.338
+      oligos: 4.149
+      fructose: 2.334
       polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 0.856
-      gos_g: 0.479
-      excessFructose_g: 0.351
+      fructan_g: 0.741
+      gos_g: 0.352
+      excessFructose_g: 0.35
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.518
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

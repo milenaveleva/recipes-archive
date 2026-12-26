@@ -34,13 +34,13 @@ ingredients:
     fdcId: 9000101
     matchConfidence: high
     cooking: raw
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 198 g rolled oats
@@ -86,27 +86,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 288
-    energyKj: 1204
+    energyKcal: 283
+    energyKj: 1182
     protein_g: 16.3
     fat_g: 13.6
     satFat_g: 2.6
-    carbs_g: 29.9
+    carbs_g: 28.2
     fiber_g: 4.1
-    sugar_g: 11.9
-    sodium_mg: 33
-    availableCarb_g: 25.8
+    sugar_g: 9.6
+    sodium_mg: 34
+    availableCarb_g: 24.1
   glycemic:
-    gi: 53
-    gl: 14
+    gi: 50
+    gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 75
   nutriScore:
-    grade: C
-    points: 8
+    grade: A
+    points: 0
     category: general
     version: "2023"
     coverage: 0.94
@@ -117,12 +117,12 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 22.9
-    nr: 33.3
-    lim: 10.4
+    nrf: 25.3
+    nr: 34.3
+    lim: 8.9
     penalties:
-      satFat: 4.5
-      freeSugar: 5.4
+      satFat: 4.6
+      freeSugar: 3.9
       sodium: 0.5
     coverage: 0.94
     energySources:
@@ -135,38 +135,40 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 30
     niacin: 19
-    manganese: 19
-    magnesium: 17
-    copper: 16
+    magnesium: 18
+    copper: 15
+    riboflavin: 11
     vitE: 10
   processing:
-    minimallyProcessedPct: 91.7
-    ultraProcessedPct: 8.3
+    minimallyProcessedPct: 91.6
+    ultraProcessedPct: 8.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.595
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.972
+    estimatedShare: 0
     ratios:
       oligos: 0.918
-      fructose: 4.071
+      fructose: 0.972
       polyols: 0
       lactose: 0.13
     perServing:
       fructan_g: 0.197
       gos_g: 0.075
-      excessFructose_g: 0.611
+      excessFructose_g: 0.146
       lactose_g: 0.13
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.548
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Fineli Finnish food composition database Release 20 (THL)
@@ -185,7 +187,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Grease a 20 cm square tin; one with straight sides gives the neatest bars.
-2. Combine the peanut butter, honey and almond milk in a saucepan over medium-low heat and whisk now and then for a few minutes, just until warm and evenly blended.
+2. Combine the peanut butter, maple syrup and almond milk in a saucepan over medium-low heat and whisk now and then for a few minutes, just until warm and evenly blended.
 3. Take the pan off the heat and fold in the oats, protein powder, chocolate chips, raisins and cinnamon. The warm mixture melts the chips a little, which helps the bars hold together once they set.
 4. Spread the mixture in the tin and smooth the top with a silicone spatula. Chill for about 30 minutes, or leave at room temperature for a few hours, until firm enough to slice, then cut into a 3 by 4 grid.
 5. Keep the bars airtight at room temperature for up to 4 days, or freeze them for up to a month; they thaw quickly.

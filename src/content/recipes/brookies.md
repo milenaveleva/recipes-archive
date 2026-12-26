@@ -43,12 +43,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar, firmly packed
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs, at room temperature
@@ -105,30 +106,30 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 89
-    energyKj: 371
+    energyKcal: 97
+    energyKj: 407
     protein_g: 1.4
     fat_g: 5.3
     satFat_g: 2.6
-    carbs_g: 10.4
+    carbs_g: 12.4
     fiber_g: 1.2
-    sugar_g: 3.9
+    sugar_g: 5.9
     sodium_mg: 9
-    availableCarb_g: 9.2
+    availableCarb_g: 11.2
   glycemic:
-    gi: 56
-    gl: 5
+    gi: 59
+    gl: 7
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 24
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 19
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 0.74
   inflammation:
     score: 0.3
     band: neutral
@@ -136,50 +137,51 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -1.3
-    nr: 25.9
-    lim: 27.2
+    nrf: -6.7
+    nr: 23.4
+    lim: 30.1
     penalties:
-      satFat: 14.7
-      freeSugar: 12.1
+      satFat: 13.4
+      freeSugar: 16.3
       sodium: 0.4
-    coverage: 0.72
+    coverage: 0.74
     energySources:
       - name: "bittersweet chocolate (60–70 %)"
-        pct: 37
+        pct: 34
       - name: "semisweet chocolate (50–55 %)"
-        pct: 30
-      - name: "honey"
-        pct: 14
+        pct: 28
+      - name: "light brown sugar"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 32.3
-    ultraProcessedPct: 67.7
+    minimallyProcessedPct: 38.3
+    ultraProcessedPct: 61.7
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.455
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.14
+    estimatedShare: 0.976
     ratios:
-      oligos: 0.141
-      fructose: 1.384
+      oligos: 0.14
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.024
       gos_g: 0.018
-      excessFructose_g: 0.208
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.042
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -202,7 +204,7 @@ createdAt: "2026-12-25"
 
 1. Melt the semisweet chocolate with the oil and olive oil, either in short bursts in the microwave or in a bowl set over barely simmering water, and whisk until glossy. Let it cool fully, whisking now and then to release the heat; do not hurry this stage.
 2. Set two oven shelves in the upper and lower thirds and heat the oven to 180 °C. Line three baking trays with parchment; you will bake two trays together and the third on its own so they cook evenly.
-3. With an electric mixer, whip the honey, eggs, vanilla and espresso powder (if using) until pale and airy. Work in the cooled chocolate with a mix of whisking and folding until combined.
+3. With an electric mixer, whip the brown sugar, eggs, vanilla and espresso powder (if using) until pale and airy. Work in the cooled chocolate with a mix of whisking and folding until combined.
 4. Scatter the flour and baking powder over the batter and fold until only a few dry streaks remain, then fold in the bittersweet chocolate chunks until evenly mixed.
 5. Spoon ten walnut-sized mounds onto each tray, spaced well apart.
 6. Bake for 10–12 minutes, swapping the trays between shelves and turning them halfway, until the cookies have spread, look crackled on top and feel set at the edges while the centres stay slightly soft. Cool on the trays on a rack.

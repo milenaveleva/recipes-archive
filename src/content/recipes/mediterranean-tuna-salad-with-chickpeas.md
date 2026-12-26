@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 284 g canned light tuna in water, well drained
     quantity: 284
     unit: g
@@ -157,23 +158,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.064
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.908
+    estimatedShare: 0.036
     ratios:
-      oligos: 1.653
-      fructose: 0.818
+      oligos: 0.908
+      fructose: 0.759
       polyols: 0.004
       lactose: 0
     perServing:
-      fructan_g: 0.276
-      gos_g: 0.18
-      excessFructose_g: 0.123
+      fructan_g: 0.146
+      gos_g: 0.12
+      excessFructose_g: 0.114
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.001
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.38
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

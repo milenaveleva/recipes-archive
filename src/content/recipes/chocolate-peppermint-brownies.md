@@ -36,13 +36,13 @@ ingredients:
     fdcId: 167568
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Brownies
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 eggs
@@ -92,11 +92,11 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: raw
-  - raw: 55 g cream cheese
+  - raw: 55 g lactose-free cream cheese
     group: Peppermint Filling
     quantity: 55
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     grams: 55
     fdcId: 173418
     matchConfidence: high
@@ -112,14 +112,15 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 135 g honey
+  - raw: 180 g confectioners' sugar, sifted
     group: Peppermint Filling
-    quantity: 135
+    quantity: 180
     unit: g
-    item: honey
-    grams: 135
-    fdcId: 169640
-    matchConfidence: high
+    item: confectioners' sugar
+    note: sifted
+    grams: 180
+    fdcId: 94655630
+    matchConfidence: medium
     cooking: raw
   - raw: 170 g semisweet chocolate, finely chopped
     group: Chocolate Glaze & Topping
@@ -159,25 +160,25 @@ nutrition:
     protein_g: 1.9
     fat_g: 9.9
     satFat_g: 2.9
-    carbs_g: 17
+    carbs_g: 22.8
     fiber_g: 1
-    sugar_g: 9.5
+    sugar_g: 15.3
     sodium_mg: 14
-    availableCarb_g: 16
+    availableCarb_g: 21.8
   glycemic:
-    gi: 59
-    gl: 9
+    gi: 62
+    gl: 14
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 72
+    measuredGiPct: 47
   nutriScore:
     grade: E
-    points: 20
+    points: 23
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 0.83
   inflammation:
     score: 0.1
     band: neutral
@@ -189,45 +190,47 @@ nutrition:
     nr: 18.1
     lim: 24.2
     penalties:
-      satFat: 9.2
-      freeSugar: 14.7
-      sodium: 0.4
-    coverage: 0.81
+      satFat: 7.9
+      freeSugar: 20.1
+      sodium: 0.3
+    coverage: 0.83
     energySources:
       - name: "extra virgin olive oil"
-        pct: 23
-      - name: "honey"
-        pct: 22
+        pct: 20
       - name: "semisweet chocolate"
-        pct: 21
+        pct: 18
+      - name: "sugar"
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 14
+    copper: 13
     manganese: 13
   processing:
-    minimallyProcessedPct: 74.6
-    ultraProcessedPct: 20.5
+    minimallyProcessedPct: 78.1
+    ultraProcessedPct: 17.7
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.535
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.044
+    estimatedShare: 0.861
     ratios:
       oligos: 0.044
-      fructose: 1.474
+      fructose: 0
       polyols: 0
-      lactose: 0.078
+      lactose: 0
     perServing:
       fructan_g: 0.008
       gos_g: 0.005
-      excessFructose_g: 0.59
-      lactose_g: 0.078
+      excessFructose_g: 0
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.013
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -258,9 +261,9 @@ updatedAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 180 °C with a rack in the centre. Line a 20 cm square tin with baking paper that hangs over two sides, and grease both the paper and the tin.
-2. Heat the olive oil and unsweetened chocolate together in a large microwave-safe bowl (you can mix the whole batter in it) or over simmering water. Whisk in the honey and vanilla and let it cool a little if it is very hot. Whisk in the eggs one at a time, then stir in the flour and walnuts. Scrape into the tin.
+2. Heat the olive oil and unsweetened chocolate together in a large microwave-safe bowl (you can mix the whole batter in it) or over simmering water. Whisk in the sugar and vanilla and let it cool a little if it is very hot. Whisk in the eggs one at a time, then stir in the flour and walnuts. Scrape into the tin.
 3. Bake for 20 to 25 minutes, until a skewer comes out with a few damp crumbs; take care not to overbake. Cool on a rack until cool to the touch, then loosen the slab using the paper and run a palette knife around the edges so it lifts out easily later.
-4. For the peppermint layer, beat the olive oil, cream cheese and peppermint oil with an electric mixer until smooth, then add the confectioners' honey gradually and beat until creamy, scraping the bowl as needed. Spread it evenly over the brownies; it is a thin layer but it is enough. Chill while you make the glaze.
+4. For the peppermint layer, beat the olive oil, cream cheese and peppermint oil with an electric mixer until smooth, then add the confectioners' sugar gradually and beat until creamy, scraping the bowl as needed. Spread it evenly over the brownies; it is a thin layer but it is enough. Chill while you make the glaze.
 5. Melt the semisweet chocolate with the olive oil, whisk smooth and let it cool for a moment while still runny. Pour it over the peppermint layer and spread it quickly and gently to cover it completely. Scatter the crushed candy over the wet glaze.
 6. Chill for about 10 minutes, just until the glaze is set but not hard, or it will crack when cut. Lift the slab out with the paper, peel the paper away and cut into 25 squares (5 by 5). Keep in an airtight container for up to 3 days at room temperature or about 5 days in the fridge.
 7. Crush the candies (or candy canes) in a heavy zip-top bag with a mallet or rolling pin.

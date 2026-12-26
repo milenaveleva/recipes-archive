@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175189
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 carrots
     group: Salad base
     quantity: 2
@@ -211,20 +212,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 20.322
+    load: 16.389
+    estimatedShare: 0.001
     ratios:
-      oligos: 18.551
-      fructose: 2.719
+      oligos: 16.389
+      fructose: 2.71
       polyols: 0.8
       lactose: 0.023
     perServing:
-      fructan_g: 3.326
-      gos_g: 1.006
-      excessFructose_g: 0.408
+      fructan_g: 2.983
+      gos_g: 0.71
+      excessFructose_g: 0.407
       lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0.16
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.282
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

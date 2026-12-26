@@ -43,28 +43,28 @@ ingredients:
     fdcId: 9000108
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tsp honey
-    quantity: 1
-    unit: tsp
-    item: honey
-    grams: 6.3
-    milliliters: 4.92892
-    fdcId: 169640
-    matchConfidence: high
-    cooking: raw
-  - raw: 2 tsp onion-flavour seasoning
+  - raw: 2 tsp dark brown sugar
     quantity: 2
     unit: tsp
-    item: onion-flavour seasoning
+    item: dark brown sugar
+    grams: 9.2
+    milliliters: 9.85784
+    fdcId: 168833
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tsp low-FODMAP onion-flavour seasoning
+    quantity: 2
+    unit: tsp
+    item: low-FODMAP onion-flavour seasoning
     milliliters: 9.85784
     fdcId: 93000519
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 2 tsp garlic-flavour seasoning
+  - raw: 2 tsp low-FODMAP garlic-flavour seasoning
     quantity: 2
     unit: tsp
-    item: garlic-flavour seasoning
+    item: low-FODMAP garlic-flavour seasoning
     milliliters: 9.85784
     fdcId: 93000519
     matchConfidence: medium
@@ -82,26 +82,26 @@ ingredients:
 nutrition:
   perServing:
     energyKcal: 4
-    energyKj: 15
+    energyKj: 18
     protein_g: 0.1
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 0.8
+    carbs_g: 1
     fiber_g: 0.3
-    sugar_g: 0.3
-    sodium_mg: 0
-    availableCarb_g: 0.5
+    sugar_g: 0.4
+    sodium_mg: 1
+    availableCarb_g: 0.7
   glycemic:
-    gi: 57
+    gi: 59
     gl: 0
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 42
+    measuredGiPct: 56
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -111,23 +111,23 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.008
   balance:
-    score: 10
+    score: 9
     band: excellent
-    nrf: 142.1
-    nr: 157
-    lim: 15
+    nrf: 113.4
+    nr: 133.6
+    lim: 20.1
     penalties:
-      satFat: 2.3
-      freeSugar: 12.1
+      satFat: 1.9
+      freeSugar: 17.6
       sodium: 0.6
     coverage: 1
     energySources:
+      - name: "dark brown sugar"
+        pct: 34
       - name: "black pepper"
-        pct: 30
+        pct: 26
       - name: "smoked paprika"
-        pct: 23
-      - name: "honey"
-        pct: 22
+        pct: 19
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -139,20 +139,22 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.044
+    load: 0.052
+    estimatedShare: 0.141
     ratios:
       oligos: 0.002
-      fructose: 0.037
+      fructose: 0.046
       polyols: 0.006
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.015
+      excessFructose_g: 0.007
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.008
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

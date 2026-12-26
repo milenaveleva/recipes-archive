@@ -43,12 +43,12 @@ ingredients:
     fdcId: 167758
     matchConfidence: high
     cooking: boiled
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 75 ml apple cider vinegar
@@ -124,27 +124,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 83
-    energyKj: 346
+    energyKcal: 102
+    energyKj: 429
     protein_g: 0.9
     fat_g: 2.5
     satFat_g: 0.3
-    carbs_g: 15.3
+    carbs_g: 20
     fiber_g: 1.3
-    sugar_g: 12.6
+    sugar_g: 17.4
     sodium_mg: 4
-    availableCarb_g: 14
+    availableCarb_g: 18.7
   glycemic:
-    gi: 55
-    gl: 8
-    giBand: low
-    glBand: low
+    gi: 60
+    gl: 11
+    giBand: medium
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 80
   nutriScore:
     grade: C
-    points: 4
+    points: 5
     category: general
     version: "2023"
     coverage: 1
@@ -156,48 +156,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 4.8
-    nr: 30.2
-    lim: 25.4
+    nrf: -5.8
+    nr: 23.9
+    lim: 29.7
     penalties:
-      satFat: 1.8
-      freeSugar: 23.3
+      satFat: 1.5
+      freeSugar: 28.1
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 34
+      - name: "sugar"
+        pct: 47
       - name: "walnuts"
-        pct: 16
-      - name: "raisins"
         pct: 13
+      - name: "garlic-infused olive oil"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 15
   processing:
-    minimallyProcessedPct: 89.9
-    ultraProcessedPct: 10.1
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 8.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 4.526
+    load: 1.13
+    estimatedShare: 0.001
     ratios:
-      oligos: 0.341
-      fructose: 4.355
+      oligos: 0.129
+      fructose: 1.13
       polyols: 0.001
       lactose: 0
     perServing:
-      fructan_g: 0.064
-      gos_g: 0.008
-      excessFructose_g: 0.653
+      fructan_g: 0.022
+      gos_g: 0.006
+      excessFructose_g: 0.169
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.198
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -227,7 +229,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Warm the oil in a medium non-reactive saucepan over medium heat. Add half the spring onion greens and cook gently for a few minutes until soft but not coloured.
-2. Tip in the rest of the spring onion greens with the rhubarb, honey, vinegar, both gingers, cumin, allspice, chilli flakes and raisins, and stir well.
+2. Tip in the rest of the spring onion greens with the rhubarb, sugar, vinegar, both gingers, cumin, allspice, chilli flakes and raisins, and stir well.
 3. Keep over medium heat, stirring now and then, until it comes to a simmer, then cook for 5 to 8 minutes more, until the rhubarb is soft and the mixture has thickened.
 4. Take the pan off the heat, stir in the walnuts and let it cool. Serve at room temperature; it keeps in a sealed container in the fridge for up to 2 weeks.
 5. A shallot- or onion-flavoured oil in place of the garlic oil gives the chutney a sweeter, more savoury depth.

@@ -84,11 +84,11 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
-  - raw: 170 g plain low-fat yoghurt
+  - raw: 170 g lactose-free plain low-fat yoghurt
     group: Dressing
     quantity: 170
     unit: g
-    item: plain low-fat yoghurt
+    item: lactose-free plain low-fat yoghurt
     grams: 170
     fdcId: 170886
     matchConfidence: high
@@ -103,14 +103,14 @@ ingredients:
     fdcId: 173469
     matchConfidence: high
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp pure maple syrup
     group: Dressing
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: pure maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tbsp wholegrain mustard
@@ -133,24 +133,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 154
-    energyKj: 643
+    energyKcal: 151
+    energyKj: 630
     protein_g: 8
     fat_g: 7.7
     satFat_g: 1.9
-    carbs_g: 17.1
+    carbs_g: 16.1
     fiber_g: 4.6
-    sugar_g: 10.2
+    sugar_g: 8.9
     sodium_mg: 221
-    availableCarb_g: 12.5
+    availableCarb_g: 11.5
   glycemic:
-    gi: 50
-    gl: 6
+    gi: 46
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 35
+    measuredGiPct: 29
   nutriScore:
     grade: A
     points: 0
@@ -165,17 +165,17 @@ nutrition:
   balance:
     score: 9
     band: excellent
-    nrf: 122.6
-    nr: 142.4
-    lim: 19.8
+    nrf: 127.8
+    nr: 145.7
+    lim: 17.9
     penalties:
-      satFat: 6.1
-      freeSugar: 7.4
-      sodium: 6.2
+      satFat: 6.3
+      freeSugar: 5.2
+      sodium: 6.4
     coverage: 0.75
     energySources:
       - name: "walnuts"
-        pct: 32
+        pct: 33
       - name: "sun-dried tomatoes"
         pct: 14
       - name: "feta"
@@ -186,10 +186,10 @@ nutrition:
     vitC: 109
     vitK: 58
     copper: 31
-    manganese: 25
-    riboflavin: 17
+    manganese: 31
+    riboflavin: 22
+    magnesium: 15
     potassium: 15
-    magnesium: 14
     vitA: 13
     vitE: 13
     vitB6: 13
@@ -200,7 +200,7 @@ nutrition:
     calcium: 10
     phosphorus: 10
   processing:
-    minimallyProcessedPct: 86.4
+    minimallyProcessedPct: 86.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
@@ -208,20 +208,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.931
+    load: 7.417
+    estimatedShare: 0.203
     ratios:
-      oligos: 1.065
-      fructose: 7.74
+      oligos: 0.747
+      fructose: 6.226
       polyols: 1.191
-      lactose: 0.933
+      lactose: 0.002
     perServing:
-      fructan_g: 0.119
-      gos_g: 0.106
-      excessFructose_g: 1.161
-      lactose_g: 0.933
+      fructan_g: 0.057
+      gos_g: 0.104
+      excessFructose_g: 0.934
+      lactose_g: 0.002
       sorbitol_g: 0.238
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.336
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -250,6 +252,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Bring a large pot of water to the boil, drop in the broccoli florets for 1–2 minutes, then drain and run them under cold water. Tip into a large salad bowl to cool.
-2. While the broccoli cools, whisk the yoghurt, vinegar, honey, mustard and pepper together in a jug.
+2. While the broccoli cools, whisk the yoghurt, vinegar, maple syrup, mustard and pepper together in a jug.
 3. Add the spinach, capsicum, sun-dried tomatoes, feta, walnuts and spring onion greens to the bowl, pour over the dressing and toss gently until everything is lightly coated.
 4. A few spoonfuls of canned lentils or chickpeas turn it into a light meal.

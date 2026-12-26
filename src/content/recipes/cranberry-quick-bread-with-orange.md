@@ -61,12 +61,12 @@ ingredients:
     fdcId: 175040
     matchConfidence: medium
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 4½ tbsp extra virgin olive oil, cooled
@@ -139,22 +139,22 @@ nutrition:
     protein_g: 3.2
     fat_g: 9.1
     satFat_g: 1.3
-    carbs_g: 36.8
+    carbs_g: 42.5
     fiber_g: 1.9
-    sugar_g: 13.1
+    sugar_g: 18.7
     sodium_mg: 85
-    availableCarb_g: 34.9
+    availableCarb_g: 40.6
   glycemic:
-    gi: 63
-    gl: 22
+    gi: 64
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
@@ -175,15 +175,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 36
+      - name: "sugar"
+        pct: 22
       - name: "extra virgin olive oil"
-        pct: 23
-      - name: "honey"
-        pct: 14
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 54
+    manganese: 53
     copper: 15
     vitE: 14
     phosphorus: 13
@@ -192,28 +192,30 @@ nutrition:
     niacin: 10
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 96.5
-    ultraProcessedPct: 3.5
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.146
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.184
+    estimatedShare: 0
     ratios:
-      oligos: 0.173
-      fructose: 4.06
+      oligos: 0.159
+      fructose: 0.184
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.023
-      gos_g: 0.027
-      excessFructose_g: 0.609
+      fructan_g: 0.02
+      gos_g: 0.025
+      excessFructose_g: 0.028
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.073
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -245,7 +247,7 @@ createdAt: "2026-12-25"
 1. Heat the oven to 180 °C (350 °F) with a rack in the centre. Spray a 23 × 12 cm (9 × 5 inch) loaf tin and line the base with baking paper that overhangs both short ends.
 2. Stir the lemon juice into the milk and let it stand for 5 minutes to thicken.
 3. In the meantime, whisk the flour, baking powder and baking soda together in a small bowl.
-4. Transfer the thickened milk to a large bowl. Whisk in the olive oil and honey, then the orange zest and juice, and finally the egg, until the mixture is smooth.
+4. Transfer the thickened milk to a large bowl. Whisk in the olive oil and sugar, then the orange zest and juice, and finally the egg, until the mixture is smooth.
 5. Add the wet mixture to the dry and fold until just a few streaks of flour are left, then fold in the fresh and dried cranberries and the walnuts.
 6. Spread the batter in the tin and bake for 50–60 minutes, until golden and risen, pulling away from the sides, and a skewer in the middle comes out clean.
 7. Cool in the tin on a rack for 10 minutes, then turn the loaf out to cool completely. Wrap it and leave it at room temperature overnight before slicing; it keeps for about 4 days.

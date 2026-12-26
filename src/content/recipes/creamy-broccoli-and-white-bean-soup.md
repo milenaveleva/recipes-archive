@@ -98,6 +98,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 960 ml low-sodium vegetable broth
     quantity: 960
     unit: ml
@@ -235,20 +236,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.162
+    load: 16.002
+    estimatedShare: 0.276
     ratios:
-      oligos: 17.159
-      fructose: 5.956
-      polyols: 4.05
+      oligos: 16.002
+      fructose: 5.822
+      polyols: 4.057
       lactose: 0
     perServing:
-      fructan_g: 2.781
-      gos_g: 1.034
-      excessFructose_g: 0.893
+      fructan_g: 2.597
+      gos_g: 0.878
+      excessFructose_g: 0.873
       lactose_g: 0
-      sorbitol_g: 0.81
+      sorbitol_g: 0.811
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.161
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

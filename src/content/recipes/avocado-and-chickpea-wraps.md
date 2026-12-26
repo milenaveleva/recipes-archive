@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 ripe avocado
     group: Ingredients
     quantity: 1
@@ -164,23 +165,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 5.075
+    load: 3.404
+    estimatedShare: 0.016
     ratios:
-      oligos: 4.544
+      oligos: 3.404
       fructose: 0.113
       polyols: 0.357
       lactose: 0.591
     perServing:
-      fructan_g: 0.741
-      gos_g: 0.612
+      fructan_g: 0.559
+      gos_g: 0.453
       excessFructose_g: 0.017
       lactose_g: 0.591
       sorbitol_g: 0.072
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.691
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

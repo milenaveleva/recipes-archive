@@ -95,13 +95,13 @@ ingredients:
     fdcId: 173944
     matchConfidence: medium
     cooking: baked
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
   - raw: 60 ml canola oil
@@ -124,27 +124,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 234
-    energyKj: 981
+    energyKcal: 229
+    energyKj: 959
     protein_g: 3.2
     fat_g: 12.4
     satFat_g: 2.9
-    carbs_g: 29.8
+    carbs_g: 28.1
     fiber_g: 3.7
-    sugar_g: 10.5
-    sodium_mg: 21
-    availableCarb_g: 26.1
+    sugar_g: 8.4
+    sodium_mg: 22
+    availableCarb_g: 24.4
   glycemic:
-    gi: 58
-    gl: 15
+    gi: 56
+    gl: 14
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 10
     category: general
     version: "2023"
     coverage: 1
@@ -155,12 +155,12 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.1
-    nr: 23.7
-    lim: 12.6
+    nrf: 13.6
+    nr: 24.6
+    lim: 11
     penalties:
-      satFat: 6.1
-      freeSugar: 6
+      satFat: 6.3
+      freeSugar: 4.3
       sodium: 0.4
     coverage: 1
     energySources:
@@ -173,7 +173,7 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 26
+    manganese: 36
     copper: 13
     magnesium: 11
     vitE: 10
@@ -183,27 +183,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.688
+    load: 1.203
+    estimatedShare: 0.204
     ratios:
-      oligos: 1.208
-      fructose: 3.083
+      oligos: 1.203
+      fructose: 0.207
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.224
-      gos_g: 0.069
-      excessFructose_g: 0.463
+      fructan_g: 0.223
+      gos_g: 0.068
+      excessFructose_g: 0.031
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.322
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -230,7 +231,7 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 165°C with a shelf in the middle, and line a large baking sheet with baking paper.
 2. In a big bowl, stir together the oats, flour, banana chips, coconut, chia, flax, cinnamon and baking powder, then push the mixture aside to leave a hollow in the middle.
-3. Beat the mashed banana with the honey, oil and vanilla in a smaller bowl, tip it into the hollow and fold everything together thoroughly.
+3. Beat the mashed banana with the syrup, oil and vanilla in a smaller bowl, tip it into the hollow and fold everything together thoroughly.
 4. Scoop the dough into 10 even mounds of just under 60 ml each, spaced out on the sheet. They hardly spread, so flatten each one with your palm to roughly 1 cm thick.
 5. Bake for 15–20 minutes, until the undersides are dry enough to lift and the tops are only starting to colour. Leave them on the sheet until completely cool. They keep for up to 4 days in an airtight tin.
 6. Freeze the cookies in a zip-top bag with the air pressed out, so you can take them out one at a time.

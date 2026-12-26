@@ -41,12 +41,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: boiled
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 15 g mint leaves, fresh
@@ -79,27 +79,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 188
-    energyKj: 788
+    energyKcal: 220
+    energyKj: 919
     protein_g: 4.2
     fat_g: 11.2
     satFat_g: 4
-    carbs_g: 18.2
+    carbs_g: 25.8
     fiber_g: 1.3
-    sugar_g: 15.5
+    sugar_g: 23
     sodium_mg: 37
-    availableCarb_g: 17
+    availableCarb_g: 24.5
   glycemic:
-    gi: 55
-    gl: 9
-    giBand: low
-    glBand: low
+    gi: 60
+    gl: 15
+    giBand: medium
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 97
   nutriScore:
     grade: D
-    points: 14
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -110,57 +110,59 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.9
-    nr: 28.2
-    lim: 27.3
+    nrf: -6.5
+    nr: 23.8
+    lim: 30.3
     penalties:
-      satFat: 10.5
-      freeSugar: 15.9
-      sodium: 0.9
+      satFat: 9
+      freeSugar: 20.5
+      sodium: 0.7
     coverage: 1
     energySources:
+      - name: "sugar"
+        pct: 35
       - name: "dark chocolate (65–75 %)"
-        pct: 37
-      - name: "honey"
-        pct: 24
+        pct: 31
       - name: "plant-based whipping cream"
-        pct: 19
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 28
+    copper: 27
     selenium: 13
     manganese: 12
     vitE: 11
-    iron: 11
+    iron: 10
   processing:
-    minimallyProcessedPct: 44.1
-    ultraProcessedPct: 55.9
+    minimallyProcessedPct: 52.1
+    ultraProcessedPct: 47.9
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.408
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.453
+    estimatedShare: 0
     ratios:
-      oligos: 0.505
-      fructose: 5.155
+      oligos: 0.453
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.02
-      gos_g: 0.082
-      excessFructose_g: 0.773
+      fructan_g: 0.007
+      gos_g: 0.128
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.136
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -175,7 +177,7 @@ createdAt: "2026-12-26"
 
 1. Line a 23 x 12 cm loaf tin with cling film, leaving plenty hanging over every side, and clear a flat space in the freezer for it.
 2. Melt the chocolate and olive oil together, in a bowl over a pan of simmering water or in the microwave, then leave it until cool to the touch.
-3. In a heatproof bowl set over simmering water, whisk the eggs, honey and mint without stopping until the mixture reaches 74°C (165°F) on a thermometer; this can take several minutes. Pour it through a fine sieve into the bowl of a stand mixer, pressing hard on the mint to get out all the flavour and colour, and discard the leaves. Whisk on high until thick, pale and back to room temperature.
+3. In a heatproof bowl set over simmering water, whisk the eggs, sugar and mint without stopping until the mixture reaches 74°C (165°F) on a thermometer; this can take several minutes. Pour it through a fine sieve into the bowl of a stand mixer, pressing hard on the mint to get out all the flavour and colour, and discard the leaves. Whisk on high until thick, pale and back to room temperature.
 4. Whip the cream with the vanilla to medium-firm peaks, taking care not to overdo it. Fold half into the egg mixture to loosen it, then fold in the rest until just combined.
 5. Drizzle the cooled chocolate over the top and fold just two or three times so it sets in streaks and ribbons rather than blending in. Pour into the tin, fold the cling film over the top and freeze for at least 8 hours, or overnight.
 6. To serve, unwrap the top, turn the tin out onto a board, peel off all the film and cut into slices. Serve at once.

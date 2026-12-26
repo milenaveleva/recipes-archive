@@ -83,11 +83,11 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp plain Greek yogurt
+  - raw: 2 tbsp lactose-free plain Greek yogurt
     group: Dressing
     quantity: 2
     unit: tbsp
-    item: plain Greek yogurt
+    item: lactose-free plain Greek yogurt
     grams: 30
     milliliters: 29.5736
     fdcId: 171304
@@ -180,23 +180,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 2
     band: low
     lowFodmap: true
-    load: 0.809
+    load: 0.732
+    estimatedShare: 0.365
     ratios:
       oligos: 0.031
       fructose: 0.512
-      polyols: 0.183
-      lactose: 0.196
+      polyols: 0.22
+      lactose: 0
     perServing:
       fructan_g: 0.005
       gos_g: 0.001
       excessFructose_g: 0.077
-      lactose_g: 0.196
+      lactose_g: 0
       sorbitol_g: 0.044
       mannitol_g: 0.029
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.156
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

@@ -32,13 +32,14 @@ ingredients:
     fdcId: 170182
     matchConfidence: medium
     cooking: baked
-  - raw: 34 g honey
-    quantity: 34
+  - raw: 45 g confectioners’ sugar, sifted
+    quantity: 45
     unit: g
-    item: honey
-    grams: 34
-    fdcId: 169640
-    matchConfidence: high
+    item: confectioners’ sugar
+    note: sifted
+    grams: 45
+    fdcId: 169656
+    matchConfidence: medium
     cooking: raw
   - raw: 170 g semisweet chocolate (about 60 %), finely chopped
     quantity: 170
@@ -58,50 +59,51 @@ ingredients:
     fdcId: 169098
     matchConfidence: high
     cooking: raw
-  - raw: 3 tbsp honey
+  - raw: 3 tbsp light corn syrup
     quantity: 3
     unit: tbsp
-    item: honey
-    grams: 63.6
+    item: light corn syrup
+    grams: 61.9
     milliliters: 44.3604
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 86001098
+    matchConfidence: medium
+    proxyOk: true
     cooking: raw
-  - raw: 18.8 g honey, for rolling
-    quantity: 18.8
+  - raw: 25 g sugar, for rolling
+    quantity: 25
     unit: g
-    item: honey
+    item: sugar
     note: for rolling
-    grams: 18.8
-    fdcId: 169640
+    grams: 25
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 124
-    energyKj: 520
+    energyKcal: 129
+    energyKj: 538
     protein_g: 1.9
     fat_g: 6.5
     satFat_g: 1.4
-    carbs_g: 16.9
+    carbs_g: 17.8
     fiber_g: 1.9
-    sugar_g: 4.5
-    sodium_mg: 90
-    availableCarb_g: 15.1
+    sugar_g: 5.4
+    sodium_mg: 92
+    availableCarb_g: 15.9
   glycemic:
-    gi: 56
-    gl: 8
+    gi: 58
+    gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 73
+    measuredGiPct: 63
   nutriScore:
     grade: D
     points: 12
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 0.79
   inflammation:
     score: 0.1
     band: neutral
@@ -109,19 +111,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.3
-    nr: 22.7
-    lim: 17.4
+    nrf: 3.8
+    nr: 22.3
+    lim: 18.5
     penalties:
-      satFat: 5.5
-      freeSugar: 8.7
-      sodium: 3.2
-    coverage: 0.78
+      satFat: 5.3
+      freeSugar: 10.1
+      sodium: 3.1
+    coverage: 0.79
     energySources:
       - name: "graham crackers"
-        pct: 39
+        pct: 37
       - name: "semisweet chocolate (about 60 %)"
-        pct: 26
+        pct: 25
       - name: "pecan halves"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
@@ -130,33 +132,37 @@ nutrition:
     manganese: 18
     copper: 11
   processing:
-    minimallyProcessedPct: 35.5
-    ultraProcessedPct: 26
+    minimallyProcessedPct: 37.7
+    ultraProcessedPct: 25.1
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.934
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.377
+    estimatedShare: 0.217
     ratios:
       oligos: 0.377
-      fructose: 1.745
+      fructose: 0.134
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.073
       gos_g: 0.039
-      excessFructose_g: 0.262
+      excessFructose_g: 0.02
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.132
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
@@ -170,7 +176,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Fit a food processor with the metal blade and add the grahams, pecans and confectioners’ honey. Pulse until everything is ground to fine crumbs, then tip them into a mixing bowl.
-2. Melt the chocolate in the microwave or over a double boiler and stir until smooth. Stir in the corn honey, pour the chocolate over the crumbs and mix thoroughly. Let the mixture rest for 30 minutes. Put the honey for rolling in a small bowl.
-3. Roll the mixture between your palms, or portion it with a small scoop, into 2.5 cm balls and roll each one in the honey. Set them in small paper cases if you like and pack them into an airtight container with foil or baking paper between the layers.
+1. Fit a food processor with the metal blade and add the grahams, pecans and confectioners’ sugar. Pulse until everything is ground to fine crumbs, then tip them into a mixing bowl.
+2. Melt the chocolate in the microwave or over a double boiler and stir until smooth. Stir in the corn syrup, pour the chocolate over the crumbs and mix thoroughly. Let the mixture rest for 30 minutes. Put the sugar for rolling in a small bowl.
+3. Roll the mixture between your palms, or portion it with a small scoop, into 2.5 cm balls and roll each one in the sugar. Set them in small paper cases if you like and pack them into an airtight container with foil or baking paper between the layers.
 4. Leave them at room temperature for at least a night before eating so the flavours settle; sealed, they keep at room temperature for about six weeks and are at their best after a week or two.

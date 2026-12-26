@@ -42,10 +42,10 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: boiled
-  - raw: 1.2 L vegetable stock, warm
+  - raw: 1.2 L low-FODMAP vegetable stock, warm
     quantity: 1.2
     unit: L
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     note: warm
     grams: 1120.9
     milliliters: 1200
@@ -105,7 +105,7 @@ nutrition:
         pct: 68
       - name: "brown rice flour"
         pct: 25
-      - name: "vegetable stock"
+      - name: "low-FODMAP vegetable stock"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -118,20 +118,22 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.413
+    load: 0.037
+    estimatedShare: 0
     ratios:
-      oligos: 0.395
+      oligos: 0.03
       fructose: 0.037
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.074
-      gos_g: 0.005
+      fructan_g: 0.004
+      gos_g: 0.002
       excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.012
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

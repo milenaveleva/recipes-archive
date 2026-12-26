@@ -1,6 +1,6 @@
 ---
 title: ANZAC Biscuits
-description: Chewy oat and coconut biscuits held together with a honey syrup, with sunflower and chia seeds folded through the dough.
+description: Chewy oat and coconut biscuits held together with golden syrup and brown sugar, with sunflower and chia seeds folded through the dough.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/227.2e16d0ba.fill-720x400.png
 imageAlt: ANZAC Biscuits
 source:
@@ -25,20 +25,21 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 42 g honey
-    quantity: 42
-    unit: g
-    item: honey
-    grams: 42
-    fdcId: 169640
+  - raw: 2½ tbsp golden syrup
+    quantity: 2.5
+    unit: tbsp
+    item: golden syrup
+    grams: 52.5
+    milliliters: 36.967
+    fdcId: 86001098
     matchConfidence: high
     cooking: baked
-  - raw: 100 g honey
+  - raw: 100 g brown sugar
     quantity: 100
     unit: g
-    item: honey
+    item: brown sugar
     grams: 100
-    fdcId: 169640
+    fdcId: 168833
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp boiling water
@@ -117,22 +118,22 @@ nutrition:
     protein_g: 2
     fat_g: 9
     satFat_g: 3
-    carbs_g: 17.7
-    fiber_g: 1.8
-    sugar_g: 8.2
-    sodium_mg: 86
-    availableCarb_g: 16
+    carbs_g: 19.1
+    fiber_g: 1.7
+    sugar_g: 9.5
+    sodium_mg: 90
+    availableCarb_g: 17.4
   glycemic:
-    gi: 62
-    gl: 10
+    gi: 63
+    gl: 11
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 98
   nutriScore:
     grade: E
-    points: 21
+    points: 23
     category: general
     version: "2023"
     coverage: 1
@@ -147,8 +148,8 @@ nutrition:
     nr: 24.4
     lim: 22.3
     penalties:
-      satFat: 9.7
-      freeSugar: 10.1
+      satFat: 9.3
+      freeSugar: 11.4
       sodium: 2.4
     coverage: 1
     energySources:
@@ -158,6 +159,8 @@ nutrition:
         pct: 19
       - name: "desiccated coconut"
         pct: 16
+      - name: "desiccated coconut"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -170,23 +173,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.425
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.291
+    estimatedShare: 0.503
     ratios:
-      oligos: 0.299
-      fructose: 3.275
+      oligos: 0.291
+      fructose: 0.121
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.061
-      gos_g: 0.029
-      excessFructose_g: 0.491
+      fructan_g: 0.059
+      gos_g: 0.028
+      excessFructose_g: 0.018
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.106
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -216,7 +221,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 170 °C and line two baking trays with baking paper.
-2. Warm the olive oil and honey together in a medium saucepan over a gentle heat, stirring now and then, until runny and well mixed. Take the pan off the heat.
+2. Warm the olive oil, golden syrup and brown sugar together in a medium saucepan over a gentle heat, stirring now and then, until runny and well mixed. Take the pan off the heat.
 3. Stir the baking soda into 1 tbsp of boiling water, then pour it into the pan; the syrup will foam up and turn pale gold.
 4. In a small cup, stir the chia seeds into the remaining 2 tbsp of boiling water and leave them for a few minutes until gel-like.
 5. Tip the rice flour, coconut, oats and sunflower seeds into the saucepan, add the chia gel and mix everything into an evenly moistened dough.

@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 2 red bell peppers, thinly sliced
     group: Fajita filling
     quantity: 2
@@ -244,20 +245,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.571
+    load: 13.358
+    estimatedShare: 0.027
     ratios:
-      oligos: 14.101
-      fructose: 1.145
-      polyols: 1.794
+      oligos: 13.358
+      fructose: 1.847
+      polyols: 3.252
       lactose: 0
     perServing:
-      fructan_g: 2.615
-      gos_g: 0.404
-      excessFructose_g: 0.172
+      fructan_g: 2.494
+      gos_g: 0.31
+      excessFructose_g: 0.277
       lactose_g: 0
       sorbitol_g: 0.067
       mannitol_g: 0.65
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.799
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

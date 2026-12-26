@@ -24,14 +24,15 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 100 g honey
+  - raw: 100 g cane sugar
     quantity: 100
     unit: g
-    item: honey
+    item: cane sugar
     grams: 100
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: baked
+    prep: blended
   - raw: 240 g almond flour
     quantity: 240
     unit: g
@@ -73,22 +74,22 @@ nutrition:
     protein_g: 2.5
     fat_g: 9.9
     satFat_g: 1.1
-    carbs_g: 7.9
+    carbs_g: 8.6
     fiber_g: 1.1
-    sugar_g: 3.8
+    sugar_g: 4.6
     sodium_mg: 1
-    availableCarb_g: 6.7
+    availableCarb_g: 7.5
   glycemic:
-    gi: 56
+    gi: 59
     gl: 4
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 90
   nutriScore:
     grade: D
-    points: 13
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -103,17 +104,17 @@ nutrition:
     nr: 37.3
     lim: 9.7
     penalties:
-      satFat: 4.2
-      freeSugar: 5.4
+      satFat: 4.1
+      freeSugar: 6.4
       sodium: 0
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 48
+        pct: 47
       - name: "extra virgin olive oil"
-        pct: 32
-      - name: "honey"
-        pct: 10
+        pct: 31
+      - name: "cane sugar"
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -126,23 +127,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.567
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.248
+    estimatedShare: 0.97
     ratios:
       oligos: 0.248
-      fructose: 1.443
+      fructose: 0.001
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.06
       gos_g: 0.014
-      excessFructose_g: 0.216
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.074
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -164,7 +167,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Beat the olive oil and honey together in a large bowl with an electric whisk or a wooden spoon until well blended.
+1. Beat the olive oil and cane sugar together in a large bowl with an electric whisk or a wooden spoon until well blended.
 2. In another bowl, mix the almond flour, rice flour, cardamom and orange zest. Add it to the wet mixture a third at a time, mixing well after each addition.
 3. Halve the dough. Put each half on a sheet of baking paper and shape it into a log about 4 cm thick and 20 cm long, using the paper to help roll it smooth.
 4. Chill the logs for 2 hours in the fridge or 1 hour in the freezer, until firm.

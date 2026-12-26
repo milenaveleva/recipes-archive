@@ -102,29 +102,29 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: baked
-  - raw: 53 g honey
-    quantity: 53
+  - raw: 71 g light brown sugar
+    quantity: 71
     unit: g
-    item: honey
-    grams: 53
-    fdcId: 169640
+    item: light brown sugar
+    grams: 71
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs, at room temperature
@@ -146,27 +146,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 225
-    energyKj: 942
+    energyKcal: 234
+    energyKj: 978
     protein_g: 2.9
     fat_g: 7.6
     satFat_g: 1
-    carbs_g: 38.3
+    carbs_g: 40
     fiber_g: 1.5
-    sugar_g: 19.7
+    sugar_g: 21.1
     sodium_mg: 124
-    availableCarb_g: 36.7
+    availableCarb_g: 38.5
   glycemic:
     gi: 63
-    gl: 23
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 83
+    measuredGiPct: 74
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -178,56 +178,56 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 15.7
-    nr: 28.9
-    lim: 13.2
+    nrf: 14.1
+    nr: 28
+    lim: 13.9
     penalties:
-      satFat: 2.3
-      freeSugar: 8.5
-      sodium: 2.4
+      satFat: 2.2
+      freeSugar: 9.3
+      sodium: 2.3
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 33
+        pct: 32
       - name: "sunflower oil"
-        pct: 24
-      - name: "honey"
-        pct: 16
+        pct: 23
+      - name: "canned pumpkin purée"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 41
+    manganese: 48
     vitE: 19
     vitA: 17
-    vitB6: 10
-    copper: 10
+    riboflavin: 11
   processing:
-    minimallyProcessedPct: 87.8
+    minimallyProcessedPct: 88.3
     ultraProcessedPct: 1.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 9.193
+    load: 2.125
+    estimatedShare: 1
     ratios:
-      oligos: 0.578
-      fructose: 5.963
-      polyols: 2.942
+      oligos: 0.375
+      fructose: 1.936
+      polyols: 2.125
       lactose: 0
     perServing:
-      fructan_g: 0.092
-      gos_g: 0.03
-      excessFructose_g: 0.894
+      fructan_g: 0.056
+      gos_g: 0.025
+      excessFructose_g: 0.29
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 0.588
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.425
+      total_g: 0.796
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -255,7 +255,7 @@ createdAt: "2026-12-26"
 2. Cover the raisins with water in a microwave-safe bowl and microwave on high for 1 minute, or bring them to the boil in a small pan, cover and take off the heat. Leave them to plump for 5 minutes or so.
 3. Stir the lemon juice into the oat milk and let it stand for about 5 minutes, until slightly thickened.
 4. In a large bowl, whisk the flour, baking soda, cinnamon and ginger together and make a well in the centre.
-5. In a medium bowl, whisk the pumpkin with the oil, then add both sugars and the honey and whisk until smooth. Beat in the eggs one by one, then the soured milk and vanilla.
+5. In a medium bowl, whisk the pumpkin with the oil, then add both sugars and the maple syrup and whisk until smooth. Beat in the eggs one by one, then the soured milk and vanilla.
 6. Pour the wet mixture into the well and whisk just until combined. Drain the raisins, discarding the water, and fold them in.
 7. Share the batter among the muffin cups and bake for 25 to 30 minutes, until a toothpick in the centre comes out clean. Let them sit in the tin on a rack for 5 minutes, then turn them out to cool, or serve warm.
 8. Store cooled muffins airtight for up to 3 days at room temperature or 5 in the fridge, or freeze them in a bag with the air pressed out for up to a month; one taken from the freezer in the morning is thawed by mid-morning.

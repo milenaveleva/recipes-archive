@@ -85,22 +85,23 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Cake
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 160 g honey
+  - raw: 213 g light brown sugar, firmly packed
     group: Cake
-    quantity: 160
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 3 eggs
@@ -132,11 +133,11 @@ ingredients:
     matchConfidence: medium
     cooking: baked
     proxyOk: true
-  - raw: 240 ml buttermilk
+  - raw: 240 ml lactose-free buttermilk
     group: Cake
     quantity: 240
     unit: ml
-    item: buttermilk
+    item: lactose-free buttermilk
     grams: 248.5
     milliliters: 240
     fdcId: 170874
@@ -162,13 +163,14 @@ ingredients:
     fdcId: 170567
     matchConfidence: medium
     cooking: baked
-  - raw: 135 g honey
+  - raw: 180 g powdered sugar, sifted
     group: Glaze
-    quantity: 135
+    quantity: 180
     unit: g
-    item: honey
-    grams: 135
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 180
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp water
@@ -199,22 +201,22 @@ nutrition:
     protein_g: 4.6
     fat_g: 14.8
     satFat_g: 2.2
-    carbs_g: 45.1
-    fiber_g: 2.3
-    sugar_g: 24.6
-    sodium_mg: 101
-    availableCarb_g: 42.8
+    carbs_g: 59
+    fiber_g: 2.2
+    sugar_g: 38.3
+    sodium_mg: 102
+    availableCarb_g: 56.8
   glycemic:
-    gi: 63
-    gl: 27
+    gi: 65
+    gl: 37
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 54
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -230,17 +232,17 @@ nutrition:
     nr: 23.1
     lim: 19
     penalties:
-      satFat: 3.4
-      freeSugar: 14.2
-      sodium: 1.4
+      satFat: 2.9
+      freeSugar: 19.2
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 29
+        pct: 25
       - name: "brown rice flour"
-        pct: 26
-      - name: "honey"
-        pct: 26
+        pct: 22
+      - name: "light brown sugar"
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -248,7 +250,7 @@ nutrition:
     vitE: 29
     copper: 15
     phosphorus: 13
-    riboflavin: 12
+    riboflavin: 11
     vitB6: 11
     magnesium: 11
     niacin: 10
@@ -259,27 +261,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 10.115
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.177
+    estimatedShare: 0.73
     ratios:
-      oligos: 0.187
-      fructose: 9.605
+      oligos: 0.177
+      fructose: 0.003
       polyols: 0
-      lactose: 0.832
+      lactose: 0
     perServing:
-      fructan_g: 0.034
-      gos_g: 0.022
-      excessFructose_g: 1.441
-      lactose_g: 0.832
+      fructan_g: 0.032
+      gos_g: 0.021
+      excessFructose_g: 0
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.053
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -306,5 +309,5 @@ createdAt: "2026-12-25"
 4. Mix in the vanilla and almond extracts. Add the flour mixture and the buttermilk in three alternating additions, finishing with flour, and stop when a few dry streaks remain. Add the cranberries and almonds and mix until the batter is evenly blended.
 5. Scrape the batter into the tin and level it with a small offset spatula. Bake for 50–60 minutes, until a skewer pushed into the centre comes out with just a few crumbs on it.
 6. Leave the cake in its tin on a rack for 10 minutes, then turn it out and let it cool completely. Set it on a sheet of foil to catch drips.
-7. For the glaze, whisk the honey and water together in a small saucepan; it will be stiff at first. Warm it over medium heat, whisking, for only 5–10 seconds, until it turns fluid, smooth and barely warm; do not let it get hot. Whisk in the vanilla and immediately spoon or pour it over the cake. It firms within minutes, and the cake keeps under a dome at room temperature for up to 3 days.
+7. For the glaze, whisk the powdered sugar and water together in a small saucepan; it will be stiff at first. Warm it over medium heat, whisking, for only 5–10 seconds, until it turns fluid, smooth and barely warm; do not let it get hot. Whisk in the vanilla and immediately spoon or pour it over the cake. It firms within minutes, and the cake keeps under a dome at room temperature for up to 3 days.
 8. A decorative tin releases cleanly only if its inside is unscratched and greased and floured thoroughly.

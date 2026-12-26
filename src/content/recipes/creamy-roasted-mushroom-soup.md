@@ -96,6 +96,7 @@ ingredients:
     fdcId: 174252
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1½ tbsp white miso, dissolved in 2 tbsp water
     quantity: 1.5
     unit: tbsp
@@ -194,20 +195,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 41.139
+    load: 34.379
+    estimatedShare: 0.28
     ratios:
-      oligos: 35.687
-      fructose: 0.94
-      polyols: 9.964
+      oligos: 34.379
+      fructose: 0.912
+      polyols: 18.892
       lactose: 0
     perServing:
-      fructan_g: 5.964
-      gos_g: 1.865
-      excessFructose_g: 0.141
+      fructan_g: 5.895
+      gos_g: 1.542
+      excessFructose_g: 0.137
       lactose_g: 0
       sorbitol_g: 0.207
       mannitol_g: 3.778
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 11.559
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central

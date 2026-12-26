@@ -26,13 +26,13 @@ ingredients:
     fdcId: 170182
     matchConfidence: medium
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar
     group: Streusel
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 1/4 tbsp olive oil
@@ -104,13 +104,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Cake
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -155,27 +155,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 157
-    energyKj: 658
-    protein_g: 2.1
+    energyKcal: 181
+    energyKj: 758
+    protein_g: 2
     fat_g: 8
     satFat_g: 1.1
-    carbs_g: 21
+    carbs_g: 26.6
     fiber_g: 1.2
-    sugar_g: 10.7
+    sugar_g: 16.3
     sodium_mg: 78
-    availableCarb_g: 19.6
+    availableCarb_g: 25.3
   glycemic:
-    gi: 61
-    gl: 12
+    gi: 63
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 72
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -186,48 +186,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 0.6
-    nr: 17.9
-    lim: 17.3
+    nrf: -6
+    nr: 15.2
+    lim: 21.2
     penalties:
-      satFat: 3.4
-      freeSugar: 11.7
-      sodium: 2.2
+      satFat: 3
+      freeSugar: 16.4
+      sodium: 1.9
     coverage: 1
     energySources:
       - name: "olive oil"
-        pct: 27
+        pct: 23
       - name: "brown rice flour"
-        pct: 27
-      - name: "honey"
-        pct: 22
+        pct: 23
+      - name: "sugar"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 29
+    manganese: 28
   processing:
-    minimallyProcessedPct: 97.2
-    ultraProcessedPct: 2.8
+    minimallyProcessedPct: 97.5
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.863
+    load: 2.875
+    estimatedShare: 0
     ratios:
-      oligos: 0.202
-      fructose: 6.578
+      oligos: 0.182
+      fructose: 2.7
       polyols: 0.175
       lactose: 0.018
     perServing:
-      fructan_g: 0.022
-      gos_g: 0.039
-      excessFructose_g: 0.987
+      fructan_g: 0.02
+      gos_g: 0.034
+      excessFructose_g: 0.405
       lactose_g: 0.018
       sorbitol_g: 0.035
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.513
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -252,9 +254,9 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) and grease a 33 x 23 cm (13 x 9 inch) baking pan.
-2. For the streusel, mix the pecans, honey, olive oil, flour and cinnamon in a small bowl until crumbly and evenly combined.
+2. For the streusel, mix the pecans, brown sugar, olive oil, flour and cinnamon in a small bowl until crumbly and evenly combined.
 3. For the cake, whisk the flour, baking powder and baking soda together.
-4. In a stand mixer with the paddle, beat the olive oil and honey on medium-high for about 3 minutes until well blended and lighter in colour, then beat in the vanilla. Add the eggs one by one, beating well after each.
+4. In a stand mixer with the paddle, beat the olive oil and sugar on medium-high for about 3 minutes until well blended and lighter in colour, then beat in the vanilla. Add the eggs one by one, beating well after each.
 5. Add the flour mixture in three parts, alternating with the sour cream in two, starting and finishing with flour. While a few dry streaks remain, fold in the apples until the batter is just combined.
 6. Spread the batter in the pan, smooth it and scatter the streusel evenly over the top. Bake for 30 to 40 minutes, until a skewer pushed into the middle comes out with only a few moist crumbs.
 7. Cool in the pan on a rack, then cut into a 6 by 4 grid of squares. Covered tightly, the cake keeps for up to 3 days at room temperature.

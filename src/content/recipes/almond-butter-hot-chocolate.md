@@ -1,6 +1,6 @@
 ---
 title: Almond Butter Hot Chocolate
-description: Warm almond milk blended until frothy with cocoa, almond butter, cinnamon, vanilla and a touch of honey.
+description: Warm almond milk blended until frothy with cocoa, almond butter, cinnamon, vanilla and a touch of maple syrup.
 imageUrl: https://desireerd.com/wp-content/uploads/2017/02/IMG_3661sm.jpg
 imageAlt: Almond Butter Hot Chocolate
 source:
@@ -42,12 +42,13 @@ ingredients:
     fdcId: 168588
     matchConfidence: medium
     cooking: raw
-  - raw: 7 g honey
-    quantity: 7
-    unit: g
-    item: honey
-    grams: 7
-    fdcId: 169640
+  - raw: 1 tsp maple syrup
+    quantity: 1
+    unit: tsp
+    item: maple syrup
+    grams: 6.7
+    milliliters: 4.92892
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: ½ tsp ground cinnamon
@@ -70,24 +71,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 187
-    energyKj: 783
+    energyKcal: 183
+    energyKj: 767
     protein_g: 5.5
     fat_g: 12.6
     satFat_g: 1.6
-    carbs_g: 15.7
+    carbs_g: 14.4
     fiber_g: 4.2
-    sugar_g: 8.8
-    sodium_mg: 195
-    availableCarb_g: 11.5
+    sugar_g: 7.1
+    sodium_mg: 196
+    availableCarb_g: 10.3
   glycemic:
-    gi: 41
-    gl: 4
+    gi: 35
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 52
+    measuredGiPct: 46
   nutriScore:
     grade: C
     points: 4
@@ -101,59 +102,60 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.5
-    nr: 56.4
-    lim: 14.9
+    nrf: 44.6
+    nr: 58
+    lim: 13.4
     penalties:
-      satFat: 4.2
-      freeSugar: 6.1
-      sodium: 4.5
+      satFat: 4.3
+      freeSugar: 4.4
+      sodium: 4.6
     coverage: 1
     energySources:
       - name: "almond butter"
-        pct: 52
+        pct: 54
       - name: "almond milk"
-        pct: 21
+        pct: 22
       - name: "cocoa powder"
-        pct: 11
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 47
     copper: 46
-    manganese: 39
     vitE: 35
+    riboflavin: 21
     magnesium: 21
-    riboflavin: 15
     phosphorus: 12
     iron: 11
-    zinc: 10
+    zinc: 11
   processing:
-    minimallyProcessedPct: 78.7
-    ultraProcessedPct: 21.3
+    minimallyProcessedPct: 78.2
+    ultraProcessedPct: 21.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.789
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.722
+    estimatedShare: 0.816
     ratios:
       oligos: 0.722
-      fructose: 2.428
+      fructose: 0.006
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.157
       gos_g: 0.06
-      excessFructose_g: 0.364
+      excessFructose_g: 0.001
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.217
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -171,6 +173,6 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the almond milk gently in a small pan until steaming.
-2. Pour it into a blender with the cocoa, almond butter, honey, cinnamon and vanilla, or combine everything in a tall jug and use a stick blender.
+2. Pour it into a blender with the cocoa, almond butter, maple syrup, cinnamon and vanilla, or combine everything in a tall jug and use a stick blender.
 3. Blend until smooth and foamy, holding the lid down under a folded tea towel, since hot liquids push up as they blend. Pour into a mug.
 4. For a whipped topping, chill a can of full-fat coconut milk overnight, scoop off the thick layer of cream and whisk it until fluffy.

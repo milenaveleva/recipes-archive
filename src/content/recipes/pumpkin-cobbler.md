@@ -46,13 +46,13 @@ ingredients:
     fdcId: 9000103
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Cobbler Base
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp baking powder
@@ -96,22 +96,22 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: baked
-  - raw: 38 g honey
+  - raw: 50 g sugar
     group: Pumpkin Filling
-    quantity: 38
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 41 g honey
+  - raw: 54 g light brown sugar
     group: Pumpkin Filling
-    quantity: 41
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, at room temperature
@@ -153,13 +153,13 @@ ingredients:
     fdcId: 171315
     matchConfidence: medium
     cooking: baked
-  - raw: 41 g honey
+  - raw: 54 g light brown sugar
     group: Streusel Topping
-    quantity: 41
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 55 g walnuts, toasted and chopped
@@ -194,27 +194,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 289
-    energyKj: 1209
+    energyKcal: 330
+    energyKj: 1381
     protein_g: 3.2
     fat_g: 13.3
     satFat_g: 1.7
-    carbs_g: 41.6
+    carbs_g: 51.2
     fiber_g: 1.5
-    sugar_g: 29.3
+    sugar_g: 39
     sodium_mg: 114
-    availableCarb_g: 40.1
+    availableCarb_g: 49.7
   glycemic:
-    gi: 63
-    gl: 25
+    gi: 65
+    gl: 32
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 65
+    measuredGiPct: 45
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -224,55 +224,56 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.001
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 14.1
-    nr: 30.1
-    lim: 15.9
+    nrf: 6.3
+    nr: 26
+    lim: 19.8
     penalties:
-      satFat: 3
-      freeSugar: 11.2
-      sodium: 1.7
+      satFat: 2.6
+      freeSugar: 15.7
+      sodium: 1.5
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 21
       - name: "olive oil"
-        pct: 19
+        pct: 17
       - name: "canned pumpkin purée"
-        pct: 19
+        pct: 17
+      - name: "light brown sugar"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitA: 36
-    manganese: 34
+    manganese: 33
     copper: 20
     phosphorus: 16
     vitE: 11
-    pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 73.6
-    ultraProcessedPct: 7.5
+    minimallyProcessedPct: 76.9
+    ultraProcessedPct: 6.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 14.142
+    load: 4.781
+    estimatedShare: 1
     ratios:
-      oligos: 1.374
-      fructose: 6.836
-      polyols: 6.618
+      oligos: 0.895
+      fructose: 0.003
+      polyols: 4.781
       lactose: 0
     perServing:
-      fructan_g: 0.221
-      gos_g: 0.075
-      excessFructose_g: 1.025
+      fructan_g: 0.134
+      gos_g: 0.078
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
-      mannitol_g: 1.324
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.956
+      total_g: 1.169
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -303,8 +304,8 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) and grease a 24 cm deep pie dish, glass or ceramic, with a little oil spray.
-2. For the base, pour the olive oil into the dish. In a small bowl whisk the flour, oat milk, honey and baking powder into a thin batter and pour it over the oil without mixing the two.
+2. For the base, pour the olive oil into the dish. In a small bowl whisk the flour, oat milk, sugar and baking powder into a thin batter and pour it over the oil without mixing the two.
 3. For the filling, whisk the pumpkin, oat milk, cream, both sugars, the egg and the spices until thick and smooth. Drop it in spoonfuls over the batter and leave it unstirred; a patchy look, with batter peeking through, is what you want.
-4. For the topping, rub the honey, walnuts, flour and olive oil together in a small bowl and scatter it evenly over the top.
+4. For the topping, rub the brown sugar, walnuts, flour and olive oil together in a small bowl and scatter it evenly over the top.
 5. Bake for about 45 minutes, until the top is golden and the edges are set while the middle still has a slight wobble, as with a pumpkin pie.
 6. Let it rest on a rack for 10 minutes and serve warm, with a spoonful of lightly sweetened whipped cream if you like. It is at its best on the day it is baked but reheats well.

@@ -23,12 +23,12 @@ ingredients:
     fdcId: 172183
     matchConfidence: high
     cooking: baked
-  - raw: 300 g honey
+  - raw: 300 g caster sugar
     quantity: 300
     unit: g
-    item: honey
+    item: caster sugar
     grams: 300
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 3 tbsp cocoa powder, sifted
@@ -71,27 +71,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 177
-    energyKj: 740
-    protein_g: 3.8
+    energyKcal: 206
+    energyKj: 861
+    protein_g: 3.7
     fat_g: 6.3
     satFat_g: 1.9
-    carbs_g: 28.5
-    fiber_g: 1
-    sugar_g: 26.5
-    sodium_mg: 42
-    availableCarb_g: 27.5
+    carbs_g: 33.7
+    fiber_g: 0.9
+    sugar_g: 31.9
+    sodium_mg: 41
+    availableCarb_g: 32.8
   glycemic:
-    gi: 59
-    gl: 16
+    gi: 63
+    gl: 21
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 96
+    measuredGiPct: 5
   nutriScore:
     grade: D
-    points: 13
+    points: 16
     category: general
     version: "2023"
     coverage: 1
@@ -102,53 +102,53 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -13.8
-    nr: 21.7
-    lim: 35.5
+    nrf: -18
+    nr: 17.7
+    lim: 35.7
     penalties:
-      satFat: 5.2
-      freeSugar: 29.2
-      sodium: 1
+      satFat: 4.5
+      freeSugar: 30.3
+      sodium: 0.9
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 52
+      - name: "caster sugar"
+        pct: 58
       - name: "plant-based whipping cream"
-        pct: 22
+        pct: 19
       - name: "dark chocolate"
-        pct: 17
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    copper: 22
-    manganese: 10
+    copper: 20
   processing:
-    minimallyProcessedPct: 61.3
-    ultraProcessedPct: 38.7
+    minimallyProcessedPct: 66.7
+    ultraProcessedPct: 33.3
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 10.688
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.479
+    estimatedShare: 0
     ratios:
-      oligos: 0.535
-      fructose: 10.414
+      oligos: 0.479
+      fructose: 0.034
       polyols: 0
       lactose: 0.014
     perServing:
-      fructan_g: 0.021
-      gos_g: 0.086
-      excessFructose_g: 1.562
+      fructan_g: 0.008
+      gos_g: 0.136
+      excessFructose_g: 0.005
       lactose_g: 0.014
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.163
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -168,7 +168,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Heat the oven to 180 °C and line a baking tray with baking paper.
-2. Whisk the egg whites to stiff peaks, then add the honey a spoonful at a time, whisking well after each addition, until the meringue is thick and glossy.
+2. Whisk the egg whites to stiff peaks, then add the caster sugar a spoonful at a time, whisking well after each addition, until the meringue is thick and glossy.
 3. Fold in the cocoa, vinegar and grated chocolate with a few light strokes.
 4. Spread the meringue into a 23 cm round on the paper and smooth the top and sides.
 5. Put it in the oven, immediately lower the temperature to 150 °C and bake for 1–1¼ hours, until the outside is crisp but the middle still gives a little.

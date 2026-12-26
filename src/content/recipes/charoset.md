@@ -48,13 +48,13 @@ ingredients:
     fdcId: 2003594
     matchConfidence: medium
     cooking: raw
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp light brown sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: light brown sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 81003004
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp ground cinnamon
@@ -86,24 +86,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 274
-    energyKj: 1147
+    energyKcal: 279
+    energyKj: 1168
     protein_g: 5
     fat_g: 16.4
     satFat_g: 1.5
-    carbs_g: 30.1
+    carbs_g: 31.3
     fiber_g: 4.2
-    sugar_g: 20.8
+    sugar_g: 22
     sodium_mg: 11
-    availableCarb_g: 25.9
+    availableCarb_g: 27
   glycemic:
-    gi: 44
-    gl: 11
+    gi: 45
+    gl: 12
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 57
   nutriScore:
     grade: A
     points: -1
@@ -117,19 +117,19 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 19.6
-    nr: 24.2
-    lim: 4.6
+    nrf: 18.4
+    nr: 23.7
+    lim: 5.3
     penalties:
       satFat: 2.8
-      freeSugar: 1.6
+      freeSugar: 2.4
       sodium: 0.2
     coverage: 0.97
     energySources:
       - name: "toasted walnut halves"
-        pct: 62
+        pct: 61
       - name: "raisins"
-        pct: 23
+        pct: 22
       - name: "jicama"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
@@ -144,23 +144,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.881
+    load: 5.756
+    estimatedShare: 0
     ratios:
       oligos: 0.614
-      fructose: 6.574
+      fructose: 5.756
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.116
       gos_g: 0.047
-      excessFructose_g: 0.986
+      excessFructose_g: 0.863
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.026
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -191,4 +193,4 @@ updatedAt: "2026-12-25"
 
 1. Peel the jicama, cut it into very small dice and collect it in a large bowl.
 2. Chop the walnuts finely with a knife or by pulsing them in a food processor. Tip them into a sieve and shake it so the papery bits of skin fall away (there are more than you would expect, and they spoil the texture), then add the nuts to the jicama.
-3. Mix in the raisins, cranberry juice, honey, cinnamon, cloves and nutmeg. Pack into a lidded container and chill for at least an hour so the flavours come together; it keeps in the fridge for up to 4 days and tastes even better on the second day.
+3. Mix in the raisins, cranberry juice, brown sugar, cinnamon, cloves and nutmeg. Pack into a lidded container and chill for at least an hour so the flavours come together; it keeps in the fridge for up to 4 days and tastes even better on the second day.

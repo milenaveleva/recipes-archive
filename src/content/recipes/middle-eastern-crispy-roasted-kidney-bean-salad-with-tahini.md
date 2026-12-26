@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 1 tsp ground cumin
     group: Crispy roasted beans
     quantity: 1
@@ -227,20 +228,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 21.151
+    load: 15.39
+    estimatedShare: 0.087
     ratios:
-      oligos: 16.601
-      fructose: 8.328
+      oligos: 15.39
+      fructose: 8.305
       polyols: 0.75
       lactose: 0.023
     perServing:
-      fructan_g: 2.979
-      gos_g: 0.851
-      excessFructose_g: 1.249
+      fructan_g: 2.786
+      gos_g: 0.69
+      excessFructose_g: 1.246
       lactose_g: 0.023
       sorbitol_g: 0
       mannitol_g: 0.15
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.895
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

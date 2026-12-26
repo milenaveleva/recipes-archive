@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 2 pears
     group: Salad
     quantity: 2
@@ -208,20 +209,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 84.022
+    load: 74.747
+    estimatedShare: 0
     ratios:
-      oligos: 17.395
+      oligos: 15.189
       fructose: 54.047
       polyols: 20.7
       lactose: 1.155
     perServing:
-      fructan_g: 3.093
-      gos_g: 1.057
+      fructan_g: 2.743
+      gos_g: 0.757
       excessFructose_g: 8.107
       lactose_g: 1.155
       sorbitol_g: 4.14
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 16.902
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

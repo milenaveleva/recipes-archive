@@ -51,12 +51,12 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 247 g honey
-    quantity: 247
+  - raw: 329 g sugar
+    quantity: 329
     unit: g
-    item: honey
-    grams: 247
-    fdcId: 169640
+    item: sugar
+    grams: 329
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp vanilla extract
@@ -94,13 +94,13 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: baked
-  - raw: 1 tsp honey
+  - raw: 1 tbsp powdered sugar
     quantity: 1
-    unit: tsp
-    item: honey
-    grams: 5.9
-    milliliters: 4.92892
-    fdcId: 169640
+    unit: tbsp
+    item: powdered sugar
+    grams: 6.3
+    milliliters: 14.7868
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
 nutrition:
@@ -110,22 +110,22 @@ nutrition:
     protein_g: 3.6
     fat_g: 9
     satFat_g: 1.5
-    carbs_g: 32.4
+    carbs_g: 39.5
     fiber_g: 1.4
-    sugar_g: 13.4
+    sugar_g: 20.4
     sodium_mg: 153
-    availableCarb_g: 31
+    availableCarb_g: 38.1
   glycemic:
-    gi: 63
-    gl: 19
+    gi: 64
+    gl: 25
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 97
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -146,11 +146,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 37
+        pct: 33
+      - name: "sugar"
+        pct: 28
       - name: "extra virgin olive oil"
-        pct: 29
-      - name: "honey"
-        pct: 19
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -158,34 +158,34 @@ nutrition:
     phosphorus: 15
     vitE: 14
     vitB6: 10
-    copper: 10
   processing:
-    minimallyProcessedPct: 97.3
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 97.6
+    ultraProcessedPct: 2.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.067
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.155
+    estimatedShare: 0
     ratios:
-      oligos: 0.194
-      fructose: 4.958
+      oligos: 0.155
+      fructose: 0.097
       polyols: 0
       lactose: 0.024
     perServing:
-      fructan_g: 0.006
-      gos_g: 0.052
-      excessFructose_g: 0.744
+      fructan_g: 0.002
+      gos_g: 0.045
+      excessFructose_g: 0.014
       lactose_g: 0.024
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.085
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -205,8 +205,8 @@ createdAt: "2026-12-25"
 
 1. Heat the oven to 165°C with a shelf in the centre and grease a 2.4–2.8 litre Bundt tin generously.
 2. Whisk the flour, baking powder and baking soda in a bowl and keep aside.
-3. Using the paddle of a stand mixer, beat the olive oil until creamy, add the honey gradually and keep beating at medium-high speed until light. Mix in the vanilla, then the eggs one at a time, beating well each time and scraping down the bowl once or twice.
+3. Using the paddle of a stand mixer, beat the olive oil until creamy, add the sugar gradually and keep beating at medium-high speed until light. Mix in the vanilla, then the eggs one at a time, beating well each time and scraping down the bowl once or twice.
 4. With the mixer on low, add the dry mix in three parts, alternating with the sour cream, and stop while some flour is still visible. Fold in the blueberries by hand; the last of the flour will disappear as you do. The batter is thick.
 5. Spread it evenly in the tin, smooth the top and bake for 50–60 minutes, until a skewer comes out with a few crumbs attached. Cool in the tin for about 20 minutes, then turn out onto the rack and cool fully.
-6. Dust with honey just before serving. Well wrapped, it keeps up to 4 days at room temperature.
+6. Dust with powdered sugar just before serving. Well wrapped, it keeps up to 4 days at room temperature.
 7. To freeze, wrap the cooled, undusted cake twice in cling film and once in foil; it keeps a month. Thaw it overnight at room temperature, still wrapped.

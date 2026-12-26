@@ -34,6 +34,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 5 cloves garlic
     group: Ingredients
     quantity: 5
@@ -186,23 +187,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 7.007
+    load: 5.829
+    estimatedShare: 0.027
     ratios:
-      oligos: 6.879
-      fructose: 0.245
+      oligos: 5.829
+      fructose: 0.235
       polyols: 0.011
       lactose: 0
     perServing:
-      fructan_g: 1.232
-      gos_g: 0.476
-      excessFructose_g: 0.037
+      fructan_g: 1.067
+      gos_g: 0.327
+      excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0.002
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.431
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

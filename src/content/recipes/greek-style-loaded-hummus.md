@@ -66,6 +66,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: ½ tsp paprika
     group: Toppings
     quantity: 0.5
@@ -235,20 +236,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.348
+    load: 7.463
+    estimatedShare: 0.094
     ratios:
-      oligos: 8.811
-      fructose: 0.863
-      polyols: 0.211
+      oligos: 7.463
+      fructose: 0.844
+      polyols: 0.123
       lactose: 0
     perServing:
-      fructan_g: 1.479
-      gos_g: 0.813
-      excessFructose_g: 0.129
+      fructan_g: 1.263
+      gos_g: 0.627
+      excessFructose_g: 0.127
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 0.017
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.059
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

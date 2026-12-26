@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: ¾ cup rolled oats
     group: Bean balls
     quantity: 0.75
@@ -308,20 +309,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 25.565
+    load: 18.662
+    estimatedShare: 0.038
     ratios:
-      oligos: 19.494
-      fructose: 12.113
+      oligos: 18.662
+      fructose: 12.158
       polyols: 0.03
       lactose: 0
     perServing:
-      fructan_g: 3.675
-      gos_g: 0.517
-      excessFructose_g: 1.817
+      fructan_g: 3.539
+      gos_g: 0.418
+      excessFructose_g: 1.824
       lactose_g: 0
       sorbitol_g: 0.006
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.786
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

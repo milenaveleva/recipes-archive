@@ -50,10 +50,10 @@ ingredients:
     fdcId: 168409
     matchConfidence: medium
     cooking: raw
-  - raw: 306 g plain yogurt
+  - raw: 306 g lactose-free plain yogurt
     quantity: 306
     unit: g
-    item: plain yogurt
+    item: lactose-free plain yogurt
     grams: 306
     fdcId: 81013025
     matchConfidence: high
@@ -150,7 +150,7 @@ nutrition:
         pct: 37
       - name: "olive oil"
         pct: 25
-      - name: "plain yogurt"
+      - name: "lactose-free plain yogurt"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -167,23 +167,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.495
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.347
+    estimatedShare: 0
     ratios:
       oligos: 0.091
       fructose: 0.347
       polyols: 0.292
-      lactose: 1.13
+      lactose: 0
     perServing:
       fructan_g: 0.001
       gos_g: 0.017
       excessFructose_g: 0.052
-      lactose_g: 1.13
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.058
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.128
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

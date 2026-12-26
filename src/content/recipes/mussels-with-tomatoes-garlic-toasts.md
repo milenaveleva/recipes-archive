@@ -84,11 +84,11 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
-  - raw: 120 ml vegetable broth
+  - raw: 120 ml low-FODMAP vegetable broth
     group: Mussels
     quantity: 120
     unit: ml
-    item: vegetable broth
+    item: low-FODMAP vegetable broth
     grams: 112.1
     milliliters: 120
     fdcId: 171583
@@ -202,23 +202,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.42
+    load: 2.396
+    estimatedShare: 0
     ratios:
-      oligos: 2.048
+      oligos: 1.118
       fructose: 2.396
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.374
-      gos_g: 0.128
+      fructan_g: 0.194
+      gos_g: 0.122
       excessFructose_g: 0.359
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.675
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

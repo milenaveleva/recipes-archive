@@ -43,20 +43,20 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 1/4 tsp vanilla extract
@@ -103,27 +103,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 217
-    energyKj: 909
-    protein_g: 4.6
+    energyKcal: 230
+    energyKj: 960
+    protein_g: 4.5
     fat_g: 12.3
     satFat_g: 2.2
-    carbs_g: 24.2
+    carbs_g: 27.1
     fiber_g: 1.3
-    sugar_g: 12
-    sodium_mg: 21
-    availableCarb_g: 22.9
+    sugar_g: 14.9
+    sodium_mg: 22
+    availableCarb_g: 25.8
   glycemic:
-    gi: 62
-    gl: 14
+    gi: 63
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 49
   nutriScore:
     grade: D
-    points: 16
+    points: 17
     category: general
     version: "2023"
     coverage: 1
@@ -134,51 +134,53 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 6.3
-    nr: 21.4
-    lim: 15.2
+    nrf: 3.3
+    nr: 20.2
+    lim: 16.9
     penalties:
-      satFat: 5.1
-      freeSugar: 9.7
+      satFat: 4.8
+      freeSugar: 11.7
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "smooth peanut butter"
-        pct: 35
+        pct: 33
       - name: "brown rice flour"
-        pct: 17
+        pct: 16
       - name: "olive oil"
-        pct: 17
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 29
+    manganese: 28
     niacin: 15
     vitE: 14
     copper: 13
   processing:
-    minimallyProcessedPct: 84.7
+    minimallyProcessedPct: 85.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.166
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.367
+    estimatedShare: 0.943
     ratios:
-      oligos: 0.37
-      fructose: 1.981
+      oligos: 0.367
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.09
-      gos_g: 0.021
-      excessFructose_g: 0.297
+      gos_g: 0.02
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.11
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

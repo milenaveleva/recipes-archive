@@ -34,20 +34,20 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: boiled
-  - raw: 49 g honey
-    quantity: 49
+  - raw: 65 g sugar
+    quantity: 65
     unit: g
-    item: honey
-    grams: 49
-    fdcId: 169640
+    item: sugar
+    grams: 65
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
-  - raw: 53 g honey
-    quantity: 53
+  - raw: 71 g light brown sugar
+    quantity: 71
     unit: g
-    item: honey
-    grams: 53
-    fdcId: 169640
+    item: light brown sugar
+    grams: 71
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 43 g Dutch-process cocoa powder, sifted
@@ -75,22 +75,22 @@ nutrition:
     protein_g: 1.1
     fat_g: 5.4
     satFat_g: 1.1
-    carbs_g: 8.8
+    carbs_g: 13
     fiber_g: 0.9
-    sugar_g: 7.2
+    sugar_g: 11.5
     sodium_mg: 5
-    availableCarb_g: 7.9
+    availableCarb_g: 12.2
   glycemic:
-    gi: 59
-    gl: 5
+    gi: 63
+    gl: 8
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 45
   nutriScore:
     grade: D
-    points: 12
+    points: 18
     category: general
     version: "2023"
     coverage: 1
@@ -105,52 +105,54 @@ nutrition:
     nr: 29.3
     lim: 23.2
     penalties:
-      satFat: 6.3
-      freeSugar: 16.6
+      satFat: 5.2
+      freeSugar: 22.1
       sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 31
       - name: "extra virgin olive oil"
-        pct: 30
-      - name: "plant-based cooking cream"
+        pct: 24
+      - name: "light brown sugar"
         pct: 23
+      - name: "sugar"
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 17
   processing:
-    minimallyProcessedPct: 77.4
-    ultraProcessedPct: 22.6
+    minimallyProcessedPct: 81.4
+    ultraProcessedPct: 18.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.073
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.236
+    estimatedShare: 0
     ratios:
-      oligos: 0.263
-      fructose: 2.941
+      oligos: 0.236
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.01
-      gos_g: 0.042
-      excessFructose_g: 0.441
+      fructan_g: 0.004
+      gos_g: 0.067
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.071
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer

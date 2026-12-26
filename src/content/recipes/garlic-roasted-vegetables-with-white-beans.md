@@ -97,6 +97,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: black pepper to taste
     item: black pepper to taste
     grams: 0.5
@@ -182,20 +183,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.424
+    load: 11.931
+    estimatedShare: 0
     ratios:
-      oligos: 12.968
-      fructose: 2.192
-      polyols: 0.721
+      oligos: 11.931
+      fructose: 1.99
+      polyols: 0.72
       lactose: 0
     perServing:
-      fructan_g: 2.421
-      gos_g: 0.483
-      excessFructose_g: 0.329
+      fructan_g: 2.258
+      gos_g: 0.336
+      excessFructose_g: 0.298
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.144
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.036
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

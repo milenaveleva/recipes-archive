@@ -45,14 +45,14 @@ ingredients:
     fdcId: 175043
     matchConfidence: medium
     cooking: baked
-  - raw: ½ tsp honey
+  - raw: 1 1/2 tsp sugar
     group: Pizza Dough
-    quantity: 0.5
+    quantity: 1.5
     unit: tsp
-    item: honey
-    grams: 4.7
-    milliliters: 2.46446
-    fdcId: 169640
+    item: sugar
+    grams: 6.9
+    milliliters: 7.39338
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp xanthan gum
@@ -106,11 +106,11 @@ ingredients:
     fdcId: 171317
     matchConfidence: medium
     cooking: baked
-  - raw: 1 pinch garlic-flavour seasoning
+  - raw: 1 pinch low-FODMAP garlic-flavour seasoning
     group: Pizza Sauce
     quantity: 1
     unit: pinch
-    item: garlic-flavour seasoning
+    item: low-FODMAP garlic-flavour seasoning
     milliliters: 0.3080575
     fdcId: 93000519
     matchConfidence: medium
@@ -164,12 +164,12 @@ nutrition:
     satFat_g: 9.4
     carbs_g: 96.9
     fiber_g: 6.2
-    sugar_g: 6
+    sugar_g: 6.8
     sodium_mg: 495
-    availableCarb_g: 90.3
+    availableCarb_g: 91.1
   glycemic:
     gi: 61
-    gl: 55
+    gl: 56
     giBand: medium
     glBand: high
     glBasis: meal
@@ -186,14 +186,14 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v7
   balance:
-    score: 4
+    score: 3
     band: low
     nrf: 27.5
     nr: 37
     lim: 9.5
     penalties:
       satFat: 6.3
-      freeSugar: 0.3
+      freeSugar: 0.5
       sodium: 2.9
     coverage: 0.97
     energySources:
@@ -227,32 +227,33 @@ nutrition:
     iron: 15
     potassium: 13
   processing:
-    minimallyProcessedPct: 75
+    minimallyProcessedPct: 75.1
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.252
+    load: 1.738
+    estimatedShare: 0.047
     ratios:
-      oligos: 0.304
-      fructose: 1.732
-      polyols: 0.053
+      oligos: 0.234
+      fructose: 1.676
+      polyols: 0.061
       lactose: 0.63
     perServing:
-      fructan_g: 0.018
-      gos_g: 0.07
-      excessFructose_g: 0.26
+      fructan_g: 0.006
+      gos_g: 0.061
+      excessFructose_g: 0.251
       lactose_g: 0.63
-      sorbitol_g: 0.011
+      sorbitol_g: 0.012
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.961
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
@@ -271,7 +272,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. For the sauce, stir the crushed tomatoes with the dried basil, garlic seasoning and oregano and leave at cool room temperature until needed.
-2. For the dough, whisk the flour, tapioca starch, yeast, honey and xanthan gum together in a large bowl, or in a stand mixer with the paddle on low. Add the warm water and the 5 tablespoons of oil and stir with a sturdy wooden spoon, or mix on medium-low, until a wet dough forms, then beat hard (on medium to medium-high in the mixer) until it looks like a soft, slightly stretchy batter.
+2. For the dough, whisk the flour, tapioca starch, yeast, sugar and xanthan gum together in a large bowl, or in a stand mixer with the paddle on low. Add the warm water and the 5 tablespoons of oil and stir with a sturdy wooden spoon, or mix on medium-low, until a wet dough forms, then beat hard (on medium to medium-high in the mixer) until it looks like a soft, slightly stretchy batter.
 3. Scrape the dough into an oiled container or bowl, coat the top with a little oil and cover tightly. Leave somewhere warm and draught-free for 1 1/4 hours, until puffy and well risen though not quite doubled.
 4. About halfway through the rise, put a pizza stone or baking steel on a shelf in the hottest part of the oven and heat it to 230°C (450°F), so the stone gets a good hour to heat through.
 5. Turn the dough out onto a lightly floured surface, dust the top and your fingers with flour and knead briefly until smooth. Divide it in two and keep one half covered.

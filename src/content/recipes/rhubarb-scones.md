@@ -26,13 +26,13 @@ ingredients:
     matchConfidence: high
     cooking: baked
     prep: blended
-  - raw: 74 g honey, divided
-    quantity: 74
+  - raw: 99 g sugar, divided
+    quantity: 99
     unit: g
-    item: honey
+    item: sugar
     note: divided
-    grams: 74
-    fdcId: 169640
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 326 g brown rice flour
@@ -80,38 +80,38 @@ ingredients:
     fdcId: 173471
     matchConfidence: high
     cooking: baked
-  - raw: 1 tbsp honey
-    quantity: 1
+  - raw: 2 tbsp raw sugar
+    quantity: 2
     unit: tbsp
-    item: honey
-    grams: 18.9
-    milliliters: 14.7868
-    fdcId: 169640
+    item: raw sugar
+    grams: 27.6
+    milliliters: 29.5736
+    fdcId: 170674
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 238
-    energyKj: 994
-    protein_g: 2.8
+    energyKcal: 259
+    energyKj: 1083
+    protein_g: 2.7
     fat_g: 9.6
     satFat_g: 1.4
-    carbs_g: 36.9
+    carbs_g: 41.9
     fiber_g: 1.8
-    sugar_g: 8.6
+    sugar_g: 13.6
     sodium_mg: 119
-    availableCarb_g: 35
+    availableCarb_g: 40.1
   glycemic:
-    gi: 64
-    gl: 22
+    gi: 65
+    gl: 26
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 90
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
     coverage: 1
@@ -120,27 +120,27 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 11.1
-    nr: 22.7
-    lim: 11.6
+    nrf: 6.2
+    nr: 20.7
+    lim: 14.5
     penalties:
-      satFat: 3
-      freeSugar: 6.5
-      sodium: 2.2
+      satFat: 2.7
+      freeSugar: 9.8
+      sodium: 2
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 50
+        pct: 46
       - name: "olive oil"
-        pct: 31
-      - name: "honey"
-        pct: 12
+        pct: 29
+      - name: "sugar"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 61
+    manganese: 60
     phosphorus: 20
     vitB6: 13
     vitE: 12
@@ -151,32 +151,33 @@ nutrition:
     magnesium: 10
     copper: 10
   processing:
-    minimallyProcessedPct: 96.6
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 96.8
+    ultraProcessedPct: 3.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.293
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.125
+    estimatedShare: 0.079
     ratios:
-      oligos: 0.157
-      fructose: 3.214
+      oligos: 0.125
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.015
-      gos_g: 0.031
-      excessFructose_g: 0.482
+      fructan_g: 0.009
+      gos_g: 0.027
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.036
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -200,9 +201,9 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 220°C (425°F) with a rack in the upper part and line a large baking sheet with baking paper.
-2. Toss the rhubarb with half the honey (about 50 g) and leave it for 10 minutes, stirring now and then, while it turns juicy.
-3. In a large bowl, whisk the flour with the rest of the honey and the baking powder.
+2. Toss the rhubarb with half the sugar (about 50 g) and leave it for 10 minutes, stirring now and then, while it turns juicy.
+3. In a large bowl, whisk the flour with the rest of the sugar and the baking powder.
 4. Drizzle the chilled olive oil over the flour and work it in with a fork or pastry blender until the mixture is evenly crumbly. Add the rhubarb with its juice and fold it through a few times with a spatula, then pour over the oat milk and vanilla and stir and fold just until a soft dough forms.
-5. Turn the dough onto a lightly floured surface and, with floured hands, pat it into a round about 25 cm (10 inches) across. Sprinkle with the raw honey, cut into 10 wedges and set them apart on the baking sheet.
+5. Turn the dough onto a lightly floured surface and, with floured hands, pat it into a round about 25 cm (10 inches) across. Sprinkle with the raw sugar, cut into 10 wedges and set them apart on the baking sheet.
 6. Bake for 15 to 18 minutes, until the scones are lightly coloured and a little darker at the edges. Cool on the sheet for 5 to 10 minutes and serve warm or at room temperature.
 7. Scones are best fresh; wrapped in foil they keep overnight, or freeze them for up to a month and warm them gently after thawing.

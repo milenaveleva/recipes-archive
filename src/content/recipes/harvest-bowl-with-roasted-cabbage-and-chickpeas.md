@@ -37,6 +37,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 445 g red cabbage, chopped
     group: For the Harvest Bowl
     quantity: 445
@@ -249,23 +250,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 5.728
+    load: 4.378
+    estimatedShare: 0.219
     ratios:
-      oligos: 4.948
-      fructose: 1.186
+      oligos: 4.378
+      fructose: 1.174
       polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 0.805
-      gos_g: 0.53
-      excessFructose_g: 0.178
+      fructan_g: 0.714
+      gos_g: 0.45
+      excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0.075
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.415
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

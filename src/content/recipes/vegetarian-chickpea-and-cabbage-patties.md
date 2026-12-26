@@ -56,6 +56,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 80 g oat flour
     quantity: 80
     unit: g
@@ -157,20 +158,22 @@ nutrition:
     rating: 8
     band: high
     lowFodmap: false
-    load: 4.248
+    load: 3.775
+    estimatedShare: 0
     ratios:
-      oligos: 4.214
-      fructose: 0.013
+      oligos: 3.775
+      fructose: 0.011
       polyols: 0.055
       lactose: 0
     perServing:
-      fructan_g: 0.752
-      gos_g: 0.251
+      fructan_g: 0.681
+      gos_g: 0.192
       excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.886
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

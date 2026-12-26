@@ -33,12 +33,12 @@ ingredients:
     fdcId: 169593
     matchConfidence: medium
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 1/2 tsp baking powder
@@ -69,12 +69,12 @@ ingredients:
     fdcId: 84006159
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp instant espresso powder
@@ -106,89 +106,90 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1238
-    protein_g: 3.4
+    energyKcal: 351
+    energyKj: 1470
+    protein_g: 3.3
     fat_g: 12.2
     satFat_g: 3.3
-    carbs_g: 46.3
-    fiber_g: 3.2
-    sugar_g: 26.3
+    carbs_g: 59.3
+    fiber_g: 3.1
+    sugar_g: 39.3
     sodium_mg: 105
-    availableCarb_g: 43.1
+    availableCarb_g: 56.2
   glycemic:
-    gi: 63
-    gl: 27
+    gi: 65
+    gl: 36
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 85
+    measuredGiPct: 57
   nutriScore:
     grade: D
-    points: 15
+    points: 18
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v7
   balance:
     score: 1
     band: poor
-    nrf: -0.6
-    nr: 23.7
-    lim: 24.3
+    nrf: -8.3
+    nr: 19.6
+    lim: 27.9
     penalties:
-      satFat: 5.5
-      freeSugar: 17.2
-      sodium: 1.5
-    coverage: 0.9
+      satFat: 4.7
+      freeSugar: 21.9
+      sodium: 1.3
+    coverage: 0.91
     energySources:
-      - name: "honey"
-        pct: 26
+      - name: "light brown sugar"
+        pct: 20
       - name: "brown rice flour"
-        pct: 23
-      - name: "canola oil"
-        pct: 21
+        pct: 19
+      - name: "sugar"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 51
-    copper: 47
+    manganese: 50
+    copper: 46
     phosphorus: 20
     magnesium: 17
-    iron: 12
     vitE: 11
-    zinc: 11
+    iron: 11
+    zinc: 10
   processing:
-    minimallyProcessedPct: 80
-    ultraProcessedPct: 20
+    minimallyProcessedPct: 83.1
+    ultraProcessedPct: 16.9
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 9.013
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.151
+    estimatedShare: 0
     ratios:
-      oligos: 0.113
-      fructose: 8.881
+      oligos: 0.086
+      fructose: 0
       polyols: 0
       lactose: 0.151
     perServing:
-      fructan_g: 0.012
-      gos_g: 0.022
-      excessFructose_g: 1.332
+      fructan_g: 0.008
+      gos_g: 0.018
+      excessFructose_g: 0
       lactose_g: 0.151
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.177
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -212,7 +213,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 180 °C with a rack in the middle. Set a deep 23–24 cm glass or ceramic pie dish on a baking sheet lined with foil or baking paper to catch drips.
-2. In a small bowl, gently whisk the flour, half the cocoa (21 g), the honey and baking powder.
+2. In a small bowl, gently whisk the flour, half the cocoa (21 g), the sugar and baking powder.
 3. Whisk in the milk and oil until combined; the batter is thick. Spread it evenly in the pie dish.
-4. Mix the honey, the rest of the cocoa and the espresso powder, if using, and sprinkle it evenly over the batter, followed by the chocolate chips. Slowly pour the boiling water all over the top, without stirring.
+4. Mix the brown sugar, the rest of the cocoa and the espresso powder, if using, and sprinkle it evenly over the batter, followed by the chocolate chips. Slowly pour the boiling water all over the top, without stirring.
 5. Bake for about 30 minutes, until the top looks dry while the layer underneath is still saucy; a toothpick pushed only into the top 6 mm should come out clean. Let it stand for about 3 minutes and serve warm, with ice cream or whipped cream if you like.

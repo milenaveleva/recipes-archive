@@ -63,6 +63,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 g extra-firm tofu, cubed
     quantity: 400
     unit: g
@@ -271,23 +272,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 8
     band: high
     lowFodmap: false
-    load: 7.08
+    load: 4.435
+    estimatedShare: 0.341
     ratios:
-      oligos: 4.816
-      fructose: 2.02
+      oligos: 4.435
+      fructose: 2.015
       polyols: 2.267
       lactose: 0.24
     perServing:
-      fructan_g: 0.654
-      gos_g: 0.505
-      excessFructose_g: 0.303
+      fructan_g: 0.593
+      gos_g: 0.452
+      excessFructose_g: 0.302
       lactose_g: 0.24
       sorbitol_g: 0.453
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.041
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

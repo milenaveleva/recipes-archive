@@ -36,12 +36,12 @@ ingredients:
     matchConfidence: high
     cooking: raw
     prep: blended
-  - raw: 149 g honey
-    quantity: 149
+  - raw: 198 g sugar
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 720 ml strong black tea, brewed and chilled
@@ -64,27 +64,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 51
-    energyKj: 214
-    protein_g: 0.3
+    energyKcal: 77
+    energyKj: 323
+    protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 14
+    carbs_g: 20.3
     fiber_g: 0.5
-    sugar_g: 11.9
+    sugar_g: 18.2
     sodium_mg: 4
-    availableCarb_g: 13.5
+    availableCarb_g: 19.8
   glycemic:
-    gi: 52
-    gl: 7
-    giBand: low
-    glBand: low
+    gi: 58
+    gl: 11
+    giBand: medium
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 89
   nutriScore:
-    grade: D
-    points: 7
+    grade: E
+    points: 11
     category: beverage
     version: "2023"
     coverage: 1
@@ -93,23 +93,23 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 3
-    band: low
-    nrf: 22.4
-    nr: 66.7
-    lim: 44.3
+    score: 1
+    band: poor
+    nrf: -2.3
+    nr: 43.2
+    lim: 45.6
     penalties:
-      satFat: 0.2
-      freeSugar: 43.8
-      sodium: 0.3
+      satFat: 0.1
+      freeSugar: 45.2
+      sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 74
+      - name: "sugar"
+        pct: 83
       - name: "lemon juice"
-        pct: 13
+        pct: 9
       - name: "strawberries"
-        pct: 12
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -120,29 +120,31 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 1.937
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.789
+    estimatedShare: 0
     ratios:
       oligos: 0.06
-      fructose: 1.907
+      fructose: 0.789
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.012
       gos_g: 0
-      excessFructose_g: 0.763
+      excessFructose_g: 0.118
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.13
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -155,7 +157,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Blend the strawberries with 60 ml of the lemon juice on high until completely smooth. Push the purée through a fine sieve and throw away the seeds.
-2. In a bowl, whisk the purée with the rest of the lemon juice and the honey until the honey has dissolved. This makes about 720 ml of base.
+2. In a bowl, whisk the purée with the rest of the lemon juice and the sugar until the sugar has dissolved. This makes about 720 ml of base.
 3. Pour the base into a large pitcher with the cold tea, starting with equal amounts of each and adjusting to taste. You can also mix it glass by glass in the same proportions.
 4. Serve over ice. The mixture keeps in the fridge for up to 3 days, though it tastes freshest early on; add the ice only when serving.
 5. Caster (superfine) sugar dissolves fastest in cold liquid, but ordinary sugar works with a little more whisking.

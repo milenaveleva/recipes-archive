@@ -41,6 +41,7 @@ ingredients:
     fdcId: 170000
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 500 ml oat milk, unsweetened
     quantity: 500
@@ -194,20 +195,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 11.531
+    load: 14.085
+    estimatedShare: 0
     ratios:
-      oligos: 3.03
+      oligos: 8.961
       fructose: 1.86
-      polyols: 8.043
+      polyols: 14.085
       lactose: 0.226
     perServing:
-      fructan_g: 0.45
-      gos_g: 0.333
+      fructan_g: 1.568
+      gos_g: 0.401
       excessFructose_g: 0.279
       lactose_g: 0.226
       sorbitol_g: 0.4
       mannitol_g: 2.817
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.691
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

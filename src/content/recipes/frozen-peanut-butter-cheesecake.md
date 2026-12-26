@@ -66,11 +66,11 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 908 g cream cheese, at room temperature
+  - raw: 908 g lactose-free cream cheese, at room temperature
     group: Cheesecake
     quantity: 908
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     note: at room temperature
     grams: 908
     fdcId: 173418
@@ -85,22 +85,23 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Cheesecake
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
+  - raw: 160 g light brown sugar, firmly packed
     group: Cheesecake
-    quantity: 120
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp vanilla extract
@@ -145,27 +146,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 392
-    energyKj: 1640
+    energyKcal: 416
+    energyKj: 1740
     protein_g: 9.2
     fat_g: 29.9
     satFat_g: 11.4
-    carbs_g: 25.6
+    carbs_g: 31.3
     fiber_g: 1.8
-    sugar_g: 15.2
+    sugar_g: 20.8
     sodium_mg: 157
-    availableCarb_g: 23.9
+    availableCarb_g: 29.5
   glycemic:
-    gi: 53
-    gl: 13
-    giBand: low
+    gi: 57
+    gl: 17
+    giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 45
+    measuredGiPct: 33
   nutriScore:
     grade: E
-    points: 21
+    points: 22
     category: general
     version: "2023"
     coverage: 0.93
@@ -180,17 +181,17 @@ nutrition:
     nr: 22.2
     lim: 22.7
     penalties:
-      satFat: 14.6
-      freeSugar: 6.4
-      sodium: 1.7
+      satFat: 13.8
+      freeSugar: 8.9
+      sodium: 1.6
     coverage: 0.87
     energySources:
-      - name: "cream cheese"
-        pct: 34
+      - name: "lactose-free cream cheese"
+        pct: 32
       - name: "smooth peanut butter"
-        pct: 27
-      - name: "honey"
-        pct: 10
+        pct: 26
+      - name: "semisweet chocolate"
+        pct: 8
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -200,30 +201,32 @@ nutrition:
     copper: 15
     vitA: 13
     magnesium: 12
-    riboflavin: 11
+    riboflavin: 10
   processing:
-    minimallyProcessedPct: 54.3
-    ultraProcessedPct: 12.2
+    minimallyProcessedPct: 56.9
+    ultraProcessedPct: 11.5
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
-    lowFodmap: false
-    load: 5.582
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.816
+    estimatedShare: 0.783
     ratios:
-      oligos: 0.836
-      fructose: 4.489
+      oligos: 0.816
+      fructose: 0.611
       polyols: 0
-      lactose: 1.349
+      lactose: 0.001
     perServing:
-      fructan_g: 0.162
-      gos_g: 0.069
-      excessFructose_g: 0.673
-      lactose_g: 1.349
+      fructan_g: 0.157
+      gos_g: 0.088
+      excessFructose_g: 0.092
+      lactose_g: 0.001
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.337
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

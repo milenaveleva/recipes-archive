@@ -51,13 +51,13 @@ ingredients:
     fdcId: 170501
     matchConfidence: high
     cooking: boiled
-  - raw: ½ tsp honey
+  - raw: 1/2 tsp sugar
     quantity: 0.5
     unit: tsp
-    item: honey
-    grams: 1.6
+    item: sugar
+    grams: 2.3
     milliliters: 2.46446
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: black pepper, to taste
@@ -78,9 +78,9 @@ nutrition:
     fiber_g: 2.6
     sugar_g: 5.9
     sodium_mg: 246
-    availableCarb_g: 7.2
+    availableCarb_g: 7.3
   glycemic:
-    gi: 15
+    gi: 16
     gl: 1
     giBand: low
     glBand: low
@@ -101,13 +101,13 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.7
-    nr: 105
-    lim: 19.2
+    nrf: 85.4
+    nr: 104.7
+    lim: 19.3
     penalties:
       satFat: 3.3
-      freeSugar: 0.2
-      sodium: 15.8
+      freeSugar: 0.3
+      sodium: 15.7
     coverage: 1
     energySources:
       - name: "canned crushed tomatoes"
@@ -125,35 +125,37 @@ nutrition:
     niacin: 10
     iron: 10
   processing:
-    minimallyProcessedPct: 37.6
+    minimallyProcessedPct: 37.7
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
+    rating: 7
+    band: high
     lowFodmap: false
-    load: 1.069
+    load: 2.735
+    estimatedShare: 0
     ratios:
       oligos: 0.07
-      fructose: 1.034
+      fructose: 2.735
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.014
       gos_g: 0
-      excessFructose_g: 0.414
+      excessFructose_g: 0.41
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.424
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -167,6 +169,6 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Warm the oil in a large saucepan over medium heat until it shimmers, then add the basil and oregano and stir for about 30 seconds.
-2. Pour in the tomatoes slowly to avoid spatters, then add the honey if using, and a few turns of pepper.
+2. Pour in the tomatoes slowly to avoid spatters, then add the sugar if using, and a few turns of pepper.
 3. Bring to a simmer over medium-low heat and let it bubble gently for about 10 minutes, stirring now and then. Taste and adjust the seasoning.
 4. Use it right away, or let it cool and keep it airtight in the fridge for up to a week or in the freezer for up to 3 months; 240 ml portions are handy.

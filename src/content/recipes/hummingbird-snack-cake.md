@@ -24,12 +24,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 164 g honey
-    quantity: 164
+  - raw: 218 g sugar
+    quantity: 218
     unit: g
-    item: honey
-    grams: 164
-    fdcId: 169640
+    item: sugar
+    grams: 218
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp baking soda
@@ -105,52 +105,52 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 220
-    energyKj: 922
+    energyKcal: 235
+    energyKj: 982
     protein_g: 2.6
     fat_g: 13.6
     satFat_g: 1.3
-    carbs_g: 23.3
+    carbs_g: 26.8
     fiber_g: 1.5
-    sugar_g: 7.8
+    sugar_g: 11.2
     sodium_mg: 63
-    availableCarb_g: 21.8
+    availableCarb_g: 25.3
   glycemic:
-    gi: 63
-    gl: 14
+    gi: 64
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 96
   nutriScore:
-    grade: C
-    points: 9
+    grade: D
+    points: 11
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 9.2
-    nr: 18.4
-    lim: 9.2
+    nrf: 5.6
+    nr: 17.2
+    lim: 11.6
     penalties:
-      satFat: 2.9
-      freeSugar: 5.1
+      satFat: 2.7
+      freeSugar: 7.7
       sodium: 1.2
     coverage: 1
     energySources:
       - name: "canola oil"
-        pct: 39
+        pct: 36
       - name: "brown rice flour"
-        pct: 29
-      - name: "toasted pecan halves"
-        pct: 13
+        pct: 27
+      - name: "sugar"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -159,28 +159,30 @@ nutrition:
     copper: 13
     vitB6: 10
   processing:
-    minimallyProcessedPct: 98.6
+    minimallyProcessedPct: 98.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.69
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.305
+    estimatedShare: 0.337
     ratios:
-      oligos: 0.31
-      fructose: 2.535
+      oligos: 0.305
+      fructose: 0.028
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.059
-      gos_g: 0.017
-      excessFructose_g: 0.38
+      gos_g: 0.016
+      excessFructose_g: 0.004
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.079
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -205,7 +207,7 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F). Grease a 23 × 33 cm tin with cooking spray and dust it with a little flour, tapping out the excess.
-2. In a large bowl, whisk the flour, honey, baking soda and cinnamon together; set aside.
+2. In a large bowl, whisk the flour, sugar, baking soda and cinnamon together; set aside.
 3. In a second bowl, beat the oil and eggs until smooth, then stir in the bananas, pecans, pineapple and vanilla.
 4. Tip the wet mixture onto the dry and stir well; the batter is thick, so make sure no pockets of flour remain. Spread it in the tin and level the top with a small offset spatula.
 5. Bake for 35 to 40 minutes, until a skewer comes out with just a few moist crumbs. Leave the cake to cool completely in the tin on a rack, then cut into squares. Covered, it keeps at cool room temperature for 3 days.

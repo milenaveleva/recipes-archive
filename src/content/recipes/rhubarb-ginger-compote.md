@@ -1,6 +1,6 @@
 ---
 title: Rhubarb Ginger Compote
-description: A thick, jammy rhubarb compote cooked down in one small pot with fresh ginger, honey and a little vanilla.
+description: A thick, jammy rhubarb compote cooked down in one small pot with fresh ginger, cane sugar and a little vanilla.
 imageUrl: https://desireerd.com/wp-content/uploads/2023/06/Rhubard-Compote-2.jpg
 imageAlt: Rhubarb Ginger Compote
 source:
@@ -24,13 +24,13 @@ ingredients:
     fdcId: 167758
     matchConfidence: high
     cooking: boiled
-  - raw: 67 g honey
+  - raw: 67 g cane sugar
     quantity: 67
     unit: g
-    item: honey
+    item: cane sugar
     grams: 67
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: boiled
   - raw: 20 g fresh ginger, grated
     quantity: 20
@@ -52,27 +52,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 82
-    energyKj: 341
-    protein_g: 1.2
+    energyKcal: 95
+    energyKj: 399
+    protein_g: 1.1
     fat_g: 0.3
     satFat_g: 0.1
-    carbs_g: 19.9
-    fiber_g: 2.2
-    sugar_g: 15.2
-    sodium_mg: 6
-    availableCarb_g: 17.8
+    carbs_g: 22.9
+    fiber_g: 2.1
+    sugar_g: 18.2
+    sodium_mg: 5
+    availableCarb_g: 20.8
   glycemic:
-    gi: 53
-    gl: 10
-    giBand: low
-    glBand: low
+    gi: 58
+    gl: 12
+    giBand: medium
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 81
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
     coverage: 1
@@ -82,57 +82,58 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 14.2
-    nr: 48.6
-    lim: 34.5
+    nrf: 4.9
+    nr: 40.5
+    lim: 35.6
     penalties:
       satFat: 0.4
-      freeSugar: 33.7
-      sodium: 0.3
+      freeSugar: 35
+      sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 62
+      - name: "cane sugar"
+        pct: 68
       - name: "rhubarb"
-        pct: 29
-      - name: "fresh ginger"
-        pct: 5
+        pct: 25
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 27
-    manganese: 11
+    manganese: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.215
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.059
+    estimatedShare: 1
     ratios:
       oligos: 0.059
-      fructose: 2.186
+      fructose: 0.033
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.011
       gos_g: 0
-      excessFructose_g: 0.874
+      excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.017
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
     - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -146,7 +147,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Put the rhubarb, honey, ginger and vanilla into a small saucepan over a medium-high heat and cook for about 5 minutes, stirring frequently and pressing the pieces against the side of the pan with a wooden spoon so they collapse sooner.
+1. Put the rhubarb, cane sugar, ginger and vanilla into a small saucepan over a medium-high heat and cook for about 5 minutes, stirring frequently and pressing the pieces against the side of the pan with a wooden spoon so they collapse sooner.
 2. Lower the heat to medium-low and keep cooking, stirring now and then, for another 5–10 minutes until the fruit has softened into a thick sauce.
 3. Serve warm, or cool it and keep it in a sealed container in the fridge for up to 5 days; it also freezes for a month or two.
 4. Frozen chopped rhubarb works too and softens faster; about 750 ml of chopped pieces weighs roughly 450 g.

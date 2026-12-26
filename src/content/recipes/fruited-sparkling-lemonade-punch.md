@@ -86,13 +86,13 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 100 g honey
+  - raw: 100 g sugar
     group: Lemonade
     quantity: 100
     unit: g
-    item: honey
+    item: sugar
     grams: 100
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 740 ml water
@@ -107,27 +107,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 18
-    energyKj: 77
+    energyKcal: 23
+    energyKj: 96
     protein_g: 0
     fat_g: 0
     satFat_g: 0
-    carbs_g: 5.1
+    carbs_g: 6
     fiber_g: 0
-    sugar_g: 4.7
+    sugar_g: 5.7
     sodium_mg: 3
-    availableCarb_g: 5
+    availableCarb_g: 6
   glycemic:
-    gi: 57
-    gl: 3
+    gi: 61
+    gl: 4
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 3
+    points: 4
     category: beverage
     version: "2023"
     coverage: 1
@@ -138,19 +138,19 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -22.2
-    nr: 30
-    lim: 52.3
+    nrf: -27.7
+    nr: 22.6
+    lim: 50.3
     penalties:
       satFat: 0.1
-      freeSugar: 51.5
-      sodium: 0.7
+      freeSugar: 49.7
+      sodium: 0.5
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 92
+      - name: "sugar"
+        pct: 93
       - name: "lemon juice"
-        pct: 8
+        pct: 7
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -159,28 +159,30 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.746
+    load: 0.05
+    estimatedShare: 0
     ratios:
       oligos: 0.012
-      fructose: 0.74
+      fructose: 0.05
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.002
       gos_g: 0
-      excessFructose_g: 0.296
+      excessFructose_g: 0.008
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.01
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -192,7 +194,7 @@ createdAt: "2026-12-25"
 
 ## Method
 
-1. Lemonade: stir the honey into the water until it dissolves, add the lemon juice and chill.
+1. Lemonade: stir the sugar into the water until it dissolves, add the lemon juice and chill.
 2. Ice ring, the day before: arrange the fruit in a 20 cm (8-inch) round cake tin. Fold the orange and lemon slices in half and stand them around the edge, alternating them and packing them close so they hold each other up, then pile the grapes in the middle in a mound and tuck in a few mint leaves. Pour in water right to the top and freeze overnight on a level shelf.
 3. Just before serving, run hot water over the base of the tin until the ice ring slides free and lower it gently into a punch bowl.
 4. Pour in the lemonade and the sparkling water and serve straight away.

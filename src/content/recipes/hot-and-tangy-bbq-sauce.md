@@ -59,12 +59,12 @@ ingredients:
     fdcId: 170056
     matchConfidence: medium
     cooking: boiled
-  - raw: 41 g honey
-    quantity: 41
+  - raw: 54 g light brown sugar
+    quantity: 54
     unit: g
-    item: honey
-    grams: 41
-    fdcId: 169640
+    item: light brown sugar
+    grams: 54
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 3 tbsp apple cider vinegar
@@ -94,13 +94,13 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: boiled
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp molasses
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: molasses
+    grams: 42.1
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: boiled
   - raw: 2 tsp Dijon mustard
@@ -121,10 +121,10 @@ ingredients:
     fdcId: 84005972
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp hot sauce
+  - raw: 1 tsp low-FODMAP hot sauce
     quantity: 1
     unit: tsp
-    item: hot sauce
+    item: low-FODMAP hot sauce
     grams: 6.5
     milliliters: 4.92892
     fdcId: 171186
@@ -166,19 +166,19 @@ ingredients:
     fdcId: 174158
     matchConfidence: medium
     cooking: boiled
-  - raw: 1 tsp garlic seasoning
+  - raw: 1 tsp low-FODMAP garlic seasoning
     quantity: 1
     unit: tsp
-    item: garlic seasoning
+    item: low-FODMAP garlic seasoning
     milliliters: 4.92892
     fdcId: 93000519
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 1/2 tsp onion seasoning
+  - raw: 1/2 tsp low-FODMAP onion seasoning
     quantity: 0.5
     unit: tsp
-    item: onion seasoning
+    item: low-FODMAP onion seasoning
     grams: 1.2
     milliliters: 2.46446
     fdcId: 9000112
@@ -194,24 +194,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 56
-    energyKj: 234
-    protein_g: 0.4
+    energyKcal: 61
+    energyKj: 254
+    protein_g: 0.3
     fat_g: 2.7
     satFat_g: 0.4
-    carbs_g: 7.8
-    fiber_g: 0.4
-    sugar_g: 5.8
-    sodium_mg: 166
-    availableCarb_g: 7.4
+    carbs_g: 8.8
+    fiber_g: 0.3
+    sugar_g: 6.8
+    sodium_mg: 167
+    availableCarb_g: 8.4
   glycemic:
-    gi: 54
-    gl: 4
-    giBand: low
+    gi: 57
+    gl: 5
+    giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 58
+    measuredGiPct: 0
   nutriScore:
     grade: C
     points: 7
@@ -225,46 +225,48 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 2.8
-    nr: 40.8
-    lim: 38
+    nrf: 3.7
+    nr: 42.7
+    lim: 39
     penalties:
-      satFat: 3.3
-      freeSugar: 21.7
-      sodium: 12.9
-    coverage: 0.96
+      satFat: 3.1
+      freeSugar: 24
+      sodium: 11.9
+    coverage: 0.97
     energySources:
       - name: "garlic-infused olive oil"
-        pct: 40
-      - name: "honey"
-        pct: 28
-      - name: "ketchup"
-        pct: 10
+        pct: 37
+      - name: "light brown sugar"
+        pct: 22
+      - name: "molasses"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
-    minimallyProcessedPct: 77
-    ultraProcessedPct: 0.7
+    minimallyProcessedPct: 78.9
+    ultraProcessedPct: 0.6
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.847
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.798
+    estimatedShare: 0.008
     ratios:
-      oligos: 0.79
-      fructose: 2.447
+      oligos: 0.366
+      fructose: 0.793
       polyols: 0.005
       lactose: 0
     perServing:
-      fructan_g: 0.149
-      gos_g: 0.009
-      excessFructose_g: 0.367
+      fructan_g: 0.067
+      gos_g: 0.007
+      excessFructose_g: 0.119
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.193
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -275,6 +277,8 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -288,6 +292,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Warm the oil in a large saucepan over medium-low heat and cook the spring onion greens and green pepper for a few minutes, stirring, until soft.
-2. Whisk in the ketchup, tomato sauce, honey, cider vinegar, Worcestershire sauce, lemon juice, molasses, Dijon and mustard powder, hot sauce, chipotle, liquid smoke and paprika.
-3. Stir the garlic and onion seasonings into the water until dissolved and pour it into the pan. Bring to a gentle simmer and cook for 5 minutes, whisking often. Taste and add pepper, and a little more vinegar, honey, hot sauce or smoke if you want a different balance. Let it cool.
+2. Whisk in the ketchup, tomato sauce, brown sugar, cider vinegar, Worcestershire sauce, lemon juice, molasses, Dijon and mustard powder, hot sauce, chipotle, liquid smoke and paprika.
+3. Stir the garlic and onion seasonings into the water until dissolved and pour it into the pan. Bring to a gentle simmer and cook for 5 minutes, whisking often. Taste and add pepper, and a little more vinegar, sugar, hot sauce or smoke if you want a different balance. Let it cool.
 4. Use the sauce as it is, slightly chunky, or blend it smooth with a stick blender or in a jug blender. It keeps in a sealed jar in the fridge for a week; whisk before using.

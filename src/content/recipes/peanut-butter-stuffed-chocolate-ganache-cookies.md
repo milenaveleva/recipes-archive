@@ -66,13 +66,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 320 g honey
+  - raw: 426 g light brown sugar
     group: Cookies
-    quantity: 320
+    quantity: 426
     unit: g
-    item: honey
-    grams: 320
-    fdcId: 169640
+    item: light brown sugar
+    grams: 426
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp vanilla extract
@@ -103,13 +103,14 @@ ingredients:
     fdcId: 172470
     matchConfidence: medium
     cooking: raw
-  - raw: 88 g honey
+  - raw: 117 g powdered sugar, sifted
     group: Peanut Butter Filling
-    quantity: 88
+    quantity: 117
     unit: g
-    item: honey
-    grams: 88
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 117
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp vanilla extract
@@ -144,30 +145,30 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 296
-    energyKj: 1240
+    energyKcal: 324
+    energyKj: 1355
     protein_g: 5.9
     fat_g: 18.6
     satFat_g: 4.3
-    carbs_g: 30.9
-    fiber_g: 2.3
-    sugar_g: 12.4
-    sodium_mg: 50
-    availableCarb_g: 28.6
+    carbs_g: 37.2
+    fiber_g: 2.2
+    sugar_g: 18.7
+    sodium_mg: 51
+    availableCarb_g: 35
   glycemic:
-    gi: 60
-    gl: 17
+    gi: 62
+    gl: 22
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 67
+    measuredGiPct: 25
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 0.85
   inflammation:
     score: 0.1
     band: neutral
@@ -175,56 +176,57 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.9
-    nr: 22.3
-    lim: 16.4
+    nrf: 0.7
+    nr: 20.3
+    lim: 19.5
     penalties:
-      satFat: 7.2
-      freeSugar: 8.4
+      satFat: 6.6
+      freeSugar: 12.2
       sodium: 0.7
-    coverage: 0.84
+    coverage: 0.85
     energySources:
       - name: "creamy peanut butter"
-        pct: 34
+        pct: 31
+      - name: "light brown sugar"
+        pct: 16
       - name: "semisweet chocolate"
-        pct: 17
-      - name: "olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 36
+    manganese: 35
     copper: 19
     vitE: 18
     niacin: 18
     magnesium: 15
   processing:
-    minimallyProcessedPct: 81.1
-    ultraProcessedPct: 18.9
+    minimallyProcessedPct: 82.7
+    ultraProcessedPct: 17.3
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.664
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.494
+    estimatedShare: 0.808
     ratios:
-      oligos: 0.505
-      fructose: 4.411
+      oligos: 0.494
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.107
-      gos_g: 0.036
-      excessFructose_g: 0.662
+      fructan_g: 0.105
+      gos_g: 0.043
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.148
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
@@ -245,11 +247,11 @@ createdAt: "2026-12-26"
 
 1. For the cookies, set shelves in the upper and lower thirds of the oven and heat it to 180°C (350°F). Line two half-sheet trays with baking paper.
 2. Whisk the flour, both cocoas and the baking soda together in a bowl.
-3. In a stand mixer with the paddle, beat the olive oil, honey and vanilla on medium-high for about 2 minutes, scraping the bowl down once or twice. Add the eggs one at a time, beating each in fully.
+3. In a stand mixer with the paddle, beat the olive oil, brown sugar and vanilla on medium-high for about 2 minutes, scraping the bowl down once or twice. Add the eggs one at a time, beating each in fully.
 4. Add the dry mixture, pulse the mixer on low a few times so it does not fly out, then mix on low until no streaks of flour remain.
 5. Scoop the dough with a 2-tablespoon cookie scoop and set 9 balls on each tray, well spaced; do not flatten them. Bake for 11 to 12 minutes, swapping and turning the trays halfway, until the edges are set and the centres still a little soft; they will puff and may crack. Cool the trays between batches.
 6. As each batch comes out, press the back of the clean scoop into the middle of every cookie to make a hollow, then leave them to cool completely on the tray.
-7. For the filling, beat the peanut butter, honey and vanilla in the mixer on high until smooth. Drop a generous spoonful into each hollow and flatten it with a damp finger into a disc covering about two-thirds of the cookie.
+7. For the filling, beat the peanut butter, powdered sugar and vanilla in the mixer on high until smooth. Drop a generous spoonful into each hollow and flatten it with a damp finger into a disc covering about two-thirds of the cookie.
 8. For the ganache, bring the cream just to the boil in a small saucepan, take it off the heat and add the chocolate. Leave for 5 minutes, then whisk until smooth and let it cool until barely warm but still runny.
 9. Spoon a good amount of ganache onto the middle of each cookie, tilting the cookie in your hand so the chocolate runs over and covers the peanut butter completely. Leave for about 30 minutes to set.
 10. Keep in single layers between baking paper in an airtight tin at room temperature for up to 3 days.

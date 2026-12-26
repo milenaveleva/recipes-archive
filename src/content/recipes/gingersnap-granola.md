@@ -42,21 +42,22 @@ ingredients:
     fdcId: 171026
     matchConfidence: high
     cooking: baked
-  - raw: 75 ml honey
+  - raw: 75 ml maple syrup
     quantity: 75
     unit: ml
-    item: honey
-    grams: 107.5
+    item: maple syrup
+    grams: 101.4
     milliliters: 75
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: baked
-  - raw: 53 g honey
-    quantity: 53
+  - raw: 71 g light brown sugar, firmly packed
+    quantity: 71
     unit: g
-    item: honey
-    grams: 53
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 71
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 18 g fresh ginger, peeled and finely grated
@@ -105,24 +106,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 152
-    energyKj: 636
+    energyKcal: 154
+    energyKj: 645
     protein_g: 2.7
     fat_g: 8.4
     satFat_g: 0.6
-    carbs_g: 18
+    carbs_g: 18.2
     fiber_g: 1.9
     sugar_g: 5.9
     sodium_mg: 1
-    availableCarb_g: 16.1
+    availableCarb_g: 16.3
   glycemic:
-    gi: 58
+    gi: 57
     gl: 9
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 97
+    measuredGiPct: 80
   nutriScore:
     grade: C
     points: 5
@@ -137,49 +138,51 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 21.4
-    nr: 30.8
-    lim: 9.4
+    nrf: 21.3
+    nr: 30.6
+    lim: 9.2
     penalties:
       satFat: 2.1
-      freeSugar: 7.2
+      freeSugar: 7.1
       sodium: 0
     coverage: 1
     energySources:
       - name: "safflower oil"
-        pct: 37
+        pct: 36
       - name: "rolled oats"
         pct: 31
-      - name: "honey"
-        pct: 13
+      - name: "quinoa flakes"
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 19
-    manganese: 12
+    manganese: 17
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.504
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.354
+    estimatedShare: 0.123
     ratios:
       oligos: 0.354
-      fructose: 2.327
+      fructose: 0.013
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.063
       gos_g: 0.043
-      excessFructose_g: 0.349
+      excessFructose_g: 0.002
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.108
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -208,7 +211,7 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 165°C with a shelf in the centre and have a rimmed baking tray ready.
-2. In a large bowl, fold together the oats, quinoa flakes, oil, honey, honey, fresh and ground ginger, coriander and cinnamon until everything is evenly moistened, then mix in the almonds. Spread it out evenly on the tray.
+2. In a large bowl, fold together the oats, quinoa flakes, oil, maple syrup, brown sugar, fresh and ground ginger, coriander and cinnamon until everything is evenly moistened, then mix in the almonds. Spread it out evenly on the tray.
 3. Bake for about 15 minutes, stir it so it colours evenly, then bake for another 12 to 15 minutes, until light golden.
 4. Let it cool on the tray on a rack. Store airtight at room temperature for up to a month, or freeze for up to 3 months. Serve with oat milk or yogurt, or eat it by the handful.
 5. Ground spices fade within months; if your ground ginger is more than about six months old, a fresh jar makes a noticeable difference.

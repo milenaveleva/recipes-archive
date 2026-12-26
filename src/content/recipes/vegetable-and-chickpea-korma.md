@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 60 g sliced almonds
     group: Main ingredients
     quantity: 60
@@ -228,20 +229,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 14.115
+    load: 12.116
+    estimatedShare: 0.071
     ratios:
-      oligos: 13.59
-      fructose: 0.748
-      polyols: 0.301
+      oligos: 12.116
+      fructose: 0.742
+      polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 2.46
-      gos_g: 0.767
-      excessFructose_g: 0.112
+      fructan_g: 2.222
+      gos_g: 0.567
+      excessFructose_g: 0.111
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.06
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.96
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

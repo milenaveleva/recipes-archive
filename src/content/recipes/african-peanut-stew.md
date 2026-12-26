@@ -162,6 +162,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: ½ small butternut squash, peeled and diced
     quantity: 0.5
     unit: small
@@ -318,20 +319,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 22.891
+    load: 16.775
+    estimatedShare: 0.151
     ratios:
-      oligos: 17.2
-      fructose: 4.898
-      polyols: 6.484
+      oligos: 16.775
+      fructose: 5.116
+      polyols: 6.438
       lactose: 0
     perServing:
-      fructan_g: 3.275
-      gos_g: 0.455
-      excessFructose_g: 0.735
+      fructan_g: 3.231
+      gos_g: 0.381
+      excessFructose_g: 0.767
       lactose_g: 0
       sorbitol_g: 0.009
       mannitol_g: 1.288
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.676
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-11-29"
   dataSources:
     - USDA FoodData Central

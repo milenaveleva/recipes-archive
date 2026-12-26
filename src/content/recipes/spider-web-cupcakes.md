@@ -56,13 +56,13 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 112 g honey
+  - raw: 149 g sugar
     group: Chocolate Cupcakes
-    quantity: 112
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp baking soda
@@ -146,27 +146,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 277
-    energyKj: 1157
+    energyKcal: 290
+    energyKj: 1212
     protein_g: 3.7
     fat_g: 17.4
     satFat_g: 6
-    carbs_g: 29.9
+    carbs_g: 33
     fiber_g: 1.9
-    sugar_g: 11.8
+    sugar_g: 14.9
     sodium_mg: 59
-    availableCarb_g: 28
+    availableCarb_g: 31.1
   glycemic:
-    gi: 59
-    gl: 16
+    gi: 60
+    gl: 19
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 39
+    measuredGiPct: 45
   nutriScore:
     grade: D
-    points: 17
+    points: 18
     category: general
     version: "2023"
     coverage: 0.74
@@ -177,55 +177,56 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -2.7
-    nr: 20.3
-    lim: 23
+    nrf: -5.5
+    nr: 19.3
+    lim: 24.8
     penalties:
-      satFat: 10.9
-      freeSugar: 11.2
+      satFat: 10.4
+      freeSugar: 13.5
       sodium: 0.9
     coverage: 0.74
     energySources:
       - name: "semisweet chocolate"
-        pct: 32
+        pct: 31
       - name: "white chocolate"
         pct: 18
       - name: "canola oil"
-        pct: 13
+        pct: 12
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     copper: 18
-    manganese: 18
+    manganese: 17
     vitE: 12
     magnesium: 11
   processing:
-    minimallyProcessedPct: 33.4
-    ultraProcessedPct: 66.6
+    minimallyProcessedPct: 36.4
+    ultraProcessedPct: 63.6
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
-    band: moderate
-    lowFodmap: false
-    load: 2.336
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.327
+    estimatedShare: 0
     ratios:
-      oligos: 0.367
-      fructose: 2.153
+      oligos: 0.327
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.014
-      gos_g: 0.061
-      excessFructose_g: 0.323
+      fructan_g: 0.005
+      gos_g: 0.093
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.098
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -249,7 +250,7 @@ createdAt: "2026-12-25"
 1. For the ganache, bring the cream just to the boil in a medium saucepan over medium heat. Take it off the heat, scatter in the semisweet chocolate, cover and leave for 5 minutes, then stir gently until smooth. Let it stand at room temperature for a few hours, until it has thickened slightly but still flows.
 2. For the cupcakes, heat the oven to 180°C and line cupcake tins with fluted paper cases.
 3. Put the dark chocolate and cocoa in a heatproof bowl, pour the boiling water over and wait 5 minutes, then whisk until melted and smooth. Leave it until barely warm.
-4. Whisk the flour, honey and baking soda together in a large bowl and make a hollow in the middle. In a second bowl beat the oil, eggs, vinegar and vanilla, then whisk in the cooled chocolate mixture.
+4. Whisk the flour, sugar and baking soda together in a large bowl and make a hollow in the middle. In a second bowl beat the oil, eggs, vinegar and vanilla, then whisk in the cooled chocolate mixture.
 5. Pour the wet mixture into the dry and whisk to a smooth, very runny batter. Divide it among the cases and bake for 15 to 20 minutes, turning the tins halfway, until the tops spring back and a skewer comes out with a few moist crumbs. Cool completely.
 6. Holding a cupcake upside down, dip its top into the ganache as far as the edge of the paper case, lift it out and twirl it over the bowl so the excess drips back. Set it upright and repeat with the rest.
 7. Half-fill a paper piping cone or small plastic bag with the melted white chocolate and snip a tiny hole at the tip. Starting in the centre of a freshly glazed cupcake, pipe a spiral of about four rings out to the edge.

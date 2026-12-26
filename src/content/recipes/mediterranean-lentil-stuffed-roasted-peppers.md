@@ -33,6 +33,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 400 g canned chopped tomatoes
     group: Ingredients
     quantity: 400
@@ -198,20 +199,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.288
+    load: 7.335
+    estimatedShare: 0.119
     ratios:
-      oligos: 7.687
-      fructose: 2.909
+      oligos: 7.335
+      fructose: 4.741
       polyols: 0.279
-      lactose: 0.015
+      lactose: 0.148
     perServing:
-      fructan_g: 1.392
-      gos_g: 0.236
-      excessFructose_g: 0.436
-      lactose_g: 0.015
+      fructan_g: 1.35
+      gos_g: 0.177
+      excessFructose_g: 0.711
+      lactose_g: 0.148
       sorbitol_g: 0.056
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.442
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

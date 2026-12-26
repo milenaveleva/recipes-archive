@@ -87,6 +87,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 100 g feta
     group: To serve and fresh toppings
     quantity: 100
@@ -214,20 +215,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 15.07
+    load: 13.906
+    estimatedShare: 0.001
     ratios:
-      oligos: 14.482
-      fructose: 1.117
+      oligos: 13.906
+      fructose: 1.113
       polyols: 0.007
       lactose: 0.053
     perServing:
-      fructan_g: 2.658
-      gos_g: 0.391
-      excessFructose_g: 0.168
+      fructan_g: 2.568
+      gos_g: 0.32
+      excessFructose_g: 0.167
       lactose_g: 0.053
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.109
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

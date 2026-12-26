@@ -1,6 +1,6 @@
 ---
 title: Hot Cross Buns
-description: Soft spiced buns from a no-knead rice and potato flour dough, studded with currants, cranberries and mixed peel, brushed with a jam glaze and piped with a honey cross.
+description: Soft spiced buns from a no-knead rice and potato flour dough, studded with currants, cranberries and mixed peel, brushed with a jam glaze and piped with an icing sugar cross.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Low_FODMAP_Hot_Cross_Buns.2e16d0ba.fill-720x400.jpg
 imageAlt: Hot Cross Buns
 source:
@@ -79,12 +79,12 @@ ingredients:
     excludeFromNutrition: true
     cooking: baked
     proxyOk: true
-  - raw: 75 g honey
+  - raw: 75 g caster sugar
     quantity: 75
     unit: g
-    item: honey
+    item: caster sugar
     grams: 75
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 1 egg
@@ -166,13 +166,14 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: raw
-  - raw: 233 g honey
+  - raw: 233 g pure icing sugar, sifted
     group: Cross
     quantity: 233
     unit: g
-    item: honey
+    item: pure icing sugar
+    note: sifted
     grams: 233
-    fdcId: 169640
+    fdcId: 83170062
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -209,16 +210,16 @@ nutrition:
     sodium_mg: 29
     availableCarb_g: 73.2
   glycemic:
-    gi: 62
-    gl: 46
+    gi: 64
+    gl: 49
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 24
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -234,49 +235,51 @@ nutrition:
     nr: 16.1
     lim: 14.9
     penalties:
-      satFat: 1.4
-      freeSugar: 13.1
+      satFat: 1.3
+      freeSugar: 14.5
       sodium: 0.3
     coverage: 1
     energySources:
       - name: "cornflour"
-        pct: 22
-      - name: "honey"
         pct: 21
+      - name: "pure icing sugar"
+        pct: 20
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 35
+    manganese: 34
     thiamin: 16
     copper: 15
     vitE: 13
     vitB6: 13
     folate: 13
   processing:
-    minimallyProcessedPct: 92.5
-    ultraProcessedPct: 2.7
+    minimallyProcessedPct: 93
+    ultraProcessedPct: 2.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 10.354
+    load: 1.241
+    estimatedShare: 0.003
     ratios:
-      oligos: 0.467
-      fructose: 10.121
-      polyols: 0
+      oligos: 0.157
+      fructose: 1.238
+      polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.098
-      gos_g: 0.032
-      excessFructose_g: 1.518
+      fructan_g: 0.021
+      gos_g: 0.017
+      excessFructose_g: 0.186
       lactose_g: 0
-      sorbitol_g: 0
+      sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.225
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -306,7 +309,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Warm the 200 ml oat milk until lukewarm, stir in the yeast and leave for 5–10 minutes until it foams.
-2. Sift the cornflour, rice flour and potato flour into a large bowl and stir in the 75 g honey, xanthan gum, cinnamon and mixed spice.
+2. Sift the cornflour, rice flour and potato flour into a large bowl and stir in the 75 g caster sugar, xanthan gum, cinnamon and mixed spice.
 3. Make a well in the middle, pour in the yeast mixture, the 3 tbsp olive oil and the egg, and mix with a wooden spoon or your hand into a soft, slightly sticky dough. It does not need kneading.
 4. Put the dough in a lightly oiled bowl, cover and leave somewhere warm for 1–2 hours, until doubled.
 5. Toss the currants, cranberries and peel with the extra 10 g cornflour so they separate.
@@ -315,4 +318,4 @@ createdAt: "2026-12-22"
 8. Leave them somewhere warm for about 2 hours, until doubled again.
 9. Heat the oven to 180 °C with a deep tray of boiling water on the lowest shelf for steam. Bake the buns for about 20 minutes, until golden, then move them to a rack.
 10. Glaze: warm the jam with the water until runny and brush it over the hot buns.
-11. Cross: warm the 233 g honey with the 2 tbsp olive oil, whisk in the 60 ml oat milk and let it thicken as it cools, then pipe or drizzle a cross over each cooled bun.
+11. Cross: stir the 233 g icing sugar into the 2 tbsp olive oil, whisk in the 60 ml oat milk and let it thicken as it cools, then pipe or drizzle a cross over each cooled bun.

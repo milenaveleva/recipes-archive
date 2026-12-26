@@ -24,38 +24,38 @@ ingredients:
     fdcId: 171711
     matchConfidence: high
     cooking: boiled
-  - raw: 60 ml honey
+  - raw: 60 ml maple syrup
     quantity: 60
     unit: ml
-    item: honey
-    grams: 86
+    item: maple syrup
+    grams: 81.2
     milliliters: 60
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 49
-    energyKj: 204
+    energyKcal: 42
+    energyKj: 177
     protein_g: 0.2
     fat_g: 0.1
     satFat_g: 0
-    carbs_g: 12.9
+    carbs_g: 10.9
     fiber_g: 0.7
-    sugar_g: 11.6
+    sugar_g: 8.9
     sodium_mg: 1
-    availableCarb_g: 12.2
+    availableCarb_g: 10.2
   glycemic:
-    gi: 59
-    gl: 7
-    giBand: medium
+    gi: 54
+    gl: 5
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
     grade: C
-    points: 8
+    points: 6
     category: general
     version: "2023"
     coverage: 1
@@ -66,48 +66,52 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -19.8
-    nr: 16.7
-    lim: 36.4
+    nrf: -7.4
+    nr: 21.9
+    lim: 29.2
     penalties:
       satFat: 0.1
-      freeSugar: 36.3
-      sodium: 0.1
+      freeSugar: 29
+      sodium: 0.2
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 67
+      - name: "maple syrup"
+        pct: 62
       - name: "fresh blueberries"
-        pct: 33
+        pct: 38
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 17
+    riboflavin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.458
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.168
+    estimatedShare: 0
     ratios:
       oligos: 0
-      fructose: 1.458
+      fructose: 0.168
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0
       gos_g: 0
-      excessFructose_g: 0.583
+      excessFructose_g: 0.025
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.025
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -122,6 +126,6 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Put the blueberries and honey in a small saucepan, stir and bring to the boil over medium heat.
+1. Put the blueberries and maple syrup in a small saucepan, stir and bring to the boil over medium heat.
 2. Lower the heat and simmer for 3 to 5 minutes, until the berries start to burst and the juices thicken slightly; they set more as they cool. Take off the heat.
 3. Serve warm over pancakes or waffles, or let it cool to spoon over cheese. It keeps for a week in a covered jar in the fridge.

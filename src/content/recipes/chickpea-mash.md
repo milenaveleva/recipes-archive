@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 50 g red bell pepper, finely chopped
     quantity: 50
     unit: g
@@ -198,20 +199,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.033
+    load: 7.863
+    estimatedShare: 0.139
     ratios:
-      oligos: 9.003
-      fructose: 1.891
-      polyols: 0.169
+      oligos: 7.863
+      fructose: 2.24
+      polyols: 0.215
       lactose: 0
     perServing:
-      fructan_g: 1.568
-      gos_g: 0.972
-      excessFructose_g: 0.284
+      fructan_g: 1.385
+      gos_g: 0.813
+      excessFructose_g: 0.336
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 0.043
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.602
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

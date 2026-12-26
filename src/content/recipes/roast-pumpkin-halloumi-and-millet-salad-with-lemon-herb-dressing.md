@@ -76,6 +76,7 @@ ingredients:
     fdcId: 172420
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 41 g millet, dry
     group: Salad
     quantity: 41
@@ -258,20 +259,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 32.41
+    load: 22.5
+    estimatedShare: 1
     ratios:
-      oligos: 5.439
+      oligos: 3.304
       fructose: 1.308
-      polyols: 28.195
+      polyols: 22.5
       lactose: 0.375
     perServing:
-      fructan_g: 0.911
-      gos_g: 0.276
+      fructan_g: 0.557
+      gos_g: 0.178
       excessFructose_g: 0.196
       lactose_g: 0.375
       sorbitol_g: 0.002
-      mannitol_g: 5.637
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 4.5
+      total_g: 5.808
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

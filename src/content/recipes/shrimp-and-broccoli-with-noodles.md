@@ -60,10 +60,10 @@ ingredients:
     fdcId: 81006263
     matchConfidence: high
     cooking: fried
-  - raw: 75 ml oyster sauce
+  - raw: 75 ml low-FODMAP oyster sauce
     quantity: 75
     unit: ml
-    item: oyster sauce
+    item: low-FODMAP oyster sauce
     grams: 91.3
     milliliters: 75
     fdcId: 174529
@@ -179,20 +179,22 @@ nutrition:
     rating: 6
     band: moderate
     lowFodmap: false
-    load: 1.98
+    load: 1.887
+    estimatedShare: 0.446
     ratios:
       oligos: 0.537
-      fructose: 1.001
+      fructose: 1.176
       polyols: 0.711
       lactose: 0
     perServing:
       fructan_g: 0.013
       gos_g: 0.115
-      excessFructose_g: 0.15
+      excessFructose_g: 0.176
       lactose_g: 0
       sorbitol_g: 0.142
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.447
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

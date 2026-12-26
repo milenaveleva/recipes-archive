@@ -53,10 +53,10 @@ ingredients:
     fdcId: 169231
     matchConfidence: medium
     cooking: fried
-  - raw: 960 ml vegetable stock
+  - raw: 960 ml low-FODMAP vegetable stock
     quantity: 960
     unit: ml
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 896.7
     milliliters: 960
     fdcId: 171583
@@ -153,7 +153,7 @@ nutrition:
         pct: 68
       - name: "garlic-infused olive oil"
         pct: 14
-      - name: "vegetable stock"
+      - name: "low-FODMAP vegetable stock"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -170,23 +170,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.547
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.67
+    estimatedShare: 0.057
     ratios:
-      oligos: 2.312
-      fructose: 0.345
+      oligos: 0.6
+      fructose: 0.544
       polyols: 0.126
       lactose: 0
     perServing:
-      fructan_g: 0.404
-      gos_g: 0.092
-      excessFructose_g: 0.052
+      fructan_g: 0.066
+      gos_g: 0.095
+      excessFructose_g: 0.082
       lactose_g: 0
       sorbitol_g: 0.025
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.268
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

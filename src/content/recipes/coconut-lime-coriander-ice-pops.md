@@ -42,6 +42,25 @@ ingredients:
     fdcId: 169997
     matchConfidence: high
     cooking: raw
+  - raw: 2 tbsp maple syrup
+    quantity: 2
+    unit: tbsp
+    item: maple syrup
+    grams: 40
+    milliliters: 29.5736
+    fdcId: 169661
+    matchConfidence: high
+    cooking: raw
+  - raw: 2 tbsp cane sugar
+    quantity: 2
+    unit: tbsp
+    item: cane sugar
+    grams: 25.1
+    milliliters: 29.5736
+    fdcId: 169655
+    matchConfidence: medium
+    cooking: raw
+    prep: blended
   - raw: 2 tbsp water
     quantity: 2
     unit: tbsp
@@ -64,27 +83,27 @@ ingredients:
     prep: blended
 nutrition:
   perServing:
-    energyKcal: 43
-    energyKj: 182
+    energyKcal: 69
+    energyKj: 287
     protein_g: 0.5
     fat_g: 4.3
     satFat_g: 3.8
-    carbs_g: 1.9
+    carbs_g: 8.4
     fiber_g: 0.1
-    sugar_g: 0.8
-    sodium_mg: 3
-    availableCarb_g: 1.8
+    sugar_g: 6.9
+    sodium_mg: 4
+    availableCarb_g: 8.3
   glycemic:
-    gi: 15
-    gl: 0
+    gi: 50
+    gl: 4
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 0
+    measuredGiPct: 78
   nutriScore:
     grade: C
-    points: 5
+    points: 8
     category: general
     version: "2023"
     coverage: 1
@@ -95,23 +114,27 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -8.1
-    nr: 36.9
-    lim: 45
+    nrf: -21.8
+    nr: 24.7
+    lim: 46.5
     penalties:
-      satFat: 43.5
-      freeSugar: 1.2
-      sodium: 0.3
+      satFat: 27.6
+      freeSugar: 18.7
+      sodium: 0.2
     coverage: 1
     energySources:
       - name: "reduced-fat coconut milk"
-        pct: 91
-      - name: "lime juice"
-        pct: 9
+        pct: 57
+      - name: "maple syrup"
+        pct: 19
+      - name: "cane sugar"
+        pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
+  micronutrients:
+    manganese: 13
   processing:
-    minimallyProcessedPct: 9.4
+    minimallyProcessedPct: 42.6
     ultraProcessedPct: 0
     band: moderately-processed
     method: NOVA (energy-weighted)
@@ -119,7 +142,8 @@ nutrition:
     rating: 1
     band: low
     lowFodmap: true
-    load: 0.176
+    load: 0.17
+    estimatedShare: 0.712
     ratios:
       oligos: 0.17
       fructose: 0.012
@@ -132,12 +156,14 @@ nutrition:
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.05
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -150,7 +176,7 @@ updatedAt: "2026-12-25"
 
 ## Method
 
-1. Stir the honey into the water until smooth.
-2. For simple pops, blend the coconut milk, lime juice, coriander, honey mixture and lime zest for about a minute until smooth, pour into ice-pop moulds and freeze for at least 4 hours.
-3. For layered pops, first blend the coconut milk with half the honey mixture, pour it into a jug and stir in the zest. Rinse the blender, then blend the lime juice, coriander and remaining honey mixture until smooth.
+1. Stir the maple syrup into the water until smooth.
+2. For simple pops, blend the coconut milk, lime juice, coriander, maple syrup mixture, cane sugar and lime zest for about a minute until smooth, pour into ice-pop moulds and freeze for at least 4 hours.
+3. For layered pops, first blend the coconut milk with the cane sugar, pour it into a jug and stir in the zest. Rinse the blender, then blend the lime juice, coriander and the maple syrup mixture until smooth.
 4. Fill the moulds a third full with the coconut mixture and freeze for about an hour until just set. Add a layer of the lime mixture and freeze for another hour, then top with the rest of the coconut mixture. Swirl with a skewer if you like, then freeze for at least 4 hours or overnight.

@@ -42,12 +42,12 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 197 g honey
-    quantity: 197
+  - raw: 263 g sugar
+    quantity: 263
     unit: g
-    item: honey
-    grams: 197
-    fdcId: 169640
+    item: sugar
+    grams: 263
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 1/2 tsp ground ginger
@@ -84,39 +84,39 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 60 ml honey, not blackstrap
+  - raw: 60 ml molasses (not blackstrap)
     quantity: 60
     unit: ml
-    item: honey
+    item: molasses
     note: not blackstrap
-    grams: 86
+    grams: 85.5
     milliliters: 60
-    fdcId: 169640
+    fdcId: 168820
     matchConfidence: high
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 53
-    energyKj: 220
+    energyKcal: 59
+    energyKj: 248
     protein_g: 0.5
     fat_g: 2.3
     satFat_g: 0.4
-    carbs_g: 7.9
+    carbs_g: 9.4
     fiber_g: 0.2
-    sugar_g: 3.9
+    sugar_g: 5.5
     sodium_mg: 44
-    availableCarb_g: 7.6
+    availableCarb_g: 9.2
   glycemic:
-    gi: 63
-    gl: 5
+    gi: 65
+    gl: 6
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 88
   nutriScore:
     grade: E
-    points: 19
+    points: 21
     category: general
     version: "2023"
     coverage: 1
@@ -132,44 +132,46 @@ nutrition:
     nr: 15.7
     lim: 21.7
     penalties:
-      satFat: 3.4
-      freeSugar: 14.7
-      sodium: 3.6
+      satFat: 3
+      freeSugar: 18.3
+      sodium: 3.2
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 36
+        pct: 32
       - name: "brown rice flour"
-        pct: 34
-      - name: "honey"
-        pct: 27
+        pct: 30
+      - name: "sugar"
+        pct: 29
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 10
+    manganese: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 2
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.62
+    load: 0.086
+    estimatedShare: 0
     ratios:
-      oligos: 0.014
-      fructose: 0.613
+      oligos: 0.01
+      fructose: 0.086
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.001
-      gos_g: 0.004
-      excessFructose_g: 0.245
+      fructan_g: 0
+      gos_g: 0.003
+      excessFructose_g: 0.013
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.016
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -195,8 +197,8 @@ createdAt: "2026-12-25"
 
 1. Put the oven racks in the upper and lower thirds, heat the oven to 180°C (350°F) and line two half-sheet pans with parchment.
 2. Whisk the flour and baking soda in a bowl.
-3. With an electric mixer, beat the soft olive oil until pale and fluffy. Add 198 g of the honey a little at a time and keep beating until light, scraping the bowl as needed. Mix in the ginger, cinnamon and cloves, then the egg, then the molasses, beating until evenly combined.
+3. With an electric mixer, beat the soft olive oil until pale and fluffy. Add 198 g of the sugar a little at a time and keep beating until light, scraping the bowl as needed. Mix in the ginger, cinnamon and cloves, then the egg, then the molasses, beating until evenly combined.
 4. Add the dry mixture in three additions, mixing well each time.
-5. Put the rest of the honey in a shallow bowl. Roll the dough into balls about 2.5 cm across, roll each one in the honey until coated and set them on the pans with room to spread.
+5. Put the rest of the sugar in a shallow bowl. Roll the dough into balls about 2.5 cm across, roll each one in the sugar until coated and set them on the pans with room to spread.
 6. Bake for 15 to 20 minutes, rotating the pans and switching their shelves halfway, until the cookies have flattened, the tops have cracked a little and they feel just firm. They harden further on cooling, so take care not to under- or overbake.
 7. Cool them completely on the pans on wire racks. They keep in an airtight container at room temperature for up to 5 days.

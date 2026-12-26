@@ -36,13 +36,13 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 98 g honey
+  - raw: 131 g sugar
     group: Pudding Filling
-    quantity: 98
+    quantity: 131
     unit: g
-    item: honey
-    grams: 98
-    fdcId: 169640
+    item: sugar
+    grams: 131
+    fdcId: 169655
     matchConfidence: high
     cooking: boiled
   - raw: 28 g cornstarch, sifted
@@ -145,41 +145,42 @@ ingredients:
     fdcId: 82011214
     matchConfidence: high
     cooking: raw
-  - raw: 17.3 g honey
+  - raw: 23 g powdered sugar, sifted
     group: Whipped Cream Topping
-    quantity: 17.3
+    quantity: 23
     unit: g
-    item: honey
-    grams: 17.3
-    fdcId: 169640
+    item: powdered sugar
+    note: sifted
+    grams: 23
+    fdcId: 169656
     matchConfidence: high
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 319
-    energyKj: 1336
+    energyKcal: 337
+    energyKj: 1409
     protein_g: 4.5
     fat_g: 18.4
     satFat_g: 5.1
-    carbs_g: 36.4
+    carbs_g: 40.6
     fiber_g: 1.8
-    sugar_g: 12.8
+    sugar_g: 17
     sodium_mg: 167
-    availableCarb_g: 34.6
+    availableCarb_g: 38.8
   glycemic:
-    gi: 60
-    gl: 21
+    gi: 61
+    gl: 24
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 30
   nutriScore:
-    grade: D
-    points: 11
+    grade: C
+    points: 9
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 0.91
   inflammation:
     score: 0.1
     band: neutral
@@ -191,17 +192,17 @@ nutrition:
     nr: 19
     lim: 17.7
     penalties:
-      satFat: 8
-      freeSugar: 7.5
-      sodium: 2.3
-    coverage: 0.7
+      satFat: 7.6
+      freeSugar: 9.8
+      sodium: 2.2
+    coverage: 0.71
     energySources:
       - name: "crunchy chocolate chip cookies"
-        pct: 37
+        pct: 35
       - name: "semisweet chocolate"
-        pct: 18
-      - name: "plant-based cooking cream"
         pct: 17
+      - name: "plant-based cooking cream"
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -213,23 +214,25 @@ nutrition:
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.577
+    load: 1.347
+    estimatedShare: 0.453
     ratios:
-      oligos: 1.452
-      fructose: 2.85
+      oligos: 1.347
+      fructose: 0
       polyols: 0
       lactose: 0.003
     perServing:
-      fructan_g: 0.153
-      gos_g: 0.208
-      excessFructose_g: 0.427
+      fructan_g: 0.128
+      gos_g: 0.276
+      excessFructose_g: 0
       lactose_g: 0.003
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.407
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
@@ -241,6 +244,7 @@ nutrition:
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
     - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - "Fonte: Base de Dados da Composição de Alimentos. Instituto Nacional de Saúde Doutor Ricardo Jorge, I. P.- INSA. v 7.1 - 2026"
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Taiwan FDA Food Nutrition Database
     - TACO Tabela Brasileira de Composição de Alimentos, 4th ed. (NEPA/UNICAMP)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
@@ -258,6 +262,6 @@ createdAt: "2026-12-25"
 1. Heat the oven to 190°C with a shelf in the middle and grease a 24 cm glass pie dish about 4 cm deep.
 2. For the crust, grind the cookies to fine crumbs in a food processor, then pulse in the olive oil until the crumbs are evenly moist. Press them firmly over the base and up the sides of the dish, building a tall, even edge.
 3. Bake for 10–15 minutes until golden, then cool on a rack. The crust can wait overnight, covered, at room temperature.
-4. For the filling, whisk the honey, cornstarch and cocoa in a heavy saucepan. Whisk in the yolks until smooth, then the milk and cream. Set over medium heat and whisk often until it bubbles at the edges, then whisk constantly for 1–2 minutes until thickened.
+4. For the filling, whisk the sugar, cornstarch and cocoa in a heavy saucepan. Whisk in the yolks until smooth, then the milk and cream. Set over medium heat and whisk often until it bubbles at the edges, then whisk constantly for 1–2 minutes until thickened.
 5. Off the heat, whisk in the chopped chocolate and the vanilla until glossy. Let it cool for 15 minutes, whisking now and then, then pour it into the crust and refrigerate for at least 4 hours, or overnight, until set.
-6. For the topping, stir the espresso powder into the vanilla in a chilled mixing bowl until dissolved. Add the cream and honey and beat at medium-high speed to firm peaks. Spread over the chilled pudding, heaping it slightly in the centre. Serve at once or keep in the fridge for up to 6 hours.
+6. For the topping, stir the espresso powder into the vanilla in a chilled mixing bowl until dissolved. Add the cream and sugar and beat at medium-high speed to firm peaks. Spread over the chilled pudding, heaping it slightly in the centre. Serve at once or keep in the fridge for up to 6 hours.

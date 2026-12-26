@@ -24,12 +24,12 @@ ingredients:
     fdcId: 81001157
     matchConfidence: medium
     cooking: baked
-  - raw: 38 g honey
-    quantity: 38
+  - raw: 50 g sugar
+    quantity: 50
     unit: g
-    item: honey
-    grams: 38
-    fdcId: 169640
+    item: sugar
+    grams: 50
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp baking powder
@@ -96,66 +96,66 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 420
-    energyKj: 1756
+    energyKcal: 439
+    energyKj: 1837
     protein_g: 13
     fat_g: 6
     satFat_g: 2.1
-    carbs_g: 81.1
+    carbs_g: 85.8
     fiber_g: 3.9
-    sugar_g: 17.9
-    sodium_mg: 721
-    availableCarb_g: 77.2
+    sugar_g: 22.6
+    sodium_mg: 720
+    availableCarb_g: 81.9
   glycemic:
     gi: 65
-    gl: 50
+    gl: 53
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 91
+    measuredGiPct: 92
   nutriScore:
     grade: C
-    points: 3
+    points: 5
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v7
   balance:
     score: 2
     band: poor
-    nrf: 18.2
-    nr: 31.8
-    lim: 13.7
+    nrf: 15.1
+    nr: 30.3
+    lim: 15.2
     penalties:
-      satFat: 2.5
-      freeSugar: 3.7
-      sodium: 7.5
+      satFat: 2.4
+      freeSugar: 5.7
+      sodium: 7.1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 67
+        pct: 64
+      - name: "sugar"
+        pct: 11
       - name: "buttermilk"
-        pct: 12
-      - name: "eggs"
-        pct: 9
+        pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 140
+    manganese: 139
     phosphorus: 52
     vitB6: 36
-    pantothenicAcid: 31
+    pantothenicAcid: 30
     riboflavin: 29
     niacin: 29
     thiamin: 27
     calcium: 26
-    copper: 26
     magnesium: 25
     zinc: 25
+    copper: 25
     selenium: 19
     vitB12: 17
     choline: 15
@@ -170,24 +170,25 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 8.525
+    load: 6.661
+    estimatedShare: 1
     ratios:
-      oligos: 0.247
-      fructose: 3.481
+      oligos: 0.165
+      fructose: 0.194
       polyols: 0
       lactose: 6.661
     perServing:
-      fructan_g: 0.015
-      gos_g: 0.059
-      excessFructose_g: 0.522
+      fructan_g: 0.001
+      gos_g: 0.049
+      excessFructose_g: 0.029
       lactose_g: 6.661
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 6.739
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -206,8 +207,8 @@ createdAt: "2026-12-25"
 ## Method
 
 1. Heat the oven to 220°C with a rack in the middle. Line a rimmed half-sheet tray with baking paper and grease the paper.
-2. Whisk the flour, honey, baking powder and bicarbonate of soda in a large bowl until evenly mixed, then hollow out a well in the middle.
+2. Whisk the flour, sugar, baking powder and bicarbonate of soda in a large bowl until evenly mixed, then hollow out a well in the middle.
 3. In a second bowl, beat the buttermilk, eggs, lemon zest and vanilla together. Pour this into the well and whisk until the batter is smooth with no dry pockets.
 4. Spread the batter across the tray in an even layer and scatter the blueberries over the top.
-5. Bake for 10 to 15 minutes, until set and a toothpick in the centre comes out clean. Set the tray on a rack, cut into 12 squares (three rows of four) and serve hot, with honey.
+5. Bake for 10 to 15 minutes, until set and a toothpick in the centre comes out clean. Set the tray on a rack, cut into 12 squares (three rows of four) and serve hot, with maple syrup.
 6. Change the flavour by leaving out the lemon zest or using orange zest, swapping the blueberries for 1 cup of chopped strawberries or raspberries, or adding a pinch of cinnamon or nutmeg.

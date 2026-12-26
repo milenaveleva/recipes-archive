@@ -7,7 +7,7 @@
   "doi": "10.3389/fnut.2024.1446771",
   "licence": "CC BY 4.0"
  },
- "method": "Megazyme Fructan Assay kit, AOAC 999.03 (enzymatic/spectrophotometric) on dried, ground (and defatted when >10% fat) composite samples; values below the limit of quantification reported as ND",
+ "method": "Megazyme Fructan Assay kit, AOAC 999.03 (enzymatic/spectrophotometric) on dried, ground (and defatted when >10% fat) composite samples; values below the limit of quantification reported as ND. Section 2.1 says the samples were cooked, baked or fried before drying; that applies to the foods eaten so (Table 1 names them: cooked, baked and fried potato, cooked rice, pasta and polenta, canned peas and beans, which carry those states here). The fresh vegetables and fruit were analysed raw: their Table 1 water contents are raw values (onion 88 %, carrot 88 %, leek 92 %, banana 74 %, apple 85 %), where cooking would have raised them. The authors note their values run lower than Muir 2007's (white bread 0.14 against 0.68 g/100 g), which they put down to sample origin.",
  "foods": [
   {
    "name": "Onion",

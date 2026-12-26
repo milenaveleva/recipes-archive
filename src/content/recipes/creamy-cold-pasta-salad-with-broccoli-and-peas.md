@@ -114,13 +114,14 @@ ingredients:
     fdcId: 167747
     matchConfidence: high
     cooking: raw
-  - raw: 60 g honey
+  - raw: 3 tbsp maple syrup
     group: Dressing
-    quantity: 60
-    unit: g
-    item: honey
+    quantity: 3
+    unit: tbsp
+    item: maple syrup
     grams: 60
-    fdcId: 169640
+    milliliters: 44.3604
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 2 tbsp extra virgin olive oil
@@ -150,19 +151,19 @@ nutrition:
     protein_g: 12
     fat_g: 16.2
     satFat_g: 2.2
-    carbs_g: 40.6
+    carbs_g: 39.5
     fiber_g: 8.3
-    sugar_g: 10.2
-    sodium_mg: 38
-    availableCarb_g: 32.1
+    sugar_g: 8.6
+    sodium_mg: 39
+    availableCarb_g: 30.9
   glycemic:
-    gi: 46
-    gl: 15
+    gi: 44
+    gl: 14
     giBand: low
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 81
   nutriScore:
     grade: A
     points: -1
@@ -181,7 +182,7 @@ nutrition:
     lim: 7.7
     penalties:
       satFat: 3.3
-      freeSugar: 3.9
+      freeSugar: 2.9
       sodium: 0.5
     coverage: 1
     energySources:
@@ -194,16 +195,17 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 71
     copper: 68
-    manganese: 61
-    thiamin: 59
+    thiamin: 60
     vitC: 47
     selenium: 40
     vitK: 38
+    riboflavin: 28
     phosphorus: 27
     niacin: 25
+    zinc: 25
     folate: 24
-    zinc: 24
     magnesium: 21
     vitE: 20
     riboflavin: 20
@@ -217,27 +219,28 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 7
     band: high
     lowFodmap: false
-    load: 6.271
+    load: 3.144
+    estimatedShare: 0.393
     ratios:
-      oligos: 3.411
-      fructose: 4.005
-      polyols: 0.532
+      oligos: 3.144
+      fructose: 1.283
+      polyols: 0.568
       lactose: 0.059
     perServing:
-      fructan_g: 0.551
-      gos_g: 0.28
-      excessFructose_g: 0.601
+      fructan_g: 0.499
+      gos_g: 0.278
+      excessFructose_g: 0.192
       lactose_g: 0.059
-      sorbitol_g: 0.113
+      sorbitol_g: 0.114
       mannitol_g: 0.1
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.242
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -257,7 +260,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Make the dressing first: whisk or blend the tahini, water, lemon juice, honey, olive oil and chilli flakes until smooth.
+1. Make the dressing first: whisk or blend the tahini, water, lemon juice, maple syrup, olive oil and chilli flakes until smooth.
 2. Boil the pasta in water until fully tender, a minute or two past the al dente time on the packet.
 3. While it cooks, tip the frozen peas into the colander you will drain the pasta in.
 4. Drain the hot pasta straight over the peas, then run cold water over both, stirring, until everything is cool.

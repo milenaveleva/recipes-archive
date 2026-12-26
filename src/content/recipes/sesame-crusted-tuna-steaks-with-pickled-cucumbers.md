@@ -26,14 +26,14 @@ ingredients:
     fdcId: 81017016
     matchConfidence: high
     cooking: raw
-  - raw: 1½ tbsp honey
+  - raw: 3 tbsp sugar
     group: Pickled Cucumbers
-    quantity: 1.5
+    quantity: 3
     unit: tbsp
-    item: honey
-    grams: 28
-    milliliters: 22.1802
-    fdcId: 169640
+    item: sugar
+    grams: 41.4
+    milliliters: 44.3604
+    fdcId: 169655
     matchConfidence: high
     eatenFraction: 0.5
     cooking: raw
@@ -87,14 +87,14 @@ ingredients:
     fdcId: 168156
     matchConfidence: high
     cooking: raw
-  - raw: ½ tbsp honey
+  - raw: 4 tsp sugar
     group: Dipping Sauce
-    quantity: 0.5
-    unit: tbsp
-    item: honey
-    grams: 12.6
-    milliliters: 7.3934
-    fdcId: 169640
+    quantity: 4
+    unit: tsp
+    item: sugar
+    grams: 18.4
+    milliliters: 19.71568
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp fresh ginger, finely chopped
@@ -169,53 +169,53 @@ ingredients:
     cooking: fried
 nutrition:
   perServing:
-    energyKcal: 293
-    energyKj: 1227
+    energyKcal: 311
+    energyKj: 1300
     protein_g: 32
     fat_g: 12.9
     satFat_g: 2
-    carbs_g: 12.8
+    carbs_g: 17.1
     fiber_g: 2.4
-    sugar_g: 6.9
+    sugar_g: 11.2
     sodium_mg: 363
-    availableCarb_g: 10.4
+    availableCarb_g: 14.7
   glycemic:
-    gi: 28
-    gl: 3
+    gi: 34
+    gl: 5
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 54
+    measuredGiPct: 68
   nutriScore:
     grade: A
-    points: -3
+    points: -2
     category: general
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.006
   balance:
-    score: 6
+    score: 5
     band: moderate
-    nrf: 39.6
-    nr: 52.2
-    lim: 12.6
+    nrf: 34.5
+    nr: 49.1
+    lim: 14.6
     penalties:
-      satFat: 3.4
-      freeSugar: 3.8
-      sodium: 5.4
+      satFat: 3.2
+      freeSugar: 6.4
+      sodium: 5.1
     coverage: 1
     energySources:
       - name: "sushi-grade ahi tuna steaks (4"
-        pct: 43
+        pct: 40
       - name: "hulled sesame seeds"
-        pct: 15
-      - name: "black sesame seeds"
         pct: 14
+      - name: "black sesame seeds"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -228,36 +228,38 @@ nutrition:
     magnesium: 25
     thiamin: 20
     manganese: 20
-    riboflavin: 16
-    iron: 16
     vitK: 15
+    riboflavin: 15
     choline: 15
+    iron: 15
     potassium: 15
     zinc: 15
     pantothenicAcid: 10
   processing:
-    minimallyProcessedPct: 98.4
+    minimallyProcessedPct: 98.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 3.881
+    load: 1.017
+    estimatedShare: 0.421
     ratios:
-      oligos: 1.349
-      fructose: 2.9
-      polyols: 0.306
+      oligos: 1.017
+      fructose: 0.594
+      polyols: 0.3
       lactose: 0
     perServing:
-      fructan_g: 0.21
-      gos_g: 0.153
-      excessFructose_g: 0.435
+      fructan_g: 0.151
+      gos_g: 0.143
+      excessFructose_g: 0.089
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0.06
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.444
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -280,9 +282,9 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. Pickled cucumbers: put the vinegar, honey, water and chilli powder in a small saucepan and bring to the boil over medium-high heat, stirring for a minute or two until the honey dissolves. Pour it into a non-reactive lidded container.
+1. Pickled cucumbers: put the vinegar, sugar, water and chilli powder in a small saucepan and bring to the boil over medium-high heat, stirring for a minute or two until the sugar dissolves. Pour it into a non-reactive lidded container.
 2. Wash, dry and very thinly slice the cucumbers (about 23 cm of an English cucumber works too) and add them to the warm liquid. Let them cool, then cover and chill for at least an hour or overnight.
-3. Dipping sauce: stir the honey and ginger into the soy sauce and lime juice in a small bowl and scatter the spring onion greens over it. Leave it to stand while you cook the fish.
+3. Dipping sauce: stir the sugar and ginger into the soy sauce and lime juice in a small bowl and scatter the spring onion greens over it. Leave it to stand while you cook the fish.
 4. Tuna: mix both sesame seeds in a wide shallow bowl with some pepper. Press each tuna steak into the seeds on both flat sides so they are well coated.
 5. Heat the oil in a large nonstick frying pan over medium-high heat until it shimmers. Sear the steaks for a minute or two per side, just until the seeds smell toasty and colour lightly; sear the edges briefly with tongs if you like. The centre should stay rare and rosy.
 6. Rest the tuna on a board for a minute, then slice it across the grain into 6 mm slabs. Fan the slices on plates with a mound of drained pickled cucumbers, spoon over some sauce and serve the rest in small bowls for dipping.

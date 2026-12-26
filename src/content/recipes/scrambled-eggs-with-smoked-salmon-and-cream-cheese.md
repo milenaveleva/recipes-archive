@@ -49,10 +49,10 @@ ingredients:
     fdcId: 96122410
     matchConfidence: medium
     cooking: raw
-  - raw: 115 g cream cheese, divided
+  - raw: 115 g lactose-free cream cheese, divided
     quantity: 115
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     note: divided
     grams: 115
     fdcId: 173418
@@ -121,7 +121,7 @@ nutrition:
     energySources:
       - name: "eggs"
         pct: 48
-      - name: "cream cheese"
+      - name: "lactose-free cream cheese"
         pct: 23
       - name: "cold-smoked salmon"
         pct: 19
@@ -146,23 +146,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 3
+    rating: 1
     band: low
     lowFodmap: true
-    load: 0.813
+    load: 0.239
+    estimatedShare: 1
     ratios:
       oligos: 0.239
-      fructose: 0.02
+      fructose: 0.008
       polyols: 0
-      lactose: 0.683
+      lactose: 0
     perServing:
       fructan_g: 0.048
       gos_g: 0
-      excessFructose_g: 0.003
-      lactose_g: 0.683
+      excessFructose_g: 0.001
+      lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.049
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

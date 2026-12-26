@@ -51,6 +51,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 6 Medjool dates, pitted
     quantity: 6
     item: Medjool dates
@@ -207,23 +208,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 5
     band: moderate
     lowFodmap: false
-    load: 2.294
+    load: 1.53
+    estimatedShare: 0.358
     ratios:
-      oligos: 1.616
+      oligos: 1.312
       fructose: 1.079
-      polyols: 0.277
+      polyols: 0.451
       lactose: 0
     perServing:
-      fructan_g: 0.285
-      gos_g: 0.179
+      fructan_g: 0.237
+      gos_g: 0.136
       excessFructose_g: 0.162
       lactose_g: 0
       sorbitol_g: 0.09
       mannitol_g: 0.021
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.645
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

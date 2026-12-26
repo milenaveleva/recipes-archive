@@ -26,6 +26,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 large sweet potato, cut into 2.5 cm pieces
     quantity: 1
     unit: large
@@ -232,20 +233,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 12.647
+    load: 8.553
+    estimatedShare: 0.197
     ratios:
-      oligos: 9.696
-      fructose: 3.13
+      oligos: 8.553
+      fructose: 3.106
       polyols: 2.511
       lactose: 0.263
     perServing:
-      fructan_g: 1.48
-      gos_g: 0.977
-      excessFructose_g: 0.469
+      fructan_g: 1.297
+      gos_g: 0.818
+      excessFructose_g: 0.466
       lactose_g: 0.263
       sorbitol_g: 0.502
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.346
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

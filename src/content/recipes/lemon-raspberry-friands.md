@@ -16,12 +16,12 @@ course: Dessert
 lists:
   - Monash FODMAP
 ingredients:
-  - raw: 200 g honey
+  - raw: 200 g icing sugar
     quantity: 200
     unit: g
-    item: honey
+    item: icing sugar
     grams: 200
-    fdcId: 169640
+    fdcId: 83170062
     matchConfidence: high
     cooking: baked
   - raw: 160 g almond flour
@@ -89,22 +89,22 @@ nutrition:
     protein_g: 4.8
     fat_g: 19.4
     satFat_g: 2.3
-    carbs_g: 24.1
-    fiber_g: 2.3
-    sugar_g: 14.7
-    sodium_mg: 27
-    availableCarb_g: 21.8
+    carbs_g: 27
+    fiber_g: 2.2
+    sugar_g: 17.5
+    sodium_mg: 29
+    availableCarb_g: 24.7
   glycemic:
-    gi: 61
-    gl: 13
+    gi: 64
+    gl: 16
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -119,48 +119,50 @@ nutrition:
     nr: 29.4
     lim: 14.2
     penalties:
-      satFat: 4.1
-      freeSugar: 9.7
+      satFat: 3.8
+      freeSugar: 11.1
       sodium: 0.4
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 39
+        pct: 37
       - name: "almond flour"
-        pct: 29
-      - name: "honey"
-        pct: 18
+        pct: 27
+      - name: "icing sugar"
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 42
     copper: 17
-    manganese: 15
+    manganese: 14
     riboflavin: 13
-    magnesium: 11
+    magnesium: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 6.52
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.894
+    estimatedShare: 0.484
     ratios:
       oligos: 0.894
-      fructose: 6.028
+      fructose: 0.261
       polyols: 0.04
       lactose: 0.011
     perServing:
       fructan_g: 0.189
       gos_g: 0.022
-      excessFructose_g: 0.904
+      excessFructose_g: 0.039
       lactose_g: 0.011
       sorbitol_g: 0
       mannitol_g: 0.008
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.268
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -187,7 +189,7 @@ createdAt: "2026-12-22"
 1. Heat the oven to 180 °C (160 °C fan) and oil a 12-hole friand or muffin tin.
 2. Mix the almond flour, cassava flour and lemon zest in a large bowl.
 3. In a clean bowl, whisk the egg whites until white, foamy and just holding soft peaks.
-4. Fold the whites gently into the dry mixture, then fold in the honey, oil and vanilla.
+4. Fold the whites gently into the dry mixture, then fold in the icing sugar, oil and vanilla.
 5. Fill each hole about two-thirds full and set two raspberries on top of each.
 6. Bake for 20 minutes. Cool in the tin for 10 minutes, then lift onto a rack to cool completely.
 7. The six leftover yolks are just right for a batch of vanilla custard.

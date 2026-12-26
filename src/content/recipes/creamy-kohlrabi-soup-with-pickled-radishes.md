@@ -52,6 +52,7 @@ ingredients:
     fdcId: 169230
     matchConfidence: high
     excludeFromNutrition: true
+    infused: true
     cooking: boiled
   - raw: 1 l vegetable stock
     group: For the soup and the pickle
@@ -304,20 +305,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.742
+    load: 8.231
+    estimatedShare: 0.249
     ratios:
-      oligos: 7.743
-      fructose: 2.287
-      polyols: 1.513
+      oligos: 8.231
+      fructose: 0.577
+      polyols: 1.634
       lactose: 0.198
     perServing:
-      fructan_g: 1.339
-      gos_g: 0.24
-      excessFructose_g: 0.343
+      fructan_g: 1.425
+      gos_g: 0.3
+      excessFructose_g: 0.087
       lactose_g: 0.198
       sorbitol_g: 0.327
       mannitol_g: 0.278
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.615
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

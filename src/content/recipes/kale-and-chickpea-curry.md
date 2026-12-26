@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 250 g curly kale
     group: Main ingredients
     quantity: 250
@@ -226,20 +227,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 9.671
+    load: 8.367
+    estimatedShare: 0.039
     ratios:
-      oligos: 8.986
-      fructose: 1.112
+      oligos: 8.367
+      fructose: 1.105
       polyols: 0.258
       lactose: 0
     perServing:
-      fructan_g: 1.634
-      gos_g: 0.379
-      excessFructose_g: 0.167
+      fructan_g: 1.534
+      gos_g: 0.298
+      excessFructose_g: 0.166
       lactose_g: 0
       sorbitol_g: 0.052
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.05
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

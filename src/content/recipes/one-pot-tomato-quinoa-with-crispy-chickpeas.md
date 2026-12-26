@@ -36,6 +36,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 tsp paprika
     quantity: 1
     unit: tsp
@@ -214,20 +215,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 19.607
+    load: 15.88
+    estimatedShare: 0.114
     ratios:
-      oligos: 16.729
-      fructose: 5.488
-      polyols: 0.267
+      oligos: 15.88
+      fructose: 5.41
+      polyols: 0.375
       lactose: 0
     perServing:
-      fructan_g: 2.993
-      gos_g: 0.692
-      excessFructose_g: 0.823
+      fructan_g: 2.855
+      gos_g: 0.585
+      excessFructose_g: 0.812
       lactose_g: 0
       sorbitol_g: 0.032
       mannitol_g: 0.075
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.358
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

@@ -1,6 +1,6 @@
 ---
 title: Blended Peanut Butter Chia Pudding
-description: A silky chia pudding blended smooth with peanut butter, honey and vanilla, then chilled until thick.
+description: A silky chia pudding blended smooth with peanut butter, maple syrup and vanilla, then chilled until thick.
 imageUrl: https://desireerd.com/wp-content/uploads/2026/04/PeanutButterChiaPudding-8947.jpg
 imageAlt: Blended Peanut Butter Chia Pudding
 source:
@@ -41,12 +41,13 @@ ingredients:
     fdcId: 84008209
     matchConfidence: high
     cooking: raw
-  - raw: 80 g honey
-    quantity: 80
-    unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+  - raw: 60 ml maple syrup
+    quantity: 60
+    unit: ml
+    item: maple syrup
+    grams: 81.2
+    milliliters: 60
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 2 tsp vanilla extract
@@ -60,27 +61,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 262
-    energyKj: 1095
-    protein_g: 7.3
+    energyKcal: 254
+    energyKj: 1062
+    protein_g: 7.2
     fat_g: 16.2
     satFat_g: 2.8
-    carbs_g: 25.8
+    carbs_g: 22.9
     fiber_g: 4.7
-    sugar_g: 19
-    sodium_mg: 55
-    availableCarb_g: 21
+    sugar_g: 14.9
+    sodium_mg: 57
+    availableCarb_g: 18.2
   glycemic:
-    gi: 57
-    gl: 12
-    giBand: medium
-    glBand: medium
+    gi: 51
+    gl: 9
+    giBand: low
+    glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 75
   nutriScore:
     grade: C
-    points: 4
+    points: 3
     category: general
     version: "2023"
     coverage: 1
@@ -91,58 +92,60 @@ nutrition:
   balance:
     score: 2
     band: poor
-    nrf: 11.5
-    nr: 30.3
-    lim: 18.8
+    nrf: 16
+    nr: 32.2
+    lim: 16.1
     penalties:
-      satFat: 5.3
-      freeSugar: 12.6
-      sodium: 0.9
+      satFat: 5.5
+      freeSugar: 9.7
+      sodium: 1
     coverage: 1
     energySources:
       - name: "natural peanut butter"
-        pct: 49
-      - name: "honey"
-        pct: 23
+        pct: 51
+      - name: "maple syrup"
+        pct: 21
       - name: "chia seeds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 35
+    manganese: 60
     copper: 30
+    riboflavin: 23
     niacin: 23
-    magnesium: 17
+    magnesium: 18
     vitE: 13
+    zinc: 13
     phosphorus: 12
-    zinc: 10
   processing:
-    minimallyProcessedPct: 92.2
-    ultraProcessedPct: 7.8
+    minimallyProcessedPct: 92
+    ultraProcessedPct: 8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 7.641
+    load: 1.441
+    estimatedShare: 0.747
     ratios:
       oligos: 1.441
-      fructose: 6.92
+      fructose: 0
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.302
       gos_g: 0.13
-      excessFructose_g: 1.038
+      excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.432
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)

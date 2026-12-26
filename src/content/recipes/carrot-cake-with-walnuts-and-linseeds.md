@@ -94,12 +94,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 190 g honey
+  - raw: 190 g raw sugar
     quantity: 190
     unit: g
-    item: honey
+    item: raw sugar
     grams: 190
-    fdcId: 169640
+    fdcId: 170674
     matchConfidence: high
     cooking: baked
   - raw: ½ tsp vanilla seeds, scraped from 1 pod
@@ -141,27 +141,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 347
-    energyKj: 1453
+    energyKcal: 359
+    energyKj: 1501
     protein_g: 6.2
     fat_g: 25.2
     satFat_g: 2.3
-    carbs_g: 27.6
+    carbs_g: 29.7
     fiber_g: 4.5
-    sugar_g: 13
+    sugar_g: 15
     sodium_mg: 101
-    availableCarb_g: 23.1
+    availableCarb_g: 25.2
   glycemic:
-    gi: 56
-    gl: 13
+    gi: 59
+    gl: 15
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 57
+    measuredGiPct: 14
   nutriScore:
     grade: C
-    points: 6
+    points: 9
     category: general
     version: "2023"
     coverage: 1
@@ -172,26 +172,26 @@ nutrition:
   balance:
     score: 3
     band: low
-    nrf: 23.4
-    nr: 33.6
-    lim: 10.2
+    nrf: 21.5
+    nr: 32.5
+    lim: 11
     penalties:
-      satFat: 3.3
-      freeSugar: 5.6
-      sodium: 1.3
+      satFat: 3.2
+      freeSugar: 6.6
+      sodium: 1.2
     coverage: 1
     energySources:
       - name: "walnuts"
-        pct: 32
+        pct: 31
       - name: "canola oil"
-        pct: 26
-      - name: "honey"
-        pct: 10
+        pct: 25
+      - name: "raw sugar"
+        pct: 13
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 46
-    copper: 45
+    copper: 44
     vitA: 24
     selenium: 20
     magnesium: 18
@@ -207,23 +207,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 4
+    band: moderate
     lowFodmap: false
-    load: 5.174
+    load: 1.133
+    estimatedShare: 0.714
     ratios:
-      oligos: 1.153
-      fructose: 4.341
+      oligos: 1.133
+      fructose: 0.232
       polyols: 0.256
       lactose: 0
     perServing:
-      fructan_g: 0.236
-      gos_g: 0.079
-      excessFructose_g: 0.651
+      fructan_g: 0.233
+      gos_g: 0.076
+      excessFructose_g: 0.035
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.051
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.395
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -253,7 +255,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 160 °C fan (175 °C conventional). Grease and line a 25 cm round tin or a large loaf tin, or set out 20 large muffin cases.
 2. Chop the roasted walnuts roughly, and grate the carrots coarsely by hand or in a food processor.
-3. Whisk the eggs, honey, vanilla seeds and oil together for about 2 minutes.
+3. Whisk the eggs, raw sugar, vanilla seeds and oil together for about 2 minutes.
 4. In a large bowl, sift the teff flour, xanthan gum and baking powder, then stir in the linseeds and oat bran.
 5. Mix in the chopped walnuts, pineapple and carrot, then add the egg mixture and stir until evenly combined.
 6. Fold in the oat milk a little at a time, stopping once the batter is soft but not runny.

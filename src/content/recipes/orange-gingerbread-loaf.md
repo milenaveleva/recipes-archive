@@ -32,12 +32,12 @@ ingredients:
     fdcId: 91006087
     matchConfidence: high
     cooking: baked
-  - raw: 70 g honey
+  - raw: 70 g caster sugar
     quantity: 70
     unit: g
-    item: honey
+    item: caster sugar
     grams: 70
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: baked
   - raw: 1.5 tsp baking soda
@@ -65,10 +65,10 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 188 g plain yoghurt
+  - raw: 188 g lactose-free plain yoghurt
     quantity: 188
     unit: g
-    item: plain yoghurt
+    item: lactose-free plain yoghurt
     grams: 188
     fdcId: 81013025
     matchConfidence: high
@@ -90,12 +90,12 @@ ingredients:
     fdcId: 171017
     matchConfidence: high
     cooking: baked
-  - raw: 112 g honey
+  - raw: 112 g rice malt syrup
     quantity: 112
     unit: g
-    item: honey
+    item: rice malt syrup
     grams: 112
-    fdcId: 169640
+    fdcId: 169660
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp orange zest
@@ -118,24 +118,24 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 278
-    energyKj: 1164
-    protein_g: 8.7
+    energyKcal: 285
+    energyKj: 1193
+    protein_g: 9.2
     fat_g: 15.4
     satFat_g: 1.8
     carbs_g: 29.6
     fiber_g: 4.1
     sugar_g: 14.9
-    sodium_mg: 179
-    availableCarb_g: 25.4
+    sodium_mg: 182
+    availableCarb_g: 25.5
   glycemic:
-    gi: 54
+    gi: 56
     gl: 14
-    giBand: low
+    giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 45
   nutriScore:
     grade: C
     points: 4
@@ -143,62 +143,65 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v7
     aromaticAdjustment: -0.003
   balance:
     score: 5
     band: moderate
-    nrf: 33.2
-    nr: 48.1
-    lim: 15
+    nrf: 33.5
+    nr: 48.2
+    lim: 14.7
     penalties:
       satFat: 3.1
-      freeSugar: 9
+      freeSugar: 8.8
       sodium: 2.8
     coverage: 1
     energySources:
       - name: "almond flour"
-        pct: 41
+        pct: 40
       - name: "quinoa flour"
         pct: 23
-      - name: "honey"
-        pct: 17
+      - name: "rice malt syrup"
+        pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitE: 45
+    copper: 35
     manganese: 34
-    copper: 33
-    magnesium: 22
-    riboflavin: 20
-    phosphorus: 15
+    riboflavin: 23
+    magnesium: 23
+    phosphorus: 16
     iron: 12
     zinc: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
-    lowFodmap: false
-    load: 6.352
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.636
+    estimatedShare: 0.934
     ratios:
-      oligos: 0.646
-      fructose: 5.295
-      polyols: 0.503
-      lactose: 0.463
+      oligos: 0.636
+      fructose: 0.047
+      polyols: 0.469
+      lactose: 0
     perServing:
-      fructan_g: 0.152
-      gos_g: 0.035
-      excessFructose_g: 0.794
-      lactose_g: 0.463
+      fructan_g: 0.151
+      gos_g: 0.033
+      excessFructose_g: 0.007
+      lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0.094
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.292
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -226,6 +229,6 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 180 °C. Oil a loaf tin and line the base with baking paper.
 2. Sift the quinoa flour, baking soda and ginger into a large bowl, then stir in the almond flour.
-3. Add the eggs, yoghurt, pumpkin, orange juice and zest, all the honey and the oil and mix thoroughly.
+3. Add the eggs, yoghurt, pumpkin, orange juice and zest, all the caster sugar, the rice malt syrup and the oil and mix thoroughly.
 4. Pour into the tin and bake for 45–50 minutes, until a skewer pushed into the middle comes out clean.
 5. Leave it to cool completely in the tin before turning it out and slicing.

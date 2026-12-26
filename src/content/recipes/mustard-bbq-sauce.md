@@ -25,10 +25,10 @@ ingredients:
     fdcId: 173469
     matchConfidence: medium
     cooking: boiled
-  - raw: 2 tsp garlic powder
+  - raw: 2 tsp low-FODMAP garlic powder
     quantity: 2
     unit: tsp
-    item: garlic powder
+    item: low-FODMAP garlic powder
     grams: 6.5
     milliliters: 9.85784
     fdcId: 171325
@@ -51,12 +51,13 @@ ingredients:
     fdcId: 169640
     matchConfidence: high
     cooking: boiled
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar, firmly packed
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: boiled
   - raw: 2 tbsp chipotle chillies in adobo sauce, chopped
@@ -97,27 +98,27 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 74
-    energyKj: 310
+    energyKcal: 85
+    energyKj: 356
     protein_g: 1.3
     fat_g: 1
     satFat_g: 0.1
-    carbs_g: 15.9
+    carbs_g: 18.4
     fiber_g: 1.3
-    sugar_g: 13.7
+    sugar_g: 16.2
     sodium_mg: 380
-    availableCarb_g: 14.6
+    availableCarb_g: 17.1
   glycemic:
-    gi: 58
-    gl: 8
+    gi: 60
+    gl: 10
     giBand: medium
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 89
+    measuredGiPct: 52
   nutriScore:
     grade: D
-    points: 14
+    points: 13
     category: general
     version: "2023"
     coverage: 0.98
@@ -129,46 +130,50 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -29.5
-    nr: 29.3
-    lim: 58.8
+    nrf: -31.9
+    nr: 25.4
+    lim: 57.3
     penalties:
-      satFat: 0.5
-      freeSugar: 36.1
-      sodium: 22.3
+      satFat: 0.4
+      freeSugar: 37.5
+      sodium: 19.4
     coverage: 0.98
     energySources:
       - name: "honey"
-        pct: 65
+        pct: 38
+      - name: "light brown sugar"
+        pct: 31
       - name: "yellow mustard"
-        pct: 25
+        pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     selenium: 19
   processing:
-    minimallyProcessedPct: 70.7
+    minimallyProcessedPct: 74.5
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
+    rating: 8
     band: high
     lowFodmap: false
-    load: 6.217
+    load: 3.996
+    estimatedShare: 0.001
     ratios:
-      oligos: 1.003
-      fructose: 5.713
+      oligos: 0.043
+      fructose: 3.994
       polyols: 0.003
       lactose: 0
     perServing:
-      fructan_g: 0.196
-      gos_g: 0.004
-      excessFructose_g: 0.857
+      fructan_g: 0.008
+      gos_g: 0.001
+      excessFructose_g: 0.599
       lactose_g: 0
       sorbitol_g: 0.001
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.608
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -179,6 +184,7 @@ nutrition:
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Swiss Food Composition Database (FSVO)
     - Matvaretabellen 2026 (Norwegian Food Safety Authority)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
     - Inflammatory potential (estimate; pooled composition per 100 kcal); USDA Flavonoid Database R3.3; Phenol-Explorer
@@ -192,6 +198,6 @@ createdAt: "2026-12-26"
 ## Method
 
 1. In a non-reactive medium saucepan, whisk the garlic powder into the vinegar until dissolved.
-2. Add the mustard, honey, honey, chipotle, ketchup and Worcestershire sauce and whisk until smooth.
+2. Add the mustard, honey, brown sugar, chipotle, ketchup and Worcestershire sauce and whisk until smooth.
 3. Warm over medium heat, whisking now and then, just until it reaches a simmer, then take it off the heat; it needs no real cooking. Add pepper to taste.
 4. Let it cool, then pour into a jar and keep in the fridge for up to 2 weeks.

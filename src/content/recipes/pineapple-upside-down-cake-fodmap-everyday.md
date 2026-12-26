@@ -25,12 +25,12 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 245 g canned pineapple rings in juice, drained and patted dry (7 rings)
@@ -57,12 +57,12 @@ ingredients:
     fdcId: 171287
     matchConfidence: medium
     cooking: baked
-  - raw: 112 g honey
-    quantity: 112
+  - raw: 149 g sugar
+    quantity: 149
     unit: g
-    item: honey
-    grams: 112
-    fdcId: 169640
+    item: sugar
+    grams: 149
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 60 ml oat milk, unsweetened
@@ -94,27 +94,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 235
-    energyKj: 983
-    protein_g: 2.7
+    energyKcal: 297
+    energyKj: 1242
+    protein_g: 2.6
     fat_g: 8.4
     satFat_g: 1.4
-    carbs_g: 39.5
-    fiber_g: 1.1
-    sugar_g: 27.6
-    sodium_mg: 45
-    availableCarb_g: 38.4
+    carbs_g: 54
+    fiber_g: 1
+    sugar_g: 42.1
+    sodium_mg: 46
+    availableCarb_g: 53
   glycemic:
-    gi: 61
-    gl: 23
+    gi: 64
+    gl: 34
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 99
+    measuredGiPct: 62
   nutriScore:
     grade: D
-    points: 11
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -125,52 +125,53 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.3
-    nr: 18.1
-    lim: 24.5
+    nrf: -15.3
+    nr: 13.9
+    lim: 29.2
     penalties:
-      satFat: 3
-      freeSugar: 20.6
-      sodium: 0.8
+      satFat: 2.4
+      freeSugar: 26.1
+      sodium: 0.7
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 38
+      - name: "light brown sugar"
+        pct: 26
+      - name: "sugar"
+        pct: 24
       - name: "olive oil"
-        pct: 25
-      - name: "brown rice flour"
-        pct: 21
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 31
+    manganese: 30
   processing:
-    minimallyProcessedPct: 92.3
-    ultraProcessedPct: 1.5
+    minimallyProcessedPct: 93.9
+    ultraProcessedPct: 1.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.819
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.057
+    estimatedShare: 0
     ratios:
-      oligos: 0.053
-      fructose: 3.784
+      oligos: 0.046
+      fructose: 0.057
       polyols: 0.009
       lactose: 0
     perServing:
-      fructan_g: 0.004
-      gos_g: 0.012
-      excessFructose_g: 1.514
+      fructan_g: 0.003
+      gos_g: 0.011
+      excessFructose_g: 0.009
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.002
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.024
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -194,8 +195,8 @@ createdAt: "2026-12-26"
 ## Method
 
 1. Heat the oven to 180°C (350°F) with a shelf in the centre.
-2. Warm the olive oil in a 23 cm non-stick ovenproof frying pan over medium heat, stir in the honey and let it bubble for about a minute. Take it off the heat and spread the mixture evenly over the base of the pan. Arrange six pineapple rings around the edge and one in the centre, and drop a raspberry into the hole of each ring.
-3. In a bowl, whisk the egg yolks and honey hard until thick and creamy. Whisk in the oat milk, then the flour and baking powder until smooth.
+2. Warm the olive oil in a 23 cm non-stick ovenproof frying pan over medium heat, stir in the brown sugar and let it bubble for about a minute. Take it off the heat and spread the mixture evenly over the base of the pan. Arrange six pineapple rings around the edge and one in the centre, and drop a raspberry into the hole of each ring.
+3. In a bowl, whisk the egg yolks and sugar hard until thick and creamy. Whisk in the oat milk, then the flour and baking powder until smooth.
 4. In a clean, grease-free bowl, beat the egg whites with an electric mixer on high until they hold stiff peaks but still look moist. Fold about a quarter of them into the batter to loosen it, then fold in the rest gently. Pour the batter over the fruit and spread it level.
 5. Bake for 35 to 40 minutes, until a toothpick comes out clean. Run a knife around the edge, set a large flat plate over the pan and flip it over in one confident move. Put back any fruit that stays stuck in the pan.
 6. Serve warm or at room temperature, on the day it is baked.

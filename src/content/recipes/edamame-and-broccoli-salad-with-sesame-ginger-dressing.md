@@ -102,14 +102,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     group: Dressing
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 20 g fresh ginger, grated
@@ -124,24 +124,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 412
-    energyKj: 1726
+    energyKcal: 406
+    energyKj: 1700
     protein_g: 15.9
-    fat_g: 29.2
+    fat_g: 29.3
     satFat_g: 4.5
-    carbs_g: 28.6
+    carbs_g: 26.6
     fiber_g: 9.7
-    sugar_g: 13.8
-    sodium_mg: 403
-    availableCarb_g: 18.7
+    sugar_g: 11.1
+    sodium_mg: 404
+    availableCarb_g: 16.7
   glycemic:
-    gi: 35
-    gl: 6
+    gi: 29
+    gl: 5
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 53
+    measuredGiPct: 48
   nutriScore:
     grade: A
     points: -4
@@ -154,40 +154,40 @@ nutrition:
     method: fii v7
     aromaticAdjustment: -0.023
   balance:
-    score: 6
-    band: moderate
-    nrf: 45.4
-    nr: 59.6
-    lim: 14.1
+    score: 7
+    band: high
+    nrf: 47.7
+    nr: 60.8
+    lim: 13.1
     penalties:
-      satFat: 5.5
-      freeSugar: 4.4
-      sodium: 4.2
+      satFat: 5.6
+      freeSugar: 3.2
+      sodium: 4.3
     coverage: 1
     energySources:
       - name: "toasted sesame oil"
-        pct: 29
+        pct: 30
       - name: "frozen shelled edamame"
         pct: 27
       - name: "avocado"
-        pct: 19
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     vitK: 76
     vitC: 68
     folate: 68
+    manganese: 64
     copper: 54
-    manganese: 51
-    riboflavin: 30
+    riboflavin: 40
     pantothenicAcid: 29
     magnesium: 27
     vitB6: 24
-    potassium: 21
+    potassium: 22
     vitA: 20
     thiamin: 20
+    zinc: 20
     phosphorus: 19
-    zinc: 19
     iron: 18
     vitE: 17
     niacin: 16
@@ -198,23 +198,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 7
     band: high
     lowFodmap: false
-    load: 7.686
+    load: 2.962
+    estimatedShare: 0
     ratios:
-      oligos: 2.739
-      fructose: 5.729
-      polyols: 0.54
+      oligos: 2.485
+      fructose: 2.062
+      polyols: 0.9
       lactose: 0.095
     perServing:
-      fructan_g: 0.269
-      gos_g: 0.429
-      excessFructose_g: 0.859
+      fructan_g: 0.223
+      gos_g: 0.421
+      excessFructose_g: 0.309
       lactose_g: 0.095
       sorbitol_g: 0.18
       mannitol_g: 0.036
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.263
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -240,7 +242,7 @@ createdAt: "2026-12-22"
 ## Method
 
 1. Boil the edamame for about 5 minutes (or as the packet directs), then drain and cool under cold running water.
-2. Shake the lime juice, sesame oil, soy sauce, honey and grated ginger together in a jar.
+2. Shake the lime juice, sesame oil, soy sauce, maple syrup and grated ginger together in a jar.
 3. Put the edamame, broccoli, avocado, carrot, sesame seeds and spring onion greens in a salad bowl, toss with half the dressing and serve the rest alongside.
 4. It makes 4 side portions or 2 lunch-sized bowls; a few cups of cooked quinoa stretch it into 4 lunches.
 5. Chopped salted cashews add crunch when FODMAPs are not a concern.

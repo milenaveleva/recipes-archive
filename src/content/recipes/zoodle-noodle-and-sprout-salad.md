@@ -140,14 +140,15 @@ ingredients:
     fdcId: 170006
     matchConfidence: medium
     cooking: raw
-  - raw: 1½ tsp honey
+  - raw: 1 tbsp light brown sugar, packed
     group: Peanut lime dressing
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+    quantity: 1
+    unit: tbsp
+    item: light brown sugar
+    note: packed
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 81003004
     matchConfidence: high
     cooking: raw
   - raw: 6 g fresh ginger, peeled and minced
@@ -162,24 +163,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 348
-    energyKj: 1458
+    energyKcal: 352
+    energyKj: 1471
     protein_g: 18.2
     fat_g: 20.8
     satFat_g: 3.2
-    carbs_g: 26.5
+    carbs_g: 27.3
     fiber_g: 6.4
-    sugar_g: 6.1
+    sugar_g: 6.8
     sodium_mg: 272
-    availableCarb_g: 20.2
+    availableCarb_g: 20.9
   glycemic:
-    gi: 39
+    gi: 41
     gl: 8
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 77
+    measuredGiPct: 70
   nutriScore:
     grade: A
     points: 0
@@ -194,19 +195,19 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.3
-    nr: 50.9
-    lim: 8.6
+    nrf: 41.5
+    nr: 50.4
+    lim: 8.9
     penalties:
       satFat: 4.6
-      freeSugar: 0.6
+      freeSugar: 1
       sodium: 3.4
     coverage: 1
     energySources:
       - name: "chickpea spaghetti"
         pct: 30
       - name: "extra-firm tofu"
-        pct: 21
+        pct: 20
       - name: "garlic-infused olive oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
@@ -225,34 +226,36 @@ nutrition:
     folate: 13
     phosphorus: 13
     thiamin: 12
-    riboflavin: 12
     niacin: 12
     zinc: 12
+    riboflavin: 11
     vitB6: 11
     potassium: 10
   processing:
-    minimallyProcessedPct: 78.2
+    minimallyProcessedPct: 78.4
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 3.152
+    load: 2.12
+    estimatedShare: 0.248
     ratios:
-      oligos: 2.244
-      fructose: 1.666
+      oligos: 2.12
+      fructose: 1.16
       polyols: 0.15
       lactose: 0
     perServing:
-      fructan_g: 0.214
-      gos_g: 0.411
-      excessFructose_g: 0.25
+      fructan_g: 0.195
+      gos_g: 0.404
+      excessFructose_g: 0.174
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.03
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.802
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -274,7 +277,7 @@ createdAt: "2026-12-26"
 
 ## Method
 
-1. For the dressing, put the garlic oil, soy sauce, vinegar, peanut butter, lime juice, sesame oil, spring onion greens, honey and ginger in a blender in that order, so the liquid sits under the peanut butter. Blend until completely smooth, adding a spoonful of water at a time if it is too thick.
+1. For the dressing, put the garlic oil, soy sauce, vinegar, peanut butter, lime juice, sesame oil, spring onion greens, sugar and ginger in a blender in that order, so the liquid sits under the peanut butter. Blend until completely smooth, adding a spoonful of water at a time if it is too thick.
 2. Cook the spaghetti in plenty of boiling water until just al dente, drain, rinse under cold water and drain well.
 3. Halve the tofu block horizontally into two slabs. Sandwich them between thick layers of kitchen paper on a board, set another board and a heavy pan on top and leave for about 10 minutes to press out the water. Cut the tofu into cubes.
 4. In a large bowl, toss the spaghetti, zucchini noodles, bean sprouts, carrot and coriander with most of the dressing. Add the tofu and toss gently, with more dressing to taste.

@@ -24,6 +24,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 medium carrot, finely diced
     quantity: 1
     unit: medium
@@ -165,23 +166,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 6
+    rating: 4
     band: moderate
     lowFodmap: false
-    load: 2.145
+    load: 1.177
+    estimatedShare: 0.018
     ratios:
-      oligos: 1.905
+      oligos: 1.177
       fructose: 0.16
-      polyols: 0.138
+      polyols: 0.137
       lactose: 0.183
     perServing:
-      fructan_g: 0.315
-      gos_g: 0.223
+      fructan_g: 0.192
+      gos_g: 0.149
       excessFructose_g: 0.024
       lactose_g: 0.183
       sorbitol_g: 0
       mannitol_g: 0.028
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.574
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

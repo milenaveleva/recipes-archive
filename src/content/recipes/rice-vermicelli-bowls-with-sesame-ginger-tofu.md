@@ -45,14 +45,14 @@ ingredients:
     fdcId: 172473
     matchConfidence: medium
     cooking: raw
-  - raw: 2 tbsp honey
+  - raw: 2 tbsp maple syrup
     group: Dressing
     quantity: 2
     unit: tbsp
-    item: honey
-    grams: 42.4
+    item: maple syrup
+    grams: 40
     milliliters: 29.5736
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 20 g fresh ginger, peeled and grated
@@ -136,24 +136,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 608
-    energyKj: 2544
-    protein_g: 25.6
+    energyKcal: 602
+    energyKj: 2518
+    protein_g: 25.5
     fat_g: 22.8
     satFat_g: 3.1
-    carbs_g: 84
+    carbs_g: 81.9
     fiber_g: 7.1
-    sugar_g: 13.6
-    sodium_mg: 396
-    availableCarb_g: 76.8
+    sugar_g: 11
+    sodium_mg: 397
+    availableCarb_g: 74.8
   glycemic:
-    gi: 49
-    gl: 38
+    gi: 48
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 11
+    measuredGiPct: 9
   nutriScore:
     grade: A
     points: -1
@@ -168,13 +168,13 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.5
-    nr: 40.8
-    lim: 8.4
+    nrf: 33.9
+    nr: 41.5
+    lim: 7.6
     penalties:
-      satFat: 2.5
-      freeSugar: 3
-      sodium: 2.8
+      satFat: 2.6
+      freeSugar: 2.1
+      sodium: 2.9
     coverage: 1
     energySources:
       - name: "brown rice vermicelli"
@@ -186,46 +186,48 @@ nutrition:
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
+    manganese: 74
     vitK: 67
-    manganese: 62
-    copper: 55
-    calcium: 48
+    copper: 54
+    calcium: 49
     magnesium: 40
     iron: 30
     selenium: 29
+    riboflavin: 28
     folate: 22
     vitC: 21
-    thiamin: 19
+    thiamin: 20
     phosphorus: 19
-    riboflavin: 18
-    zinc: 18
+    zinc: 19
     vitA: 15
     pantothenicAcid: 13
     vitB6: 13
-    potassium: 12
+    potassium: 13
   processing:
-    minimallyProcessedPct: 78.9
+    minimallyProcessedPct: 78.7
     ultraProcessedPct: 0
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 9
-    band: high
+    rating: 6
+    band: moderate
     lowFodmap: false
-    load: 6.086
+    load: 1.903
+    estimatedShare: 0
     ratios:
-      oligos: 1.025
-      fructose: 5.273
+      oligos: 0.993
+      fructose: 1.903
       polyols: 0.3
       lactose: 0
     perServing:
       fructan_g: 0.076
-      gos_g: 0.219
-      excessFructose_g: 0.791
+      gos_g: 0.21
+      excessFructose_g: 0.285
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.06
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.631
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -246,7 +248,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Shake the lime juice, sesame oil, soy sauce, honey and ginger together in a jar.
+1. Shake the lime juice, sesame oil, soy sauce, maple syrup and ginger together in a jar.
 2. Bring a pot of water to the boil for the noodles.
 3. Cut the tofu horizontally into three thin slabs, then into matchsticks about 5 mm thick. Lay them in a lidded container, pour over the dressing and leave to marinate for 15 minutes; keep the marinade for dressing the bowls.
 4. Cook the vermicelli in the boiling water for about 3 minutes, or as the packet says, then drain and rinse well under cold water so the strands do not clump.

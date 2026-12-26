@@ -25,20 +25,20 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 80 g honey
-    quantity: 80
+  - raw: 107 g light brown sugar
+    quantity: 107
     unit: g
-    item: honey
-    grams: 80
-    fdcId: 169640
+    item: light brown sugar
+    grams: 107
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 egg, at room temperature
@@ -119,27 +119,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 128
-    energyKj: 534
-    protein_g: 2.3
+    energyKcal: 139
+    energyKj: 583
+    protein_g: 2.2
     fat_g: 7.1
     satFat_g: 1.5
-    carbs_g: 15.7
+    carbs_g: 18.5
     fiber_g: 1.1
-    sugar_g: 7
+    sugar_g: 9.8
     sodium_mg: 34
-    availableCarb_g: 14.7
+    availableCarb_g: 17.5
   glycemic:
-    gi: 59
-    gl: 9
+    gi: 61
+    gl: 11
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 60
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 0.86
@@ -150,52 +150,53 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 5.4
-    nr: 20.9
-    lim: 15.5
+    nrf: 0.2
+    nr: 18.9
+    lim: 18.7
     penalties:
-      satFat: 6
-      freeSugar: 8.3
-      sodium: 1.2
+      satFat: 5.5
+      freeSugar: 12.1
+      sodium: 1.1
     coverage: 0.86
     energySources:
       - name: "olive oil"
-        pct: 21
+        pct: 19
       - name: "smooth natural peanut butter"
-        pct: 21
+        pct: 19
       - name: "semisweet chocolate"
-        pct: 15
+        pct: 14
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
     manganese: 10
   processing:
-    minimallyProcessedPct: 84.7
-    ultraProcessedPct: 15.3
+    minimallyProcessedPct: 86
+    ultraProcessedPct: 14
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.837
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.822
+    estimatedShare: 0
     ratios:
-      oligos: 0.223
-      fructose: 2.725
+      oligos: 0.219
+      fructose: 0.822
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.045
-      gos_g: 0.02
-      excessFructose_g: 0.409
+      fructan_g: 0.044
+      gos_g: 0.019
+      excessFructose_g: 0.123
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.186
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Fineli Finnish food composition database Release 20 (THL)

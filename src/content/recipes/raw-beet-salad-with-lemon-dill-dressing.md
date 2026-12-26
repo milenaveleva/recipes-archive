@@ -33,6 +33,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 43 g pumpkin seeds
     quantity: 43
     unit: g
@@ -202,23 +203,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.45
+    load: 5.373
+    estimatedShare: 0.095
     ratios:
-      oligos: 5.726
-      fructose: 1.146
-      polyols: 0.301
+      oligos: 5.373
+      fructose: 1.057
+      polyols: 0.305
       lactose: 0
     perServing:
-      fructan_g: 0.99
-      gos_g: 0.337
-      excessFructose_g: 0.172
+      fructan_g: 0.934
+      gos_g: 0.289
+      excessFructose_g: 0.159
       lactose_g: 0
-      sorbitol_g: 0.06
+      sorbitol_g: 0.061
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.442
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

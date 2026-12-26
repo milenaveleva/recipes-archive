@@ -1,6 +1,6 @@
 ---
 title: Tomato and Eggplant Chutney
-description: Ripe roma tomatoes and eggplant slowly simmered with cider vinegar, honey, spring onion greens and garlic-infused olive oil into a thick, jammy chutney.
+description: Ripe roma tomatoes and eggplant slowly simmered with cider vinegar, brown sugar, spring onion greens and garlic-infused olive oil into a thick, jammy chutney.
 imageUrl: https://fodmap-publicsite-us-east-2.s3.amazonaws.com/production/media/images/Tomato_chutney_.2e16d0ba.fill-720x400.jpg
 imageAlt: Tomato and Eggplant Chutney
 source:
@@ -43,12 +43,12 @@ ingredients:
     fdcId: 169228
     matchConfidence: high
     cooking: boiled
-  - raw: 200 g honey
+  - raw: 200 g soft brown sugar
     quantity: 200
     unit: g
-    item: honey
+    item: soft brown sugar
     grams: 200
-    fdcId: 169640
+    fdcId: 86000876
     matchConfidence: high
     cooking: boiled
   - raw: 125 ml apple cider vinegar
@@ -81,24 +81,24 @@ ingredients:
     cooking: boiled
 nutrition:
   perServing:
-    energyKcal: 34
-    energyKj: 143
+    energyKcal: 38
+    energyKj: 160
     protein_g: 0.4
     fat_g: 1.2
     satFat_g: 0.2
-    carbs_g: 6.2
+    carbs_g: 6.8
     fiber_g: 0.7
-    sugar_g: 5.4
-    sodium_mg: 1
-    availableCarb_g: 5.5
+    sugar_g: 6
+    sodium_mg: 3
+    availableCarb_g: 6.1
   glycemic:
-    gi: 50
+    gi: 54
     gl: 3
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 0
   nutriScore:
     grade: A
     points: -2
@@ -112,21 +112,21 @@ nutrition:
   balance:
     score: 4
     band: low
-    nrf: 29.2
-    nr: 55.8
-    lim: 26.5
+    nrf: 27.9
+    nr: 55.1
+    lim: 27.2
     penalties:
-      satFat: 2.5
-      freeSugar: 24
-      sodium: 0.1
+      satFat: 2.2
+      freeSugar: 24.6
+      sodium: 0.4
     coverage: 1
     energySources:
-      - name: "honey"
-        pct: 44
+      - name: "soft brown sugar"
+        pct: 50
       - name: "garlic-infused olive oil"
-        pct: 26
+        pct: 23
       - name: "roma tomatoes"
-        pct: 18
+        pct: 16
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   processing:
@@ -135,30 +135,32 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 2.527
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.594
+    estimatedShare: 0.002
     ratios:
-      oligos: 0.311
-      fructose: 2.315
+      oligos: 0.056
+      fructose: 0.538
       polyols: 0.056
       lactose: 0
     perServing:
-      fructan_g: 0.059
-      gos_g: 0.003
-      excessFructose_g: 0.347
+      fructan_g: 0.009
+      gos_g: 0.002
+      excessFructose_g: 0.081
       lactose_g: 0
       sorbitol_g: 0.011
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.103
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
+    - Frida Danish Food Composition Database 6.1 (DTU Food Institute)
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023

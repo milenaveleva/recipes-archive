@@ -42,6 +42,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 55 g sun-dried tomatoes in oil, chopped
     quantity: 55
     unit: g
@@ -182,23 +183,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
+    rating: 7
     band: high
     lowFodmap: false
-    load: 4.233
+    load: 2.869
+    estimatedShare: 0.008
     ratios:
-      oligos: 2.243
-      fructose: 3.101
-      polyols: 0.011
+      oligos: 1.769
+      fructose: 2.852
+      polyols: 0.017
       lactose: 0
     perServing:
-      fructan_g: 0.291
-      gos_g: 0.377
-      excessFructose_g: 0.465
+      fructan_g: 0.216
+      gos_g: 0.311
+      excessFructose_g: 0.428
       lactose_g: 0
-      sorbitol_g: 0.002
+      sorbitol_g: 0.003
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.959
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

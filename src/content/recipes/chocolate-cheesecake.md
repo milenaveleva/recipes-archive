@@ -52,13 +52,13 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 42 g honey
+  - raw: 56 g sugar
     group: Crust (chocolate hazelnut biscotti crumbs)
-    quantity: 42
+    quantity: 56
     unit: g
-    item: honey
-    grams: 42
-    fdcId: 169640
+    item: sugar
+    grams: 56
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp vanilla extract
@@ -110,23 +110,23 @@ ingredients:
     fdcId: 93000498
     matchConfidence: high
     cooking: baked
-  - raw: 681 g cream cheese, at room temperature
+  - raw: 681 g lactose-free cream cheese, at room temperature
     group: Cheesecake Filling
     quantity: 681
     unit: g
-    item: cream cheese
+    item: lactose-free cream cheese
     note: at room temperature
     grams: 681
     fdcId: 173418
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Cheesecake Filling
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tsp vanilla extract
@@ -165,22 +165,22 @@ nutrition:
     protein_g: 5.1
     fat_g: 18.7
     satFat_g: 8.6
-    carbs_g: 20.9
+    carbs_g: 24.9
     fiber_g: 1.4
-    sugar_g: 8.1
+    sugar_g: 12.1
     sodium_mg: 118
-    availableCarb_g: 19.5
+    availableCarb_g: 23.5
   glycemic:
-    gi: 54
-    gl: 10
-    giBand: low
-    glBand: low
+    gi: 57
+    gl: 13
+    giBand: medium
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 48
+    measuredGiPct: 57
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 19
     category: general
     version: "2023"
     coverage: 0.82
@@ -195,17 +195,17 @@ nutrition:
     nr: 21.7
     lim: 25
     penalties:
-      satFat: 16.5
-      freeSugar: 6.4
-      sodium: 2
+      satFat: 15.5
+      freeSugar: 9.5
+      sodium: 1.9
     coverage: 0.82
     energySources:
-      - name: "cream cheese"
-        pct: 38
+      - name: "lactose-free cream cheese"
+        pct: 36
       - name: "semisweet chocolate"
-        pct: 26
-      - name: "honey"
-        pct: 9
+        pct: 24
+      - name: "sugar"
+        pct: 15
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -219,27 +219,28 @@ nutrition:
     band: highly-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
-    lowFodmap: false
-    load: 3.336
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.125
+    estimatedShare: 0.284
     ratios:
-      oligos: 0.136
-      fructose: 2.754
+      oligos: 0.125
+      fructose: 0
       polyols: 0
-      lactose: 1.028
+      lactose: 0.017
     perServing:
       fructan_g: 0.012
-      gos_g: 0.029
-      excessFructose_g: 0.413
-      lactose_g: 1.028
+      gos_g: 0.026
+      excessFructose_g: 0
+      lactose_g: 0.017
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.055
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -261,11 +262,11 @@ updatedAt: "2026-12-25"
 
 ## Method
 
-1. For the biscotti crumbs, heat the oven to 180 °C. Whisk the flour, cocoa and baking soda; beat the egg with the honey and vanilla, then mix in the dry ingredients, hazelnuts and chocolate chips. Shape into a flat log on a lined tray and bake for about 25 minutes until firm. Cool, slice, lay the slices flat and bake 20 minutes more until dry. Once cold, grind them finely in a food processor.
+1. For the biscotti crumbs, heat the oven to 180 °C. Whisk the flour, cocoa and baking soda; beat the egg with the sugar and vanilla, then mix in the dry ingredients, hazelnuts and chocolate chips. Shape into a flat log on a lined tray and bake for about 25 minutes until firm. Cool, slice, lay the slices flat and bake 20 minutes more until dry. Once cold, grind them finely in a food processor.
 2. Heat the oven to 190 °C with a rack in the centre. Grease a 23 cm springform tin (line the base with baking paper if you want to lift the cake off it later). Wrap the outside of the tin in two layers of wide foil, or a silicone sleeve, right up to the rim so no water can seep in.
 3. Stir enough olive oil into the crumbs for them to clump together (biscotti crumbs usually take all of it). Press them firmly over the base and a little way up the sides, then bake for 8 to 10 minutes until dry to the touch. Set aside on a rack.
 4. Melt the chocolate over a pan of simmering water or in the microwave, stir until smooth and let it cool a little.
-5. Beat one third of the cream cheese on low speed for just a moment until smooth and creamy. Add the honey and vanilla and mix briefly, then beat in the melted chocolate. Add the eggs gradually, mixing only until absorbed; keep the speed low so you don't whip in air. The batter may look thin at this point.
+5. Beat one third of the cream cheese on low speed for just a moment until smooth and creamy. Add the sugar and vanilla and mix briefly, then beat in the melted chocolate. Add the eggs gradually, mixing only until absorbed; keep the speed low so you don't whip in air. The batter may look thin at this point.
 6. Add the rest of the cream cheese and the sour cream and beat for 30 to 60 seconds, just until smooth (finish with a whisk if needed). Pour onto the crust and level the top.
 7. Stand the wrapped tin in a large roasting pan and pour in very hot water to about 2.5 cm up its sides. Bake for 45 minutes, then lower the oven to 180 °C and bake 15 minutes more. The edge should be set and the middle still slightly wobbly.
 8. Before taking it out, run a thin knife dipped in warm water around the top 12 mm of the cake to free it from the tin, which helps prevent cracks as it cools. Lift the tin out of the water, remove the foil and cool to room temperature, then cover and refrigerate overnight or up to 2 days.

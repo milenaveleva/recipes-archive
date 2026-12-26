@@ -42,20 +42,21 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 160 g honey
-    quantity: 160
+  - raw: 213 g light brown sugar, firmly packed
+    quantity: 213
     unit: g
-    item: honey
-    grams: 160
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 213
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
-  - raw: 74 g honey
-    quantity: 74
+  - raw: 99 g sugar
+    quantity: 99
     unit: g
-    item: honey
-    grams: 74
-    fdcId: 169640
+    item: sugar
+    grams: 99
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1 tbsp orange zest, finely grated
@@ -119,22 +120,22 @@ nutrition:
     protein_g: 2.7
     fat_g: 13.5
     satFat_g: 3.2
-    carbs_g: 26.2
+    carbs_g: 31.1
     fiber_g: 1.6
-    sugar_g: 13.5
+    sugar_g: 18.4
     sodium_mg: 67
-    availableCarb_g: 24.6
+    availableCarb_g: 29.5
   glycemic:
-    gi: 63
-    gl: 16
+    gi: 65
+    gl: 19
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 78
+    measuredGiPct: 52
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 20
     category: general
     version: "2023"
     coverage: 1
@@ -155,11 +156,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "extra virgin olive oil"
-        pct: 27
+        pct: 25
       - name: "brown rice flour"
-        pct: 22
+        pct: 20
       - name: "milk chocolate"
-        pct: 22
+        pct: 20
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -167,28 +168,30 @@ nutrition:
     copper: 15
     vitE: 13
   processing:
-    minimallyProcessedPct: 78.4
-    ultraProcessedPct: 21.6
+    minimallyProcessedPct: 80.2
+    ultraProcessedPct: 19.8
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 3.488
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.148
+    estimatedShare: 0.59
     ratios:
-      oligos: 0.153
-      fructose: 3.412
+      oligos: 0.148
+      fructose: 0.037
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.029
-      gos_g: 0.015
-      excessFructose_g: 0.512
+      fructan_g: 0.028
+      gos_g: 0.014
+      excessFructose_g: 0.005
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.048
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

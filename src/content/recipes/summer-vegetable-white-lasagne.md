@@ -135,11 +135,11 @@ ingredients:
     fdcId: 170931
     matchConfidence: medium
     cooking: boiled
-  - raw: 455 g cottage cheese
+  - raw: 455 g lactose-free cottage cheese
     group: Cheese and Assembly
     quantity: 455
     unit: g
-    item: cottage cheese
+    item: lactose-free cottage cheese
     grams: 455
     fdcId: 172179
     matchConfidence: high
@@ -240,7 +240,7 @@ nutrition:
         pct: 27
       - name: "whole-wheat lasagne sheets"
         pct: 21
-      - name: "cottage cheese"
+      - name: "lactose-free cottage cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -269,23 +269,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 2.865
+    load: 1.627
+    estimatedShare: 0.208
     ratios:
       oligos: 1.627
       fructose: 1.302
       polyols: 0.156
-      lactose: 1.019
+      lactose: 0.14
     perServing:
       fructan_g: 0.328
       gos_g: 0.042
       excessFructose_g: 0.195
-      lactose_g: 1.019
+      lactose_g: 0.14
       sorbitol_g: 0.031
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.737
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

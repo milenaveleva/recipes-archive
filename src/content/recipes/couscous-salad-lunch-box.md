@@ -53,6 +53,7 @@ ingredients:
     fdcId: 173744
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 40 g feta
     group: Ingredients
     quantity: 40
@@ -189,23 +190,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 6.384
+    load: 4.798
+    estimatedShare: 0.008
     ratios:
-      oligos: 5.262
+      oligos: 4.798
       fructose: 1.533
-      polyols: 0.697
+      polyols: 0.894
       lactose: 0.012
     perServing:
-      fructan_g: 1.079
-      gos_g: 0.491
+      fructan_g: 1.006
+      gos_g: 0.425
       excessFructose_g: 0.23
       lactose_g: 0.012
       sorbitol_g: 0.179
       mannitol_g: 0.1
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.952
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

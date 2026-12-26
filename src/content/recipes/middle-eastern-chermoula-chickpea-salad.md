@@ -25,6 +25,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 1 red bell pepper
     group: Ingredients
     quantity: 1
@@ -229,20 +230,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 17.024
+    load: 14.657
+    estimatedShare: 0.039
     ratios:
-      oligos: 16.647
-      fructose: 0.553
+      oligos: 14.657
+      fructose: 1.719
       polyols: 0.179
       lactose: 0.023
     perServing:
-      fructan_g: 3.01
-      gos_g: 0.928
-      excessFructose_g: 0.083
+      fructan_g: 2.69
+      gos_g: 0.66
+      excessFructose_g: 0.258
       lactose_g: 0.023
       sorbitol_g: 0.036
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 3.665
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

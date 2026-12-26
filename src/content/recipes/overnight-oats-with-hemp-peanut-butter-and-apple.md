@@ -58,12 +58,13 @@ ingredients:
     fdcId: 84008209
     matchConfidence: high
     cooking: raw
-  - raw: 20 g honey
-    quantity: 20
-    unit: g
-    item: honey
+  - raw: 1 tbsp maple syrup
+    quantity: 1
+    unit: tbsp
+    item: maple syrup
     grams: 20
-    fdcId: 169640
+    milliliters: 14.7868
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp vanilla extract
@@ -95,24 +96,24 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 583
-    energyKj: 2439
-    protein_g: 20.5
+    energyKcal: 574
+    energyKj: 2402
+    protein_g: 20.4
     fat_g: 31.7
     satFat_g: 4
-    carbs_g: 63.2
-    fiber_g: 12.2
-    sugar_g: 31.1
-    sodium_mg: 206
-    availableCarb_g: 50.3
+    carbs_g: 60.1
+    fiber_g: 12.1
+    sugar_g: 26.8
+    sodium_mg: 208
+    availableCarb_g: 47.3
   glycemic:
-    gi: 50
-    gl: 25
+    gi: 47
+    gl: 22
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 84
+    measuredGiPct: 83
   nutriScore:
     grade: B
     points: 1
@@ -126,65 +127,66 @@ nutrition:
   balance:
     score: 5
     band: moderate
-    nrf: 32.9
-    nr: 43.5
-    lim: 10.6
+    nrf: 35.3
+    nr: 44.6
+    lim: 9.3
     penalties:
-      satFat: 3.4
-      freeSugar: 5.6
-      sodium: 1.5
+      satFat: 3.5
+      freeSugar: 4.2
+      sodium: 1.6
     coverage: 1
     energySources:
       - name: "hulled hemp seeds"
-        pct: 28
+        pct: 29
       - name: "rolled oats"
         pct: 18
       - name: "natural peanut butter"
-        pct: 16
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 146
+    manganese: 171
     copper: 94
-    magnesium: 80
+    magnesium: 81
     phosphorus: 55
-    zinc: 39
-    thiamin: 38
+    zinc: 41
+    thiamin: 39
     niacin: 38
-    iron: 33
+    riboflavin: 33
+    iron: 32
     vitE: 23
     vitB6: 18
-    potassium: 17
+    potassium: 18
     folate: 15
-    riboflavin: 14
-    calcium: 11
+    calcium: 12
   processing:
-    minimallyProcessedPct: 92.9
-    ultraProcessedPct: 7.1
+    minimallyProcessedPct: 92.8
+    ultraProcessedPct: 7.2
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
     rating: 10
     band: high
     lowFodmap: false
-    load: 31.137
+    load: 22.393
+    estimatedShare: 0
     ratios:
       oligos: 3.624
-      fructose: 27.963
-      polyols: 1.351
+      fructose: 21.043
+      polyols: 1.35
       lactose: 0.021
     perServing:
       fructan_g: 0.568
       gos_g: 0.52
-      excessFructose_g: 4.194
+      excessFructose_g: 3.156
       lactose_g: 0.021
       sorbitol_g: 0.27
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 4.535
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -208,7 +210,7 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Stir the almond milk, oats, hemp seeds, peanut butter, chia seeds, honey, vanilla and cinnamon together in a 500 ml jar or bowl.
+1. Stir the almond milk, oats, hemp seeds, peanut butter, chia seeds, maple syrup, vanilla and cinnamon together in a 500 ml jar or bowl.
 2. Cover and refrigerate for at least 4 hours; it keeps for up to 5 days.
-3. Top with the diced apple when you are ready to eat, adding a little more honey if you like it sweeter.
+3. Top with the diced apple when you are ready to eat, adding a little more maple syrup if you like it sweeter.
 4. This is deliberately runny, more like cereal and milk; for a thicker set use 120 g oats or about 175 ml almond milk.

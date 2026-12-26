@@ -22,6 +22,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 225 g halloumi
     group: Main ingredients
     quantity: 225
@@ -174,23 +175,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 9.993
+    load: 5.008
+    estimatedShare: 0
     ratios:
-      oligos: 6.148
-      fructose: 3.185
-      polyols: 0.772
+      oligos: 5.008
+      fructose: 3.324
+      polyols: 0.75
       lactose: 3.733
     perServing:
-      fructan_g: 1.083
-      gos_g: 0.489
-      excessFructose_g: 0.478
+      fructan_g: 0.9
+      gos_g: 0.329
+      excessFructose_g: 0.499
       lactose_g: 3.733
       sorbitol_g: 0.004
       mannitol_g: 0.15
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 5.616
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

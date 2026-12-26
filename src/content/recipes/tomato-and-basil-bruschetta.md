@@ -43,13 +43,13 @@ ingredients:
     fdcId: 82011220
     matchConfidence: high
     cooking: raw
-  - raw: ¼ tsp honey
+  - raw: ¼ tsp caster sugar
     quantity: 0.25
     unit: tsp
-    item: honey
-    grams: 1.8
+    item: caster sugar
+    grams: 1
     milliliters: 1.23223
-    fdcId: 169640
+    fdcId: 92009002
     matchConfidence: high
     cooking: raw
   - raw: 4 tbsp extra virgin olive oil
@@ -82,11 +82,11 @@ nutrition:
     protein_g: 7
     fat_g: 15.3
     satFat_g: 2.3
-    carbs_g: 36.4
+    carbs_g: 36.3
     fiber_g: 6.2
-    sugar_g: 4
+    sugar_g: 3.9
     sodium_mg: 338
-    availableCarb_g: 30.2
+    availableCarb_g: 30.1
   glycemic:
     gi: 56
     gl: 17
@@ -114,7 +114,7 @@ nutrition:
     lim: 9
     penalties:
       satFat: 3.8
-      freeSugar: 0.3
+      freeSugar: 0.2
       sodium: 4.9
     coverage: 1
     energySources:
@@ -138,27 +138,28 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.62
+    rating: 3
+    band: low
+    lowFodmap: true
+    load: 0.952
+    estimatedShare: 0
     ratios:
-      oligos: 1.025
-      fructose: 1.108
+      oligos: 0.777
+      fructose: 0.952
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.179
+      fructan_g: 0.105
       gos_g: 0.125
-      excessFructose_g: 0.166
+      excessFructose_g: 0.143
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.373
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
@@ -176,6 +177,6 @@ createdAt: "2026-12-22"
 
 ## Method
 
-1. Mix the tomato, basil, vinegar, honey and 1 tbsp of the oil in a bowl and season with pepper.
+1. Mix the tomato, basil, vinegar, caster sugar and 1 tbsp of the oil in a bowl and season with pepper.
 2. Heat the grill to medium-high, lay the bread on a baking tray and toast for 1–2 minutes a side until golden.
 3. Put the toast on plates, drizzle with the remaining oil, spoon the tomato mixture over and serve.

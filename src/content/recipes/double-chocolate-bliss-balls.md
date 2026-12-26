@@ -41,12 +41,12 @@ ingredients:
     fdcId: 169747
     matchConfidence: high
     cooking: baked
-  - raw: 77 g honey
+  - raw: 77 g pure maple syrup
     quantity: 77
     unit: g
-    item: honey
+    item: pure maple syrup
     grams: 77
-    fdcId: 169640
+    fdcId: 169661
     matchConfidence: high
     cooking: raw
   - raw: 23 g cacao powder
@@ -86,27 +86,27 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 119
-    energyKj: 497
+    energyKcal: 117
+    energyKj: 489
     protein_g: 1.3
     fat_g: 8.2
     satFat_g: 2
-    carbs_g: 10.8
+    carbs_g: 10.1
     fiber_g: 1.7
-    sugar_g: 6.7
+    sugar_g: 5.8
     sodium_mg: 2
-    availableCarb_g: 9.1
+    availableCarb_g: 8.4
   glycemic:
-    gi: 56
-    gl: 5
-    giBand: medium
+    gi: 53
+    gl: 4
+    giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 47
+    measuredGiPct: 43
   nutriScore:
     grade: D
-    points: 15
+    points: 14
     category: general
     version: "2023"
     coverage: 1
@@ -117,53 +117,54 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: 3.6
-    nr: 19
-    lim: 15.5
+    nrf: 5.6
+    nr: 19.8
+    lim: 14.2
     penalties:
-      satFat: 8.6
-      freeSugar: 6.8
+      satFat: 8.8
+      freeSugar: 5.3
       sodium: 0.1
     coverage: 1
     energySources:
       - name: "dry-roasted macadamia nuts"
-        pct: 54
+        pct: 55
       - name: "dried cranberries"
-        pct: 11
-      - name: "honey"
+        pct: 12
+      - name: "dark chocolate"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 29
+    manganese: 35
     copper: 17
   processing:
-    minimallyProcessedPct: 88.8
-    ultraProcessedPct: 11.2
+    minimallyProcessedPct: 88.6
+    ultraProcessedPct: 11.4
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 5
-    band: moderate
-    lowFodmap: false
-    load: 1.612
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.264
+    estimatedShare: 0.851
     ratios:
       oligos: 0.264
-      fructose: 1.48
+      fructose: 0.018
       polyols: 0
       lactose: 0
     perServing:
       fructan_g: 0.065
       gos_g: 0.014
-      excessFructose_g: 0.222
+      excessFructose_g: 0.003
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.082
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - FSANZ Australian Food Composition Database Release 3
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Livsmedelsverket Swedish food composition database
@@ -183,7 +184,7 @@ createdAt: "2026-12-22"
 
 1. Toast the teff in a dry frying pan over a medium-low heat until the grains begin to pop, then tip it straight out of the pan.
 2. Roughly chop the macadamias.
-3. Pulse the macadamias, cranberries, honey, cacao and vanilla in a food processor until they clump into a sticky crumb; stop before it turns to paste.
+3. Pulse the macadamias, cranberries, maple syrup, cacao and vanilla in a food processor until they clump into a sticky crumb; stop before it turns to paste.
 4. Transfer to a bowl and mix in the chopped chocolate and most of the toasted teff, keeping the chocolate in visible pieces.
 5. With lightly oiled hands, roll small spoonfuls into balls.
 6. Roll the balls in the rest of the teff or the coconut and set them on a lined tray.

@@ -69,12 +69,13 @@ ingredients:
     fdcId: 171287
     matchConfidence: high
     cooking: baked
-  - raw: 120 g honey
-    quantity: 120
+  - raw: 160 g light brown sugar, firmly packed
+    quantity: 160
     unit: g
-    item: honey
-    grams: 120
-    fdcId: 169640
+    item: light brown sugar
+    note: firmly packed
+    grams: 160
+    fdcId: 81003004
     matchConfidence: high
     cooking: baked
   - raw: 5 tbsp extra virgin olive oil
@@ -139,22 +140,22 @@ nutrition:
     protein_g: 6.3
     fat_g: 13.3
     satFat_g: 3.4
-    carbs_g: 32.1
+    carbs_g: 37.1
     fiber_g: 2.2
-    sugar_g: 10.1
+    sugar_g: 15
     sodium_mg: 175
-    availableCarb_g: 29.9
+    availableCarb_g: 34.8
   glycemic:
-    gi: 62
-    gl: 19
+    gi: 64
+    gl: 22
     giBand: medium
-    glBand: medium
+    glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 95
+    measuredGiPct: 58
   nutriScore:
-    grade: C
-    points: 8
+    grade: D
+    points: 12
     category: general
     version: "2023"
     coverage: 1
@@ -163,7 +164,7 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
     nrf: 9.6
     nr: 25
@@ -175,11 +176,11 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 33
+        pct: 31
+      - name: "light brown sugar"
+        pct: 18
       - name: "extra virgin olive oil"
-        pct: 19
-      - name: "soft goat cheese"
-        pct: 13
+        pct: 17
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -192,30 +193,31 @@ nutrition:
     thiamin: 10
     niacin: 10
     magnesium: 10
-    selenium: 10
   processing:
-    minimallyProcessedPct: 84.1
-    ultraProcessedPct: 3.4
+    minimallyProcessedPct: 85.3
+    ultraProcessedPct: 3.1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.199
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.483
+    estimatedShare: 0
     ratios:
-      oligos: 0.189
-      fructose: 3.943
+      oligos: 0.17
+      fructose: 0.483
       polyols: 0.072
       lactose: 0.18
     perServing:
-      fructan_g: 0.027
-      gos_g: 0.03
-      excessFructose_g: 0.591
+      fructan_g: 0.023
+      gos_g: 0.027
+      excessFructose_g: 0.072
       lactose_g: 0.18
       sorbitol_g: 0
       mannitol_g: 0.014
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.317
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
@@ -247,7 +249,7 @@ createdAt: "2026-12-26"
 1. Heat the oven to 220°C (425°F) with a rack in the centre, and line a 12-hole muffin tin with paper cases or grease it.
 2. Stir the lemon juice into the milk and leave for about 5 minutes to thicken slightly.
 3. In a large bowl, whisk the flour, baking powder and baking soda, and make a hollow in the middle.
-4. In another bowl, whisk the eggs with the honey, then whisk in the soured milk, olive oil, orange zest and vanilla until smooth.
+4. In another bowl, whisk the eggs with the brown sugar, then whisk in the soured milk, olive oil, orange zest and vanilla until smooth.
 5. Pour the wet mixture into the dry and stir with a spatula only until combined. Fold in the chopped raspberries and about three quarters of the walnuts.
 6. Half-fill the cases with batter and crumble half the goat cheese over them. Cover with the rest of the batter, then top with the remaining cheese and walnuts and press a whole raspberry into each.
 7. Bake for 12 to 15 minutes, until golden at the edges and springy when pressed lightly; turn the tin halfway and lay foil over the top if they colour too fast. Cool in the tin for 3 minutes, then move to a rack.

@@ -55,11 +55,11 @@ ingredients:
     matchConfidence: medium
     excludeFromNutrition: true
     cooking: boiled
-  - raw: 5.7 L vegetable stock
+  - raw: 5.7 L low-FODMAP vegetable stock
     group: Soup
     quantity: 5.7
     unit: L
-    item: vegetable stock
+    item: low-FODMAP vegetable stock
     grams: 5324.4
     milliliters: 5700
     fdcId: 171583
@@ -141,7 +141,7 @@ nutrition:
         pct: 34
       - name: "whole-wheat matzo meal"
         pct: 20
-      - name: "vegetable stock"
+      - name: "low-FODMAP vegetable stock"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
@@ -158,23 +158,25 @@ nutrition:
     band: moderately-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 8
-    band: high
-    lowFodmap: false
-    load: 4.083
+    rating: 2
+    band: low
+    lowFodmap: true
+    load: 0.598
+    estimatedShare: 0.475
     ratios:
-      oligos: 4.033
+      oligos: 0.598
       fructose: 0
       polyols: 0.1
       lactose: 0
     perServing:
-      fructan_g: 0.766
-      gos_g: 0.055
+      fructan_g: 0.109
+      gos_g: 0.025
       excessFructose_g: 0
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0.02
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.154
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central

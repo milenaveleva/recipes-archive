@@ -45,13 +45,13 @@ ingredients:
     fdcId: 171413
     matchConfidence: high
     cooking: baked
-  - raw: 149 g honey
+  - raw: 198 g sugar
     group: Mandelbrot
-    quantity: 149
+    quantity: 198
     unit: g
-    item: honey
-    grams: 149
-    fdcId: 169640
+    item: sugar
+    grams: 198
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 2 tsp almond extract
@@ -102,14 +102,14 @@ ingredients:
     fdcId: 168165
     matchConfidence: high
     cooking: baked
-  - raw: 1½ tsp honey
+  - raw: 1 tbsp sugar
     group: Optional Topping
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 1/4 tsp ground cinnamon
@@ -124,27 +124,27 @@ ingredients:
     cooking: baked
 nutrition:
   perServing:
-    energyKcal: 111
-    energyKj: 466
+    energyKcal: 123
+    energyKj: 514
     protein_g: 1.9
     fat_g: 4.5
     satFat_g: 0.7
-    carbs_g: 16.7
+    carbs_g: 19.4
     fiber_g: 0.8
-    sugar_g: 6.3
+    sugar_g: 9
     sodium_mg: 27
-    availableCarb_g: 15.9
+    availableCarb_g: 18.6
   glycemic:
-    gi: 63
-    gl: 10
+    gi: 64
+    gl: 12
     giBand: medium
-    glBand: low
+    glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: D
-    points: 13
+    points: 15
     category: general
     version: "2023"
     coverage: 1
@@ -153,23 +153,23 @@ nutrition:
     band: neutral
     method: fii v7
   balance:
-    score: 2
+    score: 1
     band: poor
-    nrf: 10.5
-    nr: 22.4
-    lim: 11.9
+    nrf: 4.9
+    nr: 20.1
+    lim: 15.2
     penalties:
-      satFat: 3.1
-      freeSugar: 7.8
-      sodium: 1.1
+      satFat: 2.8
+      freeSugar: 11.5
+      sodium: 1
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 40
+        pct: 36
+      - name: "sugar"
+        pct: 22
       - name: "olive oil"
-        pct: 23
-      - name: "honey"
-        pct: 14
+        pct: 21
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
@@ -183,24 +183,25 @@ nutrition:
     rating: 3
     band: low
     lowFodmap: true
-    load: 1.019
+    load: 0.767
+    estimatedShare: 0
     ratios:
-      oligos: 0.091
-      fructose: 0.973
+      oligos: 0.086
+      fructose: 0.767
       polyols: 0
       lactose: 0
     perServing:
-      fructan_g: 0.013
-      gos_g: 0.012
-      excessFructose_g: 0.389
+      fructan_g: 0.012
+      gos_g: 0.011
+      excessFructose_g: 0.115
       lactose_g: 0
       sorbitol_g: 0
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.138
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -222,9 +223,9 @@ createdAt: "2026-12-26"
 
 1. Line a rimmed baking sheet with baking paper and grease it lightly.
 2. Whisk the flour and baking powder in a bowl.
-3. In a larger bowl, whisk the olive oil, honey, both extracts and the eggs until smooth. Stir in the dry ingredients until only a few streaks of flour remain, then add the almonds and raisins and fold until evenly mixed; the dough will be a little sticky.
+3. In a larger bowl, whisk the olive oil, sugar, both extracts and the eggs until smooth. Stir in the dry ingredients until only a few streaks of flour remain, then add the almonds and raisins and fold until evenly mixed; the dough will be a little sticky.
 4. With damp hands, shape the dough into two logs about 33 cm long and 5.5 cm wide, well spaced on the sheet. Chill for about 30 minutes, until firm. Meanwhile heat the oven to 180°C (350°F) with a shelf in the middle.
-5. If using the topping, mix the honey and cinnamon and sprinkle it over the logs.
+5. If using the topping, mix the sugar and cinnamon and sprinkle it over the logs.
 6. Bake for 30 to 35 minutes, until dry to the touch and just turning golden. Cool on the sheet for 5 minutes, then move the logs to a board and cut them into 2 cm slices with a serrated knife; a few will crumble.
 7. Lay the slices cut side down over two baking sheets and bake for 8 to 10 minutes, turn them carefully onto the other side and bake for 8 to 10 minutes more, until lightly golden. Cool on the sheets. They keep airtight at room temperature for at least a week.
 8. Other add-ins work too: chopped walnuts, pecans or macadamias, or chocolate-coated almonds in place of the plain ones.

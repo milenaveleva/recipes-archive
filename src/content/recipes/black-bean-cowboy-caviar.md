@@ -42,6 +42,7 @@ ingredients:
     fdcId: 175186
     matchConfidence: high
     cooking: boiled
+    canned: true
   - raw: 150 g cherry tomatoes, chopped
     quantity: 150
     unit: g
@@ -187,23 +188,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
+    rating: 9
     band: high
     lowFodmap: false
-    load: 8.327
+    load: 5.573
+    estimatedShare: 0.015
     ratios:
-      oligos: 6.298
-      fructose: 3.94
+      oligos: 5.573
+      fructose: 4.598
       polyols: 0.117
       lactose: 0
     perServing:
-      fructan_g: 1.123
-      gos_g: 0.341
-      excessFructose_g: 0.591
+      fructan_g: 1.008
+      gos_g: 0.244
+      excessFructose_g: 0.69
       lactose_g: 0
       sorbitol_g: 0.023
       mannitol_g: 0
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 1.964
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central

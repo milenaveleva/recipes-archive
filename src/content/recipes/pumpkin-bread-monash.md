@@ -78,12 +78,12 @@ ingredients:
     fdcId: 92008112
     matchConfidence: high
     cooking: baked
-  - raw: 200 g honey
+  - raw: 200 g white sugar
     quantity: 200
     unit: g
-    item: honey
+    item: white sugar
     grams: 200
-    fdcId: 169640
+    fdcId: 169655
     matchConfidence: high
     cooking: baked
   - raw: 200 g canned pumpkin purée
@@ -134,22 +134,22 @@ nutrition:
     protein_g: 4.4
     fat_g: 10.6
     satFat_g: 1.8
-    carbs_g: 42.6
+    carbs_g: 46.1
     fiber_g: 1.6
-    sugar_g: 21.1
-    sodium_mg: 164
-    availableCarb_g: 41
+    sugar_g: 24.7
+    sodium_mg: 163
+    availableCarb_g: 44.6
   glycemic:
-    gi: 64
-    gl: 26
+    gi: 65
+    gl: 29
     giBand: medium
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: D
-    points: 12
+    points: 13
     category: general
     version: "2023"
     coverage: 1
@@ -171,15 +171,15 @@ nutrition:
     coverage: 1
     energySources:
       - name: "brown rice flour"
-        pct: 33
+        pct: 31
+      - name: "white sugar"
+        pct: 27
       - name: "extra virgin olive oil"
-        pct: 24
-      - name: "honey"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
     anchors: recipes-2026-11-28
   micronutrients:
-    manganese: 54
+    manganese: 53
     vitA: 15
     vitE: 14
     copper: 14
@@ -188,34 +188,34 @@ nutrition:
     pantothenicAcid: 11
     vitB6: 11
     niacin: 10
-    zinc: 10
   processing:
-    minimallyProcessedPct: 91.5
-    ultraProcessedPct: 1.1
+    minimallyProcessedPct: 91.9
+    ultraProcessedPct: 1
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 10
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 9.76
+    load: 1.8
+    estimatedShare: 1
     ratios:
-      oligos: 0.671
-      fructose: 6.927
-      polyols: 2.492
+      oligos: 0.483
+      fructose: 0.007
+      polyols: 1.8
       lactose: 0.012
     perServing:
-      fructan_g: 0.093
-      gos_g: 0.071
-      excessFructose_g: 1.039
+      fructan_g: 0.06
+      gos_g: 0.063
+      excessFructose_g: 0.001
       lactose_g: 0.012
       sorbitol_g: 0
-      mannitol_g: 0.498
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      mannitol_g: 0.36
+      total_g: 0.496
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
@@ -238,7 +238,7 @@ createdAt: "2026-12-22"
 
 1. Heat the oven to 180 °C and line and lightly oil a loaf tin.
 2. Whisk together the flour, baking soda, baking powder, cinnamon, ginger and nutmeg.
-3. In another bowl, beat the oil, honey, pumpkin, sour cream, eggs and vanilla with an electric mixer until smooth.
+3. In another bowl, beat the oil, white sugar, pumpkin, sour cream, eggs and vanilla with an electric mixer until smooth.
 4. Fold the dry ingredients into the wet ones until just combined, pour into the tin and scatter the pumpkin seeds over the top.
 5. Bake for 50–60 minutes, until a skewer pushed into the centre comes out clean.
 6. Without canned pumpkin, boil peeled Kent or kabocha pumpkin for about 10 minutes until soft, drain and purée it.

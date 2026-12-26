@@ -25,6 +25,7 @@ ingredients:
     fdcId: 175202
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 59 g chickpeas, dry
     quantity: 59
     unit: g
@@ -34,6 +35,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 66 g green lentils, dry
     quantity: 66
     unit: g
@@ -264,20 +266,22 @@ nutrition:
     rating: 10
     band: high
     lowFodmap: false
-    load: 10.8
+    load: 8.431
+    estimatedShare: 0.176
     ratios:
-      oligos: 9.523
-      fructose: 2.255
-      polyols: 0.298
+      oligos: 8.431
+      fructose: 2.689
+      polyols: 0.222
       lactose: 0
     perServing:
-      fructan_g: 1.605
-      gos_g: 0.758
-      excessFructose_g: 0.338
+      fructan_g: 1.431
+      gos_g: 0.61
+      excessFructose_g: 0.403
       lactose_g: 0
-      sorbitol_g: 0.015
+      sorbitol_g: 0.016
       mannitol_g: 0.044
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 2.504
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-25"
   dataSources:
     - USDA FoodData Central

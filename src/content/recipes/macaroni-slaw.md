@@ -103,13 +103,13 @@ ingredients:
     matchConfidence: medium
     cooking: raw
     proxyOk: true
-  - raw: 1½ tsp honey
-    quantity: 1.5
-    unit: tsp
-    item: honey
-    grams: 9.4
-    milliliters: 7.39338
-    fdcId: 169640
+  - raw: 1 tbsp sugar
+    quantity: 1
+    unit: tbsp
+    item: sugar
+    grams: 13.8
+    milliliters: 14.7868
+    fdcId: 169655
     matchConfidence: high
     cooking: raw
   - raw: 1 tsp celery seeds
@@ -130,18 +130,18 @@ ingredients:
     cooking: raw
 nutrition:
   perServing:
-    energyKcal: 122
-    energyKj: 510
+    energyKcal: 124
+    energyKj: 518
     protein_g: 5.6
     fat_g: 1.7
     satFat_g: 0.5
-    carbs_g: 22.8
+    carbs_g: 23.3
     fiber_g: 3.5
-    sugar_g: 3.6
+    sugar_g: 4
     sodium_mg: 26
-    availableCarb_g: 19.3
+    availableCarb_g: 19.7
   glycemic:
-    gi: 45
+    gi: 46
     gl: 9
     giBand: low
     glBand: low
@@ -161,17 +161,17 @@ nutrition:
   balance:
     score: 7
     band: high
-    nrf: 65.4
-    nr: 69.4
-    lim: 4
+    nrf: 63.6
+    nr: 68.4
+    lim: 4.7
     penalties:
       satFat: 2.1
-      freeSugar: 1
+      freeSugar: 1.7
       sodium: 0.9
     coverage: 0.94
     energySources:
       - name: "whole-wheat elbow pasta"
-        pct: 70
+        pct: 69
       - name: "Greek yogurt"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
@@ -184,37 +184,39 @@ nutrition:
     copper: 15
     niacin: 10
   processing:
-    minimallyProcessedPct: 98.4
-    ultraProcessedPct: 1.6
+    minimallyProcessedPct: 98.5
+    ultraProcessedPct: 1.5
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 4
-    band: moderate
-    lowFodmap: false
-    load: 1.133
+    rating: 1
+    band: low
+    lowFodmap: true
+    load: 0.429
+    estimatedShare: 0
     ratios:
-      oligos: 0.473
-      fructose: 0.442
-      polyols: 0.24
+      oligos: 0.352
+      fructose: 0.283
+      polyols: 0.371
       lactose: 0.429
     perServing:
-      fructan_g: 0.089
-      gos_g: 0.026
-      excessFructose_g: 0.066
+      fructan_g: 0.066
+      gos_g: 0.024
+      excessFructose_g: 0.042
       lactose_g: 0.429
       sorbitol_g: 0.022
       mannitol_g: 0.074
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.658
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-26"
   dataSources:
     - USDA FoodData Central
-    - McCance and Widdowson's Composition of Foods Integrated Dataset 2021 (CoFID)
     - ANSES Ciqual French food composition table 2025
     - FSANZ Australian Food Composition Database Release 3
     - Canadian Nutrient File 2026 (Health Canada)
     - Bundeslebensmittelschlüssel (BLS) 4.0 (Max Rubner-Institut 2025)
     - Fineli Finnish food composition database Release 20 (THL)
+    - MEXT Standard Tables of Food Composition in Japan 2020 (8th revised edition), 2023 supplement
     - USDA Nutrient Retention Factors Release 6 (2007); Bognár 2002 cooking yields
     - Atkinson 2021 GI tables
     - Nutri-Score 2023
@@ -229,7 +231,7 @@ createdAt: "2026-12-26"
 
 1. Cook the macaroni in plenty of boiling water until just al dente, drain, rinse under cold water and let it cool.
 2. In a large bowl, combine the cooled pasta with both cabbages, the carrot, celery, green pepper and spring onion greens.
-3. In a small bowl, whisk the yogurt, vinegar, sour cream, honey and celery seeds together and add pepper to taste.
+3. In a small bowl, whisk the yogurt, vinegar, sour cream, sugar and celery seeds together and add pepper to taste.
 4. Add the dressing to the big bowl and fold until everything is coated. It is good straight away but better after resting for an hour or more so the flavours blend.
 5. Keep it covered in the fridge for up to 3 days, and take it out a little ahead so it is served cool rather than cold.
 6. The dressing just coats everything; make a quarter more if you like your slaw extra creamy.

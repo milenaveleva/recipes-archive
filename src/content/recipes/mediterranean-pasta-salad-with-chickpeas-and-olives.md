@@ -84,6 +84,7 @@ ingredients:
     fdcId: 173756
     matchConfidence: medium
     cooking: boiled
+    canned: true
   - raw: 75 g roasted red peppers, drained and chopped
     group: Salad
     quantity: 75
@@ -145,15 +146,15 @@ ingredients:
     fdcId: 171328
     matchConfidence: medium
     cooking: raw
-  - raw: ½ tsp honey
+  - raw: ½ tsp cane sugar
     group: Dressing
     quantity: 0.5
     unit: tsp
-    item: honey
-    grams: 3.5
+    item: cane sugar
+    grams: 2.1
     milliliters: 2.46446
-    fdcId: 169640
-    matchConfidence: high
+    fdcId: 169655
+    matchConfidence: medium
     cooking: raw
   - raw: black pepper, to taste
     group: Dressing
@@ -170,14 +171,14 @@ nutrition:
     protein_g: 16
     fat_g: 16
     satFat_g: 2.1
-    carbs_g: 77.1
+    carbs_g: 76.9
     fiber_g: 12.5
-    sugar_g: 7.2
+    sugar_g: 7
     sodium_mg: 657
-    availableCarb_g: 64.4
+    availableCarb_g: 64.2
   glycemic:
     gi: 46
-    gl: 30
+    gl: 29
     giBand: low
     glBand: medium
     glBasis: meal
@@ -202,7 +203,7 @@ nutrition:
     lim: 8.5
     penalties:
       satFat: 2.2
-      freeSugar: 0.5
+      freeSugar: 0.4
       sodium: 5.9
     coverage: 1
     energySources:
@@ -239,23 +240,25 @@ nutrition:
     band: minimally-processed
     method: NOVA (energy-weighted)
   fodmap:
-    rating: 7
-    band: high
+    rating: 5
+    band: moderate
     lowFodmap: false
-    load: 2.658
+    load: 1.507
+    estimatedShare: 0.382
     ratios:
-      oligos: 1.899
-      fructose: 1.317
-      polyols: 0.202
+      oligos: 1.507
+      fructose: 1.234
+      polyols: 0.169
       lactose: 0
     perServing:
-      fructan_g: 0.361
-      gos_g: 0.191
-      excessFructose_g: 0.198
+      fructan_g: 0.299
+      gos_g: 0.137
+      excessFructose_g: 0.185
       lactose_g: 0
       sorbitol_g: 0.007
       mannitol_g: 0.034
-    method: FODMAP v1 (Varney 2017 cut-offs)
+      total_g: 0.661
+    method: FODMAP v2 (Varney 2017 cut-offs)
   computedAt: "2026-12-22"
   dataSources:
     - USDA FoodData Central
@@ -281,7 +284,7 @@ createdAt: "2026-12-22"
 
 1. Soak the chickpeas in plenty of cold water overnight, then drain, cover with fresh water and simmer until tender, about 1–1½ hours; drain.
 2. Cook the pasta as the packet directs, drain it and transfer it to a large salad bowl.
-3. Shake the lemon juice, olive oil, mustard, oregano, honey and pepper together in a jar.
+3. Shake the lemon juice, olive oil, mustard, oregano, cane sugar and pepper together in a jar.
 4. Add the roasted peppers, cucumber, tomato, spinach, herbs, olives and chickpeas to the pasta and mix.
 5. Pour the dressing over and toss until everything is coated.
 6. It keeps in the fridge for 2–3 days and is good topped with crumbled marinated tofu feta.
