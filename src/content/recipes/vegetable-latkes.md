@@ -127,7 +127,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.9
     nr: 39.5
@@ -145,13 +145,14 @@ nutrition:
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 19
     manganese: 18
     copper: 15
     vitE: 14
     vitA: 12
+    niacin: 12
     vitK: 10
     pantothenicAcid: 10
     choline: 10

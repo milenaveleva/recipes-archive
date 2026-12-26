@@ -187,8 +187,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.7
     nr: 31
     lim: 19.2
@@ -205,7 +205,7 @@ nutrition:
       - name: "canola oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 74
     manganese: 47
@@ -214,6 +214,7 @@ nutrition:
     magnesium: 23
     phosphorus: 17
     zinc: 15
+    niacin: 11
     selenium: 10
   processing:
     minimallyProcessedPct: 32.2

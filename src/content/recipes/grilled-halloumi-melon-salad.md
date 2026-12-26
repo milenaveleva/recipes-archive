@@ -160,8 +160,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.6
     nr: 55.4
     lim: 23.7
@@ -178,7 +178,7 @@ nutrition:
       - name: "honeydew melon"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 52
     calcium: 26
@@ -186,6 +186,7 @@ nutrition:
     phosphorus: 22
     selenium: 19
     vitK: 18
+    niacin: 18
     zinc: 13
     vitE: 10
     riboflavin: 10

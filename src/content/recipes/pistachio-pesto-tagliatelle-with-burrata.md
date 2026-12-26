@@ -125,8 +125,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.3
     nr: 28.7
     lim: 12.4
@@ -143,11 +143,12 @@ nutrition:
       - name: "burrata cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 137
     selenium: 127
     copper: 105
+    niacin: 73
     vitK: 57
     vitB6: 52
     thiamin: 44
@@ -155,7 +156,6 @@ nutrition:
     calcium: 39
     magnesium: 37
     zinc: 36
-    niacin: 32
     vitE: 31
     vitA: 27
     iron: 26

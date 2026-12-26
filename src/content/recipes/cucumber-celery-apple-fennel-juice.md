@@ -98,7 +98,7 @@ nutrition:
       - name: "fennel bulb"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 178
     vitC: 46
@@ -110,10 +110,10 @@ nutrition:
     riboflavin: 26
     vitB6: 26
     magnesium: 23
+    niacin: 20
     phosphorus: 19
     thiamin: 18
     calcium: 15
-    niacin: 13
     zinc: 13
     iron: 12
     vitE: 11

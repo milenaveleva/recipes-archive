@@ -97,7 +97,7 @@ nutrition:
     fiber_g: 2.1
     sugar_g: 13.3
     sodium_mg: 7
-    availableCarb_g: 15.2
+    availableCarb_g: 15.1
   glycemic:
     gi: 49
     gl: 7
@@ -111,22 +111,22 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 54.5
-    nr: 79.5
+    band: moderate
+    nrf: 56.4
+    nr: 81.4
     lim: 25
     penalties:
       satFat: 0.1
       freeSugar: 24.5
       sodium: 0.4
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 41
@@ -135,7 +135,7 @@ nutrition:
       - name: "fresh blueberries"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 36
     manganese: 16

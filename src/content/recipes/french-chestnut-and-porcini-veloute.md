@@ -147,21 +147,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 3
-    band: low
-    nrf: 21.3
-    nr: 37.1
+    score: 6
+    band: moderate
+    nrf: 30
+    nr: 45.9
     lim: 15.9
     penalties:
       satFat: 4.4
       freeSugar: 0.4
       sodium: 11.1
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
@@ -170,16 +170,18 @@ nutrition:
       - name: "cooked chestnuts"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     pantothenicAcid: 32
+    niacin: 22
     copper: 22
-    vitE: 20
-    niacin: 18
+    vitE: 21
+    vitC: 18
     riboflavin: 17
     vitB6: 16
     thiamin: 12
     folate: 12
+    iron: 12
     manganese: 11
     vitK: 10
     phosphorus: 10

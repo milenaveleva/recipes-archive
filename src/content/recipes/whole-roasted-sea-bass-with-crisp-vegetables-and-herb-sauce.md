@@ -203,7 +203,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.5
     nr: 45.6
@@ -219,10 +219,11 @@ nutrition:
       - name: "whole sea bass (about 400 g each)"
         pct: 30
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 148
     vitK: 98
+    niacin: 78
     vitB6: 75
     vitE: 59
     vitD: 55
@@ -230,7 +231,6 @@ nutrition:
     phosphorus: 41
     magnesium: 34
     pantothenicAcid: 33
-    niacin: 30
     thiamin: 29
     riboflavin: 29
     potassium: 28

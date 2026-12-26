@@ -84,8 +84,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 87.2
     nr: 105.5
     lim: 18.4
@@ -102,18 +102,18 @@ nutrition:
       - name: "diced frozen mango"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 123
     copper: 34
     vitA: 23
     folate: 23
     potassium: 19
+    niacin: 18
     pantothenicAcid: 18
     thiamin: 16
     vitE: 15
     vitB6: 15
-    niacin: 14
     riboflavin: 11
     magnesium: 11
     manganese: 10

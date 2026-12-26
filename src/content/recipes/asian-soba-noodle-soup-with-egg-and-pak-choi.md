@@ -108,13 +108,13 @@ nutrition:
     fat_g: 18.4
     satFat_g: 3.9
     carbs_g: 55.8
-    fiber_g: 3
-    sugar_g: 3.1
+    fiber_g: 5.4
+    sugar_g: 3.4
     sodium_mg: 1254
-    availableCarb_g: 52.8
+    availableCarb_g: 50.4
   glycemic:
-    gi: 48
-    gl: 25
+    gi: 47
+    gl: 24
     giBand: low
     glBand: medium
     glBasis: meal
@@ -125,23 +125,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 4
-    band: low
-    nrf: 27.1
-    nr: 43.2
-    lim: 16.1
+    score: 5
+    band: moderate
+    nrf: 29.1
+    nr: 45.1
+    lim: 16
     penalties:
       satFat: 4.2
-      freeSugar: 0.3
+      freeSugar: 0.2
       sodium: 11.7
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 43
@@ -150,9 +150,10 @@ nutrition:
       - name: "rapeseed oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 59
+    niacin: 57
     riboflavin: 51
     pantothenicAcid: 51
     manganese: 49
@@ -162,14 +163,13 @@ nutrition:
     phosphorus: 34
     vitB12: 32
     thiamin: 31
-    niacin: 31
     folate: 28
     zinc: 27
     vitC: 26
     vitB6: 26
     iron: 23
     magnesium: 21
-    vitE: 17
+    vitE: 18
     potassium: 13
     vitD: 10
   processing:

@@ -130,8 +130,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.5
     nr: 34.4
     lim: 15.9
@@ -148,7 +148,7 @@ nutrition:
       - name: "pistachios"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 43
     magnesium: 21

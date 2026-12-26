@@ -96,16 +96,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 0.5
-    nr: 35.7
+    score: 3
+    band: low
+    nrf: 2.5
+    nr: 37.7
     lim: 35.2
     penalties:
       satFat: 16.2
       freeSugar: 2.2
       sodium: 16.8
-    coverage: 0.68
+    coverage: 1
     energySources:
       - name: "plain cream cheese"
         pct: 47
@@ -114,24 +114,24 @@ nutrition:
       - name: "smoked salmon"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 105
+    niacin: 65
     selenium: 61
     thiamin: 49
     vitA: 47
     folate: 37
     riboflavin: 36
     phosphorus: 29
+    magnesium: 28
     copper: 27
+    vitE: 25
     calcium: 24
-    magnesium: 23
-    niacin: 22
     vitB6: 19
     iron: 19
     potassium: 19
     zinc: 18
-    vitE: 15
     manganese: 12
     pantothenicAcid: 11
   processing:

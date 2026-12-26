@@ -144,8 +144,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.3
     nr: 36.2
     lim: 8.9
@@ -162,13 +162,13 @@ nutrition:
       - name: "ricotta cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 160
     manganese: 120
     copper: 90
+    niacin: 69
     riboflavin: 53
-    niacin: 46
     phosphorus: 41
     pantothenicAcid: 39
     zinc: 36

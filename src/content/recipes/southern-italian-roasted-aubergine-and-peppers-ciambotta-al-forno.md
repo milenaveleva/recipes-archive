@@ -130,7 +130,7 @@ nutrition:
     aromaticAdjustment: -0.47
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 118
     nr: 122.5
     lim: 4.5
@@ -147,7 +147,7 @@ nutrition:
       - name: "red pointed peppers"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 124
     manganese: 36
@@ -157,10 +157,10 @@ nutrition:
     vitE: 25
     folate: 20
     potassium: 18
+    niacin: 17
     pantothenicAcid: 16
     vitA: 15
     riboflavin: 14
-    niacin: 13
     thiamin: 12
     iron: 12
     magnesium: 12

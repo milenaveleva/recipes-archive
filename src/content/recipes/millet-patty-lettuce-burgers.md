@@ -155,8 +155,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24
     nr: 33.4
     lim: 9.4
@@ -171,11 +171,11 @@ nutrition:
       - name: "potato starch"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 78
     manganese: 67
-    niacin: 31
+    niacin: 43
     thiamin: 25
     magnesium: 23
     zinc: 23

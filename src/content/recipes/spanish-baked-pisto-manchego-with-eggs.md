@@ -163,8 +163,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 110.8
     nr: 120.2
     lim: 9.4
@@ -181,7 +181,7 @@ nutrition:
       - name: "onions"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 179
     vitK: 74
@@ -190,6 +190,7 @@ nutrition:
     riboflavin: 39
     manganese: 39
     vitE: 35
+    niacin: 32
     pantothenicAcid: 32
     selenium: 31
     choline: 28
@@ -198,7 +199,6 @@ nutrition:
     potassium: 24
     thiamin: 22
     iron: 22
-    niacin: 20
     phosphorus: 19
     magnesium: 18
     zinc: 16

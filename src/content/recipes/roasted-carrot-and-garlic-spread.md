@@ -152,11 +152,12 @@ nutrition:
       - name: "semi-skimmed quark"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 56
     manganese: 20
     vitK: 15
+    niacin: 13
     vitE: 12
   processing:
     minimallyProcessedPct: 65.8

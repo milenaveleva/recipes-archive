@@ -78,20 +78,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.8
-    nr: 50.3
+    nrf: 38.8
+    nr: 55.3
     lim: 16.5
     penalties:
       satFat: 10.8
       freeSugar: 5.5
       sodium: 0.3
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 46
@@ -100,13 +100,15 @@ nutrition:
       - name: "dried mulberries"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 54
     copper: 26
     manganese: 18
     iron: 17
+    magnesium: 14
     potassium: 11
+    vitE: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

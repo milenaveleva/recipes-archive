@@ -117,7 +117,7 @@ nutrition:
     satFat_g: 4.7
     carbs_g: 19.8
     fiber_g: 1.3
-    sugar_g: 7.4
+    sugar_g: 15.5
     sodium_mg: 17
     availableCarb_g: 18.4
   glycemic:
@@ -130,10 +130,10 @@ nutrition:
     measuredGiPct: 22
   nutriScore:
     grade: E
-    points: 20
+    points: 26
     category: general
     version: "2023"
-    coverage: 0.54
+    coverage: 1
   inflammation:
     score: 1.2
     band: pro-inflammatory
@@ -141,14 +141,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -11.7
-    nr: 18
-    lim: 29.7
+    nrf: -13.4
+    nr: 18.4
+    lim: 31.8
     penalties:
       satFat: 13.5
-      freeSugar: 15.8
+      freeSugar: 17.9
       sodium: 0.4
-    coverage: 0.54
+    coverage: 1
     energySources:
       - name: "semisweet chocolate chunks"
         pct: 31
@@ -157,7 +157,7 @@ nutrition:
       - name: "milk chocolate chunks"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 10
   processing:

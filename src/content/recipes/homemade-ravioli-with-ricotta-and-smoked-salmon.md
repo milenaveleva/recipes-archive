@@ -149,15 +149,15 @@ nutrition:
     aromaticAdjustment: -0.12
   balance:
     score: 7
-    band: high
-    nrf: 50.8
-    nr: 66.4
+    band: moderate
+    nrf: 51.8
+    nr: 67.3
     lim: 15.5
     penalties:
       satFat: 8.3
       freeSugar: 0.2
       sodium: 7
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "ricotta"
         pct: 26
@@ -166,7 +166,7 @@ nutrition:
       - name: "whole-wheat durum semolina"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 615
     manganese: 121
@@ -174,21 +174,21 @@ nutrition:
     riboflavin: 74
     folate: 73
     selenium: 70
-    magnesium: 61
+    niacin: 67
+    magnesium: 63
     copper: 50
     vitB12: 46
     iron: 43
     phosphorus: 43
     choline: 42
     vitC: 41
+    vitE: 40
     calcium: 37
     potassium: 36
-    vitE: 35
     vitB6: 35
     pantothenicAcid: 33
     zinc: 33
     thiamin: 26
-    niacin: 20
   processing:
     minimallyProcessedPct: 64.2
     ultraProcessedPct: 0

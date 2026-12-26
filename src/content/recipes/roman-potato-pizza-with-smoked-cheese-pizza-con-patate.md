@@ -153,8 +153,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.5
     nr: 39.2
     lim: 10.8
@@ -171,16 +171,16 @@ nutrition:
       - name: "smoked parenica cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 291
+    niacin: 126
     copper: 109
     selenium: 98
     phosphorus: 93
     zinc: 90
     thiamin: 87
     magnesium: 71
-    niacin: 67
     riboflavin: 62
     calcium: 58
     vitB6: 56

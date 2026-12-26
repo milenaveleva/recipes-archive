@@ -166,7 +166,7 @@ nutrition:
       - name: "green peas"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 118
     vitC: 44
@@ -175,12 +175,12 @@ nutrition:
     copper: 20
     folate: 17
     thiamin: 16
+    niacin: 15
     riboflavin: 14
     vitB6: 14
     iron: 12
     vitA: 11
     magnesium: 11
-    niacin: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 99.6

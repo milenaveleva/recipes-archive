@@ -250,7 +250,7 @@ nutrition:
       - name: "hummus"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 136
     manganese: 114
@@ -258,6 +258,7 @@ nutrition:
     vitC: 63
     folate: 54
     copper: 45
+    niacin: 31
     vitB6: 25
     magnesium: 24
     phosphorus: 23
@@ -266,7 +267,6 @@ nutrition:
     iron: 20
     vitE: 19
     riboflavin: 16
-    niacin: 15
     potassium: 14
     choline: 12
   processing:

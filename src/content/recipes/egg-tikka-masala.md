@@ -134,7 +134,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36
     nr: 50.5
@@ -152,7 +152,7 @@ nutrition:
       - name: "tikka masala paste"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 117
     choline: 89
@@ -161,6 +161,7 @@ nutrition:
     vitB12: 63
     pantothenicAcid: 56
     vitA: 42
+    niacin: 40
     copper: 40
     phosphorus: 39
     manganese: 39
@@ -175,7 +176,6 @@ nutrition:
     thiamin: 15
     calcium: 15
     vitK: 13
-    niacin: 10
   processing:
     minimallyProcessedPct: 86.6
     ultraProcessedPct: 0

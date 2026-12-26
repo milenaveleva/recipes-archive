@@ -160,16 +160,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 29.8
-    nr: 40.6
+    score: 5
+    band: moderate
+    nrf: 29.9
+    nr: 40.8
     lim: 10.9
     penalties:
       satFat: 8.1
       freeSugar: 0.1
       sodium: 2.7
-    coverage: 0.73
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 48
@@ -178,15 +178,15 @@ nutrition:
       - name: "yellow wax beans"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 129
+    niacin: 66
     vitK: 56
     copper: 51
     selenium: 48
     phosphorus: 46
     thiamin: 42
-    niacin: 41
     magnesium: 39
     zinc: 37
     vitC: 34
@@ -200,7 +200,7 @@ nutrition:
     vitB12: 17
     potassium: 15
     choline: 14
-    vitA: 12
+    vitA: 13
   processing:
     minimallyProcessedPct: 68.3
     ultraProcessedPct: 7.7

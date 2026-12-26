@@ -174,20 +174,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 23.1
-    nr: 33.1
+    score: 5
+    band: moderate
+    nrf: 23.5
+    nr: 33.4
     lim: 10
     penalties:
       satFat: 6.8
       freeSugar: 0.8
       sodium: 2.3
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 38
@@ -196,17 +196,17 @@ nutrition:
       - name: "cream cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 162
-    niacin: 62
+    niacin: 95
     selenium: 55
     vitB6: 46
     phosphorus: 46
     vitD: 44
     magnesium: 42
     pantothenicAcid: 41
-    vitE: 32
+    vitE: 35
     riboflavin: 31
     vitK: 28
     thiamin: 24

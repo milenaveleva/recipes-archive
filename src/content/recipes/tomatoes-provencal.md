@@ -100,8 +100,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 102.6
     nr: 108.5
     lim: 5.9
@@ -118,13 +118,14 @@ nutrition:
       - name: "fresh whole-wheat breadcrumbs"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 29
     vitC: 27
     copper: 13
     manganese: 13
     vitE: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 85.4
     ultraProcessedPct: 14.6

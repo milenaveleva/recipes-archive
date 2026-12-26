@@ -148,14 +148,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 40.9
-    nr: 53.4
+    nrf: 42.2
+    nr: 54.7
     lim: 12.5
     penalties:
       satFat: 1.9
       freeSugar: 0.2
       sodium: 10.3
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 70
@@ -164,15 +164,15 @@ nutrition:
       - name: "pitted green olives"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 113
     manganese: 110
     vitK: 77
+    niacin: 56
     copper: 48
     vitA: 42
-    niacin: 32
-    magnesium: 26
+    magnesium: 27
     zinc: 24
     thiamin: 22
     phosphorus: 21
@@ -182,6 +182,7 @@ nutrition:
     vitB6: 16
     folate: 15
     riboflavin: 14
+    vitE: 12
     potassium: 12
     calcium: 10
   processing:

@@ -113,20 +113,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 60.3
-    nr: 87.3
+    band: moderate
+    nrf: 60.7
+    nr: 87.7
     lim: 27.1
     penalties:
       satFat: 0.3
       freeSugar: 26.7
       sodium: 0
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "frozen bananas"
         pct: 49
@@ -135,18 +135,18 @@ nutrition:
       - name: "wild blueberry fruit spread"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 304
     vitB6: 52
     manganese: 29
     copper: 23
-    potassium: 19
+    potassium: 20
     pantothenicAcid: 16
     magnesium: 16
     riboflavin: 14
+    niacin: 13
     folate: 12
-    niacin: 10
   processing:
     minimallyProcessedPct: 66.6
     ultraProcessedPct: 0

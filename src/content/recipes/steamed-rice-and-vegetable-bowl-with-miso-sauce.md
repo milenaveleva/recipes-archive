@@ -198,7 +198,7 @@ nutrition:
     aromaticAdjustment: -0.43
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.1
     nr: 69.4
     lim: 8.2
@@ -215,16 +215,16 @@ nutrition:
       - name: "corn kernels"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 200
     vitC: 170
     folate: 136
     copper: 115
     vitK: 109
+    niacin: 103
     thiamin: 72
     vitB6: 66
-    niacin: 65
     magnesium: 65
     riboflavin: 58
     phosphorus: 56

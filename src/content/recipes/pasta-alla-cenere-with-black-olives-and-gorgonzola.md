@@ -134,8 +134,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22
     nr: 35.7
     lim: 13.7
@@ -143,7 +143,7 @@ nutrition:
       satFat: 8.5
       freeSugar: 0
       sodium: 5.2
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 50
@@ -152,13 +152,13 @@ nutrition:
       - name: "pitted black olives"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 118
     manganese: 111
+    niacin: 60
     copper: 56
     vitK: 40
-    niacin: 36
     phosphorus: 35
     zinc: 33
     calcium: 26

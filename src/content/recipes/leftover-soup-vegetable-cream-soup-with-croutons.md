@@ -135,8 +135,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 72.6
     nr: 87.9
     lim: 15.3
@@ -153,16 +153,16 @@ nutrition:
       - name: "mixed cooked soup vegetables"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 110
     vitK: 73
     manganese: 49
     vitE: 31
+    niacin: 27
     copper: 25
     thiamin: 23
     vitB6: 20
-    niacin: 19
     selenium: 18
     vitC: 14
     riboflavin: 14

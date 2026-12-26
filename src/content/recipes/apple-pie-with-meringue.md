@@ -124,10 +124,10 @@ nutrition:
     fat_g: 3.4
     satFat_g: 0.4
     carbs_g: 45.3
-    fiber_g: 3.1
+    fiber_g: 3.7
     sugar_g: 25.4
     sodium_mg: 101
-    availableCarb_g: 41.8
+    availableCarb_g: 41.6
   glycemic:
     gi: 56
     gl: 23
@@ -138,25 +138,25 @@ nutrition:
     measuredGiPct: 54
   nutriScore:
     grade: C
-    points: 8
+    points: 7
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 2.6
-    nr: 22
+    score: 3
+    band: low
+    nrf: 3.4
+    nr: 22.9
     lim: 19.4
     penalties:
       satFat: 0.9
       freeSugar: 16.5
       sodium: 2
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "whole-wheat sponge base"
         pct: 30
@@ -165,7 +165,7 @@ nutrition:
       - name: "flaked almonds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 94.4
     ultraProcessedPct: 0

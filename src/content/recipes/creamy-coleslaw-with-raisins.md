@@ -134,7 +134,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -142,14 +142,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78
+    nrf: 78.1
     nr: 85.9
-    lim: 7.9
+    lim: 7.8
     penalties:
       satFat: 3.5
       freeSugar: 1.9
       sodium: 2.4
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "raisins"
         pct: 45
@@ -158,7 +158,7 @@ nutrition:
       - name: "red cabbage"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 20
     vitK: 16

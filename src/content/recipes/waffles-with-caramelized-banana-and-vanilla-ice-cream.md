@@ -173,10 +173,10 @@ nutrition:
     fat_g: 51.3
     satFat_g: 14.6
     carbs_g: 118.5
-    fiber_g: 13.1
+    fiber_g: 14.4
     sugar_g: 41.6
     sodium_mg: 139
-    availableCarb_g: 105.4
+    availableCarb_g: 104.7
   glycemic:
     gi: 61
     gl: 64
@@ -184,28 +184,28 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 94
+    measuredGiPct: 95
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 17.4
-    nr: 28.9
+    score: 5
+    band: moderate
+    nrf: 17.8
+    nr: 29.4
     lim: 11.6
     penalties:
       satFat: 7.1
       freeSugar: 3.9
       sodium: 0.6
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 30
@@ -214,10 +214,11 @@ nutrition:
       - name: "scoops vanilla ice cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 162
     copper: 71
+    niacin: 67
     selenium: 67
     thiamin: 59
     riboflavin: 58
@@ -226,7 +227,6 @@ nutrition:
     magnesium: 46
     phosphorus: 46
     zinc: 41
-    niacin: 40
     pantothenicAcid: 36
     folate: 32
     vitB12: 30

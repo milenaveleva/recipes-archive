@@ -123,23 +123,23 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 26.4
-    nr: 50.1
-    lim: 23.6
+    score: 6
+    band: moderate
+    nrf: 31.1
+    nr: 50.7
+    lim: 19.6
     penalties:
-      satFat: 17.7
+      satFat: 13.7
       freeSugar: 0
       sodium: 5.9
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 43
@@ -148,7 +148,7 @@ nutrition:
       - name: "slices watermelon"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 74
     vitK: 59
@@ -157,12 +157,13 @@ nutrition:
     phosphorus: 32
     vitE: 27
     selenium: 26
+    niacin: 21
     zinc: 19
     riboflavin: 18
     pantothenicAcid: 17
+    magnesium: 17
     copper: 17
     potassium: 15
-    magnesium: 14
     manganese: 14
     iron: 13
     folate: 12

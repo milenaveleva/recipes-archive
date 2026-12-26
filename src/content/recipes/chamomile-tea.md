@@ -57,13 +57,13 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 108.6
+    score: 8
+    band: high
+    nrf: 109.6
     nr: 113.9
-    lim: 5.3
+    lim: 4.3
     penalties:
-      satFat: 1
+      satFat: 0
       freeSugar: 0
       sodium: 4.3
     coverage: 1
@@ -71,7 +71,7 @@ nutrition:
       - name: "chamomile tea"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

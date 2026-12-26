@@ -147,7 +147,7 @@ nutrition:
     satFat_g: 34.7
     carbs_g: 30
     fiber_g: 6.3
-    sugar_g: 3.3
+    sugar_g: 3.6
     sodium_mg: 1789
     availableCarb_g: 23.7
   glycemic:
@@ -163,15 +163,15 @@ nutrition:
     points: 19
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.2
     nr: 42.3
     lim: 27.1
@@ -179,7 +179,7 @@ nutrition:
       satFat: 18.6
       freeSugar: 0.2
       sodium: 8.3
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "grated Edam cheese"
         pct: 48
@@ -188,11 +188,12 @@ nutrition:
       - name: "mozzarella"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 107
     phosphorus: 85
     riboflavin: 80
+    niacin: 80
     selenium: 80
     vitB12: 69
     zinc: 69
@@ -204,7 +205,6 @@ nutrition:
     magnesium: 27
     vitE: 26
     vitB6: 26
-    niacin: 25
     vitK: 19
     pantothenicAcid: 18
     iron: 13

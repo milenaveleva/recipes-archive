@@ -200,7 +200,7 @@ nutrition:
     aromaticAdjustment: -0.39
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.2
     nr: 67.6
     lim: 5.5
@@ -217,7 +217,7 @@ nutrition:
       - name: "oat milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 74
     vitB6: 67
@@ -225,9 +225,9 @@ nutrition:
     vitA: 50
     manganese: 45
     potassium: 40
+    niacin: 39
     vitK: 37
     thiamin: 28
-    niacin: 28
     magnesium: 27
     iron: 25
     pantothenicAcid: 22

@@ -179,8 +179,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.4
     nr: 72.3
     lim: 24.8
@@ -197,19 +197,19 @@ nutrition:
       - name: "vegetable stock"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 53
     vitC: 25
     vitA: 22
     copper: 19
+    niacin: 16
     vitB6: 15
     manganese: 15
     potassium: 14
     thiamin: 12
     riboflavin: 12
     vitE: 11
-    niacin: 11
     magnesium: 10
   processing:
     minimallyProcessedPct: 85.8

@@ -192,7 +192,7 @@ nutrition:
     aromaticAdjustment: -0.11
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.9
     nr: 72.7
     lim: 8.8
@@ -209,20 +209,20 @@ nutrition:
       - name: "Medjool dates"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 90
     vitC: 79
     copper: 55
     manganese: 51
     thiamin: 45
+    niacin: 30
     folate: 30
     phosphorus: 24
     vitB6: 20
     magnesium: 20
     zinc: 20
     riboflavin: 16
-    niacin: 16
     iron: 16
     pantothenicAcid: 15
     potassium: 15

@@ -87,8 +87,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.4
     nr: 28.5
     lim: 11.1
@@ -105,7 +105,7 @@ nutrition:
       - name: "dried cranberries"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 42
     copper: 27

@@ -181,8 +181,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.4
     nr: 35.7
     lim: 11.4
@@ -199,17 +199,17 @@ nutrition:
       - name: "rolled oats"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 67
     copper: 42
     magnesium: 33
+    niacin: 22
     vitE: 18
     phosphorus: 17
     zinc: 17
     thiamin: 16
     iron: 14
-    niacin: 13
     vitC: 12
     vitK: 11
     potassium: 10

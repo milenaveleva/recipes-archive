@@ -160,16 +160,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 10
-    nr: 35.6
+    score: 4
+    band: low
+    nrf: 10.1
+    nr: 35.7
     lim: 25.5
     penalties:
       satFat: 17
       freeSugar: 6.7
       sodium: 1.9
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "plant-based mascarpone alternative"
         pct: 43
@@ -178,13 +178,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 55
     manganese: 21
     vitA: 18
     vitE: 15
     copper: 12
+    niacin: 11
     phosphorus: 10
   processing:
     minimallyProcessedPct: 24.1

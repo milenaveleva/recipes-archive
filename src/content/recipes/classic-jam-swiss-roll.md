@@ -80,14 +80,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.9
-    nr: 67.9
+    nrf: 43.1
+    nr: 68.2
     lim: 25.1
     penalties:
       satFat: 3.3
       freeSugar: 20.5
       sodium: 1.3
-    coverage: 0.73
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 30
@@ -96,7 +96,7 @@ nutrition:
       - name: "fruit spread (apricot"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 53
     selenium: 18

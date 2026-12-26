@@ -199,55 +199,55 @@ nutrition:
     fat_g: 1.9
     satFat_g: 0.3
     carbs_g: 97.3
-    fiber_g: 13.3
+    fiber_g: 15.5
     sugar_g: 10.2
     sodium_mg: 218
-    availableCarb_g: 83.3
+    availableCarb_g: 81
   glycemic:
-    gi: 72
+    gi: 74
     gl: 59
     giBand: high
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
-    score: -1.1
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 8
     band: high
-    nrf: 73.3
-    nr: 75.9
+    nrf: 80.7
+    nr: 83.3
     lim: 2.6
     penalties:
       satFat: 0.4
       freeSugar: 0.1
       sodium: 2.2
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 79
       - name: "jarred diced tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 113
+    vitC: 130
     vitB6: 92
     copper: 82
     potassium: 56
+    niacin: 51
     manganese: 47
     pantothenicAcid: 38
-    niacin: 37
     magnesium: 34
     thiamin: 33
     iron: 33
@@ -258,6 +258,7 @@ nutrition:
     zinc: 19
     choline: 16
     calcium: 12
+    vitE: 10
   processing:
     minimallyProcessedPct: 94.1
     ultraProcessedPct: 0

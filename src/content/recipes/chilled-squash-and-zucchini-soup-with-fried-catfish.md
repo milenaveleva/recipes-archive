@@ -165,7 +165,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.9
     nr: 47.6
@@ -183,16 +183,16 @@ nutrition:
       - name: "cornmeal"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 98
     vitA: 73
+    niacin: 53
     vitC: 47
     vitE: 45
     vitK: 37
     vitB6: 37
     riboflavin: 29
-    niacin: 29
     pantothenicAcid: 29
     phosphorus: 29
     copper: 28

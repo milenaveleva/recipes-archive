@@ -180,7 +180,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.5
     nr: 41.8
@@ -198,13 +198,13 @@ nutrition:
       - name: "onion-infused olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 120
     manganese: 113
     vitK: 85
+    niacin: 50
     copper: 49
-    niacin: 31
     phosphorus: 29
     magnesium: 28
     zinc: 28

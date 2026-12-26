@@ -113,13 +113,14 @@ nutrition:
       - name: "fresh fruit"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 61
     manganese: 56
     choline: 23
     copper: 23
     riboflavin: 21
+    niacin: 21
     pantothenicAcid: 20
     phosphorus: 17
     vitC: 16
@@ -130,7 +131,6 @@ nutrition:
     folate: 12
     iron: 12
     magnesium: 12
-    niacin: 11
     thiamin: 10
   processing:
     minimallyProcessedPct: 83.2

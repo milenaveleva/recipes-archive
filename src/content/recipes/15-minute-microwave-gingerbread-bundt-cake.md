@@ -126,16 +126,16 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 21
-    nr: 40.2
+    score: 5
+    band: moderate
+    nrf: 21.4
+    nr: 40.5
     lim: 19.1
     penalties:
       satFat: 10.2
       freeSugar: 6.7
       sodium: 2.2
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 48
@@ -144,7 +144,7 @@ nutrition:
       - name: "vegan protein powder"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 22
     iron: 16

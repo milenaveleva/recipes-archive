@@ -114,8 +114,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.44
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 70.5
     nr: 73.6
     lim: 3.1
@@ -132,7 +132,7 @@ nutrition:
       - name: "winter squash"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 60
     vitA: 57
@@ -140,9 +140,9 @@ nutrition:
     copper: 39
     manganese: 30
     potassium: 29
+    niacin: 27
     vitE: 23
     thiamin: 21
-    niacin: 21
     magnesium: 21
     pantothenicAcid: 20
     iron: 16

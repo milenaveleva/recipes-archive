@@ -104,8 +104,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.4
     nr: 46.5
     lim: 17.1
@@ -122,13 +122,14 @@ nutrition:
       - name: "semi-fat quark"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 113
     vitK: 73
     choline: 67
     manganese: 60
     riboflavin: 59
+    niacin: 54
     vitB12: 47
     pantothenicAcid: 45
     phosphorus: 35
@@ -142,7 +143,6 @@ nutrition:
     folate: 22
     calcium: 21
     magnesium: 19
-    niacin: 18
     vitD: 14
     potassium: 11
   processing:

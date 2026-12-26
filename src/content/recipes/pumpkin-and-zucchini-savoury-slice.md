@@ -161,7 +161,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.8
     nr: 75.2
     lim: 12.4
@@ -178,7 +178,7 @@ nutrition:
       - name: "reduced-fat cheddar"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 41
     selenium: 35
@@ -187,6 +187,7 @@ nutrition:
     vitA: 24
     vitE: 19
     choline: 19
+    niacin: 18
     vitB12: 18
     manganese: 18
     pantothenicAcid: 16

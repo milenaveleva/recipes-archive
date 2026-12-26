@@ -104,16 +104,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 67.9
-    nr: 76
+    score: 7
+    band: moderate
+    nrf: 68.1
+    nr: 76.2
     lim: 8.1
     penalties:
       satFat: 4.2
       freeSugar: 0.8
       sodium: 3.2
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "whole-wheat self-raising flour"
         pct: 48
@@ -122,11 +122,12 @@ nutrition:
       - name: "head cauliflower"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 71
     vitC: 70
     copper: 30
+    niacin: 29
     pantothenicAcid: 24
     selenium: 23
     vitK: 22
@@ -138,7 +139,6 @@ nutrition:
     thiamin: 18
     riboflavin: 17
     zinc: 17
-    niacin: 16
     choline: 15
     potassium: 15
     iron: 14

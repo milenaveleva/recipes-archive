@@ -89,7 +89,7 @@ nutrition:
     fiber_g: 0.5
     sugar_g: 28.1
     sodium_mg: 12
-    availableCarb_g: 35.4
+    availableCarb_g: 35.3
   glycemic:
     gi: 45
     gl: 16
@@ -97,28 +97,28 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 74
+    measuredGiPct: 75
   nutriScore:
     grade: C
     points: 5
     category: beverage
     version: "2023"
-    coverage: 0.65
+    coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 25.9
-    nr: 64.5
+    score: 6
+    band: moderate
+    nrf: 30.8
+    nr: 69.4
     lim: 38.6
     penalties:
-      satFat: 0.2
+      satFat: 0.1
       freeSugar: 38.1
       sodium: 0.3
-    coverage: 0.65
+    coverage: 1
     energySources:
       - name: "fresh orange juice"
         pct: 39
@@ -127,7 +127,7 @@ nutrition:
       - name: "cranberry juice"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 71
     manganese: 13

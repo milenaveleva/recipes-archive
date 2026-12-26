@@ -70,8 +70,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.2
     nr: 14.8
     lim: 0.6
@@ -79,7 +79,7 @@ nutrition:
       satFat: 0.6
       freeSugar: 0
       sodium: 0.1
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 68
@@ -88,11 +88,11 @@ nutrition:
       - name: "tapioca starch"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 94
+    niacin: 25
     vitB6: 23
-    niacin: 21
     thiamin: 20
     pantothenicAcid: 17
     copper: 16

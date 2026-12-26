@@ -167,8 +167,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.2
     nr: 23
     lim: 10.8
@@ -176,7 +176,7 @@ nutrition:
       satFat: 5.4
       freeSugar: 4.9
       sodium: 0.4
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
@@ -185,11 +185,12 @@ nutrition:
       - name: "walnuts"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 53
     copper: 29
     selenium: 16
+    niacin: 15
     vitE: 14
     thiamin: 12
     magnesium: 12

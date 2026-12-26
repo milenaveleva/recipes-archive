@@ -114,8 +114,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.2
     nr: 18.4
     lim: 13.2
@@ -132,7 +132,7 @@ nutrition:
       - name: "seedless red grapes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 11
   processing:

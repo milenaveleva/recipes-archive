@@ -101,8 +101,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.1
     nr: 26.7
     lim: 15.6
@@ -117,16 +117,16 @@ nutrition:
       - name: "sliced gouda"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 115
     selenium: 108
+    niacin: 91
     riboflavin: 82
     folate: 79
     copper: 79
     thiamin: 78
     iron: 57
-    niacin: 54
     manganese: 52
     phosphorus: 50
     calcium: 45

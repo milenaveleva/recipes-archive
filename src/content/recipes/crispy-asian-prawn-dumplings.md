@@ -220,8 +220,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.7
     nr: 38.9
     lim: 19.2
@@ -238,9 +238,10 @@ nutrition:
       - name: "cornstarch"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 67
+    niacin: 28
     vitK: 22
     copper: 22
     magnesium: 21
@@ -250,7 +251,6 @@ nutrition:
     vitE: 14
     thiamin: 14
     phosphorus: 14
-    niacin: 13
     vitB6: 13
     zinc: 13
     folate: 12

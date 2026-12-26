@@ -106,8 +106,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 16.9
     nr: 25.4
     lim: 8.5
@@ -124,15 +124,15 @@ nutrition:
       - name: "apple"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 40
     vitE: 30
     folate: 16
+    niacin: 14
     vitC: 13
     potassium: 13
     copper: 13
-    niacin: 12
     vitB6: 10
     manganese: 10
   processing:

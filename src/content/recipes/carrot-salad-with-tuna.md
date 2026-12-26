@@ -172,7 +172,7 @@ nutrition:
     aromaticAdjustment: -0.17
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 112.6
     nr: 121.6
     lim: 8.9
@@ -189,13 +189,13 @@ nutrition:
       - name: "raisins"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 145
     selenium: 110
     vitA: 108
+    niacin: 101
     vitB12: 91
-    niacin: 75
     vitB6: 44
     vitK: 42
     copper: 40

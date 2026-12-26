@@ -64,10 +64,10 @@ nutrition:
     fat_g: 0.6
     satFat_g: 0
     carbs_g: 15.2
-    fiber_g: 0.3
+    fiber_g: 0.4
     sugar_g: 8.8
     sodium_mg: 14
-    availableCarb_g: 14.8
+    availableCarb_g: 14.7
   glycemic:
     gi: 25
     gl: 4
@@ -81,22 +81,22 @@ nutrition:
     points: 1
     category: beverage
     version: "2023"
-    coverage: 0.6
+    coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
+    score: -0.4
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 15.4
-    nr: 32.8
-    lim: 17.4
+    score: 5
+    band: moderate
+    nrf: 29.3
+    nr: 46.8
+    lim: 17.5
     penalties:
       satFat: 0.1
       freeSugar: 16.4
       sodium: 0.9
-    coverage: 0.6
+    coverage: 1
     energySources:
       - name: "cranberry juice"
         pct: 75
@@ -105,7 +105,7 @@ nutrition:
       - name: "blueberries"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 15
   processing:

@@ -167,7 +167,7 @@ nutrition:
     satFat_g: 8.6
     carbs_g: 20.9
     fiber_g: 1.4
-    sugar_g: 8.1
+    sugar_g: 14.8
     sodium_mg: 118
     availableCarb_g: 19.5
   glycemic:
@@ -179,26 +179,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 48
   nutriScore:
-    grade: D
-    points: 18
+    grade: E
+    points: 20
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -3.8
-    nr: 21.2
-    lim: 25
+    nrf: -7.6
+    nr: 21.4
+    lim: 29
     penalties:
       satFat: 16.5
-      freeSugar: 6.4
+      freeSugar: 10.5
       sodium: 2
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "cream cheese"
         pct: 38
@@ -207,7 +207,7 @@ nutrition:
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
     copper: 12

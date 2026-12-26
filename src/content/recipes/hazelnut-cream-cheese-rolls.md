@@ -143,8 +143,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.5
     nr: 32.7
     lim: 12.2
@@ -161,18 +161,18 @@ nutrition:
       - name: "cream cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 97
     copper: 58
     vitE: 26
     thiamin: 24
+    niacin: 23
     magnesium: 18
     selenium: 18
     zinc: 17
     phosphorus: 15
     folate: 14
-    niacin: 13
     iron: 13
     riboflavin: 12
     pantothenicAcid: 12

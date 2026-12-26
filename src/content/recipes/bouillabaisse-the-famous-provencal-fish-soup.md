@@ -160,7 +160,7 @@ nutrition:
     aromaticAdjustment: -0.39
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.4
     nr: 75.1
     lim: 14.8
@@ -177,14 +177,14 @@ nutrition:
       - name: "fish stock"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 166
+    niacin: 125
     copper: 122
     manganese: 100
     selenium: 88
     vitK: 71
-    niacin: 50
     vitE: 37
     potassium: 37
     vitC: 35

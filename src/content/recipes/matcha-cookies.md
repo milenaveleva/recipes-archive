@@ -143,7 +143,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1
     nr: 19.6
@@ -161,10 +161,11 @@ nutrition:
       - name: "white chocolate"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 28
     vitK: 11
+    niacin: 10
     selenium: 10
     copper: 10
   processing:

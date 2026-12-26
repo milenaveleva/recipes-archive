@@ -197,8 +197,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 142.5
     nr: 149.2
     lim: 6.7
@@ -215,7 +215,7 @@ nutrition:
       - name: "collard greens"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 287
     vitC: 211
@@ -226,6 +226,7 @@ nutrition:
     vitB6: 38
     magnesium: 33
     thiamin: 29
+    niacin: 29
     vitE: 25
     iron: 25
     riboflavin: 23
@@ -234,7 +235,6 @@ nutrition:
     zinc: 22
     potassium: 19
     calcium: 18
-    niacin: 14
     selenium: 14
     choline: 10
   processing:

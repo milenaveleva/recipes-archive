@@ -94,8 +94,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 16.8
     nr: 29.3
     lim: 12.5
@@ -112,7 +112,7 @@ nutrition:
       - name: "sugar-free dark chocolate"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 53
     manganese: 29

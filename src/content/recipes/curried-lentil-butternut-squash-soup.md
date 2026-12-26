@@ -189,40 +189,40 @@ nutrition:
     fat_g: 9.2
     satFat_g: 1
     carbs_g: 70.8
-    fiber_g: 12
+    fiber_g: 14.6
     sugar_g: 11.4
     sodium_mg: 641
-    availableCarb_g: 58.7
+    availableCarb_g: 56.1
   glycemic:
-    gi: 37
+    gi: 38
     gl: 21
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 81
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -2
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.46
   balance:
     score: 8
     band: high
-    nrf: 72.8
-    nr: 80.9
-    lim: 8.1
+    nrf: 81.6
+    nr: 89.5
+    lim: 7.9
     penalties:
-      satFat: 1.4
+      satFat: 1.2
       freeSugar: 0.2
       sodium: 6.5
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "red lentils"
         pct: 53
@@ -231,22 +231,22 @@ nutrition:
       - name: "butternut squash"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 121
     copper: 110
-    vitA: 77
+    vitA: 80
+    vitC: 53
+    niacin: 47
     magnesium: 46
     thiamin: 44
     iron: 42
     phosphorus: 38
     zinc: 36
-    vitC: 34
     vitB6: 30
     potassium: 29
     folate: 26
-    niacin: 23
-    vitE: 17
+    vitE: 22
     pantothenicAcid: 13
     calcium: 13
     riboflavin: 12

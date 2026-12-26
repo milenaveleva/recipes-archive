@@ -88,8 +88,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.6
     nr: 22.8
     lim: 6.1
@@ -106,15 +106,15 @@ nutrition:
       - name: "dates"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 58
     thiamin: 33
     manganese: 22
     phosphorus: 19
+    niacin: 18
     zinc: 13
     riboflavin: 12
-    niacin: 12
     calcium: 10
   processing:
     minimallyProcessedPct: 100

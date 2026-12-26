@@ -120,8 +120,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.1
     nr: 25
     lim: 9
@@ -129,14 +129,14 @@ nutrition:
       satFat: 4.7
       freeSugar: 1.1
       sodium: 3.2
-    coverage: 0.44
+    coverage: 1
     energySources:
       - name: "sugar-free wholemeal biscuits"
         pct: 54
       - name: "extra virgin olive oil"
         pct: 40
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0.7

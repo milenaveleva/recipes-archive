@@ -126,7 +126,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35
     nr: 42.1
@@ -144,12 +144,12 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 175
+    niacin: 157
     manganese: 131
     vitB12: 127
-    niacin: 108
     copper: 79
     vitB6: 68
     vitK: 62

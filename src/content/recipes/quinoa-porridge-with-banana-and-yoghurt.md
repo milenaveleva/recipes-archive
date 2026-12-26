@@ -112,8 +112,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.8
     nr: 31.8
     lim: 6.9
@@ -130,7 +130,7 @@ nutrition:
       - name: "plain yoghurt"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 65
     copper: 44
@@ -139,6 +139,7 @@ nutrition:
     vitB6: 24
     thiamin: 23
     riboflavin: 20
+    niacin: 20
     zinc: 20
     folate: 19
     vitE: 15

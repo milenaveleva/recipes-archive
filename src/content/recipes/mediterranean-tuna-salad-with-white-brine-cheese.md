@@ -161,12 +161,12 @@ nutrition:
       - name: "white brine cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 95
     selenium: 69
     vitB12: 62
-    niacin: 38
+    niacin: 52
     vitB6: 28
     riboflavin: 20
     vitK: 19

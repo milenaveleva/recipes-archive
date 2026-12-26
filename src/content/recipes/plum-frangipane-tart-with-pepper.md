@@ -167,8 +167,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.3
     nr: 31.2
     lim: 10.9
@@ -185,17 +185,17 @@ nutrition:
       - name: "almond flour"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 60
     vitE: 47
     copper: 36
+    niacin: 25
     selenium: 23
     magnesium: 21
     riboflavin: 19
     phosphorus: 17
     zinc: 15
-    niacin: 14
     iron: 13
     thiamin: 12
     vitK: 10

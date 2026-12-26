@@ -116,7 +116,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.4
     nr: 58.1
     lim: 1.7
@@ -133,14 +133,14 @@ nutrition:
       - name: "curly kale"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 185
     manganese: 160
     selenium: 114
     thiamin: 69
     copper: 63
-    niacin: 42
+    niacin: 61
     magnesium: 42
     phosphorus: 38
     zinc: 36

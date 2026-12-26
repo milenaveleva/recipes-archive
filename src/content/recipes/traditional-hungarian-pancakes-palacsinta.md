@@ -112,14 +112,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 46.5
-    nr: 62.4
+    nrf: 46.8
+    nr: 62.6
     lim: 15.9
     penalties:
       satFat: 2
       freeSugar: 13.2
       sodium: 0.7
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 42
@@ -128,12 +128,13 @@ nutrition:
       - name: "oat milk"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 70
     manganese: 34
     selenium: 14
     copper: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 69.4
     ultraProcessedPct: 10.3

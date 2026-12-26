@@ -102,8 +102,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.4
     nr: 31
     lim: 15.6
@@ -120,17 +120,17 @@ nutrition:
       - name: "pea protein powder"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 163
     thiamin: 84
     manganese: 69
+    niacin: 58
     phosphorus: 52
     iron: 43
     zinc: 38
     riboflavin: 32
     magnesium: 32
-    niacin: 29
     calcium: 27
     folate: 20
     pantothenicAcid: 13

@@ -111,8 +111,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.3
     nr: 37.4
     lim: 14.1
@@ -120,7 +120,7 @@ nutrition:
       satFat: 9.3
       freeSugar: 4.7
       sodium: 0.1
-    coverage: 0.99
+    coverage: 0.98
     energySources:
       - name: "bananas"
         pct: 68
@@ -129,7 +129,7 @@ nutrition:
       - name: "walnuts, chopped"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 92
     manganese: 91
@@ -138,9 +138,9 @@ nutrition:
     potassium: 35
     magnesium: 34
     pantothenicAcid: 29
+    niacin: 28
     folate: 24
     riboflavin: 23
-    niacin: 20
     iron: 19
     thiamin: 13
     phosphorus: 13

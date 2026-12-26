@@ -156,8 +156,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.5
     nr: 36.2
     lim: 10.7
@@ -174,12 +174,13 @@ nutrition:
       - name: "plant-based fillet steaks"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 131
     copper: 82
     manganese: 79
     vitK: 38
+    niacin: 31
     magnesium: 28
     phosphorus: 26
     iron: 24
@@ -191,7 +192,6 @@ nutrition:
     thiamin: 14
     vitA: 12
     vitC: 11
-    niacin: 11
     calcium: 11
   processing:
     minimallyProcessedPct: 75.2

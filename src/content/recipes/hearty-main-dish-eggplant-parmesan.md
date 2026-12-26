@@ -306,8 +306,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.5
     nr: 45.6
     lim: 18.1
@@ -324,8 +324,9 @@ nutrition:
       - name: "low-moisture mozzarella"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 24
     copper: 23
     manganese: 20
     calcium: 18
@@ -339,7 +340,6 @@ nutrition:
     vitB6: 13
     zinc: 13
     vitA: 11
-    niacin: 10
     iron: 10
     magnesium: 10
     potassium: 10

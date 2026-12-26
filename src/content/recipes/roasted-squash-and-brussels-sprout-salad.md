@@ -112,20 +112,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 10
     band: excellent
-    nrf: 179.9
-    nr: 194.6
+    nrf: 180.1
+    nr: 194.7
     lim: 14.7
     penalties:
       satFat: 0.3
       freeSugar: 14
       sodium: 0.4
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "butternut squash"
         pct: 34
@@ -134,7 +134,7 @@ nutrition:
       - name: "cranberry-orange sauce"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 254
     vitC: 196
@@ -145,10 +145,10 @@ nutrition:
     thiamin: 34
     potassium: 33
     copper: 32
+    niacin: 31
     vitE: 29
     magnesium: 27
     pantothenicAcid: 25
-    niacin: 22
     iron: 18
     riboflavin: 16
     phosphorus: 15

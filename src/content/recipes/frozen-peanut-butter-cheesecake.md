@@ -152,7 +152,7 @@ nutrition:
     satFat_g: 11.4
     carbs_g: 25.6
     fiber_g: 1.8
-    sugar_g: 15.2
+    sugar_g: 18.6
     sodium_mg: 157
     availableCarb_g: 23.9
   glycemic:
@@ -165,25 +165,25 @@ nutrition:
     measuredGiPct: 45
   nutriScore:
     grade: E
-    points: 21
+    points: 22
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -0.7
-    nr: 22
-    lim: 22.7
+    nrf: -1.8
+    nr: 22.2
+    lim: 24
     penalties:
       satFat: 14.6
-      freeSugar: 6.4
+      freeSugar: 7.6
       sodium: 1.7
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "cream cheese"
         pct: 34
@@ -192,10 +192,10 @@ nutrition:
       - name: "honey"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 20
-    niacin: 17
+    niacin: 26
+    vitE: 21
     manganese: 17
     copper: 15
     vitA: 13

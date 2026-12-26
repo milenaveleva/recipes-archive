@@ -139,10 +139,10 @@ nutrition:
     fat_g: 7.7
     satFat_g: 1.9
     carbs_g: 17.1
-    fiber_g: 4.6
-    sugar_g: 10.2
+    fiber_g: 4.7
+    sugar_g: 11.1
     sodium_mg: 221
-    availableCarb_g: 12.5
+    availableCarb_g: 12.4
   glycemic:
     gi: 50
     gl: 6
@@ -152,11 +152,11 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 35
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
     score: -1.4
     band: anti-inflammatory
@@ -164,15 +164,15 @@ nutrition:
     aromaticAdjustment: -0.01
   balance:
     score: 9
-    band: excellent
-    nrf: 122.6
-    nr: 142.4
-    lim: 19.8
+    band: high
+    nrf: 125.2
+    nr: 143.2
+    lim: 18.1
     penalties:
       satFat: 6.1
-      freeSugar: 7.4
+      freeSugar: 5.7
       sodium: 6.2
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "walnuts"
         pct: 32
@@ -181,17 +181,18 @@ nutrition:
       - name: "feta"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 109
     vitK: 58
     copper: 31
     manganese: 25
     riboflavin: 17
+    niacin: 16
     potassium: 15
+    vitE: 14
     magnesium: 14
     vitA: 13
-    vitE: 13
     vitB6: 13
     folate: 12
     iron: 12

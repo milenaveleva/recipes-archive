@@ -162,21 +162,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.7
-    nr: 45.9
+    nrf: 39.1
+    nr: 46.3
     lim: 7.2
     penalties:
       satFat: 5.6
       freeSugar: 0.1
       sodium: 1.5
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "taco shells"
         pct: 37
@@ -185,7 +185,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 74
     vitK: 74
@@ -194,11 +194,11 @@ nutrition:
     copper: 27
     folate: 26
     riboflavin: 25
+    vitE: 24
+    niacin: 24
     manganese: 23
-    vitE: 22
     potassium: 21
     magnesium: 19
-    niacin: 14
     vitB12: 14
     thiamin: 13
     iron: 13

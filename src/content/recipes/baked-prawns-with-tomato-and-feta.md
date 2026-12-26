@@ -138,7 +138,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.3
     nr: 58.8
@@ -156,9 +156,10 @@ nutrition:
       - name: "feta cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 117
+    niacin: 102
     selenium: 75
     copper: 70
     thiamin: 64
@@ -170,7 +171,6 @@ nutrition:
     folate: 47
     calcium: 47
     vitC: 44
-    niacin: 44
     potassium: 35
     phosphorus: 34
     zinc: 31

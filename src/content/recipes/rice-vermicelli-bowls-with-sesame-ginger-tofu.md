@@ -166,7 +166,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.5
     nr: 40.8
@@ -184,13 +184,14 @@ nutrition:
       - name: "extra-firm tofu"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 67
     manganese: 62
     copper: 55
     calcium: 48
     magnesium: 40
+    niacin: 34
     iron: 30
     selenium: 29
     folate: 22

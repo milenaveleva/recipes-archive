@@ -130,8 +130,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 99.8
     nr: 102.8
     lim: 2.9
@@ -148,7 +148,7 @@ nutrition:
       - name: "Hungarian wax peppers"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 207
     vitK: 106
@@ -156,12 +156,12 @@ nutrition:
     copper: 70
     manganese: 63
     folate: 51
+    niacin: 42
     thiamin: 40
     vitE: 34
     vitA: 28
     iron: 27
     potassium: 27
-    niacin: 26
     pantothenicAcid: 23
     riboflavin: 22
     zinc: 22

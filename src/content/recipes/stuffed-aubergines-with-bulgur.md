@@ -219,13 +219,13 @@ nutrition:
       - name: "bulgur"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 74
     copper: 59
+    niacin: 43
     vitK: 41
     vitE: 31
-    niacin: 31
     potassium: 30
     vitC: 29
     vitB6: 29

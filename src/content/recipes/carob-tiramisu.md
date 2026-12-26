@@ -220,8 +220,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 1.8
     nr: 26
     lim: 24.2
@@ -238,7 +238,7 @@ nutrition:
       - name: "oat flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 201
     manganese: 143
@@ -249,12 +249,12 @@ nutrition:
     iron: 42
     thiamin: 39
     vitE: 36
+    niacin: 36
     vitB6: 21
     riboflavin: 19
     vitK: 18
     potassium: 18
     pantothenicAcid: 15
-    niacin: 14
     calcium: 12
     folate: 10
   processing:

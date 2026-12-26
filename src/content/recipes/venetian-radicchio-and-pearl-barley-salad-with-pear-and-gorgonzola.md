@@ -131,8 +131,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.2
     nr: 28
     lim: 9.7
@@ -140,7 +140,7 @@ nutrition:
       satFat: 6.6
       freeSugar: 1.3
       sodium: 1.9
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "pearl barley"
         pct: 40
@@ -149,12 +149,12 @@ nutrition:
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 142
     copper: 93
     manganese: 67
-    niacin: 43
+    niacin: 62
     vitB6: 28
     phosphorus: 27
     selenium: 27

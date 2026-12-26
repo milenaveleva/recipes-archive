@@ -129,18 +129,18 @@ nutrition:
       - name: "trout roe"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 35
     vitE: 26
     vitB6: 26
     copper: 22
+    niacin: 21
     potassium: 16
     vitK: 15
     magnesium: 14
     manganese: 13
     iron: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 95.6
     ultraProcessedPct: 4.4

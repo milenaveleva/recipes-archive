@@ -169,7 +169,7 @@ nutrition:
     aromaticAdjustment: -0.3
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.1
     nr: 65.6
     lim: 3.5
@@ -186,12 +186,13 @@ nutrition:
       - name: "diced tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 63
     copper: 53
     iron: 32
     vitC: 31
+    niacin: 31
     manganese: 26
     vitK: 25
     magnesium: 24
@@ -200,7 +201,6 @@ nutrition:
     riboflavin: 15
     phosphorus: 12
     zinc: 12
-    niacin: 11
     vitE: 10
     pantothenicAcid: 10
     folate: 10

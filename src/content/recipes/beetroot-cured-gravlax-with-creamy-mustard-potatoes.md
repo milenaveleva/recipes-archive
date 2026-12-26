@@ -156,10 +156,10 @@ nutrition:
     fat_g: 55.6
     satFat_g: 9.8
     carbs_g: 39.8
-    fiber_g: 4.8
+    fiber_g: 5
     sugar_g: 5.5
     sodium_mg: 2408
-    availableCarb_g: 35.1
+    availableCarb_g: 34.8
   glycemic:
     gi: 52
     gl: 18
@@ -173,23 +173,23 @@ nutrition:
     points: 6
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 26.5
-    nr: 45.1
+    score: 5
+    band: moderate
+    nrf: 26.7
+    nr: 45.2
     lim: 18.5
     penalties:
       satFat: 5.8
       freeSugar: 0.5
       sodium: 12.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 49
@@ -198,14 +198,14 @@ nutrition:
       - name: "baby potatoes"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 269
-    niacin: 123
+    niacin: 173
     vitB6: 112
     vitD: 110
     selenium: 90
-    vitE: 86
+    vitE: 87
     pantothenicAcid: 76
     vitC: 65
     phosphorus: 52

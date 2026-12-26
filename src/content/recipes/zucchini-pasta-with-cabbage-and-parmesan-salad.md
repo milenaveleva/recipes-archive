@@ -173,12 +173,13 @@ nutrition:
       - name: "cabbage"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 36
     vitC: 27
     calcium: 17
     vitA: 12
+    niacin: 12
     phosphorus: 12
     vitE: 10
   processing:

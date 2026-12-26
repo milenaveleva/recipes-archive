@@ -229,16 +229,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 10.3
+    score: 4
+    band: low
+    nrf: 10.4
     nr: 31.7
     lim: 21.4
     penalties:
       satFat: 11.2
       freeSugar: 9.5
       sodium: 0.7
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 20
@@ -247,11 +247,12 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 72
     manganese: 48
     selenium: 32
+    niacin: 29
     magnesium: 25
     vitE: 22
     iron: 22
@@ -261,7 +262,6 @@ nutrition:
     zinc: 20
     pantothenicAcid: 17
     vitB12: 16
-    niacin: 15
     vitC: 14
     vitA: 13
     vitB6: 10

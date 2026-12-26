@@ -151,15 +151,15 @@ nutrition:
       - name: "hemp seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 144
     copper: 119
     magnesium: 67
     phosphorus: 62
+    niacin: 53
     zinc: 41
     thiamin: 35
-    niacin: 29
     iron: 27
     riboflavin: 25
     vitB12: 23

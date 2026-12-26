@@ -106,20 +106,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 0.5
-    nr: 14.5
+    score: 3
+    band: low
+    nrf: 3.7
+    nr: 17.8
     lim: 14
     penalties:
       satFat: 7.4
       freeSugar: 6.4
       sodium: 0.2
-    coverage: 0.43
+    coverage: 1
     energySources:
       - name: "brown rice crisps cereal"
         pct: 43
@@ -128,7 +128,7 @@ nutrition:
       - name: "milk chocolate"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 66.9
     ultraProcessedPct: 33.1

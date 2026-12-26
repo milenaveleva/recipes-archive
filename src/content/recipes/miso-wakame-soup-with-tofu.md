@@ -118,8 +118,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.6
     nr: 71.3
     lim: 47.7
@@ -136,13 +136,14 @@ nutrition:
       - name: "sesame seeds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     copper: 46
     vitK: 39
     selenium: 31
     calcium: 26
+    niacin: 24
     iron: 23
     magnesium: 22
     pantothenicAcid: 21

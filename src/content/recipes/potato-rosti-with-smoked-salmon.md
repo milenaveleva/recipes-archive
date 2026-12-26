@@ -113,16 +113,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
-    nrf: 29.6
-    nr: 40.9
+    score: 6
+    band: moderate
+    nrf: 30.8
+    nr: 42.1
     lim: 11.3
     penalties:
       satFat: 4
       freeSugar: 0.3
       sodium: 7
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 44
@@ -131,18 +131,18 @@ nutrition:
       - name: "smoked salmon"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 138
     vitB6: 106
     copper: 85
+    niacin: 82
+    vitE: 71
     potassium: 69
-    vitE: 61
     manganese: 55
     vitK: 44
-    niacin: 39
+    magnesium: 44
     iron: 38
-    magnesium: 38
     pantothenicAcid: 36
     thiamin: 35
     phosphorus: 32

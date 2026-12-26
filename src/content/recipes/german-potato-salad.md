@@ -155,15 +155,15 @@ nutrition:
       - name: "green beans"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 51
     copper: 37
     vitB6: 26
     vitC: 25
+    niacin: 24
     potassium: 23
     manganese: 19
-    niacin: 18
     thiamin: 15
     magnesium: 15
     iron: 14

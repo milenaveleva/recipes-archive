@@ -143,20 +143,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20
-    nr: 40.4
+    nr: 40.5
     lim: 20.5
     penalties:
       satFat: 16.4
       freeSugar: 3.2
       sodium: 0.9
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "almond flour"
         pct: 39
@@ -165,7 +165,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 93
     manganese: 88
@@ -173,11 +173,11 @@ nutrition:
     vitC: 51
     magnesium: 38
     phosphorus: 36
+    niacin: 31
     riboflavin: 27
     iron: 21
     calcium: 20
     zinc: 19
-    niacin: 17
     potassium: 14
     folate: 12
   processing:

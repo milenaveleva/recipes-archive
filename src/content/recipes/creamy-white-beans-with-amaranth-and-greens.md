@@ -220,7 +220,7 @@ nutrition:
     aromaticAdjustment: -0.24
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.4
     nr: 62.5
     lim: 6.1
@@ -237,7 +237,7 @@ nutrition:
       - name: "amaranth"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 158
     copper: 98
@@ -245,6 +245,7 @@ nutrition:
     magnesium: 68
     vitK: 57
     phosphorus: 55
+    niacin: 46
     folate: 42
     zinc: 42
     iron: 39
@@ -252,7 +253,6 @@ nutrition:
     potassium: 24
     selenium: 23
     riboflavin: 22
-    niacin: 21
     vitC: 17
     pantothenicAcid: 16
     calcium: 14

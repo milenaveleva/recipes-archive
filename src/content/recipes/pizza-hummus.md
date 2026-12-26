@@ -148,7 +148,7 @@ nutrition:
     aromaticAdjustment: -0.29
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.1
     nr: 54.3
     lim: 3.2
@@ -165,11 +165,12 @@ nutrition:
       - name: "tomato paste"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 209
     copper: 108
     folate: 72
+    niacin: 53
     thiamin: 45
     iron: 40
     vitB6: 37
@@ -181,7 +182,6 @@ nutrition:
     potassium: 28
     vitE: 27
     riboflavin: 27
-    niacin: 26
     pantothenicAcid: 23
     choline: 23
     calcium: 14

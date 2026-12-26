@@ -182,13 +182,14 @@ nutrition:
       - name: "almond butter"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 70
     manganese: 56
     copper: 29
     vitE: 21
     folate: 21
+    niacin: 15
     pantothenicAcid: 15
     magnesium: 13
     riboflavin: 12

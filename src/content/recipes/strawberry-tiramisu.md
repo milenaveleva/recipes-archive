@@ -100,7 +100,7 @@ nutrition:
     satFat_g: 35.1
     carbs_g: 46.7
     fiber_g: 2.1
-    sugar_g: 25.6
+    sugar_g: 33.2
     sodium_mg: 106
     availableCarb_g: 44.6
   glycemic:
@@ -116,22 +116,22 @@ nutrition:
     points: 14
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 2.7
-    nr: 30.5
-    lim: 27.9
+    score: 3
+    band: low
+    nrf: 1.3
+    nr: 30.7
+    lim: 29.4
     penalties:
       satFat: 22.4
-      freeSugar: 4.9
+      freeSugar: 6.4
       sodium: 0.6
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "mascarpone"
         pct: 59
@@ -140,15 +140,16 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 64
     vitC: 57
     vitB12: 41
-    vitE: 34
+    vitE: 35
     riboflavin: 30
     pantothenicAcid: 24
     manganese: 24
+    niacin: 23
     phosphorus: 23
     folate: 19
     copper: 17

@@ -127,13 +127,14 @@ nutrition:
       - name: "broccoli florets"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 159
     vitK: 155
     calcium: 42
     riboflavin: 37
     phosphorus: 35
+    niacin: 32
     selenium: 31
     folate: 27
     vitA: 24

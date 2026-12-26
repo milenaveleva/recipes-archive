@@ -74,8 +74,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 86.6
     nr: 99.5
     lim: 12.9
@@ -90,7 +90,7 @@ nutrition:
       - name: "black tea"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 18
     vitC: 12

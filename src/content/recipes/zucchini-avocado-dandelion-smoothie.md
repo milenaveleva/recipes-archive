@@ -93,8 +93,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.4
     nr: 77.3
     lim: 8.9
@@ -111,7 +111,7 @@ nutrition:
       - name: "walnut milk"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 270
     manganese: 117
@@ -119,11 +119,11 @@ nutrition:
     magnesium: 63
     phosphorus: 47
     thiamin: 43
+    niacin: 41
     zinc: 34
     vitC: 29
     vitE: 28
     vitB6: 28
-    niacin: 27
     iron: 27
     riboflavin: 25
     folate: 24

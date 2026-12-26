@@ -130,20 +130,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 28.6
-    nr: 46.4
+    score: 5
+    band: moderate
+    nrf: 28.7
+    nr: 46.5
     lim: 17.8
     penalties:
       satFat: 3.1
       freeSugar: 13.5
       sodium: 1.2
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 36
@@ -152,12 +152,13 @@ nutrition:
       - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 66
     manganese: 45
     copper: 18
     phosphorus: 15
+    niacin: 13
     selenium: 13
     vitE: 11
     magnesium: 10

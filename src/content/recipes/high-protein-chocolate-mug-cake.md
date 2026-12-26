@@ -89,7 +89,7 @@ nutrition:
     satFat_g: 4.9
     carbs_g: 29.8
     fiber_g: 5.5
-    sugar_g: 9.4
+    sugar_g: 19.4
     sodium_mg: 266
     availableCarb_g: 24.3
   glycemic:
@@ -101,26 +101,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 32
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 10
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.9
-    nr: 51.2
-    lim: 15.3
+    nrf: 31.2
+    nr: 51.4
+    lim: 20.2
     penalties:
       satFat: 6.9
-      freeSugar: 5.1
+      freeSugar: 10
       sodium: 3.3
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "almond flour"
         pct: 36
@@ -129,13 +129,14 @@ nutrition:
       - name: "whey protein powder"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 59
-    vitE: 38
+    vitE: 39
     magnesium: 33
     phosphorus: 32
     manganese: 32
+    niacin: 28
     calcium: 24
     iron: 16
     riboflavin: 14

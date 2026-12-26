@@ -142,15 +142,15 @@ nutrition:
     aromaticAdjustment: -0.07
   balance:
     score: 7
-    band: high
-    nrf: 47.9
-    nr: 60.3
+    band: moderate
+    nrf: 48.6
+    nr: 61
     lim: 12.4
     penalties:
       satFat: 4
       freeSugar: 0
       sodium: 8.4
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "canned tuna in oil"
         pct: 41
@@ -159,12 +159,13 @@ nutrition:
       - name: "egg"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 150
     vitB12: 104
     vitB6: 63
     vitK: 58
+    niacin: 55
     vitC: 47
     iron: 37
     copper: 37
@@ -179,9 +180,8 @@ nutrition:
     zinc: 24
     vitA: 20
     thiamin: 20
-    niacin: 17
+    vitE: 18
     vitD: 15
-    vitE: 15
     calcium: 10
   processing:
     minimallyProcessedPct: 50.5

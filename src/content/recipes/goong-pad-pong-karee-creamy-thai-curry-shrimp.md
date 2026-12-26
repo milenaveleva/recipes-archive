@@ -177,8 +177,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.3
     nr: 61.6
     lim: 13.4
@@ -195,17 +195,17 @@ nutrition:
       - name: "peeled shrimp"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 137
     vitC: 112
+    niacin: 80
     vitE: 74
     vitK: 59
     selenium: 58
     copper: 51
     magnesium: 49
     vitB6: 48
-    niacin: 42
     thiamin: 39
     iron: 38
     riboflavin: 37

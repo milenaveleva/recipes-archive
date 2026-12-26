@@ -214,7 +214,7 @@ nutrition:
     aromaticAdjustment: -0.39
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56
     nr: 59.5
     lim: 3.5
@@ -231,13 +231,14 @@ nutrition:
       - name: "chia seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 166
     vitK: 149
     manganese: 140
     folate: 65
     magnesium: 59
+    niacin: 57
     thiamin: 55
     iron: 55
     phosphorus: 49
@@ -246,7 +247,6 @@ nutrition:
     zinc: 40
     potassium: 39
     pantothenicAcid: 31
-    niacin: 28
     riboflavin: 25
     calcium: 25
     selenium: 19

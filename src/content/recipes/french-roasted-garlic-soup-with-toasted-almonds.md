@@ -137,12 +137,12 @@ nutrition:
     fat_g: 29.7
     satFat_g: 3.6
     carbs_g: 50.6
-    fiber_g: 5.7
+    fiber_g: 6.9
     sugar_g: 5.3
     sodium_mg: 877
-    availableCarb_g: 45
+    availableCarb_g: 44.3
   glycemic:
-    gi: 65
+    gi: 66
     gl: 29
     giBand: medium
     glBand: medium
@@ -154,23 +154,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
-    score: 3
-    band: low
-    nrf: 20.9
-    nr: 32.1
+    score: 5
+    band: moderate
+    nrf: 21.8
+    nr: 33
     lim: 11.2
     penalties:
       satFat: 3.5
       freeSugar: 0.2
       sodium: 7.5
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat baguette"
         pct: 29
@@ -179,7 +179,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 50
     copper: 50
@@ -187,9 +187,9 @@ nutrition:
     selenium: 47
     vitB6: 43
     thiamin: 40
+    niacin: 34
     folate: 26
     riboflavin: 25
-    niacin: 21
     magnesium: 21
     phosphorus: 21
     zinc: 17

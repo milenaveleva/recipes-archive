@@ -96,14 +96,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.9
-    nr: 56.2
+    nrf: 42.5
+    nr: 56.8
     lim: 14.3
     penalties:
       satFat: 6.9
       freeSugar: 7
       sodium: 0.5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 40
@@ -112,7 +112,7 @@ nutrition:
       - name: "bananas"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 19
   processing:

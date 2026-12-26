@@ -118,8 +118,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.9
     nr: 78.9
     lim: 10
@@ -134,11 +134,12 @@ nutrition:
       - name: "oil-packed sun-dried tomatoes"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 47
     copper: 35
     thiamin: 30
+    niacin: 14
     manganese: 14
     phosphorus: 12
     riboflavin: 10

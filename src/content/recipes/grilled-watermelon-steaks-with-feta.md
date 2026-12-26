@@ -110,8 +110,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.9
     nr: 32.2
     lim: 25.3
@@ -128,7 +128,7 @@ nutrition:
       - name: "thick slices watermelon"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 55
     vitB12: 53
@@ -136,6 +136,7 @@ nutrition:
     copper: 38
     pantothenicAcid: 30
     phosphorus: 29
+    niacin: 28
     thiamin: 27
     calcium: 27
     zinc: 26

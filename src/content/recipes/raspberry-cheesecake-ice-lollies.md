@@ -122,16 +122,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 41.7
+    score: 5
+    band: moderate
+    nrf: 20.7
+    nr: 42.3
     lim: 21.5
     penalties:
       satFat: 7.8
       freeSugar: 13.1
       sodium: 0.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "dark chocolate"
         pct: 35
@@ -140,12 +140,13 @@ nutrition:
       - name: "plain skyr"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 25
     manganese: 21
     vitB12: 17
     riboflavin: 13
+    niacin: 10
     selenium: 10
   processing:
     minimallyProcessedPct: 61.8

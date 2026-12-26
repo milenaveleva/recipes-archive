@@ -168,16 +168,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.9
-    nr: 42.2
+    nrf: 36.5
+    nr: 42.8
     lim: 6.3
     penalties:
       satFat: 4
       freeSugar: 0
       sodium: 2.3
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "bulgur"
         pct: 46
@@ -186,11 +186,11 @@ nutrition:
       - name: "parmesan"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 103
     copper: 73
-    niacin: 40
+    niacin: 60
     vitK: 37
     iron: 36
     phosphorus: 35
@@ -198,8 +198,8 @@ nutrition:
     magnesium: 34
     vitC: 32
     potassium: 25
+    vitE: 23
     thiamin: 23
-    vitE: 20
     calcium: 20
     pantothenicAcid: 17
     folate: 14

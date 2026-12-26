@@ -77,20 +77,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 14.3
-    nr: 24.5
+    score: 4
+    band: low
+    nrf: 15.2
+    nr: 25.3
     lim: 10.2
     penalties:
       satFat: 9.2
       freeSugar: 0
       sodium: 0.9
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 69
@@ -99,14 +99,16 @@ nutrition:
       - name: "Parmigiano Reggiano"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 107
     manganese: 54
     vitE: 44
     copper: 27
     calcium: 18
+    niacin: 12
     magnesium: 12
+    vitA: 11
   processing:
     minimallyProcessedPct: 86.2
     ultraProcessedPct: 0

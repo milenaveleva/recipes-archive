@@ -73,16 +73,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 10.3
-    nr: 53.7
+    score: 4
+    band: low
+    nrf: 11.2
+    nr: 54.6
     lim: 43.4
     penalties:
       satFat: 0.1
       freeSugar: 43.1
       sodium: 0.2
-    coverage: 0.54
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 37
@@ -91,7 +91,7 @@ nutrition:
       - name: "orange juice"
         pct: 31
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 24
   processing:

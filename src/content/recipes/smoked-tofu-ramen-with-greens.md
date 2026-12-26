@@ -110,7 +110,7 @@ nutrition:
     satFat_g: 1.9
     carbs_g: 55.2
     fiber_g: 4.6
-    sugar_g: 2.6
+    sugar_g: 2.9
     sodium_mg: 1050
     availableCarb_g: 50.6
   glycemic:
@@ -126,23 +126,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 40.9
+    score: 6
+    band: moderate
+    nrf: 32.1
+    nr: 45.4
     lim: 13.3
     penalties:
       satFat: 2.3
       freeSugar: 0
       sodium: 11
-    coverage: 0.46
+    coverage: 1
     energySources:
       - name: "blocks brown rice ramen noodles"
         pct: 58
@@ -151,15 +151,16 @@ nutrition:
       - name: "avocado oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 183
     manganese: 49
-    vitE: 26
+    magnesium: 39
+    vitE: 29
     vitC: 25
-    magnesium: 23
+    niacin: 21
     copper: 19
-    vitA: 15
+    vitA: 16
     riboflavin: 14
     iron: 14
     phosphorus: 12

@@ -110,7 +110,7 @@ nutrition:
     satFat_g: 1.2
     carbs_g: 16.9
     fiber_g: 0.7
-    sugar_g: 6
+    sugar_g: 8.2
     sodium_mg: 30
     availableCarb_g: 16.2
   glycemic:
@@ -123,25 +123,25 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 0.2
-    nr: 17.5
-    lim: 17.4
+    nrf: -1.8
+    nr: 17.7
+    lim: 19.5
     penalties:
       satFat: 5.3
-      freeSugar: 11
+      freeSugar: 13.1
       sodium: 1.1
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 31
@@ -150,7 +150,7 @@ nutrition:
       - name: "mini semisweet chocolate chips"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 18
   processing:

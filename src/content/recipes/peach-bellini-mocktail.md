@@ -74,8 +74,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 73.9
     nr: 85.7
     lim: 11.8
@@ -88,7 +88,7 @@ nutrition:
       - name: "peaches"
         pct: 97
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 13
     copper: 13

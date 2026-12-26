@@ -112,8 +112,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 101.7
     nr: 110
     lim: 8.3
@@ -130,7 +130,7 @@ nutrition:
       - name: "cantaloupe"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 157
     vitA: 48
@@ -138,9 +138,9 @@ nutrition:
     vitB6: 28
     copper: 28
     pantothenicAcid: 25
+    niacin: 23
     folate: 23
     thiamin: 22
-    niacin: 18
     magnesium: 18
     manganese: 13
     riboflavin: 10

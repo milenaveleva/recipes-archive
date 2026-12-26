@@ -177,11 +177,12 @@ nutrition:
       - name: "peeled raw shrimp"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 159
     manganese: 150
     vitC: 109
+    niacin: 90
     magnesium: 81
     vitE: 77
     vitK: 70
@@ -190,7 +191,6 @@ nutrition:
     iron: 49
     zinc: 46
     selenium: 46
-    niacin: 43
     phosphorus: 43
     potassium: 29
     pantothenicAcid: 28

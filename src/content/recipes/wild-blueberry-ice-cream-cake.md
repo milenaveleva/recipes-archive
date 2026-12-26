@@ -192,16 +192,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18
-    nr: 38.5
+    score: 5
+    band: moderate
+    nrf: 20.6
+    nr: 41.1
     lim: 20.5
     penalties:
       satFat: 5.4
       freeSugar: 14.9
       sodium: 0.2
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "frozen bananas"
         pct: 27
@@ -210,18 +210,19 @@ nutrition:
       - name: "pitted Medjool dates"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 73
     vitC: 68
     vitB6: 40
     copper: 39
+    magnesium: 23
     iron: 21
     potassium: 21
+    niacin: 18
     pantothenicAcid: 18
-    magnesium: 18
-    niacin: 13
     riboflavin: 12
+    vitE: 10
     folate: 10
   processing:
     minimallyProcessedPct: 95.2

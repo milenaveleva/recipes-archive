@@ -151,7 +151,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.8
     nr: 63.9
     lim: 10.1
@@ -168,7 +168,7 @@ nutrition:
       - name: "Medjool date"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 119
     copper: 72
@@ -177,8 +177,8 @@ nutrition:
     potassium: 39
     pantothenicAcid: 34
     magnesium: 33
+    niacin: 27
     riboflavin: 25
-    niacin: 20
     iron: 20
     folate: 19
     thiamin: 17

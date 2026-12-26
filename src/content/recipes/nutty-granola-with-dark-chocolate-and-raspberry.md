@@ -162,16 +162,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.5
-    nr: 47.5
+    nrf: 38.8
+    nr: 48.8
     lim: 10
     penalties:
       satFat: 8.6
       freeSugar: 1.3
       sodium: 0.1
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "walnuts"
         pct: 19
@@ -180,13 +180,14 @@ nutrition:
       - name: "almonds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 72
     manganese: 51
-    vitE: 41
-    magnesium: 30
+    vitE: 43
+    magnesium: 32
     zinc: 17
+    niacin: 16
     iron: 16
     phosphorus: 15
     thiamin: 14

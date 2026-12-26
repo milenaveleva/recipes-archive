@@ -115,10 +115,10 @@ nutrition:
     fat_g: 11.4
     satFat_g: 2.1
     carbs_g: 29.1
-    fiber_g: 3.3
+    fiber_g: 3.4
     sugar_g: 16.3
     sodium_mg: 3
-    availableCarb_g: 25.8
+    availableCarb_g: 25.7
   glycemic:
     gi: 57
     gl: 15
@@ -129,25 +129,25 @@ nutrition:
     measuredGiPct: 78
   nutriScore:
     grade: D
-    points: 13
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.2
-    nr: 33.3
-    lim: 15.1
+    score: 5
+    band: moderate
+    nrf: 18.5
+    nr: 33.5
+    lim: 15
     penalties:
       satFat: 4.5
-      freeSugar: 10.6
+      freeSugar: 10.5
       sodium: 0.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "natural peanut butter"
         pct: 34
@@ -156,13 +156,13 @@ nutrition:
       - name: "almonds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 25
     vitE: 22
     copper: 21
-    magnesium: 15
-    niacin: 13
+    niacin: 20
+    magnesium: 16
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

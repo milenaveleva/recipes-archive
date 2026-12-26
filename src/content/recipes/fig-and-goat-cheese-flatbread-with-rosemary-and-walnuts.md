@@ -159,8 +159,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.4
     nr: 32.7
     lim: 9.3
@@ -177,14 +177,14 @@ nutrition:
       - name: "fresh goat cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 161
     copper: 72
+    niacin: 55
     thiamin: 48
     selenium: 39
     magnesium: 38
-    niacin: 32
     zinc: 31
     phosphorus: 30
     folate: 27

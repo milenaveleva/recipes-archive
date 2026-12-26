@@ -193,7 +193,7 @@ nutrition:
       - name: "cauliflower rice"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 70
     manganese: 30
@@ -205,6 +205,7 @@ nutrition:
     iron: 15
     potassium: 15
     magnesium: 14
+    niacin: 13
     riboflavin: 12
     choline: 11
     thiamin: 10

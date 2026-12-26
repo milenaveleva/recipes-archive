@@ -133,8 +133,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.1
     nr: 28.5
     lim: 8.4
@@ -151,12 +151,12 @@ nutrition:
       - name: "soft goat cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 130
     selenium: 120
     copper: 71
-    niacin: 31
+    niacin: 51
     magnesium: 30
     vitK: 29
     phosphorus: 28

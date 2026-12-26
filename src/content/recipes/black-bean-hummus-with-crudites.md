@@ -198,8 +198,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 159.7
     nr: 164
     lim: 4.4
@@ -216,7 +216,7 @@ nutrition:
       - name: "carrots (orange and purple)"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 136
     vitA: 65
@@ -226,13 +226,13 @@ nutrition:
     vitB6: 30
     manganese: 28
     thiamin: 24
+    niacin: 24
     pantothenicAcid: 24
     potassium: 23
     riboflavin: 19
     iron: 17
     magnesium: 17
     vitE: 16
-    niacin: 15
     phosphorus: 15
     zinc: 11
   processing:

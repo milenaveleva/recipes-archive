@@ -201,34 +201,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 1
-    band: poor
-    nrf: 3.2
-    nr: 25.8
+    score: 4
+    band: low
+    nrf: 7.9
+    nr: 30.4
     lim: 22.5
     penalties:
       satFat: 9
       freeSugar: 2.6
       sodium: 10.9
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "whole-grain millet ramen noodles"
         pct: 63
       - name: "reduced-fat coconut milk"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 29
+    magnesium: 28
     iron: 24
     copper: 23
     vitK: 20
-    magnesium: 10
+    niacin: 20
   processing:
     minimallyProcessedPct: 75
     ultraProcessedPct: 2.3

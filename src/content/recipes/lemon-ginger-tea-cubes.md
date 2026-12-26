@@ -76,11 +76,11 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -35.8
+    nrf: -35.7
     nr: 13.4
-    lim: 49.1
+    lim: 49
     penalties:
-      satFat: 0.1
+      satFat: 0
       freeSugar: 48.6
       sodium: 0.5
     coverage: 1
@@ -90,7 +90,7 @@ nutrition:
       - name: "ginger tea"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

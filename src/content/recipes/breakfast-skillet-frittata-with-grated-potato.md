@@ -123,7 +123,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.7
     nr: 50.5
@@ -141,7 +141,7 @@ nutrition:
       - name: "feta-style white cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 37
     vitC: 34
@@ -153,6 +153,7 @@ nutrition:
     vitE: 17
     pantothenicAcid: 17
     vitB6: 16
+    niacin: 14
     phosphorus: 13
     folate: 11
     copper: 11

@@ -196,8 +196,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 144.8
     nr: 160.7
     lim: 15.9
@@ -214,7 +214,7 @@ nutrition:
       - name: "cauliflower"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 284
     vitB12: 121
@@ -227,10 +227,10 @@ nutrition:
     manganese: 57
     riboflavin: 46
     potassium: 45
+    niacin: 44
     magnesium: 35
     thiamin: 34
     iron: 34
-    niacin: 31
     choline: 24
     phosphorus: 24
     vitE: 22

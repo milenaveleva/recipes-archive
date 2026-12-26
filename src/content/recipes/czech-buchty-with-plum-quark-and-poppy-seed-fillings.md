@@ -210,16 +210,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 26.4
-    nr: 40
+    score: 5
+    band: moderate
+    nrf: 26.5
+    nr: 40.1
     lim: 13.6
     penalties:
       satFat: 4.8
       freeSugar: 8.4
       sodium: 0.3
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
@@ -228,20 +228,20 @@ nutrition:
       - name: "ground poppy seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 130
     vitC: 88
     copper: 63
     thiamin: 34
-    magnesium: 32
+    magnesium: 33
+    niacin: 32
     vitE: 31
     zinc: 31
     selenium: 31
     phosphorus: 30
     calcium: 27
     iron: 23
-    niacin: 16
     vitK: 14
     riboflavin: 12
     folate: 12

@@ -156,20 +156,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 8.9
-    nr: 23.6
+    score: 4
+    band: low
+    nrf: 9.1
+    nr: 23.8
     lim: 14.7
     penalties:
       satFat: 7
       freeSugar: 6.8
       sodium: 0.9
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 25
@@ -178,11 +178,12 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 36
+    vitE: 32
     magnesium: 32
     selenium: 30
-    vitE: 29
     phosphorus: 29
     vitA: 22
     riboflavin: 22

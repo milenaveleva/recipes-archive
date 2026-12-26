@@ -184,7 +184,7 @@ nutrition:
     aromaticAdjustment: -0.11
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.1
     nr: 74.4
     lim: 11.3
@@ -201,13 +201,14 @@ nutrition:
       - name: "medium-large sweet potato"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 126
     copper: 82
     manganese: 78
     vitK: 70
     thiamin: 47
+    niacin: 34
     vitA: 31
     folate: 29
     phosphorus: 29
@@ -219,7 +220,6 @@ nutrition:
     vitE: 19
     potassium: 19
     iron: 18
-    niacin: 17
     calcium: 17
   processing:
     minimallyProcessedPct: 100

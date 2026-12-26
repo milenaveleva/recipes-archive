@@ -127,8 +127,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.1
     nr: 28.2
     lim: 15.1
@@ -145,12 +145,13 @@ nutrition:
       - name: "brown rice flour"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 29
     vitE: 21
     copper: 14
     phosphorus: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 98
     ultraProcessedPct: 2

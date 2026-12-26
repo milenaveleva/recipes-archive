@@ -109,8 +109,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 89.9
     nr: 98.4
     lim: 8.5
@@ -127,7 +127,7 @@ nutrition:
       - name: "baby carrots"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 83
     vitK: 28
@@ -135,10 +135,10 @@ nutrition:
     folate: 17
     manganese: 15
     potassium: 14
+    niacin: 13
     pantothenicAcid: 13
     vitB6: 12
     vitC: 11
-    niacin: 11
     vitE: 10
   processing:
     minimallyProcessedPct: 100

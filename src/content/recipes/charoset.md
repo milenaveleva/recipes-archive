@@ -109,22 +109,22 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
-    nr: 24.2
-    lim: 4.6
+    score: 5
+    band: moderate
+    nrf: 19.8
+    nr: 24.3
+    lim: 4.5
     penalties:
-      satFat: 2.8
+      satFat: 2.7
       freeSugar: 1.6
       sodium: 0.2
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "toasted walnut halves"
         pct: 62
@@ -133,7 +133,7 @@ nutrition:
       - name: "jicama"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 49
     manganese: 42

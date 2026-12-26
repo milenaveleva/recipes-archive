@@ -155,7 +155,7 @@ nutrition:
     satFat_g: 18.7
     carbs_g: 30.7
     fiber_g: 10.5
-    sugar_g: 6.3
+    sugar_g: 7.8
     sodium_mg: 44
     availableCarb_g: 20.2
   glycemic:
@@ -171,23 +171,23 @@ nutrition:
     points: 7
     category: general
     version: "2023"
-    coverage: 0.67
+    coverage: 0.86
   inflammation:
     score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
-    band: low
-    nrf: 23.5
+    score: 5
+    band: moderate
+    nrf: 25.8
     nr: 48.5
-    lim: 25
+    lim: 22.7
     penalties:
-      satFat: 24.5
+      satFat: 22.2
       freeSugar: 0
       sodium: 0.5
-    coverage: 0.86
+    coverage: 0.97
     energySources:
       - name: "fresh coconut"
         pct: 46
@@ -196,7 +196,7 @@ nutrition:
       - name: "yam"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 76
     manganese: 52
@@ -207,6 +207,7 @@ nutrition:
     vitK: 16
     magnesium: 16
     vitB6: 15
+    niacin: 13
     selenium: 13
     pantothenicAcid: 12
     phosphorus: 11

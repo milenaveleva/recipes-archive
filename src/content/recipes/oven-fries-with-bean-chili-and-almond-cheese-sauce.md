@@ -235,7 +235,7 @@ nutrition:
     aromaticAdjustment: -0.5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.5
     nr: 64.5
     lim: 4
@@ -252,18 +252,18 @@ nutrition:
       - name: "arrowroot flour"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 112
     vitB6: 108
     copper: 103
     manganese: 68
+    niacin: 65
     potassium: 64
     iron: 47
     thiamin: 46
     magnesium: 45
     vitK: 44
-    niacin: 44
     pantothenicAcid: 37
     phosphorus: 37
     folate: 35

@@ -101,8 +101,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 156
     nr: 157
     lim: 1
@@ -117,7 +117,7 @@ nutrition:
       - name: "red bell pepper"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 16
   processing:

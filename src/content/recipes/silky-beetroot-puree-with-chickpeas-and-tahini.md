@@ -94,7 +94,7 @@ nutrition:
     satFat_g: 2.1
     carbs_g: 24.7
     fiber_g: 6.1
-    sugar_g: 7.7
+    sugar_g: 7.9
     sodium_mg: 149
     availableCarb_g: 18.5
   glycemic:
@@ -117,16 +117,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
-    band: low
-    nrf: 29.1
-    nr: 35.8
+    score: 5
+    band: moderate
+    nrf: 29.2
+    nr: 35.9
     lim: 6.7
     penalties:
       satFat: 4
       freeSugar: 0.1
       sodium: 2.5
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 35
@@ -135,12 +135,13 @@ nutrition:
       - name: "tahini"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 66
     folate: 33
     copper: 32
     thiamin: 15
+    niacin: 14
     phosphorus: 12
     zinc: 12
     vitE: 11

@@ -142,16 +142,16 @@ nutrition:
       - name: "almonds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 132
     selenium: 120
     copper: 69
+    niacin: 56
     vitE: 43
     vitC: 38
     magnesium: 37
     vitK: 35
-    niacin: 35
     phosphorus: 34
     zinc: 32
     riboflavin: 28

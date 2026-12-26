@@ -166,7 +166,7 @@ nutrition:
     satFat_g: 7.3
     carbs_g: 43.9
     fiber_g: 10.8
-    sugar_g: 8.2
+    sugar_g: 8.6
     sodium_mg: 561
     availableCarb_g: 33.1
   glycemic:
@@ -182,23 +182,23 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 7
-    band: high
-    nrf: 51.6
-    nr: 65.8
+    band: moderate
+    nrf: 51.7
+    nr: 66
     lim: 14.3
     penalties:
       satFat: 8.5
       freeSugar: 0.1
       sodium: 5.7
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "grated cheddar"
         pct: 24
@@ -207,12 +207,13 @@ nutrition:
       - name: "avocado"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     folate: 58
     vitC: 55
     copper: 45
     manganese: 41
+    niacin: 34
     magnesium: 34
     phosphorus: 33
     pantothenicAcid: 31
@@ -224,8 +225,7 @@ nutrition:
     potassium: 26
     zinc: 25
     iron: 20
-    vitE: 18
-    niacin: 18
+    vitE: 19
     thiamin: 17
     selenium: 15
   processing:

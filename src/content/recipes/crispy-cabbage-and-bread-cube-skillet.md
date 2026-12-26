@@ -112,8 +112,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.5
     nr: 65
     lim: 17.5
@@ -130,7 +130,7 @@ nutrition:
       - name: "white cabbage"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 133
     vitC: 71
@@ -143,6 +143,7 @@ nutrition:
     iron: 12
     potassium: 11
     thiamin: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -100,10 +100,10 @@ nutrition:
     fat_g: 12.2
     satFat_g: 1.9
     carbs_g: 32.8
-    fiber_g: 3.1
+    fiber_g: 4
     sugar_g: 29.4
     sodium_mg: 26
-    availableCarb_g: 29.7
+    availableCarb_g: 29.3
   glycemic:
     gi: 48
     gl: 14
@@ -111,28 +111,28 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 90
+    measuredGiPct: 91
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.6
-    nr: 51.7
+    nrf: 38.8
+    nr: 53
     lim: 14.2
     penalties:
       satFat: 3.6
       freeSugar: 10.1
       sodium: 0.4
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "apricots"
         pct: 28
@@ -141,13 +141,14 @@ nutrition:
       - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 34
     copper: 28
     vitA: 19
     vitC: 18
     riboflavin: 17
+    niacin: 16
     manganese: 15
     pantothenicAcid: 12
     vitB12: 12

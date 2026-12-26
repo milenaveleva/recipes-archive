@@ -183,10 +183,10 @@ nutrition:
     fat_g: 36.5
     satFat_g: 4
     carbs_g: 34
-    fiber_g: 2.3
-    sugar_g: 7
+    fiber_g: 3.4
+    sugar_g: 7.1
     sodium_mg: 1809
-    availableCarb_g: 31.6
+    availableCarb_g: 30.6
   glycemic:
     gi: 32
     gl: 10
@@ -200,23 +200,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 3
-    band: low
-    nrf: 25.7
-    nr: 41.8
-    lim: 16.1
+    score: 5
+    band: moderate
+    nrf: 26.4
+    nr: 42.4
+    lim: 16
     penalties:
       satFat: 3
-      freeSugar: 0.9
+      freeSugar: 0.8
       sodium: 12.1
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 29
@@ -225,8 +225,9 @@ nutrition:
       - name: "soba noodles"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 58
     vitE: 42
     manganese: 31
     magnesium: 29

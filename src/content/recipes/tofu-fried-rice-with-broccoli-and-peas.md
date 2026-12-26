@@ -141,7 +141,7 @@ nutrition:
     satFat_g: 3.1
     carbs_g: 74.6
     fiber_g: 10.8
-    sugar_g: 5.2
+    sugar_g: 5.4
     sodium_mg: 452
     availableCarb_g: 63.8
   glycemic:
@@ -157,7 +157,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -165,15 +165,15 @@ nutrition:
     aromaticAdjustment: -0.08
   balance:
     score: 7
-    band: high
-    nrf: 58.4
-    nr: 64.5
+    band: moderate
+    nrf: 58.6
+    nr: 64.8
     lim: 6.1
     penalties:
       satFat: 2.7
       freeSugar: 0
       sodium: 3.4
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 51
@@ -182,16 +182,16 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 155
-    vitC: 104
+    vitC: 105
     copper: 71
+    niacin: 68
     selenium: 54
     calcium: 50
     thiamin: 48
     magnesium: 44
-    niacin: 39
     phosphorus: 36
     zinc: 33
     vitB6: 30

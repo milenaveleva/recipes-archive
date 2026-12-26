@@ -126,7 +126,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -2.2
     nr: 23
@@ -144,15 +144,15 @@ nutrition:
       - name: "cocoa powder"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 61
     copper: 40
     magnesium: 18
+    niacin: 15
     phosphorus: 12
     vitB6: 11
     zinc: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 96.8
     ultraProcessedPct: 3.2

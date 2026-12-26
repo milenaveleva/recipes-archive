@@ -119,8 +119,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 70.9
     nr: 80.1
     lim: 9.2
@@ -137,7 +137,7 @@ nutrition:
       - name: "chia seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 57
     vitC: 42
@@ -145,6 +145,7 @@ nutrition:
     folate: 23
     vitB6: 20
     magnesium: 17
+    niacin: 14
     potassium: 14
     zinc: 11
     pantothenicAcid: 10

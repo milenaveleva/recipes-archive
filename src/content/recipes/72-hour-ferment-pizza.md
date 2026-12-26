@@ -141,10 +141,11 @@ nutrition:
       - name: "low-moisture mozzarella"
         pct: 34
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 90
     selenium: 43
+    niacin: 40
     copper: 36
     phosphorus: 34
     zinc: 30
@@ -152,7 +153,6 @@ nutrition:
     calcium: 23
     magnesium: 23
     thiamin: 21
-    niacin: 21
     riboflavin: 20
     vitB6: 15
     vitB12: 15

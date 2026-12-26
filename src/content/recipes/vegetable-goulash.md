@@ -147,40 +147,40 @@ nutrition:
     fat_g: 2.3
     satFat_g: 1.2
     carbs_g: 23.7
-    fiber_g: 8.6
+    fiber_g: 9.7
     sugar_g: 10.9
     sodium_mg: 393
-    availableCarb_g: 14.6
+    availableCarb_g: 13.5
   glycemic:
-    gi: 31
-    gl: 5
+    gi: 32
+    gl: 4
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 29
+    measuredGiPct: 32
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.71
+    coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 10
-    band: excellent
-    nrf: 145.1
-    nr: 171.9
-    lim: 26.8
+    score: 9
+    band: high
+    nrf: 160.7
+    nr: 185.8
+    lim: 25
     penalties:
-      satFat: 7
+      satFat: 5.2
       freeSugar: 5.3
       sodium: 14.6
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "gold potatoes"
         pct: 23
@@ -189,18 +189,18 @@ nutrition:
       - name: "onion"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 76
-    vitA: 36
+    vitC: 84
+    vitA: 37
     copper: 28
     vitK: 26
     vitB6: 24
-    niacin: 18
+    niacin: 22
     manganese: 17
+    vitE: 16
     riboflavin: 15
     potassium: 15
-    vitE: 13
     pantothenicAcid: 11
     iron: 11
     thiamin: 10

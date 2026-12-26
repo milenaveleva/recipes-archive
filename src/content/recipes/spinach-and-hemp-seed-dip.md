@@ -112,8 +112,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 109.9
     nr: 123
     lim: 13.1
@@ -130,7 +130,7 @@ nutrition:
       - name: "frozen spinach"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 191
     manganese: 65
@@ -140,10 +140,10 @@ nutrition:
     folate: 31
     vitA: 25
     phosphorus: 22
+    niacin: 20
     vitC: 18
     zinc: 16
     iron: 14
-    niacin: 13
     riboflavin: 12
     vitB6: 12
     potassium: 11

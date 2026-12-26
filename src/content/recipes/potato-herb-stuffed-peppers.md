@@ -120,8 +120,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 156.3
     nr: 157.1
     lim: 0.7
@@ -136,16 +136,16 @@ nutrition:
       - name: "yellow"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 273
     vitB6: 80
     vitK: 52
     copper: 46
+    niacin: 38
     potassium: 36
     manganese: 30
     vitA: 29
-    niacin: 29
     folate: 28
     thiamin: 26
     pantothenicAcid: 26

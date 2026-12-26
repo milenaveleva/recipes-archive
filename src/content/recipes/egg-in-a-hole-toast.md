@@ -112,16 +112,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 16
-    nr: 36.8
+    score: 4
+    band: low
+    nrf: 16.4
+    nr: 37.2
     lim: 20.8
     penalties:
       satFat: 10.8
       freeSugar: 0.7
       sodium: 9.4
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
@@ -130,12 +130,13 @@ nutrition:
       - name: "eggs"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 46
     manganese: 28
     riboflavin: 27
     choline: 25
+    niacin: 24
     vitB12: 23
     phosphorus: 21
     vitE: 19

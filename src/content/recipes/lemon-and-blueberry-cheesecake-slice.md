@@ -153,14 +153,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -5.1
-    nr: 18.6
+    nrf: -4.1
+    nr: 19.6
     lim: 23.6
     penalties:
       satFat: 10.8
       freeSugar: 8.7
       sodium: 4.1
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "plain sweet biscuits"
         pct: 41
@@ -169,7 +169,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 76.9
     ultraProcessedPct: 0

@@ -223,21 +223,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 17.3
-    nr: 37.8
+    score: 5
+    band: moderate
+    nrf: 19.9
+    nr: 40.4
     lim: 20.5
     penalties:
       satFat: 3
       freeSugar: 3.7
       sodium: 13.8
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "whole-grain brown rice ramen noodles"
         pct: 35
@@ -246,16 +246,16 @@ nutrition:
       - name: "plain firm tofu"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 75
+    niacin: 62
     copper: 60
     vitA: 56
-    magnesium: 38
-    niacin: 34
+    magnesium: 55
+    vitE: 29
     iron: 27
     phosphorus: 27
-    vitE: 26
     vitC: 25
     zinc: 25
     folate: 24

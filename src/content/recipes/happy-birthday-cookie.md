@@ -110,7 +110,7 @@ nutrition:
     satFat_g: 2.5
     carbs_g: 29.2
     fiber_g: 1.1
-    sugar_g: 10.9
+    sugar_g: 16
     sodium_mg: 69
     availableCarb_g: 28.1
   glycemic:
@@ -122,26 +122,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 78
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 20
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -6
-    nr: 14.8
-    lim: 20.7
+    nrf: -7.8
+    nr: 14.9
+    lim: 22.7
     penalties:
       satFat: 6.1
-      freeSugar: 13.2
+      freeSugar: 15.2
       sodium: 1.4
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 27
@@ -150,7 +150,7 @@ nutrition:
       - name: "mini semisweet chocolate chips"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 26
   processing:

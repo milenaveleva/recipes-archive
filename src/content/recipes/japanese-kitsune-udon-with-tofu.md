@@ -142,7 +142,7 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.7
     nr: 49.1
@@ -160,17 +160,17 @@ nutrition:
       - name: "mirin"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 254
     selenium: 226
     copper: 136
+    niacin: 102
     calcium: 84
     magnesium: 60
     zinc: 59
     thiamin: 57
     phosphorus: 57
-    niacin: 53
     iron: 48
     riboflavin: 41
     folate: 31

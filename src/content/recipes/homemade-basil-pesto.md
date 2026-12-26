@@ -91,8 +91,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.8
     nr: 27.8
     lim: 17
@@ -109,11 +109,12 @@ nutrition:
       - name: "pecorino"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 55
     vitE: 23
     calcium: 23
+    niacin: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 68

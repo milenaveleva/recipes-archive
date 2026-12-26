@@ -120,7 +120,7 @@ nutrition:
       satFat: 19.2
       freeSugar: 4.9
       sodium: 3.3
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "plain cream cheese"
         pct: 61
@@ -129,7 +129,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 26
     selenium: 23
@@ -137,6 +137,7 @@ nutrition:
     choline: 13
     vitE: 11
     pantothenicAcid: 11
+    niacin: 10
     vitB12: 10
   processing:
     minimallyProcessedPct: 39.5

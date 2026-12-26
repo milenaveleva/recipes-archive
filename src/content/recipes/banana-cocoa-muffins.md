@@ -131,8 +131,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.2
     nr: 30.3
     lim: 10.1
@@ -149,13 +149,14 @@ nutrition:
       - name: "bananas"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 43
     copper: 30
     magnesium: 14
     selenium: 14
     vitE: 13
+    niacin: 13
     phosphorus: 13
     vitB6: 12
     iron: 10

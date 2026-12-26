@@ -129,22 +129,22 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 18.5
-    nr: 25
+    score: 5
+    band: moderate
+    nrf: 18.7
+    nr: 25.1
     lim: 6.4
     penalties:
-      satFat: 2.3
+      satFat: 2.2
       freeSugar: 3.9
       sodium: 0.2
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "walnuts"
         pct: 50
@@ -153,7 +153,7 @@ nutrition:
       - name: "jicama"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 14
     manganese: 12

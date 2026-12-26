@@ -96,26 +96,26 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 8
-    band: high
-    nrf: 69
-    nr: 120.8
+    score: 7
+    band: moderate
+    nrf: 69.1
+    nr: 120.9
     lim: 51.8
     penalties:
       satFat: 4.2
       freeSugar: 25.6
       sodium: 22
-    coverage: 0.98
+    coverage: 0.94
     energySources:
       - name: "coconut water"
         pct: 86
       - name: "barley grass juice powder"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    magnesium: 48
     copper: 48
-    magnesium: 47
     manganese: 46
     potassium: 41
     riboflavin: 40
@@ -123,6 +123,7 @@ nutrition:
     iron: 21
     vitC: 20
     calcium: 15
+    niacin: 13
     vitB6: 13
     selenium: 13
     phosphorus: 12

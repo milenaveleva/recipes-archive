@@ -111,13 +111,14 @@ nutrition:
       - name: "quinces"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 62
     manganese: 34
     vitC: 29
     zinc: 16
     vitE: 14
+    niacin: 11
     vitB6: 11
     magnesium: 10
   processing:

@@ -260,7 +260,7 @@ nutrition:
     aromaticAdjustment: -0.41
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.4
     nr: 67.9
     lim: 8.5
@@ -277,12 +277,12 @@ nutrition:
       - name: "black beans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 183
     copper: 164
     selenium: 132
-    niacin: 69
+    niacin: 98
     iron: 66
     thiamin: 64
     vitB6: 63

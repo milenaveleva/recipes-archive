@@ -148,22 +148,22 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 56.6
-    nr: 79.4
+    band: moderate
+    nrf: 57.6
+    nr: 80.4
     lim: 22.8
     penalties:
       satFat: 7
       freeSugar: 2.3
       sodium: 13.5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "buttermilk powder"
         pct: 82
       - name: "dried dill weed"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -166,8 +166,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.3
     nr: 44.1
     lim: 20.7
@@ -184,9 +184,10 @@ nutrition:
       - name: "quark"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 53
+    niacin: 51
     vitC: 50
     copper: 43
     calcium: 41
@@ -199,7 +200,6 @@ nutrition:
     vitK: 22
     magnesium: 22
     selenium: 22
-    niacin: 20
     pantothenicAcid: 20
     iron: 20
     thiamin: 19

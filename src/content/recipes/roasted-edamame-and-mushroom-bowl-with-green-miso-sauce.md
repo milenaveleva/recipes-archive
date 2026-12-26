@@ -274,7 +274,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.9
     nr: 49.2
@@ -292,14 +292,14 @@ nutrition:
       - name: "barley"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 123
     vitK: 97
     manganese: 90
+    niacin: 57
     riboflavin: 55
     folate: 53
-    niacin: 38
     pantothenicAcid: 37
     vitC: 34
     magnesium: 30

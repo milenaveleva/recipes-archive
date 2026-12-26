@@ -115,8 +115,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.7
     nr: 30.4
     lim: 5.8
@@ -133,13 +133,13 @@ nutrition:
       - name: "pine nuts"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 140
     selenium: 119
     copper: 57
     vitK: 56
-    niacin: 31
+    niacin: 49
     phosphorus: 30
     zinc: 30
     magnesium: 28

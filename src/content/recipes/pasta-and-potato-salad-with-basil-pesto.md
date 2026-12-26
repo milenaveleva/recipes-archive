@@ -133,7 +133,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.4
     nr: 40.6
@@ -151,16 +151,16 @@ nutrition:
       - name: "plain cashews"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 145
     manganese: 125
     copper: 82
+    niacin: 56
     vitK: 47
     magnesium: 36
     zinc: 36
     phosphorus: 35
-    niacin: 34
     riboflavin: 31
     pantothenicAcid: 30
     vitB6: 29

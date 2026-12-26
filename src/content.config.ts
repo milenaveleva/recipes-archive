@@ -181,16 +181,16 @@ const nutrition = z.object({
       /** Σ %MRV of saturated fat, free sugars and sodium per 100 kcal. */
       lim: z.number().optional(),
       penalties: z.object({ satFat: z.number(), freeSugar: z.number(), sodium: z.number() }).optional(),
-      /** Least-reported share of the basis across the nine encouraged nutrients. */
+      /** Least share of the dish's energy that reports a scored nutrient, across all twelve (src/core/score.ts). */
       coverage: z.number().optional(),
       /** The ingredients supplying the most energy (whole % of the dish's energy). */
       energySources: z.array(z.object({ name: z.string(), pct: z.number() })).optional(),
       version: z.string().default('NRF9.3'),
-      /** The recipe distribution the 1–10 breakpoints are anchored to. */
+      /** The fixed reference the 1–10 breakpoints are built on (src/core/balance.ts). */
       anchors: z.string().optional(),
     })
     .optional(),
-  /** Per-serving % of the FDA Daily Value for each vitamin and mineral at 10 % or more (src/core/micronutrients.ts). */
+  /** Per-serving % of the FDA Daily Value for each vitamin and mineral at 10 % or more, a display threshold (src/core/micronutrients.ts). */
   micronutrients: z.record(z.string(), z.number()).optional(),
   /** Food-processing score (NOVA, energy-weighted): % of dish energy from minimally
    *  processed foods + culinary ingredients (groups 1+2), higher = healthier, with

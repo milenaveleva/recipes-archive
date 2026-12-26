@@ -132,10 +132,10 @@ nutrition:
     fat_g: 16.9
     satFat_g: 2.6
     carbs_g: 52.6
-    fiber_g: 4.7
+    fiber_g: 5.3
     sugar_g: 22.3
     sodium_mg: 182
-    availableCarb_g: 47.6
+    availableCarb_g: 47.3
   glycemic:
     gi: 62
     gl: 29
@@ -143,28 +143,28 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 51
+    measuredGiPct: 52
   nutriScore:
     grade: C
     points: 5
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.9
-    nr: 33.3
+    score: 5
+    band: moderate
+    nrf: 21.4
+    nr: 33.8
     lim: 12.4
     penalties:
       satFat: 3.2
       freeSugar: 7.2
       sodium: 2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 22
@@ -173,12 +173,13 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 36
     phosphorus: 26
     copper: 26
     vitE: 25
+    niacin: 22
     selenium: 22
     magnesium: 20
     riboflavin: 15
@@ -187,7 +188,6 @@ nutrition:
     iron: 12
     zinc: 12
     pantothenicAcid: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 96.3
     ultraProcessedPct: 3.7

@@ -110,10 +110,10 @@ nutrition:
     energyKj: 881
     protein_g: 8.2
     fat_g: 9.1
-    satFat_g: 1.2
+    satFat_g: 1.4
     carbs_g: 27.3
     fiber_g: 6.9
-    sugar_g: 4.8
+    sugar_g: 5
     sodium_mg: 7
     availableCarb_g: 19.4
   glycemic:
@@ -129,7 +129,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -137,14 +137,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45
-    nr: 49.7
-    lim: 4.7
+    nrf: 46.4
+    nr: 49.9
+    lim: 3.5
     penalties:
-      satFat: 4.6
+      satFat: 3.3
       freeSugar: 0
       sodium: 0.1
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "steel cut oats"
         pct: 36
@@ -153,13 +153,14 @@ nutrition:
       - name: "whole flax seeds"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 53
     magnesium: 30
     copper: 28
     iron: 17
     phosphorus: 15
+    niacin: 14
     zinc: 13
     selenium: 13
   processing:

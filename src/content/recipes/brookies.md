@@ -112,7 +112,7 @@ nutrition:
     satFat_g: 2.6
     carbs_g: 10.4
     fiber_g: 1.2
-    sugar_g: 3.9
+    sugar_g: 6.6
     sodium_mg: 9
     availableCarb_g: 9.2
   glycemic:
@@ -124,26 +124,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 64
   nutriScore:
-    grade: D
-    points: 17
+    grade: E
+    points: 21
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 1
   inflammation:
-    score: 1
-    band: mildly-pro-inflammatory
+    score: 1.2
+    band: pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -1.3
-    nr: 25.9
-    lim: 27.2
+    nrf: -3.9
+    nr: 26.1
+    lim: 30
     penalties:
       satFat: 14.7
-      freeSugar: 12.1
+      freeSugar: 14.9
       sodium: 0.4
-    coverage: 0.72
+    coverage: 1
     energySources:
       - name: "bittersweet chocolate (60–70 %)"
         pct: 37
@@ -152,7 +152,7 @@ nutrition:
       - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 32.3
     ultraProcessedPct: 67.7

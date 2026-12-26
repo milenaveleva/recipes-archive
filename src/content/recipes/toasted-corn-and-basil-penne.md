@@ -125,8 +125,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.1
     nr: 30.5
     lim: 7.4
@@ -143,12 +143,12 @@ nutrition:
       - name: "canned sweet corn"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 121
     manganese: 113
+    niacin: 54
     copper: 47
-    niacin: 34
     phosphorus: 31
     zinc: 28
     magnesium: 26

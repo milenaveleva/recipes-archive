@@ -81,8 +81,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 101.9
     nr: 113.7
     lim: 11.8
@@ -99,7 +99,7 @@ nutrition:
       - name: "orange juice"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 83
     copper: 23
@@ -108,6 +108,7 @@ nutrition:
     vitE: 13
     vitB6: 13
     vitA: 10
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

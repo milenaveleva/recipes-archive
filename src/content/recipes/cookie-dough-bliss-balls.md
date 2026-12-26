@@ -88,8 +88,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.2
     nr: 40.6
     lim: 13.4
@@ -106,13 +106,13 @@ nutrition:
       - name: "dark chocolate chips"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 34
+    niacin: 25
     copper: 23
     manganese: 23
     magnesium: 18
-    niacin: 17
     riboflavin: 11
     phosphorus: 10
   processing:

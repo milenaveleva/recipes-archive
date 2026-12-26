@@ -107,9 +107,10 @@ nutrition:
       - name: "large sea scallops"
         pct: 46
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 63
+    niacin: 45
     vitE: 37
     iron: 21
     magnesium: 17

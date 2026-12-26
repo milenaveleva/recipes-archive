@@ -111,7 +111,7 @@ nutrition:
     energyKj: 2140
     protein_g: 17
     fat_g: 12.9
-    satFat_g: 2.9
+    satFat_g: 3
     carbs_g: 84.7
     fiber_g: 6.4
     sugar_g: 11.5
@@ -130,22 +130,22 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 43.4
-    nr: 50.7
+    nrf: 44.2
+    nr: 51.4
     lim: 7.2
     penalties:
       satFat: 2.9
       freeSugar: 2.3
       sodium: 2
-    coverage: 0.54
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 57
@@ -154,7 +154,7 @@ nutrition:
       - name: "sunflower oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 119
     vitK: 98
@@ -164,14 +164,15 @@ nutrition:
     selenium: 37
     phosphorus: 36
     iron: 30
+    niacin: 26
     choline: 26
     manganese: 26
+    vitE: 24
     copper: 22
-    vitE: 21
     pantothenicAcid: 21
     folate: 18
+    vitC: 17
     potassium: 17
-    vitC: 16
     vitB6: 16
     zinc: 14
     thiamin: 12

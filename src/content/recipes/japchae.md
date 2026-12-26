@@ -148,16 +148,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 2
-    band: poor
-    nrf: 18.2
-    nr: 26.5
+    score: 5
+    band: moderate
+    nrf: 18.5
+    nr: 26.7
     lim: 8.2
     penalties:
       satFat: 0.2
       freeSugar: 4
       sodium: 4
-    coverage: 0.44
+    coverage: 1
     energySources:
       - name: "sweet potato noodles"
         pct: 75
@@ -166,7 +166,7 @@ nutrition:
       - name: "coconut aminos"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 34
     vitA: 30
@@ -174,6 +174,7 @@ nutrition:
     vitC: 14
     manganese: 14
     copper: 13
+    niacin: 12
     pantothenicAcid: 11
     riboflavin: 10
     iron: 10

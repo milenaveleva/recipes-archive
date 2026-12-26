@@ -87,7 +87,7 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.2
     nr: 41.2
@@ -105,13 +105,13 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 36
     vitB6: 31
     copper: 29
     vitC: 27
-    niacin: 16
+    niacin: 23
     potassium: 15
     thiamin: 14
     magnesium: 14

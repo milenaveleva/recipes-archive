@@ -82,7 +82,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 113.2
     nr: 152.5
     lim: 39.3
@@ -99,7 +99,7 @@ nutrition:
       - name: "cilantro"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 87
     vitA: 21

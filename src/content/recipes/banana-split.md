@@ -216,15 +216,15 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 61.1
-    nr: 74
+    band: moderate
+    nrf: 62.6
+    nr: 75.6
     lim: 13
     penalties:
       satFat: 0.4
       freeSugar: 12.5
       sodium: 0.1
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "frozen bananas"
         pct: 47
@@ -233,22 +233,23 @@ nutrition:
       - name: "bananas"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 451
     manganese: 183
     vitB6: 152
     copper: 83
-    potassium: 64
+    potassium: 65
+    magnesium: 58
     pantothenicAcid: 54
-    magnesium: 52
+    niacin: 48
     riboflavin: 40
     folate: 39
-    niacin: 37
     iron: 29
     thiamin: 22
     phosphorus: 16
     zinc: 16
+    vitE: 15
     choline: 14
     selenium: 12
     calcium: 11

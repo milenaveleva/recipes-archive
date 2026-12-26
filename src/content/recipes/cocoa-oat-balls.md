@@ -85,16 +85,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.2
-    nr: 25.8
+    score: 5
+    band: moderate
+    nrf: 21.3
+    nr: 26.9
     lim: 5.6
     penalties:
       satFat: 4.9
       freeSugar: 0.7
       sodium: 0.1
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 44
@@ -103,7 +103,7 @@ nutrition:
       - name: "dates"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
     copper: 16

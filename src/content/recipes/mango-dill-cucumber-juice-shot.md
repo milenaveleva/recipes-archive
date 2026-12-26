@@ -95,7 +95,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.4
     nr: 112.8
     lim: 46.4
@@ -112,7 +112,7 @@ nutrition:
       - name: "cucumber"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 38
     vitK: 22

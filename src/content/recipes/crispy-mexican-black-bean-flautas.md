@@ -140,7 +140,7 @@ nutrition:
     satFat_g: 4
     carbs_g: 46
     fiber_g: 8.1
-    sugar_g: 2.3
+    sugar_g: 2.7
     sodium_mg: 393
     availableCarb_g: 37.9
   glycemic:
@@ -156,23 +156,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.7
-    nr: 45.2
-    lim: 10.5
+    nrf: 34.9
+    nr: 45.5
+    lim: 10.6
     penalties:
       satFat: 5.6
-      freeSugar: 0.1
+      freeSugar: 0.2
       sodium: 4.8
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "corn tortillas"
         pct: 31
@@ -181,13 +181,14 @@ nutrition:
       - name: "sunflower oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     folate: 42
     copper: 36
     phosphorus: 29
     manganese: 29
-    vitE: 22
+    niacin: 24
+    vitE: 23
     thiamin: 21
     riboflavin: 20
     vitB6: 19

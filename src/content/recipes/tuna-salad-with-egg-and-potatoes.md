@@ -152,11 +152,11 @@ nutrition:
       - name: "canned tuna in water"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 120
     vitB12: 90
-    niacin: 54
+    niacin: 79
     vitB6: 41
     vitK: 32
     riboflavin: 31

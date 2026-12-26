@@ -205,8 +205,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8
     nr: 16.2
     lim: 8.1
@@ -214,7 +214,7 @@ nutrition:
       satFat: 3.9
       freeSugar: 3.8
       sodium: 0.4
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 37
@@ -223,12 +223,13 @@ nutrition:
       - name: "brown rice flour"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 18
     vitE: 16
     thiamin: 14
     selenium: 12
+    niacin: 10
   processing:
     minimallyProcessedPct: 96.6
     ultraProcessedPct: 3.4

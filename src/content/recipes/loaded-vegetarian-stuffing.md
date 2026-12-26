@@ -190,16 +190,16 @@ nutrition:
       - name: "cooked peeled chestnuts"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 64
+    niacin: 30
     selenium: 28
     copper: 28
     vitE: 27
     vitK: 26
     vitC: 25
     thiamin: 24
-    niacin: 21
     magnesium: 15
     riboflavin: 14
     vitB6: 14

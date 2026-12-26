@@ -107,10 +107,10 @@ nutrition:
     fat_g: 21.9
     satFat_g: 5.1
     carbs_g: 68.3
-    fiber_g: 11.6
+    fiber_g: 11.7
     sugar_g: 5.3
     sodium_mg: 293
-    availableCarb_g: 56.5
+    availableCarb_g: 56.4
   glycemic:
     gi: 48
     gl: 27
@@ -131,7 +131,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.3
     nr: 43.7
@@ -149,15 +149,15 @@ nutrition:
       - name: "Parmesan cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 122
     manganese: 119
     vitK: 82
+    niacin: 52
     copper: 51
     vitC: 38
     phosphorus: 32
-    niacin: 31
     folate: 31
     magnesium: 31
     zinc: 29

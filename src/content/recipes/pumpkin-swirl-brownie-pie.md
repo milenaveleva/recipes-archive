@@ -200,7 +200,7 @@ nutrition:
     satFat_g: 5.6
     carbs_g: 41.1
     fiber_g: 2.3
-    sugar_g: 14.9
+    sugar_g: 28.4
     sodium_mg: 43
     availableCarb_g: 38.9
   glycemic:
@@ -213,25 +213,25 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: D
-    points: 11
+    points: 15
     category: general
     version: "2023"
-    coverage: 0.74
+    coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 7.6
-    nr: 24.1
-    lim: 16.5
+    score: 3
+    band: low
+    nrf: 1.9
+    nr: 24.4
+    lim: 22.5
     penalties:
       satFat: 8.2
-      freeSugar: 7.8
+      freeSugar: 13.7
       sodium: 0.5
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 39
@@ -240,11 +240,11 @@ nutrition:
       - name: "honey"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
     vitA: 17
-    vitE: 15
+    vitE: 16
     magnesium: 12
     copper: 11
     iron: 10

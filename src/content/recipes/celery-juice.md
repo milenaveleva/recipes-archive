@@ -56,7 +56,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 140.7
     nr: 197.5
     lim: 56.9
@@ -69,7 +69,7 @@ nutrition:
       - name: "celery stalks"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 81
     folate: 30

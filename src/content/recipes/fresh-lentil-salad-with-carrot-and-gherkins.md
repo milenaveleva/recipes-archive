@@ -101,7 +101,7 @@ nutrition:
     energyKj: 908
     protein_g: 13.8
     fat_g: 0.7
-    satFat_g: 0.1
+    satFat_g: 0.2
     carbs_g: 40.6
     fiber_g: 7.9
     sugar_g: 4.7
@@ -120,7 +120,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
     score: -1.2
     band: anti-inflammatory
@@ -128,15 +128,15 @@ nutrition:
     aromaticAdjustment: -0.14
   balance:
     score: 7
-    band: high
-    nrf: 67.2
-    nr: 75.7
-    lim: 8.5
+    band: moderate
+    nrf: 67.8
+    nr: 76.4
+    lim: 8.6
     penalties:
-      satFat: 0.3
+      satFat: 0.4
       freeSugar: 0.4
       sodium: 7.8
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "brown lentils"
         pct: 81
@@ -145,7 +145,7 @@ nutrition:
       - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 127
     manganese: 36
@@ -153,7 +153,8 @@ nutrition:
     copper: 35
     vitA: 34
     thiamin: 31
-    vitC: 24
+    vitC: 26
+    niacin: 23
     iron: 19
     pantothenicAcid: 16
     vitB6: 16

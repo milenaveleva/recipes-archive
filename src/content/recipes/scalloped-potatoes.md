@@ -99,13 +99,14 @@ nutrition:
       - name: "plant-based cream"
         pct: 48
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 22
     copper: 22
     vitB6: 21
     vitC: 20
     manganese: 13
+    niacin: 12
     potassium: 12
   processing:
     minimallyProcessedPct: 51.7

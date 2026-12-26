@@ -85,7 +85,7 @@ nutrition:
     satFat_g: 1.4
     carbs_g: 16.9
     fiber_g: 1.9
-    sugar_g: 4.5
+    sugar_g: 7.8
     sodium_mg: 90
     availableCarb_g: 15.1
   glycemic:
@@ -98,25 +98,25 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: D
-    points: 12
+    points: 15
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 5.3
-    nr: 22.7
-    lim: 17.4
+    score: 3
+    band: low
+    nrf: 2.1
+    nr: 22.9
+    lim: 20.8
     penalties:
       satFat: 5.5
-      freeSugar: 8.7
+      freeSugar: 12.1
       sodium: 3.2
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "graham crackers"
         pct: 39
@@ -125,7 +125,7 @@ nutrition:
       - name: "pecan halves"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 18
     copper: 11

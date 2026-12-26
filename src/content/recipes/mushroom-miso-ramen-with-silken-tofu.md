@@ -211,7 +211,7 @@ nutrition:
     aromaticAdjustment: -0.27
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.6
     nr: 61.6
     lim: 4
@@ -228,13 +228,13 @@ nutrition:
       - name: "edamame"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 159
     selenium: 126
     copper: 110
+    niacin: 92
     thiamin: 70
-    niacin: 62
     folate: 59
     magnesium: 59
     pantothenicAcid: 51

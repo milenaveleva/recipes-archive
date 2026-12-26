@@ -166,16 +166,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 23.8
-    nr: 33.7
+    score: 5
+    band: moderate
+    nrf: 24.8
+    nr: 34.7
     lim: 9.9
     penalties:
       satFat: 3.2
       freeSugar: 4.7
       sodium: 2
-    coverage: 0.64
+    coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 53
@@ -184,7 +184,7 @@ nutrition:
       - name: "kefir"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 20
     magnesium: 13
@@ -192,6 +192,7 @@ nutrition:
     phosphorus: 12
     riboflavin: 11
     vitE: 10
+    niacin: 10
     iron: 10
   processing:
     minimallyProcessedPct: 100

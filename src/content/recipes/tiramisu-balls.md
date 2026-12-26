@@ -77,7 +77,7 @@ nutrition:
     satFat_g: 5.6
     carbs_g: 9
     fiber_g: 0.3
-    sugar_g: 2.2
+    sugar_g: 4.8
     sodium_mg: 22
     availableCarb_g: 8.7
   glycemic:
@@ -90,25 +90,25 @@ nutrition:
     measuredGiPct: 19
   nutriScore:
     grade: D
-    points: 15
+    points: 18
     category: general
     version: "2023"
-    coverage: 0.7
+    coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 21.8
-    lim: 27.6
+    nrf: -8.5
+    nr: 22.1
+    lim: 30.7
     penalties:
       satFat: 23
-      freeSugar: 3.9
+      freeSugar: 6.9
       sodium: 0.8
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "mascarpone"
         pct: 61
@@ -117,7 +117,7 @@ nutrition:
       - name: "honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 10
   processing:

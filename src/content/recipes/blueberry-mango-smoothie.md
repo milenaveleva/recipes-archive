@@ -104,7 +104,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.2
     nr: 62
     lim: 6.8
@@ -121,18 +121,18 @@ nutrition:
       - name: "almond butter"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 40
     vitC: 39
     copper: 36
     vitE: 23
+    niacin: 15
     magnesium: 13
     vitK: 12
     folate: 12
     riboflavin: 11
     phosphorus: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 74.1
     ultraProcessedPct: 25.9

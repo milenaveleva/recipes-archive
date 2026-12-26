@@ -72,7 +72,7 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.1
     nr: 78.6
@@ -90,7 +90,7 @@ nutrition:
       - name: "celery stalks"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 510
     vitC: 57
@@ -106,6 +106,7 @@ nutrition:
     calcium: 17
     iron: 17
     magnesium: 15
+    niacin: 13
     pantothenicAcid: 13
     phosphorus: 11
   processing:

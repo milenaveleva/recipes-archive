@@ -134,7 +134,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.1
     nr: 61.4
     lim: 6.3
@@ -151,7 +151,7 @@ nutrition:
       - name: "white asparagus"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 177
     copper: 100
@@ -161,9 +161,9 @@ nutrition:
     iron: 58
     riboflavin: 57
     folate: 53
+    niacin: 52
     vitB6: 48
     manganese: 41
-    niacin: 36
     choline: 33
     potassium: 33
     pantothenicAcid: 28

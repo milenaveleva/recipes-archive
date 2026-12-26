@@ -153,7 +153,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.8
     nr: 47.8
@@ -171,18 +171,18 @@ nutrition:
       - name: "sea bass fillets"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 173
     vitK: 163
     manganese: 105
+    niacin: 99
     vitE: 73
     vitB6: 70
     phosphorus: 51
     vitD: 50
     thiamin: 49
     copper: 48
-    niacin: 46
     magnesium: 44
     pantothenicAcid: 40
     riboflavin: 32

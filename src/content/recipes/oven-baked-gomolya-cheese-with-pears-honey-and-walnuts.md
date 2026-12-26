@@ -110,7 +110,7 @@ nutrition:
     satFat_g: 26.5
     carbs_g: 87.8
     fiber_g: 12.4
-    sugar_g: 39.1
+    sugar_g: 43
     sodium_mg: 1433
     availableCarb_g: 71.8
   glycemic:
@@ -126,23 +126,23 @@ nutrition:
     points: 12
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 1
   inflammation:
-    score: -0.3
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 1
-    band: poor
-    nrf: 7.3
-    nr: 31.3
-    lim: 24
+    score: 4
+    band: low
+    nrf: 13.8
+    nr: 35.6
+    lim: 21.8
     penalties:
       satFat: 12.3
-      freeSugar: 6
+      freeSugar: 3.8
       sodium: 5.8
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "gomolya cheese"
         pct: 47
@@ -151,18 +151,19 @@ nutrition:
       - name: "walnuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 113
     calcium: 92
+    niacin: 74
     phosphorus: 73
     copper: 73
     zinc: 66
+    vitA: 46
     selenium: 40
     magnesium: 36
     thiamin: 33
-    vitE: 26
-    niacin: 26
+    vitE: 30
     vitK: 24
     vitB6: 21
     iron: 21

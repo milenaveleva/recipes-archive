@@ -109,7 +109,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.8
     nr: 56.2
@@ -127,10 +127,10 @@ nutrition:
       - name: "grated Parmesan"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 43
     calcium: 30
-    niacin: 29
     vitE: 26
     phosphorus: 25
     vitK: 23

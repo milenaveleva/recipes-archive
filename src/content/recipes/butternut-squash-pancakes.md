@@ -119,7 +119,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 39
     nr: 62.2
@@ -137,7 +137,7 @@ nutrition:
       - name: "butternut squash"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 79
     phosphorus: 42
@@ -147,11 +147,11 @@ nutrition:
     copper: 19
     magnesium: 16
     vitE: 15
+    niacin: 15
     vitB6: 15
     potassium: 14
     thiamin: 13
     iron: 13
-    niacin: 12
     pantothenicAcid: 12
     folate: 10
   processing:

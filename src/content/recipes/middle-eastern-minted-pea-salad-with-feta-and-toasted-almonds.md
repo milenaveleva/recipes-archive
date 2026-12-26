@@ -143,40 +143,40 @@ nutrition:
     fat_g: 55.9
     satFat_g: 15.7
     carbs_g: 79.6
-    fiber_g: 18.5
+    fiber_g: 21.7
     sugar_g: 20.1
     sodium_mg: 1635
-    availableCarb_g: 61
+    availableCarb_g: 59.4
   glycemic:
-    gi: 44
-    gl: 27
+    gi: 45
+    gl: 26
     giBand: low
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 80
+    measuredGiPct: 82
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.4
-    nr: 54.7
+    nrf: 39.6
+    nr: 55.9
     lim: 16.3
     penalties:
       satFat: 8.3
       freeSugar: 0.5
       sodium: 7.5
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 21
@@ -185,13 +185,14 @@ nutrition:
       - name: "whole-wheat pitas"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 208
     manganese: 117
     vitC: 106
     copper: 106
     riboflavin: 91
+    niacin: 88
     selenium: 80
     thiamin: 77
     vitE: 68
@@ -201,7 +202,6 @@ nutrition:
     vitB12: 53
     magnesium: 53
     iron: 52
-    niacin: 48
     folate: 48
     pantothenicAcid: 42
     calcium: 42

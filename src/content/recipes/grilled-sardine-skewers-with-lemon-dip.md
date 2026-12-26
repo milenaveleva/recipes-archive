@@ -153,15 +153,15 @@ nutrition:
     aromaticAdjustment: -0.03
   balance:
     score: 7
-    band: high
-    nrf: 46.6
-    nr: 56.9
+    band: moderate
+    nrf: 50.6
+    nr: 60.9
     lim: 10.3
     penalties:
       satFat: 6.4
       freeSugar: 0.4
       sodium: 3.4
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole sardines"
         pct: 55
@@ -170,13 +170,13 @@ nutrition:
       - name: "slices whole-wheat sourdough bread"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 322
     selenium: 124
+    niacin: 93
     vitD: 69
     copper: 69
-    niacin: 63
     manganese: 43
     vitB6: 35
     phosphorus: 34
@@ -186,8 +186,9 @@ nutrition:
     zinc: 22
     pantothenicAcid: 21
     iron: 21
+    vitE: 20
     magnesium: 19
-    vitE: 13
+    vitA: 12
     thiamin: 12
     calcium: 10
   processing:

@@ -120,7 +120,7 @@ nutrition:
     satFat_g: 1.5
     carbs_g: 51.4
     fiber_g: 8.2
-    sugar_g: 3.6
+    sugar_g: 3.9
     sodium_mg: 61
     availableCarb_g: 43.2
   glycemic:
@@ -136,21 +136,21 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.5
     nr: 38.9
-    lim: 3.5
+    lim: 3.4
     penalties:
       satFat: 2.2
-      freeSugar: 0.5
+      freeSugar: 0.4
       sodium: 0.8
     coverage: 1
     energySources:
@@ -161,14 +161,14 @@ nutrition:
       - name: "sun-dried tomatoes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 105
     copper: 46
+    niacin: 37
     vitK: 33
     thiamin: 31
     selenium: 28
-    niacin: 26
     magnesium: 25
     iron: 21
     phosphorus: 21

@@ -112,8 +112,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.7
     nr: 15.8
     lim: 10.1
@@ -130,7 +130,7 @@ nutrition:
       - name: "cornstarch"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 13
     vitE: 10

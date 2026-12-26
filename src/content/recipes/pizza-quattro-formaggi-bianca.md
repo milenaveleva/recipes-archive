@@ -152,8 +152,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.7
     nr: 35.7
     lim: 14
@@ -161,7 +161,7 @@ nutrition:
       satFat: 11.2
       freeSugar: 0
       sodium: 2.8
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 48
@@ -170,9 +170,10 @@ nutrition:
       - name: "gorgonzola"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 236
+    niacin: 120
     selenium: 79
     copper: 79
     thiamin: 77
@@ -180,7 +181,6 @@ nutrition:
     zinc: 75
     riboflavin: 66
     calcium: 62
-    niacin: 61
     magnesium: 58
     vitA: 48
     vitB12: 46

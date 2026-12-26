@@ -138,8 +138,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17
     nr: 27.8
     lim: 10.9
@@ -156,17 +156,17 @@ nutrition:
       - name: "pears"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 93
     copper: 42
     selenium: 31
+    niacin: 29
     phosphorus: 29
     vitE: 23
     magnesium: 21
     thiamin: 19
     zinc: 19
-    niacin: 18
     iron: 17
     vitK: 16
     riboflavin: 13

@@ -93,21 +93,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -32.9
-    nr: 13.2
+    nrf: -31.5
+    nr: 14.6
     lim: 46.1
     penalties:
       satFat: 0
       freeSugar: 45.7
       sodium: 0.4
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 54
       - name: "wild blueberry juice"
         pct: 46
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 52
     vitC: 11

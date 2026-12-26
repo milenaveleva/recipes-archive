@@ -124,8 +124,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24
     nr: 33.5
     lim: 9.5
@@ -142,17 +142,17 @@ nutrition:
       - name: "buckwheat flour"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 47
     phosphorus: 28
     vitB6: 17
+    niacin: 16
     magnesium: 15
     vitE: 14
     calcium: 14
     pantothenicAcid: 11
     copper: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 96.2
     ultraProcessedPct: 3.8

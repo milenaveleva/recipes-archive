@@ -110,8 +110,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23
     nr: 44.6
     lim: 21.6
@@ -126,7 +126,7 @@ nutrition:
       - name: "ketchup"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 83
     ultraProcessedPct: 0.5

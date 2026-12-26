@@ -83,21 +83,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.4
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
-    band: high
-    nrf: 46.6
-    nr: 52.6
+    band: moderate
+    nrf: 57.1
+    nr: 63.1
     lim: 6
     penalties:
       satFat: 4.6
       freeSugar: 0.3
       sodium: 1.2
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 52
@@ -106,13 +106,14 @@ nutrition:
       - name: "savoy cabbage"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 79
-    vitC: 42
+    vitC: 59
     folate: 29
     vitB6: 20
-    vitE: 14
+    vitE: 16
+    niacin: 11
     magnesium: 11
     manganese: 11
     potassium: 10

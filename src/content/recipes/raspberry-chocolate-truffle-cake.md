@@ -83,7 +83,7 @@ nutrition:
     satFat_g: 4.5
     carbs_g: 15.9
     fiber_g: 1.6
-    sugar_g: 0.4
+    sugar_g: 11.8
     sodium_mg: 21
     availableCarb_g: 14.2
   glycemic:
@@ -96,25 +96,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: D
-    points: 11
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.55
+    coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.2
-    nr: 21.8
-    lim: 11.7
+    nrf: -0.7
+    nr: 22.3
+    lim: 23
     penalties:
       satFat: 11.2
-      freeSugar: 0
+      freeSugar: 11.4
       sodium: 0.4
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 56
@@ -123,7 +123,9 @@ nutrition:
       - name: "eggs"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
+  micronutrients:
+    vitE: 10
   processing:
     minimallyProcessedPct: 40
     ultraProcessedPct: 60

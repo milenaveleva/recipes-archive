@@ -124,7 +124,7 @@ nutrition:
       - name: "cantaloupe"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 90
     vitA: 26
@@ -133,10 +133,10 @@ nutrition:
     potassium: 17
     pantothenicAcid: 16
     thiamin: 14
+    niacin: 14
     folate: 13
     manganese: 13
     vitK: 11
-    niacin: 11
     magnesium: 11
   processing:
     minimallyProcessedPct: 100

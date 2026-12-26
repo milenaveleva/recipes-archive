@@ -199,35 +199,37 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.3
-    nr: 46
+    nrf: 44.4
+    nr: 51.1
     lim: 6.7
     penalties:
       satFat: 0.6
       freeSugar: 2.8
       sodium: 3.4
-    coverage: 0.53
+    coverage: 1
     energySources:
       - name: "brown rice spaghetti"
         pct: 68
       - name: "sesame seeds"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 71
     vitK: 65
     vitA: 30
+    magnesium: 30
     copper: 21
     vitB6: 20
+    niacin: 19
     manganese: 19
     iron: 16
     folate: 14
     thiamin: 13
     potassium: 12
-    magnesium: 11
+    vitE: 11
     riboflavin: 10
     pantothenicAcid: 10
   processing:

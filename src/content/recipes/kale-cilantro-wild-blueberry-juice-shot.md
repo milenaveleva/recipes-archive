@@ -128,7 +128,7 @@ nutrition:
       - name: "wild blueberries"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 190
     vitC: 82
@@ -139,6 +139,7 @@ nutrition:
     riboflavin: 15
     thiamin: 12
     vitB6: 12
+    niacin: 11
     iron: 10
     potassium: 10
   processing:

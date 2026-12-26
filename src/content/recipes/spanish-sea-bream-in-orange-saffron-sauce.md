@@ -151,7 +151,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.4
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.1
     nr: 43.9
@@ -169,11 +169,11 @@ nutrition:
       - name: "oranges, zest and juice"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 198
+    niacin: 141
     vitK: 117
-    niacin: 96
     vitC: 62
     vitB6: 56
     phosphorus: 43

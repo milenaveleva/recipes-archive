@@ -126,8 +126,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.8
     nr: 27.2
     lim: 20.3
@@ -144,7 +144,7 @@ nutrition:
       - name: "desiccated coconut"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 16
     copper: 15

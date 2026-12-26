@@ -181,8 +181,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 91.8
     nr: 94.3
     lim: 2.5
@@ -199,7 +199,7 @@ nutrition:
       - name: "carrots"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 83
     vitK: 64
@@ -207,12 +207,12 @@ nutrition:
     manganese: 52
     selenium: 47
     riboflavin: 40
+    niacin: 40
     vitE: 34
     pantothenicAcid: 30
     vitB6: 27
     folate: 27
     potassium: 27
-    niacin: 25
     iron: 25
     zinc: 24
     thiamin: 21

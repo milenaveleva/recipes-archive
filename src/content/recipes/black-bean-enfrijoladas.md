@@ -143,7 +143,7 @@ nutrition:
     satFat_g: 5.7
     carbs_g: 49.6
     fiber_g: 9.9
-    sugar_g: 3.4
+    sugar_g: 3.8
     sodium_mg: 482
     availableCarb_g: 39.7
   glycemic:
@@ -159,23 +159,23 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 4
-    band: low
-    nrf: 31.8
-    nr: 43.4
-    lim: 11.6
+    score: 6
+    band: moderate
+    nrf: 31.9
+    nr: 43.6
+    lim: 11.7
     penalties:
       satFat: 6.7
       freeSugar: 0.1
       sodium: 4.9
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "corn tortillas"
         pct: 26
@@ -184,15 +184,16 @@ nutrition:
       - name: "feta cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     folate: 50
     copper: 44
     phosphorus: 32
     manganese: 31
+    niacin: 30
     riboflavin: 27
+    vitE: 26
     vitB6: 26
-    vitE: 25
     thiamin: 25
     pantothenicAcid: 22
     magnesium: 22
@@ -203,7 +204,6 @@ nutrition:
     vitK: 16
     potassium: 16
     vitC: 13
-    niacin: 13
     selenium: 10
   processing:
     minimallyProcessedPct: 55.8

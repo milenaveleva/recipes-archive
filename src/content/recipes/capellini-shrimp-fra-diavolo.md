@@ -181,13 +181,13 @@ nutrition:
       - name: "large shrimp"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 115
     selenium: 114
+    niacin: 67
     copper: 63
     vitK: 55
-    niacin: 37
     magnesium: 37
     vitE: 35
     iron: 33

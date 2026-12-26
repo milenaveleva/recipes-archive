@@ -133,7 +133,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -2.4
     nr: 19.9
@@ -142,7 +142,7 @@ nutrition:
       satFat: 10.2
       freeSugar: 10.9
       sodium: 1.2
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "bittersweet chocolate (60–70 % cocoa)"
         pct: 39
@@ -151,7 +151,7 @@ nutrition:
       - name: "tahini"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 27
     manganese: 21

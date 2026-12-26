@@ -82,8 +82,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28
     nr: 39.4
     lim: 11.4
@@ -98,7 +98,7 @@ nutrition:
       - name: "Medjool date, pitted"
         pct: 40
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 18
     vitK: 14

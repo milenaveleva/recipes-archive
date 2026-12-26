@@ -215,7 +215,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.3
     nr: 46
@@ -233,12 +233,12 @@ nutrition:
       - name: "red lentils"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 213
     vitK: 177
     manganese: 130
-    niacin: 75
+    niacin: 109
     iron: 57
     magnesium: 57
     phosphorus: 53

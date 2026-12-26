@@ -140,7 +140,7 @@ nutrition:
       - name: "peeled kohlrabi"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 63
     copper: 33
@@ -148,6 +148,7 @@ nutrition:
     manganese: 29
     vitK: 27
     vitB6: 17
+    niacin: 15
     thiamin: 13
     potassium: 13
     magnesium: 12

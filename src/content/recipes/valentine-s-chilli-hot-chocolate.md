@@ -138,16 +138,16 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 8.5
-    nr: 30.8
+    score: 4
+    band: low
+    nrf: 9
+    nr: 31.2
     lim: 22.3
     penalties:
       satFat: 14.8
       freeSugar: 6.7
       sodium: 0.8
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "dark chocolate (min. 70%)"
         pct: 62
@@ -156,15 +156,16 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 119
     manganese: 65
     iron: 39
-    magnesium: 33
+    magnesium: 34
     phosphorus: 19
     zinc: 19
-    vitE: 16
+    vitE: 17
+    niacin: 12
     potassium: 11
   processing:
     minimallyProcessedPct: 4.8

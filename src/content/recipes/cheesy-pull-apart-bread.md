@@ -98,8 +98,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.7
     nr: 30.5
     lim: 14.8
@@ -116,10 +116,11 @@ nutrition:
       - name: "Gruyère"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 30
     manganese: 25
+    niacin: 14
     calcium: 13
     phosphorus: 11
     copper: 11

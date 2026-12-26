@@ -158,10 +158,10 @@ nutrition:
     fat_g: 13.6
     satFat_g: 1.8
     carbs_g: 69.1
-    fiber_g: 10.6
+    fiber_g: 11
     sugar_g: 7.6
     sodium_mg: 160
-    availableCarb_g: 58.4
+    availableCarb_g: 58
   glycemic:
     gi: 59
     gl: 34
@@ -172,26 +172,26 @@ nutrition:
     measuredGiPct: 91
   nutriScore:
     grade: A
-    points: 0
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.9
-    nr: 42.3
+    nrf: 38.4
+    nr: 42.8
     lim: 4.4
     penalties:
       satFat: 2.1
       freeSugar: 0.8
       sodium: 1.6
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "baby potatoes"
         pct: 30
@@ -200,17 +200,17 @@ nutrition:
       - name: "tahini"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 93
     copper: 73
+    niacin: 42
     vitB6: 40
     thiamin: 37
     vitC: 35
     selenium: 34
     folate: 28
     phosphorus: 28
-    niacin: 26
     magnesium: 24
     zinc: 23
     potassium: 21

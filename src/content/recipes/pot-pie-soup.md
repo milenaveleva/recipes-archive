@@ -232,7 +232,7 @@ nutrition:
     aromaticAdjustment: -0.41
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.3
     nr: 81.4
     lim: 25.2
@@ -249,7 +249,7 @@ nutrition:
       - name: "arrowroot starch"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 65
     vitC: 60
@@ -258,8 +258,8 @@ nutrition:
     manganese: 40
     vitK: 35
     thiamin: 34
+    niacin: 34
     potassium: 27
-    niacin: 24
     riboflavin: 23
     folate: 23
     magnesium: 20

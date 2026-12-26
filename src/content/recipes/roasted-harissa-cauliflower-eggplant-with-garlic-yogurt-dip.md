@@ -206,7 +206,7 @@ nutrition:
       - name: "thick soy yogurt"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 158
     vitK: 152
@@ -215,6 +215,7 @@ nutrition:
     folate: 74
     vitB6: 60
     pantothenicAcid: 57
+    niacin: 51
     thiamin: 46
     potassium: 39
     phosphorus: 34
@@ -223,7 +224,6 @@ nutrition:
     magnesium: 30
     riboflavin: 29
     zinc: 29
-    niacin: 25
     vitE: 20
     calcium: 13
     selenium: 12

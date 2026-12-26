@@ -160,13 +160,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.7
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.8
     nr: 74.9
     lim: 17
@@ -174,7 +174,7 @@ nutrition:
       satFat: 8.5
       freeSugar: 1.5
       sodium: 7
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "smoked tofu"
         pct: 28
@@ -183,7 +183,7 @@ nutrition:
       - name: "vegan parmesan"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 170
     manganese: 89
@@ -191,11 +191,11 @@ nutrition:
     vitC: 49
     magnesium: 43
     copper: 42
+    niacin: 32
     phosphorus: 30
     zinc: 23
     folate: 21
     riboflavin: 20
-    niacin: 16
     iron: 16
     vitA: 14
     vitB6: 14

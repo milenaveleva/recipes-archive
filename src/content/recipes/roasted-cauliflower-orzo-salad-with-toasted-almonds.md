@@ -129,10 +129,10 @@ nutrition:
     fat_g: 27
     satFat_g: 4.8
     carbs_g: 80.4
-    fiber_g: 13.4
+    fiber_g: 15
     sugar_g: 14
     sodium_mg: 188
-    availableCarb_g: 64.9
+    availableCarb_g: 64
   glycemic:
     gi: 50
     gl: 32
@@ -140,13 +140,13 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 79
+    measuredGiPct: 80
   nutriScore:
     grade: A
     points: -2
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -154,15 +154,15 @@ nutrition:
     aromaticAdjustment: -0.11
   balance:
     score: 7
-    band: high
-    nrf: 52.2
-    nr: 57.4
+    band: moderate
+    nrf: 53.1
+    nr: 58.3
     lim: 5.3
     penalties:
       satFat: 3.9
       freeSugar: 0.1
       sodium: 1.3
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 45
@@ -171,14 +171,14 @@ nutrition:
       - name: "flaked almonds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 144
     selenium: 123
     copper: 95
     vitC: 87
+    niacin: 73
     vitK: 53
-    niacin: 47
     magnesium: 47
     pantothenicAcid: 43
     phosphorus: 42

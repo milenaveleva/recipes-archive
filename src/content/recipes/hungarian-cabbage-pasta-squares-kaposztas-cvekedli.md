@@ -124,15 +124,15 @@ nutrition:
       - name: "white cabbage"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 160
     manganese: 124
     selenium: 114
     vitC: 86
+    niacin: 47
     copper: 47
     folate: 33
-    niacin: 32
     vitE: 30
     thiamin: 29
     magnesium: 28

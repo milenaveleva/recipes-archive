@@ -139,16 +139,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 38.1
-    nr: 47.7
+    nrf: 40.6
+    nr: 50.2
     lim: 9.6
     penalties:
       satFat: 7
       freeSugar: 2.4
       sodium: 0.2
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "red apples"
         pct: 27
@@ -157,15 +157,16 @@ nutrition:
       - name: "almonds"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 46
     copper: 35
-    vitE: 27
+    vitE: 32
     manganese: 25
+    magnesium: 18
     riboflavin: 16
     iron: 15
-    magnesium: 14
+    niacin: 12
     potassium: 12
     vitB6: 10
   processing:

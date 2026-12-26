@@ -146,16 +146,16 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.4
-    nr: 48.3
+    score: 5
+    band: moderate
+    nrf: 27.5
+    nr: 48.4
     lim: 20.8
     penalties:
       satFat: 7.2
       freeSugar: 10
       sodium: 3.7
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "whole-wheat braided loaf"
         pct: 37
@@ -164,16 +164,16 @@ nutrition:
       - name: "eggs"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 132
     manganese: 99
     selenium: 75
+    niacin: 62
     thiamin: 36
     copper: 32
     riboflavin: 31
     vitE: 29
-    niacin: 29
     pantothenicAcid: 26
     choline: 26
     phosphorus: 26

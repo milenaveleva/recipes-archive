@@ -131,16 +131,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 5.2
-    nr: 26.5
+    score: 3
+    band: low
+    nrf: 6
+    nr: 27.3
     lim: 21.3
     penalties:
       satFat: 4.9
       freeSugar: 15.8
       sodium: 0.6
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 27
@@ -149,15 +149,15 @@ nutrition:
       - name: "dark chocolate"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 49
     manganese: 26
-    vitE: 18
+    vitE: 20
+    niacin: 19
+    magnesium: 19
     iron: 17
-    magnesium: 17
     vitC: 16
-    niacin: 12
     thiamin: 10
     potassium: 10
   processing:

@@ -102,7 +102,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -110,14 +110,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44
-    nr: 55.3
-    lim: 11.3
+    nrf: 44.6
+    nr: 55.5
+    lim: 10.9
     penalties:
-      satFat: 6.7
+      satFat: 6.3
       freeSugar: 4.3
       sodium: 0.3
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 76
@@ -126,7 +126,7 @@ nutrition:
       - name: "honey"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 12
   processing:

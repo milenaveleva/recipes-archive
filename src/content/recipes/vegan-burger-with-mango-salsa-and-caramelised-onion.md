@@ -176,10 +176,10 @@ nutrition:
     fat_g: 23
     satFat_g: 2.9
     carbs_g: 69.8
-    fiber_g: 11.3
+    fiber_g: 12.1
     sugar_g: 28.6
     sodium_mg: 1028
-    availableCarb_g: 58.5
+    availableCarb_g: 57.9
   glycemic:
     gi: 50
     gl: 29
@@ -193,23 +193,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.7
-    nr: 49.3
+    nrf: 35.4
+    nr: 50
     lim: 14.6
     penalties:
       satFat: 2.6
       freeSugar: 3.9
       sodium: 8.1
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "whole-wheat hamburger buns"
         pct: 32
@@ -218,12 +218,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 66
     manganese: 52
-    vitE: 48
+    vitE: 50
     magnesium: 38
+    niacin: 33
     iron: 29
     vitC: 28
     potassium: 24
@@ -234,7 +235,6 @@ nutrition:
     zinc: 16
     vitK: 13
     pantothenicAcid: 13
-    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

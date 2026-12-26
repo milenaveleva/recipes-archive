@@ -118,22 +118,22 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.8
-    nr: 57.8
-    lim: 23
+    nrf: 37.4
+    nr: 58.2
+    lim: 20.8
     penalties:
-      satFat: 17.7
+      satFat: 15.5
       freeSugar: 0
       sodium: 5.3
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 49
@@ -142,7 +142,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 68
     selenium: 63
@@ -151,8 +151,9 @@ nutrition:
     vitB12: 38
     vitC: 37
     phosphorus: 29
+    vitA: 27
     pantothenicAcid: 27
-    vitA: 26
+    niacin: 23
     zinc: 22
     calcium: 20
     iron: 15

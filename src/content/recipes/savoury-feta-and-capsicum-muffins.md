@@ -170,8 +170,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.7
     nr: 40.7
     lim: 13
@@ -188,7 +188,7 @@ nutrition:
       - name: "feta"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     phosphorus: 25
     manganese: 24
@@ -197,6 +197,7 @@ nutrition:
     riboflavin: 16
     calcium: 14
     copper: 13
+    niacin: 12
     thiamin: 11
     vitB6: 11
     magnesium: 11

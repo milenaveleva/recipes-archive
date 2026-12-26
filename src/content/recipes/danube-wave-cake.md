@@ -187,22 +187,22 @@ nutrition:
     points: 9
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 4.9
-    nr: 21.7
-    lim: 16.7
+    score: 3
+    band: low
+    nrf: 6.5
+    nr: 22
+    lim: 15.5
     penalties:
-      satFat: 8.4
+      satFat: 7.3
       freeSugar: 7.4
       sodium: 0.9
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 42
@@ -211,20 +211,20 @@ nutrition:
       - name: "dark chocolate"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 65
     copper: 55
-    vitE: 41
+    vitE: 42
     selenium: 27
     phosphorus: 25
     iron: 23
+    niacin: 21
     magnesium: 21
     vitK: 20
     zinc: 18
     thiamin: 13
     riboflavin: 13
-    niacin: 11
     choline: 11
     pantothenicAcid: 10
   processing:

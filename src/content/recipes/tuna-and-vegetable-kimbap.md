@@ -154,20 +154,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 39.6
-    nr: 47.1
+    nrf: 40.1
+    nr: 47.6
     lim: 7.5
     penalties:
       satFat: 3.2
       freeSugar: 0.4
       sodium: 3.9
-    coverage: 0.62
+    coverage: 1
     energySources:
       - name: "brown short-grain rice"
         pct: 52
@@ -176,13 +176,13 @@ nutrition:
       - name: "sesame oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 118
     selenium: 105
+    niacin: 68
     vitA: 43
     magnesium: 42
-    niacin: 41
     phosphorus: 40
     vitK: 38
     vitC: 35
@@ -191,9 +191,9 @@ nutrition:
     choline: 29
     iron: 28
     pantothenicAcid: 26
+    vitE: 20
     copper: 20
     potassium: 18
-    vitE: 17
     manganese: 17
     zinc: 15
     thiamin: 12

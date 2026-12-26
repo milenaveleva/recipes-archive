@@ -93,8 +93,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.3
     nr: 22.1
     lim: 10.9
@@ -102,7 +102,7 @@ nutrition:
       satFat: 6.6
       freeSugar: 0
       sodium: 4.2
-    coverage: 0.57
+    coverage: 1
     energySources:
       - name: "tapioca starch"
         pct: 45
@@ -111,12 +111,13 @@ nutrition:
       - name: "grated parmesan"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 40
     calcium: 25
     selenium: 18
     phosphorus: 17
+    niacin: 12
     vitB12: 12
     riboflavin: 11
   processing:

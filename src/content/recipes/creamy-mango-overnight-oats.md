@@ -142,11 +142,12 @@ nutrition:
       - name: "Greek yogurt or skyr"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 71
     vitC: 62
     copper: 52
+    niacin: 23
     folate: 21
     selenium: 20
     phosphorus: 18
@@ -157,7 +158,6 @@ nutrition:
     vitB12: 16
     vitE: 12
     thiamin: 12
-    niacin: 12
     zinc: 12
     iron: 11
     potassium: 10

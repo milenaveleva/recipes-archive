@@ -89,10 +89,10 @@ nutrition:
     fat_g: 9.8
     satFat_g: 0.8
     carbs_g: 47.3
-    fiber_g: 5.7
+    fiber_g: 5.8
     sugar_g: 4
     sodium_mg: 203
-    availableCarb_g: 41.6
+    availableCarb_g: 41.5
   glycemic:
     gi: 73
     gl: 30
@@ -100,13 +100,13 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 92
+    measuredGiPct: 93
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -115,28 +115,28 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 44.2
-    nr: 48.6
+    nrf: 44.4
+    nr: 48.8
     lim: 4.4
     penalties:
       satFat: 1.3
       freeSugar: 0.1
       sodium: 3
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "waxy potatoes"
         pct: 65
       - name: "vegetable oil"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 47
     vitB6: 44
     copper: 31
+    niacin: 23
     potassium: 23
     manganese: 18
-    niacin: 17
     thiamin: 16
     magnesium: 15
     pantothenicAcid: 12

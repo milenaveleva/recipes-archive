@@ -135,10 +135,10 @@ nutrition:
     energyKj: 2049
     protein_g: 16.9
     fat_g: 16.2
-    satFat_g: 4.7
+    satFat_g: 5.1
     carbs_g: 72.5
     fiber_g: 10.3
-    sugar_g: 3.7
+    sugar_g: 4.7
     sodium_mg: 481
     availableCarb_g: 62.1
   glycemic:
@@ -154,23 +154,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
-    nrf: 28.3
-    nr: 38.8
-    lim: 10.5
+    score: 5
+    band: moderate
+    nrf: 29.4
+    nr: 39
+    lim: 9.6
     penalties:
-      satFat: 6.2
+      satFat: 5.2
       freeSugar: 0.1
       sodium: 4.3
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "masa harina"
         pct: 47
@@ -179,10 +179,11 @@ nutrition:
       - name: "feta cheese"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 40
     manganese: 33
+    niacin: 30
     phosphorus: 30
     thiamin: 28
     magnesium: 27
@@ -196,7 +197,6 @@ nutrition:
     calcium: 18
     vitC: 17
     potassium: 16
-    niacin: 13
     vitE: 11
     pantothenicAcid: 10
     selenium: 10

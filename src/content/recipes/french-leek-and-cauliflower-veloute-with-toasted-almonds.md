@@ -134,7 +134,7 @@ nutrition:
     aromaticAdjustment: -0.18
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.4
     nr: 73.1
     lim: 12.8
@@ -151,7 +151,7 @@ nutrition:
       - name: "flaked almonds"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 66
     vitK: 62
@@ -163,13 +163,13 @@ nutrition:
     riboflavin: 19
     iron: 19
     magnesium: 19
+    niacin: 18
     pantothenicAcid: 18
     thiamin: 14
     potassium: 14
     vitA: 13
     choline: 13
     phosphorus: 12
-    niacin: 10
     calcium: 10
   processing:
     minimallyProcessedPct: 78.5

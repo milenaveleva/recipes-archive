@@ -226,16 +226,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 4
-    band: low
-    nrf: 28.6
-    nr: 36.2
+    score: 5
+    band: moderate
+    nrf: 28.8
+    nr: 36.4
     lim: 7.6
     penalties:
       satFat: 5.3
       freeSugar: 0.5
       sodium: 1.8
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 34
@@ -244,15 +244,15 @@ nutrition:
       - name: "whole-wheat bread rolls"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 78
     vitE: 64
     selenium: 59
     riboflavin: 47
     pantothenicAcid: 44
+    niacin: 40
     vitK: 29
-    niacin: 27
     phosphorus: 21
     manganese: 21
     potassium: 18
@@ -263,7 +263,7 @@ nutrition:
     choline: 14
     thiamin: 13
     folate: 13
-    vitA: 11
+    vitA: 12
     vitB12: 10
   processing:
     minimallyProcessedPct: 71.3

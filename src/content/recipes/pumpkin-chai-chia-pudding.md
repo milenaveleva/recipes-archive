@@ -145,8 +145,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.8
     nr: 39.8
     lim: 22.1
@@ -163,16 +163,16 @@ nutrition:
       - name: "coconut cream"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 65
     copper: 55
     vitA: 20
     magnesium: 19
+    niacin: 16
     phosphorus: 16
     zinc: 14
     iron: 13
-    niacin: 11
     calcium: 10
   processing:
     minimallyProcessedPct: 84.2

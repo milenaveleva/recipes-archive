@@ -221,12 +221,12 @@ nutrition:
     fat_g: 28
     satFat_g: 8
     carbs_g: 45.1
-    fiber_g: 3.9
+    fiber_g: 4.2
     sugar_g: 30.9
     sodium_mg: 178
-    availableCarb_g: 41.3
+    availableCarb_g: 41.1
   glycemic:
-    gi: 61
+    gi: 62
     gl: 25
     giBand: medium
     glBand: high
@@ -235,25 +235,25 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: D
-    points: 16
+    points: 15
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 4.3
-    nr: 27.3
+    score: 3
+    band: low
+    nrf: 4.5
+    nr: 27.6
     lim: 23.1
     penalties:
       satFat: 8.8
       freeSugar: 12.5
       sodium: 1.7
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "white chocolate"
         pct: 20
@@ -262,7 +262,7 @@ nutrition:
       - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 43
     vitE: 42
@@ -270,6 +270,7 @@ nutrition:
     phosphorus: 17
     selenium: 17
     magnesium: 16
+    niacin: 15
     iron: 14
     riboflavin: 13
     zinc: 13

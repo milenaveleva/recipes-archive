@@ -139,8 +139,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.8
     nr: 28.8
     lim: 9
@@ -148,7 +148,7 @@ nutrition:
       satFat: 6.2
       freeSugar: 1
       sodium: 1.7
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "bulgur"
         pct: 46
@@ -157,12 +157,12 @@ nutrition:
       - name: "gorgonzola cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 125
     manganese: 84
     copper: 78
-    niacin: 35
+    niacin: 54
     zinc: 35
     phosphorus: 30
     magnesium: 26

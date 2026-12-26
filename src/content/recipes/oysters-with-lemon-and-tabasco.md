@@ -64,29 +64,29 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.29
+    coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.7
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 78.6
-    nr: 104
-    lim: 25.4
+    nrf: 87.8
+    nr: 108.3
+    lim: 20.5
     penalties:
       satFat: 3
-      freeSugar: 6.9
+      freeSugar: 2
       sodium: 15.6
-    coverage: 0.29
+    coverage: 1
     energySources:
       - name: "oysters, shucked"
         pct: 91
       - name: "lemon juice"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 600
     copper: 159
@@ -94,10 +94,10 @@ nutrition:
     selenium: 126
     iron: 26
     manganese: 25
-    vitC: 21
+    vitC: 22
+    niacin: 20
     riboflavin: 16
     phosphorus: 12
-    niacin: 11
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 100

@@ -161,16 +161,16 @@ nutrition:
       - name: "tomatoes, chopped"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 201
     vitA: 68
     vitC: 34
     vitB6: 20
     copper: 19
+    niacin: 16
     manganese: 16
     potassium: 13
-    niacin: 12
     folate: 12
     riboflavin: 11
     thiamin: 10

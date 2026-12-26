@@ -171,8 +171,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20
     nr: 42.2
     lim: 22.2
@@ -180,7 +180,7 @@ nutrition:
       satFat: 15.3
       freeSugar: 0.3
       sodium: 6.6
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "gorgonzola"
         pct: 52
@@ -189,9 +189,10 @@ nutrition:
       - name: "slices whole-wheat sandwich bread"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 37
+    niacin: 29
     manganese: 25
     vitA: 22
     calcium: 21
@@ -205,7 +206,6 @@ nutrition:
     thiamin: 14
     vitB6: 14
     selenium: 14
-    niacin: 13
     vitE: 10
   processing:
     minimallyProcessedPct: 32.7

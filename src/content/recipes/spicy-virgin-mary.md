@@ -125,27 +125,28 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 9
-    band: excellent
-    nrf: 138.5
-    nr: 206.4
+    band: high
+    nrf: 139
+    nr: 206.9
     lim: 67.9
     penalties:
       satFat: 0.5
       freeSugar: 29.8
       sodium: 37.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "spiced tomato juice"
         pct: 83
       - name: "Worcestershire sauce"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 158
     thiamin: 17
     riboflavin: 13
     copper: 12
+    niacin: 11
     potassium: 11
     folate: 10
     manganese: 10

@@ -140,11 +140,12 @@ nutrition:
       - name: "tomatoes"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 15
     calcium: 15
     vitK: 13
+    niacin: 13
   processing:
     minimallyProcessedPct: 61.7
     ultraProcessedPct: 0

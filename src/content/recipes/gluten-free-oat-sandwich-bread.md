@@ -125,12 +125,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.6
     nr: 25.8
     lim: 8.2
@@ -138,7 +138,7 @@ nutrition:
       satFat: 1.2
       freeSugar: 4.4
       sodium: 2.6
-    coverage: 0.77
+    coverage: 1
     energySources:
       - name: "gluten-free oat flour"
         pct: 48
@@ -147,14 +147,15 @@ nutrition:
       - name: "millet flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 49
     selenium: 24
     phosphorus: 23
     copper: 20
     thiamin: 14
-    magnesium: 12
+    magnesium: 13
+    niacin: 10
     calcium: 10
     zinc: 10
   processing:

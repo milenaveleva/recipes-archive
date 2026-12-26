@@ -139,40 +139,40 @@ nutrition:
     fat_g: 4.1
     satFat_g: 0.5
     carbs_g: 50.9
-    fiber_g: 6.9
+    fiber_g: 8.9
     sugar_g: 7.6
     sodium_mg: 565
-    availableCarb_g: 44
+    availableCarb_g: 42
   glycemic:
-    gi: 45
-    gl: 20
+    gi: 46
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 68
+    measuredGiPct: 71
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 42.6
-    nr: 53.3
-    lim: 10.7
+    nrf: 53.1
+    nr: 63.6
+    lim: 10.5
     penalties:
-      satFat: 1.2
+      satFat: 1
       freeSugar: 0.4
       sodium: 9.1
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "quinoa"
         pct: 56
@@ -181,21 +181,22 @@ nutrition:
       - name: "canned sweet corn"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 52
     copper: 49
     magnesium: 29
     folate: 25
     phosphorus: 24
+    niacin: 22
     iron: 22
+    vitC: 21
     thiamin: 21
     zinc: 18
     vitB6: 17
     riboflavin: 16
     potassium: 16
-    vitE: 10
-    niacin: 10
+    vitE: 14
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 80.8

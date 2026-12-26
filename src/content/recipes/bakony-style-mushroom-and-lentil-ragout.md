@@ -168,34 +168,35 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 7
-    band: high
-    nrf: 46.8
-    nr: 53.9
-    lim: 7.2
+    score: 6
+    band: moderate
+    nrf: 47
+    nr: 54.1
+    lim: 7.1
     penalties:
       satFat: 1.6
       freeSugar: 0.2
       sodium: 5.4
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "brown lentils"
         pct: 64
       - name: "extra virgin olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 90
     manganese: 70
     vitK: 64
+    niacin: 52
     folate: 49
     thiamin: 44
     pantothenicAcid: 40
@@ -204,14 +205,13 @@ nutrition:
     selenium: 33
     iron: 30
     zinc: 30
-    niacin: 27
     vitB6: 27
     phosphorus: 26
     potassium: 20
     choline: 17
     vitE: 14
     magnesium: 14
-    vitA: 10
+    vitA: 11
   processing:
     minimallyProcessedPct: 93.9
     ultraProcessedPct: 4.1

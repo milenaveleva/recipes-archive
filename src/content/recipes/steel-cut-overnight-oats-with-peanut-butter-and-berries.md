@@ -101,10 +101,10 @@ nutrition:
     energyKj: 1922
     protein_g: 13.8
     fat_g: 18.2
-    satFat_g: 2.6
+    satFat_g: 3.1
     carbs_g: 63.6
     fiber_g: 11.1
-    sugar_g: 18.4
+    sugar_g: 18.9
     sodium_mg: 104
     availableCarb_g: 52.5
   glycemic:
@@ -116,26 +116,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 88
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.9
-    nr: 45
-    lim: 10.1
+    nrf: 36.2
+    nr: 45.3
+    lim: 9.1
     penalties:
-      satFat: 3.4
-      freeSugar: 5.8
+      satFat: 3.3
+      freeSugar: 4.8
       sodium: 1
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "steel-cut oats"
         pct: 44
@@ -144,17 +144,17 @@ nutrition:
       - name: "honey"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 121
     copper: 52
     vitC: 49
     selenium: 48
+    niacin: 39
     magnesium: 35
     phosphorus: 28
-    niacin: 25
     zinc: 24
-    vitE: 19
+    vitE: 20
     thiamin: 19
     iron: 19
     folate: 14

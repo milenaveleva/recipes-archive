@@ -69,25 +69,25 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 1
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -14.6
-    nr: 21.7
+    nrf: -11.5
+    nr: 24.7
     lim: 36.2
     penalties:
       satFat: 0
       freeSugar: 35.8
       sodium: 0.4
-    coverage: 0.22
+    coverage: 1
     energySources:
       - name: "wild blueberry juice"
         pct: 98
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 14
   processing:

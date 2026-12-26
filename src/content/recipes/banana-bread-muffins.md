@@ -151,8 +151,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 11.4
     nr: 23
     lim: 11.7
@@ -169,12 +169,13 @@ nutrition:
       - name: "toasted pecans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 55
     copper: 25
     vitE: 20
     vitB6: 16
+    niacin: 14
     magnesium: 14
     thiamin: 12
     phosphorus: 11

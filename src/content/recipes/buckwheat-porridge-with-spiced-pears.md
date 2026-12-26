@@ -156,7 +156,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33
     nr: 39
@@ -174,12 +174,12 @@ nutrition:
       - name: "firm pears"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 74
     manganese: 74
     magnesium: 51
-    niacin: 29
+    niacin: 41
     riboflavin: 26
     phosphorus: 26
     vitE: 22

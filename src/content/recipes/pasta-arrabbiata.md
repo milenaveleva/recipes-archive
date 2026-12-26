@@ -252,21 +252,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.41
   balance:
     score: 7
-    band: high
-    nrf: 64.6
-    nr: 70.4
+    band: moderate
+    nrf: 69.3
+    nr: 75.2
     lim: 5.9
     penalties:
       satFat: 0.3
       freeSugar: 1.1
       sodium: 4.5
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "brown rice rotini"
         pct: 64
@@ -275,21 +275,21 @@ nutrition:
       - name: "red onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 121
     vitC: 90
     copper: 67
+    niacin: 42
+    vitE: 38
     iron: 38
+    magnesium: 38
     vitB6: 37
-    vitE: 35
     manganese: 34
     vitA: 33
     potassium: 29
-    niacin: 28
     thiamin: 22
     riboflavin: 22
-    magnesium: 20
     pantothenicAcid: 18
     folate: 16
     calcium: 13

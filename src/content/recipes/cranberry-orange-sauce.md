@@ -99,7 +99,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -3.6
     nr: 34.7
@@ -117,7 +117,7 @@ nutrition:
       - name: "freshly squeezed orange juice"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 10
   processing:

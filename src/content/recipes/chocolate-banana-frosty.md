@@ -111,8 +111,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.5
     nr: 31.2
     lim: 13.7
@@ -129,13 +129,14 @@ nutrition:
       - name: "cocoa powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 66
     manganese: 50
     vitB6: 28
     magnesium: 23
     potassium: 15
+    niacin: 14
     phosphorus: 14
     thiamin: 13
     vitC: 11

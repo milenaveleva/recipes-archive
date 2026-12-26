@@ -87,14 +87,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 79.1
+    nrf: 79.8
+    nr: 80.5
     lim: 0.6
     penalties:
       satFat: 0.5
       freeSugar: 0
       sodium: 0.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "mango"
         pct: 28
@@ -103,7 +103,7 @@ nutrition:
       - name: "frozen banana"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 157
     manganese: 85
@@ -112,12 +112,12 @@ nutrition:
     folate: 44
     pantothenicAcid: 31
     potassium: 30
-    vitE: 25
-    magnesium: 25
-    niacin: 21
+    vitE: 28
+    niacin: 28
+    magnesium: 27
     riboflavin: 20
     iron: 16
-    vitA: 13
+    vitA: 14
     thiamin: 13
     vitK: 11
   processing:

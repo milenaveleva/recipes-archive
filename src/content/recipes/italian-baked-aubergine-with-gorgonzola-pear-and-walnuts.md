@@ -122,8 +122,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.3
     nr: 35.2
     lim: 16
@@ -131,7 +131,7 @@ nutrition:
       satFat: 10.6
       freeSugar: 2.2
       sodium: 3.2
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "gorgonzola or other blue cheese"
         pct: 32
@@ -140,13 +140,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 45
     manganese: 40
+    niacin: 26
     riboflavin: 18
     phosphorus: 16
-    niacin: 15
     pantothenicAcid: 15
     vitB6: 15
     folate: 14

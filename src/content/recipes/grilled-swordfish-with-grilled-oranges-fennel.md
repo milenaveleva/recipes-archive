@@ -143,15 +143,15 @@ nutrition:
     aromaticAdjustment: -0.02
   balance:
     score: 7
-    band: high
-    nrf: 58.4
-    nr: 66.1
+    band: moderate
+    nrf: 58.5
+    nr: 66.2
     lim: 7.7
     penalties:
       satFat: 4
       freeSugar: 0
       sodium: 3.7
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "swordfish steaks"
         pct: 63
@@ -160,10 +160,11 @@ nutrition:
       - name: "navel oranges"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 42
     vitC: 34
+    niacin: 32
     potassium: 18
     magnesium: 14
   processing:

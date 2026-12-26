@@ -106,8 +106,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.8
     nr: 33.7
     lim: 7.9
@@ -122,11 +122,12 @@ nutrition:
       - name: "plant-based yogurt"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 28
     thiamin: 16
     manganese: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 75.8
     ultraProcessedPct: 24.2

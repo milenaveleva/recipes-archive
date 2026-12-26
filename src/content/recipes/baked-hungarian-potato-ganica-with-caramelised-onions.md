@@ -124,7 +124,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.4
     nr: 40.3
@@ -142,15 +142,15 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 29
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 106
     copper: 65
     vitB6: 55
     vitC: 52
+    niacin: 49
     magnesium: 34
     thiamin: 33
-    niacin: 32
     phosphorus: 29
     potassium: 29
     iron: 25

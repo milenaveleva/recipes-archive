@@ -98,7 +98,7 @@ nutrition:
     aromaticAdjustment: -0.15
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.3
     nr: 77.8
     lim: 14.5
@@ -113,14 +113,14 @@ nutrition:
       - name: "green tomatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 34
     thiamin: 29
     selenium: 24
     copper: 22
+    niacin: 19
     vitK: 14
-    niacin: 14
     vitB6: 14
     folate: 14
     phosphorus: 12

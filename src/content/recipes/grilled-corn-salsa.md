@@ -92,7 +92,7 @@ nutrition:
     energyKj: 208
     protein_g: 0.9
     fat_g: 3.4
-    satFat_g: 0.4
+    satFat_g: 0.5
     carbs_g: 4.8
     fiber_g: 1.1
     sugar_g: 2.5
@@ -111,23 +111,23 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.46
+    coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 8
     band: high
-    nrf: 70.6
-    nr: 80.2
-    lim: 9.6
+    nrf: 79.5
+    nr: 84.9
+    lim: 5.4
     penalties:
-      satFat: 9.2
+      satFat: 5
       freeSugar: 0.2
       sodium: 0.2
-    coverage: 0.46
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 53
@@ -136,9 +136,9 @@ nutrition:
       - name: "poblano pepper"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 23
+    vitC: 24
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

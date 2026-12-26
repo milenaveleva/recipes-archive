@@ -144,8 +144,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.4
     nr: 35.8
     lim: 17.3
@@ -162,7 +162,7 @@ nutrition:
       - name: "feta"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 178
     manganese: 123
@@ -171,6 +171,7 @@ nutrition:
     riboflavin: 48
     vitB6: 36
     vitB12: 35
+    niacin: 33
     vitE: 31
     zinc: 30
     vitA: 28
@@ -184,7 +185,6 @@ nutrition:
     selenium: 16
     potassium: 15
     choline: 13
-    niacin: 11
   processing:
     minimallyProcessedPct: 80
     ultraProcessedPct: 0

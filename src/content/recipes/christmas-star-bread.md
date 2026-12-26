@@ -70,30 +70,30 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -1.2
-    nr: 10.1
+    nrf: -0.1
+    nr: 11.2
     lim: 11.3
     penalties:
       satFat: 8.9
       freeSugar: 0.1
       sodium: 2.3
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "puff pastry"
         pct: 95
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 35
+    niacin: 25
     thiamin: 24
     folate: 23
-    niacin: 19
     riboflavin: 17
     manganese: 16
     iron: 11

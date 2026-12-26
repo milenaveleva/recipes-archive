@@ -121,10 +121,10 @@ nutrition:
     fat_g: 13.6
     satFat_g: 3.2
     carbs_g: 43.7
-    fiber_g: 4.1
-    sugar_g: 22.4
+    fiber_g: 4.5
+    sugar_g: 22.6
     sodium_mg: 4
-    availableCarb_g: 39.4
+    availableCarb_g: 39
   glycemic:
     gi: 58
     gl: 23
@@ -132,28 +132,28 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 89
   nutriScore:
     grade: C
     points: 3
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 27.1
-    nr: 42.4
-    lim: 15.3
+    score: 5
+    band: moderate
+    nrf: 27.8
+    nr: 42.9
+    lim: 15.2
     penalties:
       satFat: 5.4
-      freeSugar: 9.8
+      freeSugar: 9.7
       sodium: 0.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 32
@@ -162,12 +162,13 @@ nutrition:
       - name: "brown rice flour"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 61
     manganese: 45
     vitE: 15
     copper: 14
+    niacin: 12
     magnesium: 11
   processing:
     minimallyProcessedPct: 100

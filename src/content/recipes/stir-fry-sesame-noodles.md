@@ -208,7 +208,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.45
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.6
     nr: 56.2
@@ -226,7 +226,7 @@ nutrition:
       - name: "coconut aminos"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 146
     vitK: 111
@@ -236,6 +236,7 @@ nutrition:
     magnesium: 37
     copper: 32
     vitB6: 31
+    niacin: 30
     pantothenicAcid: 22
     potassium: 22
     riboflavin: 20
@@ -245,7 +246,6 @@ nutrition:
     phosphorus: 15
     zinc: 15
     calcium: 13
-    niacin: 12
     choline: 11
   processing:
     minimallyProcessedPct: 85.7

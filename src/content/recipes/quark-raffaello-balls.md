@@ -57,39 +57,39 @@ nutrition:
     fat_g: 7
     satFat_g: 4.6
     carbs_g: 2.9
-    fiber_g: 1
+    fiber_g: 1.4
     sugar_g: 1.8
     sodium_mg: 8
-    availableCarb_g: 1.9
+    availableCarb_g: 1.7
   glycemic:
-    gi: 32
+    gi: 35
     gl: 1
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 43
+    measuredGiPct: 48
   nutriScore:
     grade: D
-    points: 15
+    points: 13
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -1.5
-    nr: 28.1
+    nrf: 0.1
+    nr: 29.7
     lim: 29.6
     penalties:
       satFat: 27.2
       freeSugar: 2
       sodium: 0.4
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "desiccated coconut"
         pct: 47
@@ -98,7 +98,7 @@ nutrition:
       - name: "blanched almonds"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

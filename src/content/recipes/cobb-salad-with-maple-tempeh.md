@@ -212,7 +212,7 @@ nutrition:
     energyKj: 2048
     protein_g: 16.8
     fat_g: 35.2
-    satFat_g: 10.8
+    satFat_g: 11
     carbs_g: 33.6
     fiber_g: 10.4
     sugar_g: 13.1
@@ -231,23 +231,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.9
-    nr: 53.7
-    lim: 20.7
+    nrf: 35.3
+    nr: 54.6
+    lim: 19.3
     penalties:
-      satFat: 12.7
+      satFat: 11.2
       freeSugar: 1.8
       sodium: 6.2
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 24
@@ -256,23 +256,23 @@ nutrition:
       - name: "plant-based feta"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 133
     copper: 59
     manganese: 59
-    vitA: 57
+    vitA: 58
     folate: 49
-    vitE: 36
+    niacin: 40
+    vitE: 37
     riboflavin: 35
     magnesium: 27
     vitB6: 25
     phosphorus: 24
-    niacin: 23
     iron: 23
     potassium: 21
+    vitC: 20
     thiamin: 20
-    vitC: 16
     pantothenicAcid: 16
     zinc: 16
     calcium: 11

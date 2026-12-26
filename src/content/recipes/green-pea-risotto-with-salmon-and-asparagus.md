@@ -183,8 +183,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.6
     nr: 33
     lim: 17.4
@@ -201,11 +201,11 @@ nutrition:
       - name: "salmon fillet"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 147
+    niacin: 124
     vitB12: 105
-    niacin: 87
     vitB6: 69
     vitE: 61
     thiamin: 59

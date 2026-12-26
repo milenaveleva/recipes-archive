@@ -133,22 +133,22 @@ nutrition:
     points: 14
     category: beverage
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -1.5
-    nr: 20.6
+    nrf: -1.3
+    nr: 20.7
     lim: 22.1
     penalties:
       satFat: 1.8
       freeSugar: 18.7
       sodium: 1.6
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "oat milk"
         pct: 43
@@ -157,7 +157,7 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 22
     vitB6: 17

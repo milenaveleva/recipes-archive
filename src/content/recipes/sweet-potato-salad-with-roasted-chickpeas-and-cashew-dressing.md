@@ -184,7 +184,7 @@ nutrition:
     aromaticAdjustment: -0.03
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.1
     nr: 58.2
     lim: 6.1
@@ -201,7 +201,7 @@ nutrition:
       - name: "chickpeas"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 96
     copper: 93
@@ -214,13 +214,13 @@ nutrition:
     vitC: 26
     pantothenicAcid: 25
     zinc: 23
+    niacin: 22
     iron: 22
     phosphorus: 22
     vitE: 18
     potassium: 16
     riboflavin: 14
     selenium: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 1

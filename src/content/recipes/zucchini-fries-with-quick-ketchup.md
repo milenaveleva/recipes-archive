@@ -193,21 +193,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.9
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
     score: 8
     band: high
-    nrf: 69
-    nr: 78.6
+    nrf: 76.4
+    nr: 86
     lim: 9.6
     penalties:
       satFat: 0.8
       freeSugar: 7.2
       sodium: 1.6
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "chickpea breadcrumbs"
         pct: 45
@@ -216,18 +216,18 @@ nutrition:
       - name: "ground golden flaxseeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 58
     vitC: 49
+    niacin: 40
     iron: 39
+    magnesium: 39
+    potassium: 35
+    vitE: 33
     manganese: 33
     selenium: 31
-    vitE: 30
-    potassium: 28
     vitB6: 26
-    niacin: 23
-    magnesium: 23
     riboflavin: 20
     vitK: 16
     thiamin: 13

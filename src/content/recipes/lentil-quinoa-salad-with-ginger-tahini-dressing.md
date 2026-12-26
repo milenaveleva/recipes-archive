@@ -207,7 +207,7 @@ nutrition:
     aromaticAdjustment: -0.17
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 53.9
     nr: 61.8
     lim: 7.9
@@ -224,7 +224,7 @@ nutrition:
       - name: "hemp seeds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 123
     copper: 103
@@ -232,12 +232,12 @@ nutrition:
     magnesium: 53
     thiamin: 49
     phosphorus: 49
+    niacin: 47
     folate: 45
     riboflavin: 43
     zinc: 39
     vitC: 34
     iron: 30
-    niacin: 24
     selenium: 24
     vitB6: 21
     potassium: 19

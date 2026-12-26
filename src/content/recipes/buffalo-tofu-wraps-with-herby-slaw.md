@@ -143,16 +143,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 7
-    band: high
-    nrf: 47.4
-    nr: 64.3
+    score: 6
+    band: moderate
+    nrf: 48.1
+    nr: 64.9
     lim: 16.8
     penalties:
       satFat: 6.3
       freeSugar: 0.4
       sodium: 10.1
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "extra firm tofu"
         pct: 44
@@ -161,23 +161,23 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 106
     selenium: 105
     copper: 95
     manganese: 92
     thiamin: 74
+    niacin: 67
     phosphorus: 49
     folate: 43
     vitK: 41
-    magnesium: 40
+    magnesium: 41
     zinc: 39
     iron: 38
     riboflavin: 35
-    niacin: 27
     vitB6: 27
-    vitC: 23
+    vitC: 24
     potassium: 16
     vitE: 12
   processing:

@@ -55,8 +55,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 86.8
     nr: 88.6
     lim: 1.8
@@ -69,7 +69,7 @@ nutrition:
       - name: "sweet potatoes"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 23
     vitC: 10

@@ -191,8 +191,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.43
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24
     nr: 38.2
     lim: 14.2
@@ -209,11 +209,11 @@ nutrition:
       - name: "prawns"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 156
+    niacin: 123
     vitE: 92
-    niacin: 74
     magnesium: 71
     copper: 67
     vitB6: 43

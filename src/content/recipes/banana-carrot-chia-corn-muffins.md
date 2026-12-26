@@ -120,7 +120,7 @@ nutrition:
     satFat_g: 1.2
     carbs_g: 31.3
     fiber_g: 2.3
-    sugar_g: 9.5
+    sugar_g: 9.6
     sodium_mg: 162
     availableCarb_g: 29
   glycemic:
@@ -136,22 +136,22 @@ nutrition:
     points: 6
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 11
+    score: 4
+    band: low
+    nrf: 11.8
     nr: 23.8
-    lim: 12.8
+    lim: 12
     penalties:
       satFat: 2.5
-      freeSugar: 7.2
+      freeSugar: 6.5
       sodium: 3
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 33
@@ -160,10 +160,11 @@ nutrition:
       - name: "fine cornmeal"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 34
     vitE: 13
+    niacin: 12
     vitB6: 12
     copper: 10
   processing:

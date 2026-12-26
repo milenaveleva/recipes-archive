@@ -80,20 +80,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0
+    score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 15.6
-    nr: 31.1
+    score: 4
+    band: low
+    nrf: 16.5
+    nr: 32
     lim: 15.5
     penalties:
       satFat: 8.8
       freeSugar: 5.6
       sodium: 1.1
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
         pct: 40
@@ -102,21 +102,22 @@ nutrition:
       - name: "oat milk"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 132
-    vitE: 101
+    vitE: 102
     copper: 56
     vitC: 48
+    niacin: 46
     folate: 26
+    magnesium: 25
     thiamin: 24
     phosphorus: 24
-    magnesium: 23
     pantothenicAcid: 22
+    vitA: 21
     potassium: 20
     iron: 18
     vitK: 17
-    vitA: 14
     zinc: 14
     vitB6: 12
     calcium: 11

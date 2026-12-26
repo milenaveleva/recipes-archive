@@ -137,8 +137,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.6
     nr: 32.7
     lim: 5.1
@@ -155,12 +155,12 @@ nutrition:
       - name: "marinara sauce"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 66
+    niacin: 27
     selenium: 25
     vitE: 23
-    niacin: 21
     vitK: 13
     vitB12: 13
     riboflavin: 12

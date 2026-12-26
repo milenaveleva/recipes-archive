@@ -112,7 +112,7 @@ nutrition:
     fiber_g: 15.7
     sugar_g: 76.7
     sodium_mg: 343
-    availableCarb_g: 133.5
+    availableCarb_g: 133.4
   glycemic:
     gi: 60
     gl: 80
@@ -132,8 +132,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.1
     nr: 22.3
     lim: 17.2
@@ -150,7 +150,7 @@ nutrition:
       - name: "dark chocolate"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 230
     manganese: 217
@@ -159,6 +159,7 @@ nutrition:
     magnesium: 67
     iron: 64
     vitE: 57
+    niacin: 55
     zinc: 55
     thiamin: 36
     riboflavin: 33
@@ -167,7 +168,6 @@ nutrition:
     pantothenicAcid: 29
     choline: 29
     calcium: 28
-    niacin: 27
     vitB12: 21
     folate: 20
     potassium: 20

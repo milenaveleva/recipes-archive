@@ -76,8 +76,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.3
     nr: 34
     lim: 4.6
@@ -92,16 +92,16 @@ nutrition:
       - name: "all-purpose potatoes"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 44
     vitB6: 43
     copper: 31
     vitE: 28
     potassium: 23
+    niacin: 21
     vitK: 19
     manganese: 17
-    niacin: 16
     thiamin: 14
     pantothenicAcid: 14
     magnesium: 14

@@ -123,8 +123,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.3
     nr: 56.9
     lim: 25.6
@@ -141,8 +141,9 @@ nutrition:
       - name: "whole-wheat breadcrumbs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 73
     manganese: 70
     calcium: 69
     vitK: 65
@@ -157,7 +158,6 @@ nutrition:
     vitE: 31
     vitC: 29
     thiamin: 29
-    niacin: 29
     pantothenicAcid: 29
     magnesium: 29
     folate: 26

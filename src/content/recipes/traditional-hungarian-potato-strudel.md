@@ -110,8 +110,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.8
     nr: 36.1
     lim: 5.3
@@ -128,15 +128,15 @@ nutrition:
       - name: "sheets whole-wheat filo pastry"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 48
     vitC: 47
     copper: 44
     manganese: 41
+    niacin: 32
     potassium: 24
     thiamin: 21
-    niacin: 19
     phosphorus: 19
     magnesium: 18
     vitE: 17

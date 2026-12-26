@@ -212,7 +212,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
@@ -220,7 +220,7 @@ nutrition:
     aromaticAdjustment: -0.32
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.9
     nr: 51.5
     lim: 0.6
@@ -228,7 +228,7 @@ nutrition:
       satFat: 0.2
       freeSugar: 0
       sodium: 0.4
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "cassava flour"
         pct: 35
@@ -237,17 +237,17 @@ nutrition:
       - name: "potato starch"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 69
     vitB6: 46
     copper: 45
     manganese: 39
     potassium: 31
+    niacin: 27
     magnesium: 24
     thiamin: 21
     iron: 20
-    niacin: 19
     phosphorus: 18
     vitA: 17
     pantothenicAcid: 17

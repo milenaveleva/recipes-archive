@@ -158,13 +158,13 @@ nutrition:
       - name: "ricotta"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 97
     manganese: 86
+    niacin: 56
     copper: 56
     magnesium: 40
-    niacin: 37
     phosphorus: 36
     zinc: 36
     vitK: 35

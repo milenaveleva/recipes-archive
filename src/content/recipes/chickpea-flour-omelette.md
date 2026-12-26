@@ -146,7 +146,7 @@ nutrition:
     aromaticAdjustment: -0.5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.4
     nr: 57.4
     lim: 2.9
@@ -163,13 +163,14 @@ nutrition:
       - name: "onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 98
     folate: 68
     thiamin: 61
     copper: 56
     manganese: 55
+    niacin: 25
     magnesium: 25
     vitB6: 21
     iron: 20
@@ -179,7 +180,6 @@ nutrition:
     vitA: 11
     vitE: 11
     riboflavin: 11
-    niacin: 11
     pantothenicAcid: 11
   processing:
     minimallyProcessedPct: 100

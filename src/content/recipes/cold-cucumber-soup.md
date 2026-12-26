@@ -106,8 +106,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20
     nr: 27.1
     lim: 7.1
@@ -124,7 +124,7 @@ nutrition:
       - name: "cucumbers"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 97
     vitK: 54
@@ -138,6 +138,7 @@ nutrition:
     iron: 18
     vitB6: 15
     selenium: 14
+    niacin: 12
     potassium: 12
   processing:
     minimallyProcessedPct: 100

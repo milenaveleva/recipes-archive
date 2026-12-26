@@ -197,14 +197,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 63.9
+    nrf: 41.7
+    nr: 64.4
     lim: 22.6
     penalties:
       satFat: 14.6
       freeSugar: 1.2
       sodium: 6.8
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "balls mozzarella"
         pct: 49
@@ -213,11 +213,12 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 99
     vitB12: 89
     manganese: 79
+    niacin: 65
     riboflavin: 62
     vitA: 51
     copper: 50
@@ -227,10 +228,9 @@ nutrition:
     vitB6: 45
     phosphorus: 44
     selenium: 39
-    vitE: 35
+    vitE: 38
     thiamin: 34
     folate: 31
-    niacin: 30
     pantothenicAcid: 30
     magnesium: 28
     iron: 27

@@ -178,7 +178,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
@@ -186,15 +186,15 @@ nutrition:
     aromaticAdjustment: -0.25
   balance:
     score: 7
-    band: high
-    nrf: 49.1
-    nr: 56.9
+    band: moderate
+    nrf: 49.2
+    nr: 57.1
     lim: 7.8
     penalties:
       satFat: 1.6
       freeSugar: 0.3
       sodium: 5.9
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 67
@@ -203,12 +203,13 @@ nutrition:
       - name: "nutritional yeast"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 136
     thiamin: 85
     folate: 58
     copper: 55
+    niacin: 38
     phosphorus: 26
     zinc: 25
     iron: 24
@@ -219,11 +220,10 @@ nutrition:
     vitK: 17
     vitB12: 17
     calcium: 17
+    vitC: 16
     potassium: 16
-    vitC: 15
     choline: 15
     selenium: 15
-    niacin: 14
   processing:
     minimallyProcessedPct: 83.7
     ultraProcessedPct: 0

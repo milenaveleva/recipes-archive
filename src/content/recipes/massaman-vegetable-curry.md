@@ -347,7 +347,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.4
     nr: 50.5
@@ -365,13 +365,13 @@ nutrition:
       - name: "peanut butter"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 175
     vitC: 88
     copper: 73
+    niacin: 68
     vitB6: 58
-    niacin: 52
     thiamin: 45
     magnesium: 44
     iron: 35

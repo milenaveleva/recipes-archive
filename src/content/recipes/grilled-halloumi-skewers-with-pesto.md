@@ -113,8 +113,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.7
     nr: 48.2
     lim: 30.6
@@ -131,7 +131,7 @@ nutrition:
       - name: "basil pesto"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 72
     phosphorus: 61
@@ -139,6 +139,7 @@ nutrition:
     selenium: 48
     vitE: 41
     zinc: 36
+    niacin: 35
     vitK: 32
     riboflavin: 32
     vitA: 31

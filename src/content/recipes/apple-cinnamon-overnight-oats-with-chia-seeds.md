@@ -149,7 +149,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.1
     nr: 35.7
@@ -167,11 +167,12 @@ nutrition:
       - name: "pecans"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 150
     manganese: 104
     magnesium: 61
+    niacin: 40
     phosphorus: 38
     iron: 36
     thiamin: 35
@@ -183,7 +184,6 @@ nutrition:
     pantothenicAcid: 20
     selenium: 20
     folate: 18
-    niacin: 16
     calcium: 15
   processing:
     minimallyProcessedPct: 87.9

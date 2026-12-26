@@ -157,7 +157,7 @@ nutrition:
     aromaticAdjustment: -0.36
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.2
     nr: 70.7
     lim: 13.4
@@ -174,12 +174,13 @@ nutrition:
       - name: "celeriac"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 65
     copper: 64
     manganese: 51
     vitK: 37
+    niacin: 29
     vitB6: 28
     vitA: 27
     thiamin: 25
@@ -190,7 +191,6 @@ nutrition:
     potassium: 17
     vitE: 16
     riboflavin: 16
-    niacin: 13
     magnesium: 13
     pantothenicAcid: 11
   processing:

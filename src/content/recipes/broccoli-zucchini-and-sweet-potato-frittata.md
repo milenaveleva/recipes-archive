@@ -162,8 +162,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 95.4
     nr: 111
     lim: 15.5
@@ -180,7 +180,7 @@ nutrition:
       - name: "Danish feta"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 121
     selenium: 39
@@ -191,6 +191,7 @@ nutrition:
     vitE: 28
     pantothenicAcid: 26
     vitB12: 25
+    niacin: 22
     vitB6: 21
     phosphorus: 18
     copper: 18

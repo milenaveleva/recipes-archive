@@ -102,16 +102,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.3
-    nr: 49.9
+    nrf: 34.4
+    nr: 50
     lim: 15.6
     penalties:
       satFat: 2.7
       freeSugar: 11.7
       sodium: 1.2
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 48
@@ -120,7 +120,7 @@ nutrition:
       - name: "fruit spread"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 23
     manganese: 19

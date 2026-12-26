@@ -86,7 +86,7 @@ nutrition:
     energyKj: 673
     protein_g: 5.1
     fat_g: 9.8
-    satFat_g: 2.4
+    satFat_g: 2.5
     carbs_g: 13.7
     fiber_g: 9.3
     sugar_g: 1.9
@@ -105,22 +105,22 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.58
+    coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 46
-    nr: 61.1
-    lim: 15.1
+    nrf: 51.4
+    nr: 61.2
+    lim: 9.8
     penalties:
-      satFat: 13
+      satFat: 7.7
       freeSugar: 0
       sodium: 2.1
-    coverage: 0.58
+    coverage: 1
     energySources:
       - name: "Yukon Gold potatoes"
         pct: 29
@@ -129,12 +129,12 @@ nutrition:
       - name: "Gruyère"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 17
+    niacin: 15
     vitC: 13
     vitE: 13
-    niacin: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 47.4

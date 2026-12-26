@@ -105,7 +105,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.9
     nr: 67.7
     lim: 12.8
@@ -122,7 +122,7 @@ nutrition:
       - name: "raspberries"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 103
     vitC: 98
@@ -132,8 +132,8 @@ nutrition:
     potassium: 44
     pantothenicAcid: 38
     riboflavin: 32
+    niacin: 31
     folate: 26
-    niacin: 23
     thiamin: 19
     iron: 17
     phosphorus: 15

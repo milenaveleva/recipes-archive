@@ -104,7 +104,7 @@ nutrition:
       - name: "pink grapefruit"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 88
     pantothenicAcid: 33
@@ -113,11 +113,11 @@ nutrition:
     vitB6: 18
     vitA: 16
     potassium: 15
+    niacin: 14
     vitK: 13
     riboflavin: 13
     vitE: 12
     thiamin: 12
-    niacin: 11
     magnesium: 10
   processing:
     minimallyProcessedPct: 100

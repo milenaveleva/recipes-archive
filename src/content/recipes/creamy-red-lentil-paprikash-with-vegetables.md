@@ -160,7 +160,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
@@ -168,28 +168,29 @@ nutrition:
     aromaticAdjustment: -0.26
   balance:
     score: 7
-    band: high
-    nrf: 53
-    nr: 61.6
-    lim: 8.6
+    band: moderate
+    nrf: 53.3
+    nr: 61.8
+    lim: 8.5
     penalties:
       satFat: 1.8
       freeSugar: 0.2
       sodium: 6.5
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "red lentils"
         pct: 67
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 84
     vitK: 70
     manganese: 69
-    vitA: 42
+    vitA: 43
     vitC: 40
+    niacin: 33
     iron: 31
     thiamin: 27
     zinc: 25
@@ -200,7 +201,6 @@ nutrition:
     vitE: 14
     magnesium: 14
     riboflavin: 12
-    niacin: 11
   processing:
     minimallyProcessedPct: 93.5
     ultraProcessedPct: 4.2

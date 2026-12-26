@@ -20,7 +20,9 @@ import {
   UPF_ALARM_PCT,
   giEstimateLabel,
   NUTRI_LOW_DATA_COVERAGE,
+  BALANCE_LOW_DATA_COVERAGE,
 } from './recipe';
+import { balanceBandOf } from '../core/balance';
 import { glBandOf, DEFAULT_GL_BASIS } from '../core/gi';
 
 describe('formatIngredientAmount (display unit ≠ calc basis)', () => {
@@ -364,6 +366,25 @@ describe('buildScoreDials', () => {
     expect(ok.caption).toBe('Grade B');
     expect(ok.blurb).not.toContain('Low data');
     expect(NUTRI_LOW_DATA_COVERAGE).toBe(0.9);
+  });
+
+  it('flags a low-data nutrient density (energy coverage < 0.9) in caption and tooltip', () => {
+    const [, , , low] = buildScoreDials({ balance: { score: 6, band: 'moderate', coverage: 0.6 } });
+    expect(low.caption).toBe('Moderate nutrient density · low data');
+    expect(low.blurb).toContain('Low data: only 60%');
+    const [, , , ok] = buildScoreDials({ balance: { score: 6, band: 'moderate', coverage: 0.95 } });
+    expect(ok.caption).toBe('Moderate nutrient density');
+    expect(ok.blurb).not.toContain('Low data');
+    expect(BALANCE_LOW_DATA_COVERAGE).toBe(0.9);
+  });
+
+  it('colours every nutrient-density score as its band word reads (high/excellent green, moderate amber, low/poor red)', () => {
+    const toneOfBand = { excellent: 'good', high: 'good', moderate: 'mid', low: 'bad', poor: 'bad' } as const;
+    for (let score = 1; score <= 10; score++) {
+      const band = balanceBandOf(score);
+      const [, , , dial] = buildScoreDials({ balance: { score, band } });
+      expect(dial.tone, `score ${score} (${band})`).toBe(toneOfBand[band]);
+    }
   });
 
   it('captions inflammation by its band, and omits captions for absent scores', () => {

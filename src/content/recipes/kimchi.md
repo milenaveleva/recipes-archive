@@ -164,20 +164,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.9
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
+    score: 10
     band: excellent
-    nrf: 135.6
-    nr: 214.6
+    nrf: 173.5
+    nr: 252.4
     lim: 79
     penalties:
       satFat: 1.4
       freeSugar: 2.6
       sodium: 75
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "napa cabbage"
         pct: 48
@@ -186,7 +186,7 @@ nutrition:
       - name: "honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 95.7
     ultraProcessedPct: 0

@@ -161,16 +161,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 1.7
-    nr: 19
+    score: 3
+    band: low
+    nrf: 2.2
+    nr: 19.6
     lim: 17.3
     penalties:
       satFat: 8.6
       freeSugar: 7.4
       sodium: 1.4
-    coverage: 0.66
+    coverage: 1
     energySources:
       - name: "shortcrust pastry dough"
         pct: 62
@@ -179,7 +179,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 12
     vitC: 10

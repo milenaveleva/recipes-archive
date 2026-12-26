@@ -94,7 +94,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.9
     nr: 76.9
     lim: 12.9
@@ -111,7 +111,7 @@ nutrition:
       - name: "almond drink"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 41
     copper: 22
@@ -119,6 +119,7 @@ nutrition:
     manganese: 16
     folate: 14
     vitE: 13
+    niacin: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 76.4

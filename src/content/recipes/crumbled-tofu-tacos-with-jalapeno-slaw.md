@@ -200,7 +200,7 @@ nutrition:
     satFat_g: 2.6
     carbs_g: 33.5
     fiber_g: 7
-    sugar_g: 4.3
+    sugar_g: 4.8
     sodium_mg: 531
     availableCarb_g: 26.5
   glycemic:
@@ -216,23 +216,23 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.78
+    coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.9
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 7
-    band: high
-    nrf: 60
-    nr: 70.5
-    lim: 10.5
+    band: moderate
+    nrf: 60.3
+    nr: 70.9
+    lim: 10.6
     penalties:
       satFat: 3.7
       freeSugar: 0.2
       sodium: 6.7
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "extra firm tofu"
         pct: 35
@@ -241,16 +241,17 @@ nutrition:
       - name: "avocado oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 62
     calcium: 56
     copper: 52
     folate: 36
     vitK: 33
+    niacin: 33
     phosphorus: 31
     selenium: 31
-    vitE: 27
+    vitE: 28
     magnesium: 25
     iron: 24
     vitC: 20
@@ -260,7 +261,6 @@ nutrition:
     riboflavin: 19
     vitA: 14
     potassium: 12
-    niacin: 11
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 28.8

@@ -104,7 +104,7 @@ nutrition:
     satFat_g: 3.8
     carbs_g: 20.2
     fiber_g: 2.2
-    sugar_g: 0.4
+    sugar_g: 11.2
     sodium_mg: 69
     availableCarb_g: 18.1
   glycemic:
@@ -116,26 +116,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 26
   nutriScore:
-    grade: C
-    points: 10
+    grade: D
+    points: 16
     category: general
     version: "2023"
-    coverage: 0.55
+    coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 2
     band: poor
-    nrf: 10.8
-    nr: 21.9
-    lim: 11.1
+    nrf: 0.5
+    nr: 22.3
+    lim: 21.8
     penalties:
       satFat: 9.6
-      freeSugar: 0
+      freeSugar: 10.7
       sodium: 1.5
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "semisweet chocolate (50–55 %)"
         pct: 53
@@ -144,7 +144,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
   processing:

@@ -165,7 +165,7 @@ nutrition:
     aromaticAdjustment: -0.32
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.5
     nr: 71.9
     lim: 14.4
@@ -182,11 +182,12 @@ nutrition:
       - name: "passata"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 63
     vitK: 58
     manganese: 58
+    niacin: 45
     thiamin: 44
     folate: 43
     vitA: 40
@@ -199,7 +200,6 @@ nutrition:
     phosphorus: 28
     zinc: 28
     vitE: 23
-    niacin: 21
     magnesium: 20
     choline: 16
     calcium: 15

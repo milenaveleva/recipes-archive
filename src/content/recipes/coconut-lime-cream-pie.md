@@ -186,14 +186,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -6.8
-    nr: 18.8
+    nrf: -6.5
+    nr: 19.1
     lim: 25.6
     penalties:
       satFat: 14.4
       freeSugar: 10.3
       sodium: 0.8
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
@@ -202,9 +202,9 @@ nutrition:
       - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 18
+    vitE: 19
     selenium: 18
     copper: 15
     manganese: 15

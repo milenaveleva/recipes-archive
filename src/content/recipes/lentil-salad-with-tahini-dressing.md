@@ -186,7 +186,7 @@ nutrition:
     satFat_g: 3.7
     carbs_g: 82.5
     fiber_g: 14.4
-    sugar_g: 16.2
+    sugar_g: 17
     sodium_mg: 1094
     availableCarb_g: 68.2
   glycemic:
@@ -202,7 +202,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -210,7 +210,7 @@ nutrition:
     aromaticAdjustment: -0.34
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.8
     nr: 64.1
     lim: 11.3
@@ -218,7 +218,7 @@ nutrition:
       satFat: 3.1
       freeSugar: 0
       sodium: 8.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "lentils"
         pct: 39
@@ -227,13 +227,14 @@ nutrition:
       - name: "tahini"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 96
     copper: 91
     manganese: 83
     vitK: 72
     thiamin: 57
+    niacin: 51
     folate: 51
     vitC: 46
     vitB6: 45
@@ -244,7 +245,6 @@ nutrition:
     iron: 34
     potassium: 30
     magnesium: 29
-    niacin: 24
     vitE: 19
     choline: 19
     calcium: 18

@@ -118,8 +118,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 101.6
     nr: 132.3
     lim: 30.7
@@ -136,7 +136,7 @@ nutrition:
       - name: "chili powder"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

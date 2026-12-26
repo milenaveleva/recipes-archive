@@ -139,8 +139,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.29
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.7
     nr: 37
     lim: 11.3
@@ -157,11 +157,12 @@ nutrition:
       - name: "whole-wheat sourdough baguettes"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 1125
     manganese: 337
     selenium: 213
+    niacin: 72
     vitK: 61
     vitE: 56
     thiamin: 56
@@ -170,7 +171,6 @@ nutrition:
     zinc: 43
     folate: 38
     phosphorus: 37
-    niacin: 36
     copper: 35
     choline: 31
     vitC: 28

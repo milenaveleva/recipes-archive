@@ -124,7 +124,7 @@ nutrition:
     satFat_g: 0.6
     carbs_g: 25.8
     fiber_g: 3.1
-    sugar_g: 17.9
+    sugar_g: 18.2
     sodium_mg: 1
     availableCarb_g: 22.7
   glycemic:
@@ -140,23 +140,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
-    band: low
-    nrf: 21.9
-    nr: 29.3
-    lim: 7.4
+    score: 5
+    band: moderate
+    nrf: 23
+    nr: 30.1
+    lim: 7.1
     penalties:
       satFat: 2.2
-      freeSugar: 5.1
+      freeSugar: 4.8
       sodium: 0
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "Medjool dates"
         pct: 40
@@ -165,7 +165,7 @@ nutrition:
       - name: "cashew butter"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 25
     manganese: 20

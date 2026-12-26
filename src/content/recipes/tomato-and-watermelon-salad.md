@@ -112,7 +112,7 @@ nutrition:
     aromaticAdjustment: -0.07
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.1
     nr: 57
     lim: 7.9
@@ -129,7 +129,7 @@ nutrition:
       - name: "tomatoes"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 49
     vitC: 31

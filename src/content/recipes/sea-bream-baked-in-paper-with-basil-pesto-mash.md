@@ -135,7 +135,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.9
     nr: 43.1
@@ -153,10 +153,10 @@ nutrition:
       - name: "whole gilthead sea bream"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 143
-    niacin: 77
+    niacin: 120
     vitB6: 76
     vitE: 63
     copper: 55

@@ -146,8 +146,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 89.9
     nr: 90.9
     lim: 1
@@ -162,7 +162,7 @@ nutrition:
       - name: "diced mango"
         pct: 32
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 151
     copper: 38
@@ -174,8 +174,8 @@ nutrition:
     riboflavin: 18
     potassium: 17
     manganese: 17
+    niacin: 16
     pantothenicAcid: 15
-    niacin: 13
     thiamin: 12
     magnesium: 11
   processing:

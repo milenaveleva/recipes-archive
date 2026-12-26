@@ -12,6 +12,16 @@ describe('per-serving vitamin and mineral highlights', () => {
     expect(micronutrientLabel('folate')).toBe('Folate');
   });
 
+  it('reads niacin as niacin equivalents: preformed niacin + protein / 6 (Freese & Lysne 2023)', () => {
+    const t = emptyMicronutrientTotals();
+    // 100 g chicken breast: niacin 9.6 mg + 24 g protein / 6 = 13.6 mg NE = 85 % of 16 mg NE.
+    addMicronutrients(t, { niacin_mg: 9.6, protein_g: 24 }, 100);
+    expect(micronutrientHighlights(t, 1).niacin).toBe(85);
+    const none = emptyMicronutrientTotals();
+    addMicronutrients(none, { vitC_mg: 50 }, 100);
+    expect(micronutrientHighlights(none, 1).niacin).toBeUndefined();
+  });
+
   it('reads folate as DFE where the food reports it', () => {
     const t = emptyMicronutrientTotals();
     addMicronutrients(t, { folate_ug: 100, folateDfe_ug: 200 }, 100); // enriched: folic acid × 1.7

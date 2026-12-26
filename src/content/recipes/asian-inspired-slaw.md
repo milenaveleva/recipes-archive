@@ -164,7 +164,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 64.8
     nr: 77.8
     lim: 13
@@ -181,7 +181,7 @@ nutrition:
       - name: "green cabbage"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 38
     vitK: 32

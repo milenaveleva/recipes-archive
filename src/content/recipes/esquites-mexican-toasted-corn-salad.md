@@ -99,7 +99,7 @@ nutrition:
     energyKj: 916
     protein_g: 8.8
     fat_g: 13.3
-    satFat_g: 4.6
+    satFat_g: 5.1
     carbs_g: 20.1
     fiber_g: 3.4
     sugar_g: 9.8
@@ -118,23 +118,23 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.37
+    coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 1
-    band: poor
-    nrf: -2.6
-    nr: 34.8
-    lim: 37.4
+    score: 5
+    band: moderate
+    nrf: 17.6
+    nr: 38.5
+    lim: 20.9
     penalties:
-      satFat: 28
+      satFat: 11.5
       freeSugar: 0.1
       sodium: 9.3
-    coverage: 0.37
+    coverage: 1
     energySources:
       - name: "sweet corn kernels"
         pct: 42
@@ -143,15 +143,16 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 31
+    niacin: 23
     vitB12: 20
     vitB6: 18
     phosphorus: 16
     zinc: 14
-    niacin: 13
     manganese: 13
+    vitC: 11
     thiamin: 11
     copper: 11
     vitK: 10

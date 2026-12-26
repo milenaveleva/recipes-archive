@@ -183,8 +183,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.7
     nr: 41.3
     lim: 13.6
@@ -201,7 +201,7 @@ nutrition:
       - name: "fresh beetroot"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 58
     vitE: 48
@@ -212,6 +212,7 @@ nutrition:
     magnesium: 15
     potassium: 15
     vitC: 12
+    niacin: 11
     vitB6: 11
   processing:
     minimallyProcessedPct: 83.2

@@ -111,8 +111,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 106.4
     nr: 112.9
     lim: 6.5
@@ -129,7 +129,7 @@ nutrition:
       - name: "broccoli"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 89
     vitK: 88
@@ -139,6 +139,7 @@ nutrition:
     folate: 19
     choline: 18
     manganese: 17
+    niacin: 16
     vitB6: 15
     copper: 14
     iron: 13

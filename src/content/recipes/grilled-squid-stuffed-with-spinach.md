@@ -130,12 +130,13 @@ nutrition:
       - name: "shallots"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 330
     vitK: 257
     selenium: 125
     vitB12: 77
+    niacin: 50
     riboflavin: 48
     manganese: 36
     phosphorus: 32
@@ -145,7 +146,6 @@ nutrition:
     folate: 30
     magnesium: 26
     zinc: 26
-    niacin: 23
     vitB6: 23
     choline: 21
     potassium: 19

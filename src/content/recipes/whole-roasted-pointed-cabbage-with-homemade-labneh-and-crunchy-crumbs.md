@@ -139,7 +139,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.2
     nr: 48.9
@@ -157,7 +157,7 @@ nutrition:
       - name: "heads pointed cabbage"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 232
     vitC: 98
@@ -167,6 +167,7 @@ nutrition:
     folate: 34
     copper: 32
     vitB12: 31
+    niacin: 29
     vitB6: 27
     phosphorus: 26
     selenium: 24

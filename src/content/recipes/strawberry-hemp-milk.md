@@ -90,7 +90,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.7
     nr: 76.6
     lim: 14
@@ -107,7 +107,7 @@ nutrition:
       - name: "ripe strawberries"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 79
     vitC: 49
@@ -115,8 +115,8 @@ nutrition:
     magnesium: 37
     phosphorus: 28
     thiamin: 23
+    niacin: 21
     zinc: 19
-    niacin: 13
     iron: 11
     folate: 10
   processing:

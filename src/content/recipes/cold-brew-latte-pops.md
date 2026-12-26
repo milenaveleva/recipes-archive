@@ -77,22 +77,22 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.31
+    coverage: 1
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -54.5
-    nr: 26.4
-    lim: 80.9
+    nrf: 0.6
+    nr: 26.9
+    lim: 26.4
     penalties:
-      satFat: 0.6
-      freeSugar: 79
+      satFat: 0.7
+      freeSugar: 24.4
       sodium: 1.2
-    coverage: 0.31
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 45
@@ -101,7 +101,7 @@ nutrition:
       - name: "strong brewed coffee"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 68
     ultraProcessedPct: 32

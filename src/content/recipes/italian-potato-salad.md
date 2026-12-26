@@ -122,8 +122,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74.9
     nr: 79.5
     lim: 4.5
@@ -138,16 +138,16 @@ nutrition:
       - name: "pitted kalamata olives"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 68
     vitC: 62
     vitB6: 42
     copper: 36
     potassium: 24
+    niacin: 22
     iron: 22
     manganese: 20
-    niacin: 16
     pantothenicAcid: 16
     magnesium: 16
     thiamin: 15

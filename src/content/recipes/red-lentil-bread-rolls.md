@@ -129,11 +129,12 @@ nutrition:
       - name: "psyllium husks"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 51
     manganese: 39
     iron: 24
+    niacin: 15
     zinc: 15
     thiamin: 13
     folate: 11

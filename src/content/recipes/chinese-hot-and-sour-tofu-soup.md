@@ -160,8 +160,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.3
     nr: 63.6
     lim: 33.3
@@ -178,12 +178,13 @@ nutrition:
       - name: "sesame oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 36
     manganese: 35
     pantothenicAcid: 31
     copper: 31
+    niacin: 27
     riboflavin: 24
     vitA: 20
     calcium: 19
@@ -193,7 +194,6 @@ nutrition:
     vitB6: 16
     zinc: 16
     iron: 15
-    niacin: 13
     magnesium: 12
     thiamin: 10
   processing:

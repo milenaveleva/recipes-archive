@@ -117,7 +117,7 @@ nutrition:
       - name: "frozen pineapple"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 229
     vitC: 116
@@ -126,9 +126,9 @@ nutrition:
     vitK: 82
     phosphorus: 64
     thiamin: 57
+    niacin: 54
     zinc: 45
     vitE: 38
-    niacin: 34
     riboflavin: 33
     iron: 30
     vitB6: 29

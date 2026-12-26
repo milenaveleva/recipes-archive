@@ -104,7 +104,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 123
     nr: 151.8
     lim: 28.8
@@ -112,7 +112,7 @@ nutrition:
       satFat: 0.7
       freeSugar: 23.1
       sodium: 4.9
-    coverage: 0.99
+    coverage: 0.92
     energySources:
       - name: "wild blueberries"
         pct: 56
@@ -121,7 +121,7 @@ nutrition:
       - name: "cilantro"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 71
     manganese: 66

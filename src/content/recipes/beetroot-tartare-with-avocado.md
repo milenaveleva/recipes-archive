@@ -138,7 +138,7 @@ nutrition:
     fat_g: 22.5
     satFat_g: 3.4
     carbs_g: 27.3
-    fiber_g: 6.5
+    fiber_g: 6.6
     sugar_g: 8.8
     sodium_mg: 583
     availableCarb_g: 20.7
@@ -162,16 +162,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 3
-    band: low
-    nrf: 22
-    nr: 35.6
+    score: 5
+    band: moderate
+    nrf: 22.2
+    nr: 35.7
     lim: 13.6
     penalties:
       satFat: 5.1
       freeSugar: 0.8
       sodium: 7.7
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 45
@@ -180,16 +180,16 @@ nutrition:
       - name: "beetroot"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     folate: 32
+    vitE: 27
     copper: 27
-    vitE: 26
+    niacin: 22
     selenium: 19
     vitK: 17
     thiamin: 17
-    niacin: 15
     pantothenicAcid: 15
     magnesium: 15
     vitB6: 14

@@ -137,7 +137,7 @@ nutrition:
     satFat_g: 0.5
     carbs_g: 22.8
     fiber_g: 3.5
-    sugar_g: 3.6
+    sugar_g: 3.8
     sodium_mg: 26
     availableCarb_g: 19.3
   glycemic:
@@ -153,36 +153,37 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 65.4
-    nr: 69.4
+    band: moderate
+    nrf: 65.5
+    nr: 69.5
     lim: 4
     penalties:
       satFat: 2.1
-      freeSugar: 1
+      freeSugar: 0.9
       sodium: 0.9
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "whole-wheat elbow pasta"
         pct: 70
       - name: "Greek yogurt"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 38
     manganese: 37
     vitC: 28
     vitK: 20
+    niacin: 16
     copper: 15
-    niacin: 10
+    vitA: 10
   processing:
     minimallyProcessedPct: 98.4
     ultraProcessedPct: 1.6

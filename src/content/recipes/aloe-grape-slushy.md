@@ -67,17 +67,17 @@ nutrition:
     points: 9
     category: beverage
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 14.9
+    score: 4
+    band: low
+    nrf: 15
     nr: 26.8
-    lim: 11.9
+    lim: 11.8
     penalties:
       satFat: 0.3
       freeSugar: 11.5
@@ -87,7 +87,7 @@ nutrition:
       - name: "frozen seedless black grapes"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 17
     thiamin: 11

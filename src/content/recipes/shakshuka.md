@@ -130,8 +130,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 87.4
     nr: 99.9
     lim: 12.6
@@ -148,7 +148,7 @@ nutrition:
       - name: "canned tomatoes"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 77
     selenium: 30
@@ -159,6 +159,7 @@ nutrition:
     vitB6: 26
     choline: 25
     vitA: 21
+    niacin: 21
     pantothenicAcid: 21
     iron: 17
     vitB12: 16
@@ -166,7 +167,6 @@ nutrition:
     folate: 13
     phosphorus: 13
     thiamin: 12
-    niacin: 12
     potassium: 11
     zinc: 10
   processing:

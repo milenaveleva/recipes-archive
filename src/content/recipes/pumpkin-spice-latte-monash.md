@@ -122,8 +122,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.2
     nr: 25.1
     lim: 12.9
@@ -138,10 +138,10 @@ nutrition:
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 43
-    niacin: 12
+    niacin: 15
     copper: 12
   processing:
     minimallyProcessedPct: 21.8

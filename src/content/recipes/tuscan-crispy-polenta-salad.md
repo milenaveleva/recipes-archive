@@ -163,16 +163,16 @@ nutrition:
       - name: "sun-dried tomatoes"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 131
     copper: 119
+    niacin: 79
     vitK: 78
     magnesium: 65
     vitC: 55
     phosphorus: 55
     thiamin: 54
-    niacin: 51
     iron: 51
     potassium: 48
     riboflavin: 43

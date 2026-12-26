@@ -110,7 +110,7 @@ nutrition:
       - name: "frozen red dragon fruit"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 108
     manganese: 57
@@ -120,10 +120,10 @@ nutrition:
     pantothenicAcid: 35
     magnesium: 33
     potassium: 33
+    niacin: 25
     riboflavin: 23
     vitE: 20
     thiamin: 20
-    niacin: 18
     vitA: 11
     phosphorus: 10
   processing:

@@ -78,22 +78,22 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.12
+    coverage: 1
   inflammation:
-    score: 1.2
-    band: pro-inflammatory
+    score: -0.1
+    band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.7
-    nr: 62.1
-    lim: 26.4
+    nrf: 46.8
+    nr: 72.2
+    lim: 25.4
     penalties:
-      satFat: 1.2
+      satFat: 0.2
       freeSugar: 24.4
       sodium: 0.7
-    coverage: 0.12
+    coverage: 1
     energySources:
       - name: "cranberry juice"
         pct: 54
@@ -102,7 +102,7 @@ nutrition:
       - name: "whole psyllium husks"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

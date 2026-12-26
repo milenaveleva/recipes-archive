@@ -75,7 +75,7 @@ nutrition:
     satFat_g: 3.7
     carbs_g: 42.2
     fiber_g: 11
-    sugar_g: 4
+    sugar_g: 6.7
     sodium_mg: 546
     availableCarb_g: 31.2
   glycemic:
@@ -91,7 +91,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.68
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -99,14 +99,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 45.4
-    nr: 60.4
-    lim: 14.9
+    nrf: 47.4
+    nr: 62
+    lim: 14.6
     penalties:
       satFat: 6.1
-      freeSugar: 1
+      freeSugar: 0.7
       sodium: 7.8
-    coverage: 0.68
+    coverage: 1
     energySources:
       - name: "whole-wheat tortilla"
         pct: 61
@@ -115,15 +115,15 @@ nutrition:
       - name: "beefsteak tomato"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 51
     thiamin: 49
+    vitA: 36
     copper: 35
-    vitA: 31
+    niacin: 33
     vitK: 30
     folate: 30
-    niacin: 23
     magnesium: 23
     phosphorus: 23
     riboflavin: 20

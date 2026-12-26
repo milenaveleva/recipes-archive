@@ -208,15 +208,15 @@ nutrition:
     energyKj: 1653
     protein_g: 34.1
     fat_g: 16
-    satFat_g: 2.2
+    satFat_g: 2.3
     carbs_g: 37.7
-    fiber_g: 12.1
+    fiber_g: 14.6
     sugar_g: 11.8
     sodium_mg: 694
-    availableCarb_g: 25.6
+    availableCarb_g: 23.1
   glycemic:
-    gi: 26
-    gl: 7
+    gi: 27
+    gl: 6
     giBand: low
     glBand: low
     glBasis: meal
@@ -227,23 +227,23 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.69
+    coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 9
-    band: excellent
-    nrf: 86.4
-    nr: 98.4
-    lim: 12
+    score: 8
+    band: high
+    nrf: 97.3
+    nr: 108.2
+    lim: 10.8
     penalties:
-      satFat: 4.1
+      satFat: 2.9
       freeSugar: 0.3
       sodium: 7.6
-    coverage: 0.69
+    coverage: 1
     energySources:
       - name: "extra-firm tofu"
         pct: 49
@@ -252,13 +252,14 @@ nutrition:
       - name: "red onion"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 100
     copper: 99
     calcium: 81
+    vitC: 73
     thiamin: 71
-    vitC: 55
+    niacin: 53
     selenium: 47
     iron: 46
     phosphorus: 38
@@ -266,13 +267,12 @@ nutrition:
     folate: 32
     zinc: 32
     potassium: 29
+    vitE: 27
     vitB6: 25
     riboflavin: 24
-    vitE: 20
-    niacin: 18
     pantothenicAcid: 17
+    vitA: 14
     vitK: 13
-    vitA: 10
   processing:
     minimallyProcessedPct: 41.2
     ultraProcessedPct: 0

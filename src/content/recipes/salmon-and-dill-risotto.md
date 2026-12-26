@@ -127,8 +127,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.7
     nr: 40
     lim: 15.2
@@ -145,11 +145,11 @@ nutrition:
       - name: "Grana Padano"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 154
     vitB12: 151
     manganese: 142
-    niacin: 108
     vitB6: 82
     vitD: 66
     selenium: 66

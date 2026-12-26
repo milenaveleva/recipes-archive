@@ -132,7 +132,7 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 39.3
     nr: 46.7
@@ -150,14 +150,14 @@ nutrition:
       - name: "granola"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 70
     manganese: 64
     magnesium: 32
+    niacin: 26
     phosphorus: 23
     iron: 17
-    niacin: 16
     calcium: 16
     zinc: 16
     vitE: 14

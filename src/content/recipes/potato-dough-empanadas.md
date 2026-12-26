@@ -168,7 +168,7 @@ nutrition:
     aromaticAdjustment: -0.09
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.9
     nr: 51.3
     lim: 0.4
@@ -185,7 +185,7 @@ nutrition:
       - name: "black beans, dry, soaked and cooked"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 32
     vitB6: 17

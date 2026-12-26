@@ -137,8 +137,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.5
     nr: 26.3
     lim: 12.8
@@ -155,17 +155,17 @@ nutrition:
       - name: "vanilla ice cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 83
     copper: 33
     phosphorus: 29
+    niacin: 27
     selenium: 26
     vitE: 23
     magnesium: 20
     thiamin: 19
     zinc: 19
-    niacin: 16
     riboflavin: 14
     iron: 14
     vitK: 13

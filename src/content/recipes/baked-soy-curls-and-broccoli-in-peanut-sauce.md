@@ -157,7 +157,7 @@ nutrition:
     satFat_g: 4.5
     carbs_g: 33.2
     fiber_g: 8.7
-    sugar_g: 13
+    sugar_g: 19.3
     sodium_mg: 1108
     availableCarb_g: 24.5
   glycemic:
@@ -170,10 +170,10 @@ nutrition:
     measuredGiPct: 24
   nutriScore:
     grade: C
-    points: 7
+    points: 8
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -181,13 +181,13 @@ nutrition:
     aromaticAdjustment: -0.25
   balance:
     score: 7
-    band: high
-    nrf: 56.5
+    band: moderate
+    nrf: 55.1
     nr: 75.2
-    lim: 18.7
+    lim: 20.1
     penalties:
       satFat: 4.7
-      freeSugar: 3.9
+      freeSugar: 5.3
       sodium: 10.1
     coverage: 1
     energySources:
@@ -198,14 +198,14 @@ nutrition:
       - name: "sesame oil"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 135
+    niacin: 53
     vitE: 41
     iron: 28
     magnesium: 23
     manganese: 23
-    niacin: 18
     potassium: 17
     copper: 13
     vitB6: 11

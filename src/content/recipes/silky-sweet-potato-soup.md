@@ -132,7 +132,7 @@ nutrition:
       - name: "sweet onion"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 71
     copper: 39
@@ -142,6 +142,7 @@ nutrition:
     manganese: 29
     potassium: 15
     thiamin: 13
+    niacin: 11
     riboflavin: 10
   processing:
     minimallyProcessedPct: 100

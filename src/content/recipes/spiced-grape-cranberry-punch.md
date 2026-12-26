@@ -101,10 +101,10 @@ nutrition:
     fat_g: 1.6
     satFat_g: 0.1
     carbs_g: 82.6
-    fiber_g: 0.6
+    fiber_g: 0.8
     sugar_g: 66.6
     sodium_mg: 39
-    availableCarb_g: 82
+    availableCarb_g: 81.8
   glycemic:
     gi: 47
     gl: 38
@@ -118,22 +118,22 @@ nutrition:
     points: 5
     category: beverage
     version: "2023"
-    coverage: 0.5
+    coverage: 1
   inflammation:
-    score: 0.3
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -29.4
-    nr: 11
-    lim: 40.4
+    nrf: -22.9
+    nr: 17.5
+    lim: 40.3
     penalties:
-      satFat: 0.2
+      satFat: 0.1
       freeSugar: 39.7
       sodium: 0.5
-    coverage: 0.5
+    coverage: 1
     energySources:
       - name: "red grape juice"
         pct: 46
@@ -142,9 +142,10 @@ nutrition:
       - name: "raw honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 62
+    vitE: 20
     potassium: 11
     copper: 11
     magnesium: 10

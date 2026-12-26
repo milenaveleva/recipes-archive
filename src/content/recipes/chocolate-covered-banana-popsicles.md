@@ -85,7 +85,7 @@ nutrition:
     satFat_g: 3.6
     carbs_g: 13.5
     fiber_g: 1
-    sugar_g: 6.3
+    sugar_g: 9.7
     sodium_mg: 3
     availableCarb_g: 12.5
   glycemic:
@@ -98,25 +98,25 @@ nutrition:
     measuredGiPct: 64
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
-    score: 0.9
+    score: 1
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -3.6
-    nr: 21.9
-    lim: 25.5
+    nrf: -9
+    nr: 22.1
+    lim: 31.2
     penalties:
       satFat: 17.5
-      freeSugar: 7.8
+      freeSugar: 13.6
       sodium: 0.1
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 32
@@ -125,7 +125,7 @@ nutrition:
       - name: "very ripe bananas"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 42.3
     ultraProcessedPct: 32.4

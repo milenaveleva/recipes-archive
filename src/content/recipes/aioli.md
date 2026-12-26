@@ -80,8 +80,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 7.3
     nr: 13.7
     lim: 6.4
@@ -98,7 +98,7 @@ nutrition:
       - name: "egg yolk"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 15
   processing:

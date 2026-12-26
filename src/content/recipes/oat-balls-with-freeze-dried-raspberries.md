@@ -93,16 +93,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22.3
-    nr: 28.3
+    score: 5
+    band: moderate
+    nrf: 23.3
+    nr: 29.3
     lim: 6
     penalties:
       satFat: 4.1
       freeSugar: 1.9
       sodium: 0
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 38
@@ -111,7 +111,7 @@ nutrition:
       - name: "dates"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

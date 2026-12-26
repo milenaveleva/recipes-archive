@@ -130,8 +130,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.2
     nr: 69.2
     lim: 0.9
@@ -144,15 +144,15 @@ nutrition:
       - name: "small potatoes"
         pct: 92
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 58
     vitB6: 54
     copper: 42
     potassium: 30
+    niacin: 29
     vitK: 25
     manganese: 25
-    niacin: 22
     thiamin: 19
     magnesium: 19
     pantothenicAcid: 18

@@ -138,8 +138,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.3
     nr: 28
     lim: 22.7
@@ -156,7 +156,7 @@ nutrition:
       - name: "rolled oats"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 27
     vitK: 16

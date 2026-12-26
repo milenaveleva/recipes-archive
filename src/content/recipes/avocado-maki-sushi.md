@@ -95,33 +95,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 23.9
-    nr: 31.6
+    score: 5
+    band: moderate
+    nrf: 24.6
+    nr: 32.3
     lim: 7.7
     penalties:
       satFat: 3.1
       freeSugar: 0
       sodium: 4.6
-    coverage: 0.32
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 66
       - name: "avocado"
         pct: 28
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 24
     magnesium: 20
     phosphorus: 13
     pantothenicAcid: 12
     copper: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 98.1
     ultraProcessedPct: 0

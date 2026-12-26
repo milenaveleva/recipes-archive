@@ -147,16 +147,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.47
   balance:
-    score: 9
-    band: excellent
-    nrf: 95.7
-    nr: 120.3
+    score: 8
+    band: high
+    nrf: 96.8
+    nr: 121.4
     lim: 24.6
     penalties:
       satFat: 12.4
       freeSugar: 0
       sodium: 12.2
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "feta"
         pct: 34
@@ -165,12 +165,13 @@ nutrition:
       - name: "pitted black olives"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 290
     riboflavin: 53
     vitB6: 51
-    vitE: 38
+    vitE: 42
+    niacin: 30
     vitA: 29
     vitK: 27
     manganese: 27
@@ -183,7 +184,6 @@ nutrition:
     vitB12: 19
     zinc: 19
     thiamin: 18
-    niacin: 17
     potassium: 15
     selenium: 15
     magnesium: 12

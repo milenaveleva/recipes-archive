@@ -143,8 +143,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.1
     nr: 36.4
     lim: 16.2
@@ -161,8 +161,9 @@ nutrition:
       - name: "sliced Edam"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 62
     riboflavin: 49
     vitB12: 47
     manganese: 47
@@ -171,7 +172,6 @@ nutrition:
     calcium: 36
     pantothenicAcid: 35
     zinc: 35
-    niacin: 29
     thiamin: 28
     selenium: 28
     vitB6: 27

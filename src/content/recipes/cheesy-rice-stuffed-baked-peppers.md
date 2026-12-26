@@ -142,23 +142,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.68
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 6
+    score: 7
     band: moderate
-    nrf: 43.9
-    nr: 65.6
-    lim: 21.7
+    nrf: 50.8
+    nr: 66.7
+    lim: 15.8
     penalties:
-      satFat: 18
+      satFat: 12.2
       freeSugar: 0
       sodium: 3.6
-    coverage: 0.68
+    coverage: 1
     energySources:
       - name: "Trappista cheese"
         pct: 38
@@ -167,24 +167,24 @@ nutrition:
       - name: "sunflower oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 117
     vitK: 55
     manganese: 44
+    niacin: 29
     phosphorus: 28
     selenium: 27
+    vitE: 24
     calcium: 24
-    vitE: 23
     zinc: 23
     copper: 19
     riboflavin: 17
     vitB12: 17
+    vitA: 16
     magnesium: 16
     vitB6: 14
     thiamin: 13
-    niacin: 13
-    vitA: 12
     pantothenicAcid: 11
     iron: 10
   processing:

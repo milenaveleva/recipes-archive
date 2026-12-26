@@ -115,7 +115,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33
     nr: 38
@@ -133,12 +133,13 @@ nutrition:
       - name: "beetroot"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 103
     folate: 97
     copper: 62
     thiamin: 31
+    niacin: 24
     vitB6: 22
     pantothenicAcid: 19
     phosphorus: 19
@@ -149,7 +150,6 @@ nutrition:
     vitE: 16
     riboflavin: 15
     vitC: 14
-    niacin: 11
     vitK: 10
   processing:
     minimallyProcessedPct: 100

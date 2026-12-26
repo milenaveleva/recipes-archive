@@ -151,7 +151,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 39.3
     nr: 49.7
@@ -169,19 +169,19 @@ nutrition:
       - name: "rye crispbread"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 110
     copper: 98
     thiamin: 57
     vitC: 47
+    niacin: 42
     folate: 42
     phosphorus: 34
     vitA: 28
     zinc: 28
     riboflavin: 26
     vitB6: 23
-    niacin: 22
     magnesium: 22
     iron: 19
     calcium: 18

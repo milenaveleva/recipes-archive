@@ -156,8 +156,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28
     nr: 52.3
     lim: 24.3
@@ -174,9 +174,10 @@ nutrition:
       - name: "fresh whole-wheat bread"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 88
+    niacin: 58
     manganese: 54
     selenium: 38
     vitC: 37
@@ -189,7 +190,6 @@ nutrition:
     riboflavin: 22
     magnesium: 22
     vitB6: 20
-    niacin: 19
     vitB12: 18
     pantothenicAcid: 17
     vitE: 13

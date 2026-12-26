@@ -121,7 +121,7 @@ nutrition:
     aromaticAdjustment: -0.27
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 48.7
     nr: 73.2
     lim: 24.5
@@ -138,11 +138,12 @@ nutrition:
       - name: "sauerkraut"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 77
     vitE: 39
     vitC: 26
+    niacin: 26
     vitB6: 25
     copper: 24
     vitK: 20
@@ -150,7 +151,6 @@ nutrition:
     manganese: 17
     phosphorus: 15
     selenium: 13
-    niacin: 12
     pantothenicAcid: 12
     folate: 12
     choline: 12

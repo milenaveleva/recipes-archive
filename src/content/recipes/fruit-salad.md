@@ -72,7 +72,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 129.9
     nr: 130.3
     lim: 0.4
@@ -89,7 +89,7 @@ nutrition:
       - name: "clementines"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 72
     manganese: 15

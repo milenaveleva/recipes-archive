@@ -253,8 +253,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.3
     nr: 23.2
     lim: 12.9
@@ -271,17 +271,17 @@ nutrition:
       - name: "white chocolate"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 65
     copper: 32
+    niacin: 22
     selenium: 21
     thiamin: 17
     magnesium: 16
     vitE: 15
     phosphorus: 15
     zinc: 15
-    niacin: 14
     iron: 12
     riboflavin: 10
     pantothenicAcid: 10

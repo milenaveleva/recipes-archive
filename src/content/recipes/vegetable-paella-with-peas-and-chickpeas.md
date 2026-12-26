@@ -185,28 +185,28 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.39
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 51
+    nrf: 44.3
+    nr: 51.7
     lim: 7.3
     penalties:
       satFat: 1.1
       freeSugar: 0.3
       sodium: 6
-    coverage: 0.6
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 71
       - name: "chickpeas"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 69
     magnesium: 35
@@ -214,15 +214,15 @@ nutrition:
     vitK: 31
     phosphorus: 26
     copper: 22
+    niacin: 21
     vitB6: 21
     iron: 19
     thiamin: 15
+    vitE: 14
     folate: 14
     vitA: 13
     riboflavin: 13
     potassium: 13
-    vitE: 11
-    niacin: 10
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 95.6

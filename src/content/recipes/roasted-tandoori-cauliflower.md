@@ -268,8 +268,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 86.9
     nr: 93
     lim: 6.2
@@ -286,7 +286,7 @@ nutrition:
       - name: "plain soy yogurt"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 167
     vitK: 73
@@ -297,6 +297,7 @@ nutrition:
     vitB6: 40
     vitE: 33
     potassium: 28
+    niacin: 26
     choline: 26
     iron: 26
     magnesium: 21
@@ -304,7 +305,6 @@ nutrition:
     riboflavin: 18
     thiamin: 16
     zinc: 15
-    niacin: 13
     calcium: 10
   processing:
     minimallyProcessedPct: 83.7

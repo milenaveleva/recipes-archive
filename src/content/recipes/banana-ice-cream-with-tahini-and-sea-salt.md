@@ -112,8 +112,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.3
     nr: 29.2
     lim: 11.9
@@ -130,13 +130,14 @@ nutrition:
       - name: "pecans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 32
     manganese: 26
     vitB6: 15
     vitE: 11
     thiamin: 10
+    niacin: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 59.3

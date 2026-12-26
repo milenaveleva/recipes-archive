@@ -121,12 +121,12 @@ nutrition:
     fat_g: 5.2
     satFat_g: 0.8
     carbs_g: 25.8
-    fiber_g: 1.2
-    sugar_g: 1.2
+    fiber_g: 2.4
+    sugar_g: 1.3
     sodium_mg: 386
-    availableCarb_g: 24.6
+    availableCarb_g: 23.4
   glycemic:
-    gi: 47
+    gi: 46
     gl: 11
     giBand: low
     glBand: low
@@ -138,22 +138,22 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 1
   inflammation:
-    score: -1.3
+    score: -1
     band: anti-inflammatory
     method: fii v5
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 54.1
+    nrf: 44
+    nr: 56.8
     lim: 12.8
     penalties:
       satFat: 2.4
       freeSugar: 0.1
       sodium: 10.4
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 60
@@ -162,13 +162,14 @@ nutrition:
       - name: "toasted sesame seeds"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 103
     manganese: 27
     vitC: 26
     copper: 17
     thiamin: 13
+    niacin: 13
     magnesium: 12
     pantothenicAcid: 11
     vitA: 10

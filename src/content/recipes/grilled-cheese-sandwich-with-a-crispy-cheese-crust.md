@@ -105,16 +105,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 12.4
-    nr: 38.6
+    score: 4
+    band: low
+    nrf: 14.9
+    nr: 41.1
     lim: 26.2
     penalties:
       satFat: 19.5
       freeSugar: 0.5
       sodium: 6.3
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "Comté"
         pct: 34
@@ -123,22 +123,22 @@ nutrition:
       - name: "slices whole-grain sourdough bread"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 157
     phosphorus: 119
     vitB12: 111
+    niacin: 99
     copper: 93
     zinc: 91
     manganese: 80
     selenium: 78
     riboflavin: 76
-    vitA: 43
+    vitA: 73
     magnesium: 35
     vitE: 34
     thiamin: 31
     vitK: 26
-    niacin: 24
     pantothenicAcid: 20
     vitB6: 17
     folate: 16

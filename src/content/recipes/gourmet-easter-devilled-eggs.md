@@ -96,7 +96,7 @@ nutrition:
     sodium_mg: 188
     availableCarb_g: 0.6
   glycemic:
-    gi: 15
+    gi: 14
     gl: 0
     giBand: low
     glBand: low
@@ -108,7 +108,7 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -116,14 +116,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 72.9
-    lim: 29.2
+    nrf: 45.6
+    nr: 73.4
+    lim: 27.8
     penalties:
-      satFat: 11.2
+      satFat: 9.9
       freeSugar: 0
       sodium: 17.9
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 78
@@ -132,7 +132,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 14
     choline: 11

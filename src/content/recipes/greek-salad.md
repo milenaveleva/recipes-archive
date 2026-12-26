@@ -165,15 +165,15 @@ nutrition:
     aromaticAdjustment: -0.27
   balance:
     score: 9
-    band: excellent
-    nrf: 112.3
-    nr: 127.8
+    band: high
+    nrf: 114.5
+    nr: 129.9
     lim: 15.4
     penalties:
       satFat: 4.4
       freeSugar: 7
       sodium: 4
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "avocado, diced"
         pct: 33
@@ -182,7 +182,7 @@ nutrition:
       - name: "raw honey"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 186
     vitB6: 33
@@ -192,12 +192,12 @@ nutrition:
     iron: 29
     vitK: 25
     manganese: 25
+    vitE: 24
     potassium: 23
-    vitE: 19
+    niacin: 21
     riboflavin: 19
     thiamin: 17
     magnesium: 17
-    niacin: 16
     vitA: 12
     phosphorus: 11
     zinc: 10

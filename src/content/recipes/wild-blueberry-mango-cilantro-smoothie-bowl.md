@@ -143,8 +143,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74
     nr: 82
     lim: 8
@@ -152,7 +152,7 @@ nutrition:
       satFat: 0.5
       freeSugar: 6.5
       sodium: 1
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "frozen wild blueberries"
         pct: 29
@@ -161,7 +161,7 @@ nutrition:
       - name: "banana, sliced, for topping"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 411
     vitC: 181
@@ -169,8 +169,8 @@ nutrition:
     copper: 73
     vitB6: 53
     folate: 44
+    niacin: 41
     potassium: 36
-    niacin: 33
     iron: 33
     vitA: 31
     vitE: 30

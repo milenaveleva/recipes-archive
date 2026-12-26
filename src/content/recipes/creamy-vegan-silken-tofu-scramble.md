@@ -126,7 +126,7 @@ nutrition:
       satFat: 3.6
       freeSugar: 0
       sodium: 24.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "silken tofu"
         pct: 63
@@ -135,13 +135,14 @@ nutrition:
       - name: "sunflower oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 56
     copper: 49
     manganese: 43
     magnesium: 34
     folate: 23
+    niacin: 19
     pantothenicAcid: 15
     phosphorus: 15
     iron: 14

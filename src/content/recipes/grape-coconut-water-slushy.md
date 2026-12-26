@@ -63,8 +63,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.9
     nr: 49.7
     lim: 22.8
@@ -79,7 +79,7 @@ nutrition:
       - name: "coconut water"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 59
     vitK: 37
@@ -92,6 +92,7 @@ nutrition:
     vitC: 20
     iron: 12
     phosphorus: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

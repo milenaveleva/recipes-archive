@@ -173,8 +173,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 68.7
     nr: 74.1
     lim: 5.4
@@ -191,14 +191,14 @@ nutrition:
       - name: "red onion"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 125
     manganese: 79
+    niacin: 70
     vitC: 67
     pantothenicAcid: 65
     vitB6: 59
-    niacin: 56
     magnesium: 50
     thiamin: 46
     potassium: 46

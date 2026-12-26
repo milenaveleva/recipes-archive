@@ -156,7 +156,7 @@ nutrition:
     satFat_g: 0.9
     carbs_g: 43.1
     fiber_g: 9
-    sugar_g: 16
+    sugar_g: 17.9
     sodium_mg: 335
     availableCarb_g: 33.1
   glycemic:
@@ -172,7 +172,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: -2
     band: anti-inflammatory
@@ -181,14 +181,14 @@ nutrition:
   balance:
     score: 10
     band: excellent
-    nrf: 181.1
-    nr: 189.8
+    nrf: 181.8
+    nr: 190.5
     lim: 8.7
     penalties:
       satFat: 2.1
-      freeSugar: 0.2
+      freeSugar: 0.1
       sodium: 6.5
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "sweet potato"
         pct: 26
@@ -197,17 +197,17 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 218
     vitK: 74
     copper: 57
     vitB6: 56
-    vitA: 48
+    vitA: 49
     vitE: 41
     manganese: 36
+    niacin: 32
     riboflavin: 28
-    niacin: 25
     pantothenicAcid: 25
     potassium: 24
     iron: 23

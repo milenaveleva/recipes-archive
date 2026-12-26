@@ -161,7 +161,7 @@ nutrition:
     satFat_g: 8.4
     carbs_g: 118.8
     fiber_g: 13.8
-    sugar_g: 4.4
+    sugar_g: 4.5
     sodium_mg: 398
     availableCarb_g: 105
   glycemic:
@@ -184,8 +184,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.1
     nr: 33.7
     lim: 6.6
@@ -202,12 +202,12 @@ nutrition:
       - name: "tempeh"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 190
     copper: 115
+    niacin: 105
     vitE: 81
-    niacin: 70
     magnesium: 55
     phosphorus: 53
     selenium: 53

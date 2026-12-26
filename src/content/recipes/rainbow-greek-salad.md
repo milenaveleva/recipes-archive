@@ -153,8 +153,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 103.8
     nr: 116.3
     lim: 12.5
@@ -169,7 +169,7 @@ nutrition:
       - name: "olives"
         pct: 32
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 71
     copper: 20
@@ -180,6 +180,7 @@ nutrition:
     folate: 14
     vitK: 12
     manganese: 11
+    niacin: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 67.6

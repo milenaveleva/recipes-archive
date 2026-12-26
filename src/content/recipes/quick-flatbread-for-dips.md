@@ -75,7 +75,7 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.7
     nr: 36.9
@@ -91,7 +91,7 @@ nutrition:
       - name: "plain yogurt"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     magnesium: 15
     iron: 12

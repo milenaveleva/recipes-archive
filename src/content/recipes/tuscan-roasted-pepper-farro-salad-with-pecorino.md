@@ -133,7 +133,7 @@ nutrition:
     aromaticAdjustment: -0.17
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.5
     nr: 63.7
     lim: 9.2
@@ -150,13 +150,13 @@ nutrition:
       - name: "aged pecorino"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 153
     manganese: 133
     copper: 59
+    niacin: 56
     vitB6: 40
-    niacin: 38
     vitE: 36
     zinc: 36
     magnesium: 34

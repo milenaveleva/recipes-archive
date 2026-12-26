@@ -169,8 +169,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.9
     nr: 38.5
     lim: 12.6
@@ -187,12 +187,13 @@ nutrition:
       - name: "ricotta"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 47
     vitK: 45
     selenium: 36
     riboflavin: 27
+    niacin: 26
     phosphorus: 24
     copper: 23
     vitA: 20
@@ -206,7 +207,6 @@ nutrition:
     choline: 14
     thiamin: 13
     vitB6: 13
-    niacin: 12
     iron: 11
     potassium: 10
   processing:

@@ -169,16 +169,16 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 11.2
-    nr: 32.5
+    score: 4
+    band: low
+    nrf: 11.6
+    nr: 32.9
     lim: 21.3
     penalties:
       satFat: 7.1
       freeSugar: 9.4
       sodium: 4.8
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 32
@@ -187,9 +187,9 @@ nutrition:
       - name: "quark"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitA: 10
+    vitA: 11
   processing:
     minimallyProcessedPct: 89.8
     ultraProcessedPct: 10.2

@@ -174,7 +174,7 @@ nutrition:
     satFat_g: 2.7
     carbs_g: 21.2
     fiber_g: 6.6
-    sugar_g: 11
+    sugar_g: 12.2
     sodium_mg: 583
     availableCarb_g: 14
   glycemic:
@@ -187,26 +187,26 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -2
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 9
-    band: excellent
-    nrf: 109.1
-    nr: 123.1
-    lim: 14
+    score: 8
+    band: high
+    nrf: 109.5
+    nr: 123.4
+    lim: 13.9
     penalties:
       satFat: 4.8
       freeSugar: 0.1
       sodium: 9
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "sunflower oil, for frying"
         pct: 35
@@ -215,19 +215,19 @@ nutrition:
       - name: "eggplant"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 198
     vitE: 61
     vitB6: 36
     copper: 28
     manganese: 28
+    niacin: 20
     riboflavin: 18
     potassium: 18
     vitK: 17
     folate: 17
-    niacin: 16
-    vitA: 14
+    vitA: 15
     pantothenicAcid: 14
     thiamin: 13
     magnesium: 11

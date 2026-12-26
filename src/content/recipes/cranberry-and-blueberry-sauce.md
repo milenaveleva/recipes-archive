@@ -120,22 +120,22 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.61
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 7.6
-    nr: 20.2
-    lim: 12.6
+    score: 4
+    band: low
+    nrf: 9.4
+    nr: 21.9
+    lim: 12.5
     penalties:
-      satFat: 0.2
+      satFat: 0.1
       freeSugar: 12.3
       sodium: 0.1
-    coverage: 0.61
+    coverage: 1
     energySources:
       - name: "dried cranberries"
         pct: 55
@@ -144,7 +144,7 @@ nutrition:
       - name: "blueberries"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

@@ -123,8 +123,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.8
     nr: 33.9
     lim: 11
@@ -132,7 +132,7 @@ nutrition:
       satFat: 7.9
       freeSugar: 0
       sodium: 3.1
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 42
@@ -141,14 +141,14 @@ nutrition:
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 138
     selenium: 121
     copper: 78
     vitK: 72
+    niacin: 68
     phosphorus: 42
-    niacin: 41
     zinc: 38
     magnesium: 32
     riboflavin: 27

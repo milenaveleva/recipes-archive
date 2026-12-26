@@ -177,16 +177,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 4
-    band: low
-    nrf: 27.6
-    nr: 40.7
+    score: 6
+    band: moderate
+    nrf: 34.8
+    nr: 47.9
     lim: 13.1
     penalties:
       satFat: 3.2
       freeSugar: 1.5
       sodium: 8.4
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "potato tortillas"
         pct: 70
@@ -195,12 +195,14 @@ nutrition:
       - name: "almond milk"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 44
     vitK: 41
+    vitE: 25
     iron: 15
     manganese: 14
+    magnesium: 13
     potassium: 11
   processing:
     minimallyProcessedPct: 19.3

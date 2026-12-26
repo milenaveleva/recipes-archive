@@ -164,7 +164,7 @@ nutrition:
     satFat_g: 0
     carbs_g: 18.1
     fiber_g: 0.5
-    sugar_g: 13
+    sugar_g: 13.6
     sodium_mg: 199
     availableCarb_g: 17.7
   glycemic:
@@ -180,7 +180,7 @@ nutrition:
     points: 17
     category: general
     version: "2023"
-    coverage: 0.74
+    coverage: 1
   inflammation:
     score: 1
     band: mildly-pro-inflammatory
@@ -188,12 +188,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -39.5
+    nrf: -27.8
     nr: 19.1
-    lim: 58.6
+    lim: 46.9
     penalties:
       satFat: 0.1
-      freeSugar: 47
+      freeSugar: 35.2
       sodium: 11.6
     coverage: 1
     energySources:
@@ -204,7 +204,7 @@ nutrition:
       - name: "canned tomato sauce"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 19.7
     ultraProcessedPct: 0

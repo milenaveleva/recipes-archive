@@ -1,6 +1,7 @@
 /**
  * Per-serving nutrition panel of the recipe page: macros, the vitamins and minerals one
- * serving supplies at 10 %+ of the Daily Value.
+ * serving supplies at 10 %+ of the Daily Value (a display threshold, micronutrients.ts),
+ * labelled with the serving's energy so a share is read against the portion it is of.
  * Renders a stored nutrition block or the live one (LiveScores).
  */
 import { round } from '../../lib/recipe';
@@ -61,7 +62,9 @@ export default function NutritionFacts({ nutrition }: { nutrition: NutritionFact
       </dl>
       {micros.length > 0 && (
         <div className="mt-4 border-t border-line pt-3">
-          <h4 className="mb-2 font-ui text-[0.66rem] uppercase tracking-[0.14em] text-ink-faint">Vitamins &amp; minerals · % daily value</h4>
+          <h4 className="mb-2 font-ui text-[0.66rem] uppercase tracking-[0.14em] text-ink-faint">
+            Vitamins &amp; minerals · % daily value{p?.energyKcal != null ? ` in one ${Math.round(p.energyKcal)} kcal serving` : ''}
+          </h4>
           <ul className="flex flex-wrap gap-1.5">
             {micros.map((m) => (
               <li

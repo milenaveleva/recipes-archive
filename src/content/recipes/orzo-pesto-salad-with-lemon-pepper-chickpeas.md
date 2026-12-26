@@ -221,18 +221,18 @@ nutrition:
       - name: "pitted Kalamata olives"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 250
     copper: 122
     selenium: 117
     vitK: 98
+    niacin: 73
     magnesium: 61
     thiamin: 57
     folate: 54
     phosphorus: 50
     zinc: 49
-    niacin: 43
     vitE: 39
     vitB6: 39
     vitC: 37

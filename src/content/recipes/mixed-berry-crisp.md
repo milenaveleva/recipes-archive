@@ -183,13 +183,14 @@ nutrition:
       - name: "frozen mixed berries"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 57
     copper: 34
     vitE: 30
     magnesium: 22
     vitC: 16
+    niacin: 15
     iron: 12
   processing:
     minimallyProcessedPct: 100

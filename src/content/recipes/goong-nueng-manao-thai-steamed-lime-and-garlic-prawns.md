@@ -140,8 +140,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.4
     nr: 54.5
     lim: 25.1
@@ -156,17 +156,17 @@ nutrition:
       - name: "raw prawns in their shells"
         pct: 30
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 143
     copper: 97
+    niacin: 73
     magnesium: 55
     vitB6: 40
     phosphorus: 40
     vitC: 39
     zinc: 38
     vitK: 29
-    niacin: 28
     thiamin: 26
     pantothenicAcid: 22
     vitE: 20

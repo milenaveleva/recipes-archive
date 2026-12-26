@@ -99,8 +99,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 3.5
     nr: 22.4
     lim: 18.9
@@ -117,7 +117,7 @@ nutrition:
       - name: "vegetable stock"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 95
     ultraProcessedPct: 0

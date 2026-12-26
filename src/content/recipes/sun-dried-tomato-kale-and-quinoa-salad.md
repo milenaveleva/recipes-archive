@@ -166,7 +166,7 @@ nutrition:
     aromaticAdjustment: -0.21
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.8
     nr: 71.4
     lim: 4.6
@@ -183,7 +183,7 @@ nutrition:
       - name: "salted pistachios"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 348
     manganese: 141
@@ -193,13 +193,13 @@ nutrition:
     riboflavin: 63
     vitB6: 61
     thiamin: 60
+    niacin: 58
     magnesium: 58
     phosphorus: 52
     pantothenicAcid: 45
     zinc: 41
     potassium: 40
     vitE: 35
-    niacin: 35
     iron: 34
     vitA: 33
     calcium: 25

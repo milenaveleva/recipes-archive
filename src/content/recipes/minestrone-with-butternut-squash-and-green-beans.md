@@ -231,18 +231,18 @@ nutrition:
       - name: "red kidney beans"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 117
     manganese: 81
     copper: 74
     vitK: 68
+    niacin: 56
     vitC: 51
     vitB6: 45
     selenium: 44
     thiamin: 41
     vitE: 39
-    niacin: 38
     magnesium: 37
     iron: 34
     potassium: 32

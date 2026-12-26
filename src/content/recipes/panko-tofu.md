@@ -193,7 +193,7 @@ nutrition:
     satFat_g: 1.9
     carbs_g: 30.7
     fiber_g: 4.4
-    sugar_g: 9.2
+    sugar_g: 9.3
     sodium_mg: 1046
     availableCarb_g: 26.3
   glycemic:
@@ -216,16 +216,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.2
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.9
+    nrf: 34
     nr: 56
     lim: 22.1
     penalties:
       satFat: 3
       freeSugar: 4.7
       sodium: 14.3
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "extra-firm tofu"
         pct: 45
@@ -234,12 +234,13 @@ nutrition:
       - name: "cornstarch"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 91
     calcium: 56
     copper: 51
     selenium: 43
+    niacin: 35
     magnesium: 24
     phosphorus: 24
     thiamin: 22
@@ -248,7 +249,6 @@ nutrition:
     riboflavin: 16
     vitB6: 12
     folate: 12
-    niacin: 11
   processing:
     minimallyProcessedPct: 31.1
     ultraProcessedPct: 18.5

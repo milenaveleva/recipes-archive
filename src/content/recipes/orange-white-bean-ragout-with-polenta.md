@@ -202,7 +202,7 @@ nutrition:
       - name: "plain tofu"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 105
     copper: 93
@@ -210,6 +210,7 @@ nutrition:
     vitK: 46
     folate: 46
     selenium: 46
+    niacin: 45
     iron: 39
     magnesium: 38
     vitB6: 37
@@ -220,7 +221,6 @@ nutrition:
     calcium: 31
     potassium: 24
     riboflavin: 21
-    niacin: 16
     choline: 15
     vitE: 13
     vitA: 11

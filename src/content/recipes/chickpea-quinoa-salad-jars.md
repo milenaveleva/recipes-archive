@@ -170,7 +170,7 @@ nutrition:
       - name: "hulled hemp seeds"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 131
     copper: 61
@@ -178,6 +178,7 @@ nutrition:
     folate: 36
     thiamin: 34
     phosphorus: 34
+    niacin: 31
     vitC: 28
     zinc: 27
     vitK: 23
@@ -185,7 +186,6 @@ nutrition:
     vitE: 20
     iron: 20
     potassium: 17
-    niacin: 15
     riboflavin: 13
     pantothenicAcid: 13
   processing:

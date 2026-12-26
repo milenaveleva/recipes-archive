@@ -103,22 +103,22 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.8
-    nr: 41.9
-    lim: 6.1
+    nrf: 38.6
+    nr: 43.3
+    lim: 4.7
     penalties:
-      satFat: 5.6
+      satFat: 4.3
       freeSugar: 0
-      sodium: 0.5
-    coverage: 0.76
+      sodium: 0.4
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 48
@@ -127,7 +127,7 @@ nutrition:
       - name: "chickpeas"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 23
     vitK: 19

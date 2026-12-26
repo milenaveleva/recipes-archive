@@ -165,7 +165,7 @@ nutrition:
       - name: "vegetable broth"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 228
     vitC: 94
@@ -173,11 +173,11 @@ nutrition:
     manganese: 43
     vitE: 42
     copper: 42
+    niacin: 38
     thiamin: 37
     magnesium: 37
     vitK: 33
     potassium: 33
-    niacin: 32
     pantothenicAcid: 28
     folate: 23
     iron: 23

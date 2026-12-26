@@ -116,8 +116,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.5
     nr: 40.1
     lim: 15.6
@@ -132,18 +132,18 @@ nutrition:
       - name: "mozzarella"
         pct: 44
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 79
     manganese: 71
     vitB12: 47
+    niacin: 40
     zinc: 31
     copper: 30
     riboflavin: 28
     phosphorus: 28
     vitA: 20
     calcium: 20
-    niacin: 19
     magnesium: 18
     thiamin: 14
     pantothenicAcid: 13

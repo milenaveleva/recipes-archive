@@ -101,12 +101,12 @@ nutrition:
     fat_g: 15.9
     satFat_g: 3
     carbs_g: 3.8
-    fiber_g: 0.4
+    fiber_g: 5.7
     sugar_g: 1.3
     sodium_mg: 12
-    availableCarb_g: 3.4
+    availableCarb_g: 2
   glycemic:
-    gi: 25
+    gi: 27
     gl: 1
     giBand: low
     glBand: low
@@ -115,35 +115,36 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -3
+    points: -5
     category: general
     version: "2023"
-    coverage: 0.28
+    coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 2
-    band: poor
-    nrf: 14.6
-    nr: 24.1
+    score: 6
+    band: moderate
+    nrf: 33.6
+    nr: 43.1
     lim: 9.5
     penalties:
       satFat: 8.9
       freeSugar: 0.3
       sodium: 0.3
-    coverage: 0.28
+    coverage: 1
     energySources:
       - name: "ripe avocado flesh"
         pct: 90
       - name: "Greek yogurt"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 29
+    vitE: 13
     vitC: 12
   processing:
     minimallyProcessedPct: 100

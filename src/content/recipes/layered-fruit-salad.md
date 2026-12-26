@@ -98,8 +98,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 151.5
     nr: 152.3
     lim: 0.8
@@ -116,7 +116,7 @@ nutrition:
       - name: "blueberries"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 492
     vitK: 96
@@ -126,9 +126,9 @@ nutrition:
     vitE: 39
     potassium: 32
     vitB6: 31
+    niacin: 29
     pantothenicAcid: 28
     magnesium: 27
-    niacin: 23
     vitA: 21
     riboflavin: 20
     thiamin: 19

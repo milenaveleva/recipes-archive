@@ -163,8 +163,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 90
     nr: 94.9
     lim: 4.8
@@ -181,7 +181,7 @@ nutrition:
       - name: "cauliflower rice"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 221
     vitK: 177
@@ -194,12 +194,12 @@ nutrition:
     potassium: 45
     vitE: 41
     iron: 38
+    niacin: 37
     thiamin: 35
     riboflavin: 35
     choline: 34
     magnesium: 30
     phosphorus: 26
-    niacin: 23
     zinc: 21
     calcium: 19
   processing:

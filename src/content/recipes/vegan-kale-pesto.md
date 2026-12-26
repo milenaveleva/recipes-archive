@@ -114,7 +114,7 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.5
     nr: 43.1
@@ -132,7 +132,7 @@ nutrition:
       - name: "nutritional yeast"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 59
     thiamin: 20

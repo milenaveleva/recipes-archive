@@ -97,12 +97,12 @@ nutrition:
     fat_g: 42.9
     satFat_g: 15.2
     carbs_g: 115.8
-    fiber_g: 8.5
+    fiber_g: 10.4
     sugar_g: 27.8
     sodium_mg: 1127
-    availableCarb_g: 106.8
+    availableCarb_g: 105.9
   glycemic:
-    gi: 59
+    gi: 60
     gl: 63
     giBand: medium
     glBand: high
@@ -114,23 +114,23 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 14.4
-    nr: 28.9
+    score: 4
+    band: low
+    nrf: 15.1
+    nr: 29.6
     lim: 14.5
     penalties:
       satFat: 8
       freeSugar: 1.3
       sodium: 5.2
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "potato gnocchi"
         pct: 46
@@ -139,8 +139,9 @@ nutrition:
       - name: "flaked almonds"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 57
     vitE: 43
     vitK: 34
     riboflavin: 32
@@ -149,7 +150,6 @@ nutrition:
     calcium: 31
     magnesium: 28
     phosphorus: 28
-    niacin: 24
     manganese: 23
     zinc: 22
     pantothenicAcid: 18

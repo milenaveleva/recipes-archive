@@ -62,39 +62,39 @@ nutrition:
     fat_g: 1.5
     satFat_g: 1.2
     carbs_g: 6.3
-    fiber_g: 0.6
-    sugar_g: 1
+    fiber_g: 0.9
+    sugar_g: 1.5
     sodium_mg: 1
-    availableCarb_g: 5.6
+    availableCarb_g: 5.4
   glycemic:
-    gi: 41
+    gi: 42
     gl: 2
     giBand: low
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 27
+    measuredGiPct: 28
   nutriScore:
     grade: C
     points: 7
     category: general
     version: "2023"
-    coverage: 0.35
+    coverage: 1
   inflammation:
-    score: 0.5
-    band: mildly-pro-inflammatory
+    score: 0.3
+    band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: -21.5
-    nr: 23.1
-    lim: 44.6
+    score: 5
+    band: moderate
+    nrf: 18.7
+    nr: 35.5
+    lim: 16.7
     penalties:
-      satFat: 41.7
-      freeSugar: 2.8
+      satFat: 15
+      freeSugar: 1.6
       sodium: 0.1
-    coverage: 0.24
+    coverage: 1
     energySources:
       - name: "desiccated coconut"
         pct: 33
@@ -103,7 +103,7 @@ nutrition:
       - name: "rolled oats"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 69.5
     ultraProcessedPct: 0

@@ -105,8 +105,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.5
     nr: 46.3
     lim: 20.8
@@ -123,7 +123,7 @@ nutrition:
       - name: "slices whole-wheat sandwich bread"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 43
     manganese: 34
@@ -134,6 +134,7 @@ nutrition:
     thiamin: 13
     folate: 13
     vitA: 12
+    niacin: 12
     vitC: 10
     magnesium: 10
   processing:

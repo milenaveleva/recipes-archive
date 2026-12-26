@@ -121,7 +121,7 @@ nutrition:
     satFat_g: 2.7
     carbs_g: 29.7
     fiber_g: 8.6
-    sugar_g: 2.3
+    sugar_g: 2.4
     sodium_mg: 49
     availableCarb_g: 21.1
   glycemic:
@@ -137,23 +137,23 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39
+    nrf: 39.1
     nr: 45
-    lim: 5.9
+    lim: 6
     penalties:
       satFat: 4.8
       freeSugar: 0.3
       sodium: 0.8
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "avocado"
         pct: 39
@@ -162,13 +162,14 @@ nutrition:
       - name: "olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 39
     folate: 35
     manganese: 31
     thiamin: 25
     pantothenicAcid: 24
+    niacin: 20
     vitB6: 18
     vitK: 16
     magnesium: 16
@@ -178,7 +179,6 @@ nutrition:
     zinc: 14
     vitC: 12
     riboflavin: 12
-    niacin: 11
     iron: 11
   processing:
     minimallyProcessedPct: 88.8

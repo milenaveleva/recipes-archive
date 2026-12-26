@@ -169,7 +169,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1.7
     nr: 20.3
@@ -187,8 +187,9 @@ nutrition:
       - name: "oat biscuits"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 19
     manganese: 17
     vitB6: 16
     copper: 16

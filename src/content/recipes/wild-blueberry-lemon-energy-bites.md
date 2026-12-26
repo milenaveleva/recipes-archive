@@ -101,20 +101,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 50.8
-    nr: 69.6
+    band: moderate
+    nrf: 58.9
+    nr: 77.7
     lim: 18.8
     penalties:
       satFat: 18.3
       freeSugar: 0.1
       sodium: 0.4
-    coverage: 0.56
+    coverage: 1
     energySources:
       - name: "shredded coconut"
         pct: 42
@@ -123,7 +123,7 @@ nutrition:
       - name: "pitted dates"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 37
     iron: 10

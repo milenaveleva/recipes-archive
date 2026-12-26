@@ -225,7 +225,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.3
     nr: 45.4
@@ -243,7 +243,7 @@ nutrition:
       - name: "avocado, thinly sliced"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 86
     vitC: 71
@@ -251,12 +251,12 @@ nutrition:
     thiamin: 47
     manganese: 44
     vitA: 39
+    niacin: 36
     pantothenicAcid: 35
     vitB6: 32
     folate: 32
     riboflavin: 29
     phosphorus: 28
-    niacin: 26
     magnesium: 24
     zinc: 24
     potassium: 23

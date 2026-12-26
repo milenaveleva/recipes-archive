@@ -112,23 +112,23 @@ nutrition:
     points: 11
     category: general
     version: "2023"
-    coverage: 0.83
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.2
-    nr: 54.9
-    lim: 22.7
+    nrf: 35.3
+    nr: 55.3
+    lim: 20
     penalties:
-      satFat: 15.7
+      satFat: 13
       freeSugar: 0.8
       sodium: 6.2
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "smoked parenica cheese"
         pct: 42
@@ -137,18 +137,19 @@ nutrition:
       - name: "eggs"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 120
     vitC: 87
     manganese: 79
+    niacin: 75
     calcium: 75
     riboflavin: 71
     phosphorus: 70
     vitB12: 65
     zinc: 55
     choline: 52
-    vitA: 48
+    vitA: 50
     pantothenicAcid: 43
     vitK: 39
     vitE: 35
@@ -156,7 +157,6 @@ nutrition:
     thiamin: 31
     iron: 29
     magnesium: 26
-    niacin: 25
     vitB6: 25
     folate: 21
     potassium: 13

@@ -230,7 +230,7 @@ nutrition:
     aromaticAdjustment: -0.5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.2
     nr: 59.5
     lim: 2.3
@@ -247,12 +247,13 @@ nutrition:
       - name: "yellow onion"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 79
     manganese: 77
     vitC: 52
     iron: 34
+    niacin: 29
     zinc: 25
     thiamin: 24
     phosphorus: 22

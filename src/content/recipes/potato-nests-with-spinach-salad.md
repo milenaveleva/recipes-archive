@@ -134,7 +134,7 @@ nutrition:
     aromaticAdjustment: -0.05
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.7
     nr: 57.3
     lim: 2.6
@@ -149,7 +149,7 @@ nutrition:
       - name: "ripe avocado"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 50
     vitB6: 39
@@ -157,9 +157,9 @@ nutrition:
     vitC: 24
     potassium: 21
     manganese: 21
+    niacin: 19
     pantothenicAcid: 18
     folate: 17
-    niacin: 14
     magnesium: 14
     thiamin: 13
     iron: 12

@@ -157,7 +157,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.1
     nr: 47.9
@@ -175,15 +175,15 @@ nutrition:
       - name: "fresh mussels in their shells"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 410
     manganese: 131
     selenium: 104
+    niacin: 51
     vitK: 49
     thiamin: 46
     copper: 43
-    niacin: 32
     folate: 32
     riboflavin: 31
     iron: 30

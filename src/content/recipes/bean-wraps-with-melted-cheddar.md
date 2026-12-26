@@ -163,16 +163,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.7
-    nr: 53.7
+    nrf: 40.2
+    nr: 57.2
     lim: 17
     penalties:
       satFat: 9.4
       freeSugar: 0.5
       sodium: 7.2
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "whole-wheat tortillas"
         pct: 29
@@ -181,23 +181,23 @@ nutrition:
       - name: "guacamole"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitC: 67
+    vitC: 75
     selenium: 63
     thiamin: 54
+    niacin: 53
     copper: 45
+    vitE: 43
     folate: 43
     phosphorus: 42
     calcium: 38
     riboflavin: 36
-    vitE: 34
+    magnesium: 34
     zinc: 32
     vitB6: 31
-    magnesium: 29
     manganese: 28
     vitA: 27
-    niacin: 27
     potassium: 26
     iron: 24
     vitK: 12

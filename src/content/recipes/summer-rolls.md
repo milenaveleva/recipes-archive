@@ -286,8 +286,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 7.9
     nr: 36.1
     lim: 28.2
@@ -295,7 +295,7 @@ nutrition:
       satFat: 0.9
       freeSugar: 14.7
       sodium: 12.7
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "brown rice vermicelli"
         pct: 30
@@ -304,7 +304,7 @@ nutrition:
       - name: "rice paper wrappers"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 26
     vitA: 16

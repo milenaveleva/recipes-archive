@@ -97,7 +97,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32
     nr: 44.1
@@ -113,11 +113,12 @@ nutrition:
       - name: "quark"
         pct: 31
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 60
     vitE: 27
     vitK: 13
+    niacin: 12
     vitA: 10
   processing:
     minimallyProcessedPct: 100

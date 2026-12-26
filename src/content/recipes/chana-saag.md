@@ -309,16 +309,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 9
-    band: excellent
-    nrf: 93.6
-    nr: 98.8
+    score: 8
+    band: high
+    nrf: 94
+    nr: 99.2
     lim: 5.2
     penalties:
       satFat: 1.7
       freeSugar: 0.2
       sodium: 3.3
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 42
@@ -327,17 +327,18 @@ nutrition:
       - name: "spinach"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 392
     manganese: 111
     folate: 52
-    vitA: 50
+    vitA: 51
     copper: 45
     vitC: 33
     iron: 30
     magnesium: 30
     vitB6: 27
+    niacin: 22
     potassium: 22
     riboflavin: 21
     vitE: 20
@@ -346,7 +347,6 @@ nutrition:
     calcium: 13
     phosphorus: 13
     pantothenicAcid: 11
-    niacin: 10
     choline: 10
   processing:
     minimallyProcessedPct: 89.2

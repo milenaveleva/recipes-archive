@@ -173,16 +173,16 @@ nutrition:
       - name: "pea protein powder"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 97
     copper: 67
     magnesium: 54
+    niacin: 51
     iron: 51
     phosphorus: 44
     thiamin: 33
     zinc: 24
-    niacin: 19
     calcium: 19
     vitB6: 14
     potassium: 14

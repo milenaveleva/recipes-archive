@@ -134,7 +134,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.4
     nr: 57.8
@@ -152,12 +152,13 @@ nutrition:
       - name: "canned whole peeled tomatoes in juice"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 69
     vitE: 67
     selenium: 58
     manganese: 58
+    niacin: 40
     vitA: 38
     vitK: 38
     calcium: 35
@@ -169,7 +170,6 @@ nutrition:
     magnesium: 25
     riboflavin: 24
     thiamin: 18
-    niacin: 18
     vitB6: 17
     pantothenicAcid: 16
     vitB12: 14

@@ -104,7 +104,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.1
     nr: 42.8
@@ -122,12 +122,12 @@ nutrition:
       - name: "passata"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 116
     manganese: 116
     copper: 66
-    niacin: 38
+    niacin: 52
     vitE: 36
     magnesium: 30
     vitB6: 27

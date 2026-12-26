@@ -84,8 +84,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 90.5
     nr: 96.9
     lim: 6.4
@@ -102,7 +102,7 @@ nutrition:
       - name: "celery"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 52
     vitC: 50
@@ -114,6 +114,7 @@ nutrition:
     riboflavin: 23
     magnesium: 17
     thiamin: 16
+    niacin: 16
     pantothenicAcid: 15
     calcium: 15
     phosphorus: 13

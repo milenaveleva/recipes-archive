@@ -163,7 +163,7 @@ nutrition:
     aromaticAdjustment: -0.02
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 58.8
     nr: 67.4
     lim: 8.6
@@ -180,7 +180,7 @@ nutrition:
       - name: "nutritional yeast"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 11
   processing:

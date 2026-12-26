@@ -133,8 +133,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.1
     nr: 35
     lim: 7.9
@@ -151,12 +151,13 @@ nutrition:
       - name: "white beans"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 68
     copper: 35
     vitE: 29
     selenium: 27
+    niacin: 26
     thiamin: 22
     folate: 18
     vitK: 17
@@ -166,7 +167,6 @@ nutrition:
     zinc: 16
     iron: 15
     calcium: 13
-    niacin: 12
     potassium: 12
     riboflavin: 10
     pantothenicAcid: 10

@@ -132,8 +132,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.4
     nr: 29.5
     lim: 7.1
@@ -150,16 +150,16 @@ nutrition:
       - name: "floury potatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 103
+    niacin: 43
     copper: 42
     selenium: 38
     thiamin: 30
     vitE: 29
     phosphorus: 29
     zinc: 29
-    niacin: 26
     magnesium: 26
     vitB6: 22
     iron: 20

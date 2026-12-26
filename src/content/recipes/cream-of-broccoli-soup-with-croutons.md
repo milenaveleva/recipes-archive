@@ -113,8 +113,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.24
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 89.8
     nr: 110.3
     lim: 20.5
@@ -131,7 +131,7 @@ nutrition:
       - name: "slices whole-wheat bread"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 102
     vitK: 101
@@ -139,6 +139,7 @@ nutrition:
     riboflavin: 20
     vitB6: 19
     selenium: 19
+    niacin: 18
     pantothenicAcid: 18
     folate: 17
     vitE: 16
@@ -146,7 +147,6 @@ nutrition:
     copper: 15
     phosphorus: 12
     choline: 11
-    niacin: 10
     magnesium: 10
     potassium: 10
   processing:

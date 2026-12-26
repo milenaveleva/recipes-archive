@@ -200,7 +200,7 @@ nutrition:
     aromaticAdjustment: -0.36
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.6
     nr: 58.2
     lim: 8.6
@@ -217,13 +217,13 @@ nutrition:
       - name: "plain firm tofu"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 179
     vitC: 120
     vitK: 108
+    niacin: 94
     copper: 81
-    niacin: 64
     vitB6: 55
     magnesium: 53
     selenium: 53

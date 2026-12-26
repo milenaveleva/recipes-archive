@@ -84,7 +84,7 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 39.4
     nr: 70.4
@@ -102,7 +102,7 @@ nutrition:
       - name: "fresh pineapple juice"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 95
     manganese: 81

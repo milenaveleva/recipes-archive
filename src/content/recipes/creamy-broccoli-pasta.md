@@ -150,7 +150,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 39.3
     nr: 49
@@ -168,16 +168,16 @@ nutrition:
       - name: "grated Gouda"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 143
     selenium: 139
     vitK: 86
     vitC: 82
+    niacin: 67
     copper: 58
     phosphorus: 49
     zinc: 43
-    niacin: 37
     calcium: 36
     magnesium: 35
     riboflavin: 32

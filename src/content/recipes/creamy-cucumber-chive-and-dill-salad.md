@@ -91,7 +91,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.9
     nr: 80.5
     lim: 13.7
@@ -108,7 +108,7 @@ nutrition:
       - name: "chives"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 17
   processing:

@@ -127,8 +127,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8.4
     nr: 25.3
     lim: 16.9
@@ -145,7 +145,7 @@ nutrition:
       - name: "ripe bananas"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 136
     copper: 48
@@ -155,6 +155,7 @@ nutrition:
     magnesium: 27
     vitB6: 25
     zinc: 21
+    niacin: 20
     iron: 17
     riboflavin: 12
     potassium: 12

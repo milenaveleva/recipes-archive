@@ -121,8 +121,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.2
     nr: 46
     lim: 19.8
@@ -139,9 +139,10 @@ nutrition:
       - name: "avocados"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 48
+    niacin: 33
     selenium: 30
     pantothenicAcid: 28
     riboflavin: 26
@@ -152,7 +153,6 @@ nutrition:
     phosphorus: 21
     vitK: 20
     vitC: 19
-    niacin: 19
     zinc: 19
     vitE: 18
     vitB6: 18

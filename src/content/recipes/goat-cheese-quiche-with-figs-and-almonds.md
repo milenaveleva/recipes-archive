@@ -114,40 +114,40 @@ nutrition:
     fat_g: 18.4
     satFat_g: 3.8
     carbs_g: 18.8
-    fiber_g: 2.7
+    fiber_g: 3.2
     sugar_g: 3.6
     sodium_mg: 81
-    availableCarb_g: 16
+    availableCarb_g: 15.8
   glycemic:
-    gi: 60
+    gi: 61
     gl: 10
     giBand: medium
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 86
+    measuredGiPct: 88
   nutriScore:
     grade: C
-    points: 5
+    points: 4
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 3
-    band: low
-    nrf: 23
-    nr: 31.3
+    score: 5
+    band: moderate
+    nrf: 23.6
+    nr: 32
     lim: 8.4
     penalties:
       satFat: 7.1
       freeSugar: 0
       sodium: 1.3
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 37
@@ -156,11 +156,12 @@ nutrition:
       - name: "fresh goat cheese"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
     vitE: 23
     copper: 17
+    niacin: 15
     selenium: 15
     magnesium: 11
   processing:

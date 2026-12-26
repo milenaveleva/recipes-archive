@@ -144,7 +144,7 @@ nutrition:
       - name: "romaine lettuce"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 190
     vitC: 181
@@ -155,12 +155,12 @@ nutrition:
     pantothenicAcid: 40
     copper: 38
     potassium: 36
+    niacin: 28
     thiamin: 27
     riboflavin: 23
     choline: 23
     magnesium: 20
     iron: 19
-    niacin: 18
     phosphorus: 17
     zinc: 13
     vitE: 12

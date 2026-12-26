@@ -101,16 +101,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 30.1
-    nr: 49.4
+    score: 6
+    band: moderate
+    nrf: 31.7
+    nr: 51
     lim: 19.3
     penalties:
       satFat: 14.5
       freeSugar: 0
       sodium: 4.9
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "cheddar"
         pct: 53
@@ -119,7 +119,7 @@ nutrition:
       - name: "eggs"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 43
     selenium: 41
@@ -127,11 +127,13 @@ nutrition:
     calcium: 24
     phosphorus: 22
     vitB12: 21
+    niacin: 20
     zinc: 19
     choline: 18
     pantothenicAcid: 15
     vitC: 12
     vitB6: 12
+    magnesium: 11
   processing:
     minimallyProcessedPct: 47.4
     ultraProcessedPct: 0

@@ -164,7 +164,7 @@ nutrition:
       - name: "green cabbage leaves"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 80
     manganese: 57
@@ -173,6 +173,7 @@ nutrition:
     calcium: 37
     selenium: 37
     pantothenicAcid: 33
+    niacin: 29
     vitC: 27
     iron: 24
     phosphorus: 21
@@ -183,7 +184,6 @@ nutrition:
     riboflavin: 15
     choline: 12
     potassium: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 36.5
     ultraProcessedPct: 0

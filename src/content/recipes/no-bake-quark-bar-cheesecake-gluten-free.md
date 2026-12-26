@@ -76,30 +76,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 0.4
-    nr: 18.7
+    score: 3
+    band: low
+    nrf: 1.6
+    nr: 19.9
     lim: 18.3
     penalties:
       satFat: 12.2
       freeSugar: 5.8
       sodium: 0.3
-    coverage: 0.52
+    coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
         pct: 50
       - name: "extra virgin olive oil"
         pct: 46
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 21
     vitC: 20
+    niacin: 12
     vitK: 11
   processing:
     minimallyProcessedPct: 50.4

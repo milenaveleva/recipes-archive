@@ -137,7 +137,7 @@ nutrition:
     satFat_g: 4
     carbs_g: 96.2
     fiber_g: 15.4
-    sugar_g: 38.8
+    sugar_g: 38.9
     sodium_mg: 143
     availableCarb_g: 80.9
   glycemic:
@@ -153,22 +153,22 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22.1
+    score: 5
+    band: moderate
+    nrf: 22.2
     nr: 33.6
     lim: 11.4
     penalties:
       satFat: 3.1
-      freeSugar: 7.4
+      freeSugar: 7.3
       sodium: 1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 36
@@ -177,16 +177,16 @@ nutrition:
       - name: "honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 104
     copper: 56
+    niacin: 38
     vitE: 37
     selenium: 36
     phosphorus: 34
     vitC: 29
     zinc: 28
-    niacin: 25
     magnesium: 24
     thiamin: 23
     iron: 19

@@ -119,7 +119,7 @@ nutrition:
     satFat_g: 1.3
     carbs_g: 17.9
     fiber_g: 2.3
-    sugar_g: 5.8
+    sugar_g: 7.3
     sodium_mg: 8
     availableCarb_g: 15.6
   glycemic:
@@ -132,25 +132,25 @@ nutrition:
     measuredGiPct: 83
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 24.1
-    nr: 32.1
-    lim: 8
+    score: 5
+    band: moderate
+    nrf: 22.3
+    nr: 32.2
+    lim: 9.9
     penalties:
       satFat: 4.7
-      freeSugar: 3
+      freeSugar: 4.9
       sodium: 0.3
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 30
@@ -159,7 +159,9 @@ nutrition:
       - name: "semisweet chocolate chips"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
+  micronutrients:
+    niacin: 11
   processing:
     minimallyProcessedPct: 89.4
     ultraProcessedPct: 10.6

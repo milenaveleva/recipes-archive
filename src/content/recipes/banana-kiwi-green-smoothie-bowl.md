@@ -139,8 +139,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 111.5
     nr: 114.9
     lim: 3.4
@@ -148,7 +148,7 @@ nutrition:
       satFat: 2.7
       freeSugar: 0.3
       sodium: 0.4
-    coverage: 1
+    coverage: 0.98
     energySources:
       - name: "bananas"
         pct: 33
@@ -157,7 +157,7 @@ nutrition:
       - name: "frozen banana"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 208
     vitK: 120
@@ -169,8 +169,8 @@ nutrition:
     magnesium: 26
     vitE: 21
     pantothenicAcid: 21
+    niacin: 19
     riboflavin: 18
-    niacin: 13
     iron: 12
     thiamin: 11
   processing:

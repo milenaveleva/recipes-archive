@@ -98,16 +98,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 8.2
-    nr: 32.2
+    score: 4
+    band: low
+    nrf: 9.9
+    nr: 34
     lim: 24
     penalties:
       satFat: 12.5
       freeSugar: 0.3
       sodium: 11.2
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 31
@@ -116,9 +116,10 @@ nutrition:
       - name: "avocado"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 34
+    vitE: 41
+    niacin: 34
     pantothenicAcid: 29
     vitB6: 26
     vitA: 25
@@ -127,7 +128,7 @@ nutrition:
     copper: 22
     potassium: 20
     riboflavin: 19
-    magnesium: 15
+    magnesium: 19
     manganese: 15
     iron: 10
   processing:

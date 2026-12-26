@@ -56,8 +56,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 160.5
     nr: 162.1
     lim: 1.6
@@ -70,7 +70,7 @@ nutrition:
       - name: "slender green beans"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 18
   processing:

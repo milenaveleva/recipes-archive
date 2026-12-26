@@ -157,7 +157,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.4
     nr: 45.3
@@ -175,13 +175,14 @@ nutrition:
       - name: "chickpea flour"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 37
     manganese: 33
     phosphorus: 18
     thiamin: 16
     iron: 14
+    niacin: 13
     folate: 13
     zinc: 11
   processing:

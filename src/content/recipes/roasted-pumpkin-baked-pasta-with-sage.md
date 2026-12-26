@@ -159,13 +159,13 @@ nutrition:
       - name: "kabocha squash"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 127
     manganese: 116
+    niacin: 79
     vitK: 60
     vitC: 51
-    niacin: 51
     copper: 51
     vitE: 39
     vitA: 37

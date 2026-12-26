@@ -82,8 +82,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.2
     nr: 24.8
     lim: 10.5
@@ -98,7 +98,7 @@ nutrition:
       - name: "tahini"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 16
   processing:

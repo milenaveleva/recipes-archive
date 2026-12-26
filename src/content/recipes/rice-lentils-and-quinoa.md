@@ -153,7 +153,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.4
     nr: 40
@@ -171,14 +171,14 @@ nutrition:
       - name: "French green lentils"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 75
     copper: 38
+    niacin: 29
     magnesium: 23
     thiamin: 21
     phosphorus: 21
-    niacin: 19
     zinc: 19
     vitB6: 18
     selenium: 18

@@ -119,7 +119,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.5
     nr: 36.6
@@ -137,12 +137,12 @@ nutrition:
       - name: "cottage cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 163
+    niacin: 57
     copper: 52
     thiamin: 44
-    niacin: 37
     vitB6: 36
     phosphorus: 35
     selenium: 35

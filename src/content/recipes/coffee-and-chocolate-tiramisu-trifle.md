@@ -195,16 +195,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 5
-    nr: 24.7
+    score: 3
+    band: low
+    nrf: 5.1
+    nr: 24.8
     lim: 19.7
     penalties:
       satFat: 8
       freeSugar: 10.5
       sodium: 1.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "walnut roll"
         pct: 25
@@ -213,7 +213,7 @@ nutrition:
       - name: "honey"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 43
     manganese: 29
@@ -221,6 +221,7 @@ nutrition:
     magnesium: 14
     iron: 11
     phosphorus: 11
+    niacin: 10
     selenium: 10
   processing:
     minimallyProcessedPct: 51.7

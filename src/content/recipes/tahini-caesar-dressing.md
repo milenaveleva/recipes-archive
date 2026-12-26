@@ -129,8 +129,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.8
     nr: 42.5
     lim: 11.7
@@ -145,7 +145,7 @@ nutrition:
       - name: "artichoke hearts"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 25
     thiamin: 21

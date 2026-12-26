@@ -157,16 +157,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 11.4
-    nr: 24.6
+    score: 4
+    band: low
+    nrf: 11.7
+    nr: 24.9
     lim: 13.2
     penalties:
       satFat: 2.9
       freeSugar: 10.1
       sodium: 0.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 41
@@ -175,18 +175,18 @@ nutrition:
       - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 86
     copper: 39
+    niacin: 30
     selenium: 29
     thiamin: 26
+    magnesium: 20
     zinc: 20
-    magnesium: 19
     phosphorus: 19
-    niacin: 18
+    vitE: 16
     vitB6: 16
-    vitE: 15
     iron: 15
     riboflavin: 12
     pantothenicAcid: 10

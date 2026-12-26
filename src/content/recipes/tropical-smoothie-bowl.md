@@ -131,7 +131,7 @@ nutrition:
       - name: "plain yogurt"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 185
     manganese: 86
@@ -140,12 +140,12 @@ nutrition:
     folate: 31
     riboflavin: 29
     pantothenicAcid: 28
+    niacin: 26
     vitE: 22
     magnesium: 22
     potassium: 22
     thiamin: 20
     vitK: 18
-    niacin: 17
     vitB12: 15
     calcium: 15
     phosphorus: 15

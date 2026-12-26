@@ -145,10 +145,10 @@ nutrition:
     fat_g: 56.7
     satFat_g: 16
     carbs_g: 35.2
-    fiber_g: 10.5
+    fiber_g: 12.4
     sugar_g: 15.3
     sodium_mg: 1422
-    availableCarb_g: 24.7
+    availableCarb_g: 23.8
   glycemic:
     gi: 29
     gl: 7
@@ -162,23 +162,23 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 4
-    band: low
-    nrf: 27.3
-    nr: 47.2
+    score: 5
+    band: moderate
+    nrf: 28.3
+    nr: 48.1
     lim: 19.9
     penalties:
       satFat: 11.1
       freeSugar: 0.2
       sodium: 8.6
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "feta"
         pct: 28
@@ -187,7 +187,7 @@ nutrition:
       - name: "tahini"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 191
     copper: 85
@@ -196,6 +196,7 @@ nutrition:
     vitE: 53
     vitB12: 53
     vitC: 52
+    niacin: 52
     thiamin: 51
     phosphorus: 48
     vitB6: 44
@@ -205,7 +206,6 @@ nutrition:
     pantothenicAcid: 33
     magnesium: 33
     iron: 30
-    niacin: 26
     selenium: 25
     vitA: 22
     potassium: 21

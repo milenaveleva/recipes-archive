@@ -141,8 +141,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.4
     nr: 24
     lim: 17.6
@@ -159,7 +159,7 @@ nutrition:
       - name: "plain cream cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 85.2
     ultraProcessedPct: 0

@@ -107,8 +107,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13
     nr: 42.7
     lim: 29.8
@@ -125,7 +125,7 @@ nutrition:
       - name: "egg"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 45
     riboflavin: 33
@@ -134,6 +134,7 @@ nutrition:
     calcium: 24
     phosphorus: 21
     pantothenicAcid: 20
+    niacin: 18
     zinc: 15
     vitB6: 10
     folate: 10

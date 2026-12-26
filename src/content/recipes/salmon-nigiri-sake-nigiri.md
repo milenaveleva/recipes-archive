@@ -84,31 +84,31 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 17.2
-    nr: 38.1
+    score: 5
+    band: moderate
+    nrf: 17.5
+    nr: 38.4
     lim: 20.9
     penalties:
       satFat: 4.7
       freeSugar: 0
       sodium: 16.2
-    coverage: 0.66
+    coverage: 1
     energySources:
       - name: "salmon fillet"
         pct: 58
       - name: "short-grain brown rice"
         pct: 30
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 27
+    niacin: 16
     vitD: 11
-    niacin: 11
   processing:
     minimallyProcessedPct: 92.7
     ultraProcessedPct: 0

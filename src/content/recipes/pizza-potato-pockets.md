@@ -242,7 +242,7 @@ nutrition:
     aromaticAdjustment: -0.22
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.2
     nr: 69.2
     lim: 3
@@ -250,7 +250,7 @@ nutrition:
       satFat: 0.2
       freeSugar: 2.1
       sodium: 0.6
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 56
@@ -259,14 +259,14 @@ nutrition:
       - name: "tomato paste"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 45
     vitB6: 42
     copper: 42
+    niacin: 27
     potassium: 27
     manganese: 23
-    niacin: 20
     iron: 19
     magnesium: 16
     vitK: 14

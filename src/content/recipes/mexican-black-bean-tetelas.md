@@ -136,10 +136,10 @@ nutrition:
     energyKj: 2222
     protein_g: 17.8
     fat_g: 16.8
-    satFat_g: 4.8
+    satFat_g: 5.2
     carbs_g: 80.4
     fiber_g: 10.9
-    sugar_g: 2.3
+    sugar_g: 3.5
     sodium_mg: 483
     availableCarb_g: 69.4
   glycemic:
@@ -151,27 +151,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: A
-    points: 0
+    grade: B
+    points: 1
     category: general
     version: "2023"
-    coverage: 0.7
+    coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
-    nrf: 24.5
-    nr: 34.8
-    lim: 10.4
+    score: 5
+    band: moderate
+    nrf: 26.1
+    nr: 34.9
+    lim: 8.9
     penalties:
-      satFat: 6.4
+      satFat: 4.9
       freeSugar: 0
       sodium: 4
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "masa harina"
         pct: 52
@@ -180,11 +180,12 @@ nutrition:
       - name: "feta"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 40
     manganese: 34
     phosphorus: 32
+    niacin: 31
     thiamin: 28
     magnesium: 28
     zinc: 25
@@ -196,8 +197,7 @@ nutrition:
     calcium: 19
     vitB12: 18
     potassium: 14
-    niacin: 12
-    vitE: 10
+    vitE: 11
     pantothenicAcid: 10
     selenium: 10
   processing:

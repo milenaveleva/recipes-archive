@@ -132,8 +132,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 91.7
     nr: 117.6
     lim: 25.9
@@ -150,7 +150,7 @@ nutrition:
       - name: "baby spinach"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 256
     vitA: 37
@@ -163,6 +163,7 @@ nutrition:
     magnesium: 18
     potassium: 16
     riboflavin: 15
+    niacin: 15
     iron: 15
     thiamin: 14
   processing:

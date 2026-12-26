@@ -130,8 +130,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 73.1
     nr: 79.7
     lim: 6.5
@@ -148,10 +148,11 @@ nutrition:
       - name: "Greek yogurt"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 76
     vitK: 59
+    niacin: 36
     vitE: 21
     potassium: 17
     riboflavin: 14

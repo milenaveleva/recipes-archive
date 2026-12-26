@@ -177,8 +177,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.3
     nr: 29.1
     lim: 18.8
@@ -195,7 +195,7 @@ nutrition:
       - name: "gluten-free oat flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 46
     copper: 33

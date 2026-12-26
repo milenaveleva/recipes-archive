@@ -144,8 +144,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.42
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.2
     nr: 37.1
     lim: 6.9
@@ -162,11 +162,12 @@ nutrition:
       - name: "slices whole-wheat ciabatta"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 76
     copper: 46
     vitE: 31
+    niacin: 28
     selenium: 28
     folate: 26
     thiamin: 24
@@ -179,7 +180,6 @@ nutrition:
     potassium: 16
     calcium: 14
     riboflavin: 11
-    niacin: 11
     pantothenicAcid: 11
     vitC: 10
   processing:

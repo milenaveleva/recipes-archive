@@ -142,7 +142,7 @@ nutrition:
       - name: "frozen raspberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 145
     vitC: 48
@@ -153,10 +153,10 @@ nutrition:
     vitB6: 20
     riboflavin: 18
     vitE: 16
+    niacin: 16
     potassium: 15
     vitA: 14
     magnesium: 14
-    niacin: 13
     thiamin: 12
   processing:
     minimallyProcessedPct: 100

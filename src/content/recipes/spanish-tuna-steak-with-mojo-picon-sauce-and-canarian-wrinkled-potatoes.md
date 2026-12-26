@@ -170,8 +170,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74.7
     nr: 86.3
     lim: 11.7
@@ -188,11 +188,11 @@ nutrition:
       - name: "fresh tuna steak"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 263
     selenium: 250
-    niacin: 199
+    niacin: 245
     vitK: 163
     vitB6: 145
     vitB12: 117

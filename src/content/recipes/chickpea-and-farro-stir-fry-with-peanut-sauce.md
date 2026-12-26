@@ -225,12 +225,12 @@ nutrition:
       - name: "smooth peanut butter"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 184
+    niacin: 89
     copper: 88
     vitC: 75
-    niacin: 62
     magnesium: 47
     zinc: 46
     thiamin: 42

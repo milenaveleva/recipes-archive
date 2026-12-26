@@ -105,7 +105,7 @@ nutrition:
     fiber_g: 0.5
     sugar_g: 7.2
     sodium_mg: 85
-    availableCarb_g: 8.4
+    availableCarb_g: 8.3
   glycemic:
     gi: 55
     gl: 5
@@ -119,22 +119,22 @@ nutrition:
     points: 15
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 2.5
-    nr: 20.3
+    score: 3
+    band: low
+    nrf: 3.2
+    nr: 21
     lim: 17.8
     penalties:
       satFat: 1.5
       freeSugar: 7.7
       sodium: 8.6
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "raisins"
         pct: 58
@@ -143,7 +143,7 @@ nutrition:
       - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 92
     ultraProcessedPct: 0

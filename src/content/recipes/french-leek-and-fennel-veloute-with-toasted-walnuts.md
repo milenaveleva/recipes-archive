@@ -132,8 +132,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.4
     nr: 43.9
     lim: 14.5
@@ -150,7 +150,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 75
     copper: 40
@@ -162,6 +162,7 @@ nutrition:
     iron: 14
     magnesium: 13
     vitA: 12
+    niacin: 12
     thiamin: 11
     potassium: 10
   processing:

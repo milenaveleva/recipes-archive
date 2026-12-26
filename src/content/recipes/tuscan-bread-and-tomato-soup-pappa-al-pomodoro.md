@@ -126,7 +126,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.9
     nr: 52.6
@@ -144,15 +144,15 @@ nutrition:
       - name: "ripe tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 112
     vitK: 53
+    niacin: 53
     selenium: 48
     copper: 47
     thiamin: 44
     vitE: 38
-    niacin: 37
     vitC: 33
     vitB6: 28
     magnesium: 26

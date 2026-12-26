@@ -111,7 +111,7 @@ nutrition:
     aromaticAdjustment: -0.14
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61
     nr: 66.3
     lim: 5.3
@@ -126,13 +126,13 @@ nutrition:
       - name: "ketchup"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 44
     vitB6: 42
     copper: 32
     potassium: 24
-    niacin: 17
+    niacin: 22
     manganese: 17
     magnesium: 15
     thiamin: 14

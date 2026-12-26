@@ -115,21 +115,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.2
-    nr: 64.2
+    nrf: 41.3
+    nr: 73.3
     lim: 32
     penalties:
       satFat: 0.8
       freeSugar: 29.5
       sodium: 1.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 52
@@ -138,7 +138,7 @@ nutrition:
       - name: "Korean chili flakes"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 30
     vitC: 13

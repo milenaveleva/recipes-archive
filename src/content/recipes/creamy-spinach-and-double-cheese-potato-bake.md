@@ -161,7 +161,7 @@ nutrition:
       - name: "Gouda cheese"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 314
     vitC: 72
@@ -171,6 +171,7 @@ nutrition:
     calcium: 52
     phosphorus: 51
     vitA: 49
+    niacin: 49
     folate: 47
     zinc: 40
     magnesium: 36
@@ -180,7 +181,6 @@ nutrition:
     vitB12: 26
     selenium: 25
     thiamin: 21
-    niacin: 19
     pantothenicAcid: 19
     vitE: 18
     choline: 10

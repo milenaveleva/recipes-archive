@@ -128,7 +128,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: 0.8
     nr: 23.8
@@ -146,7 +146,7 @@ nutrition:
       - name: "honey"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 62
     manganese: 42
@@ -156,6 +156,7 @@ nutrition:
     zinc: 13
     vitE: 12
     phosphorus: 12
+    niacin: 11
   processing:
     minimallyProcessedPct: 67.2
     ultraProcessedPct: 32.8

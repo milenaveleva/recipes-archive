@@ -128,11 +128,11 @@ nutrition:
       - name: "waxy potatoes"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 284
+    niacin: 105
     vitB6: 66
-    niacin: 65
     phosphorus: 45
     copper: 42
     selenium: 40

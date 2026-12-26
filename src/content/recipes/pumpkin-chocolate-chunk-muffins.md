@@ -102,7 +102,7 @@ nutrition:
     satFat_g: 2.9
     carbs_g: 36.2
     fiber_g: 1.7
-    sugar_g: 13.4
+    sugar_g: 19
     sodium_mg: 121
     availableCarb_g: 34.6
   glycemic:
@@ -115,25 +115,25 @@ nutrition:
     measuredGiPct: 62
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
-    coverage: 0.85
+    coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 8.7
-    nr: 23.6
-    lim: 14.9
+    score: 3
+    band: low
+    nrf: 5.5
+    nr: 23.8
+    lim: 18.3
     penalties:
       satFat: 5.7
-      freeSugar: 7.1
+      freeSugar: 10.5
       sodium: 2.1
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 26
@@ -142,10 +142,11 @@ nutrition:
       - name: "semisweet chocolate chunks"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 34
     vitA: 18
+    niacin: 10
   processing:
     minimallyProcessedPct: 67.8
     ultraProcessedPct: 22

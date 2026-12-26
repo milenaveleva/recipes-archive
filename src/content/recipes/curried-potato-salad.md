@@ -130,7 +130,7 @@ nutrition:
     aromaticAdjustment: -0.12
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.9
     nr: 63.6
     lim: 1.8
@@ -147,16 +147,16 @@ nutrition:
       - name: "peas"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 105
     copper: 94
     vitB6: 84
+    niacin: 58
     thiamin: 53
     manganese: 52
     vitK: 47
     potassium: 43
-    niacin: 42
     phosphorus: 34
     magnesium: 33
     folate: 30

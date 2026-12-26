@@ -224,8 +224,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.1
     nr: 30.1
     lim: 15.9
@@ -242,7 +242,7 @@ nutrition:
       - name: "canned pumpkin purée"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 36
     manganese: 34

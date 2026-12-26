@@ -80,8 +80,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 96.3
     nr: 134.6
     lim: 38.3
@@ -96,7 +96,7 @@ nutrition:
       - name: "dandelion greens"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 765
     vitC: 90
@@ -112,7 +112,7 @@ nutrition:
     potassium: 22
     calcium: 21
     magnesium: 20
-    niacin: 10
+    niacin: 16
     phosphorus: 10
   processing:
     minimallyProcessedPct: 100

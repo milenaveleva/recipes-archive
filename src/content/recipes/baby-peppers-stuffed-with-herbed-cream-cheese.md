@@ -86,7 +86,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 124.5
     nr: 149.3
     lim: 24.8
@@ -103,7 +103,7 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 158
     vitA: 27
@@ -111,6 +111,7 @@ nutrition:
     riboflavin: 16
     vitE: 13
     folate: 13
+    niacin: 11
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 25.4

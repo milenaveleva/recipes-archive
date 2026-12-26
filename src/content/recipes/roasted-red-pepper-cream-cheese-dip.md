@@ -93,8 +93,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.9
     nr: 44.5
     lim: 26.6
@@ -102,14 +102,14 @@ nutrition:
       satFat: 23.3
       freeSugar: 0
       sodium: 3.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "cream cheese"
         pct: 76
       - name: "olive oil"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 127
     vitA: 60
@@ -117,6 +117,7 @@ nutrition:
     vitE: 32
     vitB6: 21
     selenium: 21
+    niacin: 19
     pantothenicAcid: 19
     phosphorus: 14
     vitK: 13

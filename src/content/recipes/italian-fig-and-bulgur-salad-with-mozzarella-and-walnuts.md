@@ -121,8 +121,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.1
     nr: 27.7
     lim: 7.6
@@ -139,12 +139,12 @@ nutrition:
       - name: "mozzarella"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 77
     copper: 57
+    niacin: 50
     zinc: 36
-    niacin: 30
     phosphorus: 29
     vitK: 28
     vitB12: 27

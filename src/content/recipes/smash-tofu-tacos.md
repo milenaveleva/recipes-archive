@@ -272,11 +272,12 @@ nutrition:
       - name: "green lentils"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 128
     copper: 124
     thiamin: 113
+    niacin: 101
     manganese: 97
     calcium: 90
     folate: 70
@@ -284,7 +285,6 @@ nutrition:
     riboflavin: 64
     iron: 56
     zinc: 53
-    niacin: 51
     magnesium: 51
     vitB6: 49
     potassium: 26

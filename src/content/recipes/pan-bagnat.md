@@ -196,8 +196,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.8
     nr: 39.1
     lim: 16.3
@@ -214,11 +214,11 @@ nutrition:
       - name: "piece crusty whole-wheat baguette"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 117
     selenium: 115
-    niacin: 60
+    niacin: 85
     vitB12: 58
     vitE: 33
     vitC: 26

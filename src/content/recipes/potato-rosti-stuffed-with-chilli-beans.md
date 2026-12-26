@@ -156,10 +156,11 @@ nutrition:
       - name: "trappista cheese"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 71
     copper: 64
+    niacin: 52
     vitB6: 51
     vitC: 46
     vitE: 43
@@ -170,7 +171,6 @@ nutrition:
     magnesium: 32
     zinc: 32
     iron: 28
-    niacin: 27
     riboflavin: 26
     pantothenicAcid: 26
     folate: 25

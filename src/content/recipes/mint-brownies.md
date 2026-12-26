@@ -170,7 +170,7 @@ nutrition:
     satFat_g: 2.6
     carbs_g: 18.1
     fiber_g: 0.6
-    sugar_g: 10.8
+    sugar_g: 15.3
     sodium_mg: 8
     availableCarb_g: 17.4
   glycemic:
@@ -183,10 +183,10 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: E
-    points: 19
+    points: 22
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
     score: 0.8
     band: mildly-pro-inflammatory
@@ -194,14 +194,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -10.8
-    nr: 13.2
-    lim: 24
+    nrf: -11.7
+    nr: 13.4
+    lim: 25.1
     penalties:
       satFat: 7.4
-      freeSugar: 16.4
+      freeSugar: 17.5
       sodium: 0.2
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 43
@@ -210,7 +210,7 @@ nutrition:
       - name: "honey"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 74.4
     ultraProcessedPct: 25.6

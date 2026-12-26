@@ -153,8 +153,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.9
     nr: 40.6
     lim: 10.6
@@ -171,7 +171,7 @@ nutrition:
       - name: "leeks"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 73
     copper: 51
@@ -181,9 +181,9 @@ nutrition:
     manganese: 43
     vitE: 41
     selenium: 40
+    niacin: 37
     vitC: 30
     iron: 26
-    niacin: 25
     magnesium: 24
     riboflavin: 21
     vitA: 18

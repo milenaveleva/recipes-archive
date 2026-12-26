@@ -84,7 +84,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 137.4
     nr: 175.1
     lim: 37.7
@@ -101,7 +101,7 @@ nutrition:
       - name: "reduced-fat coconut milk"
         pct: 31
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 64
     vitC: 41

@@ -99,10 +99,10 @@ nutrition:
     fat_g: 13.8
     satFat_g: 2.1
     carbs_g: 26.7
-    fiber_g: 2.4
+    fiber_g: 3.3
     sugar_g: 24.1
     sodium_mg: 27
-    availableCarb_g: 23.9
+    availableCarb_g: 23.4
   glycemic:
     gi: 56
     gl: 13
@@ -116,22 +116,22 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 34.3
-    nr: 46
+    nrf: 35.6
+    nr: 47.4
     lim: 11.7
     penalties:
       satFat: 4.2
       freeSugar: 7.1
       sodium: 0.5
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "plant-based whipping cream"
         pct: 30
@@ -140,17 +140,17 @@ nutrition:
       - name: "flaked almonds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 37
     copper: 28
+    niacin: 18
     riboflavin: 16
     vitC: 15
     manganese: 15
     vitB12: 12
     magnesium: 12
     phosphorus: 12
-    niacin: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 69.8

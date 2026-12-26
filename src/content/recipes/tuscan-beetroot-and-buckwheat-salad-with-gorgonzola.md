@@ -134,8 +134,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 25.5
     nr: 35.7
     lim: 10.2
@@ -143,7 +143,7 @@ nutrition:
       satFat: 6.8
       freeSugar: 0.9
       sodium: 2.4
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "buckwheat groats"
         pct: 42
@@ -152,14 +152,14 @@ nutrition:
       - name: "walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 99
     copper: 94
+    niacin: 58
     magnesium: 57
     folate: 42
     phosphorus: 37
-    niacin: 36
     vitB6: 34
     zinc: 33
     riboflavin: 32

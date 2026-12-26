@@ -140,15 +140,15 @@ nutrition:
       - name: "plant-based sour cream"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 60
     vitB6: 53
     copper: 45
+    niacin: 29
     potassium: 29
     manganese: 28
     vitK: 23
-    niacin: 19
     magnesium: 19
     thiamin: 18
     pantothenicAcid: 18

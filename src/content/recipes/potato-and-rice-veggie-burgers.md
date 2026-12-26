@@ -153,8 +153,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48
     nr: 58.9
     lim: 10.9
@@ -171,11 +171,12 @@ nutrition:
       - name: "parmesan, shaved"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
     vitB6: 17
     vitC: 16
+    niacin: 16
     vitK: 14
     copper: 14
     selenium: 11

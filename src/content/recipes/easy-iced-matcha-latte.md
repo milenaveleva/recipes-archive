@@ -90,8 +90,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.8
     nr: 46.3
     lim: 14.5
@@ -108,7 +108,7 @@ nutrition:
       - name: "matcha powder"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 97
     vitE: 12

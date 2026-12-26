@@ -159,8 +159,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 46.7
     nr: 50.4
     lim: 3.7
@@ -177,7 +177,7 @@ nutrition:
       - name: "red kidney beans"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 71
     manganese: 60
@@ -186,6 +186,7 @@ nutrition:
     copper: 32
     iron: 20
     thiamin: 19
+    niacin: 18
     vitE: 16
     vitB6: 16
     magnesium: 15

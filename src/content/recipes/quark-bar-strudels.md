@@ -77,20 +77,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 1
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -9.7
-    nr: 12.5
+    nrf: -8.7
+    nr: 13.5
     lim: 22.2
     penalties:
       satFat: 9.4
       freeSugar: 10.5
       sodium: 2.3
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "poppy seed quark bars"
         pct: 43
@@ -99,8 +99,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 13
     manganese: 12
   processing:
     minimallyProcessedPct: 56.9

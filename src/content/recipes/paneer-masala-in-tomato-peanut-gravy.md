@@ -191,13 +191,13 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.2
+    nrf: 36.3
     nr: 49.7
     lim: 13.4
     penalties:
-      satFat: 13.1
+      satFat: 13
       freeSugar: 0
       sodium: 0.4
     coverage: 1
@@ -209,11 +209,12 @@ nutrition:
       - name: "peanuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 44
     vitC: 38
     vitE: 32
+    niacin: 32
     copper: 30
     calcium: 24
     vitK: 23
@@ -222,7 +223,6 @@ nutrition:
     zinc: 22
     iron: 14
     magnesium: 14
-    niacin: 13
     riboflavin: 12
     folate: 12
     thiamin: 10

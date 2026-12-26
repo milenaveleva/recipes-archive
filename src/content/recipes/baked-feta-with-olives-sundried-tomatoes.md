@@ -118,14 +118,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -9.7
-    nr: 32.9
+    nrf: -9.6
+    nr: 33
     lim: 42.6
     penalties:
       satFat: 20.2
       freeSugar: 0
       sodium: 22.4
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "feta"
         pct: 67
@@ -134,12 +134,13 @@ nutrition:
       - name: "sundried tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 25
     vitB12: 15
     zinc: 14
     calcium: 12
+    niacin: 11
     phosphorus: 11
     selenium: 11
   processing:

@@ -123,21 +123,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 4
-    band: low
-    nrf: 30.5
-    nr: 40.7
+    score: 6
+    band: moderate
+    nrf: 31.3
+    nr: 41.5
     lim: 10.3
     penalties:
       satFat: 1.4
       freeSugar: 0.3
       sodium: 8.5
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "short-grain brown rice"
         pct: 80
@@ -146,13 +146,14 @@ nutrition:
       - name: "pumpkin"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     magnesium: 38
     vitA: 34
     phosphorus: 27
     copper: 22
     manganese: 19
+    niacin: 15
     iron: 15
     potassium: 12
     riboflavin: 11

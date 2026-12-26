@@ -181,23 +181,23 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 8
-    band: high
-    nrf: 67.7
-    nr: 71
-    lim: 3.2
+    score: 7
+    band: moderate
+    nrf: 68
+    nr: 71.1
+    lim: 3.1
     penalties:
-      satFat: 2.6
+      satFat: 2.5
       freeSugar: 0
       sodium: 0.6
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 53
@@ -206,12 +206,13 @@ nutrition:
       - name: "cauliflower"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 151
     vitC: 128
     vitK: 85
     copper: 65
+    niacin: 59
     selenium: 53
     vitB6: 45
     magnesium: 40
@@ -221,7 +222,6 @@ nutrition:
     phosphorus: 38
     folate: 36
     zinc: 36
-    niacin: 35
     choline: 33
     iron: 32
     riboflavin: 30

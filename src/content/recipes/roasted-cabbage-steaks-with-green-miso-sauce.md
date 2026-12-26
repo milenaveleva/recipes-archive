@@ -217,10 +217,10 @@ nutrition:
     fat_g: 22.9
     satFat_g: 2.3
     carbs_g: 29.5
-    fiber_g: 8
+    fiber_g: 8.4
     sugar_g: 14.8
     sodium_mg: 319
-    availableCarb_g: 21.5
+    availableCarb_g: 21.1
   glycemic:
     gi: 35
     gl: 7
@@ -228,13 +228,13 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 33
+    measuredGiPct: 34
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
@@ -242,15 +242,15 @@ nutrition:
     aromaticAdjustment: -0.19
   balance:
     score: 7
-    band: high
-    nrf: 48.6
-    nr: 57.8
+    band: moderate
+    nrf: 49.2
+    nr: 58.4
     lim: 9.2
     penalties:
       satFat: 3.3
       freeSugar: 1.9
       sodium: 4
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "walnuts"
         pct: 51
@@ -259,7 +259,7 @@ nutrition:
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 189
     manganese: 74
@@ -269,6 +269,7 @@ nutrition:
     folate: 26
     magnesium: 25
     thiamin: 21
+    niacin: 19
     phosphorus: 18
     iron: 17
     zinc: 16
@@ -276,6 +277,7 @@ nutrition:
     potassium: 14
     pantothenicAcid: 13
     calcium: 13
+    vitE: 10
   processing:
     minimallyProcessedPct: 96.1
     ultraProcessedPct: 0

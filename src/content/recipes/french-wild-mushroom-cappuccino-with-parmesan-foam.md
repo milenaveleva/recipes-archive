@@ -145,16 +145,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 4
-    band: low
-    nrf: 26.4
-    nr: 45.1
+    score: 5
+    band: moderate
+    nrf: 28.7
+    nr: 47.5
     lim: 18.7
     penalties:
       satFat: 6.7
       freeSugar: 0.3
       sodium: 11.7
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
@@ -163,13 +163,13 @@ nutrition:
       - name: "Parmesan"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 69
     selenium: 41
     riboflavin: 40
+    niacin: 37
     pantothenicAcid: 34
-    niacin: 29
     manganese: 19
     phosphorus: 17
     vitE: 16
@@ -178,6 +178,7 @@ nutrition:
     vitD: 14
     thiamin: 11
     vitB6: 11
+    vitA: 10
   processing:
     minimallyProcessedPct: 53.3
     ultraProcessedPct: 28.1

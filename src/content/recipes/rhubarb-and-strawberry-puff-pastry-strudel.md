@@ -138,10 +138,10 @@ nutrition:
     fat_g: 13.6
     satFat_g: 3.6
     carbs_g: 27.3
-    fiber_g: 3.1
+    fiber_g: 3.5
     sugar_g: 12.2
     sodium_mg: 56
-    availableCarb_g: 24.1
+    availableCarb_g: 24
   glycemic:
     gi: 58
     gl: 14
@@ -149,28 +149,28 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 64
+    measuredGiPct: 65
   nutriScore:
     grade: C
     points: 6
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 12.1
-    nr: 29.4
+    score: 4
+    band: low
+    nrf: 12.7
+    nr: 29.9
     lim: 17.3
     penalties:
       satFat: 7.5
       freeSugar: 8.8
       sodium: 1
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "whole-wheat puff pastry"
         pct: 35
@@ -179,7 +179,7 @@ nutrition:
       - name: "honey"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 20
     vitC: 15

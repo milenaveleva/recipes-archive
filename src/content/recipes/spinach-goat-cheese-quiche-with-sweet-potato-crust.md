@@ -135,7 +135,7 @@ nutrition:
     aromaticAdjustment: -0.05
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.3
     nr: 77.4
     lim: 14.1
@@ -152,7 +152,7 @@ nutrition:
       - name: "goat cheese"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 96
     vitA: 42
@@ -165,6 +165,7 @@ nutrition:
     manganese: 17
     folate: 16
     vitB12: 15
+    niacin: 14
     vitB6: 14
     phosphorus: 13
     vitE: 10

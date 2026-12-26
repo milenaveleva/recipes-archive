@@ -146,24 +146,24 @@ nutrition:
     fat_g: 20.4
     satFat_g: 2.9
     carbs_g: 85.7
-    fiber_g: 7.7
-    sugar_g: 12.9
+    fiber_g: 10.9
+    sugar_g: 13.4
     sodium_mg: 1606
-    availableCarb_g: 78
+    availableCarb_g: 74.8
   glycemic:
     gi: 46
-    gl: 36
+    gl: 34
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 14
+    measuredGiPct: 15
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.67
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
@@ -172,14 +172,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.3
-    nr: 57.3
-    lim: 15.9
+    nrf: 44.1
+    nr: 59.1
+    lim: 15.1
     penalties:
       satFat: 2.3
-      freeSugar: 2.7
+      freeSugar: 1.8
       sodium: 10.9
-    coverage: 0.67
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 42
@@ -188,11 +188,12 @@ nutrition:
       - name: "edamame"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 137
     copper: 88
     vitA: 71
+    niacin: 65
     calcium: 60
     folate: 48
     magnesium: 48
@@ -205,7 +206,6 @@ nutrition:
     pantothenicAcid: 29
     vitB6: 29
     vitK: 27
-    niacin: 24
     potassium: 20
     vitE: 14
     vitC: 11

@@ -143,7 +143,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.7
     nr: 59.8
     lim: 9.1
@@ -160,7 +160,7 @@ nutrition:
       - name: "apples"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 71
     vitC: 44

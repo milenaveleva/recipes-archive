@@ -64,7 +64,7 @@ nutrition:
     satFat_g: 3.7
     carbs_g: 11.4
     fiber_g: 0.9
-    sugar_g: 0
+    sugar_g: 8.8
     sodium_mg: 19
     availableCarb_g: 10.5
   glycemic:
@@ -76,26 +76,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: D
-    points: 15
+    grade: E
+    points: 22
     category: general
     version: "2023"
-    coverage: 0.49
+    coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 7.2
-    nr: 19
-    lim: 11.8
+    nrf: -3.1
+    nr: 19.4
+    lim: 22.5
     penalties:
       satFat: 11.3
-      freeSugar: 0
+      freeSugar: 10.7
       sodium: 0.5
-    coverage: 0.49
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 53
@@ -104,7 +104,7 @@ nutrition:
       - name: "eggs"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 47.1
     ultraProcessedPct: 52.9

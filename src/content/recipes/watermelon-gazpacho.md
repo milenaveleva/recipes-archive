@@ -132,7 +132,7 @@ nutrition:
     aromaticAdjustment: -0.12
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 122.7
     nr: 124.8
     lim: 2.1
@@ -149,7 +149,7 @@ nutrition:
       - name: "English cucumber"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 81
     vitK: 49
@@ -161,9 +161,9 @@ nutrition:
     vitA: 21
     thiamin: 19
     magnesium: 19
+    niacin: 18
     folate: 16
     riboflavin: 13
-    niacin: 12
     iron: 12
     phosphorus: 10
     zinc: 10

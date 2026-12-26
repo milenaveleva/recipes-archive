@@ -124,7 +124,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37.9
     nr: 49.2
@@ -142,13 +142,14 @@ nutrition:
       - name: "strawberries"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 76
     copper: 60
     manganese: 43
     vitB6: 33
     thiamin: 21
+    niacin: 16
     magnesium: 16
     potassium: 15
     phosphorus: 14

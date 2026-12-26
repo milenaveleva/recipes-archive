@@ -102,8 +102,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 108.6
     nr: 133.9
     lim: 25.2
@@ -120,7 +120,7 @@ nutrition:
       - name: "smoked paprika"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

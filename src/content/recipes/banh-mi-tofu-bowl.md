@@ -216,7 +216,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50
     nr: 63.1
     lim: 13.1
@@ -233,12 +233,13 @@ nutrition:
       - name: "toasted sesame oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 216
     copper: 117
     calcium: 113
     selenium: 95
+    niacin: 93
     vitA: 63
     thiamin: 63
     magnesium: 60
@@ -246,7 +247,6 @@ nutrition:
     vitB6: 49
     zinc: 49
     vitC: 48
-    niacin: 45
     iron: 41
     vitK: 40
     riboflavin: 36

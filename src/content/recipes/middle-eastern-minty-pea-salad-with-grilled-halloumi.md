@@ -142,8 +142,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.1
     nr: 52.7
     lim: 21.7
@@ -160,13 +160,14 @@ nutrition:
       - name: "frozen peas"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 154
     vitC: 97
     copper: 80
     phosphorus: 79
     calcium: 77
+    niacin: 71
     zinc: 58
     selenium: 57
     thiamin: 54
@@ -177,7 +178,6 @@ nutrition:
     iron: 33
     magnesium: 33
     folate: 32
-    niacin: 27
     vitE: 25
     vitB12: 23
     potassium: 20

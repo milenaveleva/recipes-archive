@@ -75,8 +75,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 96.1
     nr: 131.9
     lim: 35.8
@@ -91,7 +91,7 @@ nutrition:
       - name: "rose hip tea"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 35
   processing:

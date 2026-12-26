@@ -74,7 +74,7 @@ nutrition:
     aromaticAdjustment: -0.01
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 63.7
     nr: 68.2
     lim: 4.4
@@ -87,13 +87,13 @@ nutrition:
       - name: "spaghetti squash"
         pct: 95
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     pantothenicAcid: 33
+    niacin: 32
     vitK: 30
     vitB6: 30
     manganese: 30
-    niacin: 29
     copper: 24
     thiamin: 16
     folate: 16

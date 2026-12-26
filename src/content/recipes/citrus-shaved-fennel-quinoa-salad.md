@@ -172,7 +172,7 @@ nutrition:
       - name: "roasted pistachios"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 159
     vitK: 129
@@ -183,12 +183,12 @@ nutrition:
     pantothenicAcid: 76
     magnesium: 70
     thiamin: 67
+    niacin: 67
     phosphorus: 61
     potassium: 58
     vitE: 53
     riboflavin: 49
     zinc: 46
-    niacin: 40
     iron: 36
     choline: 24
     calcium: 23

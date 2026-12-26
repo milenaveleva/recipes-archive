@@ -191,8 +191,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.1
     nr: 42.4
     lim: 15.2
@@ -209,9 +209,10 @@ nutrition:
       - name: "unsalted roasted peanuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 73
+    niacin: 58
     magnesium: 54
     vitK: 53
     manganese: 49
@@ -220,7 +221,6 @@ nutrition:
     vitB6: 24
     folate: 23
     potassium: 21
-    niacin: 20
     vitC: 19
     calcium: 19
     thiamin: 16

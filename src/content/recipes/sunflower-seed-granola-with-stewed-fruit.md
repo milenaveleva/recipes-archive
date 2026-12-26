@@ -97,7 +97,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.8
     nr: 39
@@ -115,7 +115,7 @@ nutrition:
       - name: "pitted dates"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 108
     copper: 49
@@ -123,6 +123,7 @@ nutrition:
     magnesium: 22
     vitB6: 17
     thiamin: 15
+    niacin: 15
     pantothenicAcid: 15
     phosphorus: 13
     vitC: 12

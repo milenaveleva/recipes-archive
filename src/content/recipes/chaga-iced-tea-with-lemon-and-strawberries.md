@@ -108,8 +108,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 1.1
     nr: 45.6
     lim: 44.5
@@ -117,7 +117,7 @@ nutrition:
       satFat: 0.1
       freeSugar: 43.9
       sodium: 0.6
-    coverage: 1
+    coverage: 0.91
     energySources:
       - name: "raw honey"
         pct: 79
@@ -126,7 +126,7 @@ nutrition:
       - name: "strawberries"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 19
   processing:

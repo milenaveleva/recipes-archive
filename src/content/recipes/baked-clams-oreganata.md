@@ -120,8 +120,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.3
     nr: 40.3
     lim: 10
@@ -138,12 +138,13 @@ nutrition:
       - name: "littleneck clams"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 134
     selenium: 26
     manganese: 26
     iron: 17
+    niacin: 14
     vitK: 12
     copper: 12
     vitE: 11

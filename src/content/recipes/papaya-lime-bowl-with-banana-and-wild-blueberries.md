@@ -92,8 +92,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 104
     nr: 119.4
     lim: 15.4
@@ -110,7 +110,7 @@ nutrition:
       - name: "ripe banana"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 396
     folate: 58
@@ -121,8 +121,8 @@ nutrition:
     potassium: 32
     vitA: 30
     pantothenicAcid: 30
+    niacin: 23
     riboflavin: 21
-    niacin: 19
     vitE: 13
     vitK: 13
     thiamin: 13

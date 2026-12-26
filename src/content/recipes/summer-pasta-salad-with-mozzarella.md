@@ -149,8 +149,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.7
     nr: 37.9
     lim: 13.2
@@ -167,12 +167,13 @@ nutrition:
       - name: "basil mozzarella"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 52
     manganese: 50
     vitB12: 30
     vitC: 28
+    niacin: 28
     vitK: 26
     copper: 25
     vitE: 23
@@ -183,7 +184,6 @@ nutrition:
     vitA: 17
     calcium: 16
     folate: 15
-    niacin: 14
     magnesium: 14
     iron: 12
     thiamin: 11

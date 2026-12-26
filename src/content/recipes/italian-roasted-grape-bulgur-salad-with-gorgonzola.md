@@ -132,8 +132,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.4
     nr: 24.8
     lim: 9.3
@@ -141,7 +141,7 @@ nutrition:
       satFat: 6.5
       freeSugar: 1.2
       sodium: 1.7
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "bulgur"
         pct: 38
@@ -150,11 +150,11 @@ nutrition:
       - name: "gorgonzola"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 87
     copper: 77
-    niacin: 36
+    niacin: 58
     zinc: 36
     phosphorus: 33
     vitK: 32

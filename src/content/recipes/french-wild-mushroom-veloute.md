@@ -153,16 +153,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 3
-    band: low
-    nrf: 22.9
-    nr: 40.8
+    score: 5
+    band: moderate
+    nrf: 25.8
+    nr: 43.8
     lim: 17.9
     penalties:
       satFat: 5.6
       freeSugar: 0.5
       sodium: 11.9
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 51
@@ -171,19 +171,20 @@ nutrition:
       - name: "wild mushrooms"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 73
     riboflavin: 38
+    niacin: 38
     pantothenicAcid: 36
     selenium: 33
-    niacin: 32
     vitE: 26
     manganese: 21
     vitD: 20
     potassium: 17
     zinc: 14
     phosphorus: 13
+    vitA: 12
     vitB6: 12
     thiamin: 11
     vitK: 10

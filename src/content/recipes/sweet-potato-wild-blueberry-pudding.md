@@ -108,14 +108,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.2
-    nr: 60.3
+    nrf: 41.4
+    nr: 60.5
     lim: 19.1
     penalties:
       satFat: 7.1
       freeSugar: 11
       sodium: 1
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "sweet potato"
         pct: 59
@@ -124,7 +124,7 @@ nutrition:
       - name: "coconut whipped cream, to serve"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 106
     copper: 57
@@ -134,10 +134,10 @@ nutrition:
     vitB6: 36
     potassium: 22
     thiamin: 17
+    niacin: 17
     riboflavin: 14
+    magnesium: 13
     phosphorus: 13
-    magnesium: 12
-    niacin: 11
     iron: 11
     zinc: 10
   processing:

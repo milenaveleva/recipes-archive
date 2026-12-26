@@ -219,7 +219,7 @@ nutrition:
     aromaticAdjustment: -0.38
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.1
     nr: 74.9
     lim: 13.8
@@ -236,11 +236,11 @@ nutrition:
       - name: "avocado oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 63
     manganese: 58
     copper: 47
-    niacin: 45
     pantothenicAcid: 44
     selenium: 31
     riboflavin: 30

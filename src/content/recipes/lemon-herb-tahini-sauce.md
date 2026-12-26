@@ -96,15 +96,15 @@ nutrition:
     points: 10
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.6
     nr: 28.8
     lim: 8.2
@@ -112,14 +112,14 @@ nutrition:
       satFat: 6.7
       freeSugar: 1.1
       sodium: 0.3
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 56
       - name: "tahini"
         pct: 40
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 73
     copper: 19

@@ -178,16 +178,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
-    score: 8
-    band: high
-    nrf: 74
-    nr: 88.4
+    score: 7
+    band: moderate
+    nrf: 74.1
+    nr: 88.5
     lim: 14.5
     penalties:
       satFat: 7.2
       freeSugar: 0.4
       sodium: 6.8
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 33
@@ -196,16 +196,16 @@ nutrition:
       - name: "tuna in water, drained"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 130
     vitC: 118
     vitB12: 98
+    niacin: 72
     riboflavin: 47
-    niacin: 45
     vitB6: 38
     choline: 38
-    vitA: 29
+    vitA: 30
     pantothenicAcid: 29
     phosphorus: 26
     vitE: 25

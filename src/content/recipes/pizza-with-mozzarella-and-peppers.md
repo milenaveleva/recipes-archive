@@ -186,8 +186,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.4
     nr: 35.9
     lim: 9.5
@@ -195,7 +195,7 @@ nutrition:
       satFat: 6.3
       freeSugar: 0.3
       sodium: 2.9
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 48
@@ -204,13 +204,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 176
+    niacin: 72
     thiamin: 62
     phosphorus: 54
     vitB6: 53
-    niacin: 49
     vitC: 47
     zinc: 44
     copper: 43

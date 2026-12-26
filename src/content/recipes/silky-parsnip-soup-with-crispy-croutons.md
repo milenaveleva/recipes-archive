@@ -199,15 +199,15 @@ nutrition:
     aromaticAdjustment: -0.08
   balance:
     score: 7
-    band: high
-    nrf: 60.8
-    nr: 66.2
+    band: moderate
+    nrf: 61
+    nr: 66.4
     lim: 5.4
     penalties:
       satFat: 1.6
       freeSugar: 0.8
       sodium: 3
-    coverage: 0.98
+    coverage: 0.99
     energySources:
       - name: "parsnips"
         pct: 27
@@ -216,15 +216,15 @@ nutrition:
       - name: "potato"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 100
     manganese: 48
     vitC: 38
+    niacin: 36
     copper: 33
     vitB6: 26
     folate: 26
-    niacin: 25
     potassium: 22
     thiamin: 21
     magnesium: 21
@@ -232,9 +232,9 @@ nutrition:
     selenium: 16
     pantothenicAcid: 14
     iron: 14
+    vitE: 13
     riboflavin: 13
     zinc: 13
-    vitE: 12
     vitA: 11
     calcium: 10
   processing:

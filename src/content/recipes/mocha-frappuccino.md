@@ -80,7 +80,7 @@ nutrition:
     satFat_g: 1.9
     carbs_g: 6.5
     fiber_g: 0.6
-    sugar_g: 1.4
+    sugar_g: 5.2
     sodium_mg: 11
     availableCarb_g: 5.2
   glycemic:
@@ -92,26 +92,26 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 2
+    grade: C
+    points: 3
     category: beverage
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
-    score: -0.1
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.3
-    nr: 34.5
-    lim: 14.1
+    score: 4
+    band: low
+    nrf: 11.7
+    nr: 34.8
+    lim: 23.1
     penalties:
       satFat: 11.1
-      freeSugar: 2.4
+      freeSugar: 11.4
       sodium: 0.6
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "semisweet chocolate"
         pct: 45
@@ -120,7 +120,7 @@ nutrition:
       - name: "dark chocolate shavings"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     riboflavin: 15
     pantothenicAcid: 13

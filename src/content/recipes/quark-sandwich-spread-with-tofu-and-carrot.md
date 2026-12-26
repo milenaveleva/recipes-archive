@@ -109,7 +109,7 @@ nutrition:
     aromaticAdjustment: -0.01
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.3
     nr: 75
     lim: 13.7
@@ -126,10 +126,11 @@ nutrition:
       - name: "marinated tofu"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 72
     manganese: 51
+    niacin: 32
     selenium: 26
     copper: 24
     calcium: 21
@@ -137,7 +138,6 @@ nutrition:
     pantothenicAcid: 16
     vitK: 15
     vitE: 14
-    niacin: 14
     magnesium: 14
     vitB6: 13
     iron: 12

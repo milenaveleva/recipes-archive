@@ -96,16 +96,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 29.3
-    nr: 33.1
+    score: 6
+    band: moderate
+    nrf: 30
+    nr: 33.8
     lim: 3.8
     penalties:
       satFat: 3.5
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.72
+    coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 47
@@ -114,12 +114,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 28
     magnesium: 26
     vitB6: 17
     iron: 16
+    niacin: 15
     copper: 15
     potassium: 14
     riboflavin: 13

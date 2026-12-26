@@ -132,7 +132,7 @@ nutrition:
     satFat_g: 3.6
     carbs_g: 23.3
     fiber_g: 7
-    sugar_g: 11.7
+    sugar_g: 12.1
     sodium_mg: 375
     availableCarb_g: 16.4
   glycemic:
@@ -148,7 +148,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
@@ -156,15 +156,15 @@ nutrition:
     aromaticAdjustment: -0.26
   balance:
     score: 7
-    band: high
-    nrf: 60.6
-    nr: 72.1
-    lim: 11.6
+    band: moderate
+    nrf: 60.9
+    nr: 72.3
+    lim: 11.4
     penalties:
       satFat: 4.1
-      freeSugar: 3.7
+      freeSugar: 3.5
       sodium: 3.8
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "extra-firm tofu"
         pct: 67
@@ -173,12 +173,13 @@ nutrition:
       - name: "honey"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 119
     copper: 115
     calcium: 113
     selenium: 65
+    niacin: 51
     thiamin: 44
     phosphorus: 41
     iron: 38
@@ -188,7 +189,6 @@ nutrition:
     folate: 21
     vitB6: 17
     potassium: 14
-    niacin: 12
     vitC: 11
   processing:
     minimallyProcessedPct: 28.8

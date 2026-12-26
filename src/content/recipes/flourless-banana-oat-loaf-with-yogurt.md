@@ -153,7 +153,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.4
     nr: 45
@@ -171,12 +171,13 @@ nutrition:
       - name: "hemp seeds"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 42
     phosphorus: 34
     magnesium: 30
     copper: 30
+    niacin: 21
     calcium: 20
     vitB6: 18
     iron: 14

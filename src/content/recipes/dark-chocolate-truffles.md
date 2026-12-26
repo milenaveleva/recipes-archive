@@ -70,12 +70,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 1.3
     nr: 28
     lim: 26.7
@@ -83,14 +83,14 @@ nutrition:
       satFat: 16.4
       freeSugar: 10.1
       sodium: 0.2
-    coverage: 0.48
+    coverage: 1
     energySources:
       - name: "bittersweet chocolate (about 60% cacao)"
         pct: 79
       - name: "plant-based cooking cream"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 25
     manganese: 11

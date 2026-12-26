@@ -192,7 +192,7 @@ nutrition:
     aromaticAdjustment: -0.16
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.5
     nr: 61.6
     lim: 7.1
@@ -209,7 +209,7 @@ nutrition:
       - name: "pistachios"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 89
     vitK: 70
@@ -220,13 +220,13 @@ nutrition:
     manganese: 27
     thiamin: 25
     vitE: 22
+    niacin: 20
     phosphorus: 19
     riboflavin: 18
     potassium: 16
     choline: 15
     magnesium: 13
     zinc: 13
-    niacin: 11
     calcium: 11
     iron: 11
   processing:

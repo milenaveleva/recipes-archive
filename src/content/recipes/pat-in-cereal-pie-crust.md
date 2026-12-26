@@ -81,16 +81,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 3.5
-    nr: 14.1
+    score: 3
+    band: low
+    nrf: 4.2
+    nr: 14.8
     lim: 10.6
     penalties:
       satFat: 4.3
       freeSugar: 3.7
       sodium: 2.6
-    coverage: 0.3
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 42
@@ -99,7 +99,7 @@ nutrition:
       - name: "toasted pecan halves"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

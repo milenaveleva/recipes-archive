@@ -183,8 +183,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 12.5
     nr: 31.2
     lim: 18.7
@@ -201,19 +201,19 @@ nutrition:
       - name: "whole-wheat naan breads"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 217
     copper: 164
     selenium: 75
     iron: 69
+    niacin: 67
     thiamin: 53
     zinc: 49
     phosphorus: 44
     vitB6: 41
     folate: 35
     magnesium: 34
-    niacin: 29
     pantothenicAcid: 27
     vitE: 24
     vitK: 24

@@ -133,7 +133,7 @@ nutrition:
     aromaticAdjustment: -0.23
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 64.3
     nr: 85.7
     lim: 21.3
@@ -150,19 +150,19 @@ nutrition:
       - name: "hemp hearts"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 111
     manganese: 39
     copper: 33
     magnesium: 28
     folate: 17
+    niacin: 16
     phosphorus: 15
     thiamin: 14
     iron: 12
     potassium: 11
     zinc: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 83.2
     ultraProcessedPct: 16.8

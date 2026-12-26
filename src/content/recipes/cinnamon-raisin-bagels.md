@@ -154,8 +154,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.1
     nr: 26.3
     lim: 9.2
@@ -172,7 +172,7 @@ nutrition:
       - name: "coconut flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 109
     copper: 72
@@ -181,6 +181,7 @@ nutrition:
     vitE: 24
     iron: 22
     calcium: 19
+    niacin: 17
     zinc: 16
     thiamin: 13
     selenium: 13

@@ -206,8 +206,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.9
     nr: 32.7
     lim: 23.8
@@ -224,13 +224,14 @@ nutrition:
       - name: "white onions"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 56
     manganese: 28
     magnesium: 18
     thiamin: 14
     phosphorus: 14
+    niacin: 13
     zinc: 13
     selenium: 13
     riboflavin: 12

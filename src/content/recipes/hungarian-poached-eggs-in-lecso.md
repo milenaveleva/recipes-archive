@@ -139,7 +139,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.81
+    coverage: 1
   inflammation:
     score: -1.6
     band: anti-inflammatory
@@ -148,14 +148,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 89
-    lim: 10.6
+    nrf: 80.5
+    nr: 90
+    lim: 9.5
     penalties:
-      satFat: 5.6
+      satFat: 4.5
       freeSugar: 1
       sodium: 4
-    coverage: 0.81
+    coverage: 1
     energySources:
       - name: "slices whole-grain sourdough bread"
         pct: 34
@@ -164,25 +164,25 @@ nutrition:
       - name: "sunflower oil"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 211
     vitK: 191
     manganese: 97
     selenium: 96
-    vitE: 69
+    vitE: 70
+    niacin: 61
     copper: 52
     riboflavin: 50
     choline: 50
     pantothenicAcid: 41
+    vitA: 39
     thiamin: 38
     phosphorus: 37
     vitB6: 36
-    vitA: 35
     vitB12: 32
     iron: 32
     zinc: 32
-    niacin: 31
     folate: 31
     magnesium: 31
     potassium: 27

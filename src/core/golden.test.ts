@@ -183,7 +183,7 @@ const CASES: GoldenCase[] = [
     options: { servings: 4, course: 'Main Course' },
     expected: {
       kcal: [300, 380], giBand: ['low', 'medium'], glBand: ['low'], glBasis: 'meal',
-      nutri: ['B', 'D'], inflammation: ['neutral', 'mildly-pro-inflammatory'], balance: [2, 4],
+      nutri: ['B', 'D'], inflammation: ['neutral', 'mildly-pro-inflammatory'], balance: [3, 5], // under the reference dish's 30: below 1× its energy share
     },
   },
   {
@@ -252,7 +252,7 @@ const CASES: GoldenCase[] = [
     options: { servings: 1, course: 'Snack' },
     expected: {
       kcal: [260, 330], giBand: ['high'], gi: [70, 76], glBand: ['medium', 'high'], glBasis: 'portion',
-      nutri: ['C', 'E'], inflammation: ['neutral', 'pro-inflammatory'], processing: ['highly-processed'], balance: [1, 3],
+      nutri: ['C', 'E'], inflammation: ['neutral', 'pro-inflammatory'], processing: ['highly-processed'], balance: [2, 4], // white bread NRF ≈ 11 (Drewnowski 2017): about half the energy share
     },
   },
   {

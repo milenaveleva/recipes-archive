@@ -198,8 +198,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 2.7
     nr: 25.9
     lim: 23.2
@@ -216,7 +216,7 @@ nutrition:
       - name: "red apples"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 111
     phosphorus: 39
@@ -227,6 +227,7 @@ nutrition:
     calcium: 18
     iron: 18
     zinc: 18
+    niacin: 15
     riboflavin: 12
     vitC: 11
     potassium: 10

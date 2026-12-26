@@ -220,7 +220,7 @@ nutrition:
     band: poor
     nrf: -9.2
     nr: 13.2
-    lim: 22.3
+    lim: 22.4
     penalties:
       satFat: 3.3
       freeSugar: 17.5
@@ -234,7 +234,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 22
   processing:

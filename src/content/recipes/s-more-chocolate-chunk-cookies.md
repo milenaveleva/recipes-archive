@@ -133,7 +133,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -2.4
     nr: 20.9
@@ -142,7 +142,7 @@ nutrition:
       satFat: 10.2
       freeSugar: 11.6
       sodium: 1.5
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "dark chocolate (about 60 %)"
         pct: 37
@@ -151,7 +151,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 19
     manganese: 17

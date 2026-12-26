@@ -113,8 +113,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.4
     nr: 32.3
     lim: 4.9
@@ -131,9 +131,10 @@ nutrition:
       - name: "low-fat quark"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     iron: 11
+    niacin: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 88.8

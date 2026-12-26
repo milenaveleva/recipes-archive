@@ -160,7 +160,7 @@ nutrition:
     aromaticAdjustment: -0.27
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.2
     nr: 60.9
     lim: 11.7
@@ -177,12 +177,13 @@ nutrition:
       - name: "plain yogurt"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 101
     manganese: 101
     vitC: 85
     copper: 41
+    niacin: 40
     vitB6: 37
     pantothenicAcid: 32
     vitE: 30
@@ -193,7 +194,6 @@ nutrition:
     phosphorus: 27
     riboflavin: 25
     zinc: 25
-    niacin: 24
     iron: 23
     potassium: 20
     choline: 17

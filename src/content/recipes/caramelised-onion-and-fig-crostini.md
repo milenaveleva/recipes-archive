@@ -159,13 +159,14 @@ nutrition:
       - name: "yellow onions"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 31
     vitC: 18
     selenium: 15
     manganese: 15
     thiamin: 14
+    niacin: 12
     magnesium: 12
     folate: 10
     phosphorus: 10

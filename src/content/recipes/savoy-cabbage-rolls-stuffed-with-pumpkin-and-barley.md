@@ -161,7 +161,7 @@ nutrition:
     aromaticAdjustment: -0.37
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.2
     nr: 72.1
     lim: 6.9
@@ -178,16 +178,16 @@ nutrition:
       - name: "savoy cabbage leaves"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 151
     copper: 77
     vitA: 51
+    niacin: 51
     manganese: 50
     vitC: 43
     selenium: 43
     vitE: 39
-    niacin: 39
     riboflavin: 32
     pantothenicAcid: 26
     vitB6: 26

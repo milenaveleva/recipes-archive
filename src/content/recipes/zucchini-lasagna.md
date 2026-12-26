@@ -177,8 +177,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 106.1
     nr: 107.6
     lim: 1.4
@@ -195,7 +195,7 @@ nutrition:
       - name: "zucchini"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 96
     vitB6: 60
@@ -203,9 +203,9 @@ nutrition:
     manganese: 43
     vitK: 38
     potassium: 37
+    niacin: 33
     thiamin: 25
     magnesium: 25
-    niacin: 24
     folate: 24
     riboflavin: 21
     pantothenicAcid: 20

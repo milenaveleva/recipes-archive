@@ -174,16 +174,16 @@ nutrition:
       - name: "frozen mixed vegetables"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 169
     copper: 86
+    niacin: 75
     selenium: 60
     calcium: 58
     thiamin: 53
     magnesium: 48
     vitK: 47
-    niacin: 46
     phosphorus: 43
     vitB6: 40
     zinc: 38

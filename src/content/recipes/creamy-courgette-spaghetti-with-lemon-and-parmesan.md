@@ -154,7 +154,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 39.4
     nr: 42.8
@@ -172,13 +172,13 @@ nutrition:
       - name: "rapeseed or sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 123
     selenium: 116
     copper: 57
     vitK: 55
-    niacin: 32
+    niacin: 50
     magnesium: 30
     vitC: 29
     vitE: 29

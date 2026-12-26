@@ -114,7 +114,7 @@ nutrition:
     aromaticAdjustment: -0.15
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.1
     nr: 53
     lim: 3.8
@@ -131,18 +131,18 @@ nutrition:
       - name: "carp roe"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 462
     vitD: 333
     selenium: 256
+    niacin: 159
     phosphorus: 145
     manganese: 119
     zinc: 91
     pantothenicAcid: 79
     copper: 78
     thiamin: 71
-    niacin: 67
     vitB6: 61
     vitE: 50
     riboflavin: 50

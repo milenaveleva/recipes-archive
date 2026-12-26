@@ -158,8 +158,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 4.7
     nr: 20.9
     lim: 16.2
@@ -176,7 +176,7 @@ nutrition:
       - name: "plus 2 tbsp raw honey"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     selenium: 16

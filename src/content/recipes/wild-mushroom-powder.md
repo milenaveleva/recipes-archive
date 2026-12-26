@@ -120,8 +120,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74.3
     nr: 76.9
     lim: 2.6
@@ -138,14 +138,14 @@ nutrition:
       - name: "sheet nori, torn"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 121
     pantothenicAcid: 88
     vitB12: 24
     riboflavin: 23
     manganese: 23
-    niacin: 19
+    niacin: 22
     selenium: 19
     vitB6: 16
     zinc: 16

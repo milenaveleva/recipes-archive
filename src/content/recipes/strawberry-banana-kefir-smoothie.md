@@ -108,14 +108,14 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 85.7
-    nr: 97.5
+    nrf: 88.5
+    nr: 100.3
     lim: 11.8
     penalties:
       satFat: 6.3
       freeSugar: 4.3
       sodium: 1.2
-    coverage: 0.78
+    coverage: 1
     energySources:
       - name: "banana"
         pct: 36
@@ -124,7 +124,7 @@ nutrition:
       - name: "strawberries"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 53
     manganese: 28

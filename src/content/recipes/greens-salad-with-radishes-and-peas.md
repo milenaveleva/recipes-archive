@@ -135,7 +135,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 135
     nr: 141.3
     lim: 6.3
@@ -143,7 +143,7 @@ nutrition:
       satFat: 5
       freeSugar: 0
       sodium: 1.3
-    coverage: 0.6
+    coverage: 1
     energySources:
       - name: "extra-virgin olive oil"
         pct: 60
@@ -152,7 +152,7 @@ nutrition:
       - name: "frozen peas"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 27
     vitA: 12

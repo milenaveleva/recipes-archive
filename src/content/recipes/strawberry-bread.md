@@ -125,8 +125,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8
     nr: 18.9
     lim: 10.9
@@ -143,11 +143,12 @@ nutrition:
       - name: "toasted walnuts"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 49
     copper: 21
     vitE: 18
+    niacin: 11
     vitB6: 11
   processing:
     minimallyProcessedPct: 100

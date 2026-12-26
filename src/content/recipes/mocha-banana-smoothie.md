@@ -121,12 +121,12 @@ nutrition:
       - name: "frozen ripe banana"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 28
     manganese: 24
+    niacin: 15
     magnesium: 13
-    niacin: 11
   processing:
     minimallyProcessedPct: 91.1
     ultraProcessedPct: 8.9

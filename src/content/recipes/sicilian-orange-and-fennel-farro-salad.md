@@ -149,13 +149,13 @@ nutrition:
       - name: "oranges"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 128
     manganese: 99
     copper: 58
     vitC: 56
-    niacin: 34
+    niacin: 46
     zinc: 32
     magnesium: 28
     thiamin: 27

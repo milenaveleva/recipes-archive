@@ -190,7 +190,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
@@ -199,14 +199,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 41.1
-    nr: 54.6
-    lim: 13.5
+    nrf: 41.4
+    nr: 54.7
+    lim: 13.3
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0
       sodium: 7.3
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 42
@@ -215,23 +215,23 @@ nutrition:
       - name: "beetroot"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 159
     vitK: 78
     copper: 72
+    niacin: 63
     selenium: 61
     folate: 56
     riboflavin: 52
     vitC: 48
     phosphorus: 46
     zinc: 46
+    vitE: 43
     magnesium: 43
-    vitE: 42
     vitB6: 42
     thiamin: 41
     iron: 37
-    niacin: 35
     vitB12: 34
     pantothenicAcid: 31
     potassium: 27

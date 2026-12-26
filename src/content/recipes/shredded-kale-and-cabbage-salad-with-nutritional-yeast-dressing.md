@@ -170,20 +170,20 @@ nutrition:
       - name: "corn nuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 134
     thiamin: 65
     manganese: 56
     vitC: 48
     magnesium: 29
+    niacin: 25
     folate: 24
     copper: 24
     phosphorus: 22
     vitE: 20
     riboflavin: 16
     zinc: 16
-    niacin: 15
     vitB6: 14
     iron: 13
     pantothenicAcid: 11

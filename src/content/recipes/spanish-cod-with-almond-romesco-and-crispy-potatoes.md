@@ -141,8 +141,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 86.6
     nr: 90.7
     lim: 4.1
@@ -159,11 +159,12 @@ nutrition:
       - name: "cod fillet"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 251
     vitK: 159
     vitE: 94
+    niacin: 79
     vitB6: 67
     copper: 65
     manganese: 51
@@ -171,7 +172,6 @@ nutrition:
     magnesium: 46
     riboflavin: 44
     vitA: 37
-    niacin: 29
     iron: 28
     folate: 27
     pantothenicAcid: 24

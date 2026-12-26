@@ -258,8 +258,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 69.3
     nr: 88.3
     lim: 19
@@ -276,7 +276,7 @@ nutrition:
       - name: "slices whole-wheat sourdough bread"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 108
     copper: 42
@@ -284,13 +284,13 @@ nutrition:
     vitE: 26
     vitK: 24
     vitB6: 24
+    niacin: 23
     potassium: 22
     thiamin: 19
     magnesium: 18
     phosphorus: 14
     selenium: 14
     riboflavin: 13
-    niacin: 13
     pantothenicAcid: 13
     iron: 13
     folate: 12

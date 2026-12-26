@@ -137,16 +137,16 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
-    nrf: 28.5
-    nr: 51.2
+    score: 5
+    band: moderate
+    nrf: 28.7
+    nr: 51.4
     lim: 22.7
     penalties:
       satFat: 11.4
       freeSugar: 11.2
       sodium: 0
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "frozen bananas"
         pct: 38
@@ -155,7 +155,7 @@ nutrition:
       - name: "Medjool dates"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 165
     vitB6: 59
@@ -164,7 +164,7 @@ nutrition:
     potassium: 28
     pantothenicAcid: 25
     magnesium: 24
-    niacin: 17
+    niacin: 22
     folate: 16
     riboflavin: 15
     iron: 11

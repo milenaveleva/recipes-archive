@@ -139,8 +139,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.3
     nr: 31.2
     lim: 16.9
@@ -157,7 +157,7 @@ nutrition:
       - name: "coconut butter"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 191
     copper: 101
@@ -166,8 +166,8 @@ nutrition:
     phosphorus: 54
     zinc: 45
     vitA: 39
+    niacin: 37
     iron: 25
-    niacin: 21
     vitB6: 19
     pantothenicAcid: 15
     folate: 15

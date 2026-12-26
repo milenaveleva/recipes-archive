@@ -115,7 +115,7 @@ nutrition:
     satFat_g: 6.3
     carbs_g: 24.5
     fiber_g: 2.5
-    sugar_g: 12.1
+    sugar_g: 16.5
     sodium_mg: 37
     availableCarb_g: 22
   glycemic:
@@ -128,25 +128,25 @@ nutrition:
     measuredGiPct: 49
   nutriScore:
     grade: E
-    points: 15
+    points: 17
     category: beverage
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 3.3
-    nr: 26.9
-    lim: 23.6
+    nrf: 0
+    nr: 27.1
+    lim: 27.1
     penalties:
       satFat: 14
-      freeSugar: 8.9
+      freeSugar: 12.4
       sodium: 0.7
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "bittersweet chocolate"
         pct: 24
@@ -155,10 +155,11 @@ nutrition:
       - name: "semisweet chocolate"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 18
     magnesium: 14
+    vitE: 10
     iron: 10
     manganese: 10
   processing:

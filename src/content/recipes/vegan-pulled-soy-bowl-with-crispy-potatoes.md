@@ -139,7 +139,7 @@ nutrition:
     carbs_g: 67.8
     fiber_g: 14.6
     sugar_g: 7.3
-    sodium_mg: 710
+    sodium_mg: 720
     availableCarb_g: 53.3
   glycemic:
     gi: 59
@@ -151,26 +151,26 @@ nutrition:
     measuredGiPct: 73
   nutriScore:
     grade: B
-    points: 1
+    points: 2
     category: general
     version: "2023"
-    coverage: 0.72
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 52.1
-    lim: 12.8
+    nrf: 41.1
+    nr: 52.2
+    lim: 11.1
     penalties:
       satFat: 6.6
       freeSugar: 0
-      sodium: 6.2
-    coverage: 0.72
+      sodium: 4.5
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 32
@@ -179,11 +179,12 @@ nutrition:
       - name: "vegan pulled soy pieces"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 136
     manganese: 96
     vitB6: 61
+    niacin: 54
     vitC: 52
     magnesium: 50
     vitK: 48
@@ -195,7 +196,6 @@ nutrition:
     vitE: 31
     folate: 31
     thiamin: 26
-    niacin: 23
     calcium: 17
     riboflavin: 12
   processing:

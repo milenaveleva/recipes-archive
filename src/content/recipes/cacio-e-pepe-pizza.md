@@ -114,8 +114,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.2
     nr: 35
     lim: 14.8
@@ -132,9 +132,10 @@ nutrition:
       - name: "aged pecorino cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 240
+    niacin: 103
     copper: 78
     thiamin: 74
     selenium: 73
@@ -142,7 +143,6 @@ nutrition:
     phosphorus: 60
     magnesium: 56
     calcium: 55
-    niacin: 54
     riboflavin: 44
     iron: 34
     folate: 29

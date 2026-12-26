@@ -82,7 +82,7 @@ nutrition:
     fat_g: 2.5
     satFat_g: 1.2
     carbs_g: 3
-    fiber_g: 0.1
+    fiber_g: 0.2
     sugar_g: 2.7
     sodium_mg: 96
     availableCarb_g: 2.8
@@ -99,28 +99,28 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 15.1
-    nr: 36.6
+    score: 4
+    band: low
+    nrf: 15.2
+    nr: 36.8
     lim: 21.6
     penalties:
       satFat: 11.5
       freeSugar: 2.2
       sodium: 8
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "Greek yogurt"
         pct: 92
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 16
     riboflavin: 11

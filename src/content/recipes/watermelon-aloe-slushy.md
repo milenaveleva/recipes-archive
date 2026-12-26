@@ -79,14 +79,14 @@ nutrition:
     points: 0
     category: beverage
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -1.4
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 106.5
     nr: 116.8
     lim: 10.3
@@ -101,7 +101,7 @@ nutrition:
       - name: "strawberries"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 81
     copper: 18

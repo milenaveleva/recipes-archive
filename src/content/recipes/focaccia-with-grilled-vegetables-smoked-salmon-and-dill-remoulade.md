@@ -145,16 +145,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
-    band: low
-    nrf: 25.8
-    nr: 46
+    score: 5
+    band: moderate
+    nrf: 27.9
+    nr: 48.1
     lim: 20.2
     penalties:
       satFat: 4.1
       freeSugar: 1.4
       sodium: 14.7
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "whole-wheat focaccia"
         pct: 36
@@ -163,18 +163,18 @@ nutrition:
       - name: "smoked salmon"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 107
+    niacin: 74
+    vitE: 66
     vitC: 64
-    vitE: 56
     selenium: 47
     thiamin: 37
     copper: 35
-    niacin: 33
+    magnesium: 28
     vitK: 25
     vitB6: 25
-    magnesium: 23
     iron: 22
     riboflavin: 21
     phosphorus: 21

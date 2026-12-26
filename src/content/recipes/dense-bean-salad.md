@@ -236,7 +236,7 @@ nutrition:
     satFat_g: 1.6
     carbs_g: 41.6
     fiber_g: 10
-    sugar_g: 10.5
+    sugar_g: 10.8
     sodium_mg: 217
     availableCarb_g: 31.3
   glycemic:
@@ -252,7 +252,7 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -1.6
     band: anti-inflammatory
@@ -261,12 +261,12 @@ nutrition:
   balance:
     score: 8
     band: high
-    nrf: 83.4
+    nrf: 83.7
     nr: 91
-    lim: 7.6
+    lim: 7.3
     penalties:
       satFat: 2.4
-      freeSugar: 2.5
+      freeSugar: 2.2
       sodium: 2.8
     coverage: 1
     energySources:
@@ -277,7 +277,7 @@ nutrition:
       - name: "kidney beans"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 133
     vitC: 96
@@ -285,12 +285,12 @@ nutrition:
     copper: 65
     thiamin: 51
     magnesium: 47
+    niacin: 40
     phosphorus: 36
     folate: 35
     iron: 30
     zinc: 28
     vitB6: 23
-    niacin: 21
     potassium: 21
     vitA: 19
     riboflavin: 18

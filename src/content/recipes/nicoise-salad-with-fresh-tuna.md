@@ -178,21 +178,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
     score: 7
-    band: high
-    nrf: 60.1
-    nr: 70.9
+    band: moderate
+    nrf: 62.2
+    nr: 73
     lim: 10.8
     penalties:
       satFat: 6.6
       freeSugar: 0
       sodium: 4.2
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "fresh tuna fillet"
         pct: 29
@@ -201,21 +201,21 @@ nutrition:
       - name: "potatoes"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 258
     vitB12: 244
     vitC: 181
+    niacin: 160
     vitB6: 137
-    niacin: 110
     vitA: 79
+    vitE: 62
     vitK: 61
     riboflavin: 49
     pantothenicAcid: 49
     iron: 48
     phosphorus: 48
     copper: 46
-    vitE: 45
     thiamin: 42
     potassium: 41
     magnesium: 34

@@ -129,8 +129,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.1
     nr: 39.3
     lim: 10.2
@@ -147,17 +147,17 @@ nutrition:
       - name: "whole-wheat semolina"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 104
     vitC: 63
     copper: 35
+    niacin: 24
     vitE: 20
     vitK: 20
     thiamin: 19
     selenium: 18
     magnesium: 17
-    niacin: 16
     zinc: 14
     phosphorus: 13
     vitB6: 12

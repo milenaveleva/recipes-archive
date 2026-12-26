@@ -172,16 +172,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.2
-    nr: 41.2
+    nrf: 33.1
+    nr: 42
     lim: 8.9
     penalties:
       satFat: 6.7
       freeSugar: 0.2
       sodium: 2
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 57
@@ -190,14 +190,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 172
     copper: 84
+    niacin: 80
     selenium: 59
     phosphorus: 53
     thiamin: 49
-    niacin: 49
     zinc: 49
     magnesium: 40
     riboflavin: 36
@@ -207,10 +207,10 @@ nutrition:
     pantothenicAcid: 28
     vitB6: 21
     vitD: 20
+    vitA: 18
     potassium: 18
     vitB12: 15
     vitE: 14
-    vitA: 12
   processing:
     minimallyProcessedPct: 73.7
     ultraProcessedPct: 3.4

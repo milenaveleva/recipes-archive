@@ -94,8 +94,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 89.4
     nr: 114.9
     lim: 25.5
@@ -112,7 +112,7 @@ nutrition:
       - name: "pineapple"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 145
     manganese: 88
@@ -125,9 +125,9 @@ nutrition:
     thiamin: 21
     vitB6: 20
     vitA: 17
+    niacin: 15
     iron: 14
     vitE: 10
-    niacin: 10
     pantothenicAcid: 10
     calcium: 10
   processing:

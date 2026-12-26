@@ -115,13 +115,13 @@ nutrition:
     fat_g: 24.9
     satFat_g: 7.6
     carbs_g: 22
-    fiber_g: 7.3
+    fiber_g: 8.2
     sugar_g: 12.2
     sodium_mg: 701
-    availableCarb_g: 13.7
+    availableCarb_g: 13.2
   glycemic:
     gi: 26
-    gl: 4
+    gl: 3
     giBand: low
     glBand: low
     glBasis: portion
@@ -132,23 +132,23 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
-    score: 8
-    band: high
-    nrf: 67.3
-    nr: 87.1
+    score: 7
+    band: moderate
+    nrf: 68.3
+    nr: 88
     lim: 19.8
     penalties:
       satFat: 10.9
       freeSugar: 0
       sodium: 8.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 30
@@ -157,7 +157,7 @@ nutrition:
       - name: "flaked almonds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 133
     vitK: 66
@@ -166,6 +166,7 @@ nutrition:
     vitB6: 36
     copper: 34
     manganese: 33
+    niacin: 28
     vitB12: 26
     pantothenicAcid: 23
     folate: 23
@@ -175,7 +176,6 @@ nutrition:
     thiamin: 17
     calcium: 17
     potassium: 17
-    niacin: 16
     magnesium: 16
     selenium: 13
     iron: 10

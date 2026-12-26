@@ -159,8 +159,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.3
     nr: 38.3
     lim: 15
@@ -177,12 +177,13 @@ nutrition:
       - name: "plant-based sour cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 25
     vitE: 23
     copper: 20
     selenium: 11
+    niacin: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 56.2

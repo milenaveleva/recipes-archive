@@ -121,7 +121,7 @@ nutrition:
     satFat_g: 1.4
     carbs_g: 20
     fiber_g: 1.5
-    sugar_g: 9.7
+    sugar_g: 9.8
     sodium_mg: 31
     availableCarb_g: 18.6
   glycemic:
@@ -137,22 +137,22 @@ nutrition:
     points: 15
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 11.1
+    score: 4
+    band: low
+    nrf: 11.2
     nr: 24.2
-    lim: 13.2
+    lim: 13
     penalties:
       satFat: 4.7
-      freeSugar: 7.5
+      freeSugar: 7.3
       sodium: 1
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 27
@@ -161,7 +161,7 @@ nutrition:
       - name: "macadamia nuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 24
   processing:

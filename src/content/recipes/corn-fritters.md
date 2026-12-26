@@ -100,7 +100,7 @@ nutrition:
     satFat_g: 1.5
     carbs_g: 34.3
     fiber_g: 2.3
-    sugar_g: 5
+    sugar_g: 5.2
     sodium_mg: 149
     availableCarb_g: 32
   glycemic:
@@ -116,23 +116,23 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 16.9
-    nr: 22.1
+    score: 5
+    band: moderate
+    nrf: 17.1
+    nr: 22.3
     lim: 5.2
     penalties:
       satFat: 2.6
       freeSugar: 0.3
       sodium: 2.3
-    coverage: 0.64
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 42
@@ -141,11 +141,12 @@ nutrition:
       - name: "brown rice flour"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 26
+    vitE: 19
     phosphorus: 19
-    vitE: 18
+    niacin: 13
   processing:
     minimallyProcessedPct: 93.7
     ultraProcessedPct: 6.3

@@ -132,7 +132,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.6
     nr: 57.7
@@ -150,13 +150,14 @@ nutrition:
       - name: "quark"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 63
     selenium: 52
     riboflavin: 40
     vitB12: 35
     choline: 33
+    niacin: 32
     calcium: 31
     vitA: 30
     phosphorus: 30

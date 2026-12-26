@@ -132,8 +132,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.3
     nr: 46.4
     lim: 23.1
@@ -150,12 +150,13 @@ nutrition:
       - name: "bryndza"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 108
     vitK: 106
     manganese: 85
     riboflavin: 79
+    niacin: 62
     vitB12: 49
     choline: 48
     phosphorus: 46
@@ -168,7 +169,6 @@ nutrition:
     vitB6: 31
     vitE: 29
     iron: 28
-    niacin: 27
     folate: 27
     magnesium: 22
     vitC: 15

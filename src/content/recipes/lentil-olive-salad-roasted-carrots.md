@@ -208,7 +208,7 @@ nutrition:
     aromaticAdjustment: -0.05
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.2
     nr: 58
     lim: 8.8
@@ -225,7 +225,7 @@ nutrition:
       - name: "roasted almonds"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 94
     vitK: 93
@@ -233,6 +233,7 @@ nutrition:
     manganese: 86
     vitE: 53
     folate: 50
+    niacin: 48
     thiamin: 46
     iron: 39
     vitB6: 33
@@ -242,7 +243,6 @@ nutrition:
     phosphorus: 29
     pantothenicAcid: 26
     potassium: 23
-    niacin: 22
     choline: 19
     vitC: 16
     selenium: 15

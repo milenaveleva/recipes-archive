@@ -184,7 +184,7 @@ nutrition:
     satFat_g: 8.1
     carbs_g: 74
     fiber_g: 11.9
-    sugar_g: 9.2
+    sugar_g: 11.5
     sodium_mg: 451
     availableCarb_g: 62
   glycemic:
@@ -200,7 +200,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: -1.6
     band: anti-inflammatory
@@ -208,15 +208,15 @@ nutrition:
     aromaticAdjustment: -0.5
   balance:
     score: 7
-    band: high
-    nrf: 50.4
-    nr: 57.8
+    band: moderate
+    nrf: 50.7
+    nr: 58
     lim: 7.3
     penalties:
       satFat: 4.6
-      freeSugar: 0.5
+      freeSugar: 0.4
       sodium: 2.3
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "salmon fillets"
         pct: 36
@@ -225,12 +225,12 @@ nutrition:
       - name: "olive oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 155
     vitB12: 151
     vitC: 144
-    niacin: 97
+    niacin: 143
     vitB6: 87
     copper: 77
     vitE: 69
@@ -247,7 +247,7 @@ nutrition:
     iron: 37
     zinc: 33
     choline: 25
-    vitA: 17
+    vitA: 19
   processing:
     minimallyProcessedPct: 99.3
     ultraProcessedPct: 0

@@ -112,7 +112,7 @@ nutrition:
     satFat_g: 24.9
     carbs_g: 62.4
     fiber_g: 10.1
-    sugar_g: 17.9
+    sugar_g: 18.6
     sodium_mg: 1255
     availableCarb_g: 52.3
   glycemic:
@@ -128,23 +128,23 @@ nutrition:
     points: 10
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 39.3
+    score: 5
+    band: moderate
+    nrf: 19.6
+    nr: 39.5
     lim: 19.8
     penalties:
       satFat: 13.7
       freeSugar: 0.1
       sodium: 6
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "halloumi"
         pct: 38
@@ -153,25 +153,25 @@ nutrition:
       - name: "ripe avocado"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 74
     phosphorus: 73
     folate: 64
     vitC: 60
+    niacin: 52
     copper: 50
     selenium: 45
     vitK: 43
     zinc: 39
+    vitE: 36
     riboflavin: 36
-    vitE: 35
     vitA: 34
     vitB6: 34
     pantothenicAcid: 32
     magnesium: 28
     manganese: 26
     vitB12: 21
-    niacin: 20
     potassium: 18
     thiamin: 17
     iron: 11

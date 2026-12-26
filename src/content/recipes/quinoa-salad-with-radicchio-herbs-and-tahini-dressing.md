@@ -165,8 +165,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.1
     nr: 35.1
     lim: 8
@@ -183,7 +183,7 @@ nutrition:
       - name: "quinoa"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 89
     vitK: 86
@@ -192,13 +192,13 @@ nutrition:
     phosphorus: 25
     folate: 24
     magnesium: 22
+    niacin: 21
     zinc: 21
     riboflavin: 17
     vitB6: 15
     vitE: 14
     iron: 14
     vitC: 13
-    niacin: 12
     pantothenicAcid: 11
     calcium: 10
     potassium: 10

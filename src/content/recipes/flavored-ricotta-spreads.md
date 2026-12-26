@@ -271,16 +271,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 9
+    score: 4
+    band: low
+    nrf: 9.1
     nr: 35.7
     lim: 26.6
     penalties:
       satFat: 17.6
       freeSugar: 5.8
       sodium: 3.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "ricotta cheese"
         pct: 81
@@ -289,7 +289,7 @@ nutrition:
       - name: "honey"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 89
     riboflavin: 60
@@ -298,6 +298,7 @@ nutrition:
     phosphorus: 32
     selenium: 28
     pantothenicAcid: 24
+    niacin: 23
     vitB6: 17
     vitK: 15
     magnesium: 13

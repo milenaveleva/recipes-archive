@@ -177,7 +177,7 @@ nutrition:
       - name: "Brussels sprouts"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 608
     vitK: 253
@@ -188,11 +188,11 @@ nutrition:
     folate: 80
     manganese: 80
     vitE: 68
+    niacin: 68
     potassium: 64
     pantothenicAcid: 59
     thiamin: 54
     phosphorus: 47
-    niacin: 42
     magnesium: 41
     zinc: 41
     iron: 37

@@ -137,8 +137,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 109.9
     nr: 122.7
     lim: 12.9
@@ -155,7 +155,7 @@ nutrition:
       - name: "roasted red peppers from a jar"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 106
     copper: 51

@@ -135,22 +135,22 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.73
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 23.2
-    nr: 39.3
-    lim: 16.1
+    score: 5
+    band: moderate
+    nrf: 24.4
+    nr: 39.7
+    lim: 15.3
     penalties:
-      satFat: 3
+      satFat: 2.2
       freeSugar: 13
       sodium: 0
-    coverage: 0.73
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 24
@@ -159,7 +159,7 @@ nutrition:
       - name: "navel oranges"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 33
     manganese: 14

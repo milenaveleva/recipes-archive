@@ -154,7 +154,7 @@ nutrition:
     energyKj: 1241
     protein_g: 10
     fat_g: 1.3
-    satFat_g: 0.1
+    satFat_g: 0.3
     carbs_g: 64.6
     fiber_g: 44
     sugar_g: 9.8
@@ -173,23 +173,23 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.35
+    coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.2
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 9
-    band: excellent
-    nrf: 103.3
-    nr: 108.1
+    score: 8
+    band: high
+    nrf: 103.5
+    nr: 108.3
     lim: 4.8
     penalties:
-      satFat: 0.5
+      satFat: 0.6
       freeSugar: 4
       sodium: 0.3
-    coverage: 0.35
+    coverage: 1
     energySources:
       - name: "gold potatoes"
         pct: 72
@@ -198,11 +198,11 @@ nutrition:
       - name: "raw honey"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 96
+    niacin: 68
     vitC: 66
-    niacin: 58
     riboflavin: 43
     pantothenicAcid: 40
     potassium: 39

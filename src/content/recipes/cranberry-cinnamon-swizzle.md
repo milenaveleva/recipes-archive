@@ -85,22 +85,22 @@ nutrition:
     points: 3
     category: beverage
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
-    score: -0.2
-    band: neutral
+    score: -0.3
+    band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -34.7
-    nr: 24.9
-    lim: 59.6
+    nrf: -29.6
+    nr: 30.1
+    lim: 59.7
     penalties:
-      satFat: 0
+      satFat: 0.1
       freeSugar: 36.1
       sodium: 23.4
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 56
@@ -109,7 +109,7 @@ nutrition:
       - name: "fresh cranberries"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

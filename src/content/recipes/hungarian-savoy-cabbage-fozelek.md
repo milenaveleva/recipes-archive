@@ -152,7 +152,7 @@ nutrition:
       - name: "savoy cabbage"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 119
     vitC: 60
@@ -161,13 +161,13 @@ nutrition:
     copper: 32
     manganese: 32
     folate: 30
+    niacin: 21
     magnesium: 21
     potassium: 19
     thiamin: 18
     vitA: 15
     iron: 13
     phosphorus: 13
-    niacin: 12
     pantothenicAcid: 11
     zinc: 10
   processing:

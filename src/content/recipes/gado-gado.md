@@ -249,11 +249,11 @@ nutrition:
       - name: "small waxy potatoes"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 114
     manganese: 88
-    niacin: 53
+    niacin: 81
     vitC: 42
     magnesium: 41
     vitE: 40

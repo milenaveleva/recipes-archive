@@ -124,7 +124,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.9
     nr: 52.6
@@ -142,12 +142,13 @@ nutrition:
       - name: "vegetable broth"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 55
     copper: 49
     manganese: 44
     thiamin: 35
+    niacin: 32
     zinc: 22
     pantothenicAcid: 21
     phosphorus: 20
@@ -160,7 +161,6 @@ nutrition:
     selenium: 17
     vitC: 15
     riboflavin: 15
-    niacin: 14
   processing:
     minimallyProcessedPct: 94.4
     ultraProcessedPct: 0

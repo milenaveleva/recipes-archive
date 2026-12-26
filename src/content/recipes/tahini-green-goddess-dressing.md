@@ -127,8 +127,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.5
     nr: 55.9
     lim: 8.4
@@ -141,13 +141,14 @@ nutrition:
       - name: "tahini"
         pct: 88
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 151
     copper: 41
     thiamin: 23
     vitC: 17
     manganese: 17
+    niacin: 13
     phosphorus: 13
     riboflavin: 10
     folate: 10

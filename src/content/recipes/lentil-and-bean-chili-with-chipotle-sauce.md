@@ -182,40 +182,40 @@ nutrition:
     fat_g: 3.3
     satFat_g: 0.4
     carbs_g: 73.5
-    fiber_g: 14.8
+    fiber_g: 17.1
     sugar_g: 9.2
     sodium_mg: 824
-    availableCarb_g: 58.7
+    availableCarb_g: 56.4
   glycemic:
     gi: 34
-    gl: 20
+    gl: 19
     giBand: low
-    glBand: medium
+    glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 82
+    measuredGiPct: 85
   nutriScore:
     grade: A
     points: -3
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
-    score: -0.8
+    score: -0.9
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
     score: 7
-    band: high
-    nrf: 50.2
-    nr: 59.3
-    lim: 9.1
+    band: moderate
+    nrf: 57.8
+    nr: 66.9
+    lim: 9
     penalties:
       satFat: 0.5
       freeSugar: 0.2
       sodium: 8.4
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "green lentils"
         pct: 39
@@ -224,14 +224,16 @@ nutrition:
       - name: "pea protein powder"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 67
     copper: 66
     thiamin: 60
     folate: 51
+    niacin: 48
     iron: 48
     vitK: 43
+    vitC: 31
     phosphorus: 28
     zinc: 28
     vitB6: 26
@@ -239,10 +241,10 @@ nutrition:
     potassium: 24
     pantothenicAcid: 21
     riboflavin: 20
-    niacin: 15
-    vitC: 14
+    vitE: 14
     choline: 14
     calcium: 12
+    vitA: 11
   processing:
     minimallyProcessedPct: 82.5
     ultraProcessedPct: 9.2

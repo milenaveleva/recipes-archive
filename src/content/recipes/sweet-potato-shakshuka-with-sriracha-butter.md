@@ -174,7 +174,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.5
     nr: 51.7
@@ -192,7 +192,7 @@ nutrition:
       - name: "cheddar cheese"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 116
     selenium: 73
@@ -204,6 +204,7 @@ nutrition:
     choline: 47
     vitB12: 45
     phosphorus: 39
+    niacin: 36
     vitE: 35
     manganese: 33
     zinc: 32
@@ -214,7 +215,6 @@ nutrition:
     folate: 19
     iron: 19
     magnesium: 16
-    niacin: 11
   processing:
     minimallyProcessedPct: 74.3
     ultraProcessedPct: 1.8

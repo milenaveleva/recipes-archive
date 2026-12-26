@@ -99,7 +99,7 @@ nutrition:
     satFat_g: 0
     carbs_g: 2.7
     fiber_g: 0.9
-    sugar_g: 0.8
+    sugar_g: 0.9
     sodium_mg: 27
     availableCarb_g: 1.8
   glycemic:
@@ -112,24 +112,24 @@ nutrition:
     measuredGiPct: 11
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
-    score: -1.4
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
     score: 9
-    band: excellent
-    nrf: 140.8
+    band: high
+    nrf: 141.1
     nr: 155.9
-    lim: 15.2
+    lim: 14.9
     penalties:
       satFat: 1.1
-      freeSugar: 5.2
+      freeSugar: 4.9
       sodium: 8.9
     coverage: 1
     energySources:
@@ -140,7 +140,7 @@ nutrition:
       - name: "distilled white vinegar"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 43.1
     ultraProcessedPct: 0

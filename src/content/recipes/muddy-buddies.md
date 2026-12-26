@@ -77,7 +77,7 @@ nutrition:
     satFat_g: 0.7
     carbs_g: 9.9
     fiber_g: 0.5
-    sugar_g: 3.8
+    sugar_g: 5
     sodium_mg: 1
     availableCarb_g: 9.4
   glycemic:
@@ -90,25 +90,25 @@ nutrition:
     measuredGiPct: 80
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.51
+    coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -8.4
-    nr: 19.7
-    lim: 28.1
+    nrf: -0.5
+    nr: 20.1
+    lim: 20.6
     penalties:
       satFat: 5.5
-      freeSugar: 22.5
+      freeSugar: 15
       sodium: 0.1
-    coverage: 0.51
+    coverage: 1
     energySources:
       - name: "puffed rice cereal squares"
         pct: 31
@@ -117,7 +117,7 @@ nutrition:
       - name: "honey"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 82.4
     ultraProcessedPct: 17.6

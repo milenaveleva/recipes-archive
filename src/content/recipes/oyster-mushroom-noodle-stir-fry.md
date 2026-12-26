@@ -172,16 +172,16 @@ nutrition:
       - name: "toasted sesame oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 59
     vitK: 57
+    niacin: 44
     vitC: 37
     magnesium: 34
     copper: 33
     folate: 28
     riboflavin: 27
-    niacin: 27
     iron: 27
     manganese: 27
     pantothenicAcid: 22

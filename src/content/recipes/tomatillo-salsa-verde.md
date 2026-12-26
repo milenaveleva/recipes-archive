@@ -102,7 +102,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 114.6
     nr: 118.9
     lim: 4.3
@@ -119,7 +119,7 @@ nutrition:
       - name: "spring onion greens"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 24
     vitC: 13

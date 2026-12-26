@@ -111,16 +111,16 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.6
-    nr: 41.6
+    nrf: 33.1
+    nr: 42.1
     lim: 9
     penalties:
       satFat: 6.2
       freeSugar: 2.6
       sodium: 0.2
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "ripe avocado"
         pct: 52
@@ -129,7 +129,7 @@ nutrition:
       - name: "Greek yogurt"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 31
     vitB6: 28
@@ -139,10 +139,10 @@ nutrition:
     vitC: 18
     vitK: 17
     riboflavin: 16
+    niacin: 16
     potassium: 15
-    niacin: 12
-    magnesium: 12
-    vitE: 11
+    magnesium: 13
+    vitE: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

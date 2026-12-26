@@ -86,7 +86,7 @@ nutrition:
     satFat_g: 1.4
     carbs_g: 12.9
     fiber_g: 5.4
-    sugar_g: 7.4
+    sugar_g: 7.9
     sodium_mg: 6
     availableCarb_g: 7
   glycemic:
@@ -102,36 +102,37 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 9
-    band: excellent
-    nrf: 87.3
-    nr: 92.5
+    score: 8
+    band: high
+    nrf: 87.6
+    nr: 92.8
     lim: 5.2
     penalties:
       satFat: 5
       freeSugar: 0
       sodium: 0.2
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 59
       - name: "eggplant"
         pct: 28
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 57
     manganese: 21
     copper: 19
     vitB6: 16
     vitE: 15
+    niacin: 12
     folate: 12
     vitK: 11
     pantothenicAcid: 11

@@ -81,7 +81,7 @@ nutrition:
     satFat_g: 7.5
     carbs_g: 33.3
     fiber_g: 3.5
-    sugar_g: 22.3
+    sugar_g: 22.4
     sodium_mg: 6
     availableCarb_g: 22.9
   glycemic:
@@ -97,22 +97,22 @@ nutrition:
     points: 23
     category: general
     version: "2023"
-    coverage: 0.87
+    coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 1.6
-    nr: 25.6
-    lim: 24
+    score: 3
+    band: low
+    nrf: 3.4
+    nr: 25.7
+    lim: 22.3
     penalties:
       satFat: 10.9
-      freeSugar: 13
+      freeSugar: 11.3
       sodium: 0.1
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "smooth peanut butter"
         pct: 43
@@ -121,9 +121,9 @@ nutrition:
       - name: "honey"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 21
+    niacin: 28
     magnesium: 19
     manganese: 19
     vitE: 18

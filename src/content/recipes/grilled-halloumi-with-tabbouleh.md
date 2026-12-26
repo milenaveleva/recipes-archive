@@ -136,8 +136,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.09
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.9
     nr: 44.4
     lim: 22.4
@@ -154,7 +154,7 @@ nutrition:
       - name: "bulgur"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 438
     vitC: 70
@@ -162,6 +162,7 @@ nutrition:
     phosphorus: 52
     selenium: 40
     vitA: 37
+    niacin: 36
     vitE: 35
     zinc: 34
     copper: 24
@@ -173,7 +174,6 @@ nutrition:
     iron: 18
     potassium: 13
     pantothenicAcid: 12
-    niacin: 11
   processing:
     minimallyProcessedPct: 56.7
     ultraProcessedPct: 0

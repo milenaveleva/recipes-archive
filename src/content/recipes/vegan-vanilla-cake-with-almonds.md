@@ -99,10 +99,10 @@ nutrition:
     fat_g: 15.4
     satFat_g: 1.7
     carbs_g: 43.8
-    fiber_g: 1.7
+    fiber_g: 2.1
     sugar_g: 10
     sodium_mg: 14
-    availableCarb_g: 42.1
+    availableCarb_g: 41.9
   glycemic:
     gi: 64
     gl: 27
@@ -110,28 +110,28 @@ nutrition:
     glBand: high
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 99
   nutriScore:
     grade: C
     points: 5
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 16.8
-    nr: 25.5
+    score: 5
+    band: moderate
+    nrf: 17.3
+    nr: 25.9
     lim: 8.6
     penalties:
       satFat: 2.6
       freeSugar: 5.9
       sodium: 0.2
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "brown rice flour"
         pct: 47
@@ -140,13 +140,13 @@ nutrition:
       - name: "honey"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 79
     vitE: 41
+    niacin: 21
     copper: 19
     vitB6: 18
-    niacin: 16
     magnesium: 15
     thiamin: 14
     phosphorus: 14

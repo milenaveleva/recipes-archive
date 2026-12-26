@@ -170,22 +170,22 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 20.1
-    nr: 33.3
+    score: 5
+    band: moderate
+    nrf: 20.4
+    nr: 33.6
     lim: 13.2
     penalties:
       satFat: 6.2
       freeSugar: 3.9
       sodium: 3
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 44
@@ -194,10 +194,11 @@ nutrition:
       - name: "quark"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 84
     selenium: 42
+    niacin: 37
     copper: 31
     phosphorus: 30
     riboflavin: 28
@@ -205,7 +206,6 @@ nutrition:
     vitB12: 22
     magnesium: 21
     thiamin: 20
-    niacin: 17
     pantothenicAcid: 17
     choline: 16
     calcium: 16

@@ -112,8 +112,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 16.7
     nr: 27.8
     lim: 11.2
@@ -130,7 +130,7 @@ nutrition:
       - name: "honey"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 26
     vitE: 18

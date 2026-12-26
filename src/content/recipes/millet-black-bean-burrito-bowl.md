@@ -351,7 +351,7 @@ nutrition:
     aromaticAdjustment: -0.36
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.2
     nr: 53.5
     lim: 3.3
@@ -368,18 +368,18 @@ nutrition:
       - name: "millet"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 209
     manganese: 138
     folate: 116
+    niacin: 111
     thiamin: 89
     pantothenicAcid: 88
     vitB6: 87
     vitC: 86
     vitK: 74
     magnesium: 73
-    niacin: 71
     iron: 70
     potassium: 68
     phosphorus: 63

@@ -153,13 +153,14 @@ nutrition:
       - name: "extra-firm tofu"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 65
     copper: 57
     vitA: 56
     manganese: 54
     calcium: 44
+    niacin: 37
     vitE: 32
     selenium: 26
     riboflavin: 22
@@ -172,7 +173,6 @@ nutrition:
     vitC: 16
     vitK: 16
     pantothenicAcid: 15
-    niacin: 13
     vitB6: 12
   processing:
     minimallyProcessedPct: 43.4

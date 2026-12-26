@@ -151,8 +151,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.7
     nr: 31.8
     lim: 9
@@ -169,12 +169,13 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 42
     copper: 22
     magnesium: 19
     vitE: 12
+    niacin: 12
     phosphorus: 12
   processing:
     minimallyProcessedPct: 94.7

@@ -95,22 +95,22 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.34
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 17.1
-    nr: 24.1
-    lim: 7
+    score: 5
+    band: moderate
+    nrf: 18.1
+    nr: 24.4
+    lim: 6.3
     penalties:
       satFat: 4.4
-      freeSugar: 1
+      freeSugar: 0.4
       sodium: 1.5
-    coverage: 0.34
+    coverage: 1
     energySources:
       - name: "mixed nuts"
         pct: 39
@@ -119,7 +119,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 87.1
     ultraProcessedPct: 0

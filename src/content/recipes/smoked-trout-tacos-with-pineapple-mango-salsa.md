@@ -173,13 +173,13 @@ nutrition:
       - name: "fresh pineapple"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 74
+    niacin: 73
     selenium: 73
     thiamin: 71
     vitB12: 67
-    niacin: 51
     folate: 48
     vitB6: 47
     copper: 46

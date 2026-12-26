@@ -143,23 +143,23 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
-    score: 3
-    band: low
-    nrf: 24.9
+    score: 5
+    band: moderate
+    nrf: 25.1
     nr: 42.1
-    lim: 17.1
+    lim: 17
     penalties:
-      satFat: 6.1
+      satFat: 6
       freeSugar: 0.9
       sodium: 10.1
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "whole-wheat sesame burger buns"
         pct: 39
@@ -168,11 +168,11 @@ nutrition:
       - name: "sunflower oil"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 65
     selenium: 51
     vitE: 48
-    niacin: 37
     manganese: 30
     copper: 26
     vitK: 20

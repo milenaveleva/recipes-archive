@@ -94,7 +94,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 66.1
     nr: 113.1
     lim: 47
@@ -109,7 +109,7 @@ nutrition:
       - name: "lemon juice"
         pct: 32
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 20
     copper: 12

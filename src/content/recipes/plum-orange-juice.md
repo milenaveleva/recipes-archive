@@ -64,8 +64,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 67.6
     nr: 108.7
     lim: 41.1
@@ -80,13 +80,14 @@ nutrition:
       - name: "ripe plums"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 109
     thiamin: 16
     copper: 16
     folate: 15
     potassium: 12
+    niacin: 10
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 100

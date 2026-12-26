@@ -119,14 +119,14 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.8
     nr: 33.8
     lim: 14
@@ -134,7 +134,7 @@ nutrition:
       satFat: 5.6
       freeSugar: 7.6
       sodium: 0.8
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "quick-cooking rolled oats"
         pct: 63
@@ -143,11 +143,12 @@ nutrition:
       - name: "mascarpone"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     magnesium: 23
     iron: 16
     copper: 16
+    niacin: 11
   processing:
     minimallyProcessedPct: 89.1
     ultraProcessedPct: 2.8

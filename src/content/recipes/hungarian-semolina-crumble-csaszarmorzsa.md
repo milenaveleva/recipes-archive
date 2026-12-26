@@ -128,16 +128,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 19.6
+    score: 5
+    band: moderate
+    nrf: 19.7
     nr: 32
     lim: 12.4
     penalties:
       satFat: 4.2
       freeSugar: 7.4
       sodium: 0.8
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "whole-wheat semolina"
         pct: 33
@@ -146,12 +146,13 @@ nutrition:
       - name: "eggs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 185
     vitC: 108
     selenium: 104
     copper: 72
+    niacin: 69
     vitE: 59
     choline: 52
     phosphorus: 51
@@ -160,7 +161,6 @@ nutrition:
     thiamin: 44
     magnesium: 41
     pantothenicAcid: 38
-    niacin: 36
     iron: 36
     vitB12: 32
     vitB6: 27

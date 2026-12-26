@@ -136,8 +136,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 7
     nr: 21.6
     lim: 14.6
@@ -154,12 +154,13 @@ nutrition:
       - name: "ground walnuts"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     iron: 36
     magnesium: 36
     vitE: 32
     manganese: 32
+    niacin: 21
     selenium: 15
     vitK: 13
     potassium: 13

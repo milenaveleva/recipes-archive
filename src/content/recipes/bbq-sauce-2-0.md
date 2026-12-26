@@ -130,7 +130,7 @@ nutrition:
     satFat_g: 0
     carbs_g: 23.5
     fiber_g: 1.1
-    sugar_g: 18
+    sugar_g: 20.9
     sodium_mg: 330
     availableCarb_g: 22.4
   glycemic:
@@ -146,7 +146,7 @@ nutrition:
     points: 11
     category: general
     version: "2023"
-    coverage: 0.42
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -155,21 +155,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -63.1
-    nr: 41.9
-    lim: 105
+    nrf: -12.9
+    nr: 42
+    lim: 54.9
     penalties:
       satFat: 0.2
-      freeSugar: 89.6
+      freeSugar: 39.5
       sodium: 15.2
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 69
       - name: "canned tomato sauce"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 12
     manganese: 10

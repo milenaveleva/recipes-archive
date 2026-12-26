@@ -67,20 +67,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.4
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 5.7
-    nr: 25
+    score: 3
+    band: low
+    nrf: 7
+    nr: 26.2
     lim: 19.2
     penalties:
       satFat: 12.1
       freeSugar: 6.6
       sodium: 0.6
-    coverage: 0.66
+    coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
         pct: 56
@@ -89,7 +89,7 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 18
   processing:

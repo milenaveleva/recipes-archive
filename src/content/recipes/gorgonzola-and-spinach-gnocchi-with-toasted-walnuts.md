@@ -126,8 +126,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 23.2
     nr: 36
     lim: 12.8
@@ -135,7 +135,7 @@ nutrition:
       satFat: 8
       freeSugar: 0
       sodium: 4.8
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "potato gnocchi"
         pct: 40
@@ -144,12 +144,13 @@ nutrition:
       - name: "shelled walnuts"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 413
     manganese: 86
     vitA: 77
     copper: 71
+    niacin: 57
     folate: 55
     vitE: 54
     magnesium: 43
@@ -161,7 +162,6 @@ nutrition:
     vitB6: 28
     iron: 24
     potassium: 24
-    niacin: 20
     pantothenicAcid: 18
     thiamin: 17
     vitB12: 13

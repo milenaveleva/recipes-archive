@@ -177,7 +177,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.4
     nr: 66.8
     lim: 10.4
@@ -194,12 +194,13 @@ nutrition:
       - name: "shelled edamame"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 175
     vitK: 125
     copper: 118
     folate: 107
+    niacin: 62
     vitC: 56
     magnesium: 56
     vitA: 54
@@ -213,7 +214,6 @@ nutrition:
     potassium: 36
     pantothenicAcid: 27
     choline: 26
-    niacin: 23
     calcium: 20
     selenium: 17
   processing:

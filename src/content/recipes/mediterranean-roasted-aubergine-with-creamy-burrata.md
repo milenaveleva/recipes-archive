@@ -141,8 +141,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.8
     nr: 39
     lim: 16.2
@@ -159,12 +159,13 @@ nutrition:
       - name: "roasted pistachios"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 36
     vitK: 33
     manganese: 33
     vitC: 27
+    niacin: 24
     vitB6: 22
     vitE: 20
     vitA: 19

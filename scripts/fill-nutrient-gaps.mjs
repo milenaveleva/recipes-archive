@@ -81,6 +81,8 @@ export const PANEL = [
   'fa4_0_g', 'fa6_0_g', 'fa8_0_g', 'fa10_0_g', 'fa12_0_g',
   'betaCryptoxanthin_ug', 'lycopene_ug', 'luteinZeaxanthin_ug', 'ala_g',
 ];
+/** National tables whose records are bundled as they are published (code = the bundled fdcId), usable as estimate relatives. */
+const BUNDLED_SOURCES = new Set(['TW-FDA', 'FI-FINELI', 'SE-SLV']);
 const FAT_FRACTIONS = ['satFat_g', 'monoFat_g', 'polyFat_g', 'transFat_g'];
 const CARB_FRACTIONS = ['sugar_g', 'fiber_g', 'polyol_g'];
 
@@ -253,7 +255,10 @@ const FAT_SCALED = new Set([...FAT_FRACTIONS, 'vitE_mg', 'ala_g', 'epa_g', 'dha_
  *     fields scale by fat (target fat ÷ relative fat), every other field by solids
  *     ((100 − target water) ÷ (100 − relative water)); with `scale: "none"`, or when either
  *     basis is unknown, the value is taken as is; with `scale: "fat"` every field scales by fat
- *     (a nut milk from its nut: the dilution follows the fat). Marked 'ESTIMATED:<basis>:<SOURCE>:<code>'.
+ *     (a nut milk from its nut: the dilution follows the fat); with `scale: "energy"` every field
+ *     scales by energy (target kcal ÷ relative kcal), for a label-data food that reports no water,
+ *     so a dried or concentrated form follows its relative's solids through their energy.
+ *     Marked 'ESTIMATED:<basis>:<SOURCE>:<code>'.
  */
 function estimatePass(f, n, fill, est, lookup, byId) {
   const val = (k) => (has(n, k) ? n[k] : fill[k]?.[0]);
@@ -282,6 +287,8 @@ function estimatePass(f, n, fill, est, lookup, byId) {
     let basis = 'as-is';
     if (est.scale === 'fat') {
       if (rel.fat_g > 0 && val('fat_g') >= 0) { factor = val('fat_g') / rel.fat_g; basis = 'fat-scaled'; }
+    } else if (est.scale === 'energy') {
+      if (rel.energyKcal > 0 && val('energyKcal') >= 0) { factor = val('energyKcal') / rel.energyKcal; basis = 'energy-scaled'; }
     } else if (est.scale !== 'none') {
       if (FAT_SCALED.has(k)) {
         if (rel.fat_g > 0 && val('fat_g') >= 0) { factor = val('fat_g') / rel.fat_g; basis = 'fat-scaled'; }
@@ -331,6 +338,12 @@ function main() {
       if (r) return fdcVector(r).n;
       const f = byId.get(Number(code));
       return f && originals(f);
+    }
+    // National tables bundled whole into usda-foods.json (no raw reader here): the bundled
+    // record's own values, by its fdcId, for estimates only.
+    if (BUNDLED_SOURCES.has(source)) {
+      const f = byId.get(Number(code));
+      return f && f.source === source ? originals(f) : undefined;
     }
     throw new Error(`unknown crosswalk source ${source}`);
   };

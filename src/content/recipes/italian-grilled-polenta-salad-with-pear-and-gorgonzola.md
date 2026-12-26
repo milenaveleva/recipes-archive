@@ -142,8 +142,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10.2
     nr: 22.3
     lim: 12.1
@@ -151,7 +151,7 @@ nutrition:
       satFat: 6.3
       freeSugar: 0.6
       sodium: 5.2
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "cornmeal or polenta"
         pct: 37
@@ -160,11 +160,12 @@ nutrition:
       - name: "walnuts"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 44
     vitK: 34
     manganese: 34
+    niacin: 27
     vitB6: 24
     phosphorus: 18
     riboflavin: 17
@@ -177,7 +178,6 @@ nutrition:
     pantothenicAcid: 15
     calcium: 14
     selenium: 14
-    niacin: 12
     iron: 10
   processing:
     minimallyProcessedPct: 83.4

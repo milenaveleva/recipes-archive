@@ -182,7 +182,7 @@ nutrition:
     points: -4
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
@@ -190,15 +190,15 @@ nutrition:
     aromaticAdjustment: -0.37
   balance:
     score: 7
-    band: high
-    nrf: 58.8
-    nr: 62
-    lim: 3.3
+    band: moderate
+    nrf: 59.2
+    nr: 62.3
+    lim: 3.1
     penalties:
-      satFat: 1.8
+      satFat: 1.7
       freeSugar: 0
       sodium: 1.4
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 58
@@ -207,11 +207,12 @@ nutrition:
       - name: "sunflower oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 199
     copper: 85
     vitC: 81
+    niacin: 67
     selenium: 62
     folate: 55
     magnesium: 52
@@ -220,14 +221,13 @@ nutrition:
     phosphorus: 44
     zinc: 44
     iron: 41
-    niacin: 40
     vitB6: 38
-    vitE: 35
+    vitE: 36
     potassium: 32
     riboflavin: 30
     pantothenicAcid: 26
     choline: 20
-    vitA: 18
+    vitA: 19
     calcium: 10
   processing:
     minimallyProcessedPct: 97.4

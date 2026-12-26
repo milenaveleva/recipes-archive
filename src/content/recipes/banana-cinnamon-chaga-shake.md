@@ -102,8 +102,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.17
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 9.5
     nr: 33.2
     lim: 23.7
@@ -111,14 +111,14 @@ nutrition:
       satFat: 0.4
       freeSugar: 23.1
       sodium: 0.1
-    coverage: 0.99
+    coverage: 0.96
     energySources:
       - name: "frozen bananas"
         pct: 58
       - name: "raw honey"
         pct: 35
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 62
     vitB6: 52
@@ -126,10 +126,10 @@ nutrition:
     vitC: 23
     potassium: 20
     magnesium: 17
+    niacin: 16
     pantothenicAcid: 16
     riboflavin: 14
     folate: 12
-    niacin: 11
     iron: 10
   processing:
     minimallyProcessedPct: 100

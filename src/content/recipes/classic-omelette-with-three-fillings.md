@@ -161,7 +161,7 @@ nutrition:
       - name: "sliced Cheddar or Gouda"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 106
     vitC: 90
@@ -170,6 +170,7 @@ nutrition:
     vitB12: 56
     pantothenicAcid: 55
     vitA: 52
+    niacin: 47
     phosphorus: 42
     copper: 40
     vitE: 39
@@ -180,7 +181,6 @@ nutrition:
     calcium: 25
     iron: 19
     potassium: 18
-    niacin: 17
     vitD: 15
     thiamin: 14
     manganese: 14

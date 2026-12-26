@@ -165,8 +165,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 89.7
     nr: 103.7
     lim: 14
@@ -183,11 +183,11 @@ nutrition:
       - name: "red kápia peppers"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 347
     vitB12: 247
-    niacin: 132
+    niacin: 188
     vitB6: 102
     vitK: 86
     vitE: 62

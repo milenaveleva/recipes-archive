@@ -62,8 +62,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.7
     nr: 34.4
     lim: 13.6
@@ -71,14 +71,14 @@ nutrition:
       satFat: 8.1
       freeSugar: 1.1
       sodium: 4.4
-    coverage: 0.82
+    coverage: 1
     energySources:
       - name: "sugar-free wholemeal biscuits"
         pct: 54
       - name: "plain yogurt"
         pct: 46
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 23
     riboflavin: 16
@@ -86,6 +86,7 @@ nutrition:
     pantothenicAcid: 12
     magnesium: 11
     phosphorus: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

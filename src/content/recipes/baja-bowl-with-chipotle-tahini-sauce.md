@@ -202,7 +202,7 @@ nutrition:
     satFat_g: 3.8
     carbs_g: 73.8
     fiber_g: 13.2
-    sugar_g: 14.8
+    sugar_g: 15
     sodium_mg: 251
     availableCarb_g: 60.6
   glycemic:
@@ -218,23 +218,23 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.8
+    nrf: 35.9
     nr: 43.4
-    lim: 7.6
+    lim: 7.5
     penalties:
       satFat: 3.6
       freeSugar: 1.9
       sodium: 2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "tahini"
         pct: 21
@@ -243,15 +243,15 @@ nutrition:
       - name: "frozen sweet corn"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 91
     manganese: 71
     thiamin: 60
+    niacin: 54
     folate: 48
     pantothenicAcid: 44
     phosphorus: 39
-    niacin: 37
     magnesium: 37
     vitB6: 33
     vitC: 30

@@ -108,8 +108,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8.4
     nr: 27.2
     lim: 18.8
@@ -117,7 +117,7 @@ nutrition:
       satFat: 7.2
       freeSugar: 11.6
       sodium: 0.1
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "smooth peanut butter"
         pct: 45
@@ -126,11 +126,11 @@ nutrition:
       - name: "honey"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 14
     copper: 13
     manganese: 12
-    niacin: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 85.5

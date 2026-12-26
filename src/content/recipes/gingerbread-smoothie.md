@@ -128,8 +128,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.08
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.5
     nr: 40
     lim: 9.5
@@ -146,7 +146,7 @@ nutrition:
       - name: "almond milk"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 61
     vitB6: 55
@@ -155,8 +155,8 @@ nutrition:
     potassium: 23
     magnesium: 22
     pantothenicAcid: 20
+    niacin: 18
     riboflavin: 16
-    niacin: 14
     folate: 13
   processing:
     minimallyProcessedPct: 91.6

@@ -146,8 +146,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.4
     nr: 35.2
     lim: 6.8
@@ -164,11 +164,12 @@ nutrition:
       - name: "cannellini beans"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 44
     manganese: 27
     thiamin: 21
+    niacin: 14
     folate: 14
     phosphorus: 14
     zinc: 13

@@ -188,8 +188,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.46
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.8
     nr: 46.9
     lim: 27.1
@@ -206,9 +206,10 @@ nutrition:
       - name: "red chilli"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 72
+    niacin: 49
     magnesium: 49
     vitK: 32
     vitC: 28
@@ -219,7 +220,6 @@ nutrition:
     zinc: 20
     manganese: 18
     iron: 15
-    niacin: 12
     folate: 11
   processing:
     minimallyProcessedPct: 97.6

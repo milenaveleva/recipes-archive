@@ -141,12 +141,13 @@ nutrition:
       - name: "sesame oil"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 73
     vitK: 37
     magnesium: 27
     manganese: 24
+    niacin: 19
     copper: 16
     iron: 15
     pantothenicAcid: 14

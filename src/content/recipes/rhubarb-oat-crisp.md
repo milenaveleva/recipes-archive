@@ -172,8 +172,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.2
     nr: 34.1
     lim: 16.9
@@ -190,12 +190,13 @@ nutrition:
       - name: "hulled hemp seeds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 52
     vitK: 31
     copper: 28
     magnesium: 26
+    niacin: 15
     phosphorus: 13
     zinc: 12
     thiamin: 11

@@ -218,7 +218,7 @@ nutrition:
     aromaticAdjustment: -0.24
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 64.9
     nr: 70.3
     lim: 5.4
@@ -235,7 +235,7 @@ nutrition:
       - name: "Yukon Gold potatoes"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 284
     vitC: 166
@@ -243,6 +243,7 @@ nutrition:
     manganese: 48
     thiamin: 45
     copper: 42
+    niacin: 40
     potassium: 31
     vitE: 30
     iron: 27
@@ -250,7 +251,6 @@ nutrition:
     folate: 25
     phosphorus: 24
     zinc: 21
-    niacin: 19
     pantothenicAcid: 18
     selenium: 16
     riboflavin: 14

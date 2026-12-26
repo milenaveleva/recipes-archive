@@ -271,7 +271,7 @@ nutrition:
     aromaticAdjustment: -0.34
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 50.2
     nr: 62.5
     lim: 12.3
@@ -288,7 +288,7 @@ nutrition:
       - name: "kabocha squash"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 76
     vitA: 66
@@ -296,8 +296,8 @@ nutrition:
     vitC: 34
     copper: 33
     vitK: 28
+    niacin: 28
     magnesium: 21
-    niacin: 20
     vitB6: 19
     thiamin: 18
     iron: 18

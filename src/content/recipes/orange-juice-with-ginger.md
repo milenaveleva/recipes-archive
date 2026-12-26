@@ -65,8 +65,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.23
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 90.6
     nr: 127.6
     lim: 37
@@ -79,7 +79,7 @@ nutrition:
       - name: "oranges"
         pct: 98
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 288
     thiamin: 39
@@ -87,8 +87,8 @@ nutrition:
     copper: 25
     potassium: 23
     pantothenicAcid: 20
+    niacin: 17
     magnesium: 14
-    niacin: 13
     vitB6: 13
     riboflavin: 12
   processing:

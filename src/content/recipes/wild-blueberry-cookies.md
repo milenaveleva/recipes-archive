@@ -95,7 +95,7 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.8
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
@@ -108,7 +108,7 @@ nutrition:
       satFat: 0.9
       freeSugar: 20.7
       sodium: 0.6
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "gluten-free oat flour"
         pct: 45
@@ -117,7 +117,7 @@ nutrition:
       - name: "tapioca starch"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 16
   processing:

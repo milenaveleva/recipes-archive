@@ -133,7 +133,7 @@ nutrition:
     satFat_g: 6.8
     carbs_g: 19.4
     fiber_g: 5
-    sugar_g: 1.2
+    sugar_g: 5.8
     sodium_mg: 269
     availableCarb_g: 14.5
   glycemic:
@@ -149,23 +149,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.39
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 4
-    band: low
-    nrf: 28
-    nr: 45.1
-    lim: 17.2
+    score: 6
+    band: moderate
+    nrf: 31.5
+    nr: 48
+    lim: 16.5
     penalties:
       satFat: 12
-      freeSugar: 1.1
+      freeSugar: 0.4
       sodium: 4.1
-    coverage: 0.39
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 35
@@ -174,14 +174,15 @@ nutrition:
       - name: "whole-wheat sourdough bread"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 39
     vitB12: 27
     vitC: 25
+    vitA: 22
     selenium: 20
     manganese: 17
-    vitA: 14
+    niacin: 15
     riboflavin: 14
     vitE: 13
     calcium: 13

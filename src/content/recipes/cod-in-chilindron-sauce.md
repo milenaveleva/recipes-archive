@@ -158,8 +158,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 99.6
     nr: 108.3
     lim: 8.7
@@ -176,10 +176,11 @@ nutrition:
       - name: "canned chopped tomatoes"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 121
     vitK: 49
+    niacin: 44
     vitE: 32
     copper: 28
     vitB6: 27
@@ -190,7 +191,6 @@ nutrition:
     iron: 14
     thiamin: 13
     riboflavin: 13
-    niacin: 13
     pantothenicAcid: 11
     folate: 11
   processing:

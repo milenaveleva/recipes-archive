@@ -193,7 +193,7 @@ nutrition:
       - name: "oat flour"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 149
     copper: 82
@@ -202,10 +202,10 @@ nutrition:
     magnesium: 28
     selenium: 26
     zinc: 25
+    niacin: 24
     thiamin: 23
     vitE: 16
     calcium: 16
-    niacin: 13
     potassium: 13
     vitB6: 12
     pantothenicAcid: 10

@@ -126,7 +126,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.3
     nr: 45.2
@@ -144,17 +144,17 @@ nutrition:
       - name: "almond butter"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 147
     manganese: 103
     magnesium: 63
     iron: 39
     vitE: 37
+    niacin: 36
     phosphorus: 35
     zinc: 30
     riboflavin: 19
-    niacin: 19
     calcium: 19
     potassium: 16
     selenium: 11

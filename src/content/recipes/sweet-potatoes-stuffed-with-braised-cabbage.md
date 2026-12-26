@@ -149,8 +149,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.49
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 92.4
     nr: 99.4
     lim: 7
@@ -167,7 +167,7 @@ nutrition:
       - name: "red cabbage"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 225
     vitC: 201
@@ -179,12 +179,12 @@ nutrition:
     potassium: 38
     thiamin: 33
     riboflavin: 32
+    niacin: 29
     magnesium: 26
     iron: 25
     folate: 22
     vitE: 21
     phosphorus: 20
-    niacin: 18
     choline: 18
     calcium: 18
     zinc: 16

@@ -133,7 +133,7 @@ nutrition:
     aromaticAdjustment: -0.22
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60
     nr: 62.4
     lim: 2.4
@@ -150,17 +150,17 @@ nutrition:
       - name: "potatoes"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 124
     vitK: 82
     copper: 75
     vitA: 71
+    niacin: 49
     vitC: 46
     vitB6: 37
     thiamin: 35
     magnesium: 35
-    niacin: 33
     phosphorus: 31
     selenium: 30
     iron: 29

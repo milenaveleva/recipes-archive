@@ -150,8 +150,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 10
     nr: 26.3
     lim: 16.3
@@ -168,14 +168,14 @@ nutrition:
       - name: "egg yolks"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 48
     thiamin: 36
+    niacin: 28
     folate: 24
     copper: 23
     riboflavin: 21
-    niacin: 19
     vitB6: 17
     manganese: 16
     vitE: 14

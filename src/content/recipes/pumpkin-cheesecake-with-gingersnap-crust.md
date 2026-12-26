@@ -166,16 +166,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -3.2
-    nr: 23.4
+    nrf: -2.8
+    nr: 23.8
     lim: 26.6
     penalties:
       satFat: 19.9
       freeSugar: 3.5
       sodium: 3.2
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "cream cheese"
         pct: 60
@@ -184,7 +184,7 @@ nutrition:
       - name: "eggs"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 30
     selenium: 16

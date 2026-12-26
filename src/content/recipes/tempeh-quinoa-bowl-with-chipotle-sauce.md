@@ -222,13 +222,13 @@ nutrition:
     fat_g: 21.5
     satFat_g: 2.9
     carbs_g: 83.2
-    fiber_g: 18.3
-    sugar_g: 12.3
+    fiber_g: 18.6
+    sugar_g: 13.4
     sodium_mg: 1111
-    availableCarb_g: 64.6
+    availableCarb_g: 64.3
   glycemic:
     gi: 44
-    gl: 29
+    gl: 28
     giBand: low
     glBand: medium
     glBasis: meal
@@ -239,7 +239,7 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.95
+    coverage: 1
   inflammation:
     score: -1
     band: anti-inflammatory
@@ -247,15 +247,15 @@ nutrition:
     aromaticAdjustment: -0.25
   balance:
     score: 7
-    band: high
-    nrf: 58
-    nr: 68.7
+    band: moderate
+    nrf: 58.3
+    nr: 69
     lim: 10.7
     penalties:
       satFat: 2.2
-      freeSugar: 1.1
+      freeSugar: 1
       sodium: 7.4
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "quinoa"
         pct: 44
@@ -264,12 +264,13 @@ nutrition:
       - name: "frozen shelled edamame"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 162
     copper: 142
     vitC: 88
     folate: 82
+    niacin: 77
     riboflavin: 71
     magnesium: 71
     phosphorus: 61
@@ -279,13 +280,12 @@ nutrition:
     zinc: 45
     vitK: 43
     vitE: 36
-    niacin: 34
     potassium: 33
     pantothenicAcid: 28
     choline: 19
     calcium: 16
     selenium: 13
-    vitA: 10
+    vitA: 11
   processing:
     minimallyProcessedPct: 69.7
     ultraProcessedPct: 3.7

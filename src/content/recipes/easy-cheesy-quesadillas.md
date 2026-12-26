@@ -75,8 +75,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.3
     nr: 38.7
     lim: 23.4
@@ -91,17 +91,17 @@ nutrition:
       - name: "cheddar"
         pct: 45
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 90
     thiamin: 63
+    niacin: 51
     calcium: 49
     phosphorus: 46
     riboflavin: 39
     folate: 35
     zinc: 35
     copper: 29
-    niacin: 28
     vitA: 23
     magnesium: 22
     vitB6: 19

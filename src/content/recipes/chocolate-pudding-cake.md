@@ -135,7 +135,7 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -0.6
     nr: 23.7
@@ -144,7 +144,7 @@ nutrition:
       satFat: 5.5
       freeSugar: 17.2
       sodium: 1.5
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 26
@@ -153,12 +153,13 @@ nutrition:
       - name: "canola oil"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     copper: 47
     phosphorus: 20
     magnesium: 17
+    niacin: 12
     iron: 12
     vitE: 11
     zinc: 11

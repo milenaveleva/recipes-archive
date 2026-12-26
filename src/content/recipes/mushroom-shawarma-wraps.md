@@ -244,21 +244,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.1
+    score: -1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 7
-    band: high
-    nrf: 50.4
-    nr: 60.9
+    band: moderate
+    nrf: 53.2
+    nr: 63.8
     lim: 10.6
     penalties:
       satFat: 3.6
       freeSugar: 4.8
       sodium: 2.2
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "raw cashews"
         pct: 30
@@ -267,11 +267,11 @@ nutrition:
       - name: "portobello mushrooms"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 148
     selenium: 88
-    niacin: 69
+    niacin: 83
     pantothenicAcid: 60
     vitB6: 47
     manganese: 46
@@ -280,14 +280,14 @@ nutrition:
     phosphorus: 39
     potassium: 37
     riboflavin: 36
+    magnesium: 36
     iron: 34
-    magnesium: 32
     thiamin: 31
     zinc: 31
     folate: 28
     vitA: 22
+    vitE: 20
     choline: 13
-    vitE: 11
   processing:
     minimallyProcessedPct: 72
     ultraProcessedPct: 0

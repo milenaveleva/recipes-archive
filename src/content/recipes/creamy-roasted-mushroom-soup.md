@@ -147,7 +147,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.9
     nr: 42.6
@@ -165,14 +165,14 @@ nutrition:
       - name: "butter beans"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 209
     selenium: 122
     riboflavin: 86
+    niacin: 73
     pantothenicAcid: 72
     manganese: 61
-    niacin: 55
     zinc: 44
     phosphorus: 43
     vitB6: 39

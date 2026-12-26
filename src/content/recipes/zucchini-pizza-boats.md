@@ -186,8 +186,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 156.2
     nr: 167.8
     lim: 11.6
@@ -204,16 +204,16 @@ nutrition:
       - name: "black olives, pitted and halved"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 106
     copper: 72
     vitB6: 46
     manganese: 45
     riboflavin: 43
+    niacin: 43
     potassium: 41
     vitK: 37
-    niacin: 34
     vitE: 33
     iron: 33
     pantothenicAcid: 27

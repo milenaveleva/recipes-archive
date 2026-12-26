@@ -135,7 +135,7 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.86
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
@@ -143,15 +143,15 @@ nutrition:
     aromaticAdjustment: -0.26
   balance:
     score: 7
-    band: high
-    nrf: 63
-    nr: 78
-    lim: 15
+    band: moderate
+    nrf: 65.3
+    nr: 78.7
+    lim: 13.4
     penalties:
-      satFat: 11.8
+      satFat: 10.2
       freeSugar: 0
       sodium: 3.2
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "waxy potatoes"
         pct: 45
@@ -160,12 +160,13 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 143
     vitK: 64
     vitB6: 54
     copper: 42
+    niacin: 37
     potassium: 33
     phosphorus: 31
     calcium: 27
@@ -173,15 +174,14 @@ nutrition:
     magnesium: 23
     zinc: 23
     thiamin: 20
-    niacin: 20
+    vitA: 19
     riboflavin: 19
     pantothenicAcid: 19
     iron: 19
-    vitA: 16
     folate: 15
     vitB12: 13
     selenium: 13
-    vitE: 10
+    vitE: 11
   processing:
     minimallyProcessedPct: 65.8
     ultraProcessedPct: 0

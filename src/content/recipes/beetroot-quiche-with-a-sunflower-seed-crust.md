@@ -94,7 +94,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.8
     nr: 73
     lim: 17.2
@@ -111,7 +111,7 @@ nutrition:
       - name: "beetroot"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 42
     copper: 34
@@ -120,6 +120,7 @@ nutrition:
     magnesium: 16
     folate: 14
     riboflavin: 11
+    niacin: 11
     phosphorus: 11
     zinc: 11
   processing:

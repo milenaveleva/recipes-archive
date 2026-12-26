@@ -77,7 +77,7 @@ nutrition:
     aromaticAdjustment: -0.04
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.5
     nr: 77.7
     lim: 16.2
@@ -92,8 +92,9 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 32
     vitE: 29
     iron: 23
     magnesium: 21

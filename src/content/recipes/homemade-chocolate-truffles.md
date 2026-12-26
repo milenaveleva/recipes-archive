@@ -86,7 +86,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.8
     nr: 48
@@ -104,7 +104,7 @@ nutrition:
       - name: "Dutch-process cocoa powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 22
     vitE: 15

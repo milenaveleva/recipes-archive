@@ -187,16 +187,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 12.6
-    nr: 27.1
+    score: 4
+    band: low
+    nrf: 13.1
+    nr: 27.6
     lim: 14.5
     penalties:
       satFat: 6
       freeSugar: 0.2
       sodium: 8.3
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "brown arborio rice"
         pct: 41
@@ -205,21 +205,21 @@ nutrition:
       - name: "mozzarella"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 134
-    magnesium: 34
+    niacin: 49
+    magnesium: 35
     copper: 31
     vitB6: 29
     pantothenicAcid: 28
     phosphorus: 28
     zinc: 28
+    vitE: 27
     thiamin: 27
-    vitE: 25
     riboflavin: 25
-    niacin: 24
     vitB12: 21
-    vitA: 19
+    vitA: 20
     selenium: 19
     vitK: 16
     calcium: 15

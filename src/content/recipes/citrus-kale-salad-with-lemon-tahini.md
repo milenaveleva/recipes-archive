@@ -181,12 +181,13 @@ nutrition:
       - name: "sunflower seeds"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 162
     vitK: 108
     thiamin: 83
     manganese: 76
+    niacin: 56
     vitC: 55
     vitE: 54
     phosphorus: 52
@@ -194,7 +195,6 @@ nutrition:
     folate: 42
     magnesium: 38
     zinc: 38
-    niacin: 37
     pantothenicAcid: 34
     calcium: 30
     vitB6: 28

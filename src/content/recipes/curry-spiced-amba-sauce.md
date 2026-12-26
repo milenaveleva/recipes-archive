@@ -127,7 +127,7 @@ nutrition:
     aromaticAdjustment: -0.13
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.2
     nr: 63.4
     lim: 3.2
@@ -144,7 +144,7 @@ nutrition:
       - name: "apple cider vinegar"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 11
   processing:

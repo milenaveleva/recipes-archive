@@ -127,7 +127,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.28
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.9
     nr: 41.7
@@ -145,16 +145,16 @@ nutrition:
       - name: "Parmesan"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 167
     selenium: 127
     copper: 81
+    niacin: 65
     phosphorus: 43
     vitK: 42
     magnesium: 41
     zinc: 40
-    niacin: 39
     vitC: 37
     riboflavin: 30
     calcium: 30

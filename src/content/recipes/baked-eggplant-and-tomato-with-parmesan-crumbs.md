@@ -116,8 +116,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.9
     nr: 51.8
     lim: 19.9
@@ -134,10 +134,11 @@ nutrition:
       - name: "grated parmesan cheese"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 27
     vitK: 26
+    niacin: 25
     riboflavin: 21
     calcium: 21
     vitA: 20
@@ -150,7 +151,6 @@ nutrition:
     vitB6: 13
     selenium: 13
     thiamin: 11
-    niacin: 11
     folate: 11
     magnesium: 11
     potassium: 11

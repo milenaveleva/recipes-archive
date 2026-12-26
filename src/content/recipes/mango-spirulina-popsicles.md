@@ -64,7 +64,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.8
     nr: 91.6
     lim: 39.8
@@ -77,7 +77,7 @@ nutrition:
       - name: "mango juice"
         pct: 97
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 16
   processing:

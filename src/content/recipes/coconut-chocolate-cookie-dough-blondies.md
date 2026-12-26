@@ -92,7 +92,7 @@ nutrition:
     satFat_g: 4.1
     carbs_g: 23.7
     fiber_g: 1.4
-    sugar_g: 9.1
+    sugar_g: 13.4
     sodium_mg: 9
     availableCarb_g: 22.3
   glycemic:
@@ -105,25 +105,25 @@ nutrition:
     measuredGiPct: 75
   nutriScore:
     grade: E
-    points: 19
+    points: 21
     category: general
     version: "2023"
-    coverage: 0.8
+    coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.8
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
     score: 1
     band: poor
-    nrf: -5.8
-    nr: 15.3
-    lim: 21.1
+    nrf: -7.7
+    nr: 15.5
+    lim: 23.2
     penalties:
       satFat: 10.1
-      freeSugar: 10.8
+      freeSugar: 12.9
       sodium: 0.2
-    coverage: 0.8
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 29
@@ -132,7 +132,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 22
   processing:

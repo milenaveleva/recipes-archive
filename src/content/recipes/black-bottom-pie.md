@@ -163,7 +163,7 @@ nutrition:
     satFat_g: 5.1
     carbs_g: 36.4
     fiber_g: 1.8
-    sugar_g: 12.8
+    sugar_g: 18.6
     sodium_mg: 167
     availableCarb_g: 34.6
   glycemic:
@@ -176,25 +176,25 @@ nutrition:
     measuredGiPct: 27
   nutriScore:
     grade: D
-    points: 11
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.9
+    coverage: 1
   inflammation:
-    score: 0.9
+    score: 0.7
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 0.9
-    nr: 18.6
-    lim: 17.7
+    nrf: -1
+    nr: 19.7
+    lim: 20.7
     penalties:
       satFat: 8
-      freeSugar: 7.5
+      freeSugar: 10.4
       sodium: 2.3
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "crunchy chocolate chip cookies"
         pct: 37
@@ -203,9 +203,9 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 16
+    vitE: 20
     copper: 10
   processing:
     minimallyProcessedPct: 60.7

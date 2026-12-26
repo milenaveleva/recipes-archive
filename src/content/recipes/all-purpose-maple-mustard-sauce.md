@@ -50,24 +50,24 @@ nutrition:
     fat_g: 1.6
     satFat_g: 0.1
     carbs_g: 18.3
-    fiber_g: 0.4
+    fiber_g: 0.7
     sugar_g: 18.1
     sodium_mg: 295
-    availableCarb_g: 18
+    availableCarb_g: 17.7
   glycemic:
-    gi: 60
+    gi: 61
     gl: 11
     giBand: medium
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 98
+    measuredGiPct: 100
   nutriScore:
     grade: E
     points: 26
     category: general
     version: "2023"
-    coverage: 0.79
+    coverage: 1
   inflammation:
     score: 0.7
     band: mildly-pro-inflammatory
@@ -75,14 +75,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -40.1
-    nr: 15.8
+    nrf: -37.8
+    nr: 18.1
     lim: 55.9
     penalties:
       satFat: 0.7
       freeSugar: 40.5
       sodium: 14.7
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 75
@@ -91,7 +91,7 @@ nutrition:
       - name: "wholegrain mustard"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

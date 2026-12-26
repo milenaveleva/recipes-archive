@@ -93,7 +93,7 @@ nutrition:
     satFat_g: 2.6
     carbs_g: 29.9
     fiber_g: 4.1
-    sugar_g: 11.9
+    sugar_g: 14.1
     sodium_mg: 33
     availableCarb_g: 25.8
   glycemic:
@@ -106,25 +106,25 @@ nutrition:
     measuredGiPct: 77
   nutriScore:
     grade: C
-    points: 8
+    points: 9
     category: general
     version: "2023"
-    coverage: 0.94
+    coverage: 1
   inflammation:
-    score: 0.2
+    score: 0.3
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 22.9
-    nr: 33.3
-    lim: 10.4
+    score: 5
+    band: moderate
+    nrf: 21.7
+    nr: 33.4
+    lim: 11.7
     penalties:
       satFat: 4.5
-      freeSugar: 5.4
+      freeSugar: 6.7
       sodium: 0.5
-    coverage: 0.94
+    coverage: 1
     energySources:
       - name: "crunchy peanut butter"
         pct: 44
@@ -133,9 +133,9 @@ nutrition:
       - name: "vanilla protein powder"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    niacin: 19
+    niacin: 36
     manganese: 19
     magnesium: 17
     copper: 16

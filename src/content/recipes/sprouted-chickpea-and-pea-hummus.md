@@ -82,7 +82,7 @@ nutrition:
     satFat_g: 1.1
     carbs_g: 21.7
     fiber_g: 2.4
-    sugar_g: 0.7
+    sugar_g: 2.7
     sodium_mg: 24
     availableCarb_g: 19.3
   glycemic:
@@ -98,7 +98,7 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.41
+    coverage: 1
   inflammation:
     score: -0.1
     band: neutral
@@ -107,14 +107,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 48.1
-    lim: 5.6
+    nrf: 43.6
+    nr: 48.2
+    lim: 4.6
     penalties:
       satFat: 3.3
-      freeSugar: 1.7
+      freeSugar: 0.7
       sodium: 0.6
-    coverage: 0.41
+    coverage: 1
     energySources:
       - name: "tahini"
         pct: 51
@@ -123,14 +123,14 @@ nutrition:
       - name: "sprouted green peas"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 46
     thiamin: 28
     folate: 26
+    niacin: 25
     manganese: 22
     vitC: 17
-    niacin: 17
     phosphorus: 17
     pantothenicAcid: 15
     riboflavin: 14

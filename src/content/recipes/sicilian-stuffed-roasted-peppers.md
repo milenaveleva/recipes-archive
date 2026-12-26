@@ -134,21 +134,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.8
+    score: -1.7
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 9
-    band: excellent
-    nrf: 108.6
-    nr: 122.2
+    score: 8
+    band: high
+    nrf: 109.3
+    nr: 122.9
     lim: 13.6
     penalties:
       satFat: 6.2
       freeSugar: 0.7
       sodium: 6.6
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 26
@@ -157,17 +157,17 @@ nutrition:
       - name: "parmesan"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 274
     vitK: 91
     manganese: 82
-    vitE: 45
+    vitE: 47
     vitB6: 41
+    niacin: 40
     vitA: 39
     copper: 35
     riboflavin: 32
-    niacin: 26
     folate: 26
     thiamin: 25
     selenium: 25

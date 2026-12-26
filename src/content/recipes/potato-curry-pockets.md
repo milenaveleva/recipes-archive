@@ -179,13 +179,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.8
     nr: 66.4
     lim: 0.6
@@ -193,22 +193,22 @@ nutrition:
       satFat: 0.2
       freeSugar: 0
       sodium: 0.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 77
       - name: "tapioca flour"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 53
     vitB6: 40
     copper: 31
     manganese: 25
+    niacin: 22
     potassium: 20
     vitK: 16
-    niacin: 16
     thiamin: 15
     pantothenicAcid: 15
     iron: 14

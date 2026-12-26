@@ -131,16 +131,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 35.2
+    nrf: 35.3
     nr: 43.3
     lim: 8
     penalties:
       satFat: 4.5
       freeSugar: 0.1
       sodium: 3.4
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 28
@@ -149,11 +149,11 @@ nutrition:
       - name: "sunflower oil"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 188
-    vitE: 164
-    niacin: 105
+    vitE: 165
+    niacin: 160
     vitB6: 105
     phosphorus: 62
     potassium: 51

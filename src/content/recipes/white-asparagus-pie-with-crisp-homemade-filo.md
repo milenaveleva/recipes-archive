@@ -154,8 +154,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.4
     nr: 37.5
     lim: 7.1
@@ -172,11 +172,12 @@ nutrition:
       - name: "Gruyère cheese"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 212
     copper: 105
     selenium: 100
+    niacin: 89
     vitE: 77
     vitK: 67
     phosphorus: 67
@@ -185,7 +186,6 @@ nutrition:
     magnesium: 53
     iron: 52
     riboflavin: 51
-    niacin: 48
     pantothenicAcid: 38
     choline: 38
     vitB6: 34

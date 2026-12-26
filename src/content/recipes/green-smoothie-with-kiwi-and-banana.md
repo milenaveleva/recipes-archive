@@ -101,7 +101,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.1
     nr: 61
     lim: 5.9
@@ -118,7 +118,7 @@ nutrition:
       - name: "ripe bananas"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 86
     vitK: 69
@@ -130,6 +130,7 @@ nutrition:
     folate: 15
     magnesium: 15
     potassium: 13
+    niacin: 12
     phosphorus: 11
     pantothenicAcid: 10
   processing:

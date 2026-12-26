@@ -203,7 +203,7 @@ nutrition:
     aromaticAdjustment: -0.5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.8
     nr: 77.5
     lim: 11.7
@@ -220,13 +220,13 @@ nutrition:
       - name: "white mushrooms"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 56
     copper: 41
     riboflavin: 28
     manganese: 27
-    niacin: 22
+    niacin: 26
     vitK: 21
     vitB6: 21
     pantothenicAcid: 19

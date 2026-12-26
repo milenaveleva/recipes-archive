@@ -128,16 +128,16 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 14.1
-    nr: 35.8
+    score: 4
+    band: low
+    nrf: 14.4
+    nr: 36.1
     lim: 21.7
     penalties:
       satFat: 7.6
       freeSugar: 10.5
       sodium: 3.6
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "sunflower oil"
         pct: 27
@@ -146,7 +146,7 @@ nutrition:
       - name: "dark chocolate (at least 70 %)"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 45
     manganese: 41
@@ -155,6 +155,7 @@ nutrition:
     magnesium: 16
     selenium: 16
     iron: 15
+    niacin: 12
     zinc: 12
     riboflavin: 10
   processing:

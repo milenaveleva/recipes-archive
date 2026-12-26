@@ -116,13 +116,13 @@ nutrition:
     fat_g: 24.5
     satFat_g: 3.6
     carbs_g: 77.7
-    fiber_g: 2.7
-    sugar_g: 11
+    fiber_g: 5.9
+    sugar_g: 11.4
     sodium_mg: 770
-    availableCarb_g: 75
+    availableCarb_g: 71.8
   glycemic:
     gi: 50
-    gl: 38
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
@@ -133,23 +133,23 @@ nutrition:
     points: 5
     category: general
     version: "2023"
-    coverage: 0.42
+    coverage: 1
   inflammation:
     score: -0.2
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 2
-    band: poor
-    nrf: 10.3
-    nr: 26.7
-    lim: 16.4
+    score: 4
+    band: low
+    nrf: 16.7
+    nr: 28.9
+    lim: 12.2
     penalties:
       satFat: 3.2
-      freeSugar: 7.3
+      freeSugar: 3.1
       sodium: 5.9
-    coverage: 0.42
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 48
@@ -158,13 +158,13 @@ nutrition:
       - name: "salted roasted peanuts"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 70
+    niacin: 48
     vitK: 33
     vitC: 32
     copper: 32
-    niacin: 29
     magnesium: 27
     thiamin: 26
     phosphorus: 22

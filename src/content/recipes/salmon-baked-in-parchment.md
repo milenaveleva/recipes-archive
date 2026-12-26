@@ -155,8 +155,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 29.6
     nr: 37.7
     lim: 8.1
@@ -173,10 +173,10 @@ nutrition:
       - name: "small new potatoes"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 200
-    niacin: 104
+    niacin: 144
     vitB6: 85
     vitD: 77
     selenium: 77

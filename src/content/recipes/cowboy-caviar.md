@@ -209,7 +209,7 @@ nutrition:
     aromaticAdjustment: -0.13
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.2
     nr: 60.4
     lim: 6.1
@@ -226,7 +226,7 @@ nutrition:
       - name: "frozen sweet corn"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 47
     folate: 37
@@ -234,12 +234,12 @@ nutrition:
     vitB6: 31
     pantothenicAcid: 30
     thiamin: 29
+    niacin: 29
     manganese: 28
     potassium: 22
     magnesium: 21
     vitK: 19
     iron: 19
-    niacin: 18
     phosphorus: 18
     riboflavin: 16
     vitE: 14

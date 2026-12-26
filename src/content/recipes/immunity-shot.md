@@ -99,8 +99,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 109.8
     nr: 123.6
     lim: 13.7
@@ -117,7 +117,7 @@ nutrition:
       - name: "fresh turmeric root"
         pct: 26
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 21
   processing:

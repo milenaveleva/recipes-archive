@@ -130,7 +130,7 @@ nutrition:
     aromaticAdjustment: -0.43
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65
     nr: 90.1
     lim: 25.1
@@ -147,15 +147,15 @@ nutrition:
       - name: "low-sodium vegetable broth"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 54
     vitK: 48
     copper: 48
+    niacin: 45
     pantothenicAcid: 43
     selenium: 37
     vitB6: 36
-    niacin: 29
     riboflavin: 28
     calcium: 26
     zinc: 23

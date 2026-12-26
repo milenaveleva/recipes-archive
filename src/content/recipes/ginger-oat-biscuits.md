@@ -155,7 +155,7 @@ nutrition:
       satFat: 0.9
       freeSugar: 23.5
       sodium: 0.1
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 43
@@ -164,7 +164,7 @@ nutrition:
       - name: "gluten-free porridge oats"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
   processing:

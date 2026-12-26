@@ -150,10 +150,10 @@ nutrition:
     energyKj: 2806
     protein_g: 20.2
     fat_g: 25.3
-    satFat_g: 6.4
+    satFat_g: 7
     carbs_g: 94.9
     fiber_g: 12.8
-    sugar_g: 5.2
+    sugar_g: 6.6
     sodium_mg: 577
     availableCarb_g: 82.2
   glycemic:
@@ -169,23 +169,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
-    score: 3
-    band: low
-    nrf: 25.8
-    nr: 35.9
-    lim: 10.1
+    score: 5
+    band: moderate
+    nrf: 27
+    nr: 36
+    lim: 9
     penalties:
-      satFat: 6.3
+      satFat: 5.2
       freeSugar: 0
       sodium: 3.7
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "masa harina"
         pct: 48
@@ -194,11 +194,12 @@ nutrition:
       - name: "black beans"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 46
     manganese: 41
     phosphorus: 38
+    niacin: 37
     thiamin: 34
     magnesium: 34
     vitB6: 31
@@ -210,9 +211,8 @@ nutrition:
     folate: 23
     calcium: 22
     vitB12: 21
-    vitE: 18
+    vitE: 19
     potassium: 18
-    niacin: 16
     pantothenicAcid: 12
     selenium: 12
   processing:

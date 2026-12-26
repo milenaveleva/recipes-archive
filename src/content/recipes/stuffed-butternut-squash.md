@@ -162,7 +162,7 @@ nutrition:
       - name: "onion"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 295
     vitC: 163
@@ -171,9 +171,9 @@ nutrition:
     copper: 62
     manganese: 60
     vitK: 58
+    niacin: 58
     potassium: 52
     vitE: 50
-    niacin: 48
     magnesium: 48
     thiamin: 47
     folate: 46

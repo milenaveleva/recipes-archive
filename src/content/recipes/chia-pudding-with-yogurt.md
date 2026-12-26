@@ -102,18 +102,18 @@ nutrition:
       - name: "oat milk"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 89
     copper: 77
     vitB12: 56
+    niacin: 47
     phosphorus: 46
     riboflavin: 43
     selenium: 39
     magnesium: 34
     calcium: 30
     zinc: 28
-    niacin: 21
     pantothenicAcid: 20
     vitC: 18
     thiamin: 17

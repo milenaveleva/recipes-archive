@@ -118,8 +118,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 3.1
     nr: 25
     lim: 21.9
@@ -136,7 +136,7 @@ nutrition:
       - name: "cranberries"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 99
     ultraProcessedPct: 0

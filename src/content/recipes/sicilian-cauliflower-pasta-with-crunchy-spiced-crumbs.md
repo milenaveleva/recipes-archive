@@ -169,14 +169,14 @@ nutrition:
       - name: "pine nuts"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 159
     selenium: 128
     vitC: 67
     copper: 65
     vitK: 63
-    niacin: 39
+    niacin: 62
     phosphorus: 37
     zinc: 36
     magnesium: 35

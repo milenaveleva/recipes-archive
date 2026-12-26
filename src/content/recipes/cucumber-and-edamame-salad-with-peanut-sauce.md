@@ -168,7 +168,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33.8
     nr: 47.2
@@ -186,13 +186,13 @@ nutrition:
       - name: "salted roasted peanuts"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 85
+    niacin: 83
     folate: 61
     copper: 61
     vitK: 57
-    niacin: 56
     magnesium: 42
     vitE: 39
     riboflavin: 30

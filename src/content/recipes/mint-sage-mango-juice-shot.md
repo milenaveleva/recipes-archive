@@ -111,7 +111,7 @@ nutrition:
       - name: "mint"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 72
     manganese: 32
@@ -121,6 +121,7 @@ nutrition:
     folate: 17
     vitB6: 13
     vitK: 12
+    niacin: 11
     potassium: 10
   processing:
     minimallyProcessedPct: 100

@@ -173,8 +173,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 28.3
     nr: 33.8
     lim: 5.5
@@ -182,7 +182,7 @@ nutrition:
       satFat: 4.2
       freeSugar: 0.6
       sodium: 0.7
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 44
@@ -191,11 +191,11 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 132
+    niacin: 129
     manganese: 104
-    niacin: 97
     selenium: 75
     vitB6: 64
     vitD: 51

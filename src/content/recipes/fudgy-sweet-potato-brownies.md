@@ -120,8 +120,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 20.4
     nr: 38.5
     lim: 18.1
@@ -138,7 +138,7 @@ nutrition:
       - name: "fine whole spelt flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 30
     manganese: 13

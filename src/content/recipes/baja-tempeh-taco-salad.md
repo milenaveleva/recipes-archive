@@ -263,7 +263,7 @@ nutrition:
     aromaticAdjustment: -0.08
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 52.1
     nr: 58
     lim: 5.9
@@ -280,11 +280,12 @@ nutrition:
       - name: "corn tortilla chips"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 109
     copper: 90
     vitK: 85
+    niacin: 62
     magnesium: 48
     thiamin: 44
     vitE: 40
@@ -292,7 +293,6 @@ nutrition:
     phosphorus: 40
     vitC: 39
     vitA: 36
-    niacin: 34
     iron: 34
     vitB6: 31
     folate: 26

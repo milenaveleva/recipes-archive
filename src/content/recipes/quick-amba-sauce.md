@@ -144,8 +144,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 48.1
     nr: 54.3
     lim: 6.2
@@ -160,7 +160,7 @@ nutrition:
       - name: "ripe mango"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 17
   processing:

@@ -133,16 +133,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 2
-    band: poor
-    nrf: 18.6
-    nr: 30.2
+    score: 5
+    band: moderate
+    nrf: 26.8
+    nr: 38.4
     lim: 11.6
     penalties:
       satFat: 3.3
       freeSugar: 0.2
       sodium: 8
-    coverage: 0.86
+    coverage: 1
     energySources:
       - name: "chestnuts"
         pct: 25
@@ -151,15 +151,17 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
-    vitE: 25
+    vitC: 28
+    vitE: 26
+    niacin: 23
     folate: 23
     copper: 21
     thiamin: 19
     selenium: 18
-    niacin: 16
     vitB6: 16
+    iron: 14
     magnesium: 13
     potassium: 13
     riboflavin: 12

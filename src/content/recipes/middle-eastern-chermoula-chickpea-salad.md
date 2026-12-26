@@ -155,10 +155,10 @@ nutrition:
     fat_g: 58.2
     satFat_g: 16.1
     carbs_g: 62.5
-    fiber_g: 12.7
+    fiber_g: 14.6
     sugar_g: 14.1
     sodium_mg: 1713
-    availableCarb_g: 49.1
+    availableCarb_g: 48.1
   glycemic:
     gi: 35
     gl: 17
@@ -166,29 +166,29 @@ nutrition:
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 75
+    measuredGiPct: 76
   nutriScore:
     grade: C
     points: 5
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 39.4
-    nr: 57.1
+    nrf: 40.1
+    nr: 57.8
     lim: 17.7
     penalties:
       satFat: 9.1
       freeSugar: 0.2
       sodium: 8.4
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 31
@@ -197,7 +197,7 @@ nutrition:
       - name: "feta"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 158
     vitC: 150
@@ -207,6 +207,7 @@ nutrition:
     vitE: 70
     folate: 68
     vitB6: 57
+    niacin: 56
     vitB12: 53
     iron: 49
     phosphorus: 45
@@ -217,7 +218,6 @@ nutrition:
     calcium: 36
     magnesium: 30
     selenium: 23
-    niacin: 21
     potassium: 21
     choline: 18
   processing:

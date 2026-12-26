@@ -172,7 +172,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: -1.4
     band: anti-inflammatory
@@ -180,15 +180,15 @@ nutrition:
     aromaticAdjustment: -0.26
   balance:
     score: 7
-    band: high
-    nrf: 56.1
-    nr: 59
-    lim: 2.9
+    band: moderate
+    nrf: 56.3
+    nr: 59.1
+    lim: 2.8
     penalties:
-      satFat: 2.3
+      satFat: 2.2
       freeSugar: 0
       sodium: 0.6
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 55
@@ -197,18 +197,18 @@ nutrition:
       - name: "green beans"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 150
     vitK: 107
     copper: 65
     vitC: 57
+    niacin: 56
     selenium: 52
     vitE: 42
     magnesium: 41
     thiamin: 40
     phosphorus: 35
-    niacin: 34
     vitB6: 34
     zinc: 34
     iron: 33

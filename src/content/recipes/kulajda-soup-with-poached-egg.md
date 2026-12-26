@@ -141,16 +141,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
-    band: low
-    nrf: 25.4
-    nr: 35.4
+    score: 5
+    band: moderate
+    nrf: 26.1
+    nr: 36.1
     lim: 10
     penalties:
       satFat: 5.1
       freeSugar: 4.1
       sodium: 0.8
-    coverage: 0.9
+    coverage: 1
     energySources:
       - name: "extra virgin olive oil"
         pct: 33
@@ -159,27 +159,27 @@ nutrition:
       - name: "plant-based cooking cream"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 45
     vitE: 40
     selenium: 35
     manganese: 35
+    niacin: 34
     vitB6: 30
     riboflavin: 28
     pantothenicAcid: 28
     choline: 25
     vitC: 23
     phosphorus: 21
-    niacin: 20
     iron: 18
     potassium: 18
+    vitA: 17
     zinc: 17
     vitB12: 16
     vitD: 15
     magnesium: 15
     vitK: 14
-    vitA: 13
     thiamin: 13
     folate: 12
   processing:

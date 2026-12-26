@@ -189,8 +189,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 111.3
     nr: 132.4
     lim: 21.1
@@ -207,7 +207,7 @@ nutrition:
       - name: "kale"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 204
     manganese: 51
@@ -217,10 +217,10 @@ nutrition:
     riboflavin: 19
     magnesium: 19
     vitA: 17
+    niacin: 17
     phosphorus: 15
     folate: 13
     zinc: 11
-    niacin: 10
     calcium: 10
     iron: 10
   processing:

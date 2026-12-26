@@ -148,16 +148,16 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 14.7
-    nr: 28.8
+    score: 4
+    band: low
+    nrf: 14.9
+    nr: 29
     lim: 14.1
     penalties:
       satFat: 5.2
       freeSugar: 6.7
       sodium: 2.2
-    coverage: 0.72
+    coverage: 1
     energySources:
       - name: "whole-wheat breadcrumbs"
         pct: 21
@@ -166,16 +166,16 @@ nutrition:
       - name: "quark"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 99
     selenium: 53
+    niacin: 52
     magnesium: 35
     copper: 35
     phosphorus: 31
     thiamin: 28
-    niacin: 24
-    vitE: 23
+    vitE: 24
     iron: 21
     zinc: 21
     riboflavin: 19

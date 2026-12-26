@@ -152,8 +152,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.8
     nr: 44.5
     lim: 12.7
@@ -170,17 +170,17 @@ nutrition:
       - name: "ripe avocados"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 47
     manganese: 32
     vitB6: 25
     magnesium: 25
     vitC: 24
+    niacin: 21
     pantothenicAcid: 17
     potassium: 15
     riboflavin: 14
-    niacin: 12
     iron: 12
     folate: 11
     phosphorus: 11

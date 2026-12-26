@@ -148,16 +148,16 @@ nutrition:
       - name: "peanut butter"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 112
     copper: 89
+    niacin: 46
     magnesium: 44
     phosphorus: 38
     vitC: 37
     thiamin: 33
     zinc: 31
-    niacin: 27
     iron: 24
     vitB6: 19
     folate: 19

@@ -77,29 +77,29 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.11
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
     score: 8
     band: high
-    nrf: 78.4
-    nr: 102.3
-    lim: 24
+    nrf: 83.3
+    nr: 107.6
+    lim: 24.4
     penalties:
-      satFat: 0
+      satFat: 0.4
       freeSugar: 23.3
       sodium: 0.6
-    coverage: 0.11
+    coverage: 1
     energySources:
       - name: "ripe cantaloupe"
         pct: 56
       - name: "honey"
         pct: 43
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 26
   processing:

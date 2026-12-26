@@ -126,16 +126,16 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 5.5
-    nr: 25.7
+    score: 3
+    band: low
+    nrf: 6.2
+    nr: 26.4
     lim: 20.2
     penalties:
       satFat: 13.2
       freeSugar: 5.3
       sodium: 1.7
-    coverage: 0.73
+    coverage: 1
     energySources:
       - name: "dark chocolate (60–66 % cocoa)"
         pct: 32
@@ -144,7 +144,7 @@ nutrition:
       - name: "walnuts"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 25
     manganese: 13

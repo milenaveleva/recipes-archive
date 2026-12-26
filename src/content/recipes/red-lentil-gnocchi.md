@@ -94,7 +94,7 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 38.6
     nr: 40.2
@@ -103,18 +103,19 @@ nutrition:
       satFat: 1.5
       freeSugar: 0
       sodium: 0.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "red lentils"
         pct: 81
       - name: "olive oil"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 46
     manganese: 37
     iron: 19
+    niacin: 15
     zinc: 13
     thiamin: 12
     folate: 11

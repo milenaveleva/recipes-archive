@@ -171,7 +171,7 @@ nutrition:
     aromaticAdjustment: -0.24
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 116.1
     nr: 131.3
     lim: 15.2
@@ -188,17 +188,17 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 172
     vitK: 113
     manganese: 45
     copper: 34
     vitC: 26
+    niacin: 26
     vitB6: 22
     magnesium: 22
     thiamin: 18
-    niacin: 18
     vitE: 17
     potassium: 17
     phosphorus: 16

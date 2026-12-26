@@ -183,8 +183,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.16
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.4
     nr: 41.7
     lim: 10.3
@@ -201,7 +201,7 @@ nutrition:
       - name: "delicata squash"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 146
     manganese: 62
@@ -209,12 +209,12 @@ nutrition:
     vitE: 44
     vitB6: 29
     copper: 27
+    niacin: 23
     riboflavin: 21
     vitA: 19
     thiamin: 18
     folate: 17
     selenium: 17
-    niacin: 16
     pantothenicAcid: 16
     potassium: 15
     magnesium: 14

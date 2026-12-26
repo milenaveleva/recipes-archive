@@ -193,8 +193,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.15
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.3
     nr: 43.5
     lim: 19.2
@@ -211,18 +211,18 @@ nutrition:
       - name: "slices plant-based cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 66
     copper: 65
     thiamin: 64
     manganese: 51
     selenium: 50
+    niacin: 48
     calcium: 47
     folate: 45
     pantothenicAcid: 33
     riboflavin: 30
-    niacin: 29
     vitB6: 29
     phosphorus: 29
     magnesium: 27

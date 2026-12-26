@@ -83,22 +83,22 @@ nutrition:
     points: -1
     category: beverage
     version: "2023"
-    coverage: 0.68
+    coverage: 1
   inflammation:
-    score: -0.8
-    band: mildly-anti-inflammatory
+    score: -1
+    band: anti-inflammatory
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 64.3
-    nr: 90.7
+    band: moderate
+    nrf: 73.2
+    nr: 99.6
     lim: 26.4
     penalties:
       satFat: 0.2
       freeSugar: 25.5
       sodium: 0.7
-    coverage: 0.68
+    coverage: 1
     energySources:
       - name: "cranberry juice"
         pct: 48
@@ -107,7 +107,7 @@ nutrition:
       - name: "lime juice"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 28
   processing:

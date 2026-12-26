@@ -90,8 +90,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.07
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.1
     nr: 40.4
     lim: 22.2
@@ -108,7 +108,7 @@ nutrition:
       - name: "tomatoes"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 89
     vitA: 47
@@ -116,6 +116,7 @@ nutrition:
     vitK: 37
     calcium: 37
     zinc: 34
+    niacin: 33
     vitE: 31
     phosphorus: 30
     vitC: 27

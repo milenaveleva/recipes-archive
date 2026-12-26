@@ -201,7 +201,7 @@ nutrition:
     satFat_g: 0.4
     carbs_g: 7.8
     fiber_g: 0.4
-    sugar_g: 5.8
+    sugar_g: 6.3
     sodium_mg: 166
     availableCarb_g: 7.4
   glycemic:
@@ -217,22 +217,22 @@ nutrition:
     points: 7
     category: general
     version: "2023"
-    coverage: 0.82
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 2.8
+    score: 3
+    band: low
+    nrf: 6.4
     nr: 40.8
-    lim: 38
+    lim: 34.4
     penalties:
       satFat: 3.3
-      freeSugar: 21.7
+      freeSugar: 18.2
       sodium: 12.9
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "garlic-infused olive oil"
         pct: 40
@@ -241,7 +241,7 @@ nutrition:
       - name: "ketchup"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 77
     ultraProcessedPct: 0.7

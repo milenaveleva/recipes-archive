@@ -159,7 +159,7 @@ nutrition:
     satFat_g: 0.7
     carbs_g: 32.8
     fiber_g: 4.7
-    sugar_g: 8.9
+    sugar_g: 18.3
     sodium_mg: 1362
     availableCarb_g: 27.5
   glycemic:
@@ -172,24 +172,24 @@ nutrition:
     measuredGiPct: 13
   nutriScore:
     grade: D
-    points: 11
+    points: 13
     category: general
     version: "2023"
-    coverage: 0.67
+    coverage: 1
   inflammation:
-    score: -1
-    band: anti-inflammatory
+    score: -0.8
+    band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.3
   balance:
     score: 7
-    band: high
-    nrf: 53.1
+    band: moderate
+    nrf: 49.9
     nr: 77
-    lim: 23.9
+    lim: 27.1
     penalties:
       satFat: 1.1
-      freeSugar: 4.5
+      freeSugar: 7.7
       sodium: 18.3
     coverage: 1
     energySources:
@@ -200,9 +200,10 @@ nutrition:
       - name: "cornstarch"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 83
+    niacin: 43
     iron: 30
     vitB6: 17
     manganese: 15

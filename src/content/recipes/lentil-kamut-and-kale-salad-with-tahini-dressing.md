@@ -191,10 +191,10 @@ nutrition:
     energyKj: 1930
     protein_g: 21.8
     fat_g: 19.1
-    satFat_g: 2.6
+    satFat_g: 2.7
     carbs_g: 61.8
     fiber_g: 17.3
-    sugar_g: 8.2
+    sugar_g: 10.7
     sodium_mg: 146
     availableCarb_g: 44.6
   glycemic:
@@ -210,23 +210,23 @@ nutrition:
     points: -5
     category: general
     version: "2023"
-    coverage: 0.74
+    coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
     score: 7
-    band: high
-    nrf: 62.1
-    nr: 68.6
-    lim: 6.5
+    band: moderate
+    nrf: 63.7
+    nr: 69
+    lim: 5.3
     penalties:
-      satFat: 3.8
-      freeSugar: 1.4
+      satFat: 2.9
+      freeSugar: 1
       sodium: 1.4
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "tahini"
         pct: 25
@@ -235,25 +235,26 @@ nutrition:
       - name: "French green lentils"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 166
     manganese: 124
     copper: 104
     vitC: 72
+    niacin: 55
     thiamin: 49
     phosphorus: 47
     zinc: 44
     magnesium: 43
     iron: 35
     vitB6: 34
-    niacin: 32
     riboflavin: 26
     folate: 22
     potassium: 20
     calcium: 18
     vitA: 14
     pantothenicAcid: 14
+    vitE: 10
   processing:
     minimallyProcessedPct: 99.9
     ultraProcessedPct: 0

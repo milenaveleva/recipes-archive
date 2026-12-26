@@ -178,8 +178,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 8.9
     nr: 28.3
     lim: 19.3
@@ -196,7 +196,7 @@ nutrition:
       - name: "mascarpone"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 65
     manganese: 59
@@ -205,13 +205,13 @@ nutrition:
     copper: 24
     vitA: 23
     selenium: 22
+    niacin: 21
     magnesium: 16
     riboflavin: 15
     zinc: 15
     thiamin: 13
     calcium: 13
     iron: 13
-    niacin: 11
     pantothenicAcid: 11
     vitC: 10
     folate: 10

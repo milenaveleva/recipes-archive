@@ -93,8 +93,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 31.3
     nr: 38.9
     lim: 7.6
@@ -111,11 +111,12 @@ nutrition:
       - name: "Medjool date"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 63
     manganese: 52
     iron: 45
+    niacin: 39
     riboflavin: 27
     pantothenicAcid: 25
     magnesium: 21

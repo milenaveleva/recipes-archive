@@ -154,8 +154,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.13
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 69.6
     nr: 76.7
     lim: 7.1
@@ -172,7 +172,7 @@ nutrition:
       - name: "butternut squash flesh"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 142
     vitC: 68
@@ -181,11 +181,11 @@ nutrition:
     vitB6: 51
     manganese: 42
     thiamin: 38
+    niacin: 36
     magnesium: 31
     potassium: 28
     pantothenicAcid: 26
     vitK: 24
-    niacin: 22
     phosphorus: 22
     folate: 20
     riboflavin: 19

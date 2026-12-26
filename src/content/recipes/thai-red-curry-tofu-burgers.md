@@ -129,8 +129,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 70.2
     nr: 82.2
     lim: 12
@@ -147,12 +147,13 @@ nutrition:
       - name: "shallots"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 88
     copper: 83
     calcium: 74
     selenium: 46
+    niacin: 38
     vitK: 34
     iron: 31
     folate: 29

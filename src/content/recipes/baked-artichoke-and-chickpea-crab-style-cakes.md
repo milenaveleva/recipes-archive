@@ -96,7 +96,7 @@ nutrition:
     satFat_g: 2.1
     carbs_g: 41.4
     fiber_g: 8.6
-    sugar_g: 6.3
+    sugar_g: 7.3
     sodium_mg: 865
     availableCarb_g: 32.9
   glycemic:
@@ -112,22 +112,22 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.61
+    coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 33.9
+    nrf: 34.4
     nr: 49.5
-    lim: 15.6
+    lim: 15.1
     penalties:
       satFat: 3.1
-      freeSugar: 1.3
+      freeSugar: 0.8
       sodium: 11.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "marinated artichoke hearts"
         pct: 35
@@ -136,9 +136,10 @@ nutrition:
       - name: "chickpeas"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 74
+    niacin: 29
     magnesium: 25
     selenium: 24
     copper: 22
@@ -152,7 +153,6 @@ nutrition:
     potassium: 14
     vitB6: 13
     zinc: 13
-    niacin: 12
     pantothenicAcid: 12
     calcium: 12
     vitB12: 11

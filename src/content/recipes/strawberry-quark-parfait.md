@@ -75,10 +75,10 @@ nutrition:
     fat_g: 14.5
     satFat_g: 6.2
     carbs_g: 28.6
-    fiber_g: 5.1
+    fiber_g: 5.9
     sugar_g: 11.2
     sodium_mg: 35
-    availableCarb_g: 23.5
+    availableCarb_g: 23.1
   glycemic:
     gi: 41
     gl: 10
@@ -86,28 +86,28 @@ nutrition:
     glBand: low
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 88
+    measuredGiPct: 90
   nutriScore:
     grade: B
     points: 1
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 54.8
-    nr: 65.7
+    band: moderate
+    nrf: 55.8
+    nr: 66.8
     lim: 10.9
     penalties:
       satFat: 10.4
       freeSugar: 0
       sodium: 0.5
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "semi-skimmed quark"
         pct: 43
@@ -116,11 +116,12 @@ nutrition:
       - name: "frozen strawberries"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 83
     manganese: 76
     copper: 29
+    niacin: 23
     magnesium: 17
     vitE: 14
     calcium: 11

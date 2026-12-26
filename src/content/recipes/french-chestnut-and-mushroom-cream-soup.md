@@ -151,16 +151,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 18.5
-    nr: 30.2
+    score: 5
+    band: moderate
+    nrf: 25.3
+    nr: 37
     lim: 11.7
     penalties:
       satFat: 2.7
       freeSugar: 0.2
       sodium: 8.8
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "crusty whole-wheat baguette"
         pct: 33
@@ -169,21 +169,23 @@ nutrition:
       - name: "cooked chestnuts"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 90
     copper: 89
     riboflavin: 64
-    niacin: 50
+    niacin: 62
     thiamin: 41
     folate: 38
     pantothenicAcid: 36
     vitB6: 29
-    vitE: 25
+    vitE: 26
+    vitC: 25
     phosphorus: 25
     potassium: 21
     zinc: 21
     magnesium: 17
+    iron: 16
     manganese: 15
   processing:
     minimallyProcessedPct: 31.6

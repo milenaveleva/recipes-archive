@@ -152,33 +152,35 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.9
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.35
   balance:
-    score: 3
-    band: low
-    nrf: 26
-    nr: 27.1
+    score: 6
+    band: moderate
+    nrf: 31.8
+    nr: 32.9
     lim: 1.1
     penalties:
       satFat: 0.1
       freeSugar: 0.1
       sodium: 0.9
-    coverage: 0.43
+    coverage: 1
     energySources:
       - name: "brown rice elbow pasta"
         pct: 77
       - name: "potatoes"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 32
+    magnesium: 25
     vitC: 20
     vitB6: 18
     vitA: 16
+    niacin: 16
     copper: 14
     iron: 12
     manganese: 12

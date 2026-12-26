@@ -105,16 +105,16 @@ nutrition:
       - name: "raspberries"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 139
     vitC: 86
     copper: 25
     vitK: 17
     vitE: 12
+    niacin: 12
     folate: 12
     zinc: 12
-    niacin: 10
     pantothenicAcid: 10
     magnesium: 10
   processing:

@@ -194,7 +194,7 @@ nutrition:
     satFat_g: 1.7
     carbs_g: 27.5
     fiber_g: 3.5
-    sugar_g: 8.2
+    sugar_g: 8.6
     sodium_mg: 704
     availableCarb_g: 24
   glycemic:
@@ -210,7 +210,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.97
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -218,15 +218,15 @@ nutrition:
     aromaticAdjustment: -0.01
   balance:
     score: 7
-    band: high
-    nrf: 58
-    nr: 71.4
+    band: moderate
+    nrf: 58.1
+    nr: 71.5
     lim: 13.4
     penalties:
       satFat: 2.5
-      freeSugar: 1.8
+      freeSugar: 1.7
       sodium: 9.1
-    coverage: 0.97
+    coverage: 1
     energySources:
       - name: "whole-wheat sourdough bread"
         pct: 24
@@ -235,12 +235,13 @@ nutrition:
       - name: "red snapper fillets"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 153
     selenium: 122
     copper: 77
     manganese: 67
+    niacin: 59
     vitC: 37
     vitE: 32
     vitB6: 30
@@ -250,7 +251,6 @@ nutrition:
     pantothenicAcid: 25
     zinc: 25
     iron: 23
-    niacin: 22
     magnesium: 22
     phosphorus: 22
     potassium: 18

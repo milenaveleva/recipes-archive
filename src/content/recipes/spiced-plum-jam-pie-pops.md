@@ -140,7 +140,7 @@ nutrition:
     band: poor
     nrf: -6.4
     nr: 15.3
-    lim: 21.8
+    lim: 21.7
     penalties:
       satFat: 2.2
       freeSugar: 19.3
@@ -154,7 +154,7 @@ nutrition:
       - name: "whole-wheat flour"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 21
     copper: 10

@@ -156,21 +156,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 18.6
-    nr: 32.7
+    score: 5
+    band: moderate
+    nrf: 20
+    nr: 34.2
     lim: 14.1
     penalties:
       satFat: 9.2
       freeSugar: 0
       sodium: 4.9
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "whole-wheat penne"
         pct: 43
@@ -179,14 +179,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 126
     manganese: 121
+    niacin: 64
     copper: 49
     calcium: 39
     vitK: 35
-    niacin: 33
     phosphorus: 33
     zinc: 31
     riboflavin: 30
@@ -195,8 +195,9 @@ nutrition:
     pantothenicAcid: 23
     vitB6: 19
     iron: 17
+    vitA: 16
     folate: 15
-    vitE: 13
+    vitE: 14
     vitB12: 12
     vitC: 11
   processing:

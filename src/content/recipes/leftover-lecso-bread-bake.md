@@ -173,23 +173,23 @@ nutrition:
     points: 3
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.25
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.3
-    nr: 55.7
-    lim: 18.4
+    nrf: 38.6
+    nr: 56
+    lim: 17.4
     penalties:
-      satFat: 11.3
+      satFat: 10.3
       freeSugar: 1.1
       sodium: 6
-    coverage: 0.92
+    coverage: 1
     energySources:
       - name: "stale whole-wheat bread"
         pct: 36
@@ -198,26 +198,26 @@ nutrition:
       - name: "eggs"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 85
     selenium: 74
     vitK: 63
     vitC: 62
+    niacin: 53
     phosphorus: 42
     riboflavin: 39
+    vitE: 37
     copper: 37
-    vitE: 36
     calcium: 35
     zinc: 35
     thiamin: 32
     vitB12: 28
     pantothenicAcid: 27
     choline: 27
-    niacin: 25
+    vitA: 23
     vitB6: 23
     magnesium: 23
-    vitA: 22
     iron: 22
     folate: 20
     potassium: 14

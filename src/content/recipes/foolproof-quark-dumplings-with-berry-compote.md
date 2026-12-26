@@ -100,20 +100,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.7
+    score: 0.9
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -2.4
-    nr: 20.8
+    nrf: -1.3
+    nr: 21.9
     lim: 23.2
     penalties:
       satFat: 10.3
       freeSugar: 11.7
       sodium: 1.2
-    coverage: 0.64
+    coverage: 1
     energySources:
       - name: "chocolate-coated quark bars"
         pct: 49
@@ -122,9 +122,10 @@ nutrition:
       - name: "whole-wheat breadcrumbs"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 27
+    niacin: 15
     vitE: 13
   processing:
     minimallyProcessedPct: 39.4

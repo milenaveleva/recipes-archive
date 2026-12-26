@@ -146,7 +146,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.7
     nr: 58.1
     lim: 6.4
@@ -163,7 +163,7 @@ nutrition:
       - name: "lentils"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 256
     vitC: 148
@@ -172,6 +172,7 @@ nutrition:
     folate: 72
     selenium: 68
     thiamin: 66
+    niacin: 66
     pantothenicAcid: 62
     vitB6: 51
     phosphorus: 45
@@ -179,7 +180,6 @@ nutrition:
     iron: 38
     zinc: 38
     choline: 33
-    niacin: 32
     magnesium: 31
     potassium: 30
     vitE: 29

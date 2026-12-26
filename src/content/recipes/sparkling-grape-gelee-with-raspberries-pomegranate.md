@@ -97,8 +97,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 7.5
     nr: 46.6
     lim: 39.1
@@ -115,7 +115,7 @@ nutrition:
       - name: "fresh raspberries"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 38
     manganese: 12

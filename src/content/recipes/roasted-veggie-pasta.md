@@ -143,21 +143,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.8
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.38
   balance:
-    score: 8
-    band: high
-    nrf: 69.4
-    nr: 70.5
+    score: 7
+    band: moderate
+    nrf: 74.5
+    nr: 75.5
     lim: 1.1
     penalties:
       satFat: 0.3
       freeSugar: 0
       sodium: 0.8
-    coverage: 0.74
+    coverage: 1
     energySources:
       - name: "brown rice pasta"
         pct: 68
@@ -166,7 +166,7 @@ nutrition:
       - name: "carrot"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 84
     vitA: 76
@@ -174,15 +174,15 @@ nutrition:
     copper: 49
     manganese: 45
     vitB6: 38
+    magnesium: 38
+    niacin: 33
     folate: 30
     potassium: 30
     thiamin: 25
     iron: 24
+    vitE: 22
     riboflavin: 21
-    magnesium: 20
-    niacin: 19
     pantothenicAcid: 19
-    vitE: 18
     phosphorus: 16
     zinc: 14
     calcium: 13

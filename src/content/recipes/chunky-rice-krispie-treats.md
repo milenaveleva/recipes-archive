@@ -94,7 +94,7 @@ nutrition:
     satFat_g: 3.2
     carbs_g: 24
     fiber_g: 2.1
-    sugar_g: 10.5
+    sugar_g: 15.5
     sodium_mg: 6
     availableCarb_g: 21.9
   glycemic:
@@ -107,25 +107,25 @@ nutrition:
     measuredGiPct: 43
   nutriScore:
     grade: D
-    points: 15
+    points: 18
     category: general
     version: "2023"
-    coverage: 0.77
+    coverage: 1
   inflammation:
-    score: 0.3
-    band: neutral
+    score: 0.5
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 9.3
-    nr: 23.2
-    lim: 13.9
+    score: 3
+    band: low
+    nrf: 6.9
+    nr: 24
+    lim: 17
     penalties:
       satFat: 7.3
-      freeSugar: 6.5
+      freeSugar: 9.6
       sodium: 0.1
-    coverage: 0.66
+    coverage: 1
     energySources:
       - name: "natural creamy peanut butter"
         pct: 34
@@ -134,13 +134,13 @@ nutrition:
       - name: "roasted peanuts"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 19
     manganese: 14
-    niacin: 13
     copper: 13
     vitE: 12
-    magnesium: 10
+    magnesium: 11
   processing:
     minimallyProcessedPct: 77.1
     ultraProcessedPct: 22.9

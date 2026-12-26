@@ -120,8 +120,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30.5
     nr: 45.6
     lim: 15.2
@@ -138,7 +138,7 @@ nutrition:
       - name: "plant-based Greek-style yogurt"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 22
     phosphorus: 15

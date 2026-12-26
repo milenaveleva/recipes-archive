@@ -108,16 +108,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 11.4
-    nr: 38.1
+    score: 4
+    band: low
+    nrf: 13.3
+    nr: 40
     lim: 26.7
     penalties:
       satFat: 13.1
       freeSugar: 0.3
       sodium: 13.3
-    coverage: 0.75
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 48
@@ -126,7 +126,7 @@ nutrition:
       - name: "cold-smoked salmon"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 59
     choline: 46
@@ -134,9 +134,10 @@ nutrition:
     vitB12: 33
     pantothenicAcid: 27
     vitA: 25
+    niacin: 25
     phosphorus: 18
+    vitE: 14
     zinc: 13
-    vitE: 11
     iron: 11
     vitB6: 10
     folate: 10

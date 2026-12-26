@@ -127,14 +127,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.2
-    nr: 56.6
+    nrf: 42.4
+    nr: 56.7
     lim: 14.4
     penalties:
       satFat: 2.8
       freeSugar: 8.9
       sodium: 2.7
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "whole-grain spelt flour"
         pct: 47
@@ -143,7 +143,7 @@ nutrition:
       - name: "strawberry or raspberry fruit spread"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 61
     phosphorus: 13

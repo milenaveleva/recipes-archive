@@ -134,7 +134,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 37
     nr: 46.2
@@ -152,17 +152,17 @@ nutrition:
       - name: "flaxseeds"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 92
     manganese: 86
     magnesium: 54
     selenium: 32
+    niacin: 31
     phosphorus: 31
     zinc: 31
     iron: 21
     thiamin: 17
-    niacin: 17
     vitE: 16
     riboflavin: 12
   processing:

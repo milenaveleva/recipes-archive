@@ -119,10 +119,10 @@ nutrition:
     fat_g: 23.9
     satFat_g: 4.8
     carbs_g: 64.8
-    fiber_g: 9.8
+    fiber_g: 10.7
     sugar_g: 3.6
     sodium_mg: 478
-    availableCarb_g: 55
+    availableCarb_g: 54.6
   glycemic:
     gi: 48
     gl: 26
@@ -130,29 +130,29 @@ nutrition:
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 93
+    measuredGiPct: 94
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: 0
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
-    band: low
-    nrf: 30.9
-    nr: 39.5
+    score: 6
+    band: moderate
+    nrf: 31.5
+    nr: 40.1
     lim: 8.6
     penalties:
       satFat: 4.5
       freeSugar: 0.1
       sodium: 3.9
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "whole-wheat orzo"
         pct: 53
@@ -161,14 +161,14 @@ nutrition:
       - name: "parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 120
     manganese: 115
     vitK: 80
     copper: 57
+    niacin: 52
     vitE: 33
-    niacin: 32
     phosphorus: 32
     magnesium: 31
     zinc: 30

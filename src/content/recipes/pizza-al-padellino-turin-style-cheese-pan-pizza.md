@@ -166,8 +166,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.3
     nr: 38.5
     lim: 16.2
@@ -184,9 +184,10 @@ nutrition:
       - name: "gouda"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 243
+    niacin: 126
     phosphorus: 101
     selenium: 98
     zinc: 95
@@ -196,7 +197,6 @@ nutrition:
     riboflavin: 73
     magnesium: 64
     vitB12: 62
-    niacin: 61
     vitA: 48
     iron: 41
     vitE: 39

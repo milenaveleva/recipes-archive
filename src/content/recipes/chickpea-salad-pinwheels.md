@@ -135,16 +135,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 4
-    band: low
-    nrf: 26.4
-    nr: 32.4
+    score: 6
+    band: moderate
+    nrf: 30
+    nr: 36
     lim: 6
     penalties:
       satFat: 3.1
       freeSugar: 0.5
       sodium: 2.4
-    coverage: 0.76
+    coverage: 1
     energySources:
       - name: "chickpeas"
         pct: 39
@@ -153,23 +153,24 @@ nutrition:
       - name: "tahini"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 107
     copper: 62
     folate: 40
     thiamin: 34
+    niacin: 28
     phosphorus: 22
     iron: 21
+    magnesium: 20
     zinc: 20
+    vitE: 16
     riboflavin: 16
     vitB6: 15
     potassium: 15
     pantothenicAcid: 14
-    magnesium: 14
     vitC: 13
     calcium: 12
-    niacin: 11
     vitK: 10
     choline: 10
   processing:

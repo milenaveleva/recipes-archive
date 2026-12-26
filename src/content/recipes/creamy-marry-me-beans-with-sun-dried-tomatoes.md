@@ -129,7 +129,7 @@ nutrition:
     energyKj: 2013
     protein_g: 20.6
     fat_g: 23.7
-    satFat_g: 3.6
+    satFat_g: 3.8
     carbs_g: 52.9
     fiber_g: 13.2
     sugar_g: 12.4
@@ -148,23 +148,23 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.71
+    coverage: 1
   inflammation:
-    score: -1.5
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.36
   balance:
     score: 7
-    band: high
-    nrf: 52.7
-    nr: 64.3
-    lim: 11.6
+    band: moderate
+    nrf: 54.3
+    nr: 64.5
+    lim: 10.3
     penalties:
-      satFat: 5.2
+      satFat: 3.9
       freeSugar: 0.4
       sodium: 5.9
-    coverage: 0.71
+    coverage: 1
     energySources:
       - name: "cannellini beans"
         pct: 33
@@ -173,14 +173,15 @@ nutrition:
       - name: "sun-dried tomatoes in oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 91
     manganese: 68
     copper: 66
-    vitE: 43
+    vitE: 44
     vitC: 39
     potassium: 37
+    niacin: 36
     magnesium: 33
     iron: 32
     phosphorus: 29
@@ -190,7 +191,6 @@ nutrition:
     vitA: 18
     riboflavin: 18
     thiamin: 16
-    niacin: 14
     folate: 12
     pantothenicAcid: 11
     selenium: 10

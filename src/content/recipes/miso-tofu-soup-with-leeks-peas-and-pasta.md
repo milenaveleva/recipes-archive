@@ -249,7 +249,7 @@ nutrition:
     aromaticAdjustment: -0.2
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.1
     nr: 72.6
     lim: 7.5
@@ -266,13 +266,14 @@ nutrition:
       - name: "frozen green peas"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 136
     selenium: 95
     copper: 95
     vitK: 75
     calcium: 68
+    niacin: 66
     thiamin: 62
     iron: 41
     magnesium: 39
@@ -280,7 +281,6 @@ nutrition:
     phosphorus: 37
     vitC: 36
     folate: 33
-    niacin: 31
     vitB6: 31
     riboflavin: 29
     pantothenicAcid: 16

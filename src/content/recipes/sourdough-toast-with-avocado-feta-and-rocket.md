@@ -193,8 +193,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 19.9
     nr: 40.2
     lim: 20.3
@@ -211,13 +211,14 @@ nutrition:
       - name: "plain cream cheese"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 86
     manganese: 80
     selenium: 78
     riboflavin: 69
     copper: 66
+    niacin: 63
     pantothenicAcid: 57
     vitB12: 54
     phosphorus: 50
@@ -230,7 +231,6 @@ nutrition:
     thiamin: 36
     choline: 32
     magnesium: 31
-    niacin: 29
     vitC: 26
     iron: 23
     potassium: 21

@@ -175,40 +175,40 @@ nutrition:
     fat_g: 5.5
     satFat_g: 0.8
     carbs_g: 58.7
-    fiber_g: 12.9
+    fiber_g: 14.8
     sugar_g: 17.6
     sodium_mg: 420
-    availableCarb_g: 45.5
+    availableCarb_g: 43.6
   glycemic:
     gi: 31
-    gl: 14
+    gl: 13
     giBand: low
     glBand: low
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 63
+    measuredGiPct: 65
   nutriScore:
     grade: A
     points: -1
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
-    score: -1.3
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
     score: 8
     band: high
-    nrf: 76.5
-    nr: 84.5
-    lim: 8
+    nrf: 84.7
+    nr: 92.6
+    lim: 7.9
     penalties:
-      satFat: 1.3
+      satFat: 1.2
       freeSugar: 1.1
       sodium: 5.5
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "red lentils"
         pct: 52
@@ -217,26 +217,26 @@ nutrition:
       - name: "olive oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 199
+    vitC: 74
     copper: 66
     manganese: 61
-    vitC: 60
-    vitA: 42
+    vitA: 44
     iron: 30
     folate: 29
+    niacin: 28
     vitB6: 27
     potassium: 25
     thiamin: 24
     zinc: 21
     magnesium: 18
     phosphorus: 18
+    vitE: 16
     riboflavin: 13
     calcium: 13
-    vitE: 12
     pantothenicAcid: 12
-    niacin: 11
   processing:
     minimallyProcessedPct: 88.1
     ultraProcessedPct: 0

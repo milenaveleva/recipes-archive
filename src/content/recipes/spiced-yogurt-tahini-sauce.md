@@ -102,7 +102,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 51.2
     nr: 56.9
     lim: 5.7
@@ -119,7 +119,7 @@ nutrition:
       - name: "red chili pepper"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 18
     vitC: 17

@@ -134,7 +134,7 @@ nutrition:
     aromaticAdjustment: -0.21
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.4
     nr: 52.3
     lim: 2.9
@@ -151,16 +151,16 @@ nutrition:
       - name: "whole-grain cornmeal"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 81
     vitC: 57
     vitB6: 47
     copper: 42
+    niacin: 28
     manganese: 28
     potassium: 26
     magnesium: 20
-    niacin: 19
     thiamin: 18
     iron: 18
     phosphorus: 17

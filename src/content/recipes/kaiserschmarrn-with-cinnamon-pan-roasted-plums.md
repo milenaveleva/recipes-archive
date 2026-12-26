@@ -139,8 +139,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.8
     nr: 27.8
     lim: 9
@@ -157,10 +157,11 @@ nutrition:
       - name: "plums"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 32
     selenium: 27
+    niacin: 21
     copper: 20
     vitE: 19
     magnesium: 19

@@ -113,7 +113,7 @@ nutrition:
     aromaticAdjustment: -0.05
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.5
     nr: 70
     lim: 14.5
@@ -128,7 +128,7 @@ nutrition:
       - name: "cucumber"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 12
     riboflavin: 11

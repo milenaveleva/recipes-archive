@@ -125,7 +125,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 54.9
     nr: 67.2
     lim: 12.3
@@ -142,7 +142,7 @@ nutrition:
       - name: "coconut milk drink"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 177
     manganese: 80
@@ -156,11 +156,11 @@ nutrition:
     potassium: 23
     vitA: 18
     riboflavin: 18
+    niacin: 16
     iron: 16
     thiamin: 14
     phosphorus: 13
     zinc: 13
-    niacin: 11
     calcium: 11
   processing:
     minimallyProcessedPct: 82.6

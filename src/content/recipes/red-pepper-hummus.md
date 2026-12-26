@@ -123,8 +123,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 104.9
     nr: 106.4
     lim: 1.5
@@ -139,13 +139,14 @@ nutrition:
       - name: "red peppers"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 173
     manganese: 140
     folate: 58
     copper: 42
     vitB6: 39
+    niacin: 29
     thiamin: 24
     vitA: 22
     riboflavin: 22
@@ -158,7 +159,6 @@ nutrition:
     magnesium: 15
     potassium: 15
     vitK: 14
-    niacin: 13
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

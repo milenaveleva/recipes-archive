@@ -127,7 +127,7 @@ nutrition:
     satFat_g: 0.4
     carbs_g: 19.3
     fiber_g: 1.7
-    sugar_g: 1.2
+    sugar_g: 1.4
     sodium_mg: 67
     availableCarb_g: 17.5
   glycemic:
@@ -143,22 +143,22 @@ nutrition:
     points: -2
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 57
-    nr: 61.1
+    band: moderate
+    nrf: 57.1
+    nr: 61.3
     lim: 4.2
     penalties:
       satFat: 1.7
       freeSugar: 0.1
       sodium: 2.3
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "whole-wheat elbow macaroni"
         pct: 69
@@ -167,13 +167,13 @@ nutrition:
       - name: "Greek yogurt"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 33
     vitB12: 30
     vitC: 26
+    niacin: 26
     vitK: 19
-    niacin: 17
   processing:
     minimallyProcessedPct: 83.3
     ultraProcessedPct: 0

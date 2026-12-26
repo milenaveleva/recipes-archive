@@ -99,7 +99,7 @@ nutrition:
     satFat_g: 23.5
     carbs_g: 40
     fiber_g: 5.5
-    sugar_g: 21
+    sugar_g: 26
     sodium_mg: 117
     availableCarb_g: 34.5
   glycemic:
@@ -112,25 +112,25 @@ nutrition:
     measuredGiPct: 40
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
-    coverage: 0.92
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 1.5
-    nr: 29.8
-    lim: 28.3
+    score: 3
+    band: low
+    nrf: 1.2
+    nr: 30.9
+    lim: 29.7
     penalties:
       satFat: 21.7
-      freeSugar: 5.7
+      freeSugar: 7.1
       sodium: 0.9
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "mascarpone"
         pct: 57
@@ -139,7 +139,7 @@ nutrition:
       - name: "eggs"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 45
     vitB12: 38
@@ -147,15 +147,17 @@ nutrition:
     pantothenicAcid: 27
     choline: 24
     selenium: 24
+    niacin: 20
     vitC: 19
     phosphorus: 18
     manganese: 18
+    vitE: 15
     calcium: 13
     zinc: 13
     folate: 12
     iron: 12
-    vitE: 11
     copper: 11
+    magnesium: 10
   processing:
     minimallyProcessedPct: 29.9
     ultraProcessedPct: 13.4

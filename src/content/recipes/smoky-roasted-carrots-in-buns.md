@@ -191,32 +191,34 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.1
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.12
   balance:
     score: 6
     band: moderate
-    nrf: 43.7
-    nr: 57.5
+    nrf: 47.6
+    nr: 61.3
     lim: 13.8
     penalties:
       satFat: 1
       freeSugar: 3.2
       sodium: 9.6
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "gluten-free hot-dog buns"
         pct: 74
       - name: "carrots"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 74
     vitC: 12
     vitK: 12
+    niacin: 11
+    magnesium: 11
     vitB6: 10
     potassium: 10
   processing:

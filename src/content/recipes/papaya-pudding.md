@@ -55,8 +55,8 @@ nutrition:
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 149.7
     nr: 160.5
     lim: 10.8
@@ -69,7 +69,7 @@ nutrition:
       - name: "Maradol papaya"
         pct: 100
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 440
     folate: 60
@@ -78,8 +78,8 @@ nutrition:
     magnesium: 33
     pantothenicAcid: 25
     potassium: 25
+    niacin: 18
     riboflavin: 15
-    niacin: 15
     vitB6: 15
     vitK: 14
     vitE: 13

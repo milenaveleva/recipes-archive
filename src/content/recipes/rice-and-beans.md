@@ -93,7 +93,7 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.2
     nr: 34.9
@@ -111,16 +111,16 @@ nutrition:
       - name: "pinto beans"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 92
     copper: 39
+    niacin: 32
     thiamin: 28
     folate: 27
     magnesium: 23
     selenium: 22
     phosphorus: 20
-    niacin: 19
     vitB6: 18
     zinc: 18
     iron: 14

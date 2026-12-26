@@ -91,8 +91,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 2.6
     nr: 32.9
     lim: 30.3
@@ -109,12 +109,12 @@ nutrition:
       - name: "ricotta"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB12: 265
     vitD: 150
     selenium: 124
-    niacin: 53
+    niacin: 98
     copper: 48
     pantothenicAcid: 46
     vitA: 44

@@ -157,10 +157,11 @@ nutrition:
       - name: "strawberries"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 86
     manganese: 38
+    niacin: 22
     selenium: 18
     riboflavin: 16
     vitB12: 16

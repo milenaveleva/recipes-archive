@@ -154,8 +154,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 7.7
     nr: 27.4
     lim: 19.7
@@ -163,7 +163,7 @@ nutrition:
       satFat: 2.3
       freeSugar: 17.4
       sodium: 0.1
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "raw honey"
         pct: 32
@@ -172,7 +172,7 @@ nutrition:
       - name: "oat flour"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 139
     copper: 58
@@ -181,12 +181,12 @@ nutrition:
     vitE: 33
     magnesium: 28
     thiamin: 27
+    niacin: 26
     zinc: 24
     selenium: 23
     phosphorus: 21
     iron: 18
     pantothenicAcid: 17
-    niacin: 16
     vitB6: 14
     riboflavin: 11
     potassium: 11

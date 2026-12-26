@@ -93,7 +93,7 @@ nutrition:
     aromaticAdjustment: -0.23
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.3
     nr: 98.5
     lim: 42.1
@@ -110,7 +110,7 @@ nutrition:
       - name: "zucchini"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 36
     copper: 15

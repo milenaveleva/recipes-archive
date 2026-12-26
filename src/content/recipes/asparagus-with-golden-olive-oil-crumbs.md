@@ -91,7 +91,7 @@ nutrition:
       - name: "white asparagus"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 184
     copper: 115
@@ -99,10 +99,10 @@ nutrition:
     manganese: 86
     thiamin: 68
     iron: 66
+    niacin: 62
     riboflavin: 59
     folate: 52
     selenium: 46
-    niacin: 44
     zinc: 33
     vitB6: 31
     phosphorus: 28

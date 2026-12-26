@@ -161,21 +161,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.2
+    score: -0.1
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
-    nrf: 19.5
-    nr: 31.3
+    score: 5
+    band: moderate
+    nrf: 19.7
+    nr: 31.6
     lim: 11.8
     penalties:
       satFat: 8.2
       freeSugar: 0
       sodium: 3.6
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "whole-wheat elbow pasta"
         pct: 38
@@ -184,23 +184,23 @@ nutrition:
       - name: "white cheddar cheese"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 179
     manganese: 122
     copper: 103
+    niacin: 71
     zinc: 54
     phosphorus: 46
     calcium: 41
-    niacin: 35
     magnesium: 32
     pantothenicAcid: 28
     vitB12: 28
     thiamin: 25
     riboflavin: 24
     vitE: 21
+    vitA: 17
     vitB6: 17
-    vitA: 15
     iron: 15
     folate: 12
   processing:

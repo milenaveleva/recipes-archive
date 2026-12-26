@@ -133,8 +133,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22.3
     nr: 42.6
     lim: 20.4
@@ -151,12 +151,13 @@ nutrition:
       - name: "trappista cheese"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 64
     choline: 46
     riboflavin: 44
     vitB12: 40
+    niacin: 33
     vitK: 32
     vitA: 30
     phosphorus: 29

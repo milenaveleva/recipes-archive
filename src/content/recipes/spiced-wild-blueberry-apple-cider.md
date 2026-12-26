@@ -115,14 +115,14 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -30.9
-    nr: 11.8
+    nrf: -29.8
+    nr: 13
     lim: 42.8
     penalties:
       satFat: 0.1
       freeSugar: 42.4
       sodium: 0.3
-    coverage: 0.55
+    coverage: 1
     energySources:
       - name: "apple juice"
         pct: 40
@@ -131,7 +131,7 @@ nutrition:
       - name: "raw honey"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 10
   processing:

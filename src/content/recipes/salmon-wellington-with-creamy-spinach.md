@@ -160,21 +160,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -1.2
+    score: -1.1
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 2
-    band: poor
-    nrf: 15.5
-    nr: 33.1
+    score: 4
+    band: low
+    nrf: 15.9
+    nr: 33.5
     lim: 17.6
     penalties:
       satFat: 13.3
       freeSugar: 0.4
       sodium: 3.9
-    coverage: 0.68
+    coverage: 1
     energySources:
       - name: "sheets puff pastry"
         pct: 45
@@ -183,11 +183,11 @@ nutrition:
       - name: "cream cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 153
     vitB12: 101
-    niacin: 52
+    niacin: 79
     selenium: 49
     vitD: 44
     vitB6: 39
@@ -200,9 +200,9 @@ nutrition:
     folate: 24
     choline: 21
     manganese: 18
+    magnesium: 16
     vitC: 15
     iron: 15
-    magnesium: 14
     potassium: 14
     copper: 13
     zinc: 11

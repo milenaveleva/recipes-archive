@@ -204,7 +204,7 @@ nutrition:
     aromaticAdjustment: -0.1
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 140.8
     nr: 156.7
     lim: 15.9
@@ -221,7 +221,7 @@ nutrition:
       - name: "apple"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 54
     vitC: 34
@@ -230,6 +230,7 @@ nutrition:
     copper: 14
     vitB6: 13
     vitE: 11
+    niacin: 11
     pantothenicAcid: 11
     folate: 11
     magnesium: 11

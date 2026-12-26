@@ -120,7 +120,7 @@ nutrition:
     points: 14
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: 0.2
     band: neutral
@@ -129,21 +129,21 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -29.5
-    nr: 29.3
-    lim: 58.8
+    nrf: -28.8
+    nr: 29.4
+    lim: 58.2
     penalties:
       satFat: 0.5
-      freeSugar: 36.1
+      freeSugar: 35.5
       sodium: 22.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "honey"
         pct: 65
       - name: "yellow mustard"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 19
   processing:

@@ -123,8 +123,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.4
     nr: 20.7
     lim: 5.3
@@ -141,7 +141,7 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 30
     manganese: 27
@@ -151,6 +151,7 @@ nutrition:
     pantothenicAcid: 12
     phosphorus: 11
     riboflavin: 10
+    niacin: 10
     choline: 10
     magnesium: 10
   processing:

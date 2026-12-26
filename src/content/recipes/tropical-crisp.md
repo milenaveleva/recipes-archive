@@ -161,10 +161,10 @@ nutrition:
     fat_g: 8.9
     satFat_g: 2.3
     carbs_g: 33.5
-    fiber_g: 2.8
-    sugar_g: 19.8
+    fiber_g: 3.1
+    sugar_g: 19.9
     sodium_mg: 5
-    availableCarb_g: 30.6
+    availableCarb_g: 30.4
   glycemic:
     gi: 58
     gl: 18
@@ -172,28 +172,28 @@ nutrition:
     glBand: medium
     glBasis: portion
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 87
+    measuredGiPct: 88
   nutriScore:
     grade: C
     points: 6
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
-    nrf: 20.4
-    nr: 36.6
-    lim: 16.3
+    score: 5
+    band: moderate
+    nrf: 21
+    nr: 37.1
+    lim: 16.1
     penalties:
       satFat: 5.5
-      freeSugar: 10.7
+      freeSugar: 10.5
       sodium: 0.1
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 29
@@ -202,7 +202,7 @@ nutrition:
       - name: "ripe bananas"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 32
     manganese: 27

@@ -178,7 +178,7 @@ nutrition:
     aromaticAdjustment: -0.3
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.2
     nr: 74.4
     lim: 14.2
@@ -195,7 +195,7 @@ nutrition:
       - name: "butternut squash"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 158
     thiamin: 72
@@ -204,8 +204,8 @@ nutrition:
     copper: 44
     vitE: 40
     magnesium: 39
+    niacin: 38
     vitB6: 31
-    niacin: 29
     pantothenicAcid: 28
     folate: 28
     potassium: 28

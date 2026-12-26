@@ -141,7 +141,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 61.5
     nr: 73.6
     lim: 12.2
@@ -158,12 +158,13 @@ nutrition:
       - name: "quick-cooking oats"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 85
     copper: 65
     vitA: 52
     magnesium: 45
+    niacin: 38
     vitK: 31
     vitE: 28
     iron: 27
@@ -176,7 +177,6 @@ nutrition:
     vitC: 17
     thiamin: 16
     riboflavin: 16
-    niacin: 15
     folate: 15
     choline: 15
     calcium: 11

@@ -154,8 +154,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.6
     nr: 38.1
     lim: 16.5
@@ -172,13 +172,13 @@ nutrition:
       - name: "cremini mushrooms"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 81
     selenium: 60
     riboflavin: 49
     pantothenicAcid: 39
-    niacin: 29
+    niacin: 35
     vitE: 26
     vitK: 20
     manganese: 20

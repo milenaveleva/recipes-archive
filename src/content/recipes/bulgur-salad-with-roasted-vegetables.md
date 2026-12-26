@@ -215,13 +215,13 @@ nutrition:
       - name: "parmesan"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 171
     vitK: 146
     manganese: 92
     copper: 84
-    niacin: 50
+    niacin: 78
     vitE: 49
     phosphorus: 47
     pantothenicAcid: 39

@@ -135,8 +135,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.7
     nr: 36.1
     lim: 8.4
@@ -153,12 +153,12 @@ nutrition:
       - name: "parsnips"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 144
     copper: 68
+    niacin: 63
     vitK: 52
-    niacin: 43
     magnesium: 40
     zinc: 39
     phosphorus: 33

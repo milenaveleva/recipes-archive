@@ -117,8 +117,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 14.4
     nr: 24
     lim: 9.5
@@ -135,7 +135,7 @@ nutrition:
       - name: "packet (40 g) vanilla pudding powder"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
     copper: 12

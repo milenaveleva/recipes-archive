@@ -167,18 +167,18 @@ nutrition:
       - name: "plain Greek yogurt"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 85
     manganese: 74
     magnesium: 44
     phosphorus: 37
+    niacin: 34
     riboflavin: 28
     zinc: 25
     vitB12: 19
     iron: 19
     selenium: 19
-    niacin: 17
     potassium: 17
     calcium: 16
     pantothenicAcid: 15

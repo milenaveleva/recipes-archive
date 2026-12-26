@@ -157,16 +157,16 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 32.1
+    nrf: 32.2
     nr: 52.2
     lim: 20.1
     penalties:
       satFat: 1.1
       freeSugar: 18.8
       sodium: 0.2
-    coverage: 0.95
+    coverage: 1
     energySources:
       - name: "gluten-free oat flour"
         pct: 40
@@ -175,7 +175,7 @@ nutrition:
       - name: "pumpkin purée"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 88
     manganese: 76
@@ -187,6 +187,7 @@ nutrition:
     phosphorus: 16
     vitK: 15
     zinc: 13
+    niacin: 12
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 87.8

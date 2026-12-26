@@ -82,7 +82,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 139.3
     nr: 181.5
     lim: 42.3
@@ -95,7 +95,7 @@ nutrition:
       - name: "canned whole peeled tomatoes in juice"
         pct: 99
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 0.8
     ultraProcessedPct: 0

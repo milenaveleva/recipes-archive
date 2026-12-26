@@ -121,8 +121,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.18
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 71.7
     nr: 78
     lim: 6.4
@@ -137,12 +137,13 @@ nutrition:
       - name: "chili crisp"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 71
     calcium: 70
     copper: 58
     selenium: 43
+    niacin: 28
     iron: 21
     phosphorus: 21
     zinc: 20

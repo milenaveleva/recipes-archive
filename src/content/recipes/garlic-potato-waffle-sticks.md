@@ -102,7 +102,7 @@ nutrition:
     aromaticAdjustment: -0.23
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 59.5
     nr: 60.1
     lim: 0.6
@@ -117,16 +117,16 @@ nutrition:
       - name: "garlic"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitB6: 75
     vitC: 55
     copper: 47
     manganese: 44
+    niacin: 30
     vitK: 28
     potassium: 28
     thiamin: 22
-    niacin: 20
     pantothenicAcid: 19
     magnesium: 18
     phosphorus: 18

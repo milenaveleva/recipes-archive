@@ -175,7 +175,7 @@ nutrition:
     aromaticAdjustment: -0.15
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 57.6
     nr: 61.5
     lim: 3.9
@@ -192,7 +192,7 @@ nutrition:
       - name: "golden raisins"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 80
     copper: 64
@@ -201,6 +201,7 @@ nutrition:
     vitC: 35
     folate: 30
     magnesium: 24
+    niacin: 23
     vitB6: 22
     thiamin: 20
     iron: 19

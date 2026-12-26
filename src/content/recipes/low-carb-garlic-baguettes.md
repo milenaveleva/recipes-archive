@@ -124,7 +124,7 @@ nutrition:
     points: -3
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.8
     band: mildly-anti-inflammatory
@@ -132,15 +132,15 @@ nutrition:
     aromaticAdjustment: -0.16
   balance:
     score: 7
-    band: high
-    nrf: 51.9
-    nr: 65.6
+    band: moderate
+    nrf: 52.1
+    nr: 65.8
     lim: 13.7
     penalties:
       satFat: 11
       freeSugar: 0
       sodium: 2.7
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "quark"
         pct: 30
@@ -149,13 +149,14 @@ nutrition:
       - name: "sunflower seeds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 34
     manganese: 25
     selenium: 24
     vitE: 21
     iron: 20
+    niacin: 19
     phosphorus: 19
     magnesium: 16
     choline: 15

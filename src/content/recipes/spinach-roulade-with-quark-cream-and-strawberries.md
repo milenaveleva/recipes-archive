@@ -170,8 +170,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 16.8
     nr: 33.8
     lim: 17.1
@@ -188,7 +188,7 @@ nutrition:
       - name: "rapeseed oil"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 139
     manganese: 99
@@ -197,6 +197,7 @@ nutrition:
     selenium: 50
     vitA: 46
     vitE: 46
+    niacin: 45
     phosphorus: 43
     copper: 38
     vitB12: 35
@@ -208,7 +209,6 @@ nutrition:
     thiamin: 23
     iron: 23
     calcium: 21
-    niacin: 20
     vitB6: 20
     potassium: 15
   processing:

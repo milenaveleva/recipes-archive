@@ -138,13 +138,13 @@ nutrition:
     fat_g: 6.6
     satFat_g: 1
     carbs_g: 30.6
-    fiber_g: 2.8
-    sugar_g: 4.2
+    fiber_g: 3.9
+    sugar_g: 4.3
     sodium_mg: 1033
-    availableCarb_g: 27.8
+    availableCarb_g: 26.6
   glycemic:
     gi: 43
-    gl: 12
+    gl: 11
     giBand: low
     glBand: low
     glBasis: meal
@@ -155,7 +155,7 @@ nutrition:
     points: 2
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
     score: -0.9
     band: mildly-anti-inflammatory
@@ -163,15 +163,15 @@ nutrition:
     aromaticAdjustment: -0.03
   balance:
     score: 7
-    band: high
-    nrf: 49.2
-    nr: 72.1
-    lim: 22.9
+    band: moderate
+    nrf: 51.2
+    nr: 74
+    lim: 22.7
     penalties:
       satFat: 2.2
-      freeSugar: 1.2
+      freeSugar: 1
       sodium: 19.5
-    coverage: 0.79
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 42
@@ -180,7 +180,7 @@ nutrition:
       - name: "frozen peas"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 88
     manganese: 57
@@ -188,6 +188,7 @@ nutrition:
     calcium: 36
     vitC: 28
     thiamin: 28
+    niacin: 28
     magnesium: 19
     selenium: 19
     phosphorus: 18
@@ -198,7 +199,6 @@ nutrition:
     pantothenicAcid: 12
     vitA: 11
     folate: 11
-    niacin: 10
   processing:
     minimallyProcessedPct: 58.1
     ultraProcessedPct: 0.5

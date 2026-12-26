@@ -100,11 +100,11 @@ nutrition:
     energyKj: 2968
     protein_g: 33.7
     fat_g: 32.2
-    satFat_g: 8.2
+    satFat_g: 15.8
     carbs_g: 71.6
     fiber_g: 10.7
     sugar_g: 0.4
-    sodium_mg: 280
+    sodium_mg: 579
     availableCarb_g: 60.9
   glycemic:
     gi: 69
@@ -115,27 +115,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 100
   nutriScore:
-    grade: A
-    points: 0
+    grade: D
+    points: 12
     category: general
     version: "2023"
-    coverage: 0.76
+    coverage: 1
   inflammation:
-    score: -0.2
+    score: 0
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
-    score: 3
-    band: low
-    nrf: 24.6
-    nr: 34.5
-    lim: 9.9
+    score: 5
+    band: moderate
+    nrf: 21.8
+    nr: 36.5
+    lim: 14.7
     penalties:
-      satFat: 7.6
+      satFat: 11.1
       freeSugar: 0
-      sodium: 2.3
-    coverage: 0.76
+      sodium: 3.5
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 52
@@ -144,25 +144,26 @@ nutrition:
       - name: "mozzarella"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 156
+    niacin: 67
     copper: 50
     selenium: 48
     phosphorus: 47
     calcium: 45
     zinc: 42
+    magnesium: 38
     thiamin: 34
-    magnesium: 34
-    niacin: 32
+    vitA: 24
     riboflavin: 24
     iron: 24
     vitB12: 19
     vitB6: 17
-    vitA: 15
-    vitE: 12
+    vitE: 13
     pantothenicAcid: 11
     folate: 10
+    potassium: 10
   processing:
     minimallyProcessedPct: 60.7
     ultraProcessedPct: 0

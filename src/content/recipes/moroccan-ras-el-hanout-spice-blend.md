@@ -159,23 +159,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.5
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 9
-    band: excellent
-    nrf: 96.3
-    nr: 103.1
+    score: 8
+    band: high
+    nrf: 96.4
+    nr: 103.3
     lim: 6.9
     penalties:
       satFat: 6.4
       freeSugar: 0
       sodium: 0.5
-    coverage: 0.85
+    coverage: 1
     energySources:
       - name: "ground ginger"
         pct: 16
@@ -184,7 +184,7 @@ nutrition:
       - name: "ground cardamom"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 14
   processing:

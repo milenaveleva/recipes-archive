@@ -113,7 +113,7 @@ nutrition:
     satFat_g: 1
     carbs_g: 10.8
     fiber_g: 1.9
-    sugar_g: 4.7
+    sugar_g: 4.8
     sodium_mg: 174
     availableCarb_g: 8.9
   glycemic:
@@ -129,23 +129,23 @@ nutrition:
     points: 11
     category: general
     version: "2023"
-    coverage: 0.89
+    coverage: 1
   inflammation:
     score: 0.3
     band: neutral
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 2
-    band: poor
-    nrf: 14.1
-    nr: 32.6
-    lim: 18.4
+    score: 4
+    band: low
+    nrf: 15.1
+    nr: 32.8
+    lim: 17.7
     penalties:
       satFat: 4.5
-      freeSugar: 7.4
+      freeSugar: 6.6
       sodium: 6.6
-    coverage: 0.89
+    coverage: 1
     energySources:
       - name: "tahini"
         pct: 74
@@ -154,7 +154,7 @@ nutrition:
       - name: "coconut aminos"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 29
     thiamin: 17

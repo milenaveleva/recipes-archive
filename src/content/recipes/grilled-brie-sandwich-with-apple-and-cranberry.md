@@ -117,8 +117,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 6.1
     nr: 27.1
     lim: 21
@@ -135,10 +135,11 @@ nutrition:
       - name: "cranberry jam"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 62
     manganese: 48
+    niacin: 29
     riboflavin: 27
     copper: 26
     calcium: 25
@@ -151,7 +152,6 @@ nutrition:
     iron: 14
     folate: 13
     magnesium: 13
-    niacin: 12
     vitA: 10
     vitE: 10
   processing:

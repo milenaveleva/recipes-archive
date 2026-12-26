@@ -213,8 +213,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 67.9
     nr: 79
     lim: 11.1
@@ -231,7 +231,7 @@ nutrition:
       - name: "halloumi"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 118
     vitE: 85
@@ -240,6 +240,7 @@ nutrition:
     manganese: 31
     potassium: 30
     calcium: 29
+    niacin: 27
     magnesium: 27
     copper: 27
     phosphorus: 24

@@ -94,8 +94,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 13.7
     nr: 29.8
     lim: 16.1
@@ -112,12 +112,12 @@ nutrition:
       - name: "dark chocolate"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 40
     copper: 25
+    niacin: 16
     folate: 11
-    niacin: 10
     magnesium: 10
   processing:
     minimallyProcessedPct: 78

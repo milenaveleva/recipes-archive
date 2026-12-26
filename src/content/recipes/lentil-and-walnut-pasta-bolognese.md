@@ -158,10 +158,10 @@ nutrition:
     fat_g: 16.6
     satFat_g: 1.3
     carbs_g: 92.9
-    fiber_g: 7.6
+    fiber_g: 8.7
     sugar_g: 7.1
     sodium_mg: 443
-    availableCarb_g: 85.1
+    availableCarb_g: 84
   glycemic:
     gi: 47
     gl: 40
@@ -169,29 +169,29 @@ nutrition:
     glBand: high
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 16
+    measuredGiPct: 17
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -0.7
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.34
   balance:
-    score: 3
-    band: low
-    nrf: 22.1
-    nr: 26.9
-    lim: 4.8
+    score: 5
+    band: moderate
+    nrf: 28.9
+    nr: 33.6
+    lim: 4.7
     penalties:
-      satFat: 1.3
+      satFat: 1.1
       freeSugar: 0.2
       sodium: 3.4
-    coverage: 0.56
+    coverage: 1
     energySources:
       - name: "brown rice penne"
         pct: 51
@@ -200,23 +200,25 @@ nutrition:
       - name: "brown lentils"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 69
     manganese: 54
+    magnesium: 33
+    niacin: 31
     iron: 22
     thiamin: 21
+    vitA: 20
     folate: 20
-    vitA: 19
     vitK: 19
     vitB6: 19
     riboflavin: 17
+    vitC: 16
     pantothenicAcid: 16
     potassium: 16
     zinc: 16
-    magnesium: 15
     phosphorus: 15
-    niacin: 13
+    vitE: 13
   processing:
     minimallyProcessedPct: 95.6
     ultraProcessedPct: 0

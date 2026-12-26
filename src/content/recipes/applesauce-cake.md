@@ -223,7 +223,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1.4
     nr: 18.9
@@ -241,7 +241,7 @@ nutrition:
       - name: "cashews"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 97
     copper: 83
@@ -252,10 +252,10 @@ nutrition:
     zinc: 25
     vitE: 22
     iron: 21
+    niacin: 20
     vitK: 17
     vitB6: 15
     calcium: 12
-    niacin: 10
     pantothenicAcid: 10
   processing:
     minimallyProcessedPct: 97

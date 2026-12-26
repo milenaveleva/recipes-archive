@@ -138,7 +138,7 @@ nutrition:
     aromaticAdjustment: -0.05
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 114.4
     nr: 133.3
     lim: 18.9
@@ -155,7 +155,7 @@ nutrition:
       - name: "rice vinegar"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 36
     manganese: 11

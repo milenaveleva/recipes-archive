@@ -180,16 +180,16 @@ nutrition:
       - name: "riced cauliflower"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     thiamin: 353
     copper: 165
     vitC: 163
+    niacin: 152
     pantothenicAcid: 150
     folate: 138
     riboflavin: 124
     manganese: 107
-    niacin: 106
     vitB6: 95
     phosphorus: 74
     potassium: 71

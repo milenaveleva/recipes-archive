@@ -110,8 +110,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.06
   balance:
-    score: 10
-    band: excellent
+    score: 9
+    band: high
     nrf: 144.4
     nr: 147.5
     lim: 3.2
@@ -128,7 +128,7 @@ nutrition:
       - name: "romaine heads"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 256
     vitA: 131
@@ -137,11 +137,11 @@ nutrition:
     vitC: 42
     manganese: 36
     thiamin: 31
+    niacin: 31
     vitB6: 29
     potassium: 29
     riboflavin: 23
     iron: 23
-    niacin: 22
     pantothenicAcid: 21
     magnesium: 21
     phosphorus: 17

@@ -124,8 +124,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 5.6
     nr: 35.4
     lim: 29.8
@@ -142,7 +142,7 @@ nutrition:
       - name: "yellow peaches"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 12
   processing:

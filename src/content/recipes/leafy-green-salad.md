@@ -94,7 +94,7 @@ nutrition:
     aromaticAdjustment: -0.02
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 62.9
     nr: 70.5
     lim: 7.6
@@ -111,7 +111,7 @@ nutrition:
       - name: "butter lettuce leaves"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 77
     vitA: 14

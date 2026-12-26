@@ -176,7 +176,7 @@ nutrition:
     satFat_g: 1
     carbs_g: 115.9
     fiber_g: 16.5
-    sugar_g: 5.4
+    sugar_g: 5.9
     sodium_mg: 685
     availableCarb_g: 98.9
   glycemic:
@@ -192,36 +192,36 @@ nutrition:
     points: 0
     category: general
     version: "2023"
-    coverage: 0.98
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.31
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 37.1
-    nr: 43
+    nrf: 37.2
+    nr: 43.1
     lim: 5.9
     penalties:
       satFat: 0.8
       freeSugar: 0.1
       sodium: 4.9
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "brown rice"
         pct: 48
       - name: "red kidney beans"
         pct: 42
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 145
     copper: 73
+    niacin: 68
     thiamin: 57
     magnesium: 44
-    niacin: 43
     phosphorus: 43
     vitB6: 42
     folate: 41

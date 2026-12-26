@@ -149,7 +149,7 @@ nutrition:
     aromaticAdjustment: -0.16
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 65.3
     nr: 73.5
     lim: 8.1
@@ -166,12 +166,13 @@ nutrition:
       - name: "frozen mango"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 88
     copper: 66
     manganese: 62
     vitC: 40
+    niacin: 40
     iron: 35
     magnesium: 35
     vitE: 25
@@ -181,7 +182,6 @@ nutrition:
     vitB6: 17
     potassium: 17
     zinc: 17
-    niacin: 16
     calcium: 14
     thiamin: 13
     vitA: 11

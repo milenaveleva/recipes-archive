@@ -228,8 +228,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 4
-    band: low
+    score: 6
+    band: moderate
     nrf: 30
     nr: 39.4
     lim: 9.4
@@ -246,10 +246,10 @@ nutrition:
       - name: "medium raw prawns"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 111
-    niacin: 37
+    niacin: 62
     magnesium: 37
     copper: 35
     thiamin: 34

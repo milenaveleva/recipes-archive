@@ -85,7 +85,7 @@ nutrition:
     satFat_g: 0.1
     carbs_g: 3.7
     fiber_g: 1.1
-    sugar_g: 1.7
+    sugar_g: 2.7
     sodium_mg: 2
     availableCarb_g: 2.6
   glycemic:
@@ -98,25 +98,25 @@ nutrition:
     measuredGiPct: 0
   nutriScore:
     grade: A
-    points: -5
+    points: -4
     category: general
     version: "2023"
-    coverage: 0.4
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
-    nrf: 89.1
-    nr: 91.9
-    lim: 2.8
+    score: 8
+    band: high
+    nrf: 97.4
+    nr: 100.1
+    lim: 2.7
     penalties:
       satFat: 2.1
-      freeSugar: 0.3
+      freeSugar: 0.1
       sodium: 0.5
-    coverage: 0.4
+    coverage: 1
     energySources:
       - name: "yellow peaches"
         pct: 36
@@ -125,7 +125,7 @@ nutrition:
       - name: "garlic-infused olive oil"
         pct: 25
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

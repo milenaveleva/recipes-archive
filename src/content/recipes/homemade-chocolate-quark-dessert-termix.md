@@ -80,8 +80,8 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 8.3
     nr: 31.5
     lim: 23.1
@@ -98,13 +98,14 @@ nutrition:
       - name: "plant-based whipping cream"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 56
     manganese: 25
     vitE: 19
     iron: 18
     magnesium: 17
+    niacin: 14
   processing:
     minimallyProcessedPct: 4.8
     ultraProcessedPct: 67

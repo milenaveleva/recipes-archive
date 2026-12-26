@@ -168,10 +168,10 @@ nutrition:
     fat_g: 25.4
     satFat_g: 9.6
     carbs_g: 114.1
-    fiber_g: 12.6
+    fiber_g: 13.9
     sugar_g: 8.3
     sodium_mg: 362
-    availableCarb_g: 101.5
+    availableCarb_g: 100.8
   glycemic:
     gi: 53
     gl: 54
@@ -185,23 +185,23 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.4
-    nr: 44.8
+    nrf: 36.9
+    nr: 45.3
     lim: 8.4
     penalties:
       satFat: 6.2
       freeSugar: 0.1
       sodium: 2
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "brown basmati rice"
         pct: 37
@@ -210,13 +210,13 @@ nutrition:
       - name: "reduced-fat coconut milk"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 141
     copper: 124
+    niacin: 76
     vitA: 66
     iron: 50
-    niacin: 48
     thiamin: 46
     magnesium: 45
     vitE: 44

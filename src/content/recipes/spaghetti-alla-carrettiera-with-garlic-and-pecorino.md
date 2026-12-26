@@ -102,13 +102,13 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.6
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.27
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.4
     nr: 29.9
     lim: 8.6
@@ -125,13 +125,13 @@ nutrition:
       - name: "aged pecorino"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 114
     vitK: 111
     manganese: 110
+    niacin: 45
     copper: 43
-    niacin: 29
     magnesium: 24
     zinc: 23
     phosphorus: 20

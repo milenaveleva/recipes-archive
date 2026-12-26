@@ -142,20 +142,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.6
+    score: -0.5
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
-    nrf: 36.6
-    nr: 56.7
+    nrf: 37
+    nr: 57.1
     lim: 20
     penalties:
       satFat: 11.8
       freeSugar: 4
       sodium: 4.3
-    coverage: 0.87
+    coverage: 1
     energySources:
       - name: "Gorgonzola"
         pct: 34
@@ -164,25 +164,25 @@ nutrition:
       - name: "walnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 94
     vitA: 47
+    niacin: 36
     copper: 36
     folate: 29
     vitK: 28
     manganese: 27
     pantothenicAcid: 22
     riboflavin: 21
-    niacin: 21
     vitB6: 20
     phosphorus: 20
     calcium: 19
     zinc: 18
     thiamin: 17
     potassium: 17
+    vitE: 16
     vitB12: 15
-    vitE: 14
     magnesium: 14
     iron: 12
   processing:

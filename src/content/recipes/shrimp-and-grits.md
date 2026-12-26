@@ -196,7 +196,7 @@ nutrition:
     aromaticAdjustment: -0.02
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.7
     nr: 69.7
     lim: 14
@@ -213,9 +213,10 @@ nutrition:
       - name: "sharp cheddar cheese"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 59
+    niacin: 33
     vitE: 31
     vitK: 26
     magnesium: 21
@@ -230,7 +231,6 @@ nutrition:
     thiamin: 12
     phosphorus: 12
     vitA: 11
-    niacin: 10
     zinc: 10
   processing:
     minimallyProcessedPct: 69

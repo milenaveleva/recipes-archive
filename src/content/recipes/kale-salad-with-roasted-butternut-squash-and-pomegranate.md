@@ -135,8 +135,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 105.2
     nr: 117.8
     lim: 12.6
@@ -153,7 +153,7 @@ nutrition:
       - name: "Parmesan cheese"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 192
     vitA: 74
@@ -161,6 +161,7 @@ nutrition:
     manganese: 43
     vitE: 23
     copper: 22
+    niacin: 21
     calcium: 21
     riboflavin: 20
     magnesium: 20
@@ -170,7 +171,6 @@ nutrition:
     phosphorus: 15
     pantothenicAcid: 14
     potassium: 14
-    niacin: 13
     iron: 11
     zinc: 10
   processing:

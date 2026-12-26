@@ -135,7 +135,7 @@ nutrition:
     aromaticAdjustment: -0.05
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.6
     nr: 62.4
     lim: 6.8
@@ -152,19 +152,19 @@ nutrition:
       - name: "ground flaxseed"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 70
     copper: 65
     calcium: 50
     selenium: 50
+    niacin: 30
     thiamin: 25
     magnesium: 23
     phosphorus: 22
     iron: 21
     zinc: 21
     riboflavin: 13
-    niacin: 10
     folate: 10
   processing:
     minimallyProcessedPct: 41.9

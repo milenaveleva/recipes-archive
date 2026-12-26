@@ -151,12 +151,12 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.5
+    score: 0.6
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 3
+    band: low
     nrf: 3.6
     nr: 19.9
     lim: 16.3
@@ -164,7 +164,7 @@ nutrition:
       satFat: 0.9
       freeSugar: 15.3
       sodium: 0.1
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "gluten-free oat flour"
         pct: 36
@@ -173,7 +173,7 @@ nutrition:
       - name: "brown rice flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 126
     copper: 36
@@ -181,10 +181,10 @@ nutrition:
     selenium: 30
     magnesium: 24
     phosphorus: 24
+    niacin: 22
     zinc: 20
     vitB6: 15
     iron: 15
-    niacin: 12
     riboflavin: 10
   processing:
     minimallyProcessedPct: 98.4

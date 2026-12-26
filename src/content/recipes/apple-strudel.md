@@ -137,8 +137,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 1
-    band: poor
+    score: 4
+    band: low
     nrf: 7.8
     nr: 18.8
     lim: 11.1
@@ -155,7 +155,7 @@ nutrition:
       - name: "apples"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 94.4
     ultraProcessedPct: 5.6

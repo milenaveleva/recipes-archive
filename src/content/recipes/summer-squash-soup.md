@@ -185,7 +185,7 @@ nutrition:
     aromaticAdjustment: -0.31
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 55.2
     nr: 73.9
     lim: 18.8
@@ -202,7 +202,7 @@ nutrition:
       - name: "reduced-fat coconut milk"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 54
     vitA: 48
@@ -210,10 +210,10 @@ nutrition:
     vitK: 42
     vitB6: 41
     manganese: 39
+    niacin: 28
     potassium: 24
     thiamin: 23
     magnesium: 22
-    niacin: 21
     iron: 21
     vitE: 16
     folate: 15

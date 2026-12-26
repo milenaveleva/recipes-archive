@@ -98,12 +98,12 @@ nutrition:
     fat_g: 14.8
     satFat_g: 1.6
     carbs_g: 3
-    fiber_g: 0.5
+    fiber_g: 3.1
     sugar_g: 1.7
     sodium_mg: 81
-    availableCarb_g: 2.4
+    availableCarb_g: 1.2
   glycemic:
-    gi: 14
+    gi: 17
     gl: 0
     giBand: low
     glBand: low
@@ -111,27 +111,27 @@ nutrition:
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
     measuredGiPct: 0
   nutriScore:
-    grade: B
-    points: 1
+    grade: A
+    points: -1
     category: general
     version: "2023"
-    coverage: 0.7
+    coverage: 1
   inflammation:
-    score: -1.6
+    score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.03
   balance:
     score: 7
-    band: high
-    nrf: 50.3
-    nr: 57.2
+    band: moderate
+    nrf: 55.6
+    nr: 62.4
     lim: 6.8
     penalties:
       satFat: 4.8
       freeSugar: 0
       sodium: 2.1
-    coverage: 0.7
+    coverage: 1
     energySources:
       - name: "ground almonds"
         pct: 72
@@ -140,7 +140,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 37
     copper: 27
@@ -148,6 +148,7 @@ nutrition:
     manganese: 19
     magnesium: 16
     phosphorus: 16
+    niacin: 12
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

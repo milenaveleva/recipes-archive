@@ -147,20 +147,20 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: 0.6
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 10.6
-    nr: 28.6
+    score: 4
+    band: low
+    nrf: 11.3
+    nr: 29.4
     lim: 18
     penalties:
       satFat: 7.1
       freeSugar: 10.7
       sodium: 0.3
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "rolled oats"
         pct: 28
@@ -169,13 +169,14 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 39
     copper: 36
-    magnesium: 25
-    vitE: 23
+    magnesium: 27
+    vitE: 25
     iron: 19
+    niacin: 18
     vitK: 16
     vitC: 13
     potassium: 11

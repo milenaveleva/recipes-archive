@@ -135,8 +135,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.14
   balance:
-    score: 7
-    band: high
+    score: 6
+    band: moderate
     nrf: 47.9
     nr: 51.2
     lim: 3.3
@@ -153,15 +153,15 @@ nutrition:
       - name: "sun-dried tomatoes in oil"
         pct: 9
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 125
     selenium: 117
     copper: 80
+    niacin: 51
     vitE: 44
     magnesium: 37
     thiamin: 36
-    niacin: 35
     phosphorus: 29
     zinc: 29
     vitC: 24

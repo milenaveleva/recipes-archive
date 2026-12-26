@@ -183,7 +183,7 @@ nutrition:
     satFat_g: 5.1
     carbs_g: 70.2
     fiber_g: 19.5
-    sugar_g: 15.8
+    sugar_g: 15.9
     sodium_mg: 62
     availableCarb_g: 50.1
   glycemic:
@@ -199,15 +199,15 @@ nutrition:
     points: -6
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1.3
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74.2
     nr: 80
     lim: 5.8
@@ -215,7 +215,7 @@ nutrition:
       satFat: 4.7
       freeSugar: 0.6
       sodium: 0.5
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "frozen corn"
         pct: 24
@@ -224,20 +224,20 @@ nutrition:
       - name: "avocados"
         pct: 22
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 142
     vitK: 141
     copper: 72
     manganese: 71
     folate: 62
+    niacin: 60
     riboflavin: 48
     magnesium: 45
     vitB6: 44
     pantothenicAcid: 42
     phosphorus: 42
     thiamin: 39
-    niacin: 35
     potassium: 34
     iron: 30
     zinc: 30

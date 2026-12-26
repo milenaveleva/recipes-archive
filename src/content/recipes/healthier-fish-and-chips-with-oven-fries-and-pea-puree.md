@@ -134,7 +134,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 60.2
     nr: 63
     lim: 2.8
@@ -151,8 +151,9 @@ nutrition:
       - name: "whole-grain corn breadcrumbs"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 72
     vitC: 70
     copper: 50
     vitB6: 48
@@ -161,7 +162,6 @@ nutrition:
     thiamin: 35
     manganese: 34
     vitK: 30
-    niacin: 28
     iron: 27
     riboflavin: 25
     phosphorus: 25

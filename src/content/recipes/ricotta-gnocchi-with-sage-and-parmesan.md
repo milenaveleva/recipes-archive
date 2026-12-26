@@ -103,21 +103,21 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -0.3
-    band: mildly-anti-inflammatory
+    score: -0.2
+    band: neutral
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 2
-    band: poor
-    nrf: 12
-    nr: 29.9
+    score: 4
+    band: low
+    nrf: 13.5
+    nr: 31.3
     lim: 17.9
     penalties:
       satFat: 15.1
       freeSugar: 0
       sodium: 2.8
-    coverage: 0.83
+    coverage: 1
     energySources:
       - name: "ricotta"
         pct: 30
@@ -126,17 +126,18 @@ nutrition:
       - name: "Parmigiano-Reggiano"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     calcium: 27
     riboflavin: 19
+    niacin: 17
     manganese: 17
     vitB12: 16
+    vitA: 15
     selenium: 14
     vitE: 12
     phosphorus: 12
     pantothenicAcid: 11
-    vitA: 10
   processing:
     minimallyProcessedPct: 45.9
     ultraProcessedPct: 0

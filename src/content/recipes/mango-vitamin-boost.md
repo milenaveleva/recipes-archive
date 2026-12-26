@@ -95,8 +95,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 105.7
     nr: 121.7
     lim: 16
@@ -113,7 +113,7 @@ nutrition:
       - name: "mango"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 76
     vitA: 61
@@ -122,10 +122,10 @@ nutrition:
     folate: 18
     potassium: 16
     manganese: 15
+    niacin: 14
     pantothenicAcid: 14
     thiamin: 13
     riboflavin: 11
-    niacin: 11
     magnesium: 11
   processing:
     minimallyProcessedPct: 100

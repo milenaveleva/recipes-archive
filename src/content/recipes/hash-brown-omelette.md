@@ -180,19 +180,19 @@ nutrition:
       - name: "asparagus"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 64
     vitC: 62
     vitK: 57
     vitB6: 51
+    niacin: 34
     potassium: 32
     manganese: 31
     pantothenicAcid: 30
     iron: 29
     thiamin: 28
     folate: 27
-    niacin: 25
     riboflavin: 21
     magnesium: 21
     phosphorus: 18

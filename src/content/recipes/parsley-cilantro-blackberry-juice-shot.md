@@ -137,7 +137,7 @@ nutrition:
       - name: "kale leaves"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 279
     vitC: 76
@@ -146,6 +146,7 @@ nutrition:
     folate: 18
     copper: 17
     riboflavin: 15
+    niacin: 10
     potassium: 10
   processing:
     minimallyProcessedPct: 100

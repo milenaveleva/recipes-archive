@@ -66,7 +66,7 @@ nutrition:
     energyKj: 294
     protein_g: 2.2
     fat_g: 5.3
-    satFat_g: 1.2
+    satFat_g: 1.3
     carbs_g: 4.4
     fiber_g: 0.7
     sugar_g: 2.1
@@ -85,23 +85,23 @@ nutrition:
     points: 4
     category: general
     version: "2023"
-    coverage: 0.24
+    coverage: 1
   inflammation:
-    score: -0.5
+    score: -0.4
     band: mildly-anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 1
-    band: poor
-    nrf: -5
-    nr: 32.7
-    lim: 37.6
+    score: 5
+    band: moderate
+    nrf: 22.6
+    nr: 35.4
+    lim: 12.8
     penalties:
-      satFat: 33.9
+      satFat: 9
       freeSugar: 0
       sodium: 3.8
-    coverage: 0.24
+    coverage: 1
     energySources:
       - name: "olive oil"
         pct: 48
@@ -110,7 +110,7 @@ nutrition:
       - name: "Parmesan cheese"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 18
   processing:

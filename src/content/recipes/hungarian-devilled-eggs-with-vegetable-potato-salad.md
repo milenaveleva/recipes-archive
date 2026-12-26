@@ -141,22 +141,22 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
-    score: -0.7
+    score: -0.8
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
     score: 7
-    band: high
-    nrf: 54.1
-    nr: 65.9
-    lim: 11.9
+    band: moderate
+    nrf: 54.7
+    nr: 66.1
+    lim: 11.4
     penalties:
-      satFat: 7
+      satFat: 6.5
       freeSugar: 0
       sodium: 4.9
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "eggs"
         pct: 30
@@ -165,7 +165,7 @@ nutrition:
       - name: "waxy potatoes"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 97
     vitA: 60
@@ -174,6 +174,7 @@ nutrition:
     vitC: 39
     choline: 38
     vitB12: 35
+    niacin: 33
     copper: 32
     vitB6: 29
     pantothenicAcid: 28
@@ -186,7 +187,6 @@ nutrition:
     iron: 18
     potassium: 17
     magnesium: 15
-    niacin: 14
     calcium: 11
   processing:
     minimallyProcessedPct: 93.4

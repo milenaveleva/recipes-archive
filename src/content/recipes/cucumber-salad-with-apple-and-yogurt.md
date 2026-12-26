@@ -131,7 +131,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 36.6
     nr: 39.6
@@ -149,7 +149,7 @@ nutrition:
       - name: "cucumber"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 43
     copper: 32
@@ -162,6 +162,7 @@ nutrition:
     vitB12: 16
     magnesium: 14
     phosphorus: 14
+    niacin: 11
     folate: 10
     calcium: 10
     selenium: 10

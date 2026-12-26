@@ -167,8 +167,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 17.3
     nr: 32.8
     lim: 15.5
@@ -185,7 +185,7 @@ nutrition:
       - name: "shelled walnuts"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitA: 35
     vitE: 34
@@ -195,6 +195,7 @@ nutrition:
     phosphorus: 17
     riboflavin: 16
     choline: 13
+    niacin: 12
     pantothenicAcid: 11
     calcium: 11
     vitB12: 10

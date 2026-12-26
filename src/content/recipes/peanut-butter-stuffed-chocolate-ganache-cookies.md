@@ -151,7 +151,7 @@ nutrition:
     satFat_g: 4.3
     carbs_g: 30.9
     fiber_g: 2.3
-    sugar_g: 12.4
+    sugar_g: 17.5
     sodium_mg: 50
     availableCarb_g: 28.6
   glycemic:
@@ -164,25 +164,25 @@ nutrition:
     measuredGiPct: 67
   nutriScore:
     grade: D
-    points: 15
+    points: 17
     category: general
     version: "2023"
-    coverage: 0.84
+    coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 5.9
-    nr: 22.3
-    lim: 16.4
+    score: 3
+    band: low
+    nrf: 4
+    nr: 22.4
+    lim: 18.5
     penalties:
       satFat: 7.2
-      freeSugar: 8.4
+      freeSugar: 10.5
       sodium: 0.7
-    coverage: 0.84
+    coverage: 1
     energySources:
       - name: "creamy peanut butter"
         pct: 34
@@ -191,12 +191,12 @@ nutrition:
       - name: "olive oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 36
+    niacin: 24
     copper: 19
     vitE: 18
-    niacin: 18
     magnesium: 15
   processing:
     minimallyProcessedPct: 81.1

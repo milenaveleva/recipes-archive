@@ -158,7 +158,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.1
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 33
     nr: 40.9
@@ -176,16 +176,16 @@ nutrition:
       - name: "rapeseed oil"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 90
     copper: 38
+    niacin: 33
     magnesium: 32
     vitK: 27
     phosphorus: 22
     zinc: 21
     selenium: 20
-    niacin: 18
     iron: 16
     thiamin: 15
     vitB6: 14

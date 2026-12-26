@@ -202,16 +202,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.37
   balance:
-    score: 9
-    band: excellent
-    nrf: 88.6
-    nr: 95.8
+    score: 8
+    band: high
+    nrf: 88.7
+    nr: 95.9
     lim: 7.2
     penalties:
       satFat: 5.3
       freeSugar: 0.2
       sodium: 1.7
-    coverage: 0.99
+    coverage: 1
     energySources:
       - name: "marinated tempeh"
         pct: 35
@@ -220,21 +220,21 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 176
     copper: 109
     manganese: 106
+    niacin: 72
     riboflavin: 66
     vitB6: 66
     phosphorus: 48
     magnesium: 44
     folate: 42
     potassium: 39
-    niacin: 37
     vitK: 36
+    vitE: 34
     zinc: 34
-    vitE: 33
     thiamin: 32
     iron: 32
     pantothenicAcid: 26

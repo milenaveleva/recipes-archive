@@ -124,7 +124,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 32.9
     nr: 43.5
@@ -142,15 +142,15 @@ nutrition:
       - name: "natural peanut butter"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 146
     copper: 94
     magnesium: 80
+    niacin: 59
     phosphorus: 55
     zinc: 39
     thiamin: 38
-    niacin: 38
     iron: 33
     vitE: 23
     vitB6: 18

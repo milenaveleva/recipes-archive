@@ -170,7 +170,7 @@ nutrition:
       - name: "baby bok choy"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 164
     vitK: 88
@@ -184,10 +184,10 @@ nutrition:
     thiamin: 30
     pantothenicAcid: 29
     magnesium: 29
+    niacin: 25
     calcium: 24
     iron: 22
     phosphorus: 22
-    niacin: 17
     zinc: 16
     riboflavin: 15
   processing:

@@ -111,7 +111,7 @@ nutrition:
     satFat_g: 2.9
     carbs_g: 25.9
     fiber_g: 2.5
-    sugar_g: 14.2
+    sugar_g: 16.2
     sodium_mg: 4
     availableCarb_g: 23.4
   glycemic:
@@ -124,25 +124,25 @@ nutrition:
     measuredGiPct: 70
   nutriScore:
     grade: D
-    points: 16
+    points: 18
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 1
   inflammation:
-    score: 0.4
+    score: 0.5
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
-    band: poor
-    nrf: 8
+    score: 3
+    band: low
+    nrf: 6.9
     nr: 24.7
-    lim: 16.7
+    lim: 17.8
     penalties:
       satFat: 7.2
-      freeSugar: 9.4
+      freeSugar: 10.5
       sodium: 0.1
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "natural peanut butter"
         pct: 33
@@ -151,12 +151,12 @@ nutrition:
       - name: "rolled oats"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 20
+    niacin: 15
     copper: 15
     magnesium: 12
-    niacin: 10
   processing:
     minimallyProcessedPct: 90.3
     ultraProcessedPct: 9.7

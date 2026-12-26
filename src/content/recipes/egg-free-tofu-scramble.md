@@ -87,8 +87,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.22
   balance:
-    score: 9
-    band: excellent
+    score: 8
+    band: high
     nrf: 87.5
     nr: 92.3
     lim: 4.8
@@ -105,13 +105,14 @@ nutrition:
       - name: "sweet paprika"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 44
     copper: 35
     selenium: 30
     calcium: 29
     pantothenicAcid: 24
+    niacin: 19
     iron: 19
     phosphorus: 14
     zinc: 14

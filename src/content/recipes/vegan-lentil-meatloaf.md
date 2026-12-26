@@ -237,7 +237,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.33
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.8
     nr: 45.2
@@ -255,12 +255,13 @@ nutrition:
       - name: "oat flour"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 67
     copper: 53
     thiamin: 33
     vitB6: 33
+    niacin: 32
     iron: 32
     folate: 31
     selenium: 26
@@ -271,7 +272,6 @@ nutrition:
     vitA: 15
     potassium: 15
     riboflavin: 14
-    niacin: 12
     vitK: 11
     choline: 11
     vitE: 10

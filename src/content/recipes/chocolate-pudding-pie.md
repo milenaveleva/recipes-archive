@@ -182,7 +182,7 @@ nutrition:
     satFat_g: 3.6
     carbs_g: 24.2
     fiber_g: 1.5
-    sugar_g: 5.2
+    sugar_g: 8.6
     sodium_mg: 24
     availableCarb_g: 22.7
   glycemic:
@@ -195,25 +195,25 @@ nutrition:
     measuredGiPct: 69
   nutriScore:
     grade: C
-    points: 6
+    points: 7
     category: general
     version: "2023"
-    coverage: 0.93
+    coverage: 1
   inflammation:
-    score: 0
+    score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 15.6
-    nr: 25.3
-    lim: 9.7
+    score: 4
+    band: low
+    nrf: 13.5
+    nr: 25.4
+    lim: 11.9
     penalties:
       satFat: 6.3
-      freeSugar: 3.1
+      freeSugar: 5.2
       sodium: 0.4
-    coverage: 0.93
+    coverage: 1
     energySources:
       - name: "plant-based cooking cream"
         pct: 32
@@ -222,12 +222,13 @@ nutrition:
       - name: "brown rice flour"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 35
     vitE: 30
     copper: 21
     magnesium: 11
+    niacin: 10
   processing:
     minimallyProcessedPct: 54.5
     ultraProcessedPct: 45.5

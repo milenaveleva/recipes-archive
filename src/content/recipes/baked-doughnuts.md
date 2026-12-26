@@ -204,7 +204,7 @@ nutrition:
     band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -3.2
     nr: 17.7
@@ -222,14 +222,14 @@ nutrition:
       - name: "canola oil"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 51
     phosphorus: 16
+    niacin: 14
     vitB6: 12
     copper: 11
     vitE: 10
-    niacin: 10
   processing:
     minimallyProcessedPct: 95.6
     ultraProcessedPct: 4.4

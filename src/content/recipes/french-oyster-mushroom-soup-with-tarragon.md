@@ -165,8 +165,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.6
     nr: 41.4
     lim: 16.8
@@ -183,10 +183,10 @@ nutrition:
       - name: "oyster mushrooms"
         pct: 16
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
+    niacin: 44
     copper: 44
-    niacin: 37
     riboflavin: 36
     pantothenicAcid: 34
     vitE: 31

@@ -102,12 +102,12 @@ nutrition:
   balance:
     score: 1
     band: poor
-    nrf: -17.4
+    nrf: -17.2
     nr: 25.4
-    lim: 42.7
+    lim: 42.6
     penalties:
       satFat: 0.1
-      freeSugar: 40.2
+      freeSugar: 40.1
       sodium: 2.5
     coverage: 1
     energySources:
@@ -116,7 +116,7 @@ nutrition:
       - name: "cranberries"
         pct: 24
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 99.1
     ultraProcessedPct: 0

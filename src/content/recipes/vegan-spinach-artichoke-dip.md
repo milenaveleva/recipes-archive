@@ -153,8 +153,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.26
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 74.4
     nr: 83.3
     lim: 8.9
@@ -171,7 +171,7 @@ nutrition:
       - name: "artichoke hearts in brine"
         pct: 7
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 143
     manganese: 98
@@ -179,9 +179,9 @@ nutrition:
     magnesium: 48
     thiamin: 40
     phosphorus: 35
+    niacin: 33
     folate: 28
     zinc: 27
-    niacin: 20
     iron: 20
     vitA: 17
     vitB6: 16

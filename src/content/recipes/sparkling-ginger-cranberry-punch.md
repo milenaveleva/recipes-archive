@@ -116,10 +116,10 @@ nutrition:
     fat_g: 0.5
     satFat_g: 0
     carbs_g: 18.3
-    fiber_g: 0.2
+    fiber_g: 0.3
     sugar_g: 12.5
     sodium_mg: 10
-    availableCarb_g: 18.1
+    availableCarb_g: 18
   glycemic:
     gi: 34
     gl: 6
@@ -133,22 +133,22 @@ nutrition:
     points: 2
     category: beverage
     version: "2023"
-    coverage: 0.43
+    coverage: 1
   inflammation:
-    score: 1.3
-    band: pro-inflammatory
+    score: 0.4
+    band: mildly-pro-inflammatory
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: -11.7
-    nr: 13.6
-    lim: 25.3
+    nrf: -1
+    nr: 24.2
+    lim: 25.2
     penalties:
-      satFat: 0.2
+      satFat: 0.1
       freeSugar: 24.5
       sodium: 0.6
-    coverage: 0.43
+    coverage: 1
     energySources:
       - name: "cranberry juice"
         pct: 58
@@ -157,7 +157,7 @@ nutrition:
       - name: "red seedless grapes"
         pct: 20
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 13
   processing:

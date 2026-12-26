@@ -140,7 +140,7 @@ nutrition:
     method: fii v5
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 48.9
     nr: 58.8
     lim: 9.9
@@ -157,14 +157,14 @@ nutrition:
       - name: "unsalted peanuts"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 70
     copper: 62
     vitK: 61
     folate: 59
+    niacin: 57
     vitC: 46
-    niacin: 36
     magnesium: 33
     vitE: 28
     riboflavin: 27

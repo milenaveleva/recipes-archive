@@ -173,8 +173,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 8
-    band: high
+    score: 7
+    band: moderate
     nrf: 73.1
     nr: 80.7
     lim: 7.6
@@ -191,7 +191,7 @@ nutrition:
       - name: "chickpeas"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 114
     copper: 94
@@ -199,6 +199,7 @@ nutrition:
     vitA: 59
     vitK: 39
     thiamin: 36
+    niacin: 32
     folate: 31
     magnesium: 31
     vitB6: 27
@@ -209,7 +210,6 @@ nutrition:
     riboflavin: 20
     potassium: 18
     pantothenicAcid: 17
-    niacin: 16
     calcium: 11
   processing:
     minimallyProcessedPct: 100

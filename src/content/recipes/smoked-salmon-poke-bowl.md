@@ -162,8 +162,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 26.3
     nr: 43.9
     lim: 17.6
@@ -180,15 +180,15 @@ nutrition:
       - name: "smoked salmon"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 202
     vitB12: 179
+    niacin: 158
     copper: 158
     selenium: 121
     phosphorus: 93
     vitD: 92
-    niacin: 92
     magnesium: 83
     pantothenicAcid: 79
     riboflavin: 71

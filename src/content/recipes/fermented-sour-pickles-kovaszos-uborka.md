@@ -109,7 +109,7 @@ nutrition:
       - name: "dill"
         pct: 6
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 164
     manganese: 71
@@ -125,11 +125,11 @@ nutrition:
     iron: 31
     phosphorus: 26
     zinc: 26
+    niacin: 21
     calcium: 21
     vitA: 20
     choline: 14
     selenium: 12
-    niacin: 11
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

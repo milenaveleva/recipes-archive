@@ -95,7 +95,7 @@ nutrition:
     method: fii v5
   balance:
     score: 9
-    band: excellent
+    band: high
     nrf: 121.9
     nr: 144.5
     lim: 22.6
@@ -103,14 +103,14 @@ nutrition:
       satFat: 0.6
       freeSugar: 21
       sodium: 0.9
-    coverage: 1
+    coverage: 0.97
     energySources:
       - name: "frozen mango"
         pct: 54
       - name: "orange juice"
         pct: 39
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 321
     vitK: 173
@@ -119,13 +119,13 @@ nutrition:
     vitA: 44
     thiamin: 38
     vitB6: 36
+    niacin: 34
     potassium: 33
     riboflavin: 29
     magnesium: 28
     vitE: 27
     pantothenicAcid: 27
     manganese: 27
-    niacin: 25
     iron: 22
     choline: 10
     calcium: 10

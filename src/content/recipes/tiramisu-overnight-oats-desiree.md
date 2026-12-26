@@ -125,7 +125,7 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34
     nr: 45.5
@@ -143,16 +143,16 @@ nutrition:
       - name: "plain coconut yogurt"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 112
     copper: 80
     magnesium: 70
     phosphorus: 44
+    niacin: 36
     thiamin: 32
     zinc: 31
     iron: 26
-    niacin: 21
     potassium: 14
     vitB6: 11
   processing:

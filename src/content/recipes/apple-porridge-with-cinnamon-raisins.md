@@ -127,8 +127,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 18.3
     nr: 26.2
     lim: 8
@@ -145,7 +145,7 @@ nutrition:
       - name: "walnuts"
         pct: 21
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     copper: 66
     manganese: 50
@@ -155,6 +155,7 @@ nutrition:
     magnesium: 17
     thiamin: 14
     riboflavin: 14
+    niacin: 13
     phosphorus: 13
     pantothenicAcid: 12
     iron: 11

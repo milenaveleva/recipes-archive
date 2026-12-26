@@ -234,7 +234,7 @@ nutrition:
     fiber_g: 14
     sugar_g: 8.3
     sodium_mg: 335
-    availableCarb_g: 42.5
+    availableCarb_g: 42.4
   glycemic:
     gi: 34
     gl: 14
@@ -255,16 +255,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.19
   balance:
-    score: 8
-    band: high
-    nrf: 74.7
-    nr: 81.4
+    score: 7
+    band: moderate
+    nrf: 74.8
+    nr: 81.5
     lim: 6.7
     penalties:
       satFat: 3.3
       freeSugar: 0.7
       sodium: 2.7
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "extra-firm tofu"
         pct: 27
@@ -273,7 +273,7 @@ nutrition:
       - name: "pumpkin seeds"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 151
     vitK: 136
@@ -281,6 +281,7 @@ nutrition:
     vitC: 80
     magnesium: 68
     calcium: 62
+    niacin: 56
     phosphorus: 54
     folate: 50
     zinc: 50
@@ -292,7 +293,6 @@ nutrition:
     potassium: 27
     pantothenicAcid: 19
     vitE: 17
-    niacin: 16
     vitA: 12
     choline: 12
   processing:

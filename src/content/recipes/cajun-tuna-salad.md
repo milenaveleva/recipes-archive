@@ -101,7 +101,7 @@ nutrition:
     satFat_g: 0.6
     carbs_g: 25.1
     fiber_g: 3.2
-    sugar_g: 2.8
+    sugar_g: 3.2
     sodium_mg: 243
     availableCarb_g: 21.9
   glycemic:
@@ -117,7 +117,7 @@ nutrition:
     points: -1
     category: general
     version: "2023"
-    coverage: 0.88
+    coverage: 1
   inflammation:
     score: -0.3
     band: mildly-anti-inflammatory
@@ -125,15 +125,15 @@ nutrition:
     aromaticAdjustment: -0.01
   balance:
     score: 7
-    band: high
-    nrf: 55.9
-    nr: 66.1
-    lim: 10.2
+    band: moderate
+    nrf: 56.3
+    nr: 66.3
+    lim: 10
     penalties:
       satFat: 1.9
-      freeSugar: 1.7
+      freeSugar: 1.5
       sodium: 6.6
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "slices whole-wheat bread"
         pct: 66
@@ -142,12 +142,12 @@ nutrition:
       - name: "Greek yogurt"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 80
+    niacin: 45
     vitB12: 42
     manganese: 33
-    niacin: 31
     vitC: 18
     vitB6: 18
     copper: 17

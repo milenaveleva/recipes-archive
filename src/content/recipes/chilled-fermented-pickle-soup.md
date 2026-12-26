@@ -132,7 +132,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 1
+    score: 2
     band: poor
     nrf: -1.2
     nr: 41.1
@@ -150,7 +150,7 @@ nutrition:
       - name: "slices whole-grain sourdough bread"
         pct: 19
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 71
     vitB12: 31
@@ -158,6 +158,7 @@ nutrition:
     selenium: 29
     manganese: 29
     riboflavin: 27
+    niacin: 22
     phosphorus: 18
     vitE: 14
     pantothenicAcid: 12

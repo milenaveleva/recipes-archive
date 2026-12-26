@@ -122,8 +122,8 @@ nutrition:
     band: neutral
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 24.5
     nr: 30.8
     lim: 6.3
@@ -140,7 +140,7 @@ nutrition:
       - name: "apples"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     selenium: 17
     manganese: 16
@@ -149,6 +149,7 @@ nutrition:
     riboflavin: 13
     iron: 12
     vitE: 11
+    niacin: 11
   processing:
     minimallyProcessedPct: 85.7
     ultraProcessedPct: 14.3

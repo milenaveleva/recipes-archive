@@ -156,7 +156,7 @@ nutrition:
     aromaticAdjustment: -0.34
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 49.4
     nr: 56.2
     lim: 6.8
@@ -173,17 +173,17 @@ nutrition:
       - name: "frozen peeled shrimp"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 128
     selenium: 126
     copper: 95
+    niacin: 81
     vitK: 72
     vitE: 69
     iron: 51
     magnesium: 45
     thiamin: 42
-    niacin: 40
     phosphorus: 38
     zinc: 38
     riboflavin: 35

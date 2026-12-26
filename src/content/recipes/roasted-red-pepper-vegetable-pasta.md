@@ -205,42 +205,42 @@ nutrition:
     version: "2023"
     coverage: 1
   inflammation:
-    score: -2
+    score: -1.6
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.32
   balance:
     score: 7
-    band: high
-    nrf: 65.1
-    nr: 65.6
+    band: moderate
+    nrf: 71
+    nr: 71.5
     lim: 0.5
     penalties:
       satFat: 0.2
       freeSugar: 0.1
       sodium: 0.2
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "brown rice penne"
         pct: 79
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 127
     vitK: 43
     copper: 30
+    magnesium: 29
     vitB6: 28
+    niacin: 26
     riboflavin: 22
     manganese: 21
     folate: 20
+    vitE: 17
     pantothenicAcid: 17
     potassium: 17
     vitA: 16
     thiamin: 15
-    niacin: 15
     iron: 15
-    vitE: 14
-    magnesium: 10
     phosphorus: 10
   processing:
     minimallyProcessedPct: 100

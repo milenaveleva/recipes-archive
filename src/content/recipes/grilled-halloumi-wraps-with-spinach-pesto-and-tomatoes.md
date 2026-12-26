@@ -142,8 +142,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.05
   balance:
-    score: 4
-    band: low
+    score: 5
+    band: moderate
     nrf: 27.4
     nr: 53.4
     lim: 26
@@ -160,12 +160,13 @@ nutrition:
       - name: "whole-wheat tortillas"
         pct: 18
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 160
     calcium: 81
     selenium: 73
     phosphorus: 71
+    niacin: 54
     vitA: 51
     riboflavin: 49
     vitE: 45
@@ -178,7 +179,6 @@ nutrition:
     vitC: 33
     vitB12: 25
     iron: 21
-    niacin: 19
     vitB6: 18
     potassium: 17
   processing:

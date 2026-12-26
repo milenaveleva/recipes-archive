@@ -118,7 +118,7 @@ nutrition:
     satFat_g: 3.1
     carbs_g: 29.9
     fiber_g: 2.2
-    sugar_g: 12.3
+    sugar_g: 15.2
     sodium_mg: 103
     availableCarb_g: 27.8
   glycemic:
@@ -131,25 +131,25 @@ nutrition:
     measuredGiPct: 86
   nutriScore:
     grade: D
-    points: 13
+    points: 14
     category: general
     version: "2023"
-    coverage: 0.91
+    coverage: 1
   inflammation:
     score: 0.1
     band: neutral
     method: fii v5
   balance:
-    score: 1
+    score: 2
     band: poor
-    nrf: 2.4
-    nr: 20.1
-    lim: 17.7
+    nrf: 0.8
+    nr: 20.2
+    lim: 19.4
     penalties:
       satFat: 6.7
-      freeSugar: 9.1
+      freeSugar: 10.8
       sodium: 1.9
-    coverage: 0.91
+    coverage: 1
     energySources:
       - name: "canola oil"
         pct: 31
@@ -158,7 +158,7 @@ nutrition:
       - name: "honey"
         pct: 14
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 31
     copper: 15

@@ -125,7 +125,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.11
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 34.4
     nr: 43.1
@@ -143,15 +143,15 @@ nutrition:
       - name: "eggplants"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 67
     manganese: 66
+    niacin: 29
     copper: 28
     vitE: 27
     selenium: 25
     thiamin: 22
-    niacin: 20
     pantothenicAcid: 15
     vitB6: 15
     folate: 15

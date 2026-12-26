@@ -96,16 +96,16 @@ nutrition:
       - name: "frozen wild blueberries"
         pct: 27
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 203
     vitB6: 53
     vitC: 28
     copper: 21
     potassium: 20
+    niacin: 18
     magnesium: 18
     pantothenicAcid: 16
-    niacin: 15
     riboflavin: 14
     folate: 12
     zinc: 12

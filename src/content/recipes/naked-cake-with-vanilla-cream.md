@@ -151,13 +151,13 @@ nutrition:
     fat_g: 38.9
     satFat_g: 14.5
     carbs_g: 37.7
-    fiber_g: 3
+    fiber_g: 4
     sugar_g: 17.8
     sodium_mg: 312
-    availableCarb_g: 34.6
+    availableCarb_g: 34.1
   glycemic:
-    gi: 53
-    gl: 19
+    gi: 54
+    gl: 18
     giBand: low
     glBand: medium
     glBasis: portion
@@ -168,22 +168,22 @@ nutrition:
     points: 15
     category: general
     version: "2023"
-    coverage: 0.96
+    coverage: 1
   inflammation:
     score: 0
     band: neutral
     method: fii v5
   balance:
-    score: 2
-    band: poor
-    nrf: 8.6
-    nr: 28.6
+    score: 4
+    band: low
+    nrf: 9.3
+    nr: 29.3
     lim: 20
     penalties:
       satFat: 13.4
       freeSugar: 4.1
       sodium: 2.5
-    coverage: 0.96
+    coverage: 1
     energySources:
       - name: "cream cheese"
         pct: 39
@@ -192,7 +192,7 @@ nutrition:
       - name: "extra virgin olive oil"
         pct: 12
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitE: 39
     riboflavin: 24
@@ -201,6 +201,7 @@ nutrition:
     manganese: 22
     phosphorus: 21
     copper: 17
+    niacin: 16
     pantothenicAcid: 15
     calcium: 15
     magnesium: 15

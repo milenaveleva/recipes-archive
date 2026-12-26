@@ -158,21 +158,21 @@ nutrition:
     points: 1
     category: general
     version: "2023"
-    coverage: 0.99
+    coverage: 1
   inflammation:
     score: -1.4
     band: anti-inflammatory
     method: fii v5
     aromaticAdjustment: -0.02
   balance:
-    score: 10
-    band: excellent
-    nrf: 158
+    score: 9
+    band: high
+    nrf: 158.1
     nr: 171.1
-    lim: 13
+    lim: 12.9
     penalties:
       satFat: 5
-      freeSugar: 7.3
+      freeSugar: 7.2
       sodium: 0.7
     coverage: 1
     energySources:
@@ -183,7 +183,7 @@ nutrition:
       - name: "honey"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 100
     ultraProcessedPct: 0

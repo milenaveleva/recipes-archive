@@ -250,16 +250,16 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.5
   balance:
-    score: 9
-    band: excellent
-    nrf: 96.1
-    nr: 101.7
+    score: 8
+    band: high
+    nrf: 96.6
+    nr: 102.2
     lim: 5.6
     penalties:
       satFat: 0.3
       freeSugar: 0.2
       sodium: 5.2
-    coverage: 0.98
+    coverage: 1
     energySources:
       - name: "potatoes"
         pct: 66
@@ -268,14 +268,14 @@ nutrition:
       - name: "tomatoes"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 240
     vitB6: 121
     copper: 94
     potassium: 69
+    niacin: 65
     manganese: 64
-    niacin: 48
     thiamin: 46
     magnesium: 42
     vitK: 41
@@ -283,7 +283,7 @@ nutrition:
     folate: 37
     iron: 35
     phosphorus: 34
-    vitA: 28
+    vitA: 29
     riboflavin: 26
     zinc: 23
     vitE: 19

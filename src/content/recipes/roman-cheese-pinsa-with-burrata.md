@@ -142,8 +142,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 21.2
     nr: 34.6
     lim: 13.5
@@ -160,16 +160,16 @@ nutrition:
       - name: "burrata"
         pct: 13
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 319
+    niacin: 139
     copper: 98
     selenium: 95
     thiamin: 91
     phosphorus: 91
     zinc: 90
     magnesium: 72
-    niacin: 71
     calcium: 64
     riboflavin: 61
     vitA: 52

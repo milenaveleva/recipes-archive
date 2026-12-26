@@ -90,8 +90,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.01
   balance:
-    score: 2
-    band: poor
+    score: 4
+    band: low
     nrf: 15.3
     nr: 33.6
     lim: 18.3
@@ -106,7 +106,7 @@ nutrition:
       - name: "sweet pickle relish"
         pct: 8
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 91.9
     ultraProcessedPct: 0

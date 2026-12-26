@@ -100,8 +100,8 @@ nutrition:
     band: mildly-anti-inflammatory
     method: fii v5
   balance:
-    score: 3
-    band: low
+    score: 5
+    band: moderate
     nrf: 22
     nr: 37.1
     lim: 15.1
@@ -118,7 +118,7 @@ nutrition:
       - name: "oat milk"
         pct: 15
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   processing:
     minimallyProcessedPct: 84.6
     ultraProcessedPct: 15.4

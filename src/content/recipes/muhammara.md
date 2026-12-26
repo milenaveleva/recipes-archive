@@ -179,7 +179,7 @@ nutrition:
     aromaticAdjustment: -0.19
   balance:
     score: 7
-    band: high
+    band: moderate
     nrf: 56.7
     nr: 66.8
     lim: 10.1
@@ -196,7 +196,7 @@ nutrition:
       - name: "pomegranate molasses"
         pct: 10
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 111
     vitK: 49
@@ -207,6 +207,7 @@ nutrition:
     vitA: 19
     iron: 15
     riboflavin: 14
+    niacin: 13
     folate: 13
     magnesium: 11
     thiamin: 10

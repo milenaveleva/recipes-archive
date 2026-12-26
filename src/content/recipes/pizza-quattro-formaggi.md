@@ -152,8 +152,8 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.04
   balance:
-    score: 2
-    band: poor
+    score: 5
+    band: moderate
     nrf: 20.2
     nr: 37.1
     lim: 16.9
@@ -161,7 +161,7 @@ nutrition:
       satFat: 12.4
       freeSugar: 0.5
       sodium: 4.1
-    coverage: 0.88
+    coverage: 1
     energySources:
       - name: "whole-wheat flour"
         pct: 45
@@ -170,9 +170,10 @@ nutrition:
       - name: "gouda"
         pct: 11
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 238
+    niacin: 126
     phosphorus: 100
     selenium: 92
     zinc: 90
@@ -180,7 +181,6 @@ nutrition:
     calcium: 81
     thiamin: 80
     riboflavin: 72
-    niacin: 60
     magnesium: 60
     vitB12: 55
     folate: 54

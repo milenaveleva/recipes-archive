@@ -195,24 +195,24 @@ nutrition:
     fat_g: 29.5
     satFat_g: 5.1
     carbs_g: 86.6
-    fiber_g: 8.3
-    sugar_g: 14.1
+    fiber_g: 11.5
+    sugar_g: 14.5
     sodium_mg: 1066
-    availableCarb_g: 78.3
+    availableCarb_g: 75.1
   glycemic:
     gi: 48
-    gl: 37
+    gl: 36
     giBand: low
     glBand: medium
     glBasis: meal
     gi_source: Atkinson 2021 GI tables; carb-weighted composite, protein-adjusted (estimate)
-    measuredGiPct: 7
+    measuredGiPct: 8
   nutriScore:
     grade: A
     points: 0
     category: general
     version: "2023"
-    coverage: 0.63
+    coverage: 1
   inflammation:
     score: -0.4
     band: mildly-anti-inflammatory
@@ -221,14 +221,14 @@ nutrition:
   balance:
     score: 6
     band: moderate
-    nrf: 42.4
-    nr: 55.1
-    lim: 12.7
+    nrf: 45.6
+    nr: 57.2
+    lim: 11.6
     penalties:
       satFat: 3.5
-      freeSugar: 3
+      freeSugar: 1.9
       sodium: 6.3
-    coverage: 0.63
+    coverage: 1
     energySources:
       - name: "soba noodles"
         pct: 36
@@ -237,10 +237,11 @@ nutrition:
       - name: "creamy peanut butter"
         pct: 23
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     manganese: 169
     copper: 107
+    niacin: 90
     calcium: 89
     magnesium: 56
     selenium: 53
@@ -248,14 +249,13 @@ nutrition:
     thiamin: 48
     iron: 48
     zinc: 46
-    niacin: 40
     folate: 38
     vitB6: 31
+    vitE: 28
     riboflavin: 27
     pantothenicAcid: 27
     vitC: 25
-    vitE: 25
-    vitA: 20
+    vitA: 22
     potassium: 20
   processing:
     minimallyProcessedPct: 68.2

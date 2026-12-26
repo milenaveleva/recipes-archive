@@ -136,10 +136,11 @@ nutrition:
       - name: "limes"
         pct: 5
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitC: 63
     vitK: 52
+    niacin: 40
     pantothenicAcid: 31
     copper: 31
     potassium: 28
@@ -149,7 +150,6 @@ nutrition:
     magnesium: 20
     manganese: 15
     riboflavin: 13
-    niacin: 13
     thiamin: 12
   processing:
     minimallyProcessedPct: 100

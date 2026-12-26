@@ -129,7 +129,7 @@ nutrition:
     method: fii v5
     aromaticAdjustment: -0.21
   balance:
-    score: 5
+    score: 6
     band: moderate
     nrf: 35.7
     nr: 45.6
@@ -147,13 +147,14 @@ nutrition:
       - name: "mozzarella or maasdam cheese"
         pct: 17
     version: NRF9.3 (vitamin E, free sugars)
-    anchors: recipes-2026-11-28
+    anchors: reference-dish FDA 2016, half-octave ladder
   micronutrients:
     vitK: 57
     vitE: 51
     vitC: 39
     phosphorus: 32
     calcium: 31
+    niacin: 30
     vitA: 24
     iron: 24
     magnesium: 23
@@ -165,7 +166,6 @@ nutrition:
     zinc: 15
     manganese: 14
     thiamin: 10
-    niacin: 10
     folate: 10
   processing:
     minimallyProcessedPct: 76.4
