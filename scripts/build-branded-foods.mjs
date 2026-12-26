@@ -16,7 +16,7 @@
  *   node scripts/build-branded-foods.mjs --index   # (re)build the Branded index from the bulk JSON
  *   node scripts/build-branded-foods.mjs           # build the records
  *   Then fill-nutrient-gaps.mjs, match-gi.mjs --write --rematch-predicted,
- *   build-fii-food-classes.mjs, build-inflammation-reference.mjs and rescore-recipes.mjs.
+ *   build-fii-food-classes.mjs and rescore-recipes.mjs.
  */
 import { createReadStream, createWriteStream, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { createInterface } from 'node:readline';

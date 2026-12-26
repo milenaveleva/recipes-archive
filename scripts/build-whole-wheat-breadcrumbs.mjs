@@ -13,7 +13,7 @@
  * as the bread) in food-nova-overrides.json and copies the bread's GI entry. Idempotent.
  *
  * Usage: node scripts/build-whole-wheat-breadcrumbs.mjs
- *   Then fill-nutrient-gaps.mjs, build-fii-food-classes.mjs, build-inflammation-reference.mjs
+ *   Then fill-nutrient-gaps.mjs, build-fii-food-classes.mjs
  *   and rescore-recipes.mjs.
  */
 import { readFileSync, writeFileSync } from 'node:fs';

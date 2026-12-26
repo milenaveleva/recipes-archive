@@ -1,24 +1,24 @@
 {
-  "_doc": "Parameter table of the inflammatory-potential score (src/core/fii.ts): which composition signals enter it, each one's direction, weight and standardisation. Every signal is read PER 100 kcal of the pooled, cooked composition (energy-adjusted, as in the E-DII, Hébert 2019, and Food Compass, O'Hearn 2022). Standardisation is by parameter type. `corpus`: for the protective nutrients every food carries a value of, a z-score centred on an approximation of the average diet's density — the global mean daily intake of Shivappa 2014 Table 2 (`dietMean`, an unweighted mean of 11 populations) over its global mean energy (`dietEnergyKcal`, 2,056 kcal), a ratio of means; the E-DII's own energy-adjusted reference is not published — and scaled by the robust spread (IQR/1.349) of the USDA per-food densities, so a food richer than the average diet per kcal reads anti and an energy source without the nutrient (oil, sugar) reads pro by its dilution of the diet. `carrier`: one-sided, centred at 0 (absence is the baseline, never pro), each component divided by its median content among the foods that carry it (or by a fixed intake unit in `units` for a component nearly every food carries in trace amounts) and weighted by its evidence grade, so the typical carrier reads ≈ 1 unit. `limit`: one-sided pro, in multiples of the WHO intake limit expressed as a density (free sugars and saturated fat < 10 % of energy, WHO 2015 and WHO 2023; industrial trans fat < 1 %, WHO 2018; sodium < 2 g/day at a 2,000 kcal reference, WHO 2012), so a food at the limit density reads 1 unit and a dose-graded penalty replaces the narrow food-corpus scale that made every sweet or fat food saturate. Both one-sided types enter the weighted mean only at z ≥ `bonusMinZ` (0.25): absence is their baseline, and counting a zero would dilute the signals a food does carry. `weight` is the evidence grade for the direction of the parameter's effect on CRP/IL-6/TNF-α in human RCT meta-analyses (1 = consistent across markers, 0.75 = moderate, one marker, 0.5 = weak or heterogeneous, 0.25 = no RCT pool, a null pool, or a cardiometabolic proxy), not a fitted coefficient; equal weights and weights proportional to the DII overall effect scores (Shivappa 2014) are the sensitivity variants scripts/fii-sensitivity.mjs reports. Deliberately not scored: monounsaturated fat — a 31-RCT pool found only a small CRP reduction with oleic acid and no IL-6 or TNF-α effect (Wang 2022), olive-oil benefits track phenolics rather than oleic acid (Damasceno 2026), and the saturated-fat penalty already rewards a MUFA-for-SFA swap; linoleic acid — RCT pools show no effect on CRP, IL-6 or TNF-α (Clemente-Suárez 2026); retinol — high-dose vitamin A supplements raised CRP in trials of mostly infected or deficient participants, and no trial tests food doses (Gholizadeh 2022); dietary cholesterol — nine egg RCTs found no effect, at low precision (Sajadi Hezaveh 2019). `mediumChainSfaFactor` scales the 4:0–12:0 saturated fatty acids (coconut and palm-kernel lauric fat) in the saturated-fat signal: coconut oil does not raise CRP against other oils (Neelakantan 2020; Zhang 2025), while no trial isolates lauric acid, so the factor is a bounded judgment (0.25–0.5; sensitivity-tested). `pureeFreeSugarFraction` is the free-sugar fraction of fruit and vegetables whose structure is broken down (an ingredient marked `prep: blended`, purées and pastes): WHO-as-operationalised (Wanselius 2019) counts 0, UK SACN (Swan 2018) counts 1, intact cell clusters survive blending (Chu 2017) and a 16-week smoothie RCT left hs-CRP unchanged (Thomassen 2026), so a small fraction is used. `juicedFreeSugarFraction` applies to an ingredient marked `prep: juiced` (WHO: juice sugars are free). `matrixDeltas` are the composition-blind food-matrix corrections per food class (scripts/build-fii-food-classes.mjs), added to the score on the −2…+2 axis by energy share: plain dairy is neutral to beneficial in RCTs (Moosavian 2020; Nieman 2021), fermented dairy lowers CRP (Zhang 2023), and soy foods lower CRP where isolated isoflavones do not (Bajerska 2021; Gholami 2023); each direction is cited; each dairy magnitude is calibrated so the class's median food lands at its `target` (milk and cheese neutral, yogurt and kefir slightly anti, as the RCT pools read), and soy carries a fixed small credit. `minKcalPer100g` floors the dish's energy density (a near-energy-free dish such as tea is read against 20 kcal/100 g); `minCoverage` is the energy share of a dish that must report a corpus or limit parameter for it to be scored; `quorum` is the number of scored parameters at which the full ±2 range is available. `bands` are fixed edges on the score axis, symmetric about zero (fixed reference-anchored cut-points, as Food Compass and Nutri-Score use, rather than quantiles of a food corpus that is nearly half fruit and vegetables): neutral within ±0.3, mildly anti/pro to ±1, anti/pro beyond. The edges are a judgment in units of the corpus spread of raw scores; the zero point is the average diet's protective-nutrient density with no limit nutrients, so the average diet itself (Shivappa 2014 Table 2 means) reads mildly pro, about +0.5, because it exceeds the WHO saturated- and trans-fat limits (src/core/fii.test.ts), and scripts/fii-sensitivity.mjs reports how the band shares move with the edges. `ageAdjustment` and `upfAdjustment` are small, capped, one-sided dish-level penalties for what composition cannot see, each graded weak: dietary AGEs (Δ = max · min(1, A / saturation), A = the energy-share-weighted AGE index of the ingredients' food class × cooking method — the method floored at the dry heat a record already carries) and ultra-processing (Δ = max · clamp((NOVA 4 energy share − from) / (to − from), 0, 1)). Each cap is the weak grade (0.25) times the aromatic cap (0.5), so together they stay below the half-width of the neutral band.",
-  "version": "fii v5",
+  "_doc": "Parameter table of the inflammatory-potential score (src/core/fii.ts): which composition signals enter it, each one's direction, weight and standardisation. Every signal is read PER 100 kcal of the pooled, cooked composition (energy-adjusted, as in the E-DII, Hébert 2019, and Food Compass, O'Hearn 2022). Standardisation is by parameter type, every scale a fixed published value (nothing is read from the food database, so adding or removing foods never moves a score). `protective`: for the protective nutrients every food carries a value of, (density − the average diet's density) ÷ the nutrient's reference density, capped at ±`protectiveCap`. The zero point approximates the average diet: the global mean daily intake of Shivappa 2014 Table 2 (`dietMean`, an unweighted mean of 11 populations) over its global mean energy (`dietEnergyKcal`, 2,056 kcal), a ratio of means, since the E-DII's own energy-adjusted reference is not published. The reference density is the daily reference value `drv` per 100 kcal of a `referenceDietKcal` (2,000 kcal) diet, the nutrient-reference-value scaling of the food-level indexes (Fulgoni 2009; Wang 2025): adult EFSA values, men and women averaged where EFSA sets two (each parameter's `drvCite`). So a food richer than the average diet per kcal reads anti, and an energy source without the nutrient (oil, sugar) reads pro by its dilution of the diet. `carrier`: one-sided, centred at 0 (absence is the baseline, never pro), each component's density ÷ its reference density (`drv` per component: EFSA for EPA + DHA and ALA, Drewnowski 2024 for carotenoids and total flavonoids, the EFSA olive-polyphenol claim condition for tyrosols; components may share one denominator), weighted by its evidence grade within the parameter and capped at `protectiveCap`. `protectiveCap` (3 reference densities) mirrors the limit side's `clampZ` (3 WHO limit densities); the caps 1, 2 and 5 are the alternatives scripts/fii-sensitivity.mjs and scripts/fii-scale-comparison.mjs report. `limit`: one-sided pro, in multiples of the WHO intake limit expressed as a density (free sugars and saturated fat < 10 % of energy, WHO 2015 and WHO 2023; industrial trans fat < 1 %, WHO 2018; sodium < 2 g/day at a 2,000 kcal reference, WHO 2012), so a food at the limit density reads 1 unit and the penalty grows with the dose. Both one-sided types enter the weighted mean only at z ≥ `bonusMinZ` (0.25): absence is their baseline, and counting a zero would dilute the signals a food does carry. `weight` is the evidence grade for the direction of the parameter's effect on CRP/IL-6/TNF-α in human RCT meta-analyses (1 = consistent across markers, 0.75 = moderate, one marker, 0.5 = weak or heterogeneous, 0.25 = no RCT pool, a null pool, or a cardiometabolic proxy), not a fitted coefficient; equal weights and weights proportional to the DII overall effect scores (Shivappa 2014) are the sensitivity variants scripts/fii-sensitivity.mjs reports. Deliberately not scored: monounsaturated fat — a 31-RCT pool found only a small CRP reduction with oleic acid and no IL-6 or TNF-α effect (Wang 2022), olive-oil benefits track phenolics rather than oleic acid (Damasceno 2026), and the saturated-fat penalty already rewards a MUFA-for-SFA swap; linoleic acid — RCT pools show no effect on CRP, IL-6 or TNF-α (Clemente-Suárez 2026); retinol — high-dose vitamin A supplements raised CRP in trials of mostly infected or deficient participants, and no trial tests food doses (Gholizadeh 2022); dietary cholesterol — nine egg RCTs found no effect, at low precision (Sajadi Hezaveh 2019). `mediumChainSfaFactor` scales the 4:0–12:0 saturated fatty acids (coconut and palm-kernel lauric fat) in the saturated-fat signal: coconut oil does not raise CRP against other oils (Neelakantan 2020; Zhang 2025), while no trial isolates lauric acid, so the factor is a bounded judgment (0.25–0.5; sensitivity-tested). `pureeFreeSugarFraction` is the free-sugar fraction of fruit and vegetables whose structure is broken down (an ingredient marked `prep: blended`, purées and pastes): WHO-as-operationalised (Wanselius 2019) counts 0, UK SACN (Swan 2018) counts 1, intact cell clusters survive blending (Chu 2017) and a 16-week smoothie RCT left hs-CRP unchanged (Thomassen 2026), so a small fraction is used. `juicedFreeSugarFraction` applies to an ingredient marked `prep: juiced` (WHO: juice sugars are free). `matrixDeltas` are the composition-blind food-matrix corrections per food class (scripts/build-fii-food-classes.mjs), added to the score on the −2…+2 axis by energy share: plain dairy is neutral to beneficial in RCTs (Moosavian 2020; Nieman 2021), fermented dairy lowers CRP (Zhang 2023), and soy foods lower CRP where isolated isoflavones do not (Bajerska 2021; Gholami 2023); each direction is cited; each dairy magnitude is a frozen calibration, set so the class's median food lands at its `target` under the reference-value scale (milk and cheese neutral, yogurt and kefir slightly anti, as the RCT pools read), and soy carries a fixed small credit. `minKcalPer100g` floors the dish's energy density (a near-energy-free dish such as tea is read against 20 kcal/100 g); `minCoverage` is the energy share of a dish that must report a protective or limit parameter for it to be scored; `quorum` is the number of scored parameters at which the full ±2 range is available. `bands` are fixed edges on the score axis, symmetric about zero (fixed reference-anchored cut-points, as Food Compass and Nutri-Score use, rather than quantiles of a food corpus that is nearly half fruit and vegetables): neutral within ±0.3, mildly anti/pro to ±1, anti/pro beyond. `rawScale` is a calibration constant: the raw weighted mean is divided by it onto the −2…+2 axis. It is chosen so the recipes' band distribution matches the one a per-food corpus scale gives (the band-preserving value, 0.99–0.995, rounded to 1, which leaves the raw score in reference-density units), and is never recomputed from the database; scripts/fii-scale-comparison.mjs reports the alternatives (matching band shares or the median absolute score). The edges are a judgment on that axis; the zero point is the average diet's protective-nutrient density with no limit nutrients, so the average diet itself (Shivappa 2014 Table 2 means) reads mildly pro, about +0.5, because it exceeds the WHO saturated- and trans-fat limits (src/core/fii.test.ts), and scripts/fii-sensitivity.mjs reports how the band shares move with the edges. `ageAdjustment` and `upfAdjustment` are small, capped, one-sided dish-level penalties for what composition cannot see, each graded weak: dietary AGEs (Δ = max · min(1, A / saturation), A = the energy-share-weighted AGE index of the ingredients' food class × cooking method — the method floored at the dry heat a record already carries) and ultra-processing (Δ = max · clamp((NOVA 4 energy share − from) / (to − from), 0, 1)). Each cap is the weak grade (0.25) times the aromatic cap (0.5), so together they stay below the half-width of the neutral band.",
+  "version": "fii v6",
   "basis": "per100kcal",
   "minKcalPer100g": 20,
   "clampZ": 3,
+  "protectiveCap": 3,
   "bonusMinZ": 0.25,
   "quorum": 4,
   "minCoverage": 0.5,
-  "fallbackMinN": 50,
   "mediumChainSfaFactor": 0.4,
   "pureeFreeSugarFraction": 0.25,
   "juicedFreeSugarFraction": 1,
   "matrixDeltas": {
     "milk": {
-      "delta": -1.0,
+      "delta": -0.65,
       "target": 0,
       "cite": "Moosavian 2020; Nieman 2021"
     },
     "cheese": {
-      "delta": -1.2,
+      "delta": -0.95,
       "target": 0,
       "cite": "Moosavian 2020; Nieman 2021; Zhang 2023"
     },
@@ -37,49 +37,57 @@
       "key": "fiber",
       "dir": -1,
       "weight": 0.5,
-      "scale": "corpus",
+      "scale": "protective",
       "fields": {
         "fiber_g": 1
       },
       "dii": -0.663,
       "cite": "dietary fibre: umbrella review CRP null, TNF-α lowered (Fu 2022) — weak",
-      "dietMean": 18.8
+      "dietMean": 18.8,
+      "drv": 25,
+      "drvCite": "EFSA 2010 adequate intake, adults, 25 g/day"
     },
     {
       "key": "vitC",
       "dir": -1,
       "weight": 0.5,
-      "scale": "corpus",
+      "scale": "protective",
       "fields": {
         "vitC_mg": 1
       },
       "dii": -0.424,
       "cite": "vitamin C lowered IL-6 (Gholizadeh 2021) — weak to moderate",
-      "dietMean": 118.2
+      "dietMean": 118.2,
+      "drv": 102.5,
+      "drvCite": "EFSA 2013 population reference intake, mean of men 110 and women 95 mg/day"
     },
     {
       "key": "vitE",
       "dir": -1,
       "weight": 0.75,
-      "scale": "corpus",
+      "scale": "protective",
       "fields": {
         "vitE_mg": 1
       },
       "dii": -0.419,
       "cite": "alpha-tocopherol lowered CRP across 26 RCTs, IL-6 and TNF-α null (Asbaghi 2020) — moderate",
-      "dietMean": 8.73
+      "dietMean": 8.73,
+      "drv": 12,
+      "drvCite": "EFSA 2015 adequate intake as alpha-tocopherol, mean of men 13 and women 11 mg/day"
     },
     {
       "key": "magnesium",
       "dir": -1,
       "weight": 0.75,
-      "scale": "corpus",
+      "scale": "protective",
       "fields": {
         "magnesium_mg": 1
       },
       "dii": -0.484,
       "cite": "magnesium lowered CRP in 17 low-bias RCTs (Veronese 2022) — moderate",
-      "dietMean": 310.1
+      "dietMean": 310.1,
+      "drv": 325,
+      "drvCite": "EFSA 2015 adequate intake, mean of men 350 and women 300 mg/day"
     },
     {
       "key": "omega3",
@@ -92,10 +100,13 @@
         "ala_g": 0.25
       },
       "dii": -0.436,
-      "cite": "omega-3 fatty acids: EPA + DHA lower CRP, IL-6 and TNF-α (Kavyani 2022 umbrella) — consistent; plant alpha-linolenic acid at a quarter of that weight: isolated ALA was null across 25 RCTs (Su 2018), but flaxseed-oil and chia trials lowered CRP or IL-6 in overweight, dyslipidaemic and kidney-disease populations with high heterogeneity (Yang 2021; Pam 2024) — weak; ALA, present in trace amounts in nearly every food, is read in units of its adequate intake density (1.1–1.6 g/day, mean 1.35 g per 2,000 kcal; Institute of Medicine 2005), not the median of carriers, so a trace earns no credit",
-      "units": {
-        "ala_g": 0.0675
-      }
+      "cite": "omega-3 fatty acids: EPA + DHA lower CRP, IL-6 and TNF-α (Kavyani 2022 umbrella) — consistent; plant alpha-linolenic acid at a quarter of that weight: isolated ALA was null across 25 RCTs (Su 2018), but flaxseed-oil and chia trials lowered CRP or IL-6 in overweight, dyslipidaemic and kidney-disease populations with high heterogeneity (Yang 2021; Pam 2024) — weak",
+      "drv": {
+        "epa_g": 0.25,
+        "dha_g": 0.25,
+        "ala_g": 1.111
+      },
+      "drvCite": "EFSA 2010 adequate intakes, adults: EPA + DHA 250 mg/day (EPA and DHA share the one denominator), ALA 0.5 % of energy (1.111 g at 2,000 kcal)"
     },
     {
       "key": "carotenoids",
@@ -108,7 +119,13 @@
         "lycopene_ug": 0.5
       },
       "dii": -0.584,
-      "cite": "carotenoids lowered CRP across 26 RCTs, significantly for lutein/zeaxanthin and beta-cryptoxanthin; lycopene lowered IL-6 only (Hajizadeh-Sharafabad 2022) — moderate"
+      "cite": "carotenoids lowered CRP across 26 RCTs, significantly for lutein/zeaxanthin and beta-cryptoxanthin; lycopene lowered IL-6 only (Hajizadeh-Sharafabad 2022) — moderate",
+      "drv": {
+        "betaCryptoxanthin_ug": 3600,
+        "luteinZeaxanthin_ug": 3600,
+        "lycopene_ug": 3600
+      },
+      "drvCite": "Drewnowski 2024 Table 1 reference daily values: beta-cryptoxanthin, lutein + zeaxanthin and lycopene 3,600 µg each"
     },
     {
       "key": "polyphenols",
@@ -124,7 +141,16 @@
         "flavan3ols_mg": 0.25
       },
       "dii": -0.415,
-      "cite": "subclass-graded: anthocyanins lowered CRP, IL-6 and TNF-α across 32 RCTs (Fallah 2020) — 1; citrus flavanones lowered CRP, GRADE moderate (Zhu 2026) — 0.75; quercetin/flavonols lowered CRP at supplement doses, I² 90 % (Tabrizi 2020) — 0.5; olive phenolics lowered CRP only against low-phenolic oil (Damasceno 2026), null across 33 RCTs (Morvaridzadeh 2024) — 0.5; flavones have no RCT meta-analysis and cocoa (Behzadi 2024) and green-tea (Haghighatdoost 2019) flavan-3-ols were null — 0.25"
+      "cite": "subclass-graded: anthocyanins lowered CRP, IL-6 and TNF-α across 32 RCTs (Fallah 2020) — 1; citrus flavanones lowered CRP, GRADE moderate (Zhu 2026) — 0.75; quercetin/flavonols lowered CRP at supplement doses, I² 90 % (Tabrizi 2020) — 0.5; olive phenolics lowered CRP only against low-phenolic oil (Damasceno 2026), null across 33 RCTs (Morvaridzadeh 2024) — 0.5; flavones have no RCT meta-analysis and cocoa (Behzadi 2024) and green-tea (Haghighatdoost 2019) flavan-3-ols were null — 0.25",
+      "drv": {
+        "anthocyanidins_mg": 250,
+        "flavanones_mg": 250,
+        "flavonols_mg": 250,
+        "flavones_mg": 250,
+        "flavan3ols_mg": 250,
+        "tyrosols_mg": 5
+      },
+      "drvCite": "flavonoid subclasses share one denominator, Drewnowski 2024 total flavonoids 250 mg/day (a provisional standard; total = the sum of subclasses), so a mg of any subclass counts the same before its evidence weight; olive tyrosols against the EFSA 2011 olive-polyphenol claim condition, 5 mg/day of hydroxytyrosol and its derivatives"
     },
     {
       "key": "freeSugar",
@@ -178,6 +204,8 @@
     }
   ],
   "dietEnergyKcal": 2056,
+  "referenceDietKcal": 2000,
+  "rawScale": 1,
   "bands": {
     "antiMax": -1,
     "mildlyAntiMax": -0.3,

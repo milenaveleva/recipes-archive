@@ -1,17 +1,13 @@
 import { describe, it, expect } from 'vitest';
 import { computeInflammation, computeInflammationDetail, inflammationBandOf } from './inflammation';
 import { PARAMS, type FiiItem } from './fii';
-import referenceData from '../data/inflammation-reference.json';
-
-const BANDS = (referenceData as unknown as {
-  bands: { antiMax: number; mildlyAntiMax: number; neutralMax: number; mildlyProMax: number };
-}).bands;
+import { INFLAMMATION_BAND_EDGES as BANDS } from './inflammation';
 
 const VEG: FiiItem = { grams: 300, nutrients: { energyKcal: 25, fiber_g: 2.5, vitC_mg: 40, vitE_mg: 1.5, magnesium_mg: 30, sugar_g: 2, satFat_g: 0.05, sodium_mg: 20, luteinZeaxanthin_ug: 2000 } };
 const SUGAR: FiiItem = { grams: 50, nutrients: { energyKcal: 387, sugar_g: 99.8, fiber_g: 0, vitC_mg: 0, vitE_mg: 0, magnesium_mg: 0, satFat_g: 0, sodium_mg: 1 }, fdcId: 169655 };
 
 describe('inflammationBandOf (fixed bands about the reference zero point)', () => {
-  it('copies the fixed band edges from the parameter table', () => {
+  it('takes the fixed band edges from the parameter table', () => {
     expect(BANDS).toEqual(PARAMS.bands);
     expect(BANDS).toEqual({ antiMax: -1, mildlyAntiMax: -0.3, neutralMax: 0.3, mildlyProMax: 1 });
   });

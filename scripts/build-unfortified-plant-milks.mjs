@@ -17,8 +17,7 @@
  * food-scoring.json. Idempotent: records are replaced by fdcId, entries added once.
  *
  * Usage: node scripts/build-unfortified-plant-milks.mjs
- *   Then rebuild the classes (build-fii-food-classes.mjs), the inflammation reference
- *   (build-inflammation-reference.mjs) and rescore (rescore-recipes.mjs).
+ *   Then rebuild the classes (build-fii-food-classes.mjs) and rescore (rescore-recipes.mjs).
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';

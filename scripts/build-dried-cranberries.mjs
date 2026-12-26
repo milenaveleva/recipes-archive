@@ -18,7 +18,7 @@
  *
  * Usage: node scripts/build-dried-cranberries.mjs
  *   Then fill-nutrient-gaps.mjs, match-gi.mjs --write --rematch-predicted,
- *   build-fii-food-classes.mjs, build-inflammation-reference.mjs and rescore-recipes.mjs.
+ *   build-fii-food-classes.mjs and rescore-recipes.mjs.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';

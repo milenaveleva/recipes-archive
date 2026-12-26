@@ -5,8 +5,8 @@
  * (aromatics.ts) for the spices whose bioactives no composition column carries, and small
  * capped penalties for dietary AGEs and ultra-processing (fii.ts ageAdjustment, upfAdjustment).
  *
- * The five bands are fixed edges on the score axis (fii-parameters.json `bands`, copied into
- * inflammation-reference.json), symmetric about its zero point: protective nutrients at the
+ * The five bands are fixed edges on the score axis (fii-parameters.json `bands`), symmetric
+ * about its zero point: protective nutrients at the
  * average diet's density (Shivappa 2014 global means, approximated per kcal) and no free
  * sugar, saturated or industrial trans fat or sodium. The average diet itself reads about
  * +0.5 (mildly pro), because it exceeds the WHO saturated- and trans-fat limits. Labels are
@@ -16,26 +16,18 @@
  * anyone's CRP.
  */
 import { round, clamp } from './num';
-import { scoreComposition, ageAdjustment, upfAdjustment, type FiiItem, type ParamContribution } from './fii';
-import referenceData from '../data/inflammation-reference.json';
+import { scoreComposition, ageAdjustment, upfAdjustment, bundledReference, PARAMS, type FiiItem, type FiiReference, type FiiParameters, type ParamContribution } from './fii';
 
-/** The five band edges on the score axis, from inflammation-reference.json. */
+/** The five band edges on the score axis (fii-parameters.json `bands`). */
 export interface InflammationBandEdges {
   antiMax: number;
   mildlyAntiMax: number;
   neutralMax: number;
   mildlyProMax: number;
 }
-const BANDS = (referenceData as unknown as { bands: InflammationBandEdges }).bands;
+const BANDS: InflammationBandEdges = PARAMS.bands;
 /** The band edges, shared with the dial presentation so its colour follows the same cut-offs. */
 export const INFLAMMATION_BAND_EDGES: Readonly<InflammationBandEdges> = BANDS;
-if (!BANDS || typeof BANDS.antiMax !== 'number') {
-  // The band edges are generated as a unit with the rest of the reference; a file
-  // without them means a stale or partial regen, not a recoverable state.
-  throw new Error(
-    'inflammation-reference.json is missing band edges — run `node scripts/build-inflammation-reference.mjs`',
-  );
-}
 
 export type InflammationBand =
   | 'anti-inflammatory'
@@ -64,7 +56,7 @@ export interface InflammationDetail extends Inflammation {
 }
 
 /**
- * Map a −2..+2 score to the five-band scale (inflammation-reference.json `bands`).
+ * Map a −2..+2 score to the five-band scale (fii-parameters.json `bands`).
  */
 export function inflammationBandOf(score: number): InflammationBand {
   if (score <= BANDS.antiMax) return 'anti-inflammatory';
@@ -77,14 +69,20 @@ export function inflammationBandOf(score: number): InflammationBand {
 /**
  * The dish's inflammatory-potential estimate from its cooked ingredients plus the recipe's
  * aromatic adjustment (aromatics.ts, ≤ 0), with the per-parameter breakdown; null when no
- * ingredient can be scored.
+ * ingredient can be scored. `ref` and `params` default to the shipped ones (the scale
+ * comparison and sensitivity scripts pass alternatives).
  */
-export function computeInflammationDetail(items: FiiItem[], aromaticAdjustment = 0): InflammationDetail | null {
-  const s = scoreComposition(items);
+export function computeInflammationDetail(
+  items: FiiItem[],
+  aromaticAdjustment = 0,
+  ref: FiiReference = bundledReference(),
+  params: FiiParameters = PARAMS,
+): InflammationDetail | null {
+  const s = scoreComposition(items, ref, params);
   if (!s) return null;
   const adj = Number.isFinite(aromaticAdjustment) && aromaticAdjustment < 0 ? aromaticAdjustment : 0;
-  const age = ageAdjustment(items);
-  const upf = upfAdjustment(items);
+  const age = ageAdjustment(items, params);
+  const upf = upfAdjustment(items, params);
   const score = clamp(round(s.composition + s.matrixDelta + age + upf + adj, 1), -2, 2) || 0;
   const result: InflammationDetail = {
     score,

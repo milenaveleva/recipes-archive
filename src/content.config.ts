@@ -164,7 +164,7 @@ const nutrition = z.object({
     .object({
       score: z.number(),
       band: inflammationBand,
-      method: z.string().default('fii v5'),
+      method: z.string().default('fii v6'),
       /** The aromatic adjustment included in `score` (src/core/aromatics.ts); absent when none applies. */
       aromaticAdjustment: z.number().optional(),
     })

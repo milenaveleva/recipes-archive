@@ -15,8 +15,7 @@
  * needed now. Copies the base record's GI entry in food-scoring.json. Idempotent.
  *
  * Usage: node scripts/build-reduced-fat-coconut-milk.mjs
- *   Then rebuild the classes (build-fii-food-classes.mjs), the inflammation reference
- *   (build-inflammation-reference.mjs) and rescore (rescore-recipes.mjs).
+ *   Then rebuild the classes (build-fii-food-classes.mjs) and rescore (rescore-recipes.mjs).
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';

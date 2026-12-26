@@ -5,7 +5,8 @@
  * Food Inflammation Index (per 100 g, 39 DII-derived components, 1–100 scale). The module
  * name `fii` is internal shorthand. Every figure is an estimate.
  *
- * Method (parameters in src/data/fii-parameters.json, reference in inflammation-reference.json):
+ * Method (every parameter, reference value and calibration constant in src/data/fii-parameters.json;
+ * nothing is read from the food database, so adding or removing foods never moves a score):
  *
  * 1. Each ingredient contributes its cooked per-100 g composition × grams. Three inputs are
  *    derived per ingredient before pooling, because they depend on what the food is, not only
@@ -21,15 +22,20 @@
  *    pooled amount over the pooled energy (the E-DII aggregates a whole diet this way; Food
  *    Compass a mixed food). Pooling lets fibre in one ingredient count against sugar in
  *    another, which averaging per-food scores cannot. A single food is the one-item case, so
- *    food and dish scores share one code path. Missing data: a protective (`corpus`) or limit
+ *    food and dish scores share one code path. Missing data: a protective or limit
  *    parameter is read over the ingredients that report it (their energy as denominator) and
  *    scored only when they supply ≥ `minCoverage` of the dish's energy; a `carrier` signal
  *    (EPA + DHA, carotenoids, polyphenol subclasses) counts only where measured, over the
  *    dish's whole energy, so an unmeasured food never inflates it.
- * 3. Each density is standardised by its parameter type (corpus robust z; carrier median
- *    units; multiples of the WHO limit density), clamped, and combined as a direction-weighted
- *    mean, then restandardised against the USDA per-food corpus onto −2 (most anti) … +2 (most
- *    pro), with the full range available only at a quorum of scored parameters.
+ * 3. Each density is standardised by its parameter type against fixed published values:
+ *    a protective nutrient as (density − the average diet's density) ÷ its reference density
+ *    (an EFSA dietary reference value, or Drewnowski 2024's carotenoid and flavonoid values,
+ *    per 100 kcal of a 2,000 kcal diet), a carrier component as its density ÷ its reference
+ *    density (one-sided, absence the baseline), both capped at `protectiveCap`; a limit
+ *    nutrient in multiples of the WHO limit density, clamped at `clampZ`. They are combined as
+ *    a direction-weighted mean and divided by the fixed calibration constant `rawScale` onto
+ *    −2 (most anti) … +2 (most pro), with the full range available only at a quorum of scored
+ *    parameters.
  * 4. Composition-blind food-matrix corrections (dairy, soy) are added by energy share.
  *
  * The recipe aggregate (inflammation.ts) adds the capped aromatic term and bands the score.
@@ -38,14 +44,13 @@ import type { NutrientVector } from './types';
 import { round, clamp } from './num';
 import { energyKcalOf } from './nutrition';
 import paramsData from '../data/fii-parameters.json';
-import referenceData from '../data/inflammation-reference.json';
 import classesData from '../data/fii-food-classes.json';
 
 /** How an ingredient's structure is broken down before eating (re-classifies its sugars). */
 export type Prep = 'blended' | 'juiced';
 export const PREPS: readonly Prep[] = ['blended', 'juiced'];
 
-type Scale = 'corpus' | 'carrier' | { limit: number };
+type Scale = 'protective' | 'carrier' | { limit: number };
 interface FiiParam {
   key: string;
   dir: 1 | -1;
@@ -53,11 +58,14 @@ interface FiiParam {
   scale: Scale;
   /** Source field → weight within the parameter (a carrier's evidence grade per component). */
   fields: Record<string, number>;
-  /** Carrier components read in a fixed intake unit instead of the carrier median. */
-  units?: Record<string, number>;
+  /**
+   * Daily reference value (per day, in the field's unit) that sets the scale: one number for a
+   * protective parameter, one per component for a carrier (components may share a denominator).
+   */
+  drv?: number | Record<string, number>;
   /** DII overall effect score (Shivappa 2014), read only by the sensitivity analysis. */
   dii?: number;
-  /** Corpus parameters: global mean daily intake (Shivappa 2014), the protective-nutrient zero point. */
+  /** Protective parameters: global mean daily intake (Shivappa 2014), the protective-nutrient zero point. */
   dietMean?: number;
 }
 interface MatrixDelta {
@@ -67,6 +75,8 @@ export interface FiiParameters {
   version: string;
   minKcalPer100g: number;
   clampZ: number;
+  /** Cap on a protective term, in reference densities (both sides of a protective term). */
+  protectiveCap: number;
   bonusMinZ: number;
   quorum: number;
   minCoverage: number;
@@ -78,15 +88,22 @@ export interface FiiParameters {
   upfAdjustment: { max: number; from: number; to: number };
   bands: { antiMax: number; mildlyAntiMax: number; neutralMax: number; mildlyProMax: number };
   dietEnergyKcal: number;
+  /** Energy of the reference diet the daily reference values are expressed against (kcal). */
+  referenceDietKcal: number;
+  /** Calibration constant: the raw weighted mean is divided by it onto the −2…+2 axis. */
+  rawScale: number;
   parameters: FiiParam[];
 }
-/** The standardisation referent (inflammation-reference.json; built by build-inflammation-reference.mjs). */
+/**
+ * The standardisation referent: every value per 100 kcal. Built from the parameter table alone
+ * (referenceFromParameters); scripts/fii-scale-comparison.mjs passes alternative referents.
+ */
 export interface FiiReference {
-  /** Corpus parameters: robust centre/scale of the per-100-kcal density. */
-  corpus: Record<string, { center: number; scale: number }>;
-  /** Carrier components: median per-100-kcal density among the foods that carry them. */
-  carrier: Record<string, { median: number }>;
-  /** Corpus centre/scale of the raw (pre-standardisation) score. */
+  /** Protective parameters: zero point (the average diet's density) and scale (the reference density). */
+  protective: Record<string, { center: number; scale: number }>;
+  /** Carrier components: the density that reads one unit. */
+  carrier: Record<string, { unit: number }>;
+  /** The raw weighted mean is divided by `scale` onto −2…+2 (zero point 0). */
   fiiRaw: { center: number; scale: number };
 }
 interface FoodClass {
@@ -112,39 +129,48 @@ export const NEUTRAL_MAX_SODIUM_MG_PER_100G = 200;
 
 const fin = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
 
+/** A daily reference value as a density per 100 kcal of the reference diet. */
+const perHundredKcal = (perDay: number, params: FiiParameters): number => (perDay * 100) / params.referenceDietKcal;
+
 /**
- * Check a referent covers every parameter the table names. Thrown at load for the bundled
- * referent (a stale regen would standardise against the wrong distribution).
+ * The referent, from the parameter table alone: each protective parameter centred on the average
+ * diet's density (Shivappa 2014 global mean ÷ its mean energy) and scaled by its daily
+ * reference value per 100 kcal; each carrier component in units of its reference density;
+ * the raw score divided by the fixed calibration constant. Throws when a parameter lacks one.
  */
+export function referenceFromParameters(params: FiiParameters = PARAMS): FiiReference {
+  const protective: FiiReference['protective'] = {};
+  const carrier: FiiReference['carrier'] = {};
+  for (const p of params.parameters) {
+    if (p.scale === 'protective') {
+      if (!(typeof p.drv === 'number' && p.drv > 0) || !(p.dietMean! > 0)) throw new Error(`${p.key}: a protective parameter needs dietMean and a numeric drv`);
+      protective[p.key] = { center: (p.dietMean! / params.dietEnergyKcal) * 100, scale: perHundredKcal(p.drv, params) };
+    } else if (p.scale === 'carrier') {
+      for (const f of Object.keys(p.fields)) {
+        const v = typeof p.drv === 'object' ? p.drv[f] : undefined;
+        if (!(v! > 0)) throw new Error(`${p.key}.${f}: a carrier component needs a drv`);
+        carrier[f] = { unit: perHundredKcal(v!, params) };
+      }
+    }
+  }
+  if (!(params.rawScale > 0)) throw new Error('rawScale must be > 0');
+  return { protective, carrier, fiiRaw: { center: 0, scale: params.rawScale } };
+}
+
+/** Check a referent covers every parameter the table names (missing keys listed). */
 export function checkReference(ref: FiiReference, params: FiiParameters = PARAMS): string[] {
   const missing: string[] = [];
   for (const p of params.parameters) {
-    if (p.scale === 'corpus' && !ref.corpus?.[p.key]) missing.push(p.key);
-    if (p.scale === 'carrier') for (const f of Object.keys(p.fields)) if (!ref.carrier?.[f]) missing.push(`${p.key}.${f}`);
+    if (p.scale === 'protective' && !ref.protective?.[p.key]) missing.push(p.key);
+    if (p.scale === 'carrier') for (const f of Object.keys(p.fields)) if (!(ref.carrier?.[f]?.unit > 0)) missing.push(`${p.key}.${f}`);
   }
   if (!ref.fiiRaw || !(ref.fiiRaw.scale > 0)) missing.push('fiiRaw');
   return missing;
 }
-const BUNDLED = referenceData as unknown as FiiReference & { version?: string };
-let checked = false;
-/**
- * The bundled referent, validated on first use: a stale regen would standardise against
- * the wrong distribution, so it fails loudly. (Lazy, so the reference builder can import
- * this module before the referent it is about to write exists.)
- */
+let bundled: FiiReference | null = null;
+/** The shipped referent (referenceFromParameters of the bundled parameter table), built once. */
 export function bundledReference(): FiiReference {
-  if (!checked) {
-    const missing = checkReference(BUNDLED);
-    const bandsStale = JSON.stringify((BUNDLED as { bands?: unknown }).bands) !== JSON.stringify(PARAMS.bands);
-    if (bandsStale) missing.push('bands (differ from fii-parameters.json)');
-    if (missing.length > 0 || BUNDLED.version !== PARAMS.version) {
-      throw new Error(
-        `inflammation-reference.json is stale (${missing.length ? `missing ${missing.join(', ')}` : `version ${BUNDLED.version} ≠ ${PARAMS.version}`}) — run \`node scripts/build-inflammation-reference.mjs\``,
-      );
-    }
-    checked = true;
-  }
-  return BUNDLED;
+  return (bundled ??= referenceFromParameters(PARAMS));
 }
 
 /** The food class record (free-sugar fraction, trans origin, fruit/veg flag, matrix) for an fdcId. */
@@ -224,9 +250,8 @@ export interface ParamDensity {
 }
 
 /**
- * Pool a set of ingredients into per-parameter densities per 100 kcal, without standardising
- * (the reference builder reads these to build the referent). null when nothing scorable
- * carries energy.
+ * Pool a set of ingredients into per-parameter densities per 100 kcal, without standardising.
+ * null when nothing scorable carries energy.
  */
 export function pooledDensities(items: FiiItem[], params: FiiParameters = PARAMS): { densities: ParamDensity[]; energyKcal: number } | null {
   let energy = 0;
@@ -302,7 +327,7 @@ export interface CompositionScore {
   matrixDelta: number;
   /** composition + matrixDelta, rounded to 0.1 and clamped to ±2. */
   tag: number;
-  /** Raw weighted mean before restandardisation. */
+  /** Raw weighted mean, before division by the calibration constant. */
   raw: number;
   /** Parameters that entered the weighted mean. */
   contributions: ParamContribution[];
@@ -312,22 +337,22 @@ export interface CompositionScore {
 
 /** Standardised value of one pooled parameter, or undefined when it can't be scored. */
 function standardise(p: FiiParam, d: ParamDensity, ref: FiiReference, params: FiiParameters): number | undefined {
-  const c = params.clampZ;
+  const cap = params.protectiveCap;
   if (p.scale === 'carrier') {
     if (!d.present || !d.components) return undefined;
     let z = 0;
     for (const [f, w] of Object.entries(p.fields)) {
-      const m = ref.carrier[f]?.median;
-      if (m && m > 0) z += (w * (d.components[f] ?? 0)) / m;
+      const u = ref.carrier[f]?.unit;
+      if (u && u > 0) z += (w * (d.components[f] ?? 0)) / u;
     }
-    return clamp(z, 0, c);
+    return clamp(z, 0, cap);
   }
   if (d.density === undefined || d.coverage < params.minCoverage) return undefined;
-  if (p.scale === 'corpus') {
-    const r = ref.corpus[p.key];
-    return r ? clamp((d.density - r.center) / r.scale, -c, c) : undefined;
+  if (p.scale === 'protective') {
+    const r = ref.protective[p.key];
+    return r ? clamp((d.density - r.center) / r.scale, -cap, cap) : undefined;
   }
-  return clamp(d.density / p.scale.limit, 0, c);
+  return clamp(d.density / p.scale.limit, 0, params.clampZ);
 }
 
 /**
@@ -353,7 +378,7 @@ export function rawScore(
     // food carries it meaningfully: its absence is the baseline, and counting a zero would
     // dilute every signal the food does carry (pure sugar's free-sugar penalty by its zero
     // saturated fat, a berry's anthocyanins by its zero EPA + DHA).
-    if (p.scale !== 'corpus' && z < params.bonusMinZ) continue;
+    if (p.scale !== 'protective' && z < params.bonusMinZ) continue;
     sum += p.dir * p.weight * z;
     wsum += p.weight;
     contributions.push({ key: p.key, z, push: p.dir * p.weight * z, weight: p.weight });
@@ -380,7 +405,7 @@ function matrixDeltaOf(items: FiiItem[], params: FiiParameters): number {
 
 /**
  * Score a dish (or one food) from its ingredients' cooked compositions: the pooled
- * per-100-kcal profile, standardised, combined and restandardised onto −2…+2, plus the
+ * per-100-kcal profile, standardised, combined and scaled onto −2…+2, plus the
  * matrix correction. null when nothing scorable carries energy or no parameter can be scored.
  */
 export function scoreComposition(

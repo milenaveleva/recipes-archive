@@ -6,6 +6,7 @@ import {
   foodClassOf,
   checkReference,
   bundledReference,
+  referenceFromParameters,
   PARAMS,
   MIN_KCAL_PER_100G,
   type FiiItem,
@@ -33,10 +34,32 @@ const item = (prefix: string, grams: number, prep?: 'blended' | 'juiced'): FiiIt
   return { grams, nutrients: nutrientsFor(f, POLY), fdcId: f.fdcId, prep };
 };
 
-describe('referent', () => {
-  it('covers every parameter and matches the parameter table version', () => {
+describe('referent (fixed published values, independent of the food database)', () => {
+  it('covers every parameter', () => {
     expect(checkReference(bundledReference())).toEqual([]);
-    expect((bundledReference() as { version?: string }).version).toBe(PARAMS.version);
+  });
+
+  it('is built from the parameter table alone: each reference value per 100 kcal of a 2,000 kcal diet', () => {
+    const ref = referenceFromParameters(PARAMS);
+    expect(bundledReference()).toEqual(ref);
+    // Fibre: zero point at the Shivappa 2014 mean density, scale the EFSA 25 g/day AI.
+    expect(ref.protective.fiber.center).toBeCloseTo((18.8 / 2056) * 100, 10);
+    expect(ref.protective.fiber.scale).toBeCloseTo((25 * 100) / 2000, 10);
+    // EPA and DHA share the EFSA 250 mg/day denominator; flavonoid subclasses share 250 mg/day.
+    expect(ref.carrier.epa_g.unit).toBe(ref.carrier.dha_g.unit);
+    expect(ref.carrier.anthocyanidins_mg.unit).toBe(ref.carrier.flavan3ols_mg.unit);
+    expect(ref.fiiRaw.scale).toBe(PARAMS.rawScale);
+  });
+
+  it('reads no food database: the engine imports no food table or generated referent', () => {
+    const sources = import.meta.glob(['./fii.ts', './inflammation.ts'], { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+    expect(Object.keys(sources)).toHaveLength(2);
+    for (const [file, text] of Object.entries(sources)) {
+      const imports = [...text.matchAll(/^import .* from '([^']+)';$/gm)].map((m) => m[1]);
+      expect(imports.filter((i) => i.startsWith('../data/')), file).toEqual(
+        file.endsWith('fii.ts') ? ['../data/fii-parameters.json', '../data/fii-food-classes.json'] : [],
+      );
+    }
   });
 });
 
@@ -172,8 +195,13 @@ describe('evidence-based orderings (face validity, the report’s golden pairs)'
     expect(Math.max(...t) - Math.min(...t)).toBeLessThanOrEqual(0.2);
   });
 
-  it('keeps coconut oil no more pro than butter', () => {
-    expect(tagOf('Oil, coconut')).toBeLessThanOrEqual(tagOf('Butter, plain, no added salt') + 0.1);
+  it('keeps coconut oil’s saturated-fat penalty no larger than butter’s, and the two fats close', () => {
+    // Both fats saturate the saturated-fat term (≥ 3× the WHO limit density), so what is left
+    // between them is butter's vitamin E (0.32 vs 0.02 mg per 100 kcal), read against the EFSA
+    // adequate intake density (0.6 mg per 100 kcal).
+    const satPush = (prefix: string) => scoreComposition([item(prefix, 100)])!.contributions.find((c) => c.key === 'saturatedFat')!.push;
+    expect(satPush('Oil, coconut')).toBeLessThanOrEqual(satPush('Butter, plain, no added salt'));
+    expect(tagOf('Oil, coconut')).toBeLessThanOrEqual(tagOf('Butter, plain, no added salt') + 0.4);
   });
 });
 

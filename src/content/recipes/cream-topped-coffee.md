@@ -76,7 +76,7 @@ nutrition:
   inflammation:
     score: 0.3
     band: neutral
-    method: fii v5
+    method: fii v6
   balance:
     score: 1
     band: poor

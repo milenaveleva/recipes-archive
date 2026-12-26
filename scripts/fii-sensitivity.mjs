@@ -10,9 +10,11 @@
  * Variants: equal weights (the eADI-17 precedent, Kałuża 2025); weights proportional to the
  * DII overall effect scores (Shivappa 2014) where the DII has the parameter; the medium-chain
  * saturated-fat factor at 0.25 and 0.5; the blended-fruit free-sugar fraction at 0 (WHO as
- * operationalised by Wanselius 2019) and 1 (UK SACN); the z clamp at 2 and 4; the quorum at
- * 3 and 5; the coverage threshold at 0.3 and 0.7. Each variant re-derives the raw-score
- * spread its own weights imply; the per-parameter referents are shared.
+ * operationalised by Wanselius 2019) and 1 (UK SACN); the limit clamp at 2 and 4; the
+ * protective cap at 2 and 5; the calibration constant `rawScale` at ×0.9 and ×1.1; the quorum
+ * at 3 and 5; the coverage threshold at 0.3 and 0.7. Every variant keeps the fixed referent
+ * (reference values and calibration constant from fii-parameters.json), so none reads the
+ * food database. scripts/fii-scale-comparison.mjs compares the per-nutrient scales themselves.
  *
  * The aromatic term is left out (it is identical across variants); the matrix correction is
  * kept. A second table shows the share of recipes in each band, on those composition scores,
@@ -35,14 +37,14 @@ const read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
 
 /** Evidence-ordered pairs (more anti first), mirrored from src/core/fii.test.ts. */
 const PAIRS = [
-  ['Fish, salmon, Atlantic, farmed, raw', 'Butter, without salt'],
-  ['Oil, olive, salad or cooking', 'Butter, without salt'],
+  ['Fish, salmon, Atlantic, farmed, raw', 'Butter, plain, no added salt'],
+  ['Oil, olive, salad or cooking', 'Butter, plain, no added salt'],
   ['Blueberries, raw', 'Bananas, raw'],
   ['Bananas, raw', 'Honey'],
   ['Dates, medjool', 'Sugars, granulated'],
   ['Orange juice, raw', 'Sugars, granulated'],
-  ['Yogurt, plain, whole milk', 'Butter, without salt'],
-  ['Spinach, raw', 'Bread, white wheat'],
+  ['Yogurt, whole milk, plain', 'Butter, plain, no added salt'],
+  ['Spinach, raw', 'Bread, white, commercial'],
   ['Nuts, almonds', 'Sugars, granulated'],
 ];
 
@@ -58,12 +60,6 @@ try {
   run(fii, rs);
 } finally {
   rmSync(outDir, { recursive: true, force: true });
-}
-
-function robustScale(xs) {
-  const s = [...xs].sort((a, b) => a - b);
-  const q = (p) => { const i = (s.length - 1) * p; const lo = Math.floor(i); return s[lo] + (s[Math.ceil(i)] - s[lo]) * (i - lo); };
-  return (q(0.75) - q(0.25)) / 1.349;
 }
 
 function kendallTauB(a, b) {
@@ -83,8 +79,7 @@ function kendallTauB(a, b) {
 }
 
 function run(fii, rs) {
-  const { PARAMS, bundledReference, scoreComposition, pooledDensities, rawScore } = fii;
-  const base = bundledReference();
+  const { PARAMS, scoreComposition, referenceFromParameters } = fii;
   const foods = read('src/data/usda-foods.json');
   const foodById = new Map(foods.map((f) => [f.fdcId, f]));
   const scoring = read('src/data/food-scoring.json');
@@ -104,10 +99,12 @@ function run(fii, rs) {
       .map((s) => ({ grams: s.grams, nutrients: s.nutrients, fdcId: s.fdcId, prep: s.prep }));
     if (items.length) recipes.push({ file, items });
   }
-  const corpusItems = foods.map((f) => [{ grams: 100, nutrients: rs.nutrientsFor(f, poly), fdcId: f.fdcId }]);
-  const corpusPooled = corpusItems.map((it) => pooledDensities(it));
-  const byDesc = (d) => foods.find((f) => f.description.startsWith(d));
-  log(`  ${recipes.length} recipes, ${foods.length} corpus foods`);
+  const byDesc = (d) => {
+    const f = foods.find((x) => x.description.startsWith(d));
+    if (!f) throw new Error(`no food ${d}`);
+    return f;
+  };
+  log(`  ${recipes.length} recipes`);
 
   const withParams = (patch) => ({ ...PARAMS, ...patch, parameters: (patch.parameters ?? PARAMS.parameters) });
   const reweight = (fn) => PARAMS.parameters.map((p) => ({ ...p, weight: fn(p) }));
@@ -119,8 +116,12 @@ function run(fii, rs) {
     ['medium-chain SFA ×0.5', withParams({ mediumChainSfaFactor: 0.5 })],
     ['blended fruit free sugar 0 (WHO)', withParams({ pureeFreeSugarFraction: 0 })],
     ['blended fruit free sugar 1 (UK)', withParams({ pureeFreeSugarFraction: 1 })],
-    ['clamp z at 2', withParams({ clampZ: 2 })],
-    ['clamp z at 4', withParams({ clampZ: 4 })],
+    ['limit clamp at 2', withParams({ clampZ: 2 })],
+    ['limit clamp at 4', withParams({ clampZ: 4 })],
+    ['protective cap at 2', withParams({ protectiveCap: 2 })],
+    ['protective cap at 5', withParams({ protectiveCap: 5 })],
+    ['rawScale ×0.9', withParams({ rawScale: PARAMS.rawScale * 0.9 })],
+    ['rawScale ×1.1', withParams({ rawScale: PARAMS.rawScale * 1.1 })],
     ['quorum 3', withParams({ quorum: 3 })],
     ['quorum 5', withParams({ quorum: 5 })],
     ['coverage ≥ 0.3', withParams({ minCoverage: 0.3 })],
@@ -128,9 +129,7 @@ function run(fii, rs) {
   ];
 
   const scoresFor = (params) => {
-    const pooled = params === PARAMS ? corpusPooled : corpusItems.map((it) => pooledDensities(it, params));
-    const raws = pooled.map((d) => (d ? rawScore(d, base, params) : null)).filter(Boolean).map((r) => r.raw);
-    const ref = { ...base, fiiRaw: { center: 0, scale: robustScale(raws) } };
+    const ref = referenceFromParameters(params);
     const recipe = recipes.map((r) => scoreComposition(r.items, ref, params)?.tag ?? null);
     const pairs = PAIRS.filter(([a, b]) => {
       const fa = byDesc(a), fb = byDesc(b);
